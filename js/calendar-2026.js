@@ -3952,7 +3952,8 @@ let events2026 = [
             'М': 26369,
             'Ж': 26370,
             'ALL': 26371
-        }
+        },
+        publish: 'https://t.me/c/3634322394/3/241'
     },
     {
         id: 'SPB_20261128_3',
@@ -3964,7 +3965,10 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/2026_Orientir/Info_281126.pdf',
         start: 'NATALKA',
         map: 'piskarevsky_2024',
-        endReg: '2026-11-26 15:00'
+        endReg: '2026-11-26 15:00',
+        me: 'MA',
+        strava: 21157922825,
+        reskeep: 957
     },
     {
         id: 'SPB_20261128_4',
@@ -3986,7 +3990,7 @@ let events2026 = [
         coord: [60.187801, 30.548779],
         o_site: '261129_bn',
         reg: 'https://orgeo.ru/event/56645',
-        endReg: '2026-11-28 20:00',
+        endReg: '2026-11-28 21:00',
         bulletin: 'https://o-site.spb.ru/_races/261129_bn/261129_info.pdf',
         map: 'kavgolovo_old_ski_track_2023',
         owner: 'WN'
@@ -4027,6 +4031,16 @@ let events2026 = [
         link: 'https://vk.ru/wall-30365190_9785',
         owner: 'VESTA_PRIOZERSK',
         map: 'priozersk_drsu'
+    },
+    {
+        id: 'SPB_20261206_3',
+        date: '2026-12-06',
+        name: 'Urban sprint Василеостровская',
+        place: 'Василеостровская',
+        coord: [59.94035, 30.286095],
+        reg: 'https://orgeo.ru/event/57144',
+        endReg: '2026-12-05 14:00',
+        bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf'
     },
     {
         id: 'SPB_20261208_1',
