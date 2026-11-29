@@ -42,10 +42,20 @@ function initSkiPOI(map) {
 
     function getCategory(properties) {
         switch (properties.category) {
-            case 'ski_shop': return ['🎿', 'Лыжный магазин / прокат'];
+            case 'ski_shop': return ['🎿', 'Лыжный магазин'];
+            case 'ski_rental': return ['🎿', 'Прокат лыж'];
+            case 'ski_school': return ['🎓', 'Лыжная школа'];
+            case 'biathlon': return ['🎯', 'Объект биатлона'];
             case 'cross_country_skiing': return ['🎿', 'Лыжный объект'];
             case 'ski_centre': return ['⛷', 'Лыжный центр'];
             case 'ski_club': return ['⛷', 'Лыжный клуб'];
+            case 'ski_information': return ['ℹ️', 'Информационный центр'];
+            case 'ski_map': return ['🗺️', 'Карта лыжных трасс'];
+            case 'ski_ticket_office': return ['🎟️', 'Касса лыжного центра'];
+            case 'ski_hut': return ['🛖', 'Горный приют'];
+            case 'ski_shelter': return ['🏕️', 'Укрытие'];
+            case 'mountain_rescue': return ['🚨', 'Горная спасательная служба'];
+            case 'avalanche_transceiver': return ['📡', 'Пункт проверки лавинного датчика'];
             default: return ['🎿', 'Лыжная инфраструктура'];
         }
     }
