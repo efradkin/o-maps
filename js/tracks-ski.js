@@ -870,8 +870,14 @@ let skiTracks = [
     },
     {
         name: 'Замульта',
-        gpx: 'tracks/ski/zamulta_ski_omaps.gpx',
-        link: 'https://vk.ru/skitrailzamulta',
+        year: 2026,
+        region: 'ALTAI',
+        length: 18,
+        gpx: {
+            '2026':'tracks/ski/zamulta_ski_omaps.gpx',
+            'SkiSport-2023':'tracks/ski/zamulta_skisport_ski_omaps.gpx'
+        },
+        link: ['https://vk.ru/skitrailzamulta','https://vk.com/id107167843'],
         info: '18 км подготовленной лыжной дороги. Есть срезки на круги различной сложности. Старт, финиш, прокат и места для парковки по адресу Замульта, ул.Майская, 29а.',
         ski_kind: 'SKATE_ROUTE',
         type: ['SKI']
@@ -6655,16 +6661,6 @@ let skiTracks = [
         source: 'skisport',
         length: 5.0,
         gpx: 'tracks/ski/gubkinskiy_ski_omaps.gpx',
-        ski_kind: 'SKATE_ROUTE',
-        type: ['SKI']
-    },
-    {
-        name: 'Лыжная трасса пос. Замульта',
-        region: 'ALTAI',
-        source: 'skisport',
-        length: 23.8,
-        link: 'https://vk.com/id107167843',
-        gpx: 'tracks/ski/zamulta_ski_omaps.gpx',
         ski_kind: 'SKATE_ROUTE',
         type: ['SKI']
     },
