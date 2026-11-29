@@ -1,4 +1,4 @@
-﻿// Дополнительные слои специализированной страницы ski-tracks.html.
+// Дополнительные слои специализированной страницы ski-tracks.html.
 // Загрузка GPX и основная логика карты повторно используют общие скрипты O-Maps.
 
 const SKI_TRACK_COLORS = {
@@ -21,6 +21,10 @@ function getSkiTrackStyle(track) {
 // Браузер больше не обращается к Overpass: он только показывает объекты в окне карты.
 function initSkiPOI(map) {
     if (!map || typeof skiPoiLayer === 'undefined' || map._skiPoiInitialized) return;
+
+    // POI должны быть выключены при открытии страницы.
+    // Данные загружаются только после включения слоя галочкой.
+    if (map.hasLayer(skiPoiLayer)) map.removeLayer(skiPoiLayer);
     map._skiPoiInitialized = true;
 
     const dataUrl = 'data/ski-poi.geojson';
@@ -28,16 +32,7 @@ function initSkiPOI(map) {
     const markersById = new Map();
     let features = null;
     let loading = false;
-    let loadError = null;
-    let statusElement;
     let refreshTimer;
-
-    function setStatus(message, isError = false) {
-        if (!statusElement) return;
-        statusElement.textContent = message;
-        statusElement.style.color = isError ? '#a40000' : '#333';
-        statusElement.style.display = message ? 'block' : 'none';
-    }
 
     function escapeHtml(value) {
         return String(value ?? '').replace(/[&<>"']/g, ch => ({
@@ -89,7 +84,6 @@ function initSkiPOI(map) {
     async function loadData() {
         if (features || loading) return;
         loading = true;
-        setStatus('Загружаем локальную базу лыжных объектов…');
         try {
             const response = await fetch(dataUrl, {cache: 'no-cache'});
             if (!response.ok) throw new Error('HTTP ' + response.status + ' при загрузке ' + dataUrl);
@@ -98,13 +92,10 @@ function initSkiPOI(map) {
                 throw new Error('Некорректный GeoJSON: ожидался FeatureCollection');
             }
             features = data.features;
-            loadError = null;
             console.info('[Ski POI] Локальная база загружена:', features.length, 'объектов');
             refreshVisibleMarkers();
         } catch (error) {
-            loadError = error;
             console.error('[Ski POI] Не удалось загрузить локальную базу:', error);
-            setStatus('Не удалось загрузить базу лыжных POI: ' + error.message, true);
         } finally {
             loading = false;
         }
@@ -114,12 +105,10 @@ function initSkiPOI(map) {
         if (!features || !map.hasLayer(skiPoiLayer)) return;
         if (map.getZoom() < minZoom) {
             skiPoiLayer.clearLayers();
-            setStatus('Приблизьте карту до масштаба ' + minZoom + ', чтобы увидеть лыжные объекты');
             return;
         }
         const bounds = map.getBounds();
         skiPoiLayer.clearLayers();
-        let visible = 0;
         for (const feature of features) {
             const coordinates = feature.geometry && feature.geometry.coordinates;
             if (!coordinates || !bounds.contains([coordinates[1], coordinates[0]])) continue;
@@ -131,9 +120,7 @@ function initSkiPOI(map) {
                 markersById.set(id, marker);
             }
             skiPoiLayer.addLayer(marker);
-            visible++;
         }
-        setStatus('Лыжные объекты: ' + visible + ' в видимой области · всего в базе: ' + features.length);
     }
 
     function scheduleRefresh() {
@@ -144,16 +131,6 @@ function initSkiPOI(map) {
         }, 180);
     }
 
-    const statusControl = L.control({position: 'bottomleft'});
-    statusControl.onAdd = function () {
-        const container = L.DomUtil.create('div', 'leaflet-control ski-poi-status');
-        container.style.cssText = 'display:none;background:rgba(255,255,255,.94);padding:5px 8px;border-radius:3px;max-width:320px;font-size:12px;line-height:1.35;box-shadow:0 1px 5px rgba(0,0,0,.35)';
-        statusElement = container;
-        L.DomEvent.disableClickPropagation(container);
-        return container;
-    };
-    statusControl.addTo(map);
-
     map.on('moveend', scheduleRefresh);
     map.on('overlayadd', event => {
         if (event.layer === skiPoiLayer) scheduleRefresh();
@@ -161,8 +138,6 @@ function initSkiPOI(map) {
     map.on('overlayremove', event => {
         if (event.layer === skiPoiLayer) {
             skiPoiLayer.clearLayers();
-            setStatus('');
         }
     });
-    if (map.hasLayer(skiPoiLayer)) scheduleRefresh();
 }

@@ -1185,6 +1185,12 @@ if (mapElement) {
         loadCalendar();
 
         loadPOI();
+
+        // Подключаем обработчики слоя лыжных POI. Сам слой здесь не включаем.
+        if (typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE &&
+            typeof initSkiPOI === 'function') {
+            initSkiPOI(map);
+        }
     });
 
     let timelineEl = document.getElementById("timeline");

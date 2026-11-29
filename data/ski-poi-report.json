@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-11-29T09:35:49Z",
+  "buffer_km": 5.0,
+  "tracks_in_js": 733,
+  "tracks_with_bounds": 733,
+  "tracks_without_bounds": [],
+  "merged_query_areas": 489,
+  "overpass_requests": 33,
+  "completed_batches": 33,
+  "skipped_batches": 31,
+  "attempted_batches_this_run": 2,
+  "remaining_batches": 0,
+  "resumed_from_checkpoint": true,
+  "checkpoint_file": "data\\ski-poi-checkpoint.json",
+  "gpx_files_read": 733,
+  "buffer_method": "GPX point corridors where files exist; indexed bounding boxes otherwise",
+  "poi_total": 269,
+  "poi_by_category": {
+    "cross_country_skiing": 37,
+    "ski_centre": 205,
+    "ski_club": 7,
+    "ski_shop": 20
+  },
+  "failed_areas": [],
+  "geojson_bytes": 132499
+}
