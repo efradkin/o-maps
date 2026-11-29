@@ -4102,6 +4102,16 @@ let mskEvents2026 = [
         bulletin: "https://docs.google.com/document/d/1OEPijQkBM1RXN-PBCAem81omW-A7Xn7XKbX0ksBY-rc/edit?tab=t.0"
     },
     {
+        id: 'MSK_20261206_4',
+        date: "2026-12-06",
+        name: "\"Первый снег - 2026\"",
+        place: "Лес Чёрная речка",
+        type: "ORIENT",
+        coord: [56.736794, 37.17046],
+        reg: "https://orgeo.ru/event/57151",
+        endReg: "2026-12-04 21:00"
+    },
+    {
         id: 'MSK_20261210_1',
         date: "2026-12-10",
         name: "Открытая тренировка",

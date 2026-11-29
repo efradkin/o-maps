@@ -3955,6 +3955,15 @@ let events2026 = [
         },
         publish: 'https://t.me/c/3634322394/3/241'
     },
+/*
+    {
+        id: 'SPB_20261128_2',
+        date: '2026-11-28',
+        name: 'Конференция ФСОР в Санкт-Петербурге',
+        place: 'ГБНОУ «Академия Талантов», Каменноостровский Дворец',
+        o_site: '261128'
+    },
+*/
     {
         id: 'SPB_20261128_3',
         date: '2026-11-28',
@@ -3993,7 +4002,8 @@ let events2026 = [
         endReg: '2026-11-28 21:00',
         bulletin: 'https://o-site.spb.ru/_races/261129_bn/261129_info.pdf',
         map: 'kavgolovo_old_ski_track_2023',
-        owner: 'WN'
+        owner: 'WN',
+        reskeep: 958
     },
     {
         id: 'SPB_20261205_1',
@@ -4006,15 +4016,15 @@ let events2026 = [
         endReg: '2026-12-02 23:55',
         bulletin: 'https://o-site.spb.ru/_races/261205/261205_info.pdf'
     },
-/*
     {
-        id: 'SPB_20261128_2',
-        date: '2026-11-28',
-        name: 'Конференция ФСОР в Санкт-Петербурге',
-        place: 'ГБНОУ «Академия Талантов», Каменноостровский Дворец',
-        o_site: '261128'
+        id: 'SPB_20261205_2',
+        date: '2026-12-05',
+        name: 'Подземное ориентирование',
+        place: 'р Тосна, катакомбы «Штаны»',
+        coord: [59.667462, 30.801598],
+        reg: 'https://orgeo.ru/event/57148',
+        endReg: '2026-12-03 23:55'
     },
-*/
 /*
     {
         id: 'SPB_20261206_1',
@@ -4041,6 +4051,13 @@ let events2026 = [
         reg: 'https://orgeo.ru/event/57144',
         endReg: '2026-12-05 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf'
+    },
+    {
+        id: 'SPB_20261206_4',
+        date: '2026-12-06',
+        name: 'Тренировочный старт Выборг',
+        place: 'Калинино',
+        map: 'vyborg_kalinina_2015'
     },
     {
         id: 'SPB_20261208_1',
