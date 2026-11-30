@@ -2731,7 +2731,7 @@ function buildCouches(evt) {
 }
 
 function builSources(t) {
-    let result = '', source = t.source, label = '📥';
+    let result = '', source = t.source, label = '©️';
     if (source) {
         if (source === 'stremglav') {
             source = 'https://www.stremglav.fun/docs/snegtodaymap';

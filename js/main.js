@@ -407,7 +407,7 @@ function buildTrackPopup(t, gpxLayer) {
     // инфа о маршруте
     let info = '';
     if (t.sneg) {
-        info += `<a href="https://sneg.today/tracks/${t.sneg}"><b>❄️ sneg.today</b></a><br />`;
+        info += `Состояние трассы на <a href="https://sneg.today/tracks/${t.sneg}"><b>❄️ sneg.today</b></a>.<br />`;
     }
     let y = year(t);
     if (y) {
@@ -1972,7 +1972,7 @@ function buildMapPopup(m) {
     // владелец
     const owner = getOwners(m);
     if (owner.length > 0) {
-        result += owner.length > 1 ? 'Владельцы:' : '<b>@</b> ';
+        result += owner.length > 1 ? 'Владельцы:' : '<b>©️</b> ';
         result += buildOwners(m);
     } else {
         result += 'Владелец карты не указан.<br />';
