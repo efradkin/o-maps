@@ -38,6 +38,135 @@
             text-align: center;
             box-shadow: 0 1px 3px rgba(0,0,0,.35);
         }
+
+        .ski-track-profile-popup {
+            max-height: none;
+            overflow: visible;
+        }
+        .ski-track-profile-popup .popup-logo {
+            position: static;
+            float: left;
+            max-width: 150px;
+            margin: 0 12px 8px 0;
+        }
+        .ski-track-profile {
+            clear: both;
+            box-sizing: border-box;
+            width: 100%;
+            max-width: 460px;
+            min-width: 220px;
+            margin-top: 12px;
+            padding-top: 9px;
+            border-top: 1px solid rgba(128,128,128,.35);
+        }
+        .ski-track-profile__heading {
+            margin-bottom: 7px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .ski-track-profile__tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin: 0 0 8px;
+        }
+        .ski-track-profile__tab {
+            max-width: 100%;
+            padding: 4px 9px;
+            border: 1px solid rgba(128,128,128,.45);
+            border-radius: 4px;
+            background: transparent;
+            color: inherit;
+            font: inherit;
+            font-size: 11px;
+            line-height: 1.3;
+            cursor: pointer;
+        }
+        .ski-track-profile__tab.is-active {
+            border-color: #27824b;
+            background: rgba(39,130,75,.12);
+            font-weight: 600;
+        }
+        .ski-track-profile__stats {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 5px 8px;
+            margin-bottom: 7px;
+        }
+        .ski-track-profile__stat {
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+        .ski-track-profile__stat span,
+        .ski-track-profile__note,
+        .ski-track-profile__axis-label {
+            color: inherit;
+            opacity: .68;
+            font-size: 10px;
+            font-weight: 400;
+        }
+        .ski-track-profile__stat b {
+            font-size: 12px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .ski-track-profile__help {
+            margin-left: 2px;
+            color: inherit;
+            font-size: 10px;
+            font-style: normal;
+            text-decoration: none;
+            cursor: help;
+        }
+        .ski-track-profile__help:focus-visible {
+            outline: 1px dotted currentColor;
+            outline-offset: 2px;
+        }
+        .ski-track-profile__chart {
+            display: block;
+            width: 100%;
+            height: auto;
+            overflow: visible;
+        }
+        .ski-track-profile__grid {
+            stroke: currentColor;
+            stroke-opacity: .16;
+            stroke-dasharray: 3 3;
+        }
+        .ski-track-profile__area {
+            fill: rgba(39,130,75,.13);
+        }
+        .ski-track-profile__line {
+            fill: none;
+            stroke: #27824b;
+            stroke-width: 2.2;
+            stroke-linejoin: round;
+            stroke-linecap: round;
+        }
+        .ski-track-profile__disclaimer {
+            margin-top: 6px;
+            font-size: 9px;
+            line-height: 1.35;
+            opacity: .62;
+        }
+        @media (max-width: 600px) {
+            .ski-track-profile-popup .popup-logo {
+                float: none;
+                display: block;
+                margin: 0 auto 10px;
+            }
+            .ski-track-profile-popup .popup-text {
+                margin-left: 0;
+                min-height: 0;
+            }
+        }
+        @media (max-width: 600px) {
+            .ski-track-profile__stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
     </style>
 
     <script>

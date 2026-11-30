@@ -295,6 +295,10 @@ function loadTrack(t, path) {
                 trackLoadedPaths.add(path);
                 const popupText = buildTrackPopup(t, gpxLayer);
                 gpxLayer.bindPopup(popupText, {maxWidth: popupWidth});
+                if (typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE &&
+                    typeof attachSkiTrackProfilePopup === 'function') {
+                    attachSkiTrackProfilePopup(t, gpxLayer);
+                }
                 allocateMap(t, gpxLayer);
                 if (trackLocatePaths.has(path)) {
                     trackLocatePaths.delete(path);
