@@ -27,7 +27,10 @@ Text Sequence. Python выполняет окончательную провер
 - лыжные карты и информационные пункты;
 - кассы с явной лыжной привязкой;
 - пункты первой помощи;
-- парковки с явной лыжной привязкой;
+- парковки с явной лыжной привязкой, а также обычные парковки не далее
+  300 м от строго определённых лыжных объектов: лыжных центров с
+  однозначными лыжными тегами, лыжных трасс/пист, биатлонных объектов,
+  лыжных клубов и лыжных школ;
 - горноспасательные службы и пункты проверки лавинных датчиков.
 
 Если у лыжного магазина или проката в OSM указана услуга ремонта лыж,
@@ -38,7 +41,10 @@ Text Sequence. Python выполняет окончательную провер
 ----------
 - обычные укрытия amenity=shelter;
 - горные и дикие приюты tourism=alpine_hut/wilderness_hut;
-- обычные парковки без явной лыжной привязки;
+- обычные парковки без явной лыжной привязки и дальше 300 м от строгих
+  лыжных ориентиров;
+- парковки рядом с воднолыжными объектами, ледовыми катками и смешанными
+  неспециализированными спортивными площадками;
 - отдельные аптечки emergency=first_aid_kit.
 
 ГЕОГРАФИЯ
@@ -200,6 +206,7 @@ Overpass за пределами покрытия российского PBF.
 """
 
 import argparse
+import collections
 import hashlib
 import json
 import shutil
@@ -225,7 +232,7 @@ USER_AGENT = 'O-Maps-Ski-POI-Builder/1.0 (https://o-maps.spb.ru/)'
 
 GEOFABRIK_RUSSIA_PBF_URL = 'https://download.geofabrik.de/russia-latest.osm.pbf'
 GEOFABRIK_RUSSIA_POLY_URL = 'https://download.geofabrik.de/russia.poly'
-PBF_EXTRACTOR_VERSION = 6
+PBF_EXTRACTOR_VERSION = 8
 POI_TAG_KEYS = (
     'shop', 'sport', 'leisure', 'landuse', 'club', 'amenity', 'education',
     'rental', 'ski:rental', 'ski:parking', 'tourism', 'information', 'ski',
@@ -236,6 +243,14 @@ POI_TAG_KEYS = (
 # Tested on the Saint Petersburg/Leningrad Oblast sample:
 # these expressions are a safe superset of matches_poi_query().
 # The final exact category filter is still applied in Python.
+PARKING_PROXIMITY_RADIUS_M = 300
+PARKING_ANCHOR_POLICY = 'strict-ski-facility-tags-v1'
+PARKING_ANCHOR_SPORTS = frozenset({
+    'ski', 'skiing', 'cross_country_skiing', 'nordic_skiing',
+    'biathlon', 'ski_jumping',
+})
+PARKING_PISTE_TYPES = frozenset({'nordic', 'downhill', 'snow_park'})
+
 OSMIUM_POI_FILTER_EXPRESSIONS = (
     'nwr/shop=ski,ticket',
     'nwr/sport=*ski*',
@@ -1298,19 +1313,200 @@ def geometry_points(geometry):
     return []
 
 
-def convert_osmium_geojsonseq(path, feature_map, progress_interval=100000):
-    """Stream GeoJSON Text Sequence and retain only exact O-Maps ski POI matches."""
+
+def haversine_distance_m(lon1, lat1, lon2, lat2):
+    """Great-circle distance between two WGS84 points, in metres."""
+    earth_radius_m = 6371008.8
+    lat1_rad = math.radians(lat1)
+    lat2_rad = math.radians(lat2)
+    dlat = lat2_rad - lat1_rad
+    dlon = math.radians((lon2 - lon1 + 180.0) % 360.0 - 180.0)
+    value = (
+        math.sin(dlat / 2.0) ** 2 +
+        math.cos(lat1_rad) * math.cos(lat2_rad) * math.sin(dlon / 2.0) ** 2
+    )
+    return 2.0 * earth_radius_m * math.asin(min(1.0, math.sqrt(value)))
+
+
+def parking_anchor_sports(tags):
+    """Read primary and auxiliary sport tags, including nonstandard sport_1/sport_2."""
+    values = set()
+    for key, value in tags.items():
+        if key == 'sport' or key.startswith('sport_') or key.startswith('sport:'):
+            values.update(
+                item.strip().lower()
+                for item in re.split(r'[;,]', str(value))
+                if item.strip()
+            )
+    return values
+
+
+def is_parking_anchor(feature):
+    """Return True only for clearly ski-specific facilities or piste objects.
+
+    Category alone is not enough: older broad classification also admitted
+    water-ski centres, ice rinks and mixed-use sports grounds.
+    """
+    properties = (feature or {}).get('properties') or {}
+    tags = properties.get('tags') or {}
+    sports = parking_anchor_sports(tags)
+    leisure = tags.get('leisure')
+
+    # Explicit non-ski uses are never ski parking anchors.
+    if leisure in ('ice_rink', 'water_park'):
+        return False
+    if sports & {'water_ski', 'water_skiing', 'ice_skating'}:
+        return False
+    if tags.get('tourism') in ('alpine_hut', 'wilderness_hut'):
+        return False
+
+    # Explicit piste/route tags are the strongest signal, even when a piste
+    # is also used for running, cycling or roller skiing.
+    if tags.get('piste:type') in PARKING_PISTE_TYPES or tags.get('route') == 'piste':
+        return True
+
+    # These tags identify a ski facility without relying on broad sport names.
+    if tags.get('amenity') == 'ski_school' or tags.get('education') == 'ski_school':
+        return True
+
+    # A biathlon object is a specific winter-sport facility.
+    if 'biathlon' in sports:
+        return True
+
+    # A winter-sports landuse is accepted unless its tags explicitly identify
+    # a different or mixed non-ski activity.
+    if tags.get('landuse') == 'winter_sports':
+        return not sports or sports.issubset(PARKING_ANCHOR_SPORTS)
+
+    # General sports venues and clubs are accepted only when every sport tag
+    # identifies a ski discipline. This rejects soccer/skiing, fitness/skiing,
+    # water-skiing and similar mixed-use venues.
+    if leisure in ('sports_centre', 'stadium', 'track', 'resort'):
+        return bool(sports) and sports.issubset(PARKING_ANCHOR_SPORTS)
+
+    if tags.get('club') == 'sport':
+        return bool(sports) and sports.issubset(PARKING_ANCHOR_SPORTS)
+
+    return False
+
+
+def add_nearby_ski_parkings(feature_map, parking_candidates,
+                            radius_m=PARKING_PROXIMITY_RADIUS_M):
+    """Add ordinary parking only within radius_m of a strict ski-facility anchor.
+
+    Explicitly ski-tagged parking is already in feature_map and is retained
+    regardless of distance. Untagged amenity=parking candidates are tested
+    against strict tag-based anchors using a geographic grid and Haversine
+    distance. The nearest anchor ID/category are recorded for later auditing.
+    """
+    anchors = []
+    anchor_counts = collections.Counter()
+    for feature in feature_map.values():
+        if not is_parking_anchor(feature):
+            continue
+        properties = feature.get('properties') or {}
+        coordinates = (feature.get('geometry') or {}).get('coordinates') or []
+        if len(coordinates) < 2:
+            continue
+        lon, lat = float(coordinates[0]), float(coordinates[1])
+        anchor_category = properties.get('category') or 'unknown'
+        anchor_id = feature.get('id') or (
+            f"{properties.get('osm_type', 'unknown')}/{properties.get('osm_id', '')}"
+        )
+        anchor_name = properties.get('name') or ''
+        anchors.append((lon, lat, anchor_id, anchor_category, anchor_name))
+        anchor_counts[anchor_category] += 1
+
+    if not anchors or not parking_candidates:
+        return {
+            'anchor_count': len(anchors),
+            'anchor_count_by_category': dict(sorted(anchor_counts.items())),
+            'candidate_count': len(parking_candidates),
+            'nearby_added': 0,
+            'nearby_added_by_anchor_category': {},
+            'nearest_distance_m': None,
+            'max_added_distance_m': None,
+        }
+
+    # 0.005° cells are ~556 m north/south. Longitude search radius is
+    # adjusted for latitude, including northern Russian regions.
+    cell_size = 0.005
+    world_cells = round(360.0 / cell_size)
+    grid = {}
+    for lon, lat, anchor_id, anchor_category, anchor_name in anchors:
+        x = int(math.floor((lon + 180.0) / cell_size)) % world_cells
+        y = int(math.floor((lat + 90.0) / cell_size))
+        grid.setdefault((x, y), []).append(
+            (lon, lat, anchor_id, anchor_category, anchor_name)
+        )
+
+    nearby_added = 0
+    nearest_distances = []
+    added_distances = []
+    added_by_anchor_category = collections.Counter()
+
+    for key, feature in parking_candidates.items():
+        coordinates = (feature.get('geometry') or {}).get('coordinates') or []
+        if len(coordinates) < 2:
+            continue
+        lon, lat = float(coordinates[0]), float(coordinates[1])
+        x = int(math.floor((lon + 180.0) / cell_size)) % world_cells
+        y = int(math.floor((lat + 90.0) / cell_size))
+
+        lat_cell_m = 111320.0 * cell_size
+        lat_radius_cells = int(math.ceil(radius_m / lat_cell_m)) + 1
+        lon_cell_m = 111320.0 * max(0.01, abs(math.cos(math.radians(lat)))) * cell_size
+        lon_radius_cells = int(math.ceil(radius_m / lon_cell_m)) + 1
+
+        nearest = None
+        for dy in range(-lat_radius_cells, lat_radius_cells + 1):
+            for dx in range(-lon_radius_cells, lon_radius_cells + 1):
+                cell_x = (x + dx) % world_cells
+                for anchor in grid.get((cell_x, y + dy), ()):
+                    distance = haversine_distance_m(lon, lat, anchor[0], anchor[1])
+                    if nearest is None or distance < nearest[0]:
+                        nearest = (distance, anchor)
+
+        if nearest is not None:
+            nearest_distances.append(nearest[0])
+        if nearest is not None and nearest[0] <= radius_m:
+            distance, anchor = nearest
+            properties = feature.setdefault('properties', {})
+            properties['category'] = 'ski_parking'
+            properties['parking_match'] = 'within_radius_of_strict_ski_facility'
+            properties['parking_distance_m'] = int(round(distance))
+            properties['parking_anchor_id'] = anchor[2]
+            properties['parking_anchor_category'] = anchor[3]
+            if anchor[4]:
+                properties['parking_anchor_name'] = anchor[4]
+            feature_map[key] = feature
+            nearby_added += 1
+            added_distances.append(distance)
+            added_by_anchor_category[anchor[3]] += 1
+
+    return {
+        'anchor_count': len(anchors),
+        'anchor_count_by_category': dict(sorted(anchor_counts.items())),
+        'candidate_count': len(parking_candidates),
+        'nearby_added': nearby_added,
+        'nearby_added_by_anchor_category': dict(sorted(added_by_anchor_category.items())),
+        'nearest_distance_m': round(min(nearest_distances), 1) if nearest_distances else None,
+        'max_added_distance_m': round(max(added_distances), 1) if added_distances else None,
+    }
+
+def convert_osmium_geojsonseq(path, feature_map, parking_candidates,
+                               progress_interval=100000):
+    """Stream GeoJSONSEQ, classify ski POIs and collect generic parking candidates."""
     ignored = 0
     records = 0
+    direct_parking = 0
     started = time.perf_counter()
-    last_report = started
 
     with path.open('r', encoding='utf-8') as source:
         for line_number, raw_line in enumerate(source, 1):
             line = raw_line.strip()
             if not line:
                 continue
-            # RFC 8142 GeoJSON Text Sequence record separator.
             if line.startswith('\x1e'):
                 line = line[1:].lstrip()
             if not line:
@@ -1334,7 +1530,11 @@ def convert_osmium_geojsonseq(path, feature_map, progress_interval=100000):
                 key: value for key, value in properties.items()
                 if not key.startswith('@') and value is not None
             }
-            if not matches_poi_query(tags):
+
+            # Generic parking is not a POI by itself. Keep it temporarily and
+            # decide after all ski facilities have been extracted.
+            is_parking = tags.get('amenity') == 'parking'
+            if not is_parking and not matches_poi_query(tags):
                 ignored += 1
                 continue
 
@@ -1350,26 +1550,34 @@ def convert_osmium_geojsonseq(path, feature_map, progress_interval=100000):
                 (min(latitudes) + max(latitudes)) / 2,
             )
             key, feature = make_poi_feature(osm_type, int(osm_id), tags, coords)
-            feature_map[key] = feature
 
-            if records % progress_interval == 0:
+            if is_parking and not is_ski_parking(tags):
+                parking_candidates[key] = feature
+            else:
+                feature_map[key] = feature
+                if is_parking:
+                    direct_parking += 1
+
+            if records % max(1, progress_interval) == 0:
                 now = time.perf_counter()
                 print(
                     f'  GeoJSONSEQ: записей {records:,}; '
-                    f'подходящих POI {len(feature_map):,}; '
+                    f'лыжных POI {len(feature_map):,}; '
+                    f'кандидатов парковок {len(parking_candidates):,}; '
                     f'скорость {(records / max(0.001, now - started)):,.0f} записей/с',
                     flush=True
                 )
-                last_report = now
 
     elapsed = time.perf_counter() - started
     print(
         f'Потоковый разбор GeoJSONSEQ завершён: {records:,} записей, '
-        f'{len(feature_map):,} POI, {ignored:,} пропущено, {elapsed:.1f} с.',
+        f'{len(feature_map):,} лыжных POI, '
+        f'{len(parking_candidates):,} обычных парковок-кандидатов, '
+        f'{direct_parking:,} парковок с явными лыжными тегами, '
+        f'{ignored:,} пропущено, {elapsed:.1f} с.',
         flush=True
     )
-    return records, ignored, elapsed
-
+    return records, ignored, elapsed, direct_parking
 
 def extract_russia_poi(
         pbf_path, cache_path, meta_path, work_dir, osmium_exe,
@@ -1379,8 +1587,15 @@ def extract_russia_poi(
     source_mtime_ns = pbf_path.stat().st_mtime_ns
     filter_fingerprint = hashlib.sha256(
         json.dumps(
-            OSMIUM_POI_FILTER_EXPRESSIONS,
+            {
+                'expressions': OSMIUM_POI_FILTER_EXPRESSIONS,
+                'parking_proximity_radius_m': PARKING_PROXIMITY_RADIUS_M,
+                'parking_anchor_policy': PARKING_ANCHOR_POLICY,
+                'parking_anchor_sports': sorted(PARKING_ANCHOR_SPORTS),
+                'parking_piste_types': sorted(PARKING_PISTE_TYPES),
+            },
             ensure_ascii=False,
+            sort_keys=True,
             separators=(',', ':')
         ).encode('utf-8')
     ).hexdigest()
@@ -1492,8 +1707,24 @@ def extract_russia_poi(
 
     # Stage 3: stream records; only the comparatively small POI set is kept in RAM.
     feature_map = {}
-    records, ignored, normalize_seconds = convert_osmium_geojsonseq(
-        geojsonseq_path, feature_map, progress_interval=progress_interval
+    parking_candidates = {}
+    records, ignored, normalize_seconds, direct_parking = convert_osmium_geojsonseq(
+        geojsonseq_path, feature_map, parking_candidates,
+        progress_interval=progress_interval
+    )
+    parking_stats = add_nearby_ski_parkings(
+        feature_map, parking_candidates, PARKING_PROXIMITY_RADIUS_M
+    )
+    parking_stats['directly_tagged'] = direct_parking
+    parking_stats['rejected_candidates'] = (
+        len(parking_candidates) - parking_stats['nearby_added']
+    )
+    print(
+        f'Парковки: {direct_parking:,} с явной лыжной разметкой + '
+        f'{parking_stats["nearby_added"]:,} в радиусе '
+        f'{PARKING_PROXIMITY_RADIUS_M} м от лыжных объектов; '
+        f'{parking_stats["rejected_candidates"]:,} обычных парковок исключено.',
+        flush=True
     )
 
     features = sorted_features(feature_map)
@@ -1520,6 +1751,11 @@ def extract_russia_poi(
         'engine': 'Osmium Tool / libosmium (C++)',
         'coverage': 'all Russia; independent of GPX tracks and 5 km buffer',
         'excluded_categories': ['ski_shelter', 'ski_hut'],
+        'parking_proximity_radius_m': PARKING_PROXIMITY_RADIUS_M,
+        'parking_anchor_policy': PARKING_ANCHOR_POLICY,
+        'parking_anchor_sports': sorted(PARKING_ANCHOR_SPORTS),
+        'parking_piste_types': sorted(PARKING_PISTE_TYPES),
+        'parking_candidates': parking_stats,
         'osmium_tool': osmium_exe,
         'osmium_version': version_text,
         'filter_expressions': list(OSMIUM_POI_FILTER_EXPRESSIONS),
