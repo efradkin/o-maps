@@ -80,6 +80,10 @@ function initSkiPOI(map) {
         });
         const tags = properties.tags || {};
         const website = tags.website || tags['contact:website'];
+        const osmUrl = ['node', 'way', 'relation'].includes(properties.osm_type) &&
+            /^\d+$/.test(String(properties.osm_id))
+            ? 'https://www.openstreetmap.org/' + properties.osm_type + '/' + properties.osm_id
+            : '';
         const details = [
             '<b>' + escapeHtml(properties.name || category) + '</b>',
             escapeHtml(category),
@@ -93,7 +97,8 @@ function initSkiPOI(map) {
             tags.description ? escapeHtml(tags.description) : '',
             website && /^https?:\/\//i.test(website)
                 ? '<a href="' + escapeHtml(website) + '" target="_blank" rel="noopener">Сайт</a>' : '',
-            '<a href="' + escapeHtml(properties.osm_url || '#') + '" target="_blank" rel="noopener">Объект в OpenStreetMap</a>'
+            osmUrl
+                ? '<a href="' + escapeHtml(osmUrl) + '" target="_blank" rel="noopener">Объект в OpenStreetMap</a>' : ''
         ].filter(Boolean).join('<br>');
         marker.bindPopup(details);
         return marker;

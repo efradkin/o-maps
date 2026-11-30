@@ -203,6 +203,9 @@ Overpass за пределами покрытия российского PBF.
 там находятся скачанный PBF, постоянный кэш, метаданные и прогресс загрузки.
 Файл data/ski-poi.geojson — опубликованный набор данных для сайта.
 
+Ссылка на объект OpenStreetMap не хранится в каждом POI отдельно:
+она восстанавливается на сайте из osm_type и osm_id.
+
 Скрипт не меняет версии подключаемых JS/CSS в HTML. Имена файлов проекта
 сохраняются.
 """
@@ -234,7 +237,7 @@ USER_AGENT = 'O-Maps-Ski-POI-Builder/1.0 (https://o-maps.spb.ru/)'
 
 GEOFABRIK_RUSSIA_PBF_URL = 'https://download.geofabrik.de/russia-latest.osm.pbf'
 GEOFABRIK_RUSSIA_POLY_URL = 'https://download.geofabrik.de/russia.poly'
-PBF_EXTRACTOR_VERSION = 9
+PBF_EXTRACTOR_VERSION = 10
 POI_TAG_KEYS = (
     'shop', 'sport', 'leisure', 'landuse', 'club', 'amenity', 'education',
     'rental', 'ski:rental', 'ski:parking', 'tourism', 'information', 'ski',
@@ -637,6 +640,27 @@ def utc_now():
     return time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())
 
 
+
+def strip_redundant_osm_url(feature):
+    """Remove the derived osm_url property; the site rebuilds it from type/id."""
+    if not isinstance(feature, dict):
+        return False
+    properties = feature.get('properties')
+    if not isinstance(properties, dict) or 'osm_url' not in properties:
+        return False
+    properties.pop('osm_url', None)
+    return True
+
+
+def strip_redundant_osm_urls(features_by_id):
+    """Sanitize a feature dictionary in place and return the number of fields removed."""
+    removed = 0
+    if isinstance(features_by_id, dict):
+        for feature in features_by_id.values():
+            removed += int(strip_redundant_osm_url(feature))
+    return removed
+
+
 def atomic_write_json(path, data, indent=None, separators=None):
     """Write JSON atomically so an interrupted run cannot corrupt the last save."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -824,6 +848,9 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
 
 
 def save_checkpoint(path, checkpoint):
+    # Checkpoints can contain records collected by older script versions.
+    strip_redundant_osm_urls(checkpoint.get('features', {}))
+    strip_redundant_osm_urls(checkpoint.get('toilet_candidates', {}))
     checkpoint['updated_at_utc'] = utc_now()
     atomic_write_json(path, checkpoint, indent=2)
 
@@ -836,6 +863,7 @@ def sorted_features(features_by_id):
 
 
 def write_geojson(path, features_by_id):
+    strip_redundant_osm_urls(features_by_id)
     features = sorted_features(features_by_id)
     geojson = {'type': 'FeatureCollection', 'name': 'O-Maps ski POI', 'features': features}
     atomic_write_json(path, geojson, separators=(',', ':'))
@@ -1241,7 +1269,6 @@ def make_poi_feature(osm_type, osm_id, tags, coords):
         'name': tags.get('name') or tags.get('name:ru') or '',
         'category': category(tags),
         'tags': tags,
-        'osm_url': f'https://www.openstreetmap.org/{osm_type}/{osm_id}',
     }
     if is_ski_repair(tags):
         properties['ski_repair'] = True
