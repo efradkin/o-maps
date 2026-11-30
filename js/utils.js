@@ -3104,7 +3104,7 @@ const SITE_CALENDARS = [
     },
     {
         title: 'Лыжный календарь', page: 'calendar-ski.html', mapPage: 'tracks.html',
-        sources: ['skiEvents2026']
+        sources: ['skiEvents']
     },
 ];
 

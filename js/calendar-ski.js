@@ -1,4 +1,4 @@
-let skiEvents2026 = [
+let skiEvents = [
     {
         id: 'SKI_20260124_1',
         date: '2026-01-24',

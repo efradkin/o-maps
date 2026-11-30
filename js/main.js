@@ -1296,7 +1296,7 @@ function createEventMarker(evt, evtMap) {
     if (evt.type && (evt.type.includes('ROGAINE') || evt.type.includes('MULTI') || evt.type.includes('TOURISM'))) {
         evtCPimage += '_rogaine';
     } else
-    if (evt.type && evt.type.includes('SKI')) {
+    if (evt.type && (evt.type.includes('SKI')|| evt.type.includes('SK_RACE'))) {
         evtCPimage += '_ski';
     } else
     if (evt.type && evt.type.includes('VELO')) {
