@@ -52,8 +52,8 @@ function initSkiPOI(map) {
             case 'ski_information': return ['ℹ️', 'Информационный центр'];
             case 'ski_map': return ['🗺️', 'Карта лыжных трасс'];
             case 'ski_ticket_office': return ['🎟️', 'Касса лыжного центра'];
-            case 'ski_hut': return ['🛖', 'Горный приют'];
-            case 'ski_shelter': return ['🏕️', 'Укрытие'];
+            case 'ski_first_aid': return ['🩹', 'Пункт первой помощи'];
+            case 'ski_parking': return ['🅿️', 'Парковка у лыжного объекта'];
             case 'mountain_rescue': return ['🚨', 'Горная спасательная служба'];
             case 'avalanche_transceiver': return ['📡', 'Пункт проверки лавинного датчика'];
             default: return ['🎿', 'Лыжная инфраструктура'];
@@ -82,6 +82,7 @@ function initSkiPOI(map) {
         const details = [
             '<b>' + escapeHtml(properties.name || category) + '</b>',
             escapeHtml(category),
+            properties.ski_repair ? 'Ремонт лыж' : '',
             tags.description ? escapeHtml(tags.description) : '',
             website && /^https?:\/\//i.test(website)
                 ? '<a href="' + escapeHtml(website) + '" target="_blank" rel="noopener">Сайт</a>' : '',
@@ -94,6 +95,7 @@ function initSkiPOI(map) {
     async function loadData() {
         if (features || loading) return;
         loading = true;
+        notificationControl.info('POI', 'Загрузка данных POI');
         try {
             const response = await fetch(dataUrl, {cache: 'no-cache'});
             if (!response.ok) throw new Error('HTTP ' + response.status + ' при загрузке ' + dataUrl);
@@ -143,7 +145,9 @@ function initSkiPOI(map) {
 
     map.on('moveend', scheduleRefresh);
     map.on('overlayadd', event => {
-        if (event.layer === skiPoiLayer) scheduleRefresh();
+        if (event.layer === skiPoiLayer) {
+            scheduleRefresh();
+        }
     });
     map.on('overlayremove', event => {
         if (event.layer === skiPoiLayer) {
