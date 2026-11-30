@@ -306,6 +306,7 @@ function loadTrack(t, path) {
                 }
 
                 gpxLayer.on('mouseover', function (e) {
+                    if (e.target._skiProfileVariantHidden) return;
                     let target = e.originalEvent.target;
                     let width = target.getAttribute('stroke-width');
                     if (width !== '7') {
@@ -313,6 +314,7 @@ function loadTrack(t, path) {
                     }
                 });
                 gpxLayer.on('mouseout', function (e) {
+                    if (e.target._skiProfileVariantHidden) return;
                     let target = e.originalEvent.target;
                     let width = target.getAttribute('stroke-width');
                     if (width !== '7') {

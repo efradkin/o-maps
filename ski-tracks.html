@@ -145,6 +145,30 @@
             stroke-linejoin: round;
             stroke-linecap: round;
         }
+        .ski-track-profile__chart {
+            cursor: crosshair;
+            touch-action: pan-y;
+        }
+        .ski-track-profile__cursor-line {
+            stroke: #e53935;
+            stroke-width: 1.2;
+            stroke-dasharray: 3 3;
+            pointer-events: none;
+        }
+        .ski-track-profile__cursor-point {
+            fill: #e53935;
+            stroke: #fff;
+            stroke-width: 1.5;
+            pointer-events: none;
+        }
+        .ski-track-profile__cursor-readout {
+            min-height: 13px;
+            margin-top: 1px;
+            font-size: 10px;
+            line-height: 1.3;
+            opacity: .72;
+            font-variant-numeric: tabular-nums;
+        }
         .ski-track-profile__disclaimer {
             margin-top: 6px;
             font-size: 9px;
