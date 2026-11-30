@@ -54,6 +54,7 @@ function initSkiPOI(map) {
             case 'ski_ticket_office': return ['🎟️', 'Касса лыжного центра'];
             case 'ski_first_aid': return ['🩹', 'Пункт первой помощи'];
             case 'ski_parking': return ['🅿️', 'Парковка у лыжного объекта'];
+            case 'ski_toilet': return ['🚻', 'Туалет у лыжного объекта'];
             case 'mountain_rescue': return ['🚨', 'Горная спасательная служба'];
             case 'avalanche_transceiver': return ['📡', 'Пункт проверки лавинного датчика'];
             default: return ['🎿', 'Лыжная инфраструктура'];
@@ -83,6 +84,12 @@ function initSkiPOI(map) {
             '<b>' + escapeHtml(properties.name || category) + '</b>',
             escapeHtml(category),
             properties.ski_repair ? 'Ремонт лыж' : '',
+            properties.parking_distance_m != null
+                ? 'В ' + escapeHtml(properties.parking_distance_m) + ' м от ' +
+                    escapeHtml(properties.parking_anchor_name || 'лыжного объекта') : '',
+            properties.toilet_distance_m != null
+                ? 'В ' + escapeHtml(properties.toilet_distance_m) + ' м от ' +
+                    escapeHtml(properties.toilet_anchor_name || 'лыжного объекта') : '',
             tags.description ? escapeHtml(tags.description) : '',
             website && /^https?:\/\//i.test(website)
                 ? '<a href="' + escapeHtml(website) + '" target="_blank" rel="noopener">Сайт</a>' : '',

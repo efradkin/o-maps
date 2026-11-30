@@ -27,6 +27,7 @@ Text Sequence. Python выполняет окончательную провер
 - лыжные карты и информационные пункты;
 - кассы с явной лыжной привязкой;
 - пункты первой помощи;
+- туалеты не далее 300 м от строго определённых лыжных объектов;
 - парковки с явной лыжной привязкой, а также обычные парковки не далее
   300 м от строго определённых лыжных объектов: лыжных центров с
   однозначными лыжными тегами, лыжных трасс/пист, биатлонных объектов,
@@ -41,6 +42,7 @@ Text Sequence. Python выполняет окончательную провер
 ----------
 - обычные укрытия amenity=shelter;
 - горные и дикие приюты tourism=alpine_hut/wilderness_hut;
+- туалеты дальше 300 м от строгих лыжных ориентиров;
 - обычные парковки без явной лыжной привязки и дальше 300 м от строгих
   лыжных ориентиров;
 - парковки рядом с воднолыжными объектами, ледовыми катками и смешанными
@@ -232,7 +234,7 @@ USER_AGENT = 'O-Maps-Ski-POI-Builder/1.0 (https://o-maps.spb.ru/)'
 
 GEOFABRIK_RUSSIA_PBF_URL = 'https://download.geofabrik.de/russia-latest.osm.pbf'
 GEOFABRIK_RUSSIA_POLY_URL = 'https://download.geofabrik.de/russia.poly'
-PBF_EXTRACTOR_VERSION = 8
+PBF_EXTRACTOR_VERSION = 9
 POI_TAG_KEYS = (
     'shop', 'sport', 'leisure', 'landuse', 'club', 'amenity', 'education',
     'rental', 'ski:rental', 'ski:parking', 'tourism', 'information', 'ski',
@@ -244,6 +246,7 @@ POI_TAG_KEYS = (
 # these expressions are a safe superset of matches_poi_query().
 # The final exact category filter is still applied in Python.
 PARKING_PROXIMITY_RADIUS_M = 300
+TOILET_PROXIMITY_RADIUS_M = 300
 PARKING_ANCHOR_POLICY = 'strict-ski-facility-tags-v1'
 PARKING_ANCHOR_SPORTS = frozenset({
     'ski', 'skiing', 'cross_country_skiing', 'nordic_skiing',
@@ -257,7 +260,7 @@ OSMIUM_POI_FILTER_EXPRESSIONS = (
     'nwr/sport=*nordic*',
     'nwr/sport=*biathlon*',
     'nwr/landuse=winter_sports',
-    'nwr/amenity=ski_rental,ski_school,avalanche_transceiver,first_aid,parking',
+    'nwr/amenity=ski_rental,ski_school,avalanche_transceiver,first_aid,parking,toilets',
     'nwr/emergency=mountain_rescue,first_aid',
     'nwr/healthcare=first_aid',
     'nwr/ski=yes',
@@ -363,6 +366,10 @@ def make_query(boxes):
             f'nwr["amenity"="first_aid"]({bbox});',
             f'nwr["emergency"="first_aid"]({bbox});',
             f'nwr["healthcare"="first_aid"]({bbox});',
+
+            # Toilets are candidates only; they are attached to strict ski anchors
+            # after all search batches have been collected.
+            f'nwr["amenity"="toilets"]({bbox});',
 
             # Ski-specific parking only; do not collect ordinary town parking.
             f'nwr["amenity"="parking"]["ski"~"^(yes|designated)$"]({bbox});',
@@ -623,7 +630,7 @@ def category(tags):
     return 'ski_related'
 
 
-CHECKPOINT_VERSION = 5
+CHECKPOINT_VERSION = 6
 
 
 def utc_now():
@@ -690,6 +697,7 @@ def empty_checkpoint(fingerprint, spatial_fingerprint, total_batches):
         'failed_batches': {},
         'batch_statuses': {str(number): 'pending' for number in range(1, total_batches + 1)},
         'features': {},
+        'toilet_candidates': {},
     }
 
 
@@ -714,6 +722,7 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
                 saved.get('fingerprint') == legacy_fingerprint):
             checkpoint = empty_checkpoint(fingerprint, spatial_fingerprint, total_batches)
             checkpoint['features'] = saved['features']
+            checkpoint['toilet_candidates'] = saved.get('toilet_candidates', {})
             checkpoint['created_at_utc'] = saved.get('created_at_utc') or utc_now()
             print('Обнаружен checkpoint прежней версии: сохраняю старые POI и повторно проверяю все области расширенным запросом.')
             return checkpoint, True
@@ -721,6 +730,7 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
         if saved.get('spatial_fingerprint') != spatial_fingerprint:
             checkpoint = empty_checkpoint(fingerprint, spatial_fingerprint, total_batches)
             checkpoint['features'] = saved['features']
+            checkpoint['toilet_candidates'] = saved.get('toilet_candidates', {})
             checkpoint['created_at_utc'] = saved.get('created_at_utc') or utc_now()
             print('География поиска изменилась: сохраняю ранее найденные POI и заново проверяю текущие области.')
             return checkpoint, True
@@ -732,6 +742,7 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
         if saved_version == 2:
             checkpoint = empty_checkpoint(fingerprint, spatial_fingerprint, total_batches)
             checkpoint['features'] = saved['features']
+            checkpoint['toilet_candidates'] = saved.get('toilet_candidates', {})
             checkpoint['created_at_utc'] = saved.get('created_at_utc') or utc_now()
             print('Обнаружен checkpoint версии 2: сохраняю все найденные POI и повторно проверяю все области, чтобы исключить ранее принятые неполные ответы Overpass.')
             return checkpoint, True
@@ -739,6 +750,7 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
         if saved_version != CHECKPOINT_VERSION:
             checkpoint = empty_checkpoint(fingerprint, spatial_fingerprint, total_batches)
             checkpoint['features'] = saved['features']
+            checkpoint['toilet_candidates'] = saved.get('toilet_candidates', {})
             checkpoint['created_at_utc'] = saved.get('created_at_utc') or utc_now()
             print(
                 f'Checkpoint версии {saved_version}: сохраняю найденные POI, '
@@ -749,6 +761,7 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
         if saved.get('fingerprint') != fingerprint:
             checkpoint = empty_checkpoint(fingerprint, spatial_fingerprint, total_batches)
             checkpoint['features'] = saved['features']
+            checkpoint['toilet_candidates'] = saved.get('toilet_candidates', {})
             checkpoint['created_at_utc'] = saved.get('created_at_utc') or utc_now()
             print('Набор POI изменился: сохраняю ранее найденные объекты и повторно обрабатываю все области.')
             return checkpoint, True
@@ -801,6 +814,7 @@ def load_checkpoint(path, fingerprint, spatial_fingerprint, legacy_fingerprint,
             'failed_batches': failed,
             'batch_statuses': statuses,
             'features': saved['features'],
+            'toilet_candidates': saved.get('toilet_candidates', {}),
         }
         resumed = bool(checkpoint['completed_batches'] or checkpoint['failed_batches'] or checkpoint['features'])
         return checkpoint, resumed
@@ -1390,15 +1404,9 @@ def is_parking_anchor(feature):
     return False
 
 
-def add_nearby_ski_parkings(feature_map, parking_candidates,
-                            radius_m=PARKING_PROXIMITY_RADIUS_M):
-    """Add ordinary parking only within radius_m of a strict ski-facility anchor.
-
-    Explicitly ski-tagged parking is already in feature_map and is retained
-    regardless of distance. Untagged amenity=parking candidates are tested
-    against strict tag-based anchors using a geographic grid and Haversine
-    distance. The nearest anchor ID/category are recorded for later auditing.
-    """
+def add_nearby_ski_candidates(feature_map, candidates, category_name,
+                              field_prefix, radius_m):
+    """Attach candidate facilities to the nearest strict ski anchor within radius_m."""
     anchors = []
     anchor_counts = collections.Counter()
     for feature in feature_map.values():
@@ -1417,19 +1425,17 @@ def add_nearby_ski_parkings(feature_map, parking_candidates,
         anchors.append((lon, lat, anchor_id, anchor_category, anchor_name))
         anchor_counts[anchor_category] += 1
 
-    if not anchors or not parking_candidates:
+    if not anchors or not candidates:
         return {
             'anchor_count': len(anchors),
             'anchor_count_by_category': dict(sorted(anchor_counts.items())),
-            'candidate_count': len(parking_candidates),
+            'candidate_count': len(candidates),
             'nearby_added': 0,
             'nearby_added_by_anchor_category': {},
             'nearest_distance_m': None,
             'max_added_distance_m': None,
         }
 
-    # 0.005° cells are ~556 m north/south. Longitude search radius is
-    # adjusted for latitude, including northern Russian regions.
     cell_size = 0.005
     world_cells = round(360.0 / cell_size)
     grid = {}
@@ -1445,7 +1451,7 @@ def add_nearby_ski_parkings(feature_map, parking_candidates,
     added_distances = []
     added_by_anchor_category = collections.Counter()
 
-    for key, feature in parking_candidates.items():
+    for key, feature in candidates.items():
         coordinates = (feature.get('geometry') or {}).get('coordinates') or []
         if len(coordinates) < 2:
             continue
@@ -1472,13 +1478,13 @@ def add_nearby_ski_parkings(feature_map, parking_candidates,
         if nearest is not None and nearest[0] <= radius_m:
             distance, anchor = nearest
             properties = feature.setdefault('properties', {})
-            properties['category'] = 'ski_parking'
-            properties['parking_match'] = 'within_radius_of_strict_ski_facility'
-            properties['parking_distance_m'] = int(round(distance))
-            properties['parking_anchor_id'] = anchor[2]
-            properties['parking_anchor_category'] = anchor[3]
+            properties['category'] = category_name
+            properties[f'{field_prefix}_match'] = 'within_radius_of_strict_ski_facility'
+            properties[f'{field_prefix}_distance_m'] = int(round(distance))
+            properties[f'{field_prefix}_anchor_id'] = anchor[2]
+            properties[f'{field_prefix}_anchor_category'] = anchor[3]
             if anchor[4]:
-                properties['parking_anchor_name'] = anchor[4]
+                properties[f'{field_prefix}_anchor_name'] = anchor[4]
             feature_map[key] = feature
             nearby_added += 1
             added_distances.append(distance)
@@ -1487,16 +1493,32 @@ def add_nearby_ski_parkings(feature_map, parking_candidates,
     return {
         'anchor_count': len(anchors),
         'anchor_count_by_category': dict(sorted(anchor_counts.items())),
-        'candidate_count': len(parking_candidates),
+        'candidate_count': len(candidates),
         'nearby_added': nearby_added,
         'nearby_added_by_anchor_category': dict(sorted(added_by_anchor_category.items())),
         'nearest_distance_m': round(min(nearest_distances), 1) if nearest_distances else None,
         'max_added_distance_m': round(max(added_distances), 1) if added_distances else None,
     }
 
+
+def add_nearby_ski_parkings(feature_map, parking_candidates,
+                            radius_m=PARKING_PROXIMITY_RADIUS_M):
+    """Add ordinary parking only within radius_m of strict ski-facility anchors."""
+    return add_nearby_ski_candidates(
+        feature_map, parking_candidates, 'ski_parking', 'parking', radius_m
+    )
+
+
+def add_nearby_ski_toilets(feature_map, toilet_candidates,
+                           radius_m=TOILET_PROXIMITY_RADIUS_M):
+    """Add toilets only within radius_m of strict ski-facility anchors."""
+    return add_nearby_ski_candidates(
+        feature_map, toilet_candidates, 'ski_toilet', 'toilet', radius_m
+    )
+
 def convert_osmium_geojsonseq(path, feature_map, parking_candidates,
-                               progress_interval=100000):
-    """Stream GeoJSONSEQ, classify ski POIs and collect generic parking candidates."""
+                               toilet_candidates, progress_interval=100000):
+    """Stream GeoJSONSEQ, classify ski POIs and collect generic parking/toilet candidates."""
     ignored = 0
     records = 0
     direct_parking = 0
@@ -1531,10 +1553,10 @@ def convert_osmium_geojsonseq(path, feature_map, parking_candidates,
                 if not key.startswith('@') and value is not None
             }
 
-            # Generic parking is not a POI by itself. Keep it temporarily and
-            # decide after all ski facilities have been extracted.
+            # General parking and toilets are candidates, not standalone POIs.
             is_parking = tags.get('amenity') == 'parking'
-            if not is_parking and not matches_poi_query(tags):
+            is_toilet = tags.get('amenity') == 'toilets'
+            if not is_parking and not is_toilet and not matches_poi_query(tags):
                 ignored += 1
                 continue
 
@@ -1551,7 +1573,9 @@ def convert_osmium_geojsonseq(path, feature_map, parking_candidates,
             )
             key, feature = make_poi_feature(osm_type, int(osm_id), tags, coords)
 
-            if is_parking and not is_ski_parking(tags):
+            if is_toilet:
+                toilet_candidates[key] = feature
+            elif is_parking and not is_ski_parking(tags):
                 parking_candidates[key] = feature
             else:
                 feature_map[key] = feature
@@ -1564,6 +1588,7 @@ def convert_osmium_geojsonseq(path, feature_map, parking_candidates,
                     f'  GeoJSONSEQ: записей {records:,}; '
                     f'лыжных POI {len(feature_map):,}; '
                     f'кандидатов парковок {len(parking_candidates):,}; '
+                    f'кандидатов туалетов {len(toilet_candidates):,}; '
                     f'скорость {(records / max(0.001, now - started)):,.0f} записей/с',
                     flush=True
                 )
@@ -1573,6 +1598,7 @@ def convert_osmium_geojsonseq(path, feature_map, parking_candidates,
         f'Потоковый разбор GeoJSONSEQ завершён: {records:,} записей, '
         f'{len(feature_map):,} лыжных POI, '
         f'{len(parking_candidates):,} обычных парковок-кандидатов, '
+        f'{len(toilet_candidates):,} кандидатов туалетов, '
         f'{direct_parking:,} парковок с явными лыжными тегами, '
         f'{ignored:,} пропущено, {elapsed:.1f} с.',
         flush=True
@@ -1590,6 +1616,7 @@ def extract_russia_poi(
             {
                 'expressions': OSMIUM_POI_FILTER_EXPRESSIONS,
                 'parking_proximity_radius_m': PARKING_PROXIMITY_RADIUS_M,
+                'toilet_proximity_radius_m': TOILET_PROXIMITY_RADIUS_M,
                 'parking_anchor_policy': PARKING_ANCHOR_POLICY,
                 'parking_anchor_sports': sorted(PARKING_ANCHOR_SPORTS),
                 'parking_piste_types': sorted(PARKING_PISTE_TYPES),
@@ -1708,12 +1735,16 @@ def extract_russia_poi(
     # Stage 3: stream records; only the comparatively small POI set is kept in RAM.
     feature_map = {}
     parking_candidates = {}
+    toilet_candidates = {}
     records, ignored, normalize_seconds, direct_parking = convert_osmium_geojsonseq(
-        geojsonseq_path, feature_map, parking_candidates,
+        geojsonseq_path, feature_map, parking_candidates, toilet_candidates,
         progress_interval=progress_interval
     )
     parking_stats = add_nearby_ski_parkings(
         feature_map, parking_candidates, PARKING_PROXIMITY_RADIUS_M
+    )
+    toilet_stats = add_nearby_ski_toilets(
+        feature_map, toilet_candidates, TOILET_PROXIMITY_RADIUS_M
     )
     parking_stats['directly_tagged'] = direct_parking
     parking_stats['rejected_candidates'] = (
@@ -1724,6 +1755,13 @@ def extract_russia_poi(
         f'{parking_stats["nearby_added"]:,} в радиусе '
         f'{PARKING_PROXIMITY_RADIUS_M} м от лыжных объектов; '
         f'{parking_stats["rejected_candidates"]:,} обычных парковок исключено.',
+        flush=True
+    )
+
+    print(
+        f'Туалеты: {toilet_stats["nearby_added"]:,} в радиусе '
+        f'{TOILET_PROXIMITY_RADIUS_M} м от лыжных объектов; '
+        f'{toilet_stats["candidate_count"] - toilet_stats["nearby_added"]:,} исключено.',
         flush=True
     )
 
@@ -1752,10 +1790,12 @@ def extract_russia_poi(
         'coverage': 'all Russia; independent of GPX tracks and 5 km buffer',
         'excluded_categories': ['ski_shelter', 'ski_hut'],
         'parking_proximity_radius_m': PARKING_PROXIMITY_RADIUS_M,
+        'toilet_proximity_radius_m': TOILET_PROXIMITY_RADIUS_M,
         'parking_anchor_policy': PARKING_ANCHOR_POLICY,
         'parking_anchor_sports': sorted(PARKING_ANCHOR_SPORTS),
         'parking_piste_types': sorted(PARKING_PISTE_TYPES),
         'parking_candidates': parking_stats,
+        'toilet_candidates': toilet_stats,
         'osmium_tool': osmium_exe,
         'osmium_version': version_text,
         'filter_expressions': list(OSMIUM_POI_FILTER_EXPRESSIONS),
@@ -2000,6 +2040,9 @@ def main():
         len(batches), refresh=args.refresh
     )
     features_by_id = checkpoint['features']
+    toilet_candidates = checkpoint.get('toilet_candidates', {})
+    if not isinstance(toilet_candidates, dict):
+        toilet_candidates = {}
     removed_checkpoint_excluded = [
         key for key, feature in features_by_id.items() if is_excluded_poi(feature)
     ]
@@ -2007,6 +2050,7 @@ def main():
         for key in removed_checkpoint_excluded:
             features_by_id.pop(key, None)
         checkpoint['features'] = features_by_id
+        checkpoint['toilet_candidates'] = toilet_candidates
         save_checkpoint(checkpoint_path, checkpoint)
         print(
             f'Из checkpoint удалено объектов исключённых категорий: '
@@ -2033,6 +2077,7 @@ def main():
             print(f'Удаляю из Overpass checkpoint {before - len(filtered_features)} российских POI: их заменяет PBF.')
             features_by_id = filtered_features
             checkpoint['features'] = features_by_id
+            checkpoint['toilet_candidates'] = toilet_candidates
             save_checkpoint(checkpoint_path, checkpoint)
 
     if resumed:
@@ -2068,6 +2113,7 @@ def main():
         checkpoint['failed_batches'] = failed_batches
         checkpoint['batch_statuses'] = batch_statuses
         checkpoint['features'] = features_by_id
+        checkpoint['toilet_candidates'] = toilet_candidates
         save_checkpoint(checkpoint_path, checkpoint)
         try:
             data = fetch_overpass(make_query(batch), args.timeout)
@@ -2081,7 +2127,10 @@ def main():
                 osm_id = element.get('id')
                 key = f'{osm_type}/{osm_id}'
                 _, feature = make_poi_feature(osm_type, osm_id, tags, coords)
-                features_by_id[key] = feature
+                if tags.get('amenity') == 'toilets':
+                    toilet_candidates[key] = feature
+                else:
+                    features_by_id[key] = feature
             completed_batches.add(number)
             failed_batches.pop(str(number), None)
             batch_statuses[str(number)] = 'completed'
@@ -2089,6 +2138,7 @@ def main():
             checkpoint['failed_batches'] = failed_batches
             checkpoint['batch_statuses'] = batch_statuses
             checkpoint['features'] = features_by_id
+            checkpoint['toilet_candidates'] = toilet_candidates
             save_checkpoint(checkpoint_path, checkpoint)
             print(
                 f'  найдено элементов: {len(data["elements"])}; '
@@ -2102,6 +2152,7 @@ def main():
             checkpoint['failed_batches'] = failed_batches
             checkpoint['batch_statuses'] = batch_statuses
             checkpoint['features'] = features_by_id
+            checkpoint['toilet_candidates'] = toilet_candidates
             save_checkpoint(checkpoint_path, checkpoint)
             print('  ОШИБКА:', exc, file=sys.stderr)
 
@@ -2112,6 +2163,9 @@ def main():
     # from border-crossing boxes are retained and de-duplicated by OSM type/id.
     combined_features = dict(pbf_features)
     combined_features.update(features_by_id)
+    overpass_toilet_stats = add_nearby_ski_toilets(
+        combined_features, toilet_candidates, TOILET_PROXIMITY_RADIUS_M
+    )
     features = write_geojson(geo_path, combined_features)
     counts = {}
     for feature in features:
@@ -2155,6 +2209,7 @@ def main():
         'russia_pbf': pbf_meta,
         'poi_total': len(features),
         'poi_by_category': counts,
+        'overpass_toilet_candidates': overpass_toilet_stats,
         'failed_areas': failures,
         'geojson_bytes': geo_path.stat().st_size,
     }
