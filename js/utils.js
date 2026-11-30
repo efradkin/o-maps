@@ -931,7 +931,8 @@ function getFirstTrack(t) {
 function trackLink(url, exclusive) {
     let fileName = extractFileName(url);
     if (fileName.endsWith('_omaps')) fileName = fileName.substring(0, fileName.length - 6);
-    return location.origin + '/tracks.html?' + (exclusive ? 'only' : '') + 'track=' + fileName;
+    let page = location.pathname.endsWith('/ski-tracks.html') ? '/ski-tracks.html' : '/tracks.html';
+    return location.origin + page + '?' + (exclusive ? 'only' : '') + 'track=' + fileName;
 }
 
 function buildLink(link, content, title, allItems, isDownload) {
