@@ -4058,8 +4058,13 @@ let events2026 = [
         date: '2026-12-06',
         name: 'Тренировочный старт Выборг',
         place: 'Калинино',
+        o_site: '261206',
+        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1768',
         map: 'vyborg_kalinina_2015',
-        owner: 'VYBORG'
+        coord: [60.764484, 28.653257],
+        owner: 'VYBORG',
+        endReg: '2026-12-03',
+        bulletin: 'https://o-site.spb.ru/_races/261206/261206_info1.pdf'
     },
     {
         id: 'SPB_20261208_1',

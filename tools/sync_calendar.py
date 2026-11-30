@@ -2,8 +2,8 @@
 # -*- coding: utf-8 -*-
 """
 sync_calendar.py — получение и обновление записей календаря O-Maps (js/calendar-*.js)
-по сайтам o-site.spb.ru, orgeo.ru и o-gps-center.ru, а также по таблицам
-календарей Москвы.
+по сайтам o-site.spb.ru, orgeo.ru, reg.o-time.ru и o-gps-center.ru, а также
+по таблицам календарей Москвы.
 
 Шаги (по порядку; любой можно отключить ключом --skip или выбрать --only):
   msk       import_calendar_msk.py — сводный календарь Москвы (Google Sheets)
@@ -16,6 +16,11 @@ sync_calendar.py — получение и обновление записей �
             МСК и Самара (только местные), будущие и прошедшие события; собрания, лекции и
             семинары пропускаются; из подраздела Самары — только старты в
             Самарской области (там бывают и соседние регионы);
+  otime     reg.o-time.ru: календарь будущих соревнований и результаты прошедших;
+            только лыжные соревнования, только в skiEvents файла calendar-ski.js;
+            каждая страница /race/ID — отдельный старт; существующая запись обновляется
+            только по точной ссылке reg на этот ID; похожие названия на те же даты
+            не мешают добавлению, но выводятся в «Проверить вручную»;
   reskeep   reskeep.ru: номера протоколов (главная страница, весь список) —
             в поле reskeep записей (см. ниже); сертификат reskeep.ru отдаётся
             без промежуточного — он лежит в tools/extra_ca.pem;
@@ -242,7 +247,7 @@ import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не мен
   --year Y         старты года Y (YYYY или YYYY-YYYY; можно повторять).
   --all            вся история.
   --only STEPS     выполнить только эти шаги (через запятую:
-                   msk,malakhit,osite,orgeo,endreg,names,ogps).
+                   msk,malakhit,osite,orgeo,otime,reskeep,endreg,names,ogps).
   --skip STEPS     пропустить эти шаги.
   -n, --dry-run    ничего не записывать в --src, только показать.
   -v, --verbose    подробный отчёт: расхождения name/place/fmt/type, события
@@ -291,7 +296,7 @@ import fill_ogps as OG          # noqa: E402  токены, прогресс, Te
 import fill_bulletins as FB     # noqa: E402  разбор calendar-*.js, бюллетени
 import fill_end_reg as FE       # noqa: E402  сайты регистрации
 
-STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'reskeep', 'endreg', 'names', 'ogps']
+STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'endreg', 'names', 'ogps']
 FRESH_DEFAULT = 14
 SERIES_DAYS = 14        # страница о-сайта длиннее — серия/сезон, а не один старт
 UMBRELLA_DAYS = 60      # записи длиннее — «зонтики», по словам не сопоставляются
@@ -300,6 +305,14 @@ USER_AGENT = 'Mozilla/5.0 (o-maps.spb.ru sync_calendar)'
 OSITE = 'https://o-site.spb.ru/'
 ORGEO = 'https://orgeo.ru/'
 RESKEEP = 'https://reskeep.ru/'
+OTIME = 'https://reg.o-time.ru/'
+OTIME_CALENDAR = OTIME + 'calendar'
+OTIME_RESULTS = OTIME + 'results.php'
+OTIME_RACE_LINK = re.compile(
+    r"""<a\b[^>]*href=["'](?:https?://reg\.o-time\.ru)?/race/(\d+)(?:[/?#][^"']*)?["'][^>]*>""", re.I)
+OTIME_SPORT_IMG = re.compile(
+    r"""<img\b[^>]*src=["'][^"']*/img/sport/(\d+)\.png(?:\?[^"']*)?["'][^>]*>""", re.I)
+OTIME_LIST_DATE = re.compile(r'(?<!\d)(\d{2})\.(\d{2})\.(\d{4})(?!\d)')
 EXTRA_CA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra_ca.pem')
 ORGEO_REGIONS = ['spb', 'lenobl', 'moscow+mosobl', 'samara']
 # В Orgeo это самостоятельные категории спорта; одной «Ориентировки» недостаточно.
@@ -359,13 +372,19 @@ NOAUTO_FILES = OG.NOAUTO_FILES
 NOAUTO_TYPES = OG.NOAUTO_TYPES
 NEW_ORDER = ['id', 'date', 'endDate', 'name', 'start', 'place', 'type', 'fmt', 'coord',
              'o_site', 'reg', 'endReg', 'bulletin', 'owner']
+SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord',
+                 'link', 'reg', 'endReg', 'owner', 'start', 'price', 'map']
 # после какого поля вставлять новое поле существующей записи (первое найденное)
 ANCHORS = {
     'endDate': ['date'], 'name': ['endDate', 'date'], 'place': ['name'],
     'type': ['fmt', 'place', 'name'], 'fmt': ['place', 'name'],
     'coord': ['fmt', 'type', 'place', 'name'], 'o_site': ['place', 'name'],
     'reg': ['o_site', 'place', 'name'], 'endReg': ['reg'],
-    'bulletin': ['endReg', 'reg', 'o_site'], 'start': ['name'],
+    'bulletin': ['endReg', 'reg', 'o_site'],
+    'owner': ['endReg', 'reg', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'start': ['owner', 'endReg', 'reg', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'link': ['coord', 'fmt', 'type', 'place', 'name'],
+    'price': ['owner', 'reg', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
 }
 TECH = {'reg', 'bulletin', 'date', 'endDate', 'coord', 'endReg'}
 
@@ -969,15 +988,16 @@ CMT_FIELD = re.compile(r"""\b(id|date|name|place|owner|reg|o_site)\s*:\s*(['"])(
 
 class Ignored:
     """Закомментированные записи и ссылки в calendar-*.js — «удалённые» старты, которые
-    скрипты не создают заново: o_site и события orgeo (любая ссылка orgeo.ru/event/… или
-    race.php?id=… в комментарии), id и записи {…} (date, name, place, owner, reg) — для импортёров."""
+    скрипты не создают заново: o_site, события orgeo и O-Time, id и записи {…}
+    (date, name, place, owner, reg) — для импортёров."""
 
     def __init__(self):
-        self.osite, self.orgeo, self.ids, self.recs = set(), set(), set(), []
+        self.osite, self.orgeo, self.otime, self.ids, self.recs = set(), set(), set(), set(), []
 
     def add_text(self, t):
         for c in js_comments(t):
             self.osite.update(m.group(3) for m in CMT_FIELD.finditer(c) if m.group(1) == 'o_site')
+            self.otime.update(re.findall(r'reg\.o-time\.ru/race/(\d+)', c, re.I))
             self.osite.update(re.findall(r'o-site\.spb\.ru/race\.php\?id=([^&"\'#\s<>,]+)', c))
             for u in re.findall(r'orgeo\.ru/event/[^\s\'"<>,]+', c):
                 ref = orgeo_ref(u)
@@ -1227,7 +1247,9 @@ class Calendar:
 
     def new_record(self, fn, fields, src):
         cfile = self.files[fn]
-        prefix = 'MSK' if MSK_FILE.fullmatch(fn) else 'SMR' if SMR_FILE.fullmatch(fn) else 'SPB'
+        prefix = ('SKI' if fn == 'calendar-ski.js' else
+                  'MSK' if MSK_FILE.fullmatch(fn) else
+                  'SMR' if SMR_FILE.fullmatch(fn) else 'SPB')
         ymd = fields['date'].replace('-', '')
         k = 1
         while '%s_%s_%d' % (prefix, ymd, k) in self.ids:
@@ -1286,7 +1308,8 @@ class Calendar:
             for items in inserts.values():
                 anchor = items[0][0]
                 ind = indent_of(t, anchor['kpos'])
-                order = {k: i for i, k in enumerate(NEW_ORDER)}
+                field_order = SKI_NEW_ORDER if cfile.name == 'calendar-ski.js' else NEW_ORDER
+                order = {k: i for i, k in enumerate(field_order)}
                 items.sort(key=lambda x: order.get(x[1], 99))
                 body = (',\n' + ind).join('%s: %s' % (k, cfile.js(k, v, ind)) for _, k, v in items)
                 for pos, txt in insertion(t, anchor, body):
@@ -1317,7 +1340,8 @@ class Calendar:
 
     def render_new(self, cfile, r):
         lines = []
-        for k in NEW_ORDER:
+        order = SKI_NEW_ORDER if cfile.name == 'calendar-ski.js' else NEW_ORDER
+        for k in order:
             v = r.changes.get(k)
             if v is not None:
                 lines.append('%s%s: %s' % (cfile.ind2, k, cfile.js(k, v, cfile.ind2)))
@@ -2703,6 +2727,605 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
         r.set('endReg', v, 'endreg ' + values[v][0])
 
 
+
+# ------------------------------------------------------------------- O-Time
+
+OTIME_SECTION_END = ('Timeable', 'Расписание', 'Road', 'Как добраться', 'Track', 'Трасса', 'Contest',
+                     'Participants', 'Участники', 'Organizers contacts', 'Контакты организаторов',
+                     'Other competitions', 'Другие соревнования', '© ООО')
+OTIME_HEADINGS_SKIP = {'registration', 'регистрация', 'timeable', 'расписание', 'road',
+                       'как добраться', 'track', 'трасса', 'participants', 'участники',
+                       'organizers contacts', 'контакты организаторов', 'other competitions',
+                       'другие соревнования'}
+OTIME_DISTANCE = re.compile(
+    r'(?<![\w.])(\d+(?:[.,]\d+)?(?:\s*[хx×]\s*\d+(?:[.,]\d+)?)*?)\s*(км|km|м|метр\w*)\b', re.I)
+OTIME_MONEY = re.compile(r'(\d[\d \xa0]*(?:[.,]\d+)?)\s*(?:₽|руб\.?)', re.I)
+OTIME_ZERO_MONEY = re.compile(r'(?<![\d.,])0(?:[.,]0+)?\s*(?:₽|руб\.?)', re.I)
+OTIME_FREE = re.compile(r'бесплат\w*', re.I)
+OTIME_REF = re.compile(r'(?:^|/)race/(\d+)(?:[/?#]|$)', re.I)
+OTIME_GENERIC_NAME = re.compile(
+    r'\b(?:лыжн\w*|марафон\w*|гонк\w*|соревнован\w*|соревн\w*|кубок|этап\w*|'
+    r'первенств\w*|чемпионат\w*|областн\w*|региональн\w*|спортивн\w*|'
+    r'открыт\w*|традиционн\w*|международн\w*|всероссийск\w*)\b', re.I)
+
+
+def otime_distance_value(match):
+    """Нормализованная дистанция: обычную переводим в км, составную сохраняем."""
+    raw, unit = match.group(1), match.group(2).lower()
+    if re.search(r'[хx×]', raw):
+        value = re.sub(r'\s*[xх×]\s*', 'х', raw).replace(',', '.')
+        suffix = 'км' if unit in ('км', 'km') else 'м'
+        return 'эстафета %s%s' % (value, suffix)
+    value = float(raw.replace(',', '.'))
+    if unit.startswith(('м', 'метр')):
+        value /= 1000
+    return ('%.3f' % value).rstrip('0').rstrip('.')
+
+
+def otime_name_tokens(value):
+    return OG.toks(OTIME_GENERIC_NAME.sub(' ', value or ''))
+
+
+def otime_name_signature(value):
+    """Нормализованное название для точного сравнения (техника хода не учитывается)."""
+    value = re.sub(r'\(\s*(?:СВ|КЛ)\s*\)', ' ', value or '', flags=re.I)
+    value = re.sub(r'[^\w]+', ' ', value.lower(), flags=re.U)
+    return ' '.join(value.split())
+
+
+OTIME_TAG_RULES = (
+    ('owner', 'mass_sport', 'MASS_SPORT'),
+    ('owner', 'multsport', 'MULTSPORT'),
+    ('owner', 'demin', 'DEMINO_SKI'),
+    ('start', 'spbrun_run', 'SPBRUN'),
+    ('owner', 'кллг', 'KLLG'),
+    ('owner', 'garbolovo', 'GARBOLOVO'),
+    ('owner', 'minsport', 'MINSPORT'),
+    ('start', 'sportdrive', 'SPORTDRIVE'),
+)
+
+
+def otime_tags(ev):
+    """owner/start по подстрокам в названии и ссылках контактов O-Time."""
+    text = ' '.join([ev.name or ''] + [x for x in aslist(ev.link) if isinstance(x, str)])
+    found = {'owner': [], 'start': []}
+    for field, needle, code in OTIME_TAG_RULES:
+        if re.search(re.escape(needle), text, re.I) and code not in found[field]:
+            found[field].append(code)
+    return {field: (values[0] if len(values) == 1 else values)
+            for field, values in found.items() if values}
+
+
+def otime_similar_records(cal, ev, records):
+    """Похожие названия в записях на те же даты — только предупреждение, не блокировка.
+
+    Разные страницы O-Time всегда считаются разными соревнованиями. Дата и место
+    не используются для автоматического сопоставления; похожее название лишь
+    добавляет запись в «Проверить вручную».
+    """
+    signature = otime_name_signature(ev.name)
+    tokens = otime_name_tokens(ev.name)
+    out = []
+    for record in records:
+        if not record.d0 or not overlap(record.d0, record.d1, ev.d0, ev.d1):
+            continue
+        old_name = record.get('name') or ''
+        old_signature = otime_name_signature(old_name)
+        old_tokens = otime_name_tokens(old_name)
+        exact = bool(signature and signature == old_signature)
+        common = tokens & old_tokens
+        similar = exact
+        if not similar and common:
+            # Не менее двух содержательных общих слов и большая доля совпадения,
+            # либо одно редкое слово при почти полном совпадении коротких названий.
+            overlap_ratio = len(common) / max(1, min(len(tokens), len(old_tokens)))
+            rare = max(cal.W(token) for token in common) >= RARE_WEIGHT
+            similar = (len(common) >= 2 and overlap_ratio >= 0.6) or (rare and overlap_ratio >= 0.8)
+        if similar:
+            out.append(record)
+    return out
+
+
+def otime_existing_record(ev, records, rep):
+    """Найти только запись с точной ссылкой на эту страницу O-Time.
+
+    Совпадение дат/названий никогда не связывает разные страницы O-Time.
+    """
+    hits = [r for r in records if any(otime_ref(u) == ev.id for u in aslist(r.get('reg'))
+                                      if isinstance(u, str))]
+    if len(hits) == 1:
+        return hits[0], 'reg'
+    if len(hits) > 1:
+        rep.manual('O-Time %s «%s»: ссылка на эту страницу уже есть в нескольких записях: %s' % (
+            ev.id, ev.name or '', '; '.join('%s %s «%s»' % (
+                r.id, r.get('date') or '?', r.get('name') or '') for r in hits)))
+        return None, 'already-linked'
+    return None, 'new'
+
+
+def otime_ref(url):
+    """ID соревнования O-Time из ссылки reg.o-time.ru/race/ID."""
+    if not isinstance(url, str):
+        return None
+    try:
+        if (urllib.parse.urlsplit(url).hostname or '').lower() != 'reg.o-time.ru':
+            return None
+    except ValueError:
+        return None
+    m = OTIME_REF.search(url)
+    return m.group(1) if m else None
+
+
+def otime_ski_listing(page):
+    """[(id, дата или None)] из списка O-Time.
+    В списках вид спорта отмечен картинкой /img/sport/1.png (лыжные гонки).
+    У каждого соревнования картинка стоит перед ссылкой на /race/ID."""
+    links = list(OTIME_RACE_LINK.finditer(page))
+    images = list(OTIME_SPORT_IMG.finditer(page))
+    out = []
+    for link in links:
+        previous = [x for x in images if x.start() < link.start()]
+        if not previous:
+            continue
+        img = previous[-1]
+        if img.group(1) != '1' or link.start() - img.end() > 5000:
+            continue
+        chunk = page[max(img.start() - 350, 0):link.end()]
+        dates = OTIME_LIST_DATE.findall(chunk)
+        day = None
+        if dates:
+            d, mo, y = dates[-1]
+            try:
+                day = dt.date(int(y), int(mo), int(d))
+            except ValueError:
+                pass
+        item = (link.group(1), day)
+        if item not in out:
+            out.append(item)
+    return out
+
+
+def otime_lines(page):
+    """Текст страницы с сохранением границ основных HTML-блоков."""
+    t = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', page or '')
+    t = re.sub(r'(?i)<(?:br\b|/p\b|/div\b|/h[1-6]\b|/li\b|/tr\b|/section\b|'
+               r'/header\b|/footer\b|/table\b|/ul\b|/ol\b)[^>]*>', '\n', t)
+    t = re.sub(r'<[^>]+>', ' ', t)
+    t = html.unescape(t).replace('\xa0', ' ')
+    return [' '.join(x.split()) for x in t.splitlines() if x.strip()]
+
+
+def otime_section(page, start, ends):
+    """HTML-фрагмент от последнего заголовка start до ближайшего заголовка ends.
+    start/ends могут содержать английские и русские варианты названий разделов."""
+    starts = (start,) if isinstance(start, str) else tuple(start)
+    ends = (ends,) if isinstance(ends, str) else tuple(ends)
+    start_rx = re.compile('|'.join(re.escape(x) for x in sorted(starts, key=len, reverse=True)), re.I)
+    matches = list(start_rx.finditer(page or ''))
+    if not matches:
+        return ''
+    tail = page[matches[-1].end():]
+    end_rx = re.compile('|'.join(re.escape(x) for x in sorted(ends, key=len, reverse=True)), re.I)
+    stop = end_rx.search(tail)
+    return tail[:stop.start()] if stop else tail
+
+
+def otime_parse_date(value):
+    """Дата O-Time DD.MM.YYYY -> date."""
+    m = re.search(r'(?<!\d)(\d{2})\.(\d{2})\.(\d{4})(?!\d)', value or '')
+    if not m:
+        return None
+    try:
+        return dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+    except ValueError:
+        return None
+
+
+class OTimeEvent:
+    def __init__(self, oid):
+        self.id = str(oid)
+        self.d0 = self.d1 = None
+        self.name = self.place = self.coord = self.link = self.fmt = self.price = self.endReg = None
+        self.owner = self.start = None
+        self.page = self.error = None
+
+    def url(self):
+        return OTIME + 'race/' + self.id
+
+    def parse(self, page):
+        self.page = page
+        lines = otime_lines(page)
+
+        # Дата и заголовки страницы. У страницы соревнования обычно два заголовка
+        # с датой: первый содержит место и название, второй — только место.
+        for line in lines:
+            if re.search(r'\b\d{2}\.\d{2}\.\d{4}\b', line):
+                self.d0 = otime_parse_date(line)
+                if self.d0:
+                    break
+        if not self.d0:
+            self.error = 'дата не найдена'
+            return
+
+        end_meta = re.search(
+            r'itemprop=["\']endDate["\'][^>]*content=["\']([^"\']+)',
+            page, re.I)
+        if not end_meta:
+            end_meta = re.search(
+                r'content=["\']([^"\']+)["\'][^>]*itemprop=["\']endDate["\']',
+                page, re.I)
+        if end_meta:
+            try:
+                self.d1 = D(end_meta.group(1)[:10])
+            except ValueError:
+                self.d1 = self.d0
+        else:
+            self.d1 = self.d0
+
+        date_headers = []
+        header_rx = re.compile(
+            r'^(\d{2}\.\d{2}\.\d{4})\s+\S+\s*::\s*(.*?)\s*$', re.I)
+        for i, line in enumerate(lines):
+            m = header_rx.match(line)
+            if m:
+                date_headers.append((i, m.group(2).strip()))
+        if date_headers:
+            idx, self.place = date_headers[-1]
+            self.place = self.place.strip(' ,;–—')
+            for line in lines[idx + 1:]:
+                if line.lower() not in OTIME_HEADINGS_SKIP and not header_rx.match(line):
+                    self.name = line
+                    break
+
+        # Резервный вариант: заголовок h1-h3 и строка с датой/местом.
+        headings = [clean(x) for x in re.findall(
+            r'<h[1-3]\b[^>]*>(.*?)</h[1-3]>', page, re.I | re.S)]
+        headings = [x for x in headings if x and x.lower() not in OTIME_HEADINGS_SKIP
+                    and not re.search(r'\d{2}\.\d{2}\.\d{4}', x)]
+        if not self.name and headings:
+            self.name = headings[0]
+        if date_headers and not self.name:
+            header = date_headers[-1][1]
+            if headings:
+                self.name = headings[0]
+                if header.lower().endswith(self.name.lower()):
+                    self.place = header[:-len(self.name)].strip(' ,;–—')
+            elif header:
+                self.name = header
+                self.place = None
+
+        # Если был только один заголовок даты, отделяем название от места по h1-h3.
+        if len(date_headers) == 1 and headings and self.place:
+            header = self.place
+            if header.lower().endswith(headings[0].lower()):
+                self.place = header[:-len(headings[0])].strip(' ,;–—')
+                self.name = headings[0]
+
+        if self.name:
+            self.name = clean(self.name)
+        if self.place:
+            self.place = clean(self.place)
+
+        # Координаты находятся в разделе Road / «Как добраться».
+        road = otime_section(page, ('Road', 'Как добраться'),
+                             ('Track', 'Трасса', 'Participants', 'Участники',
+                              'Organizers contacts', 'Контакты организаторов',
+                              'Other competitions', 'Другие соревнования', '© ООО'))
+        road_text = clean(road)
+        m = re.search(r'(-?\d{1,2}\.\d+)\s*[,;]\s*(-?\d{1,3}\.\d+)', road_text)
+        if m:
+            self.coord = [float(m.group(1)), float(m.group(2))]
+
+        # Срок окончания регистрации (тот же формат, что и в fill_end_reg.py).
+        site, _ = FE.classify(self.url())
+        if site:
+            endregs = set()
+            for found in site['find'](page):
+                try:
+                    endregs.add(FE.normalize(*found))
+                except ValueError:
+                    pass
+            if len(endregs) == 1:
+                self.endReg = next(iter(endregs))
+            elif len(endregs) > 1:
+                self.endReg_candidates = sorted(endregs)
+
+        # Все внешние интернет-ссылки из раздела контактов организаторов.
+        # Почта и телефоны (mailto:/tel:) не переносятся в link.
+        contacts = otime_section(page, ('Organizers contacts', 'Контакты организаторов'),
+                                 ('Other competitions', 'Другие соревнования', '© ООО'))
+        contact_links = []
+        for href in re.findall(r'href=["\']([^"\']+)', contacts, re.I):
+            u = urllib.parse.urljoin(self.url(), html.unescape(href).strip())
+            p = urllib.parse.urlsplit(u)
+            if p.scheme in ('http', 'https') and (p.hostname or '').lower() not in (
+                    'reg.o-time.ru', 'timing.o-time.ru') and u not in contact_links:
+                contact_links.append(u)
+        if contact_links:
+            self.link = contact_links[0] if len(contact_links) == 1 else contact_links
+
+        # Дистанции и взнос берём из раздела Registration / «Регистрация».
+        # На некоторых локализованных страницах список дистанций может быть в «Расписании».
+        registration = otime_section(page, ('Registration', 'Регистрация'), OTIME_SECTION_END)
+        reg_text = clean(registration)
+        distances = []
+        for m in OTIME_DISTANCE.finditer(reg_text):
+            value = otime_distance_value(m)
+            if value not in distances:
+                distances.append(value)
+        if not distances:
+            timetable = otime_section(page, ('Timeable', 'Расписание'),
+                                      ('Road', 'Как добраться', 'Track', 'Трасса',
+                                       'Participants', 'Участники', 'Organizers contacts',
+                                       'Контакты организаторов', 'Other competitions',
+                                       'Другие соревнования', '© ООО'))
+            for m in OTIME_DISTANCE.finditer(clean(timetable)):
+                value = otime_distance_value(m)
+                if value not in distances:
+                    distances.append(value)
+        if distances:
+            title = self.name or ''
+            if re.search(r'\(\s*КЛ\s*\)', title, re.I) or re.search(r'\bклассик', title, re.I):
+                technique = 'классика'
+            elif re.search(r'\(\s*СВ\s*\)', title, re.I) or re.search(r'\bсвободн', title, re.I):
+                technique = 'свободный'
+            else:
+                technique = None
+            self.fmt = ', '.join(distances) + ((' ' + technique) if technique else '')
+
+        # price: 0 — бесплатно или явно указано 0 ₽; 1 — присутствует платный взнос.
+        # Проверяем всю страницу: текст о бесплатном участии может быть вне таблицы тарифов.
+        price_text = clean(page)
+        amounts = []
+        for m in OTIME_MONEY.finditer(price_text):
+            try:
+                amounts.append(float(m.group(1).replace(' ', '').replace('\xa0', '').replace(',', '.')))
+            except ValueError:
+                pass
+        if any(x > 0 for x in amounts):
+            self.price = 1
+        elif OTIME_FREE.search(price_text) or OTIME_ZERO_MONEY.search(price_text) or amounts:
+            self.price = 0
+
+        tags = otime_tags(self)
+        self.owner = tags.get('owner')
+        self.start = tags.get('start')
+
+
+def otime_results_list(fetcher, scope, rep):
+    """ID лыжных соревнований из постраничного списка результатов."""
+    if scope.kind == 'years' and min(scope.years) > dt.date.today().year:
+        return {}
+    out = {}
+    page_no = 1
+    total = None
+    prog = None
+    while page_no <= 1000:
+        url = OTIME_RESULTS + ('?page=%d' % page_no if page_no > 1 else '')
+        try:
+            page, _ = fetcher.get(url, 'utf-8')
+        except Exception as ex:
+            if page_no == 1:
+                rep.error('O-Time: список результатов не загружен: %s' % ex)
+            break
+
+        if page_no == 1:
+            m = re.search(r'\bof\s*(\d+)\b', clean(page), re.I)
+            total = int(m.group(1)) if m else None
+            if total:
+                prog = OG.Progress(total)
+
+        items = otime_ski_listing(page)
+        dates = []
+        for m in OTIME_LIST_DATE.finditer(page):
+            try:
+                dates.append(dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))))
+            except ValueError:
+                pass
+        for oid, day in items:
+            if day and scope.hits(day, day):
+                out.setdefault(oid, day)
+
+        if prog and page_no <= total:
+            prog.update(page_no, 'лыжных событий: %d' % len(out))
+        elif page_no == 1 and not total:
+            print('O-Time: страница результатов, лыжных событий: %d' % len(out))
+
+        # Страница без лыжных стартов не означает конец списка: между ними
+        # могут быть страницы только с соревнованиями других видов спорта.
+        if not dates and page_no > 1:
+            break
+        if dates:
+            oldest = min(dates)
+            newest = max(dates)
+            if scope.kind == 'fresh' and newest < scope.since:
+                break
+            if scope.kind == 'years' and oldest.year < min(scope.years):
+                break
+        elif page_no > 1:
+            break
+        if total and page_no >= total:
+            break
+        page_no += 1
+    return out
+
+
+def otime_calendar_list(fetcher, rep):
+    """ID лыжных соревнований из календаря будущих стартов."""
+    try:
+        page, _ = fetcher.get(OTIME_CALENDAR, 'utf-8')
+    except Exception as ex:
+        rep.error('O-Time: календарь не загружен: %s' % ex)
+        return {}
+    return {oid: day for oid, day in otime_ski_listing(page)}
+
+
+def otime_update_record(record, ev, how, rep):
+    """В существующей записи заполняются только пустые поля; ручные значения не затираются."""
+    values = {
+        'name': ev.name,
+        'place': ev.place,
+        'type': 'SK_RACE',
+        'fmt': ev.fmt,
+        'coord': ev.coord,
+        'link': ev.link,
+        'price': ev.price,
+        'endReg': ev.endReg,
+        'owner': ev.owner,
+        'start': ev.start,
+    }
+    for key, value in values.items():
+        if key == 'link' or value is None:
+            continue
+        old = record.get(key)
+        if old is None or old == '' or (key == 'price' and old == -1):
+            record.set(key, value, 'O-Time, ' + how)
+        elif key == 'type' and 'SK_RACE' not in aslist(old):
+            rep.diffs.append('%s: type %s, O-Time: SK_RACE' % (record.head(), short(old)))
+
+    # Ссылки из контактов дополняют уже имеющееся поле link, а не заменяют его.
+    # При нескольких адресах сохраняем массив; одиночную новую ссылку — строкой.
+    if ev.link:
+        old_link = record.get('link')
+        links = list(aslist(old_link))
+        before = list(links)
+        for url in aslist(ev.link):
+            if url not in links:
+                links.append(url)
+        if links != before:
+            value = links[0] if len(links) == 1 and not isinstance(old_link, list) else links
+            record.set('link', value, 'O-Time, контакты организаторов')
+
+    current = [u for u in aslist(record.get('reg')) if u]
+    if not any(otime_ref(u) == ev.id for u in current if isinstance(u, str)):
+        if not current:
+            record.set('reg', ev.url(), 'O-Time')
+        else:
+            rep.manual('%s: reg %s, O-Time: %s' % (record.head(), short(record.get('reg')), ev.url()))
+
+
+def step_otime(work, scope, workers, verbose):
+    """O-Time: будущие старты из календаря, прошедшие — из результатов; только SKI."""
+    rep = Report(verbose)
+    fetcher = Fetcher()
+    cal = Calendar(work)
+    cfile = cal.files.get('calendar-ski.js')
+    if cfile is None:
+        rep.error('O-Time: в --src нет calendar-ski.js — лыжные записи не добавлены')
+        print_report(cal, rep)
+        return []
+    if cfile.error:
+        rep.error('calendar-ski.js: файл не разобран: %s' % cfile.error)
+        print_report(cal, rep)
+        return []
+    if not re.search(r'\b(?:let|const|var)\s+skiEvents\s*=\s*\[', cfile.text):
+        rep.error('calendar-ski.js: массив skiEvents не найден — файл не изменён')
+        print_report(cal, rep)
+        return []
+
+    records = [r for r in cal.recs if r.cf.name == 'calendar-ski.js']
+    existing_refs = {otime_ref(u) for r in records for u in aslist(r.get('reg'))
+                     if isinstance(u, str) and otime_ref(u)}
+    print('\n== O-Time: лыжные соревнования (%s) ==' % scope)
+    print('Записей skiEvents: %d; уже связанных с O-Time: %d' % (len(records), len(existing_refs)))
+
+    candidates = {}
+    if scope.kind != 'years' or max(scope.years) >= dt.date.today().year:
+        candidates.update(otime_calendar_list(fetcher, rep))
+    results = otime_results_list(fetcher, scope, rep)
+    for oid, day in results.items():
+        candidates.setdefault(oid, day)
+    # Повторно проверяем и связанные события в обрабатываемой области, даже
+    # если они уже исчезли из текущего календаря и списка результатов.
+    for r in records:
+        if r.d0 and scope.hits(r.d0, r.d1):
+            for u in aslist(r.get('reg')):
+                oid = otime_ref(u) if isinstance(u, str) else None
+                if oid:
+                    candidates.setdefault(oid, None)
+    # Загружаем и уже связанные события: при повторном запуске они могут
+    # дополнить пустые поля (coord, fmt, price, endReg). Закомментированные
+    # ссылки по-прежнему исключаются.
+    for oid in candidates:
+        if oid in cal.ignored.otime:
+            rep.ignored.append('O-Time %s (ссылка закомментирована в календаре)' % oid)
+    todo = [oid for oid in candidates if oid not in cal.ignored.otime]
+    print('O-Time: найдено лыжных событий %d; связанных ранее %d; страниц к проверке %d' %
+          (len(candidates), len(existing_refs), len(todo)))
+
+    urls = {OTIME + 'race/' + oid: oid for oid in todo}
+    pages = fetcher.many(list(urls), 'utf-8', workers, 'страницы O-Time')
+    added = updated = 0
+    for url, result in pages.items():
+        oid = urls[url]
+        if isinstance(result, Exception):
+            rep.error('O-Time %s: %s' % (oid, result))
+            continue
+        ev = OTimeEvent(oid)
+        ev.parse(result[0])
+        if ev.error:
+            rep.error('O-Time %s: %s' % (oid, ev.error))
+            continue
+        if not scope.hits(ev.d0, ev.d1):
+            continue
+        if not ev.name:
+            rep.error('O-Time %s: название не найдено' % oid)
+            continue
+        if getattr(ev, 'endReg_candidates', None):
+            rep.manual('O-Time %s «%s»: несколько сроков окончания заявки: %s' %
+                       (oid, ev.name, ', '.join(ev.endReg_candidates)))
+        if ev.endReg and ev.endReg[:10] > ev.d1.isoformat():
+            rep.manual('O-Time %s «%s»: окончание заявок %s позже последнего дня соревнования %s — не записано' %
+                       (oid, ev.name, ev.endReg, ev.d1))
+            ev.endReg = None
+
+        record, how = otime_existing_record(ev, records, rep)
+        if record is not None:
+            otime_update_record(record, ev, how, rep)
+            updated += 1
+            continue
+        if how == 'already-linked':
+            continue
+
+        similar = otime_similar_records(cal, ev, records)
+        if similar:
+            rep.manual('O-Time %s %s «%s»: будет добавлено отдельной записью; '
+                       'проверьте похожие записи календаря: %s' % (
+                           ev.id, ev.d0, ev.name, '; '.join('%s %s «%s»' % (
+                               r.id, r.get('date') or '?', r.get('name') or '') for r in similar)))
+
+        fields = {
+            'date': ev.d0.isoformat(),
+            'name': ev.name,
+            'type': 'SK_RACE',
+            'reg': ev.url(),
+        }
+        if ev.d1 and ev.d1 != ev.d0:
+            fields['endDate'] = ev.d1.isoformat()
+        for key in ('place', 'fmt', 'coord', 'link', 'price', 'endReg', 'owner', 'start'):
+            value = getattr(ev, key)
+            if value is not None:
+                fields[key] = value
+        record = cal.new_record('calendar-ski.js', fields, 'O-Time ' + oid)
+        records.append(record)
+        added += 1
+
+    print('O-Time: новых записей %d; сопоставлено с существующими %d' % (added, updated))
+    print_report(cal, rep)
+
+    changed = []
+    if any(r.changes for r in records) or cfile.new:
+        text = cal.render(cfile)
+        if text != cfile.text:
+            err = FB.node_check(text, cfile.eol, cfile.enc)
+            if err:
+                print('\n!! calendar-ski.js: node --check не прошёл, изменения O-Time не записаны:\n%s' % err)
+            else:
+                FB.write_js(cfile.path, text, cfile.enc, cfile.eol)
+                changed.append(cfile.name)
+    return changed
+
+
 # ------------------------------------------------------------------- шаги
 
 def run_external(cmd, title):
@@ -2865,15 +3488,7 @@ def print_report(cal, rep):
                                              short(val) if val is not None else '—', why))
     if rep.https:
         print('\nhttp://orgeo.ru -> https://orgeo.ru: ссылок %d в %d записях' % (rep.https, rep.https_recs))
-    print('\n-- Новые записи (%d) --' % len(new))
-    for r in sorted(new, key=lambda r: (r.get('date'), r.id)):
-        print('+ ' + r.head() + '   [' + ', '.join(r.src) + ']')
-        for k in NEW_ORDER[4:]:
-            if r.get(k) is not None:
-                print('    %-9s %s' % (k + ':', short(r.get(k))))
-        for e in r.orgeo:
-            if e and e.area and e.area not in ('SPB', 'SAMARA', 'MSK'):
-                print('    ! место проведения по orgeo: %s' % e.addr)
+    print('\nНовых записей: %d' % len(new))
     blocked = [r for r in cal.recs if r.blocked]
     if blocked:
         n = sum(len(r.blocked) for r in blocked)
@@ -2983,6 +3598,8 @@ def main():
                          'Календарь «Малахита» (import_calendar_malakhit.py)')
         if {'osite', 'orgeo', 'reskeep', 'endreg', 'names'} & set(steps):
             step_sites(work, scope, steps, a.workers, a.verbose, os.path.join(src, 'starts.js'))
+        if 'otime' in steps:
+            step_otime(work, scope, a.workers, a.verbose)
         if 'ogps' in steps:
             cmd = [py, os.path.join(TOOLS, 'fill_ogps.py'), '--src', work, '--apply']
             if scope.kind == 'fresh':
