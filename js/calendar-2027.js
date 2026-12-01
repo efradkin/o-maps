@@ -172,7 +172,9 @@ let events2027 = [
         name: 'Горный кросс',
         type: 'ROGAINE',
         fmt: '5(4), 2',
-        start: 'GORNY_CROSS'
+        coord: [58.719448, 29.81505],
+        start: 'GORNY_CROSS',
+        reg: 'https://orgeo.ru/event/56721'
     },
     {
         id: 'SPB_20270508_1',

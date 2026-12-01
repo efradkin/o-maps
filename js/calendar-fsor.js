@@ -16524,6 +16524,7 @@ let fsorEvents = [
         name: 'Чемпионат России',
         bulletin: 'https://orgeo.ru/files/event/file/51213_8f4a2cb333.pdf',
         fmt: 'спринт, спринт-масстарт, эстафета 2х, эстафета 4х',
+        coord: [52.263466, 104.263321],
         link: [
             'https://o-baikal.ru/roc2026',
             'https://orgeo.ru/event/51213',
@@ -16546,7 +16547,8 @@ let fsorEvents = [
         o_gps: {
             '13': 25093,
             '14': 25097
-        }
+        },
+        endReg: '2026-05-07 16:00'
     },
     {
         id: 'MAJOR_20260513_1',
@@ -16668,6 +16670,7 @@ let fsorEvents = [
         bulletin: 'https://fsono.ru/dokument/260625CR00A52.pdf',
         type: 'VELO',
         fmt: 'многодневные, эстафета 2х',
+        coord: [56.329918, 44.009193],
         link: [
             'https://orgeo.ru/event/51805',
             'https://progorod33.ru/news/131062',
@@ -16684,7 +16687,8 @@ let fsorEvents = [
         o_gps: {
             '27-М': 25488,
             '27-Ж': 25489
-        }
+        },
+        endReg: '2026-06-22 23:55'
     },
     {
         id: 'MAJOR_20260627_2',
@@ -16788,6 +16792,7 @@ let fsorEvents = [
         name: 'Чемпионат России, лично-командные',
         type: 'VELO',
         fmt: 'спринт, лонг, эстафета 3х, масстарт',
+        coord: [55.92181, 37.364571],
         link: [
             'https://сшгорелова.рф/чемпионат-россии-химки-2026/',
             'https://orgeo.ru/event/53679',
@@ -16809,7 +16814,8 @@ let fsorEvents = [
             '05-Ж-2': 25886,
             '06-М': 25872,
             '06-Ж': 25874
-        }
+        },
+        endReg: '2026-08-31 23:55'
     },
     {
         id: 'MAJOR_20260903_1',

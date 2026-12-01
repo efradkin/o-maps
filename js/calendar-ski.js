@@ -472,7 +472,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 10, 5 свободный<br/>50М свободный<br/>30М, 30Ж свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный',
         coord: [60.153023, 30.55947],
-        link: 'https://vk.com/public207072134',
+        link: ['https://vk.com/public207072134', 'https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/'],
         reg: 'https://reg.o-time.ru/race/26082',
         start: 'SPORTDRIVE',
         price: 1,
@@ -774,7 +774,8 @@ let skiEvents = [
         place: 'Орехово, новый лыжный стадион Мультиспорт',
         type: 'SK_RACE',
         fmt: '51, 34, 13, 3, 0.8 свободный<br/>51М свободный<br/>34М, 34Ж свободный<br/>13М, 13Ж свободный<br/>3М (10-12), 3Ж (10-12) свободный<br/>3М (8-10), 3Ж (8-10) свободный<br/>0.8М (6-8), 0.8Ж (6-8) свободный',
-        link: 'https://vk.com/multsport',
+        coord: [60.460402, 30.316331],
+        link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/ski-marathon-nut-2026/rules.html'],
         reg: 'https://reg.o-time.ru/race/26098',
         owner: 'MULTSPORT',
         price: 1,
@@ -856,7 +857,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5 свободный<br/>10М(<60), 10Ж(<60) свободный<br/>5М(>60), 5Ж(>60) свободный',
         coord: [60.1792273, 30.5382775],
-        link: 'https://vk.com/club_llg',
+        link: ['https://vk.com/club_llg', 'http://ski-spb.ru/', 'https://vk.com/flgspb'],
         reg: 'https://reg.o-time.ru/race/26139',
         owner: 'KLLG',
         price: 1,
@@ -882,7 +883,9 @@ let skiEvents = [
         place: 'УТЦ Кавголово',
         type: 'SK_RACE',
         coord: [60.179197, 30.538292],
-        reg: 'https://reg.o-time.ru/race/26072'
+        reg: 'https://reg.o-time.ru/race/26072',
+        endReg: '2026-12-19',
+        price: 0
     },
     {
         id: 'SKI_20261222_1',

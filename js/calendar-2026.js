@@ -171,9 +171,11 @@ let events2026 = [
         ],
         type: 'SKI',
         fmt: 'маркир,классика',
+        coord: [60.456219, 30.287008],
         planner: 'SMNV_M',
         map: 'orekhovo_nyrkovo_winter_2012',
-        publish: 'https://vk.com/album-230167293_312356826'
+        publish: 'https://vk.com/album-230167293_312356826',
+        o_gps: 24119
     },
     {
         id: 'SPB_20260124_1',
@@ -251,6 +253,7 @@ let events2026 = [
         photo: 'https://vk.ru/album-154221178_310044732',
         type: 'SKI',
         fmt: 'лонг,эстафета',
+        coord: [60.460682, 30.307034],
         map: 'orekhovo_nyrkovo_winter_2012',
         publish: 'https://vk.com/album-230167293_312489606',
         planner: 'GRLNV'
@@ -341,6 +344,17 @@ let events2026 = [
         owner: 'SHRNN',
         map: 'tavrichesky_1998'
     },
+/*
+    {
+        id: 'SPB_20260212_1',
+        date: '2026-02-12',
+        endDate: '2026-02-20',
+        name: 'Профильная смена «Академии Талантов»',
+        place: 'ЗЦ ДЮТ «Зеркальный»',
+        type: 'SKI',
+        o_site: '260212_AT'
+    },
+*/
     {
         id: 'SPB_20260214_1',
         date: '2026-02-14',
@@ -352,6 +366,7 @@ let events2026 = [
         reg: 'http://o-reg.spb.ru/?filter[day_id]=1718',
         type: 'SKI',
         fmt: 'спринт',
+        coord: [60.24202, 29.133184],
         photo: 'https://vk.com/album-230167293_312624491',
         o_gps: 24256,
         map: 'zerkalny_2002',
@@ -389,6 +404,16 @@ let events2026 = [
         owner: 'SFSO_SPB'
     },
     {
+        id: 'SPB_20260215_3',
+        date: '2026-02-15',
+        name: 'Закрытые районные соревнования Невского района “Люди идут по свету»',
+        place: 'Невского района',
+        coord: [59.887016, 30.485521],
+        reg: 'https://orgeo.ru/event/50120',
+        endReg: '2026-02-13 21:00',
+        closed: true
+    },
+    {
         id: 'SPB_20260221_1',
         date: '2026-02-21',
         place: 'Орехово, ТБ Трансмост',
@@ -399,6 +424,7 @@ let events2026 = [
         o_site: '260221R',
         bulletin: 'https://o-site.spb.ru/_races/260221R/260221_info1.pdf',
         reg: 'https://orgeo.ru/event/48446',
+        link: 'https://orgeo.ru/event/50640',
         endReg: '2026-02-20 19:00',
         o_gps: 24300,
         map: 'lembolovo_orekhovo_peski_gk_2026',
@@ -472,6 +498,7 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/260228_ChiP/260301_info2_final3.pdf',
         type: 'SKI',
         fmt: 'масстарт',
+        coord: [60.460217, 30.298832],
         o_gps: 24341,
         map: 'orekhovo_nyrkovo_winter_2012',
         publish: 'https://vk.ru/album-230167293_312768846',
@@ -846,7 +873,7 @@ let events2026 = [
     {
         id: 'SPB_20260405_2',
         date: '2026-04-05',
-        name: 'Кубок Белых ночей №9',
+        name: 'Кубок Белых ночей №9,10',
         start: 'KBN',
         place: 'Болотная станция',
         fmt: 'классика',
@@ -854,6 +881,7 @@ let events2026 = [
         o_site: '260305_bn',
         bulletin: 'https://o-site.spb.ru/_races/260305_bn/260405_info.pdf',
         reg: 'https://orgeo.ru/event/51441',
+        link: 'https://orgeo.ru/event/51491',
         endReg: '2026-04-04 20:00',
         info: '<span class="restricted-text">Закрытый район.</span>',
         reskeep: 853,
@@ -880,6 +908,16 @@ let events2026 = [
             'МЭ': 24660,
             'М21К/М16/М50': 24643
         }
+    },
+    {
+        id: 'SPB_20260405_4',
+        date: '2026-04-05',
+        name: 'Закрытые районные соревнования Невского р-на по спортивному ориентированию',
+        place: 'Невского района',
+        coord: [59.887016, 30.485521],
+        reg: 'https://orgeo.ru/event/51456',
+        endReg: '2026-04-04 14:00',
+        closed: true
     },
     {
         id: 'SPB_20260407_1',
@@ -1800,6 +1838,14 @@ let events2026 = [
         owner: 'MULTSPORT'
     },
     {
+        id: 'SPB_20260530_5',
+        date: '2026-05-30',
+        name: 'Ориентирование трудовые резервы',
+        place: 'парк Сосновка',
+        coord: [60.029278, 30.353764],
+        reg: 'https://orgeo.ru/event/53364'
+    },
+    {
         id: 'SPB_20260531_1',
         date: '2026-05-31',
         name: 'Российский азимут',
@@ -1835,6 +1881,15 @@ let events2026 = [
         bulletin: 'https://orgeo.ru/files/event/file/53258_ade929c4fd.pdf',
         o_gps: 25214,
         map: 'razdolje_2022'
+    },
+    {
+        id: 'SPB_20260531_3',
+        date: '2026-05-31',
+        name: 'МО Новоизмайловское спортивное ориентирование',
+        place: 'парк АВИАТОРОВ',
+        fmt: 'спринт',
+        coord: [59.865173, 30.301865],
+        reg: 'https://orgeo.ru/event/53367'
     },
     {
         id: 'SPB_20260601_1',
@@ -1927,7 +1982,7 @@ let events2026 = [
         name: 'УТС ККП',
         place: 'Пруды',
         coord: [60.747391, 28.93955],
-        link: 'https://o-nw.ru/kkp',
+        link: ['https://o-nw.ru/kkp', 'https://orgeo.ru/event/53603'],
         reg: 'https://sportident.online/entry/?id=6852',
         video: [
             'https://www.youtube.com/watch?v=0PsRgupRTQQ',
@@ -2265,6 +2320,7 @@ let events2026 = [
         place: 'Мичуринское, Петриченко',
         coord: [60.590874, 29.885193],
         reg: 'https://orgeo.ru/event/54029',
+        link: 'https://orgeo.ru/event/54183',
         endReg: '2026-07-18 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/54029_dec17b7dd0.pdf',
         map: 'michurinskoe_2022'
@@ -3865,6 +3921,18 @@ let events2026 = [
         endReg: '2026-11-14 16:00',
         map: 'kudrovo_school_3_2024'
     },
+/*
+    {
+        id: 'SPB_20261115_4',
+        date: '2026-11-15',
+        name: 'Клубный кубок FOX CUP ARDF',
+        place: 'Аааааааа где я',
+        fmt: 'эстафета fox cup',
+        coord: [12.285121, 17.890026],
+        reg: 'https://orgeo.ru/event/56722',
+        endReg: '2026-11-14 17:00'
+    },
+*/
     {
         id: 'SPB_20261116_1',
         date: '2026-11-17',
@@ -3885,7 +3953,8 @@ let events2026 = [
         endReg: '2026-11-19',
         map: 'vyborg_saymenskie_dachi_2013',
         bulletin: 'https://o-site.spb.ru/_races/261121/261121_info.pdf',
-        owner: 'VYBORG'
+        owner: 'VYBORG',
+        o_gps: 26356
     },
     {
         id: 'SPB_20261121_2',

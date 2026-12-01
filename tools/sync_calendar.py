@@ -59,8 +59,10 @@ sync_calendar.py — получение и обновление записей �
      о-сайте больше нет, а событие orgeo из её reg ведёт на новую страницу;
   3. по дате и словам («уверенное совпадение», как в fill_ogps.py): даты
      события и записи пересекаются; общие значимые слова названия и места
-     (основы из 6 букв без служебных слов fill_ogps.STOP), вес слова — его
-     редкость в названиях и местах записей календаря; у лучшей записи совпало
+     (основы из 6 букв без служебных слов fill_ogps.STOP); сокращение «ЧиП»
+     считается эквивалентом полной формулировки «чемпионат и первенство» только
+     при совпадении места), вес слова — его редкость в названиях и местах записей
+     календаря; у лучшей записи совпало
      два слова или одно редкое (вес ≥ RARE_WEIGHT), а у следующей вес не больше
      половины. Места записи и события названы разными словами, а в названии
      совпало меньше двух слов — не совпадение. У многодневного события каждый
@@ -85,18 +87,19 @@ sync_calendar.py — получение и обновление записей �
   * перезаписываются значением источника:
       reg       o-site: ссылки «Заявка…» страницы (одна — строка, несколько —
                 массив); orgeo: ссылка на событие — только если reg пуст или
-                ведёт на список (orgeo.ru/event/organizer/…, …/index/…); если
-                reg ведёт на другую страницу — в отчёт. Ссылки на одно событие
-                orgeo в разной форме (номер/псевдоним, /info/, /participants/)
-                считаются одинаковыми;
+                ведёт на список (orgeo.ru/event/organizer/…, …/index/…). Если reg
+                содержит конкретную ссылку регистрации другого сервиса, ссылка
+                orgeo добавляется в link, а reg сохраняется. Ссылки на одно событие orgeo
+                в разной форме (номер/псевдоним, /info/, /participants/) считаются
+                одинаковыми;
       bulletin  «Информационный бюллетень» с наибольшим номером (как в
                 fill_bulletins.py, с раскладкой по записям серии); если в
                 записи массив бюллетеней — не заменяется, только в отчёт;
                 бюллетень orgeo заменяет только бюллетень orgeo: бюллетень
                 о-сайта (и любой другой) в записи остаётся;
-      endReg    по странице регистрации (шаг endreg, как в fill_end_reg.py);
-                срок позже последнего дня старта или разные сроки на разных
-                страницах — в отчёт, не пишется;
+      endReg    по странице регистрации и страницам сопоставленных событий orgeo
+                (шаг endreg, как в fill_end_reg.py); срок позже последнего дня
+                старта или разные сроки на разных страницах — в отчёт, не пишется;
       date, endDate  с o-site, иначе с orgeo (если событие orgeo короче
                 SERIES_DAYS и сопоставлено с одной записью; у записи с o_site
                 — только когда шаг osite тоже идёт); только в
@@ -229,9 +232,9 @@ import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не мен
     общие слова названия и места в тот же день);
   * не создаются, а выводятся в «Не созданы»: серии; старты без разобранной
     даты (с -v); когда нет файла calendar-YYYY.js; когда в названии и месте
-    нет значимых слов; когда в календаре в те же дни ±1 день есть запись с
-    общими словами (возможный дубль — например, «ЧиП СПб» и «Чемпионат и
-    Первенство Санкт-Петербурга»); события orgeo вне СПб/ЛО, Москвы/МО и
+    нет значимых слов; когда в календаре в те же дни ±1 день есть уверенное
+    совпадение по словам (возможные, но не уверенные совпадения выводятся в
+    «Проверить вручную», не блокируя создание); события orgeo вне СПб/ЛО, Москвы/МО и
     Самарской области по месту проведения (с -v); уровень «Всероссийские ФСОР»
     и названия с «Чемпионат/Кубок/Первенство … России», «Всероссийские»,
     «мира», «Европы» (такие записи ведутся в calendar-fsor.js/calendar-common.js);
@@ -1672,6 +1675,22 @@ def generic_reg(v):
     return not urls or all(ORGEO_GENERIC.search(u) and not orgeo_ref(u) for u in urls)
 
 
+def append_record_links(record, urls, why):
+    """Добавить ссылки в link, сохранив существующие значения и формат строки/массива."""
+    old = record.get('link')
+    links = [x for x in aslist(old) if x not in (None, '')]
+    known = {url_key(x) for x in links if isinstance(x, str)}
+    before = list(links)
+    for url in urls:
+        key = url_key(url)
+        if key not in known:
+            links.append(url)
+            known.add(key)
+    if links != before:
+        value = links[0] if len(links) == 1 and not isinstance(old, list) else links
+        record.set('link', value, why)
+
+
 def parse_orgeo_dates(s):
     s = s.strip()
     try:
@@ -1880,14 +1899,38 @@ class Report:
 
 # ------------------------------------------------------------------- сопоставление
 
+# «ЧиП» — устойчивое сокращение «чемпионат и первенство». В названиях
+# источников оно часто раскрыто полностью, поэтому добавляем общий маркер.
+# Он учитывается только при совпадении места, чтобы не связывать разные старты
+# одного чемпионата, проходящие в разных центрах.
+CHIP_TOKEN = '__championship_and_primary__'
+CHIP_ABBR = re.compile(r'(?<!\w)чи\s*п(?!\w)', re.I)
+CHIP_FULL = re.compile(r'\bчемпионат\b.*\bпервенств\w*|\bпервенств\w*.*\bчемпионат\b', re.I)
+
+
+def match_tokens(name, place=''):
+    tokens = set(OG.toks((name or '') + ' ' + (place or '')))
+    title = name or ''
+    if CHIP_ABBR.search(title) or CHIP_FULL.search(title):
+        tokens.add(CHIP_TOKEN)
+    return tokens
+
+
+def match_token_weight(cal, token):
+    # Синтетический маркер не должен считаться редким только потому, что его
+    # нет в частотном словаре. Его роль — подтвердить смысловое совпадение.
+    return 1.0 if token == CHIP_TOKEN else cal.W(token)
+
+
 def match_words(cal, pool, name, place, d0, d1, per_day=False, strict=False):
     """Записи из pool, уверенно совпавшие с событием по дате и словам.
     per_day — многодневное событие: уверенность проверяется для каждого дня отдельно;
     strict — общих слов в названии записи должно быть не меньше двух (страница-серия).
     -> (список записей, список «сомнительных» (запись, вес, слова))."""
-    et = OG.toks((name or '') + ' ' + (place or ''))
-    ent = OG.toks(name or '')
-    ept = OG.toks(place or '') - ent
+    et = match_tokens(name, place)
+    ent = match_tokens(name)
+    ept = OG.toks(place or '') - OG.toks(name or '')
+    event_place = OG.toks(place or '')
     if not et or not d0:
         return [], []
     byday = defaultdict(list)
@@ -1895,17 +1938,27 @@ def match_words(cal, pool, name, place, d0, d1, per_day=False, strict=False):
         if r.d0 and overlap(r.d0, r.d1, d0, d1):
             if per_day and not (d0 <= r.d0 and r.d1 <= d1):
                 continue            # многодневное событие: только записи внутри его дат
-            common = et & r.tok
-            if strict and len(common & r.ntok) < 2:
+            rname = r.get('name') or ''
+            rplace = r.get('place') or ''
+            rntok = match_tokens(rname)
+            rplace_tokens = OG.toks(rplace)
+            rtok = match_tokens(rname, rplace)
+            common = et & rtok
+            # ЧиП раскрываем в общий смысловой маркер только при совпадении
+            # конкретного места проведения.
+            if CHIP_TOKEN in common and not (event_place & rplace_tokens):
+                common.discard(CHIP_TOKEN)
+            if strict and len(common & rntok) < 2:
                 continue
-            rpt = OG.toks(r.get('place') or '') - r.ntok
-            if ept and rpt and not (ept & r.tok) and not (rpt & et) and len(et & r.ntok) < 2:
+            rpt = rplace_tokens - OG.toks(rname)
+            if ept and rpt and not (ept & rtok) and not (rpt & et) and len(et & rntok) < 2:
                 continue            # места разные, а название совпало слабо — скорее всего, другой старт
             if per_day and not (common & ent):
                 continue            # многодневное событие: нужно общее слово названия события
             if common:
                 key = r.d0 if per_day else None
-                byday[key].append((sum(cal.W(t) for t in common), r, common))
+                score = sum(match_token_weight(cal, t) for t in common)
+                byday[key].append((score, r, common))
     sure, maybe = [], []
     ids = {h[1].id for hits in byday.values() for h in hits}
     for key in list(byday):        # дочерние записи уступают «зонтику», если он тоже подходит
@@ -1915,7 +1968,10 @@ def match_words(cal, pool, name, place, d0, d1, per_day=False, strict=False):
     for hits in byday.values():
         hits.sort(key=lambda h: -h[0])
         score, r, common = hits[0]
-        strong = len(common) >= 2 or max(cal.W(t) for t in common) >= RARE_WEIGHT
+        strong = len(common) >= 2
+        weights = [match_token_weight(cal, t) for t in common if t != CHIP_TOKEN]
+        if not strong and weights:
+            strong = max(weights) >= RARE_WEIGHT
         unique = len(hits) == 1 or hits[1][0] <= score / 2
         if strong and unique:
             sure.append(r)
@@ -1925,21 +1981,33 @@ def match_words(cal, pool, name, place, d0, d1, per_day=False, strict=False):
 
 
 def near(cal, region, name, place, d0, d1):
-    """Записи региона в даты события ±1 день с общими словами — возможные дубли новой записи."""
-    et = OG.toks((name or '') + ' ' + (place or ''))
+    """Уверенные и возможные совпадения в календаре в даты события ±1 день.
+
+    Используются те же критерии, что и при сопоставлении источника с записью:
+    два общих слова или одно редкое, при этом лучший кандидат должен быть заметно
+    лучше следующего. Записи с собственными ссылками на O-Site/Orgeo не считаются
+    кандидатами: их идентичность уже задана ссылкой, а перекрёстные ссылки проверены
+    до вызова near(). Возвращает (уверенные записи, сомнительные кандидаты).
+    """
     a, b = d0 - dt.timedelta(days=1), d1 + dt.timedelta(days=1)
-    out = []
+    pool = []
     for r in cal.recs:
         if not r.d0 or (r.d1 - r.d0).days > UMBRELLA_DAYS:
             continue
-        if not in_region(r, region):
+        if not in_region(r, region) or not overlap(r.d0, r.d1, a, b):
             continue
-        if overlap(r.d0, r.d1, a, b):
-            c = et & r.tok
-            if c:
-                out.append((sum(cal.W(t) for t in c), r, sorted(c)))
-    out.sort(key=lambda x: -x[0])
-    return '; '.join('%s %s «%s» (%s)' % (r.id, r.get('date'), r.get('name'), ','.join(c)) for _, r, c in out[:3])
+        if r.get('o_site') or any(orgeo_ref(u) for u in aslist(r.get('reg')) if isinstance(u, str)):
+            continue
+        pool.append(r)
+    return match_words(cal, pool, name, place, a, b)
+
+
+def near_text(hits):
+    """Краткое описание кандидатов near() для отчёта."""
+    return '; '.join('%s %s «%s» (%.1f: %s)' % (
+        r.id, r.get('date'), r.get('name'), score,
+        ','.join('ЧиП' if w == CHIP_TOKEN else w for w in words))
+        for r, score, words in hits[:3])
 
 
 def no_words(name, place):
@@ -2055,9 +2123,16 @@ def link_osite(cal, events, orgeo_events, rep, scope):
         if not why and no_words(ev.name, ev.place):
             why = 'в названии и месте нет значимых слов — проверьте, нет ли старта в календаре'
         if not why:
-            dup = near(cal, 'SPB', ev.name, ev.place, ev.d0, ev.d1)
-            if dup:
-                why = 'возможно, это %s — впишите o_site или создайте запись вручную' % dup
+            sure, maybe = near(cal, 'SPB', ev.name, ev.place, ev.d0, ev.d1)
+            if sure:
+                r = sure[0]
+                common = OG.toks((ev.name or '') + ' ' + (ev.place or '')) & r.tok
+                score = sum(cal.W(t) for t in common)
+                dup = near_text([(r, score, sorted(common))])
+                why = 'уверенное совпадение по дате и словам с %s — впишите o_site в существующую запись' % dup
+            elif maybe:
+                rep.manual('o-site %s %s «%s»: возможный дубль: %s; новая запись будет создана' % (
+                    ev.id, ev.d0, ev.name, near_text(maybe)))
         if why:
             rep.notnew.append('o-site %s %s «%s»: %s' % (ev.id, ev.d0, ev.name, why))
             continue
@@ -2071,8 +2146,9 @@ def link_osite(cal, events, orgeo_events, rep, scope):
 def link_orgeo(cal, events, rep, scope):
     by_ref = defaultdict(list)
     for r in cal.recs:
-        for u in aslist(r.get('reg')):
-            ref = orgeo_ref(u)
+        # Orgeo может быть ссылкой регистрации (reg) или информационной ссылкой (link).
+        for u in aslist(r.get('reg')) + aslist(r.get('link')):
+            ref = orgeo_ref(u) if isinstance(u, str) else None
             if ref:
                 by_ref[ref].append(r)
     by_osite = defaultdict(list)
@@ -2171,10 +2247,16 @@ def link_orgeo(cal, events, rep, scope):
         if no_words(ev.name, ev.place):
             rep.notnew.append(tag + ': в названии и месте нет значимых слов — проверьте, нет ли старта в календаре')
             continue
-        dup = near(cal, area, ev.name, ev.place, ev.d0, ev.d1)
-        if dup:
-            rep.notnew.append(tag + ': возможно, это %s — впишите reg или создайте запись вручную' % dup)
+        sure, maybe = near(cal, area, ev.name, ev.place, ev.d0, ev.d1)
+        if sure:
+            r = sure[0]
+            common = OG.toks((ev.name or '') + ' ' + (ev.place or '')) & r.tok
+            score = sum(cal.W(t) for t in common)
+            dup = near_text([(r, score, sorted(common))])
+            rep.notnew.append(tag + ': уверенное совпадение по дате и словам с %s — впишите reg в существующую запись' % dup)
             continue
+        if maybe:
+            rep.manual(tag + ': возможный дубль: %s; новая запись будет создана' % near_text(maybe))
         r = cal.new_record(fn, dict(date=ev.d0.isoformat(),
                                     endDate=ev.d1.isoformat() if ev.d1 != ev.d0 else None,
                                     name=ev.name), 'orgeo ' + ev.id)
@@ -2231,11 +2313,18 @@ def merge(cal, osite_events, rep, scope):
         if ev and ev.regs and not series:
             r.set('reg', ev.regs[0] if len(ev.regs) == 1 else list(ev.regs), tag_os)
         elif ogs:
-            known = {ref for u in aslist(r.get('reg')) for ref in [orgeo_ref(u)] if ref}
+            reg_refs = {ref for u in aslist(r.get('reg')) for ref in [orgeo_ref(u)] if ref}
+            link_refs = {ref for u in aslist(r.get('link')) for ref in [orgeo_ref(u)] if ref}
+            known = reg_refs | link_refs
             if not any(e.refs & known for e in ogs):
                 if generic_reg(r.get('reg')):
                     urls = [e.url() for e in ogs]
                     r.set('reg', urls[0] if len(urls) == 1 else urls, tag_og)
+                elif not reg_refs:
+                    # В reg уже стоит конкретная регистрационная ссылка другого
+                    # сервиса (O-Reg, BuyRun и т.п.). Сохраняем её, а Orgeo
+                    # добавляем как информационную ссылку в link.
+                    append_record_links(r, [e.url() for e in ogs], tag_og + ', информационная ссылка')
                 else:
                     rep.manual('%s: reg %s, а событие orgeo — %s' % (
                         r.head(), short(r.get('reg')), ', '.join(e.url() for e in ogs)))
@@ -2675,10 +2764,10 @@ def link_reskeep(cal, events, rep, scope, fetcher=None, workers=2):
 
 
 def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
-    """endReg по страницам регистрации из reg (как fill_end_reg.py)."""
+    """endReg по страницам регистрации и сопоставленным событиям Orgeo."""
     tasks = []
     for r in cal.recs:
-        if not r.d0 or not r.get('reg') or not scope.hits(r.d0, r.d1):
+        if not r.d0 or not scope.hits(r.d0, r.d1):
             continue
         links = []
         for u in aslist(r.get('reg')):
@@ -2687,16 +2776,17 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
             site, _ = FE.classify(u)
             if site:
                 links.append((site, u.strip()))
-        if links:
-            tasks.append((r, links))
+        ogs = [e for e in r.orgeo if e and e.page]
+        if links or ogs:
+            tasks.append((r, links, ogs))
     need = []
-    for r, links in tasks:
+    for r, links, ogs in tasks:
         for site, u in links:
             ref = orgeo_ref(u) if site['name'] == 'Orgeo' else None
             if not (ref and orgeo_by_ref.get(ref) and orgeo_by_ref[ref].page):
                 need.append(u)
     pages = fetcher.many(need, 'utf-8', workers, 'страницы регистрации')
-    for r, links in tasks:
+    for r, links, ogs in tasks:
         values, errors = {}, []
         for site, u in links:
             ref = orgeo_ref(u) if site['name'] == 'Orgeo' else None
@@ -2713,6 +2803,14 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
                     values.setdefault(FE.normalize(*f), []).append(u)
                 except ValueError:
                     pass
+        # Orgeo может быть информационной ссылкой в link, а reg — на BuyRun.
+        # Срок регистрации всё равно берём со страницы сопоставленного события.
+        for ev in ogs:
+            for f in ev.endreg:
+                try:
+                    values.setdefault(FE.normalize(*f), []).append(ev.url())
+                except ValueError:
+                    pass
         if len(values) > 1:
             rep.manual('%s: разные сроки заявок: %s' % (r.head(), ' | '.join(
                 '%s ← %s' % (v, ', '.join(dict.fromkeys(us))) for v, us in sorted(values.items()))))
@@ -2725,7 +2823,6 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
             rep.manual('%s: окончание заявок %s позже последнего дня старта %s — не записано' % (r.head(), v, last))
             continue
         r.set('endReg', v, 'endreg ' + values[v][0])
-
 
 
 # ------------------------------------------------------------------- O-Time
@@ -3480,12 +3577,7 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
 def print_report(cal, rep):
     upd = [r for r in cal.recs if r.log]
     new = [r for f in cal.files.values() for r in f.new]
-    print('\n-- Обновлены записи (%d) --' % len(upd))
-    for r in sorted(upd, key=lambda r: (r.get('date') or '', r.id)):
-        print(r.head())
-        for k, old, val, why in r.log:
-            print('    %-9s %s → %s   [%s]' % (k + ':', short(old) if old is not None else '—',
-                                             short(val) if val is not None else '—', why))
+    print('\nОбновлены записи: %d' % len(upd))
     if rep.https:
         print('\nhttp://orgeo.ru -> https://orgeo.ru: ссылок %d в %d записях' % (rep.https, rep.https_recs))
     print('\nНовых записей: %d' % len(new))
