@@ -1208,8 +1208,8 @@ let events2024 = [
         name: 'Рогейн Hard rogaine',
         place: 'Моторное',
         type: 'ROGAINE',
-        reg: 'http://reg.o-time.ru/race/24343',
         fmt: '6(5), 3',
+        o_time: 24343,
         start: 'HARD',
         o_site: '240601hr'
     },
@@ -1265,7 +1265,7 @@ let events2024 = [
         name: 'Hard Adventure Summer Fest',
         type: 'ROGAINE',
         fmt: '3 / 6',
-        link: 'https://reg.o-time.ru/race/24343',
+        o_time: 24343,
         res: 'https://vk.com/wall-163764238_11599',
         o_gps: 19630,
         map: 'vorobjevo_bn_2013'
@@ -1755,8 +1755,8 @@ let events2024 = [
         name: 'Рогейн Hard Adventure',
         place: 'Кузнечное, оз Ястребиное',
         type: 'ROGAINE',
-        reg: 'http://reg.o-time.ru/race/24357',
         fmt: '6 вело, 4',
+        o_time: 24357,
         start: 'HARD',
         o_site: '240818r',
         o_gps: {

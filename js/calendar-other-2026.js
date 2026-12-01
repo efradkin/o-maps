@@ -180,12 +180,12 @@ let otherEvents2026 = [
     place: 'Гарболово',
     name: 'Быстрый Лис',
     link: 'https://vk.com/sport_v_garbolovo',
-    reg: 'https://reg.o-time.ru/race/26099',
     type: 'SK_RACE',
     fmt: '50 classic',
     owner: 'GARBOLOVO',
     track: 'garbolovo_master_ski',
     coord: [60.338019, 30.500704],
+    o_time: 26099,
     map: 'garbolovo_zmeinoe_2022'
 },
 {

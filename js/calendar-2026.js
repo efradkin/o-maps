@@ -2076,7 +2076,6 @@ let events2026 = [
         place: 'Ладожское оз',
         link: 'http://hardadventure.ru/ladoga2026',
         o_site: '260627r',
-        reg: 'http://reg.o-time.ru/race/26238',
         info: '<a href="https://o-route.ru/events/ladoga-2026">Пути участников</a>.',
         photo: [
             'https://vk.ru/album-163764238_311421620',
@@ -2087,6 +2086,7 @@ let events2026 = [
         o_gps: 25504,
         type: ['ROGAINE','WATER'],
         fmt: '12, 6, 4',
+        o_time: 26238,
         map: 'kuznechnoe_hard_2024',
         start: 'HARD'
     },
@@ -2455,9 +2455,9 @@ let events2026 = [
         place: 'Воробьево оз',
         name: 'HARD ROGAINE | SWAMP',
         fmt: '5(4)',
+        o_time: 26544,
         type: 'ROGAINE',
         link: 'https://hardadventure.ru/swamp2026',
-        reg: 'https://reg.o-time.ru/race/26544',
         info: '<a href="https://o-route.ru/events/hard-vorobevo-2026">Пути участников</a>.',
         photo: [
             'https://vk.ru/album-163764238_311700800',
@@ -3669,9 +3669,9 @@ let events2026 = [
         place: 'Лемболово',
         name: 'HARD-Rogaine | Night',
         fmt: '3',
+        o_time: 26636,
         type: 'ROGAINE',
         link: 'https://hardadventure.ru/night2026',
-        reg: 'https://reg.o-time.ru/race/26636',
         endReg: '2026-10-28',
         map: 'lembolovo_hard_rogaine_2023',
         start: 'HARD',

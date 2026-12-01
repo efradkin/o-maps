@@ -4337,7 +4337,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.769496, 37.935015],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         owner: "CLEVER_MSK"
     },

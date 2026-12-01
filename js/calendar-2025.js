@@ -1660,13 +1660,13 @@ let events2025 = [
         place: 'Ладожское оз',
         o_site: '250628r',
         link: 'http://hardadventure.ru/ladoga2025',
-        reg: 'http://reg.o-time.ru/race/25005',
         res: 'http://hardrogaine.ru/2025/HR_Ladoga_2025_results.htm',
         type: [
             'ROGAINE',
             'WATER'
         ],
         fmt: '4,6,12',
+        o_time: 25005,
         o_gps: 22978,
         map: 'kuznechnoe_hard_2024',
         start: 'HARD'
@@ -1950,9 +1950,9 @@ let events2025 = [
         place: 'Яппиля',
         name: 'HARD ROGAINE | SWAMP',
         fmt: '4',
+        o_time: 25450,
         type: 'ROGAINE',
         link: 'https://hardadventure.ru/swamp2025',
-        reg: 'https://reg.o-time.ru/race/25450',
         res: 'https://hardrogaine.ru/2025/HR_Swamp_results.htm',
         o_gps: 23251,
         photo: [

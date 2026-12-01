@@ -1,5 +1,1322 @@
 let skiEvents = [
     {
+        id: 'SKI_20250104_1',
+        date: '2025-01-04',
+        name: 'Зимний фестиваль УТЦ Кавголово',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '2, 1.1',
+        o_time: 25174,
+        link: 'https://vk.com/utclesgaft'
+    },
+    {
+        id: 'SKI_20250104_2',
+        date: '2025-01-04',
+        name: 'Новогодняя гонка КЛЛГ (КЛ)',
+        place: 'п. Гарболово',
+        type: 'SK_RACE',
+        fmt: '9, 5.4 классика',
+        o_time: 25036,
+        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250106_1',
+        date: '2025-01-06',
+        name: 'Первенство Санкт-Петербурга (спринт КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25171,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250106_2',
+        date: '2025-01-06',
+        name: 'Чемпионат Санкт-Петербурга (спринт КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25170,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250106_3',
+        date: '2025-01-06',
+        name: '"Открытие зимнего сезона" на НАШЕЙ ТРАССЕ',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '6.4, 3.2, 1.8, 1, 0.5',
+        o_time: 25046,
+        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20250107_1',
+        date: '2025-01-07',
+        name: 'Лыжный Ретро-забег',
+        place: 'п. Токсово, СКА',
+        type: 'SK_RACE',
+        fmt: '4.5, 3',
+        o_time: 25104,
+        link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250108_1',
+        date: '2025-01-08',
+        name: 'Чемпионат Санкт-Петербурга (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10 свободный',
+        o_time: 25169,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250108_2',
+        date: '2025-01-08',
+        name: 'Рождественская гонка (масс-старт, СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5',
+        o_time: 25105,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg']
+    },
+    {
+        id: 'SKI_20250109_1',
+        date: '2025-01-09',
+        name: 'Приз зимних каникул (ЛО)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3',
+        o_time: 25178
+    },
+    {
+        id: 'SKI_20250111_1',
+        date: '2025-01-11',
+        name: 'Первенство Санкт-Петербурга (спринт СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25173,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250112_1',
+        date: '2025-01-12',
+        name: 'Первенство Санкт-Петербурга (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3 свободный',
+        o_time: 25172,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250115_1',
+        date: '2025-01-15',
+        name: 'Кубок МО г. Зеленогорск',
+        place: 'г.Зеленогорск',
+        type: 'SK_RACE',
+        o_time: 25229
+    },
+    {
+        id: 'SKI_20250115_2',
+        date: '2025-01-15',
+        name: 'Олимпийские надежды (ЛО) КЛ',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5',
+        o_time: 25227
+    },
+    {
+        id: 'SKI_20250115_3',
+        date: '2025-01-15',
+        name: 'Вечерняя гонка Mass sport - этап #1 (СВ)',
+        place: 'п. Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '6, 3, 1 свободный',
+        o_time: 25072,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250116_1',
+        date: '2025-01-16',
+        name: 'Олимпийские надежды (ЛО) СВ',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10',
+        o_time: 25179
+    },
+    {
+        id: 'SKI_20250118_1',
+        date: '2025-01-18',
+        name: 'Региональные соревнования "Олимпийские надежды" (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3 классика',
+        o_time: 25206,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250118_2',
+        date: '2025-01-18',
+        name: 'Лыжная гонка Прорыв Sport Drive',
+        place: 'п. Орехово, лыжный стадион',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 3',
+        o_time: 25079,
+        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/', 'https://vk.com/public207072134'],
+        start: 'SPORTDRIVE'
+    },
+    {
+        id: 'SKI_20250119_1',
+        date: '2025-01-19',
+        name: 'Лыжые гонки на Кубок Губернатора Санкт-Петербурга',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 25220,
+        link: ['https://vk.com/spbrun_run', 'https://web.telegram.org/a/#-1001881473922'],
+        start: 'SPBRUN'
+    },
+    {
+        id: 'SKI_20250119_2',
+        date: '2025-01-19',
+        name: 'Лыжная гонка «Игора Драйв» #2',
+        place: 'д. Новожилово, Приозерское ш. д.3 к.2',
+        type: 'SK_RACE',
+        fmt: '25, 20, 15, 10, 5, 2',
+        o_time: 25069,
+        link: ['https://drive-igora.ru/', 'https://vk.com/igoradrive']
+    },
+    {
+        id: 'SKI_20250119_3',
+        date: '2025-01-19',
+        name: 'Куйвозовская лыжня',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5',
+        o_time: 25050,
+        link: 'https://vk.com/sport_v_garbolovo',
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20250119_4',
+        date: '2025-01-19',
+        name: '"Гонка памяти" тренера Пшеничникова А.А.',
+        place: 'д. Липово, биатлонный комплекс МАОУ ДО СКК',
+        type: 'SK_RACE',
+        fmt: '9, 4.5, 3, 0.8',
+        o_time: 25013
+    },
+    {
+        id: 'SKI_20250125_1',
+        date: '2025-01-25',
+        name: 'Региональные соревнования "Спринт на Неве"',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 25219,
+        link: ['https://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250126_1',
+        date: '2025-01-26',
+        name: 'Региональные соревнования "Олимпийские надежды" (Спринт)',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 25207,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250126_2',
+        date: '2025-01-26',
+        name: 'Ореховская Дюжина - Мультиспорт (1.3,5,12.8 и 26 км СВ)',
+        place: 'п. Орехово',
+        type: 'SK_RACE',
+        fmt: '26, 12.8, 5, 1.3',
+        o_time: 25061,
+        link: ['https://www.multsport.ru/starts/orehovo-12km25/rules.html', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        owner: 'MULTSPORT'
+    },
+    {
+        id: 'SKI_20250126_3',
+        date: '2025-01-26',
+        name: 'Лыжный фестиваль СПБ среди спортсменов-любителей КЛЛГ (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 4.5 свободный',
+        o_time: 25037,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250127_1',
+        date: '2025-01-27',
+        name: 'Лыжный фестиваль СПБ среди спортсменов-любителей КЛЛГ (КЛ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5, 4.5 классика',
+        o_time: 25038,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250129_1',
+        date: '2025-01-29',
+        name: 'Вечерняя гонка Mass sport - этап #2 (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 1 свободный',
+        o_time: 25073,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250201_1',
+        date: '2025-02-01',
+        name: 'TOKSOVOCUP (СВ)',
+        place: 'г/к Охта парк',
+        type: 'SK_RACE',
+        o_time: 25033,
+        link: 'https://vk.com/toksovocup'
+    },
+    {
+        id: 'SKI_20250202_1',
+        date: '2025-02-02',
+        name: 'TOKSOVOCUP (КЛ)',
+        place: 'г/к Охта парк',
+        type: 'SK_RACE',
+        o_time: 25034,
+        link: 'https://vk.com/toksovocup'
+    },
+    {
+        id: 'SKI_20250204_1',
+        date: '2025-02-04',
+        name: 'Олимпийские надежды II этап ЛО (КЛ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '5, 3 классика',
+        o_time: 25254
+    },
+    {
+        id: 'SKI_20250205_1',
+        date: '2025-02-05',
+        name: 'Олимпийские надежды II этап ЛО (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '5, 3 свободный',
+        o_time: 25239
+    },
+    {
+        id: 'SKI_20250208_1',
+        date: '2025-02-08',
+        name: 'Лыжня России в Петроградском районе',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        fmt: '4, 1.2',
+        o_time: 25247
+    },
+    {
+        id: 'SKI_20250208_2',
+        date: '2025-02-08',
+        name: 'Лыжня России в Курортном районе',
+        place: 'г. Сестрорецк',
+        type: 'SK_RACE',
+        fmt: '2.025, 1, 0.5',
+        o_time: 25244,
+        link: 'https://vk.com/cfksizkurort'
+    },
+    {
+        id: 'SKI_20250208_3',
+        date: '2025-02-08',
+        name: 'Лыжня России в СПб и ЛО - "гонка сильнейших"',
+        place: 'д. Новожилово, Приозерское ш. д.3 к.2',
+        type: 'SK_RACE',
+        fmt: '10, 5',
+        o_time: 25236,
+        link: ['http://xn--f1aeajlgnja8g0b.xn--p1ai/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250208_4',
+        date: '2025-02-08',
+        name: 'OREKHOVO CUP 2025 (SPORT DRIVE) СВ',
+        place: 'п. Орехово, лыжный стадион',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 3',
+        o_time: 25081,
+        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-orekhovo-cup-2025/', 'https://vk.com/public207072134'],
+        start: 'SPORTDRIVE'
+    },
+    {
+        id: 'SKI_20250208_5',
+        date: '2025-02-08',
+        name: 'Марафон памяти Майданова',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '49, 28, 14',
+        o_time: 25051,
+        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20250208_6',
+        date: '2025-02-08',
+        name: 'Лыжный марафон «Суворовский зачет» (СВ)',
+        place: 'п. Гарболово',
+        type: 'SK_RACE',
+        fmt: '49, 28, 14 свободный',
+        o_time: 25048,
+        link: 'https://vk.com/public217531490'
+    },
+    {
+        id: 'SKI_20250209_1',
+        date: '2025-02-09',
+        name: 'ПЕРВЕНСТВО ГБУ СШ КРАСНОСЕЛЬСКОГО РАЙОНА (КЛ)',
+        place: 'п. Можайский',
+        type: 'SK_RACE',
+        fmt: '5, 3, 1 классика',
+        o_time: 25255,
+        link: ['http://sh.krsl.gov.spb.ru/', 'https://vk.com/shkrsl']
+    },
+    {
+        id: 'SKI_20250209_2',
+        date: '2025-02-09',
+        name: 'Соревнования "Гонка памяти" КЛЛГ (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 6, 4.5, 4 свободный',
+        o_time: 25039,
+        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250212_1',
+        date: '2025-02-12',
+        name: 'Вечерняя гонка Mass sport - этап #3 (КЛ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '6, 3, 1 классика',
+        o_time: 25074,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250213_1',
+        date: '2025-02-13',
+        name: 'Лыжная гонка «Игора Драйв» #1',
+        place: 'д. Новожилово, Приозерское ш. д.3 к.2',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 2',
+        o_time: 24623,
+        link: ['https://drive-igora.ru/', 'https://vk.com/igoradrive']
+    },
+    {
+        id: 'SKI_20250215_1',
+        date: '2025-02-15',
+        name: 'Кубок памяти друзей, памяти П.С. Морщинина',
+        place: 'п. Можайский',
+        type: 'SK_RACE',
+        fmt: '9, 6, 3',
+        o_time: 25242
+    },
+    {
+        id: 'SKI_20250215_2',
+        date: '2025-02-15',
+        name: 'Фестиваль Выборгская лыжня (СВ)',
+        place: 'Кировские Дачи',
+        type: 'SK_RACE',
+        fmt: '30, 10, 5, 1, 0.2 свободный',
+        o_time: 25017,
+        link: 'https://vk.com/tour_de_vyborg'
+    },
+    {
+        id: 'SKI_20250216_1',
+        date: '2025-02-16',
+        name: 'GARBOSKI (СВ)',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '14, 7, 3, 1, 0.5 свободный',
+        o_time: 25052,
+        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20250216_2',
+        date: '2025-02-16',
+        name: 'Фестиваль Выборгская лыжня (КЛ)',
+        place: 'Кировские Дачи',
+        type: 'SK_RACE',
+        fmt: '50, 10 классика',
+        o_time: 25018,
+        link: 'https://vk.com/tour_de_vyborg'
+    },
+    {
+        id: 'SKI_20250219_1',
+        date: '2025-02-19',
+        name: 'Лыжная гонка «Игора Драйв» #3',
+        place: 'д. Новожилово, Приозерское ш. д.3 к.2',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5, 2',
+        o_time: 25070,
+        link: ['https://drive-igora.ru/', 'https://vk.com/igoradrive']
+    },
+    {
+        id: 'SKI_20250220_1',
+        date: '2025-02-20',
+        name: 'Межмуниципальные соревнования Гонка памяти Героев Советского Союза',
+        place: 'г. Зеленогорск',
+        type: 'SK_RACE',
+        fmt: '5, 3',
+        o_time: 25223,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250222_1',
+        date: '2025-02-22',
+        name: 'Лыжня Лисьего Носа 2025',
+        place: 'Приморское шоссе 4А',
+        type: 'SK_RACE',
+        fmt: '3, 1',
+        o_time: 25275
+    },
+    {
+        id: 'SKI_20250222_2',
+        date: '2025-02-22',
+        name: 'Межмуниципальные соревнования памяти ЗТР СССР А.А.Дмитриева (КЛ)',
+        place: 'п. Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1 классика',
+        o_time: 25256,
+        link: ['http://ski-spb.ru', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250222_3',
+        date: '2025-02-22',
+        name: 'Лыжные гонки на Кубок Губернатора Санкт-Петербурга',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 25221
+    },
+    {
+        id: 'SKI_20250222_4',
+        date: '2025-02-22',
+        name: 'Выборгский лыжный марафон',
+        place: 'г. Выборг',
+        type: 'SK_RACE',
+        fmt: '30, 10, 5, 1, 0.5',
+        o_time: 25053,
+        link: 'https://vk.com/vyborgmarathon'
+    },
+    {
+        id: 'SKI_20250223_1',
+        date: '2025-02-23',
+        name: 'Лыжная гонка на призы "Дудергофских медведей"',
+        place: 'п. Можайский',
+        type: 'SK_RACE',
+        fmt: '0.5, 1, 2, 3',
+        coord: [59.69218, 30.123416],
+        o_time: 25272,
+        link: 'https://vk.com/dudergof_bear'
+    },
+    {
+        id: 'SKI_20250223_2',
+        date: '2025-02-23',
+        name: 'Лыжная гонка "Альпинистский лыжный марафон" (СВ)',
+        place: 'п. Токсово, СКА',
+        type: 'SK_RACE',
+        fmt: '30, 22.5, 15 свободный',
+        o_time: 25106,
+        link: ['http://www.fasl.ru/contest/n559/', 'https://vk.com/alpskispb']
+    },
+    {
+        id: 'SKI_20250223_3',
+        date: '2025-02-23',
+        name: 'Лыжная гонка "Фонтаны"',
+        place: 'г. Петрозаводск, лыжная трасса Фонтаны',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 2',
+        o_time: 25057,
+        link: 'https://vk.com/skilab10'
+    },
+    {
+        id: 'SKI_20250223_4',
+        date: '2025-02-23',
+        name: 'Лыжный марафон "Быстрый лис" (КЛ)',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '50, 25, 12.5 классика',
+        o_time: 25054,
+        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20250226_1',
+        date: '2025-02-26',
+        name: 'Вечерняя гонка Mass sport - этап #4 (СВ)',
+        place: 'п. Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5, 1 свободный',
+        o_time: 25075,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250227_1',
+        date: '2025-02-27',
+        name: 'Региональные соревнования "Олимпийские надежды" (ЭСТ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25265,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250301_1',
+        date: '2025-03-01',
+        name: 'Сертоловская лыжня - 2025',
+        place: 'г. Сертолово',
+        type: 'SK_RACE',
+        fmt: '3, 1',
+        o_time: 25282,
+        link: 'https://vk.com/sdc_visota_sertolovo'
+    },
+    {
+        id: 'SKI_20250301_2',
+        date: '2025-03-01',
+        name: 'Первенство спортивной школы по лыжным гонкам. 2 этап',
+        place: 'УСБ СШОР по ЛВС',
+        type: 'SK_RACE',
+        coord: [60.075954, 30.276791],
+        o_time: 25277,
+        link: 'https://vk.com/pargolovo_ski_spb'
+    },
+    {
+        id: 'SKI_20250301_3',
+        date: '2025-03-01',
+        name: 'Фестиваль Ореховская Лыжня (СВ)',
+        place: 'п. Орехово',
+        type: 'SK_RACE',
+        fmt: '28, 14, 5, 1.2 свободный',
+        o_time: 25062,
+        link: ['https://www.multsport.ru/starts/oreh-ski-2025/', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        owner: 'MULTSPORT'
+    },
+    {
+        id: 'SKI_20250302_1',
+        date: '2025-03-02',
+        name: 'Бугровская лыжня 2025',
+        place: 'д. Мистолово, г/к Охта Парк',
+        type: 'SK_RACE',
+        fmt: '3, 1, 0.5',
+        o_time: 25284
+    },
+    {
+        id: 'SKI_20250302_2',
+        date: '2025-03-02',
+        name: 'Фестиваль Ореховская Лыжня (КЛ)',
+        place: 'п. Орехово',
+        type: 'SK_RACE',
+        fmt: '28, 14, 5, 1.3 классика',
+        o_time: 25063,
+        link: ['https://www.multsport.ru/starts/oreh-ski-2025/', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        owner: 'MULTSPORT'
+    },
+    {
+        id: 'SKI_20250304_1',
+        date: '2025-03-04',
+        name: 'ЭСТАФЕТА ПОКОЛЕНИЙ',
+        place: 'г. Зеленогорск',
+        type: 'SK_RACE',
+        coord: [60.195194, 29.717516],
+        o_time: 25293,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250305_1',
+        date: '2025-03-05',
+        name: 'Открытые областные соревнования среди обучающихся по лыжным гонкам, посвящённые памяти Олимпийского чемпиона Е.П.Беляева',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25276
+    },
+    {
+        id: 'SKI_20250305_2',
+        date: '2025-03-05',
+        name: 'Вечерняя гонка Mass sport - этап #5 (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 1 классика',
+        o_time: 25076,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250308_1',
+        date: '2025-03-08',
+        name: 'Лыжный марафон OREKHOVO SKI 2025 (SPORT DRIVE) СВ',
+        place: 'п. Орехово, лыжный стадион',
+        type: 'SK_RACE',
+        fmt: '50, 30, 10, 5',
+        o_time: 25083,
+        link: ['https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/', 'https://vk.com/public207072134'],
+        start: 'SPORTDRIVE'
+    },
+    {
+        id: 'SKI_20250308_2',
+        date: '2025-03-08',
+        name: 'Карельский лыжный марафон «Фонтаны» (СВ)',
+        place: 'Петрозаводск',
+        type: 'SK_RACE',
+        fmt: '50, 25, 12.5 свободный',
+        o_time: 25028,
+        link: 'https://vk.com/fontanmarathon'
+    },
+    {
+        id: 'SKI_20250309_1',
+        date: '2025-03-09',
+        name: 'Карельский лыжный марафон "Фонтаны" Дети',
+        place: 'Петрозаводск',
+        type: 'SK_RACE',
+        fmt: '3, 2, 1, 0.5',
+        o_time: 25264,
+        link: 'https://vk.com/fontanmarathon'
+    },
+    {
+        id: 'SKI_20250309_2',
+        date: '2025-03-09',
+        name: 'Лыжные гонки на Кубок Губернатора Санкт-Петербурга',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 25222,
+        link: ['https://vk.com/spbrun_run', 'https://web.telegram.org/a/#-1001881473922'],
+        start: 'SPBRUN'
+    },
+    {
+        id: 'SKI_20250309_3',
+        date: '2025-03-09',
+        name: 'Карельский лыжный марафон «Фонтаны» (КЛ)',
+        place: 'Петрозаводск',
+        type: 'SK_RACE',
+        fmt: '50, 25, 12.5 классика',
+        o_time: 25029,
+        link: 'https://vk.com/fontanmarathon'
+    },
+    {
+        id: 'SKI_20250311_1',
+        date: '2025-03-11',
+        name: 'Первенство Санкт-Петербурга масс-старт (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '20, 15, 10, 5 свободный',
+        o_time: 25305,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250311_2',
+        date: '2025-03-11',
+        name: 'Лыжная гонка «Игора Драйв» #4',
+        place: 'д. Новожилово, Приозерское ш. д.3 к.2',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5, 2',
+        o_time: 25071,
+        link: ['https://drive-igora.ru/', 'https://vk.com/igoradrive']
+    },
+    {
+        id: 'SKI_20250312_1',
+        date: '2025-03-12',
+        name: 'Первенство Санкт-Петербурга (см. эстафеты)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25279,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250313_1',
+        date: '2025-03-13',
+        name: 'Чемпионат Санкт-Петербурга (Спринт СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25311,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250314_1',
+        date: '2025-03-14',
+        name: 'Чемпионат Санкт-Петербурга (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '20, 15 свободный',
+        o_time: 25280,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250315_1',
+        date: '2025-03-15',
+        name: 'Гонка памяти ОЧ по лыжным гонкам Е.П. Беляева',
+        place: 'п. Токсово, база Динамо',
+        type: 'SK_RACE',
+        fmt: '5.2, 3.9',
+        o_time: 25294
+    },
+    {
+        id: 'SKI_20250315_2',
+        date: '2025-03-15',
+        name: 'Региональные соревнования "Олимпийские надежды" (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3 свободный',
+        o_time: 25281,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250315_3',
+        date: '2025-03-15',
+        name: 'Лыжный марафон «Двигатель» 2025',
+        place: 'г. Зеленогорск, л/б Прибой',
+        type: 'SK_RACE',
+        fmt: '50, 30, 10',
+        o_time: 25055,
+        link: 'https://vk.com/dvigatelski'
+    },
+    {
+        id: 'SKI_20250316_1',
+        date: '2025-03-16',
+        name: 'Межмуниципальные соревнования "Первенство СПб ГБУ ДО СШ Красносельского района"',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1',
+        o_time: 25301,
+        link: ['https://ski-spb.ru/', 'https://vk.com/shkrsl']
+    },
+    {
+        id: 'SKI_20250318_1',
+        date: '2025-03-18',
+        name: 'Областные соревнования среди обучающихся по лыжным гонкам "Закрытие зимнего сезона"',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 7.5, 5',
+        o_time: 25283
+    },
+    {
+        id: 'SKI_20250319_1',
+        date: '2025-03-19',
+        name: 'Вечерняя гонка Mass sport - этап #6 (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '6, 3, 1 свободный',
+        o_time: 25077,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250322_1',
+        date: '2025-03-22',
+        name: '9-й Лыжный марафон в Орехово (СВ)',
+        place: 'п. Орехово',
+        type: 'SK_RACE',
+        fmt: '51, 34, 13, 3, 0.4 свободный',
+        o_time: 25064,
+        link: ['https://www.multsport.ru/starts/ski-marathon-nut-2025/rules.html', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        owner: 'MULTSPORT'
+    },
+    {
+        id: 'SKI_20250322_2',
+        date: '2025-03-22',
+        name: 'Гонка на призы героя СССР Чемпиона СССР в гонке на 20 км В.Мягкова КЛЛГ (КЛ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 4.5 классика',
+        o_time: 25060,
+        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250323_1',
+        date: '2025-03-23',
+        name: 'Финал Кубка вечерних гонок Mass sport (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '6, 3, 1 свободный',
+        o_time: 25078,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250323_2',
+        date: '2025-03-23',
+        name: 'Прощание с нашим снегом',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5',
+        o_time: 25056,
+        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20250405_1',
+        date: '2025-04-05',
+        name: 'ЗАКРЫТИЕ СЕЗОНА КЛУБА ЛЮБИТЕЛЕЙ ЛЫЖНЫХ ГОНОК (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 7.5, 4 свободный',
+        o_time: 25304,
+        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg']
+    },
+    {
+        id: 'SKI_20250531_1',
+        date: '2025-05-31',
+        name: 'I этап летнего Кубка МАСС-СПОРТ «ПЕРВЫЙ АСФАЛЬТ»',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '4.5, 3, 1.5',
+        o_time: 25414,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250621_1',
+        date: '2025-06-21',
+        name: 'II этап летнего Кубка МАСС-СПОРТ',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '6, 4.5, 3, 1.5',
+        o_time: 25459,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250629_1',
+        date: '2025-06-29',
+        name: 'I этап ЛЕТНЕГО КУБКА КЛЛГ',
+        place: 'Муринский парк',
+        type: 'SK_RACE',
+        fmt: '10, 7.5, 5, 4',
+        o_time: 25411,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250706_1',
+        date: '2025-07-06',
+        name: 'Всероссийские соревнования "Спринт на Дворцовой"',
+        place: 'Дворцовая площадь',
+        type: 'SK_RACE',
+        fmt: '3',
+        o_time: 25392,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250809_1',
+        date: '2025-08-09',
+        name: 'III этап летнего Кубка МАСС-СПОРТ "ЯРВИ СПРИНТ"',
+        place: 'п. Пески',
+        type: 'SK_RACE',
+        o_time: 25504,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250830_1',
+        date: '2025-08-30',
+        name: 'IV этап летнего Кубка МАСС-СПОРТ "ДЕНЬ ЗНАНИЙ"',
+        place: 'п. Пески',
+        type: 'SK_RACE',
+        fmt: '10, 5',
+        o_time: 25505,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20250921_1',
+        date: '2025-09-21',
+        name: 'II этап ЛЕТНЕГО КУБКА КЛЛГ',
+        place: 'Муринский парк',
+        type: 'SK_RACE',
+        fmt: '15, 10, 7.5, 5, 3',
+        o_time: 25412,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20250923_1',
+        date: '2025-09-23',
+        name: 'Региональное ФМ "Олимпийские надежды" КРОСС',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '2, 1',
+        o_time: 25570,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250924_1',
+        date: '2025-09-24',
+        name: 'Региональные соревнования "Кросс лыжников СПб"',
+        place: 'п. Токсово УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3',
+        o_time: 25571,
+        link: 'https://vk.com/club_llg'
+    },
+    {
+        id: 'SKI_20250925_1',
+        date: '2025-09-25',
+        name: 'Региональное ФМ "Олимпийские надежды" РОЛЛЕРЫ',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3, 1.5',
+        o_time: 25600,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250927_1',
+        date: '2025-09-27',
+        name: 'Первенство Санкт-Петербурга по лыжным гонкам (Cпринт КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25573,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250927_2',
+        date: '2025-09-27',
+        name: 'Чемпионат Санкт-Петербурга по лыжным гонкам (Спринт КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25572,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250928_1',
+        date: '2025-09-28',
+        name: 'Чемпионат Санкт-Петербурга по лыжным гонкам (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10 свободный',
+        o_time: 25609,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250928_2',
+        date: '2025-09-28',
+        name: 'Первенство Санкт-Петербурга по лыжным гонкам (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 7.5 свободный',
+        o_time: 25608,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20250929_1',
+        date: '2025-09-29',
+        name: 'Первенство Санкт-Петербурга по лыжным гонкам (Спринт КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 25610,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20251002_1',
+        date: '2025-10-02',
+        name: 'Областные соревнования среди обучающихся по кроссу лыжников',
+        place: 'п. Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '3, 2, 1',
+        o_time: 25587
+    },
+    {
+        id: 'SKI_20251004_1',
+        date: '2025-10-04',
+        name: 'Финал летнего Кубка МАСС-СПОРТ',
+        place: 'УТЦ «Кавголово»',
+        type: 'SK_RACE',
+        fmt: '10, 5',
+        o_time: 25588,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20251217_1',
+        date: '2025-12-17',
+        name: 'Кубок МАСС СПОРТ - этап #1 (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3.75, 2.5, 1 свободный',
+        o_time: 25632,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20251218_1',
+        date: '2025-12-18',
+        name: 'Первенство НГУ им. П. Ф. Лесгафта',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '5, 3',
+        o_time: 25643,
+        link: 'http://lesgaft.spb.ru/ru'
+    },
+    {
+        id: 'SKI_20251224_1',
+        date: '2025-12-24',
+        name: 'Открытие зимнего сезона "Центр Ладога" (КЛ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '7.5, 5, 3 классика',
+        o_time: 25637
+    },
+    {
+        id: 'SKI_20251225_1',
+        date: '2025-12-25',
+        name: 'Открытие зимнего сезона "Центр Ладога" (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '7.5, 5, 3 свободный',
+        o_time: 25648
+    },
+    {
+        id: 'SKI_20251226_1',
+        date: '2025-12-26',
+        name: 'Первенство Санкт-Петербурга (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5 классика',
+        o_time: 25641,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20251227_1',
+        date: '2025-12-27',
+        name: 'Открытие лыжного сезона КЛЛГ (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 7.5, 5 свободный',
+        o_time: 25636,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20251228_1',
+        date: '2025-12-28',
+        name: '«Новогодняя Формула-1755» КЛ',
+        place: 'Ленинские горы',
+        type: 'SK_RACE',
+        o_time: 25647,
+        link: 'https://skimsu.ru'
+    },
+    {
+        id: 'SKI_20251228_2',
+        date: '2025-12-28',
+        name: 'Чемпионат Санкт-Петербурга (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10 классика',
+        o_time: 25645,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20251229_1',
+        date: '2025-12-29',
+        name: 'Региональные соревнования "Открытие сезона" (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 свободный',
+        o_time: 25644,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260104_1',
+        date: '2026-01-04',
+        name: 'II Зимний фестиваль УТЦ Кавголово',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '1.2',
+        o_time: 26178,
+        link: 'https://vk.com/utclesgaft'
+    },
+    {
+        id: 'SKI_20260105_1',
+        date: '2026-01-05',
+        name: 'Первенство Санкт-Петербурга (спринт СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26049,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260105_2',
+        date: '2026-01-05',
+        name: 'Чемпионат Санкт-Петербурга (Спринт СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26047,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260106_1',
+        date: '2026-01-06',
+        name: 'Чемпионат Санкт-Петербурга (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10 свободный',
+        o_time: 26048,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260106_2',
+        date: '2026-01-06',
+        name: 'Открытие зимнего сезона в Орехово',
+        place: 'п. Орехово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 1.3',
+        o_time: 25629,
+        link: ['https://www.multsport.ru/starts/orehovo-open26/rules.html', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        owner: 'MULTSPORT'
+    },
+    {
+        id: 'SKI_20260107_1',
+        date: '2026-01-07',
+        name: 'Лыжный Ретро-забег',
+        place: 'п. Токсово, СКА',
+        type: 'SK_RACE',
+        fmt: '4.5, 3',
+        o_time: 26155,
+        link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20260107_2',
+        date: '2026-01-07',
+        name: 'Рождественская гонка (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 4, 1 свободный',
+        o_time: 26134,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg']
+    },
+    {
+        id: 'SKI_20260108_1',
+        date: '2026-01-08',
+        name: 'Первенство Санкт-Петербурга (Спринт СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26050,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260109_1',
+        date: '2026-01-09',
+        name: 'Первенство Санкт-Петербурга (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3 свободный',
+        o_time: 26051,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260110_1',
+        date: '2026-01-10',
+        name: 'Областные соревнования среди обучающихся "Приз зимних каникул"',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3',
+        o_time: 26125
+    },
+    {
+        id: 'SKI_20260113_1',
+        date: '2026-01-13',
+        name: 'Кубок МАСС СПОРТ - этап #2 (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '5, 3, 1 классика',
+        o_time: 26121,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20260113_2',
+        date: '2026-01-13',
+        name: 'Региональные соревнования "Олимпийские надежды" (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '3 классика',
+        o_time: 26052,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260114_1',
+        date: '2026-01-14',
+        name: 'VI Областная спартакиада ДЮСШ "На пути к мечте" (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5 классика',
+        o_time: 26126
+    },
+    {
+        id: 'SKI_20260115_1',
+        date: '2026-01-15',
+        name: 'VI Областная спартакиада ДЮСШ "На пути к мечте" (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3 свободный',
+        o_time: 26227
+    },
+    {
+        id: 'SKI_20260117_1',
+        date: '2026-01-17',
+        name: 'Лыжная гонка Прорыв Sport Drive',
+        place: 'п. Орехово, лыжный стадион',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 3',
+        o_time: 26045,
+        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/', 'https://vk.com/public207072134'],
+        start: 'SPORTDRIVE'
+    },
+    {
+        id: 'SKI_20260118_1',
+        date: '2026-01-18',
+        name: 'Куйвозовская лыжня',
+        place: 'д. Гарболово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5',
+        o_time: 26103,
+        link: ['https://vk.com/sport_v_garbolovo', 'https://t.me/nashatrassa'],
+        owner: 'GARBOLOVO'
+    },
+    {
+        id: 'SKI_20260118_2',
+        date: '2026-01-18',
+        name: '"Гонка памяти" тренера Пшеничникова А.А.',
+        place: 'д. Липово, биатлонный комплекс МАОУ ДО СШ «Малахит»',
+        type: 'SK_RACE',
+        fmt: '9, 4.5, 3, 0.8',
+        o_time: 26015
+    },
+    {
+        id: 'SKI_20260119_1',
+        date: '2026-01-19',
+        name: 'Региональные соревнования "Олимпийские надежды" (Спринт)',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 26053,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260120_1',
+        date: '2026-01-20',
+        name: 'Региональные соревнования "Спринт на Неве"',
+        place: 'Крестовский остров',
+        type: 'SK_RACE',
+        o_time: 26054,
+        link: ['https://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260121_1',
+        date: '2026-01-21',
+        name: 'Кубок МАСС СПОРТ - этап #3 (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 1 свободный',
+        o_time: 26122,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
         id: 'SKI_20260124_1',
         date: '2026-01-24',
         name: 'Кубок губернатора СПб (спринт) 1ый этап',
@@ -7,6 +1324,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '1.8, эстафета 2х2х2км свободный<br/>1.8М, 1.8Ж свободный<br/>ММ 2х2х2км свободный<br/>ЖЖ 2х2х2км свободный<br/>МЖ 2х2х2км свободный',
         coord: [59.971562, 30.245021],
+        o_time: 26233,
         link: 'https://vk.com/spbrun_run',
         reg: 'https://reg.russiarunning.com/events/',
         start: 'SPBRUN',
@@ -20,8 +1338,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10, 5 классика<br/>15М классика<br/>10М, 10Ж классика<br/>5М, 5Ж классика',
         coord: [60.1792273, 30.5382775],
+        o_time: 26214,
         link: 'https://vk.com/club_llg',
-        reg: 'https://reg.o-time.ru/race/26214',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -34,8 +1352,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10, 5 свободный<br/>15М свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный',
         coord: [60.1792273, 30.5382775],
+        o_time: 26214,
         link: 'https://vk.com/club_llg',
-        reg: 'https://reg.o-time.ru/race/26214',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -48,10 +1366,77 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '26, 12.8, 5,1 свободный',
         coord: [60.462416, 30.29462],
-        link: 'https://vk.com/multsport',
-        reg: 'https://reg.o-time.ru/race/26203',
+        o_time: 26203,
+        link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/orehovo-12km26/rules.html', 'https://t.me/mult_sport'],
         owner: 'MULTSPORT',
         price: 1
+    },
+    {
+        id: 'SKI_20260125_3',
+        date: '2026-01-25',
+        name: 'Спартакиада работников ЛАЭС по лыжным гонкам',
+        place: 'г. Сосновый Бор',
+        type: 'SK_RACE',
+        fmt: '4.5, 3, 1.5',
+        o_time: 26232,
+        link: 'https://vk.com/sportlaes'
+    },
+    {
+        id: 'SKI_20260125_4',
+        date: '2026-01-25',
+        name: 'Лыжный фестиваль СПБ среди спортсменов-любителей (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5, 4.5 свободный',
+        o_time: 26136,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg']
+    },
+    {
+        id: 'SKI_20260125_5',
+        date: '2026-01-25',
+        name: 'ГАТЧИНСКАЯ ЛЫЖНЯ. ТАТЬЯНИН ДЕНЬ',
+        place: 'г. Гатчина',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5',
+        o_time: 26135,
+        link: 'https://vk.ru/gtn_ski'
+    },
+    {
+        id: 'SKI_20260125_6',
+        date: '2026-01-25',
+        name: 'Региональные соревнования «Кубок Пушкинского района по лыжным гонкам «Царская тридцатка»',
+        place: 'г. Пушкин, Отдельный парк',
+        type: 'SK_RACE',
+        fmt: '30, 15, 10',
+        o_time: 26094,
+        link: 'https://vk.com/cfkcsnews'
+    },
+    {
+        id: 'SKI_20260128_1',
+        date: '2026-01-28',
+        name: 'Областные соревнования среди обучающихся на призы газеты "Пионерская правда" (КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '5, 3 классика',
+        o_time: 26127
+    },
+    {
+        id: 'SKI_20260129_1',
+        date: '2026-01-29',
+        name: 'Областные соревнования среди обучающихся на призы газеты "Пионерская правда" (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '5, 3 свободный',
+        o_time: 26270
+    },
+    {
+        id: 'SKI_20260129_2',
+        date: '2026-01-29',
+        name: 'Кубок МО г. Зеленогорск',
+        place: 'г.Зеленогорск',
+        type: 'SK_RACE',
+        coord: [60.196649, 29.71857],
+        o_time: 26075
     },
     {
         id: 'SKI_20260131_1',
@@ -70,6 +1455,26 @@ let skiEvents = [
         map: 'toksovo_okhta_park_2008'
     },
     {
+        id: 'SKI_20260131_2',
+        date: '2026-01-31',
+        name: 'Региональные соревнования Гонка памяти Героев Советского Союза',
+        place: 'Зеленогорск, ул. Объездная, д.7',
+        type: 'SK_RACE',
+        fmt: '5, 3',
+        o_time: 26074,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260131_3',
+        date: '2026-01-31',
+        name: 'Лыжный марафон ToksovoCup (СВ)',
+        place: 'Охта Парк',
+        type: 'SK_RACE',
+        fmt: '25, 9 свободный',
+        o_time: 26025,
+        link: 'https://vk.com/toksovocup'
+    },
+    {
         id: 'SKI_20260201_1',
         date: '2026-02-01',
         name: 'Токсовский марафон ',
@@ -86,6 +1491,26 @@ let skiEvents = [
         map: 'toksovo_okhta_park_2008'
     },
     {
+        id: 'SKI_20260201_2',
+        date: '2026-02-01',
+        name: 'ЭСТАФЕТА ПОКОЛЕНИЙ',
+        place: 'г. Зеленогорск',
+        type: 'SK_RACE',
+        coord: [60.196649, 29.71857],
+        o_time: 26076,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260201_3',
+        date: '2026-02-01',
+        name: 'Лыжный марафон ToksovoCup (КЛ)',
+        place: 'Охта Парк',
+        type: 'SK_RACE',
+        fmt: '32, 16 классика',
+        o_time: 26026,
+        link: 'https://vk.com/toksovocup'
+    },
+    {
         id: 'SKI_20260207_1',
         date: '2026-02-07',
         name: 'Кубок Пушкинского района по лыжным гонкам',
@@ -93,10 +1518,19 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3, 2, 1 свободный<br/>10М, 10Ж свободный<br/>5М(17-19), 5Ж(17-19) свободный<br/>3М(13-16), 5Ж(13-16) свободный<br/>2М(11-12), 5Ж(11-12) свободный<br/>1М(до 10), 1Ж(до10) свободный',
         coord: [59.711702, 30.420615],
+        o_time: 26095,
         link: 'https://vk.com/cfkcsnews',
-        reg: 'https://reg.o-time.ru/race/26095',
         owner: 'PUSHKIN',
         price: 0
+    },
+    {
+        id: 'SKI_20260207_2',
+        date: '2026-02-07',
+        name: 'Лыжня России в Ломоносовском районе',
+        place: 'Виллозское городское поселение, памятник «Взрыв»',
+        type: 'SK_RACE',
+        fmt: '5, 3, 1',
+        o_time: 26278
     },
     {
         id: 'SKI_20260208_1',
@@ -106,8 +1540,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'Эстафеты 2х3х0.5км, 2х3х1.4км свободный<br/>ММ 2х3х1.4 свободный<br/>ЖЖ 2х3х1.4 свободный<br/>МЖ 2х3х1.4 свободный<br/>ММ 2х3х0.5 (до 13) свободный<br/>ЖЖ 2х3х0.5 (до 13) свободный<br/>МЖ 2х3х0.5 (до 13) свободный',
         coord: [59.711702, 30.420615],
+        o_time: 26095,
         link: 'https://vk.com/cfkcsnews',
-        reg: 'https://reg.o-time.ru/race/26095',
         owner: 'PUSHKIN',
         price: 0
     },
@@ -119,8 +1553,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 12.5 классика<br/>50М, 50Ж классика<br/>25М, 25Ж классика<br/>12.5М, 12.5Ж классика',
         coord: [60.338019, 30.500704],
-        link: 'https://vk.com/sport_v_garbolovo',
-        reg: 'https://reg.o-time.ru/race/26099',
+        o_time: 26099,
+        link: ['https://vk.com/sport_v_garbolovo', 'http://trassa.garbolovo.info'],
         owner: 'GARBOLOVO',
         price: 1,
         map: 'garbolovo_zmeinoe_2022'
@@ -406,8 +1840,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '14, 7, 3, 1, 0.5 свободный<br/>14М, 14Ж свободный<br/>3М (11-14), 3Ж (11-14) свободный<br/>1М (7-10), 1Ж (7-10) свободный<br/>0.5М (5-6), 0.5Ж (5-6) свободный',
         coord: [60.338019, 30.500704],
-        link: 'https://vk.com/sport_v_garbolovo',
-        reg: 'https://reg.o-time.ru/race/26102',
+        o_time: 26102,
+        link: ['https://vk.com/sport_v_garbolovo', 'http://trassa.garbolovo.info', 'https://t.me/nashatrassa'],
         owner: 'GARBOLOVO',
         price: 1,
         map: 'garbolovo_zmeinoe_2022'
@@ -420,8 +1854,9 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '7.5, 5, 1 свободный<br/>7.5 (М>18) свободный<br/>5М (14-16), 5М (>60) свободный<br/>5Ж (14-16), 5Ж (>60) свободный<br/>1М (8-12), 1Ж (8-12) свободный',
         coord: [60.075954, 30.276791],
+        o_time: 26123,
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/26123',
+        owner: 'MASS_SPORT',
         start: 'VYBORG_SKI',
         price: 1
     },
@@ -433,6 +1868,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '1.8, эстафета 2х2х2км свободный<br/>1.8М, 1.8Ж свободный<br/>ММ 2х2х2км свободный<br/>ЖЖ 2х2х2км свободный<br/>МЖ 2х2х2км свободный<br/>корпоративные 2х2х2км свободный',
         coord: [59.971562, 30.245021],
+        o_time: 26234,
         link: 'https://vk.com/spbrun_run',
         reg: 'https://reg.russiarunning.com/events/',
         start: 'SPBRUN',
@@ -446,8 +1882,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 3 свободный<br/>20М<br/>10М, 10Ж<br/>10М (15-16), 10Ж (15-16)<br/>5М, 5Ж<br/>5М (11-14), 5Ж (11-14)<br/>3М, 3Ж',
         coord: [60.462416, 30.29462],
-        link: 'https://vk.com/public207072134',
-        reg: 'https://reg.o-time.ru/race/26230',
+        o_time: 26230,
+        link: ['https://vk.com/public207072134', 'https://sportdrivecompany.ru/lyzhnaya-gonka-orekhovo-cup-2025/'],
         start: 'SPORTDRIVE',
         price: 1
     },
@@ -459,8 +1895,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '30, 10, 5, 1, 0.5 свободный<br/>30М, 30Ж свободный<br/>10М (16-18), 10 Ж(18) свободный<br/>5М, 5Ж свободный<br/>5М (12-14), 5Ж (12-16) свободный<br/>1М (до 12), 1Ж (до 12) свободный<br/>0.5М (до 12), 0.5Ж (до 12) свободный',
         coord: [60.745131, 28.748437],
+        o_time: 26024,
         link: 'https://vk.com/vyborgmarathon',
-        reg: 'https://reg.o-time.ru/race/26024',
         start: 'VYBORG_SKI',
         price: 1
     },
@@ -472,8 +1908,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 10, 5 свободный<br/>50М свободный<br/>30М, 30Ж свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный',
         coord: [60.153023, 30.55947],
+        o_time: 26082,
         link: ['https://vk.com/public207072134', 'https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/'],
-        reg: 'https://reg.o-time.ru/race/26082',
         start: 'SPORTDRIVE',
         price: 1,
         map: 'toksovo_krivoe_2014'
@@ -486,8 +1922,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5 классика<br/>20М классика<br/>10М (>60), Ж классика<br/>5М (>75), 5Ж (>60) классика',
         coord: [60.1792273, 30.5382775],
+        o_time: 26137,
         link: 'https://vk.com/club_llg',
-        reg: 'https://reg.o-time.ru/race/26137',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -500,8 +1936,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '33,22, эстафета 3х11км свободный<br/>33М свободный<br/>22М (>60), 22Ж свободный<br/>11Ж (>60) свободный<br/>эстафета 3х11 свободный',
         coord: [60.153023, 30.55947],
-        link: 'http://vk.com/alpskispb',
-        reg: 'https://reg.o-time.ru/race/26009',
+        o_time: 26009,
+        link: ['http://vk.com/alpskispb', 'http://www.fasl.ru/contest/n559/'],
         owner: 'ALP_SPB',
         price: 1,
         map: 'toksovo_krivoe_2014'
@@ -514,8 +1950,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '25, 17, 5, 2.5 свободный<br/>25М свободный<br/>17Ж свободный<br/>5М(14-18), 5Ж(14-18) свободный<br/>2.5М, 2.5Ж свободный<br/>2.5М(14-18), 2.5Ж(14-18) свободный',
         coord: [59.58369, 30.11692],
+        o_time: 26272,
         link: 'https://vk.ru/gtn_ski',
-        reg: 'https://reg.o-time.ru/race/26272',
         owner: 'GATCHINA',
         price: 1,
         map: 'gatchina_zverinets_1986'
@@ -528,8 +1964,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 2 свободный<br/>20М, 20Ж свободный<br/>10М, 10Ж свободный<br/>10М (17-19), 10Ж (17-19) свободный<br/>5М (13-16), 5Ж (13-16) свободный<br/>2М (8-12), 2Ж (8-12) свободный',
         coord: [61.758441, 34.330565],
+        o_time: 26216,
         link: 'https://vk.com/skilab10',
-        reg: 'https://reg.o-time.ru/race/26216',
         owner: 'KARELIA_SKI',
         price: 1
     },
@@ -569,7 +2005,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '9, 6, 3 свободный<br/>9М свободный<br/>6М (>60), 6Ж свободный<br/>3М (11-14), 3Ж (11-14) свободный',
         coord: [59.692984, 30.120692],
-        reg: 'https://reg.o-time.ru/race/26258',
+        o_time: 26258,
         price: 1,
         map: 'nagorny_park_2020'
     },
@@ -581,8 +2017,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1 свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный<br/>1М (до12), 1Ж (до 12) свободный',
         coord: [60.075954, 30.276791],
-        link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/26034',
+        o_time: 26034,
+        link: ['https://vk.com/mass_sport', 'https://hardadventure.ru/ski2026', 'https://vk.com/hardadventure', 'https://t.me/hardadventure_ru'],
         owner: 'MASS_SPORT',
         price: 1
     },
@@ -619,8 +2055,8 @@ let skiEvents = [
         place: 'Орехово, новый лыжный стадион Мультиспорт',
         type: 'SK_RACE',
         fmt: '28, 14, 5, 1.3 свободный<br/>28М, 28Ж свободный<br/>14М, 14Ж свободный<br/>5М (16-18), 5Ж (16-18) свободный<br/>5М (13-16), 5Ж (13-16) свободный<br/>1.3М (10-12), 1.3Ж (8-10) свободный<br/>1.3М (8-10), 1.3Ж (8-10) свободный',
-        link: 'https://vk.com/multsport',
-        reg: 'https://reg.o-time.ru/race/26096',
+        o_time: 26096,
+        link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/oreh-ski-2026/rules.html', 'https://t.me/mult_sport'],
         owner: 'MULTSPORT',
         price: 1
     },
@@ -669,8 +2105,11 @@ let skiEvents = [
         date: '2026-03-06',
         name: 'Региональные соревнования \'Олимпийские надежды 2026\'',
         place: 'Токсово, УТЦ',
+        fmt: '5, 3 свободный',
         type: 'SK_RACE',
         coord: [60.1792273, 30.5382775],
+        o_time: 26059,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb'],
         price: -1,
         map: 'kavgolovo_1989'
     },
@@ -682,6 +2121,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '1.8, эстафета 2х2х2км свободный<br/>1.8М, 1.8Ж свободный<br/>ММ 2х2х2км свободный<br/>ЖЖ 2х2х2км свободный<br/>МЖ 2х2х2км свободный<br/>корпоративные 2х2х2км свободный',
         coord: [59.971562, 30.245021],
+        o_time: 26235,
         link: 'https://vk.com/spbrun_run',
         reg: 'https://reg.russiarunning.com/events/',
         start: 'SPBRUN',
@@ -695,8 +2135,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 12.5 свободный<br/>50М, 50Ж свободный<br/>25М, 25Ж свободный<br/>12.5М, 12.5Ж свободный',
         coord: [61.764526, 34.34898],
+        o_time: 26118,
         link: 'https://vk.com/fontanmarathon',
-        reg: 'https://reg.o-time.ru/race/26118',
         owner: 'KARELIA_SKI',
         price: 1
     },
@@ -708,8 +2148,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 10, 5 свободный<br/>50М свободный<br/>30М, 30Ж свободный<br/>10, 10Ж свободный<br/>10М (15-16), 10Ж (15-16) свободный<br/>5М, 5Ж свободный<br/>5М (11-12), 5Ж (11-12) свободный<br/>5М (13-14), 5Ж (13-14) свободный',
         coord: [60.462416, 30.29462],
+        o_time: 26044,
         link: 'https://vk.com/public207072134',
-        reg: 'https://reg.o-time.ru/race/26044',
         start: 'SPORTDRIVE',
         price: 1
     },
@@ -721,8 +2161,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 12.5 классика<br/>50М, 50Ж классика<br/>25М, 25Ж классика<br/>12.5М, 12.5Ж классика',
         coord: [61.764526, 34.34898],
+        o_time: 26119,
         link: 'https://vk.com/fontanmarathon',
-        reg: 'https://reg.o-time.ru/race/26119',
         owner: 'KARELIA_SKI',
         price: 1
     },
@@ -734,8 +2174,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5 свободный<br/>10М (до50) свободный<br/>10Ж (до 50) свободный<br/>5М (>50), 5Ж (>50) свободный',
         coord: [60.1792273, 30.5382775],
+        o_time: 26137,
         link: 'https://vk.com/club_llg',
-        reg: 'https://reg.o-time.ru/race/26137',
         owner: 'KLLG',
         price: 0,
         map: 'kavgolovo_1989'
@@ -748,8 +2188,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 10, 3 свободный<br/>50М, 50Ж свободный<br/>30М, 30Ж свободный<br/>10М, 10Ж свободный<br/>3М (15-16), 3Ж (15-16) свободный<br/>3М (13-14), 3Ж (13-14) свободный<br/>3М (10-12), 3Ж (10-12) свободный',
         coord: [60.20879, 29.720611],
+        o_time: 26022,
         link: 'https://vk.com/dvigatelski',
-        reg: 'https://reg.o-time.ru/race/26022',
         price: 1,
         map: 'zelenogorsk_priboy_1992'
     },
@@ -761,8 +2201,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5 свободный<br/>10М, 10Ж свободный<br/>5М,5Ж свободный<br/>3М (11-14), 3Ж (11-14) свободный<br/>1М (8-10), 1Ж (8-10) свободный<br/>0.5М (5-6), 0.5Ж (5-6) свободный',
         coord: [60.338019, 30.500704],
+        o_time: 26294,
         link: 'https://vk.com/sport_v_garbolovo',
-        reg: 'https://reg.o-time.ru/race/26294',
         owner: 'GARBOLOVO',
         price: 1,
         map: 'garbolovo_zmeinoe_2022'
@@ -775,8 +2215,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '51, 34, 13, 3, 0.8 свободный<br/>51М свободный<br/>34М, 34Ж свободный<br/>13М, 13Ж свободный<br/>3М (10-12), 3Ж (10-12) свободный<br/>3М (8-10), 3Ж (8-10) свободный<br/>0.8М (6-8), 0.8Ж (6-8) свободный',
         coord: [60.460402, 30.316331],
+        o_time: 26098,
         link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/ski-marathon-nut-2026/rules.html'],
-        reg: 'https://reg.o-time.ru/race/26098',
         owner: 'MULTSPORT',
         price: 1,
         cancelled: true
@@ -843,8 +2283,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1 свободный<br/>10М, 10Ж свободный<br/>5М (14-16), 5М (>60) свободный<br/>5Ж свободный<br/>1М (8-12), 1Ж (8-12) свободный',
         coord: [60.1792273, 30.5382775],
+        o_time: 26124,
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/26124',
         owner: 'MASS_SPORT',
         price: 1,
         map: 'kavgolovo_1989'
@@ -857,8 +2297,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5 свободный<br/>10М(<60), 10Ж(<60) свободный<br/>5М(>60), 5Ж(>60) свободный',
         coord: [60.1792273, 30.5382775],
+        o_time: 26139,
         link: ['https://vk.com/club_llg', 'http://ski-spb.ru/', 'https://vk.com/flgspb'],
-        reg: 'https://reg.o-time.ru/race/26139',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -871,10 +2311,350 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5 свободный<br/>10М (до50) свободный<br/>7.5Ж (до 50) свободный<br/>5М (>50), 5Ж (>50) свободный',
         coord: [60.1792273, 30.5382775],
+        o_time: 26137,
         link: 'https://vk.com/club_llg',
-        reg: 'https://reg.o-time.ru/race/26137',
         owner: 'KLLG',
         map: 'kavgolovo_1989'
+    },
+    {
+        id: 'SKI_20260214_17',
+        date: '2026-02-14',
+        name: 'Лыжня России в Невском районе',
+        place: 'Яблоновский сад',
+        type: 'SK_RACE',
+        fmt: '3.3, 2.2',
+        o_time: 26275
+    },
+    {
+        id: 'SKI_20260214_18',
+        date: '2026-02-14',
+        name: 'Лыжня России в Ленинградской области',
+        place: 'г. Кингисепп, ул. Комсомоловка 10',
+        type: 'SK_RACE',
+        fmt: '10, 5',
+        o_time: 26274,
+        link: 'https://vk.com/csp_lenobl'
+    },
+    {
+        id: 'SKI_20260214_19',
+        date: '2026-02-14',
+        name: 'Лыжня России в Курортном районе',
+        place: 'г. Сестрорецк',
+        type: 'SK_RACE',
+        fmt: '2.026, 1, 0.5',
+        o_time: 26241
+    },
+    {
+        id: 'SKI_20260214_20',
+        date: '2026-02-14',
+        name: 'Лыжня России в Санкт-Петербурге',
+        place: 'Приморский парк Победы',
+        type: 'SK_RACE',
+        fmt: '6, 4, 2',
+        o_time: 26226
+    },
+    {
+        id: 'SKI_20260221_3',
+        date: '2026-02-21',
+        name: 'Кубок Ленинградской области – 2 этап',
+        place: 'Выборг, Кировские дачи',
+        type: 'SK_RACE',
+        fmt: '15, 10, 5',
+        o_time: 26240
+    },
+    {
+        id: 'SKI_20260222_4',
+        date: '2026-02-22',
+        name: 'Лыжная гонка "Северный рубеж-2026"',
+        place: 'г. Сестрорецк, пляж «Северный»',
+        type: 'SK_RACE',
+        fmt: '2, 1',
+        o_time: 26279
+    },
+    {
+        id: 'SKI_20260222_5',
+        date: '2026-02-22',
+        name: 'Гонка на призы героя СССР Чемпиона СССР в гонке на 20 км В.Мягкова КЛЛГ (КЛ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '20, 10, 5, 4.5 классика',
+        o_time: 26138,
+        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20260224_1',
+        date: '2026-02-24',
+        name: 'Региональные соревнования "Олимпийские надежды" (ЭСТ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26055,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260225_1',
+        date: '2026-02-25',
+        name: 'Спартакиада "Серебряный Возраст"',
+        place: 'Приморский парк Победы',
+        type: 'SK_RACE',
+        fmt: '1.8',
+        o_time: 26311,
+        price: 1
+    },
+    {
+        id: 'SKI_20260226_1',
+        date: '2026-02-26',
+        name: 'Школьная спортивная лига. Лыжные гонки',
+        place: 'Приморский парк Победы',
+        type: 'SK_RACE',
+        fmt: '2',
+        o_time: 26316
+    },
+    {
+        id: 'SKI_20260228_5',
+        date: '2026-02-28',
+        name: 'Кубок Ленинградской области – 3 этап',
+        place: 'г. Кингисепп',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3',
+        o_time: 26304
+    },
+    {
+        id: 'SKI_20260228_6',
+        date: '2026-02-28',
+        name: 'Региональные соревнования памяти ЗТР СССР А.А.Дмитриева (КЛ)',
+        place: 'п. Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 классика',
+        o_time: 26056,
+        link: ['http://ski-spb.ru', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260301_4',
+        date: '2026-03-01',
+        name: 'Сертоловская лыжня - 2026',
+        place: 'г. Сертолово',
+        type: 'SK_RACE',
+        fmt: '3, 1',
+        o_time: 26301,
+        link: 'https://vk.com/sdc_visota_sertolovo'
+    },
+    {
+        id: 'SKI_20260301_5',
+        date: '2026-03-01',
+        name: 'Бугровская лыжня 2026',
+        place: 'д. Мистолово, г/к Охта Парк',
+        type: 'SK_RACE',
+        fmt: '3, 1, 0.5',
+        o_time: 26300
+    },
+    {
+        id: 'SKI_20260302_2',
+        date: '2026-03-02',
+        name: 'Первенство Санкт-Петербурга (масс-старт СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '20, 15, 7.5',
+        o_time: 26057,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260303_2',
+        date: '2026-03-03',
+        name: 'Первенство Санкт-Петербурга (эстафеты)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26058,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260305_2',
+        date: '2026-03-05',
+        name: 'Областные соревнования среди обучающихся, посвящённые памяти Е.П.Беляева (Эстафета)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26130
+    },
+    {
+        id: 'SKI_20260307_3',
+        date: '2026-03-07',
+        name: 'Кузьмоловская лыжня 2026',
+        place: 'п. Кузьмоловский',
+        type: 'SK_RACE',
+        fmt: '4, 2, 1, 0.5',
+        o_time: 26317
+    },
+    {
+        id: 'SKI_20260307_4',
+        date: '2026-03-07',
+        name: 'Лыжная гонка на призы "Дудергофских медведей"',
+        place: 'п. Можайский',
+        type: 'SK_RACE',
+        fmt: '5, 3, 2, 1, 0.5',
+        o_time: 26310,
+        link: 'https://vk.com/dudergof_bear'
+    },
+    {
+        id: 'SKI_20260308_3',
+        date: '2026-03-08',
+        name: 'Карельский лыжный марафон Дети',
+        place: 'г.Петрозаводск, лыжная трасса Фонтаны',
+        type: 'SK_RACE',
+        fmt: '3, 2, 1, 0.5',
+        o_time: 26120,
+        link: 'https://vk.com/fontanmarathon'
+    },
+    {
+        id: 'SKI_20260310_1',
+        date: '2026-03-10',
+        name: 'Областные соревнования среди обучающихся по лыжным гонкам "Закрытие зимнего сезона"',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '15, 10, 7.5, 5',
+        o_time: 26131
+    },
+    {
+        id: 'SKI_20260313_2',
+        date: '2026-03-13',
+        name: 'Региональные соревнования "Закрытие сезона" (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 свободный',
+        o_time: 26062,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260314_2',
+        date: '2026-03-14',
+        name: 'Кубок Ленинградской области – 4 этап',
+        place: 'д. Юкки, Ленинградское шоссе 90',
+        type: 'SK_RACE',
+        coord: [60.109141, 30.312967],
+        o_time: 26325
+    },
+    {
+        id: 'SKI_20260314_3',
+        date: '2026-03-14',
+        name: 'Гонка памяти ОЧ по лыжным гонкам Е.П. Беляева',
+        place: 'п. Токсово, база Динамо',
+        type: 'SK_RACE',
+        fmt: '5.2, 3.9',
+        o_time: 26299
+    },
+    {
+        id: 'SKI_20260324_2',
+        date: '2026-03-24',
+        name: 'Чемпионат Санкт-Петербурга (Спринт КЛ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26060,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260325_2',
+        date: '2026-03-25',
+        name: 'Чемпионат Санкт-Петербурга (СВ)',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '20, 15 свободный',
+        o_time: 26061,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20260517_1',
+        date: '2026-05-17',
+        name: 'I этап летнего Кубка МАСС СПОРТ',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '6, 3',
+        o_time: 26375,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20260620_1',
+        date: '2026-06-20',
+        name: 'II этап ЛЕТНЕГО КУБКА КЛЛГ',
+        place: 'Муринский парк',
+        type: 'SK_RACE',
+        fmt: '7.5, 5, 2.5',
+        o_time: 26427,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20260627_1',
+        date: '2026-06-27',
+        name: 'III этап летнего Кубка МАСС СПОРТ',
+        place: 'п. Токсово УТЦ Кавголово',
+        type: 'SK_RACE',
+        o_time: 26377,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20260801_1',
+        date: '2026-08-01',
+        name: 'IV этап летнего Кубка МАСС СПОРТ',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '9, 6',
+        o_time: 26378,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20260829_1',
+        date: '2026-08-29',
+        name: 'V этап летнего Кубка МАСС СПОРТ',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '6, 3',
+        o_time: 26379,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
+    },
+    {
+        id: 'SKI_20260927_1',
+        date: '2026-09-27',
+        name: 'III этап ЛЕТНЕГО КУБКА КЛЛГ',
+        place: 'Муринский парк',
+        type: 'SK_RACE',
+        fmt: '10, 7.5, 5',
+        o_time: 26428,
+        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
+        owner: 'KLLG'
+    },
+    {
+        id: 'SKI_20260927_2',
+        date: '2026-09-27',
+        name: 'Кросс лыжников Санкт-Петербурга',
+        place: 'Парголово',
+        type: 'SK_RACE',
+        fmt: '3, 2, 1',
+        o_time: 26065,
+        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+    },
+    {
+        id: 'SKI_20261001_1',
+        date: '2026-10-01',
+        name: 'Областные соревнования по кроссу лыжников среди обучающихся',
+        place: 'п. Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '3, 2, 1',
+        o_time: 26064,
+        link: 'https://vk.com/club_llg'
+    },
+    {
+        id: 'SKI_20261003_1',
+        date: '2026-10-03',
+        name: 'VI этап летнего Кубка МАСС СПОРТ',
+        place: 'п. Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '9, 6',
+        o_time: 26380,
+        link: 'https://vk.com/mass_sport',
+        owner: 'MASS_SPORT'
     },
     {
         id: 'SKI_20261221_1',
@@ -883,7 +2663,7 @@ let skiEvents = [
         place: 'УТЦ Кавголово',
         type: 'SK_RACE',
         coord: [60.179197, 30.538292],
-        reg: 'https://reg.o-time.ru/race/26072',
+        o_time: 26072,
         endReg: '2026-12-19',
         price: 0
     },
@@ -895,8 +2675,8 @@ let skiEvents = [
         fmt: '5, 3, 1 свободный',
         type: 'SK_RACE',
         coord: [60.177385, 30.536232],
+        o_time: 26669,
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/26669',
         endReg: '2026-12-20',
         owner: 'MASS_SPORT',
         price: 1
@@ -908,7 +2688,7 @@ let skiEvents = [
         place: 'г. Лодейное Поле, ул. Железнодорожная д.119',
         type: 'SK_RACE',
         coord: [60.726074, 33.537667],
-        reg: 'https://reg.o-time.ru/race/26675',
+        o_time: 26675,
         endReg: '2026-12-24',
         price: 0
     },
@@ -920,8 +2700,8 @@ let skiEvents = [
         fmt: '10, 5',
         type: 'SK_RACE',
         coord: [60.462416, 30.29462],
+        o_time: 26666,
         link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-pervyj-sneg-2024/', 'https://vk.com/public207072134'],
-        reg: 'https://reg.o-time.ru/race/26666',
         endReg: '2026-12-24',
         start: 'SPORTDRIVE',
         price: 1
@@ -934,7 +2714,7 @@ let skiEvents = [
         fmt: '10',
         type: 'SK_RACE',
         coord: [60.008636, 30.199321],
-        reg: 'https://reg.o-time.ru/race/24626',
+        o_time: 24626,
         price: 1
     },
     {
@@ -945,8 +2725,8 @@ let skiEvents = [
         fmt: '4.5, 3',
         type: 'SK_RACE',
         coord: [60.153756, 30.557557],
+        o_time: 27095,
         link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
-        reg: 'https://reg.o-time.ru/race/27095',
         endReg: '2027-01-05',
         owner: 'MASS_SPORT',
         price: 1
@@ -959,7 +2739,7 @@ let skiEvents = [
         fmt: '3',
         type: 'SK_RACE',
         coord: [60.179737, 30.53828],
-        reg: 'https://reg.o-time.ru/race/27065',
+        o_time: 27065,
         price: 0
     },
     {
@@ -970,8 +2750,8 @@ let skiEvents = [
         fmt: '7.5, 5, 1 свободный',
         type: 'SK_RACE',
         coord: [60.179271, 30.538635],
+        o_time: 27071,
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/27071',
         endReg: '2027-01-11',
         owner: 'MASS_SPORT',
         price: 1
@@ -984,7 +2764,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3',
         coord: [60.177384, 30.536378],
-        reg: 'https://reg.o-time.ru/race/27066',
+        o_time: 27066,
         price: 0
     },
     {
@@ -995,8 +2775,8 @@ let skiEvents = [
         fmt: '20, 10, 5, 3',
         type: 'SK_RACE',
         coord: [60.462416, 30.29462],
+        o_time: 27063,
         link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/', 'https://vk.com/public207072134'],
-        reg: 'https://reg.o-time.ru/race/27063',
         endReg: '2027-01-13',
         start: 'SPORTDRIVE',
         price: 1
@@ -1009,8 +2789,8 @@ let skiEvents = [
         fmt: '10, 5, 3, 1, 0.5',
         type: 'SK_RACE',
         coord: [60.338032, 30.500735],
+        o_time: 27092,
         link: ['https://vk.com/sport_v_garbolovo', 'https://t.me/nashatrassa'],
-        reg: 'https://reg.o-time.ru/race/27092',
         endReg: '2027-01-22',
         owner: 'GARBOLOVO',
         price: 1
@@ -1023,7 +2803,7 @@ let skiEvents = [
         fmt: '5, 3',
         type: 'SK_RACE',
         coord: [60.177384, 30.536378],
-        reg: 'https://reg.o-time.ru/race/27067',
+        o_time: 27067,
         price: 0
     },
     {
@@ -1034,8 +2814,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1 классика',
         coord: [60.177385, 30.536232],
+        o_time: 27072,
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/27072',
         endReg: '2027-01-24',
         owner: 'MASS_SPORT',
         price: 1
@@ -1048,8 +2828,8 @@ let skiEvents = [
         fmt: '50, 25, 12.5 классика',
         type: 'SK_RACE',
         coord: [60.338032, 30.500735],
+        o_time: 27093,
         link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
-        reg: 'https://reg.o-time.ru/race/27093',
         endReg: '2027-02-05',
         owner: 'GARBOLOVO',
         price: 1
@@ -1060,9 +2840,9 @@ let skiEvents = [
         name: 'Кубок вечерних гонок MASS SPORT - IV этап (Спринты)',
         place: 'д. Мистолово, курорт',
         fmt: '1',
+        o_time: 27073,
         type: 'SK_RACE',
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/27073',
         endReg: '2027-02-08',
         owner: 'MASS_SPORT',
         price: 1
@@ -1075,8 +2855,8 @@ let skiEvents = [
         fmt: '2, 5, 12.5, 20',
         type: 'SK_RACE',
         coord: [61.758441, 34.330565],
+        o_time: 27103,
         link: 'https://vk.com/skilab10',
-        reg: 'https://reg.o-time.ru/race/27103',
         endReg: '2027-02-10',
         price: 1
     },
@@ -1088,8 +2868,8 @@ let skiEvents = [
         fmt: '50, 25, 15 свободный',
         type: 'SK_RACE',
         coord: [61.765582, 34.336651],
+        o_time: 27031,
         link: 'https://vk.com/fontanmarathon',
-        reg: 'https://reg.o-time.ru/race/27031',
         endReg: '2027-02-17',
         price: 1
     },
@@ -1101,8 +2881,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 15 классика',
         coord: [61.765582, 34.336651],
+        o_time: 27032,
         link: 'https://vk.com/fontanmarathon',
-        reg: 'https://reg.o-time.ru/race/27032',
         endReg: '2027-02-17',
         price: 1
     },
@@ -1114,8 +2894,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 10, 5, 3',
         coord: [60.462416, 30.29462],
+        o_time: 27064,
         link: ['https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/', 'https://vk.com/public207072134'],
-        reg: 'https://reg.o-time.ru/race/27064',
         endReg: '2027-02-19',
         start: 'SPORTDRIVE',
         price: 1
@@ -1128,8 +2908,8 @@ let skiEvents = [
         fmt: '3, 2, 1, 0.5',
         type: 'SK_RACE',
         coord: [60.153023, 30.55947],
+        o_time: 27010,
         link: ['https://fasl.ru/', 'https://vk.ru/alpskispb'],
-        reg: 'https://reg.o-time.ru/race/27010',
         endReg: '2027-02-21',
         price: 1
     },
@@ -1141,8 +2921,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '3, 2, 1, 0.5, эстафета 3х1000м',
         coord: [61.765582, 34.336651],
+        o_time: 27033,
         link: 'https://vk.com/fontanmarathon',
-        reg: 'https://reg.o-time.ru/race/27033',
         endReg: '2027-02-17',
         price: 1
     },
@@ -1154,8 +2934,8 @@ let skiEvents = [
         fmt: '10, 5, 1 свободный',
         type: 'SK_RACE',
         coord: [60.179271, 30.538635],
+        o_time: 27074,
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/27074',
         endReg: '2027-02-23',
         owner: 'MASS_SPORT',
         price: 1
@@ -1168,8 +2948,8 @@ let skiEvents = [
         fmt: '14, 7, 3, 1, 0.5 свободный',
         type: 'SK_RACE',
         coord: [60.338032, 30.500735],
+        o_time: 27091,
         link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo', 'https://t.me/nashatrassa'],
-        reg: 'https://reg.o-time.ru/race/27091',
         endReg: '2027-02-26',
         owner: 'GARBOLOVO',
         price: 1
@@ -1182,8 +2962,8 @@ let skiEvents = [
         fmt: '30, 15',
         type: 'SK_RACE',
         coord: [60.177385, 30.536232],
+        o_time: 27058,
         link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
-        reg: 'https://reg.o-time.ru/race/27058',
         endReg: '2027-03-01',
         owner: 'MASS_SPORT',
         price: 1
@@ -1194,9 +2974,9 @@ let skiEvents = [
         name: 'Кубок вечерних гонок MASS SPORT - Финал (Гонка в гору)',
         place: 'д. Мистолово, г/к Охта Парк',
         fmt: '5, 3, 1',
+        o_time: 27075,
         type: 'SK_RACE',
         link: 'https://vk.com/mass_sport',
-        reg: 'https://reg.o-time.ru/race/27075',
         endReg: '2027-03-08',
         owner: 'MASS_SPORT',
         price: 1
