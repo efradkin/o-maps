@@ -3988,7 +3988,9 @@ let events2026 = [
         reg: 'https://docs.google.com/spreadsheets/d/1LIRoOTIe5bhJYkjRq0eP_LBUZVwgJs8DwzHod2VnXjM/edit?usp=sharing',
         fmt: 'ночное командное',
         coord: [60.601561, 30.197677],
-        map: 'krivko_2025'
+        map: 'krivko_2025',
+        type: 'ROGAINE',
+        o_gps: 26392
     },
     {
         id: 'SPB_20261129_1',
@@ -4003,7 +4005,8 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/261129_bn/261129_info.pdf',
         map: 'kavgolovo_old_ski_track_2023',
         owner: 'WN',
-        reskeep: 958
+        reskeep: 958,
+        o_gps: 26377
     },
     {
         id: 'SPB_20261205_1',
