@@ -10634,6 +10634,18 @@ let mskEvents2025 = [
         endReg: "2024-12-28 00:00"
     },
     {
+        id: 'MSK_20241231_1',
+        date: "2024-12-31",
+        endDate: "2025-01-01",
+        name: "Новогодняя О-Ночь",
+        place: "Измайлово, Высохший Пруд",
+        type: "ORIENT",
+        coord: [55.782497, 37.767963],
+        reg: "https://orgeo.ru/event/40174",
+        endReg: "2024-12-31 20:00",
+        bulletin: "https://telegra.ph/Informacionnyj-Byulleten-Novogodnej-O-Nochi-12-30"
+    },
+    {
         id: 'MSK_20250102_1',
         date: "2025-01-02",
         name: "Новогодняя Ночь 2025",
@@ -10662,7 +10674,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/40232",
         endReg: "2025-01-09 23:55",
         res: "http://o-mephi.net/cup/prot/NT2024_10_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -10677,7 +10688,6 @@ let mskEvents2025 = [
         link: "http://moscompass.ru/news/more.php?id=5974",
         reg: "https://orgeo.ru/event/40464",
         res: "http://o-mephi.net/cup/prot/NT2024_11_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -10722,7 +10732,6 @@ let mskEvents2025 = [
         endReg: "2025-01-23 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://o-mephi.net/cup/prot/NT2024_12_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -10790,6 +10799,7 @@ let mskEvents2025 = [
         date: "2025-01-31",
         name: "НЕлыжная многодневка",
         place: "район Зюзино",
+        fmt: "нелыжная многодневка",
         type: "ORIENT",
         coord: [55.649727, 37.586727],
         reg: "https://orgeo.ru/event/40990",
@@ -10804,7 +10814,6 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "ЛГ общий старт",
         coord: [55.862553, 37.41289],
-        link: "https://vk.com/moscow_orienteering",
         reg: "https://orgeo.ru/event/40340",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://celestia.su/ol",
@@ -10830,33 +10839,18 @@ let mskEvents2025 = [
         o_gps: 21564
     },
     {
-        id: 'MSK_20250208_1',
+        id: 'MSK_20250208_3',
         date: "2025-02-08",
-        name: "ЧиП Москвы",
-        start: 'MSK',
-        place: "Салтыковка",
+        endDate: "2025-02-09",
+        name: "Чемпионат и Первенство Москвы, Кубок Спортмастер PRO",
+        start: "MSK",
+        place: "Кучинский лесопарк, северо-восток",
         type: "SKI",
-        fmt: "ЛГ многодневная",
-        coord: [55.785165, 37.940085],
-        link: "https://vk.com/moscow_orienteering",
-        reg: "https://orgeo.ru/event/organizer/24222",
+        fmt: "спринт, гандикап, лг - классика",
+        coord: [55.785049, 37.940483],
+        reg: "https://orgeo.ru/event/40341",
         res: "http://celestia.su/ol",
-        owner: "CLEVER_MSK",
-        photo: "https://vk.com/albums-78257998"
-    },
-    {
-        id: 'MSK_20250209_1',
-        date: "2025-02-09",
-        name: "ЧиП Москвы",
-        start: 'MSK',
-        place: "Салтыковка",
-        type: "SKI",
-        fmt: "ЛГ многодневная",
-        coord: [55.785165, 37.940085],
-        link: "https://vk.com/moscow_orienteering",
-        reg: "https://orgeo.ru/event/organizer/24222",
-        res: "http://celestia.su/ol",
-        owner: "CLEVER_MSK",
+        bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -10915,10 +10909,8 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "ЛГ спринт",
         coord: [55.769528, 37.93502],
-        link: "https://vk.com/moscow_orienteering",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://celestia.su/ol",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -11065,7 +11057,8 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/41426",
+        reg: ["https://orgeo.ru/event/41426","https://orgeo.ru/event/41427"],
+        bulletin: "https://docs.google.com/document/d/1SOaSRrCPiqSwUwYulYnvYfb4VbzLG7ONHQqARjMoisk/edit?usp=sharing",
         endReg: "2025-02-20 23:55"
     },
     {
@@ -11104,7 +11097,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/41558",
         endReg: "2025-02-28 22:15",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_1_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -11120,7 +11112,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/41559",
         endReg: "2025-03-01 21:50",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_2_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -11173,9 +11164,20 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/41560",
         endReg: "2025-03-08 21:00",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_3_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_647'
+    },
+    {
+        id: 'MSK_20250313_1',
+        date: "2025-03-13",
+        name: "Открытая тренировка СК Малахит. Ночной спринт",
+        start: "MSK_MALAKHIT",
+        place: "Строгино Исаковского 27 спортплощадка",
+        type: "ORIENT",
+        coord: [55.809738, 37.418972],
+        reg: "https://orgeo.ru/event/42037",
+        endReg: "2025-03-13 15:00",
+        bulletin: "https://docs.google.com/document/d/1hDd03In0W2WT0HdgZds0qmE7Hp6URDz1GMpcsv83_Ps/edit?tab=t.0"
     },
     {
         id: 'MSK_20250314_1',
@@ -11202,7 +11204,6 @@ let mskEvents2025 = [
         endReg: "2025-03-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_4_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'matveevskoe_2023'
     },
@@ -11220,7 +11221,6 @@ let mskEvents2025 = [
         endReg: "2025-03-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_5_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -11269,9 +11269,20 @@ let mskEvents2025 = [
         endReg: "2025-03-21 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_6_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_647'
+    },
+    {
+        id: 'MSK_20250322_2',
+        date: "2025-03-22",
+        name: "НАШ ЛЕС весна 2025 Э1",
+        place: "Детско-молодежный клуб \"Набат\"",
+        type: "ORIENT",
+        fmt: "выбор. старт с 12:00. финиш до 14:30",
+        coord: [55.913654, 36.872025],
+        reg: "https://orgeo.ru/event/42053",
+        endReg: "2025-03-20 23:55",
+        bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
     {
         id: 'MSK_20250323_1',
@@ -11287,7 +11298,6 @@ let mskEvents2025 = [
         endReg: "2025-03-22 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_7_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_202'
     },
@@ -11337,9 +11347,18 @@ let mskEvents2025 = [
         endReg: "2025-03-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_8_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'medvedkovo_2024'
+    },
+    {
+        id: 'MSK_20250329_2',
+        date: "2025-03-29",
+        name: "Круговой спринт",
+        place: "Южное Чертаново (поле)",
+        type: "ORIENT",
+        coord: [55.599239, 37.579716],
+        reg: "https://orgeo.ru/event/42517",
+        endReg: "2025-03-28 23:55"
     },
     {
         id: 'MSK_20250330_1',
@@ -11355,7 +11374,6 @@ let mskEvents2025 = [
         endReg: "2025-03-29 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_9_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_340'
     },
@@ -11368,6 +11386,18 @@ let mskEvents2025 = [
         coord: [55.573555, 38.234238],
         reg: "https://orgeo.ru/event/42421",
         endReg: "2025-03-28 23:55"
+    },
+    {
+        id: 'MSK_20250330_3',
+        date: "2025-03-30",
+        name: "Весеннее первенство О-Кунцево",
+        start: "O_KUNTSEVO",
+        place: "Крылатское",
+        type: "ORIENT",
+        coord: [55.77132, 37.413094],
+        reg: "https://orgeo.ru/event/39784",
+        endReg: "2025-03-28 23:55",
+        bulletin: "https://docs.google.com/document/d/1gy3KbP970r3DgZITs1lyFwppBA-OhgbyvolqegmZuMc/edit?usp=sharing"
     },
     {
         id: 'MSK_20250401_1',
@@ -11403,7 +11433,6 @@ let mskEvents2025 = [
         endReg: "2025-04-04 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_10_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -11415,7 +11444,19 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.299088, 38.853951],
         reg: "https://orgeo.ru/event/41788",
+        endReg: "2025-04-03 23:55",
         bulletin: "https://orgeo.ru/files/event/file/41788_01dc6792db.pdf"
+    },
+    {
+        id: 'MSK_20250405_3',
+        date: "2025-04-05",
+        name: "НАШ ЛЕС весна 2025 Э2",
+        place: "Истра Полево Юг",
+        type: "ORIENT",
+        coord: [55.902313, 36.877026],
+        reg: "https://orgeo.ru/event/42062",
+        endReg: "2025-04-04 09:00",
+        bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
     {
         id: 'MSK_20250406_1',
@@ -11462,9 +11503,9 @@ let mskEvents2025 = [
         coord: [54.86264, 38.124473],
         link: "https://moscompass.ru/news/more.php?id=6031",
         reg: "https://orgeo.ru/event/42183",
+        endReg: "2025-04-11 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_1_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210603_109'
     },
@@ -11550,7 +11591,18 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.826248, 37.488056],
         reg: "https://orgeo.ru/event/42178",
+        endReg: "2025-04-10 23:55",
         bulletin: "https://docs.google.com/document/d/1Ma0waohA7qol-80S3sBoKw9frfOBuyi1MyMOoyAr7JA/edit?usp=sharing"
+    },
+    {
+        id: 'MSK_20250413_6',
+        date: "2025-04-13",
+        name: "XXXVII Московские Студенческие Спортивные Игры",
+        place: "Вост. часть Верхнего Кузьминского пруда",
+        type: "ORIENT",
+        coord: [55.688923, 37.800564],
+        reg: "https://orgeo.ru/event/42329",
+        endReg: "2025-04-09 23:55"
     },
     {
         id: 'MSK_20250415_1',
@@ -11622,6 +11674,19 @@ let mskEvents2025 = [
         bulletin: "https://orgeo.ru/files/event/file/41417_3326b3b496.pdf"
     },
     {
+        id: 'MSK_20250419_4',
+        date: "2025-04-19",
+        name: "Чемпионат и Первенство Москвы по спортивному ориентированию, кросс-спринт",
+        start: "MSK",
+        place: "Стадион Авангард, Измайловский парк",
+        type: "ORIENT",
+        fmt: "чемпионат и первенство г. москвы по спортивному ориентированию, кросс - спринт, первенство города москвы, кросс - спринт, спринт финал",
+        coord: [55.764282, 37.773182],
+        reg: "https://orgeo.ru/event/42631",
+        endReg: "2025-04-16 23:55",
+        bulletin: "https://docs.google.com/document/d/1f2m6mJBvqlnD3zdjEixluNmBJqoyBr4qSSG0rrPBOYk/edit?tab=t.0"
+    },
+    {
         id: 'MSK_20250420_1',
         date: "2025-04-20",
         name: "Кубок Спортмастер PRO - Чемпионат и Первенство г. Москвы",
@@ -11641,7 +11706,8 @@ let mskEvents2025 = [
         place: "МГТУ им. Баумана, амфитеатр",
         type: "ROGAINE",
         coord: [55.76683, 37.681431],
-        reg: "https://orgeo.ru/event/41852"
+        reg: "https://orgeo.ru/event/41852",
+        endReg: "2025-04-18 00:20"
     },
     {
         id: 'MSK_20250422_1',
@@ -11759,7 +11825,6 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6031",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_2_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -11808,7 +11873,6 @@ let mskEvents2025 = [
         endReg: "2025-05-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_11_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 22519,
         map: '20230130_140'
@@ -11857,7 +11921,6 @@ let mskEvents2025 = [
         endReg: "2025-05-09 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_12_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -11889,6 +11952,18 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/document/d/1XK39tm0RneaAP_OwYtMqlhcgYKxA7yIj-OAtWdDI6sI/edit?usp=sharing"
     },
     {
+        id: 'MSK_20250511_2',
+        date: "2025-05-11",
+        name: "Чемпионат и Первенство г. Москвы, велокросс - классика",
+        start: "MSK",
+        place: "Стадион МИЭТ",
+        type: "VELO",
+        coord: [55.985748, 37.209106],
+        reg: "https://orgeo.ru/event/43580",
+        endReg: "2025-05-09 15:00",
+        bulletin: "https://docs.google.com/document/d/1SYhD2rYRzQSiH1HXNYPnrgQ7AkjLiSWEM5Gn9RPb5b4/edit?usp=sharing"
+    },
+    {
         id: 'MSK_20250513_1',
         date: "2025-05-13",
         name: "Московский Меридиан",
@@ -11918,6 +11993,15 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/41244"
     },
     {
+        id: 'MSK_20250517_2',
+        date: "2025-05-17",
+        name: "Альтерактива (рогейн + фото-квест) - приключенческая игра №3 \"Код доступа: WWW\"",
+        place: "Измайловский парк, эстрада солнечная",
+        type: "ROGAINE",
+        coord: [55.774952, 37.7528],
+        reg: "https://orgeo.ru/event/43097"
+    },
+    {
         id: 'MSK_20250518_1',
         date: "2025-05-18",
         name: "Чемпионат и Первенство г.Москвы Кросс-Классика",
@@ -11932,6 +12016,17 @@ let mskEvents2025 = [
             'М18/40': 22629,
             'М16/60': 22630
         }
+    },
+    {
+        id: 'MSK_20250518_2',
+        date: "2025-05-18",
+        name: "Чемпионат и Первенство Москвы",
+        start: "MSK",
+        place: "Осташово-парковка",
+        type: "ORIENT",
+        coord: [55.371471, 38.812851],
+        reg: "https://orgeo.ru/event/43951",
+        endReg: "2025-05-18 00:00"
     },
     {
         id: 'MSK_20250520_1',
@@ -12007,7 +12102,6 @@ let mskEvents2025 = [
         endReg: "2025-05-30 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_13_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12024,7 +12118,6 @@ let mskEvents2025 = [
         endReg: "2025-05-31 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_14_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -12095,7 +12188,8 @@ let mskEvents2025 = [
         place: "Фрайст, д.9",
         type: "ROGAINE",
         coord: [56.103466, 37.02422],
-        reg: "https://orgeo.ru/event/39974"
+        reg: "https://orgeo.ru/event/39974",
+        endReg: "2025-05-29 23:55"
     },
     {
         id: 'MSK_20250607_1',
@@ -12111,7 +12205,6 @@ let mskEvents2025 = [
         endReg: "2025-06-06 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_15_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12128,7 +12221,6 @@ let mskEvents2025 = [
         endReg: "2025-06-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_16_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'aleshkino_1992'
     },
@@ -12152,6 +12244,7 @@ let mskEvents2025 = [
         coord: [55.798418, 37.845899],
         link: "https://moscompass.ru/news/more.php?id=6043",
         reg: "https://orgeo.ru/event/42515",
+        endReg: "2025-06-11 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/bigizmailovo_2025_.htm",
         owner: "CLEVER_MSK",
@@ -12208,7 +12301,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44393",
         endReg: "2025-06-17 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_1_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -12225,7 +12317,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44394",
         endReg: "2025-06-19 23:00",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_2_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_884'
     },
@@ -12237,7 +12328,8 @@ let mskEvents2025 = [
         place: "Орехово-Зуевский р-н",
         type: "VELO",
         coord: [55.593994, 39.232082],
-        reg: "https://orgeo.ru/event/40039"
+        reg: "https://orgeo.ru/event/40039",
+        endReg: "2025-06-19 23:55"
     },
     {
         id: 'MSK_20250622_1',
@@ -12264,7 +12356,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44395",
         endReg: "2025-06-24 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_3_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -12281,7 +12372,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44396",
         endReg: "2025-06-26 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_4_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
     },
@@ -12327,7 +12417,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44574",
         endReg: "2025-07-01 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_5_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210529_930'
     },
@@ -12344,7 +12433,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44575",
         endReg: "2025-07-03 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_6_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -12380,7 +12468,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44576",
         endReg: "2025-07-08 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_7_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_463'
     },
@@ -12397,7 +12484,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44577",
         endReg: "2025-07-10 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_8_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12409,6 +12495,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [54.818451, 40.342609],
         reg: "https://orgeo.ru/event/39620",
+        endReg: "2025-07-09 23:00",
         bulletin: "https://docs.google.com/document/d/1uAKBggVZ65iNC7QczoNaL8IjMLhY1JvITU-vl-bX52I/edit?usp=sharing"
     },
     {
@@ -12448,7 +12535,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44578",
         endReg: "2025-07-15 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_9_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_474'
     },
@@ -12476,7 +12562,6 @@ let mskEvents2025 = [
         endReg: "2025-07-17 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_10_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210531_842'
     },
@@ -12506,7 +12591,6 @@ let mskEvents2025 = [
         endReg: "2025-07-22 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_11_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -12523,7 +12607,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44581",
         endReg: "2025-07-24 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_12_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12579,7 +12662,6 @@ let mskEvents2025 = [
         endReg: "2025-07-29 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_13_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'hodynskoe_pole_2024'
     },
@@ -12597,7 +12679,6 @@ let mskEvents2025 = [
         endReg: "2025-07-31 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_14_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -12611,6 +12692,7 @@ let mskEvents2025 = [
         coord: [55.709728, 37.403164],
         reg: "https://orgeo.ru/event/44835",
         endReg: "2025-07-29 23:55",
+        owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
     {
@@ -12621,6 +12703,19 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.75206, 37.617775],
         reg: "https://orgeo.ru/event/44866",
+        owner: "OPEN_BAND",
+        bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
+    },
+    {
+        id: 'MSK_20250802_1',
+        date: "2025-08-02",
+        name: "OBSW - Ориентирование в помещении - 2 августа",
+        place: "Мега Белая Дача",
+        type: "INDOOR",
+        coord: [55.656368, 37.84515],
+        reg: "https://orgeo.ru/event/44863",
+        endReg: "2025-07-29 23:55",
+        owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
     {
@@ -12632,6 +12727,7 @@ let mskEvents2025 = [
         fmt: "нокаут - спринт",
         coord: [55.750095, 37.587597],
         reg: "https://orgeo.ru/event/44865",
+        owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
     {
@@ -12647,7 +12743,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44584",
         endReg: "2025-08-05 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_15_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
     },
@@ -12664,7 +12759,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/44585",
         endReg: "2025-08-07 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_16_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210529_930'
     },
@@ -12691,9 +12785,18 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6080",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_17_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_463'
+    },
+    {
+        id: 'MSK_20250812_2',
+        date: "2025-08-12",
+        name: "Московский Меридиан",
+        start: "MSK_MERIDIAN",
+        place: "Рублёво-запад (маленькая полянка)",
+        type: "ORIENT",
+        coord: [55.777512, 37.360821],
+        reg: "https://orgeo.ru/event/44538"
     },
     {
         id: 'MSK_20250814_1',
@@ -12707,7 +12810,6 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6080",
         reg: "https://orgeo.ru/event/44539",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_18_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -12753,7 +12855,6 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         reg: "https://orgeo.ru/event/45272",
         res: "http://o-mephi.net/cup/prot/mososen_2025_1_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12779,7 +12880,6 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_2_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -12816,7 +12916,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/45293",
         endReg: "2025-08-29 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_3_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12834,6 +12933,17 @@ let mskEvents2025 = [
         photo: "https://vk.com/albums-78257998"
     },
     {
+        id: 'MSK_20250830_3',
+        date: "2025-08-30",
+        name: "KT-Open 1 - Ночное 30.08",
+        place: "Хорлово (за болотом)",
+        type: "ORIENT",
+        coord: [55.34148, 38.795151],
+        reg: "https://orgeo.ru/event/45649",
+        endReg: "2025-08-29 18:30",
+        bulletin: "https://telegra.ph/Informacionnyj-byulleten-KT-Open-1-08-22"
+    },
+    {
         id: 'MSK_20250831_1',
         date: "2025-08-31",
         name: "Московская Осень",
@@ -12846,7 +12956,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/45294",
         endReg: "2025-08-30 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_4_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12918,7 +13027,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/45295",
         endReg: "2025-09-05 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_5_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -12961,8 +13069,17 @@ let mskEvents2025 = [
         endReg: "2025-09-06 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_6_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
+    },
+    {
+        id: 'MSK_20250907_2',
+        date: "2025-09-07",
+        name: "Тропинка в осень!",
+        place: "Чернавка (центр)",
+        type: "ORIENT",
+        coord: [55.573555, 38.234238],
+        reg: "https://orgeo.ru/event/46011",
+        endReg: "2025-09-07 08:00"
     },
     {
         id: 'MSK_20250909_1',
@@ -13035,6 +13152,16 @@ let mskEvents2025 = [
         endReg: "2025-09-12 23:55"
     },
     {
+        id: 'MSK_20250913_5',
+        date: "2025-09-13",
+        name: "Овощерогейнище",
+        place: "Стадион Металлист",
+        type: "ROGAINE",
+        coord: [55.909229, 37.857094],
+        reg: "https://orgeo.ru/event/39972",
+        endReg: "2025-09-10 23:55"
+    },
+    {
         id: 'MSK_20250914_1',
         date: "2025-09-14",
         name: "Кубок Клубов 2025 проверка отметки лидеров",
@@ -13074,6 +13201,28 @@ let mskEvents2025 = [
         endReg: "2025-09-16 23:55"
     },
     {
+        id: 'MSK_20250920_2',
+        date: "2025-09-20",
+        name: "Чемпионат и Первенство Москвы",
+        start: "MSK",
+        place: "Стадион Авангард, Измайловский парк",
+        type: "ORIENT",
+        fmt: 'лонг',
+        coord: [55.764282, 37.773182],
+        reg: "https://orgeo.ru/event/46520"
+    },
+    {
+        id: 'MSK_20250920_3',
+        date: "2025-09-20",
+        name: "День ориентирования - РОГЕЙН",
+        place: "Стадион Авангард, Измайловский парк",
+        type: "ROGAINE",
+        fmt: "начало старта формата рогейн и семейный рогейн",
+        coord: [55.764282, 37.773182],
+        reg: "https://orgeo.ru/event/46111",
+        endReg: "2025-09-16 23:55"
+    },
+    {
         id: 'MSK_20250921_1',
         date: "2025-09-21",
         name: "Чемпионат и Первенство города Москвы, Кросс - выбор",
@@ -13085,6 +13234,19 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/46225",
         endReg: "2025-09-17 23:55",
         bulletin: "https://docs.google.com/document/d/1KshFo0xJ6DT_oy-i7VPNUoIaKSL0mTczqMAdsNcNYmg/edit?tab=t.0"
+    },
+    {
+        id: 'MSK_20250921_2',
+        date: "2025-09-21",
+        name: "Чемпионат и Первенство Москвы",
+        start: "MSK",
+        place: "Битцевский лес (под мостом)",
+        type: "VELO",
+        fmt: 'велокросс - общий старт',
+        coord: [55.628819, 37.541019],
+        reg: "https://orgeo.ru/event/46313",
+        endReg: "2025-09-18 23:55",
+        bulletin: "https://docs.google.com/document/d/1Y1PgdGMj4ZbnN_BfKihH9xSTmC6Dh2tr8WPV3eY6zE4/edit?usp=sharing"
     },
     {
         id: 'MSK_20250923_1',
@@ -13160,6 +13322,7 @@ let mskEvents2025 = [
         o_gps: 23535,
         map: 'fosforitny_2022'
     },
+/*
     {
         id: 'MSK_20250928_2',
         date: "2025-09-28",
@@ -13169,13 +13332,13 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "кросс-лонг (марафон)",
         coord: [55.337965, 38.903316],
-        link: "https://vk.com/moscow_orienteering",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://celestia.su/ol",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'fosforitny_2022'
     },
+*/
     {
         id: 'MSK_20250928_3',
         date: "2025-09-28",
@@ -13186,6 +13349,18 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/46033",
         endReg: "2025-09-26 22:00",
         bulletin: "https://orgeo.ru/files/event/file/46033_76e7479c64.pdf"
+    },
+    {
+        id: 'MSK_20250928_4',
+        date: "2025-09-28",
+        name: "Чемпионат и Первенство Москвы, Кубок Спортмастер PRO",
+        start: "MSK",
+        place: "Царицыно",
+        type: "ORIENT",
+        fmt: 'эстафета 4х',
+        coord: [55.611839, 37.672798],
+        reg: "https://orgeo.ru/event/46349",
+        endReg: "2025-09-25 23:55"
     },
     {
         id: 'MSK_20250930_1',
@@ -13248,6 +13423,28 @@ let mskEvents2025 = [
         endReg: "2025-10-03 21:00"
     },
     {
+        id: 'MSK_20251004_4',
+        date: "2025-10-04",
+        name: "Открытая тренировка СК Малахит",
+        start: "MSK_MALAKHIT",
+        place: "Крылатские холмы, тропа от д.23",
+        type: "ORIENT",
+        coord: [55.754791, 37.416134],
+        reg: "https://orgeo.ru/event/46531",
+        bulletin: "https://docs.google.com/document/d/146meMc1e-jkQLvNiR43l-wP3x6hNb_eKP1SMUk8ujuo/edit?usp=sharing"
+    },
+    {
+        id: 'MSK_20251004_5',
+        date: "2025-10-04",
+        name: "Компактный Рогейн «Электрогорск»",
+        place: "Озеро Белый Мох",
+        type: "ROGAINE",
+        coord: [55.890404, 38.818367],
+        reg: "https://orgeo.ru/event/45947",
+        endReg: "2025-09-30 00:00",
+        o_gps: 23573
+    },
+    {
         id: 'MSK_20251007_1',
         date: "2025-10-07",
         name: "Московский Меридиан (ночные)",
@@ -13290,7 +13487,6 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6031",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_3_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13306,7 +13502,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/45273",
         endReg: "2025-10-10 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_2_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -13329,14 +13524,36 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/46696"
     },
     {
+        id: 'MSK_20251011_5',
+        date: "2025-10-11",
+        name: "Фестиваль спортивного ориентирования \"Золотая осень\"",
+        place: "Андреевское",
+        type: "ORIENT",
+        coord: [55.11422, 38.619125],
+        reg: "https://orgeo.ru/event/46360",
+        endReg: "2025-10-09 15:00"
+    },
+    {
+        id: 'MSK_20251011_6',
+        date: "2025-10-11",
+        name: "Железная осень",
+        place: "Орион - стадион",
+        type: "VELO",
+        coord: [55.745865, 38.019817],
+        reg: "https://orgeo.ru/event/39978",
+        endReg: "2025-10-09 23:55",
+        o_gps: 23635
+    },
+    {
         id: 'MSK_20251012_1',
         date: "2025-10-12",
         name: "Чемпионат и Первенство г.Москвы, \"One Man Relay-2025\"",
         start: 'MSK',
-        place: "д.Лужки, Памятник",
+        place: "Лужки",
         type: "ORIENT",
+        fmt: 'лонг-масстарт',
         coord: [54.872601, 37.528938],
-        reg: "https://orgeo.ru/event/45954",
+        reg: ["https://orgeo.ru/event/45954","https://orgeo.ru/event/47163"],
         endReg: "2025-10-08 23:55",
         bulletin: "https://docs.google.com/document/d/1w18qTB8Z0m2gwjXPnRQZ2GU2YcKqRjSJRt0Yq6sZM4c/edit?usp=sharing"
     },
@@ -13400,7 +13617,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/45449",
         endReg: "2025-10-17 23:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_7_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_803'
     },
@@ -13419,6 +13635,16 @@ let mskEvents2025 = [
         fmt: '3 и 6 часов бегом; 4 часа на велосипеде; 3 часа на моноколесе',
         start: 'KMPT_ROGAINE',
         map: 'pushkino_rogaine_2025'
+    },
+    {
+        id: 'MSK_20251018_4',
+        date: "2025-10-18",
+        name: "Тренировочный старт по спортивному ориентированию парк «Городской лес» г.Домодедово",
+        place: "Улица Триумфальная, парковка",
+        type: "ORIENT",
+        coord: [55.415539, 37.755684],
+        reg: "https://orgeo.ru/event/47126",
+        endReg: "2025-10-17 00:00"
     },
     {
         id: 'MSK_20251019_1',
@@ -13499,7 +13725,6 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8x_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_702'
     },
@@ -13513,10 +13738,11 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.741035, 37.391084],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/organizer/24222",
+        reg: ["https://orgeo.ru/event/47095","https://orgeo.ru/event/47097"],
+        bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
+        endReg: "2025-10-24 23:30",
         map: '20250404_702'
     },
     {
@@ -13566,7 +13792,8 @@ let mskEvents2025 = [
         place: "КП Спас-Каменка",
         type: "ROGAINE",
         coord: [56.142078, 37.467937],
-        reg: "https://orgeo.ru/event/44948"
+        reg: "https://orgeo.ru/event/44948",
+        endReg: "2025-10-23 23:55"
     },
     {
         id: 'MSK_20251029_1',
@@ -13603,7 +13830,6 @@ let mskEvents2025 = [
         endReg: "2025-11-01 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_9_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_884'
     },
@@ -13632,7 +13858,6 @@ let mskEvents2025 = [
         endReg: "2025-11-02 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_10_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -13647,9 +13872,9 @@ let mskEvents2025 = [
         coord: [55.602152, 37.919997],
         link: "https://moscompass.ru/news/more.php?id=6031",
         reg: "https://orgeo.ru/event/42187",
+        endReg: "2025-11-03 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_4_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 23820,
         map: 'lytkarino_bno_2016'
@@ -13668,7 +13893,6 @@ let mskEvents2025 = [
         endReg: "2025-11-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_11_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -13680,6 +13904,27 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.798752, 37.614902],
         reg: "https://orgeo.ru/event/47061"
+    },
+    {
+        id: 'MSK_20251108_4',
+        date: "2025-11-08",
+        name: "Альтерактива (рогейн + фото-квест) - приключенческая игра №4 \"Квест Веселых и Находчивых\"",
+        place: "метро Марьина Роща",
+        type: "ROGAINE",
+        coord: [55.798752, 37.614902],
+        reg: "https://orgeo.ru/event/47060"
+    },
+    {
+        id: 'MSK_20251108_3',
+        date: "2025-11-08",
+        name: "Золотые Кольца 2025",
+        start: "MSK_WEDDING",
+        place: "Московский",
+        type: "ORIENT",
+        coord: [55.593719, 37.339329],
+        reg: "https://orgeo.ru/event/47287",
+        endReg: "2025-11-05 23:55",
+        bulletin: "https://orgeo.ru/files/event/file/47287_f9dea283c4.pdf"
     },
     {
         id: 'MSK_20251109_1',
@@ -13695,9 +13940,19 @@ let mskEvents2025 = [
         endReg: "2025-11-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_12_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
+    },
+    {
+        id: 'MSK_20251109_2',
+        date: "2025-11-09",
+        name: "\"Поздняя Осень\" - рогейн для отважных и решившихся!",
+        place: "Деревня Аксаково",
+        type: "ROGAINE",
+        coord: [56.038334, 37.612282],
+        reg: "https://orgeo.ru/event/47096",
+        endReg: "2025-11-06 23:55",
+        o_gps: 23813
     },
     {
         id: 'MSK_20251113_1',
@@ -13724,7 +13979,6 @@ let mskEvents2025 = [
         endReg: "2025-11-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_13_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'rublevo_2005'
     },
@@ -13767,7 +14021,6 @@ let mskEvents2025 = [
         endReg: "2025-11-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_14_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13830,7 +14083,6 @@ let mskEvents2025 = [
         endReg: "2025-11-21 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_15_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_702'
     },
@@ -13852,7 +14104,30 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [54.880962, 37.522583],
         reg: "https://orgeo.ru/event/47419",
-        bulletin: "https://orgeo.ru/files/event/file/47419_5dd0e7131a.pdf"
+        endReg: "2025-11-20 10:30",
+        bulletin: "https://orgeo.ru/files/event/file/47419_5dd0e7131a.pdf",
+        o_gps: 23895
+    },
+    {
+        id: 'MSK_20251122_4',
+        date: "2025-11-22",
+        name: "Открытая тренировка \"Геофизика день\\ночь\"",
+        place: "Геофизика малая",
+        type: "ORIENT",
+        coord: [55.597385, 38.215118],
+        reg: "https://orgeo.ru/event/47946",
+        endReg: "2025-11-22 09:00"
+    },
+    {
+        id: 'MSK_20251122_5',
+        date: "2025-11-22",
+        name: "Конференция ФСОМ, награждение Спортмастер PRO, премия Московское ориентирование, афтепати Open Band",
+        place: "Пространство \"Весна\"",
+        type: "ORIENT",
+        coord: [55.778675, 37.673203],
+        reg: "https://orgeo.ru/event/47197",
+        endReg: "2025-11-19 23:55",
+        owner: "OPEN_BAND"
     },
     {
         id: 'MSK_20251123_1',
@@ -13868,7 +14143,6 @@ let mskEvents2025 = [
         endReg: "2025-11-22 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_16_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'aleshkino_1992'
     },
@@ -13911,7 +14185,8 @@ let mskEvents2025 = [
         place: "Лагерь Дружба - г. Москва, поселение Фил",
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
-        reg: "https://orgeo.ru/event/47387"
+        reg: "https://orgeo.ru/event/47387",
+        endReg: "2025-11-20 23:55"
     },
     {
         id: 'MSK_20251127_1',
@@ -13935,6 +14210,17 @@ let mskEvents2025 = [
         endReg: "2025-11-26 23:55"
     },
     {
+        id: 'MSK_20251127_3',
+        date: "2025-11-27",
+        name: "Открытая тренировка СК Малахит. Ночной спринт",
+        start: "MSK_MALAKHIT",
+        place: "Щукинский парк",
+        type: "ORIENT",
+        coord: [55.807827, 37.467091],
+        reg: "https://orgeo.ru/event/48000",
+        bulletin: "https://docs.google.com/document/d/1JLJqr0nlqzyp0N1QrvT4HhB2llswizMVJi3zbUIFx5w/edit?usp=sharing"
+    },
+    {
         id: 'MSK_20251129_1',
         date: "2025-11-29",
         name: "Московская Осень",
@@ -13948,7 +14234,6 @@ let mskEvents2025 = [
         endReg: "2025-11-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_17_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210103_183'
     },
@@ -13960,7 +14245,9 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.863789, 37.414803],
         reg: "https://orgeo.ru/event/47262",
-        bulletin: "https://forestadventure.ru/tu-info/"
+        endReg: "2025-11-27 23:55",
+        bulletin: "https://forestadventure.ru/tu-info/",
+        o_gps: 23916
     },
     {
         id: 'MSK_20251130_1',
@@ -14021,8 +14308,8 @@ let mskEvents2025 = [
         coord: [55.764417, 37.591288],
         link: "https://moscompass.ru/news/more.php?id=6031",
         reg: "https://orgeo.ru/event/42188",
+        endReg: "2025-12-05 21:00",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_5_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'patriki_yakimanka_2026'
     },
@@ -14064,7 +14351,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/47840",
         endReg: "2025-12-12 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_1_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20220112_220'
     },
@@ -14081,7 +14367,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/47841",
         endReg: "2025-12-13 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_2_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -14094,6 +14379,17 @@ let mskEvents2025 = [
         coord: [55.595966, 38.211346],
         reg: "https://orgeo.ru/event/48447",
         endReg: "2025-12-14 08:00"
+    },
+    {
+        id: 'MSK_20251214_3',
+        date: "2025-12-14",
+        name: "Открытая тренировка СК Малахит",
+        start: "MSK_MALAKHIT",
+        place: "Сходненский ковш",
+        type: "ORIENT",
+        coord: [55.848934, 37.413132],
+        reg: "https://orgeo.ru/event/48416",
+        bulletin: "https://docs.google.com/document/d/1Zrxv0WaHUcZvl9TbJmcmsPyt0bmGU0g0-R3jLxaaReE/edit?usp=sharing"
     },
     {
         id: 'MSK_20251218_1',
@@ -14119,7 +14415,6 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/47843",
         endReg: "2025-12-19 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_3_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -14148,7 +14443,6 @@ let mskEvents2025 = [
         endReg: "2025-12-20 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/snej_2025_4_.htm",
-        owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210616_394'
     },
@@ -14172,5 +14466,27 @@ let mskEvents2025 = [
         coord: [56.751236, 37.198387],
         reg: "https://orgeo.ru/event/48545",
         endReg: "2025-12-25 20:00"
+    },
+    {
+        id: 'MSK_20251228_1',
+        date: "2025-12-28",
+        name: "Новогодний забег",
+        place: "оз. Гидра",
+        type: "ORIENT",
+        coord: [55.565109, 38.182732],
+        reg: "https://orgeo.ru/event/48703",
+        endReg: "2025-12-26 21:00"
+    },
+    {
+        id: 'MSK_20251230_1',
+        date: "2025-12-30",
+        name: "Новогоднее ночное ориентирование. Открытая тренировка",
+        place: "Захарова, 16к1",
+        type: "ORIENT",
+        fmt: "общий старт",
+        coord: [55.055878, 38.740265],
+        reg: "https://orgeo.ru/event/48367",
+        endReg: "2025-12-28 18:00",
+        bulletin: "https://orgeo.ru/files/event/file/48367_e2ade129cf.pdf"
     },
 ]

@@ -14253,17 +14253,9 @@ let commonEvents = [
         date: '2025-07-12',
         endDate: '2025-07-13',
         place: 'Галичский р-н, Костромская обл.',
+        reg: 'https://orgeo.ru/event/41634',
         name: '22-й Чемпионат России по рогейну',
-        link: [
-            'https://galtropa.ru/rogaine/2025',
-            'https://galtropa.ru/sportfest',
-            'https://orgeo.ru/event/41634',
-            'https://rogaining.ru/news/rrf-news/rrc2025',
-            'https://rogaining.ru/news/rogaine-news/gal-rogaine-2025',
-            'https://rogaining.ru/news/rogaine-news/gal-rogaine-rrc-2025',
-            'https://rogaining.ru/news/rogaine-news/rrc2025-results'
-            // 'https://drive.google.com/file/d/1YUpE7KtRoUr4B3s6unNoU2G3KO6RC9fT/view' // недоступна
-        ],
+        link: ['https://galtropa.ru/rogaine/2025', 'https://galtropa.ru/sportfest', 'https://rogaining.ru/news/rrf-news/rrc2025', 'https://rogaining.ru/news/rogaine-news/gal-rogaine-2025', 'https://rogaining.ru/news/rogaine-news/gal-rogaine-rrc-2025', 'https://rogaining.ru/news/rogaine-news/rrc2025-results'],
         res: [
             'https://rogaining.ru/results/rrc-results/rrc2025_results.pdf',
             'https://data.galtropa.ru/results/2025/sportfest/rogaine-results-24h.pdf',
@@ -14285,7 +14277,8 @@ let commonEvents = [
         coord: [58.501726, 42.351461],
         fmt: '24, 4',
         type: 'ROGAINE',
-        start: 'RRC'
+        start: 'RRC',
+        endReg: '2025-07-08 14:55'
     },
     {
         id: 'MAJOR_20250716_1',

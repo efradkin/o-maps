@@ -4092,7 +4092,8 @@ let events2026 = [
         coord: [59.96645, 30.636086],
         reg: 'https://orgeo.ru/event/57207',
         endReg: '2026-12-04 20:00',
-        bulletin: 'https://orgeo.ru/files/event/file/57207_f0cc356540.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/57207_f0cc356540.pdf',
+        map: 'orovo_2019'
     },
 /*
     {
@@ -4109,7 +4110,8 @@ let events2026 = [
         name: 'XII Кубок Весты №6, П-во Приозерска',
         link: 'https://vk.ru/wall-30365190_9785',
         owner: 'VESTA_PRIOZERSK',
-        map: 'priozersk_drsu'
+        map: 'priozersk_drsu',
+        cancelled: true
     },
     {
         id: 'SPB_20261206_3',

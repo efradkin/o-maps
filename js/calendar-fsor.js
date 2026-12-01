@@ -15257,13 +15257,9 @@ let fsorEvents = [
         date: '2025-02-18',
         endDate: '2025-02-25',
         place: 'Саранск, Мордовия',
+        reg: 'https://orgeo.ru/event/39231',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/39231',
-            'https://t.me/nemapredaje/947',
-            'https://t.me/evseniaa/3043',
-            'https://t.me/zamposto/1094'
-        ],
+        link: ['https://t.me/nemapredaje/947', 'https://t.me/evseniaa/3043', 'https://t.me/zamposto/1094'],
         type: 'SKI',
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 2х, классика, общий старт',
         bulletin: 'https://orgeo.ru/files/event/file/39231_945c2c67f5.pdf',
@@ -15281,7 +15277,8 @@ let fsorEvents = [
             'https://www.youtube.com/watch?v=bvdaekOjdSg',
             'https://www.youtube.com/watch?v=gCjxdyG4ers'
         ],
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        endReg: '2025-02-15 23:00'
     },
     {
         id: 'MAJOR_20250219_1',
@@ -15395,12 +15392,9 @@ let fsorEvents = [
         date: '2025-03-08',
         endDate: '2025-03-15',
         place: 'Комсомольск-на-Амуре, Хабаровский край',
+        reg: 'https://orgeo.ru/event/39250',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/39250',
-            'https://t.me/nemapredaje/951',
-            'https://t.me/nemapredaje/960'
-        ],
+        link: ['https://t.me/nemapredaje/951', 'https://t.me/nemapredaje/960'],
         type: 'SKI',
         fmt: 'лонг, общий старт, классика, эстафета 3х, спринт, марафон',
         bulletin: 'https://orgeo.ru/files/event/file/39250_3839d2d834.pdf',
@@ -15427,7 +15421,8 @@ let fsorEvents = [
             '13-Ж': 21810,
             '14-М': 21816,
             '14-Ж': 21817
-        }
+        },
+        endReg: '2025-02-27 09:45'
     },
     {
         id: 'MAJOR_20250309_1',
@@ -15613,12 +15608,9 @@ let fsorEvents = [
         date: '2025-06-26',
         endDate: '2025-06-30',
         place: 'Ярославль',
+        reg: 'https://orgeo.ru/event/42783',
         name: 'Чемпионат России',
-        link: [
-            'https://yarfso.ru/вело/',
-            'https://orgeo.ru/event/42783',
-            'https://t.me/pahat_nelzya_otdyhat/320'
-        ],
+        link: ['https://yarfso.ru/вело/', 'https://t.me/pahat_nelzya_otdyhat/320'],
         type: 'VELO',
         fmt: 'общий старт, эстафета 2х',
         bulletin: 'https://yarfso.ru/wp-content/uploads/2025/06/Вело_Информационный_бюллетень_№3.pdf',
@@ -15628,7 +15620,8 @@ let fsorEvents = [
         start: 'MTBO_RUS',
         o_gps: {
             '27': 22960
-        }
+        },
+        endReg: '2025-06-24 23:55'
     },
     {
         id: 'MAJOR_20250627_1',
@@ -15687,23 +15680,9 @@ let fsorEvents = [
         date: '2025-08-08',
         endDate: '2025-08-14',
         place: 'Казань, Татарстан',
+        reg: 'https://orgeo.ru/event/43813',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/russia_orienteering_championship_2025_kazan',
-            'https://tat-orient.ru/chempionat2025',
-            'https://portalvoronezh.ru/news/obschestvo/voronezhskie-orientirovschiki-stali-prizerami-chempionata-rossii.html',
-            'https://ms.r52.ru/2025/08/15/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-14/',
-            'https://t.me/zamposto/1800',
-            'https://t.me/kuleshow1/266',
-            'https://t.me/kuleshow1/271',
-            'https://t.me/kuleshow1/275',
-            'https://t.me/kustolaz/195',
-            'https://t.me/maxmishany/284',
-            'https://t.me/katya_bezhit/476',
-            'https://t.me/olga_shmaylova/426',
-            'https://t.me/evseniaa/3192',
-            'https://t.me/netorienttg/1029'
-        ],
+        link: ['https://tat-orient.ru/chempionat2025', 'https://portalvoronezh.ru/news/obschestvo/voronezhskie-orientirovschiki-stali-prizerami-chempionata-rossii.html', 'https://ms.r52.ru/2025/08/15/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-14/', 'https://t.me/zamposto/1800', 'https://t.me/kuleshow1/266', 'https://t.me/kuleshow1/271', 'https://t.me/kuleshow1/275', 'https://t.me/kustolaz/195', 'https://t.me/maxmishany/284', 'https://t.me/katya_bezhit/476', 'https://t.me/olga_shmaylova/426', 'https://t.me/evseniaa/3192', 'https://t.me/netorienttg/1029'],
         fmt: 'спринт, спринт, общий старт, эстафета 2х, эстафета 4х (2М+2Ж)',
         res: [
             'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
@@ -15712,7 +15691,8 @@ let fsorEvents = [
         coord: [55.79083, 49.11444],
         photo: 'https://vk.com/album-84294630_308140139',
         video: 'https://t.me/lamporient/7496',
-        start: 'RUS'
+        start: 'RUS',
+        endReg: '2025-08-03 22:00'
     },
     {
         id: 'MAJOR_20250809_1',
@@ -15810,20 +15790,17 @@ let fsorEvents = [
         date: '2025-08-19',
         endDate: '2025-08-25',
         place: 'Пермь',
+        reg: 'https://orgeo.ru/event/41928',
         name: 'Чемпионат России',
-        link: [
-            'https://o-perm.ru/2025/01/23/chempionat-rossii-vserossijskie-sorevnovaniya-velokrossovye-discipliny/',
-            'https://orgeo.ru/event/41928',
-            'https://t.me/pahat_nelzya_otdyhat/346',
-            'https://t.me/pahat_nelzya_otdyhat/352'
-        ],
+        link: ['https://o-perm.ru/2025/01/23/chempionat-rossii-vserossijskie-sorevnovaniya-velokrossovye-discipliny/', 'https://t.me/pahat_nelzya_otdyhat/346', 'https://t.me/pahat_nelzya_otdyhat/352'],
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         bulletin: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Byulleten-3-CHR-Velo.pdf',
         res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
         coord: [58.01389, 56.24889],
         photo: 'https://vk.com/album-169497358_308344897',
-        start: 'MTBO_RUS'
+        start: 'MTBO_RUS',
+        endReg: '2025-08-18 07:00'
     },
     {
         id: 'MAJOR_20250820_1',
@@ -15912,15 +15889,9 @@ let fsorEvents = [
         date: '2025-09-11',
         endDate: '2025-09-17',
         place: 'Ангарск, Иркутская обл',
+        reg: 'https://orgeo.ru/event/43632',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/43632',
-            'https://t.me/thebestmapmaker/396',
-            'https://t.me/kuleshow1/300',
-            'https://t.me/we_love_orienteering/1051',
-            'https://t.me/koss_map/6',
-            'https://t.me/nemapredaje/1308'
-        ],
+        link: ['https://t.me/thebestmapmaker/396', 'https://t.me/kuleshow1/300', 'https://t.me/we_love_orienteering/1051', 'https://t.me/koss_map/6', 'https://t.me/nemapredaje/1308'],
         fmt: 'классика, лонг, эстафета 3х, многодневный',
         bulletin: 'https://orgeo.ru/files/event/file/43632_4ff7fe32ae.pdf',
         res: 'https://rufso.orgeo.ru/event/results/43632',
@@ -15944,7 +15915,8 @@ let fsorEvents = [
             '15-Ж': 23410,
             '16-М': 23415,
             '16-Ж': 23416
-        }
+        },
+        endReg: '2025-09-07 15:00'
     },
     {
         id: 'MAJOR_20250912_1',
@@ -16061,19 +16033,16 @@ let fsorEvents = [
         date: '2025-10-16',
         endDate: '2025-10-22',
         place: 'Волгоград',
+        reg: 'https://orgeo.ru/event/46123',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/46123',
-            'https://t.me/kuleshow1/310',
-            'https://t.me/o_lesenka_gladilkina/2886',
-            'https://t.me/netorienttg/1091'
-        ],
+        link: ['https://t.me/kuleshow1/310', 'https://t.me/o_lesenka_gladilkina/2886', 'https://t.me/netorienttg/1091'],
         fmt: 'выбор, классика, общий старт, лонг, общий старт, марафон',
         res: 'https://rufso.orgeo.ru/event/results/46123',
         coord: [48.71167, 44.51389],
         photo: 'https://vk.com/album-212014066_310442306',
         video: 'https://t.me/lamporient/8249',
-        start: 'RUS'
+        start: 'RUS',
+        endReg: '2025-10-13 23:00'
     },
     {
         id: 'MAJOR_20251017_1',
@@ -16177,17 +16146,17 @@ let fsorEvents = [
         date: '2025-12-16',
         endDate: '2025-12-22',
         place: 'Барсово, Сургутский р-н, ХМАО',
+        reg: 'https://orgeo.ru/event/47194',
         name: 'Чемпионат России',
         info: 'Из-за сильных морозов состоялась только одна гонка — пролог многодневной гонки 17 декабря, её результат стал итогом лыжной гонки — многодневной; остальные гонки отменены.',
-        link: [
-            'https://orgeo.ru/event/47194',
-            'https://t.me/ksyushaorient/4720'
-        ],
+        link: 'https://t.me/ksyushaorient/4720',
         type: 'SKI',
         fmt: 'многодневная',
+        coord: [61.25716, 73.160667],
         res: 'https://orgeo.ru/files/event/file/47194_f2fddb01eb.pdf',
         video: 'https://t.me/lamporient/8671',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        endReg: '2025-12-15 10:00'
     },
     {
         id: 'MAJOR_20251217_1',

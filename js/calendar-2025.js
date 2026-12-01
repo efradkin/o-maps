@@ -1,5 +1,25 @@
 let events2025 = [
     {
+        id: 'SPB_20250102_1',
+        date: '2025-01-02',
+        endDate: '2025-01-06',
+        name: 'Зимний УТС',
+        place: 'Ленинградская обл., п. Цвелодубово, ДОЛ «Голубое озеро»',
+        type: 'SKI',
+        o_site: '250106_UTS',
+        reg: 'http://sportident.online/entry/?inf&id=6477',
+        bulletin: 'https://o-site.spb.ru/_races/250106_UTS/250102-08_UTS_info2.pdf'
+    },
+    {
+        id: 'SPB_20250106_1',
+        date: '2025-01-06',
+        name: 'Рождественский старт',
+        place: 'полюстровский парк',
+        fmt: 'спринт',
+        coord: [59.962582, 30.430367],
+        reg: 'https://orgeo.ru/event/40281'
+    },
+    {
         id: 'SPB_20250107_1',
         date: '2025-01-07',
         endDate: '2025-01-08',
@@ -24,6 +44,7 @@ let events2025 = [
         date: '2025-01-11',
         place: 'Лемболово',
         o_site: '250111r',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-25/registration.html',
         name: 'Зимний рогейн (КЛО)',
         fmt: '4',
         type: ['ROGAINE', 'SKI'],
@@ -153,6 +174,16 @@ let events2025 = [
         me: 'М ветер'
     },
     {
+        id: 'SPB_20250201_3',
+        date: '2025-02-01',
+        name: 'Чемпионат ВУЗов',
+        place: 'Орехово',
+        type: 'SKI',
+        o_site: '260201_vuzi',
+        reg: 'http://o-reg.spb.ru/?filter[day_id]=1652',
+        bulletin: 'https://o-site.spb.ru/_races/260201_vuzi/010225%20info1.pdf'
+    },
+    {
         id: 'SPB_20250209_1',
         date: '2025-02-09',
         endDate: '2025-02-16',
@@ -169,6 +200,17 @@ let events2025 = [
             '14': 21651,
             '16': 21667
         }
+    },
+    {
+        id: 'SPB_20250212_1',
+        date: '2025-02-12',
+        endDate: '2025-02-16',
+        name: 'Зимние старты в ЗЕРКАЛЬНОМ - 2025',
+        place: 'ЗЦ "Зеркальный"',
+        type: 'SKI',
+        fmt: 'маркированная трасса, спринт',
+        coord: [60.24202, 29.133184],
+        reg: 'https://orgeo.ru/event/41338'
     },
     {
         id: 'SPB_20250215_1',
@@ -367,6 +409,7 @@ let events2025 = [
         date: '2025-03-08',
         place: 'Вуокса',
         o_site: '250308r',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2025/registration.html',
         name: 'Ice Trail (КЛО)',
         fmt: '3 / 6',
         type: 'ROGAINE',
@@ -704,7 +747,7 @@ let events2025 = [
         name: 'Сосновоборские дюны',
         start: 'SOSNOVOBORSKY_DUNY',
         o_site: '250420_SD',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1660', 'http://o-reg.spb.ru/?filter[day_id]=1661'],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1660', 'http://o-reg.spb.ru/?filter[day_id]=1661', 'https://orgeo.ru/event/43242'],
         bulletin: 'https://o-site.spb.ru/_races/250420_SD/250420_info-2.pdf',
         o_gps: {
             'М16/50': 22268,
@@ -720,12 +763,12 @@ let events2025 = [
         id: 'SPB_20250424_1',
         date: '2025-04-24',
         place: 'Кузьмолово, Зона-Z',
-        coord: [60.112347, 30.30233],
+        coord: [60.113289, 30.516993],
         name: 'Контрольный старт',
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
-        reg: 'https://orgeo.ru/event/43174',
+        reg: 'https://orgeo.ru/event/43173',
         map: 'kuzmolovo_zona_z_2018'
     },
     {
@@ -816,7 +859,7 @@ let events2025 = [
         coord: [60.374104, 30.242163],
         name: 'Открытие сезона',
         link: 'https://www.o-site.spb.ru/race.php?id=250427_OS',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1664',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1664', 'https://orgeo.ru/event/43435'],
         bulletin: 'https://o-site.spb.ru/_races/250427_OS/250427_info.pdf',
         o_gps: 22414,
         reskeep: 694,
@@ -1230,12 +1273,12 @@ let events2025 = [
         id: 'SPB_20250522_2',
         date: '2025-05-22',
         place: 'Новотоксово, ВИФК',
-        coord: [60.167961, 30.534094],
+        coord: [60.194469, 30.577171],
         name: 'Контрольный старт',
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
-        reg: 'https://orgeo.ru/event/43177',
+        reg: 'https://orgeo.ru/event/43175',
         o_gps: 22660,
         map: 'toksovo_vifk_2020'
     },
@@ -1308,12 +1351,12 @@ let events2025 = [
         id: 'SPB_20250529_1',
         date: '2025-05-29',
         place: 'Вартемяги',
-        coord: [60.167961, 30.534094],
+        coord: [60.175903, 30.309711],
         name: 'Контрольный старт',
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
-        reg: 'https://orgeo.ru/event/43177',
+        reg: 'https://orgeo.ru/event/43176',
         o_gps: 22829,
         map: 'vartemjagi_south_2018'
     },
@@ -1359,13 +1402,14 @@ let events2025 = [
     },
     {
         id: 'SPB_20250531_3',
-        date: '2025-05-30',
+        date: '2025-05-31',
         // endDate: '2025-06-01',
         place: 'Кузнечное',
-        name: 'Горный кросс',
-        fmt: '3 / 8 / 24',
+        name: 'Горный Кросс - 107',
+        fmt: '24, 8, 3',
         coord: [61.110939, 29.857834],
         type: 'ROGAINE',
+        o_site: '250531R',
         reg: 'https://orgeo.ru/event/39845',
         endReg: '2025-05-30 16:00',
         bulletin: 'https://orgeo.ru/files/event/file/39845_907b6f150a.pdf',
@@ -1452,8 +1496,9 @@ let events2025 = [
         name: 'ЧиП СПб',
         start: 'SPB_CHAMP',
         fmt: 'классика, эстафета 3х',
+        coord: [60.6828, 29.205626],
         o_site: '250608_Ch_P',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1680', 'http://o-reg.spb.ru/?filter[day_id]=1681'],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1680', 'http://o-reg.spb.ru/?filter[day_id]=1681', 'https://orgeo.ru/event/44457'],
         bulletin: 'https://o-site.spb.ru/_races/250608_Ch_P/25060708_info3.pdf',
         o_gps: {
             'МЭ': 22800,
@@ -1586,8 +1631,27 @@ let events2025 = [
         name: 'Праздник эстафет',
         o_site: '250622',
         bulletin: 'https://o-site.spb.ru/_races/250622/250622_ib.pdf',
-        reg: 'http://o-reg.spb.ru/',
+        reg: ['http://o-reg.spb.ru/', 'https://orgeo.ru/event/44735'],
         map: 'yappilya_tarasovskoe_2024'
+    },
+    {
+        id: 'SPB_20250623_2',
+        date: '2025-06-23',
+        endDate: '2025-06-26',
+        name: 'УТС Белые ночи',
+        place: 'Белые ночи',
+        coord: [60.607033, 30.114424],
+        reg: 'https://orgeo.ru/event/44571',
+        endReg: '2025-06-23 09:00'
+    },
+    {
+        id: 'SPB_20250627_1',
+        date: '2025-06-27',
+        name: 'Чемпионат и первенство Ленинградской области',
+        start: 'LO_CHAMP',
+        place: 'п.Раздолье',
+        o_site: '250627',
+        reg: 'http://o-reg.spb.ru/?filter[day_id]=1687'
     },
     {
         id: 'SPB_20250628_1',
@@ -1966,6 +2030,7 @@ let events2025 = [
         date: '2025-08-30',
         place: 'Сарженское озеро',
         o_site: '250830r',
+        reg: 'http://www.multsport.ru/starts/klo-sar-25/registration.html',
         name: 'Рогейн на Сарженском озере (КЛО)',
         fmt: '4',
         type: 'ROGAINE',
@@ -2113,13 +2178,23 @@ let events2025 = [
         id: 'SPB_20250911_1',
         date: '2025-09-11',
         place: 'Токсово, Изумрудное оз',
-        coord: [60.150196, 30.473648],
+        coord: [60.146965, 30.486351],
         name: 'Контрольный старт',
         start: 'CONTROLNY_START',
         o_site: '25_KS_a',
-        reg: 'https://orgeo.ru/event/46308',
+        reg: 'https://orgeo.ru/event/46055',
+        endReg: '2025-09-11 11:00',
         info: 'Карта Бабочка',
         map: 'toksovo_malinovaya_gora_2018'
+    },
+    {
+        id: 'SPB_20250912_1',
+        date: '2025-09-12',
+        name: 'Соревнования по спортивному ориентированию "Лига кадетского спорта"',
+        place: 'парк Интернационалистов',
+        coord: [59.85854, 30.398029],
+        reg: 'https://orgeo.ru/event/46207',
+        bulletin: 'https://orgeo.ru/files/event/file/46207_56ae5da58d.pdf'
     },
     {
         id: 'SPB_20250913_1',
@@ -2251,9 +2326,10 @@ let events2025 = [
     {
         id: 'SPB_20250920_1',
         date: '2025-09-20',
-        place: 'Молодежное',
+        place: 'Молодежное, Мухинское болото',
         name: 'Горный кросс-109',
-        fmt: '2, 5',
+        fmt: '5(4), 2',
+        o_site: '250920R',
         coord: [60.262066, 29.534477],
         type: 'ROGAINE',
         reg: 'https://orgeo.ru/event/39879',
@@ -2432,7 +2508,9 @@ let events2025 = [
         fmt: 'кросс спринт',
         coord: [59.910069, 30.484114],
         name: 'Физкультурное мероприятие по спортивному ориентированию',
-        reg: 'https://vk.com/wall-84775415_29449',
+        reg: 'https://orgeo.ru/event/46577',
+        link: 'https://vk.com/wall-84775415_29449',
+        endReg: '2025-09-25 22:00',
         map: 'esenina_2014'
     },
     {
@@ -2502,7 +2580,7 @@ let events2025 = [
         coord: [60.24202, 29.133184],
         o_site: '250928_MY',
         bulletin: 'https://o-site.spb.ru/_races/250928_MY/250928_info2.pdf',
-        reg: 'o-reg.spb.ru/?filter[day_id]=1696',
+        reg: ['o-reg.spb.ru/?filter[day_id]=1696', 'https://orgeo.ru/event/46727'],
         reskeep: 800,
         gps: {
             'М18/50/55,Ж20/21К/35': 'https://viewer.o-gps-center.ru/viewer/event/23504/',
@@ -2962,6 +3040,7 @@ let events2025 = [
         date: '2025-10-25',
         place: 'Суоранда',
         o_site: '251025r',
+        reg: 'http://www.multsport.ru/starts/klo-final-25/registration.html',
         name: 'Рогейн на Голубой даче (финал КЛО)',
         fmt: '4',
         type: 'ROGAINE',
@@ -3054,6 +3133,7 @@ let events2025 = [
         name: 'УниверЛига Регионов',
         o_site: '251102_univerliga',
         reg: 'https://orgeo.ru/event/registration/47397',
+        endReg: '2025-10-30 13:35',
         photo: [
             'https://vk.com/album-230167293_311600115',
             'https://disk.yandex.ru/d/iI6nAlnk4E5Yjw'
@@ -3099,7 +3179,7 @@ let events2025 = [
         coord: [60.6222, 29.909517],
         o_site: '251104_OM',
         bulletin: 'https://o-site.spb.ru/_races/251104_OM/Info1_OM_041125.pdf',
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1703',
+        reg: ['https://o-reg.spb.ru/?filter[day_id]=1703', 'https://orgeo.ru/event/47611'],
         o_gps: {
             'М14/16': 23812,
             'М18/60': 23817
@@ -3622,7 +3702,7 @@ let events2025 = [
         coord: [60.009998, 30.355232],
         o_site: '251214_ST',
         bulletin: 'https://o-site.spb.ru/_races/251214_ST/251214_info2.pdf',
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1709',
+        reg: ['https://o-reg.spb.ru/?filter[day_id]=1709', 'https://orgeo.ru/event/48536'],
         o_gps: {
             'М20,21,35': 23968,
             'Все КП': 23969,
