@@ -37,8 +37,8 @@ import_calendar_msk.py — импорт «Неофициального свод�
                                           велокросс -> VELO, иначе ORIENT)
     5  Место проведения    -> place
     7  Координаты          -> coord
-    8, 9, 10  Сайт/ВК/ТГ   -> link (первая ссылка), owner/start по домену
-    11 Регистрация         -> reg (только если в ячейке есть ссылка)
+    8, 9, 10  Сайт/ВК/ТГ   -> link (все ссылки), owner/start по домену
+    11 Регистрация         -> reg (ссылки объединяются с уже имеющимися)
 
 Строка таблицы, для которой есть закомментированная запись (/* … */ или «//»)
 с той же датой и тем же названием или местом, пропускается — так удаляют
@@ -59,7 +59,9 @@ reg или с общими значимыми словами названия и
 равного соперника; одного — если в этот день это единственная свободная запись
 и единственная несопоставленная строка; sync_calendar.same_event). Тогда name/place и остальные
 поля берутся из таблицы. Поля, которых нет в таблице
-(res, photo и т. п.), и пустые ячейки существующие значения не стирают.
+(res, photo и т. п.), и пустые ячейки существующие значения не стирают. Ссылки
+reg и link дополняются, а не заменяют существующие; Orgeo в link переносится
+в reg основным sync_calendar.py.
 Ссылка reg на страницу события orgeo (orgeo.ru/event/<id>) не заменяется
 ссылкой таблицы на список событий (orgeo.ru/event/organizer/…, …/index/…) —
 такую ссылку на событие вписывает sync_calendar.py.
@@ -89,7 +91,7 @@ import fill_bulletins as FB                                   # noqa: E402  ра
 from collections import Counter                               # noqa: E402
 from fill_ogps import toks                                    # noqa: E402  значимые слова (как в sync_calendar)
 from sync_calendar import (Ignored, commented_fields, fix_links, locked_fields, norm_fmt, rogaine_fmt,  # noqa: E402
-                           patch_record, same, same_event)  # удалённые записи, «// !», формат, правка на месте
+                           patch_record, same, same_event, url_key, clean_redundant_link_value, start_owners, infer_open_band_owner)  # удалённые записи, «// !», формат, ссылки
 
 SHEET_URL = ("https://docs.google.com/spreadsheets/d/"
              "1D0_ybH3A0TBZaC4sjPHkkthQrTiwUdudkz1VES1Ai7Y/edit?gid=257262853")
@@ -279,8 +281,11 @@ def parse_lat_lon(s):
 def process_link(ev, url):
     if url is None:
         return
-    if ev.get("link") is None:
-        ev["link"] = url
+    links = ev.get("link")
+    links = [] if links is None else (list(links) if isinstance(links, list) else [links])
+    if not any(url_key(x) == url_key(url) for x in links):
+        links.append(url)
+    ev["link"] = links[0] if len(links) == 1 else links
     if ev.get("owner") is None:
         if "mosorient.ru" in url:
             ev["owner"] = "FSO_MSK"
@@ -430,11 +435,111 @@ def parse_fields(block):
     return [(f["key"], block[f["vstart"]:f["vend"]]) for f in FB.parse_fields(block, 0, len(block) - 1)]
 
 
+def clean_redundant_links_text(text, nl, years=None, since=None, starts_path=None):
+    """Определить Open Band, добавить owner и очистить ссылки организаторов."""
+    owners_of_start = start_owners(starts_path) if starts_path and os.path.isfile(starts_path) else {}
+    a0, a1 = find_array(text)
+    edits = []
+    owners_added = links_removed = 0
+    for st, en in split_records(text, a0, a1):
+        parsed = FB.parse_fields(text, st, en - 1)
+        values = {f["key"]: text[f["vstart"]:f["vend"]] for f in parsed}
+        owner_values = js_strings(values.get("owner", ""))
+        owner = owner_values[0] if len(owner_values) == 1 else owner_values
+        start_value = js_strings(values.get("start", ""))
+        start_code = start_value[0] if len(start_value) == 1 else start_value
+        name = js_unquote(values.get("name", "")) or ""
+        date_value = js_unquote(values.get("date", "")) or ""
+        if not date_value:
+            match = re.search(r"\d{4}-\d{2}-\d{2}", values.get("date", ""))
+            date_value = match.group(0) if match else ""
+        if years and (not date_value or int(date_value[:4]) not in years):
+            continue
+        if since and (not date_value or date_value < since):
+            continue
+
+        # Проверяем все строковые поля: owner должен быть добавлен до удаления
+        # ссылок, в том числе когда единственным признаком является сама ссылка.
+        all_strings = []
+        for raw in values.values():
+            all_strings.extend(js_strings(raw))
+        inferred_owner, inferred = infer_open_band_owner(owner, name, all_strings)
+
+        lock = locked_fields(text, (st, en - 1), parsed)
+        changes = {}
+        if inferred and "*" not in lock and "owner" not in lock:
+            changes["owner"] = js_value("owner", inferred_owner, nl, "        ")
+            owners_added += 1
+
+        if "link" in values and "*" not in lock and "link" not in lock:
+            old_links = js_strings(values["link"])
+            new_value, changed = clean_redundant_link_value(
+                inferred_owner, old_links, start_code, name, owners_of_start)
+            if changed:
+                remaining = [] if new_value is None else (new_value if isinstance(new_value, list) else [new_value])
+                links_removed += max(1, len(old_links) - len(remaining))
+                raw = None if new_value is None else js_value("link", new_value, nl, "        ")
+                changes["link"] = raw
+
+        if changes:
+            block = text[st:en]
+            edits.append((st, en, patch_record(block, changes, FIELD_ORDER, nl)))
+
+    for st, en, block in sorted(edits, key=lambda x: x[0], reverse=True):
+        text = text[:st] + block + text[en:]
+    return text, owners_added, links_removed
+
+
 def js_unquote(raw):
     raw = raw.strip()
     if len(raw) >= 2 and raw[0] in "'\"" and raw[-1] == raw[0]:
         return re.sub(r"\\(.)", r"\1", raw[1:-1])
     return None
+
+
+def js_strings(raw):
+    """Строковое значение или строки из JS-массива ссылок."""
+    if not raw:
+        return []
+    value = js_unquote(raw)
+    if value is not None:
+        return [value]
+    out = []
+    i = 0
+    while i < len(raw):
+        if raw[i] in "'\"":
+            try:
+                j = scan_string(raw, i)
+            except ValueError:
+                break
+            out.append(re.sub(r"\\(.)", r"\1", raw[i + 1:j - 1]))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def merge_url_values(old_raw, new_values):
+    """Объединить новые ссылки с существующими, не удаляя старые."""
+    old_links = js_strings(old_raw)
+    new_links = new_values if isinstance(new_values, list) else [new_values]
+    merged = list(old_links)
+    known = {url_key(x) for x in merged}
+    for url in new_links:
+        key = url_key(url)
+        if key not in known:
+            merged.append(url)
+            known.add(key)
+    if merged == old_links:
+        return None
+    # Существующую строку не превращаем в массив без необходимости;
+    # если ссылок несколько, сохраняем их все в массиве.
+    return merged[0] if len(merged) == 1 and not (old_raw or "").strip().startswith("[") else merged
+
+
+def merge_link_values(old_raw, new_values):
+    """Объединить информационные ссылки таблицы с существующим link."""
+    return merge_url_values(old_raw, new_values)
 
 
 def js_str(s):
@@ -512,9 +617,9 @@ ORGEO_EVENT = re.compile(r"orgeo\.ru/event/(?:info/)?(?!organizer\b|index\b|arch
 
 
 def keep_reg(old_raw, new):
-    """True — оставить reg записи: в ней ссылка на событие orgeo, а в таблице — на список."""
-    old = js_unquote(old_raw or "") or ""
-    return bool(ORGEO_EVENT.search(old.strip()) and ORGEO_LIST.search(new or ""))
+    """True — не добавлять ссылку на список, если в reg уже есть страница события Orgeo."""
+    old = js_strings(old_raw)
+    return bool(any(ORGEO_EVENT.search(u.strip()) for u in old) and ORGEO_LIST.search(new or ""))
 
 
 def parse_years(values):
@@ -600,6 +705,9 @@ def main():
              and (not since or ev["date"] >= since)]
 
     text, enc, bom, nl = read_text(js_path)
+    starts_path = os.path.join(os.path.dirname(js_path), "starts.js")
+    text, open_band_owners_added, redundant_links_removed = clean_redundant_links_text(
+        text, nl, years, since, starts_path)
     a0, a1 = find_array(text)
     records = []
     for st, en in split_records(text, a0, a1):
@@ -613,7 +721,8 @@ def main():
                         "id": js_unquote(d.get("id", "")) or "",
                         "name": js_unquote(d.get("name", "")),
                         "place": js_unquote(d.get("place", "")),
-                        "reg": js_unquote(d.get("reg", "")) or "",
+                        "reg": js_strings(d.get("reg", "")),
+                        "link": js_strings(d.get("link", "")),
                         "owner": js_unquote(d.get("owner", "")) or ""})
 
     prefixes = [re.match(r"([A-Z]+)_\d{8}_\d+$", r["id"]) for r in records]
@@ -670,14 +779,20 @@ def main():
                     continue                # поле зафиксировано комментарием «// !»
                 if any(same(k, v, x) for x in match["rejected"].get(k, [])):
                     continue                # это значение закомментировано в записи — отвергнуто вручную
+                if k in ("link", "reg"):
+                    old = old_vals.get(k)
+                    if k == "reg" and keep_reg(old, v):
+                        continue
+                    value = merge_url_values(old, v)
+                    if value is not None:
+                        upd[k] = js_value(k, value, nl, ind)
+                    continue
                 raw = js_value(k, v, nl, ind)
                 if k in old_vals:
                     old = old_vals[k]
-                    if k == "reg" and keep_reg(old, v):
-                        continue
-                    same = (coord_of(old) == [round(x, 6) for x in v]) if k == "coord" \
+                    is_same = (coord_of(old) == [round(x, 6) for x in v]) if k == "coord" \
                         else js_unquote(old) == v
-                    if not same:
+                    if not is_same:
                         upd[k] = raw
                 else:
                     upd[k] = raw
@@ -686,8 +801,6 @@ def main():
                 # правка на месте: комментарии и порядок полей записи сохраняются
                 replacements.append((st, en, patch_record(text[st:en], upd, FIELD_ORDER, nl)))
                 n_upd += 1
-                print(f"m {ev['date']} {ev.get('name', '')}"
-                      + (f"  (запись {match['id']} «{match['name']}» — тот же старт)" if i in loose else ""))
             continue
 
         ymd = ev["date"].replace("-", "")
@@ -711,12 +824,13 @@ def main():
             txt = block + "," + nl + "    " if records else "," + nl + "    " + block
             inserts.append((pos, txt, ev["date"], ev["_row"]))
         n_new += 1
-        print(f"c {ev['date']} {ev.get('name', '')}")
 
     stats = (f"Прочитано из таблицы: {len(sheet)}, "
              f"создано: {n_new}, обновлено: {n_upd}"
-             + (f", пропущено (запись закомментирована): {n_ign}" if n_ign else ""))
-    if not (n_new or n_upd):
+             + (f", пропущено (запись закомментирована): {n_ign}" if n_ign else "")
+             + (f", добавлен owner OPEN_BAND: {open_band_owners_added}" if open_band_owners_added else "")
+             + (f", удалено ссылок из link: {redundant_links_removed}" if redundant_links_removed else ""))
+    if not (n_new or n_upd or open_band_owners_added or redundant_links_removed):
         print(stats)
         return
 
@@ -734,6 +848,14 @@ def main():
         cur = max(cur, en)
     out.append(text[cur:])
     new_text = "".join(out)
+    new_text, newly_added, newly_removed = clean_redundant_links_text(
+        new_text, nl, years, since, starts_path)
+    open_band_owners_added += newly_added
+    redundant_links_removed += newly_removed
+    stats = (f"Прочитано из таблицы: {len(sheet)}, "
+             f"создано: {n_new}, обновлено: {n_upd}"
+             + (f", пропущено (запись закомментирована): {n_ign}" if n_ign else "")
+             + (f", удалено ссылок из link: {redundant_links_removed}" if redundant_links_removed else ""))
 
     if not node_check(new_text):
         sys.exit("Изменения НЕ записаны.")

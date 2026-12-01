@@ -7,7 +7,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-комбинация",
         coord: [55.772515, 37.936149],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/48519",
         endReg: "2026-01-01 21:00",
         photo: "https://vk.com/albums-78257998",
@@ -56,7 +55,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.628707, 37.541171],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/48823",
         endReg: "2026-01-10 21:00",
         owner: "CLEVER_MSK",
@@ -71,9 +69,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "лг-мт",
         coord: [55.738086, 37.386742],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: '20250404_702'
     },
     {
@@ -96,7 +92,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.77966, 37.445883],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/49084",
         endReg: "2026-01-17 21:00",
         owner: "CLEVER_MSK",
@@ -122,9 +117,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-Спринт",
         coord: [55.599541, 37.553809],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: 'big_bitsa_2024'
     },
     {
@@ -148,9 +141,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-Классика",
         coord: [55.599541, 37.553809],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: 'big_bitsa_2024'
     },
     {
@@ -173,9 +164,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-Лонг",
         coord: [55.625459, 37.898916],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: '20250403_510'
     },
     {
@@ -195,9 +184,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-эст. 3 чел.",
         coord: [55.625459, 37.898916],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: '20250403_510'
     },
     {
@@ -209,7 +196,6 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ эст. 4 этапа",
         coord: [55.652843, 37.779896],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/49521",
         endReg: "2026-02-05 23:55",
         owner: "CLEVER_MSK",
@@ -224,7 +210,6 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-спринт",
         coord: [55.769496, 37.935015],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/49705",
         endReg: "2026-02-06 21:00"
     },
@@ -250,7 +235,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.631605, 37.742981],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/49701",
         endReg: "2026-02-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -265,7 +249,6 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-спринт",
         coord: [55.738855, 37.394],
-        link: "https://vk.link/okuncevo",
         reg: "https://orgeo.ru/event/winter26",
         endReg: '2026-02-05 23:55',
         bulletin: 'https://docs.google.com/document/d/1ReqFJA8otxejMYvulrm0R8c9HzVSKDu5dHiiIXsJrAY/edit?tab=t.0',
@@ -280,7 +263,6 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-Классика",
         coord: [55.769496, 37.935015],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/49987",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -319,7 +301,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.709211, 37.477354],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/49703",
         endReg: "2026-02-14 21:00",
         owner: "CLEVER_MSK",
@@ -334,7 +315,6 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-спринт",
         coord: [55.652843, 37.779896],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50147",
         endReg: "2026-02-20 15:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -349,7 +329,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.631605, 37.742981],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50186",
         endReg: "2026-02-20 21:00"
     },
@@ -362,7 +341,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.855258, 37.485581],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50187",
         endReg: "2026-02-21 21:00",
         map: '20250404_210'
@@ -391,7 +369,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.611174, 37.761518],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50188",
         endReg: "2026-02-22 21:00",
         map: 'shmelevka_2026'
@@ -426,7 +403,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.706536, 37.464763],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50355",
         endReg: "2026-02-27 21:00",
         map: 'matveevskoe_2023'
@@ -440,12 +416,12 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.709654, 37.404053],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50356",
         endReg: "2026-02-28 21:00"
     },
     {
         id: 'MSK_20260301_2',
+        owner: "OPEN_BAND",
         date: "2026-03-01",
         name: "XXXVIII МССИ",
         place: "Кунцево",
@@ -453,13 +429,13 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.738855, 37.394],
-        link: "https://orientband.ru/",
         endReg: "2026-02-25 23:55",
         bulletin: "https://docs.google.com/document/d/1uzn5hASaOA5JRrz83zROM7wtFJUw-STah2M1JGLsMOE/edit?usp=sharing",
         map: '20210531_872'
     },
     {
         id: 'MSK_20260301_3',
+        owner: "OPEN_BAND",
         date: "2026-03-01",
         name: "Рогейн Супремус",
         place: "Кунцево",
@@ -467,7 +443,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "лыжный рогейн",
         coord: [55.738855, 37.394],
-        link: "https://orientband.ru/",
         endReg: "2026-02-26 23:55",
         bulletin: "https://docs.google.com/document/d/1uzn5hASaOA5JRrz83zROM7wtFJUw-STah2M1JGLsMOE/edit?usp=sharing",
         map: '20210531_872'
@@ -514,7 +489,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.634823, 37.591284],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50357",
         endReg: "2026-03-06 21:00",
         map: '20210104_340'
@@ -527,7 +501,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.631605, 37.742981],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50446",
         endReg: "2026-03-07 20:45",
         owner: "CLEVER_MSK"
@@ -541,7 +514,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.765845, 37.478984],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50358",
         endReg: "2026-03-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -556,7 +528,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.638671, 37.617155],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50359",
         endReg: "2026-03-13 21:45"
     },
@@ -579,9 +550,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-эст. 3эт. МТ",
         coord: [55.814963, 37.881416],
-        link: "https://mosorient.ru/",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search="
     },
     {
         id: 'MSK_20260315_2',
@@ -592,7 +561,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.654224, 37.749783],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50360",
         endReg: "2026-03-14 21:00",
         map: 'new_marino_2026'
@@ -616,7 +584,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.650279, 37.739296],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50361",
         endReg: "2026-03-21 14:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -631,7 +598,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.618533, 37.530857],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50362",
         endReg: "2026-03-21 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -657,7 +623,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.89656, 37.656209],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50363",
         endReg: "2026-03-27 21:00",
         map: 'medvedkovo_2024'
@@ -671,7 +636,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.598837, 37.744504],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50364",
         endReg: "2026-03-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -679,11 +643,11 @@ let mskEvents2026 = [
     },
     {
         id: 'MSK_20260329_2',
+        owner: "OPEN_BAND",
         date: "2026-03-29",
         name: "Рогейн Территория",
         type: "ROGAINE",
-        fmt: "городской рогейн",
-        link: "https://orientband.ru/"
+        fmt: "городской рогейн"
     },
     {
         id: 'MSK_20260331_1',
@@ -694,7 +658,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.695015, 37.842514],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -718,7 +681,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.689663, 37.819153],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20250403_463'
     },
@@ -729,8 +691,7 @@ let mskEvents2026 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/51433",
-        link: "https://orgeo.ru/event/51586",
+        reg: ["https://orgeo.ru/event/51433", "https://orgeo.ru/event/51586"],
         endReg: "2026-04-03 11:00"
     },
     {
@@ -742,12 +703,12 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.638538, 37.735537],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50365",
         endReg: "2026-04-03 21:00"
     },
     {
         id: 'MSK_20260404_2',
+        owner: "OPEN_BAND",
         date: "2026-04-04",
         name: "Open Band Нокаут Спринт",
         place: "м. Новокузнецкая",
@@ -755,7 +716,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.742275, 37.629002],
-        link: "https://orientband.ru/",
         endReg: "2026-04-01 23:55",
         bulletin: "https://docs.google.com/document/d/1_jzZs6Sv3zshjP0MKLynoqy2ZZpjDzvmhs2XfFzBSuQ/edit?tab=t.0",
         map: 'novokuznetskaya_2026'
@@ -778,7 +738,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.611174, 37.761518],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50447",
         endReg: "2026-04-04 18:00",
         owner: "CLEVER_MSK"
@@ -793,13 +752,13 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.738855, 37.394],
-        link: "https://vk.link/okuncevo",
         endReg: "2026-04-02 23:55",
         bulletin: "https://docs.google.com/document/d/1v2tdCKAz6Ur-up4m-5fYTf1lZeGJcpgSpopG-zOn3ZA/edit?tab=t.0",
         map: '20210531_872'
     },
     {
         id: 'MSK_20260405_3',
+        owner: "OPEN_BAND",
         date: "2026-04-05",
         name: "Open Band Нокаут Спринт",
         place: "м. Новокузнецкая",
@@ -807,7 +766,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.742275, 37.629002],
-        link: "https://orientband.ru/",
         endReg: "2026-04-01 23:55",
         bulletin: "https://docs.google.com/document/d/1_jzZs6Sv3zshjP0MKLynoqy2ZZpjDzvmhs2XfFzBSuQ/edit?tab=t.0",
         map: 'novokuznetskaya_2026'
@@ -819,8 +777,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/51528",
-        link: "https://orgeo.ru/event/51660",
+        reg: ["https://orgeo.ru/event/51528", "https://orgeo.ru/event/51660"],
         endReg: "2026-04-04 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -834,7 +791,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.689663, 37.819153],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20250403_463'
     },
@@ -848,19 +804,18 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.674133, 37.848701],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20210103_183'
     },
     {
         id: 'MSK_20260411_1',
         date: "2026-04-11",
-        name: "XXXVIII Московские Студенческие Спортивные Игры",
-        place: "Вост. часть Верхнего Кузьминского пруда",
+        name: "XXXVIII Московские Студенческие Спортивные Игры", // !
+        place: "Вост. часть Верхнего Кузьминского пруда", // !
         type: "ORIENT",
+        fmt: "кросс-классика",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/51346",
-        link: "https://orgeo.ru/event/51446",
+        reg: ["https://orgeo.ru/event/51346", "https://orgeo.ru/event/51446"],
         bulletin: "https://orgeo.ru/files/event/file/51446_e290db9240.pdf",
         endReg: "2026-04-08 23:50"
     },
@@ -872,7 +827,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "City Race",
         coord: [55.74573, 37.619607],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50744",
         endReg: "2026-04-10 21:00",
         owner: "CLEVER_MSK"
@@ -885,9 +839,7 @@ let mskEvents2026 = [
         place: "на согласовании",
         type: "ORIENT",
         fmt: "кросс-спринт",
-        link: "https://mosorient.ru/",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search="
     },
     {
         id: 'MSK_20260412_2',
@@ -927,8 +879,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/51574",
-        link: "https://orgeo.ru/event/51925",
+        reg: ["https://orgeo.ru/event/51574", "https://orgeo.ru/event/51925"],
         endReg: "2026-04-11 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -942,7 +893,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.674133, 37.848701],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20210103_183'
     },
@@ -956,7 +906,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.773251, 37.377041],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -968,7 +917,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.77261, 37.377436],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/51914",
         endReg: "2026-04-17 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -983,11 +931,9 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-общ. старт (нокаут)",
         coord: [55.731434, 37.502483],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51875",
         endReg: "2026-04-16 23:55",
-        bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing",
-        owner: "FSO_MSK"
+        bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
     },
     {
         id: 'MSK_20260418_3',
@@ -1017,9 +963,7 @@ let mskEvents2026 = [
         place: "на согласовании",
         type: "ORIENT",
         fmt: "кросс-спринт-общ. старт (нокаут)",
-        link: "https://mosorient.ru/",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search="
     },
     {
         id: 'MSK_20260419_2',
@@ -1030,7 +974,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/51273",
         endReg: "2026-04-18 21:00",
         map: '20230130_140'
@@ -1076,8 +1019,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/51576",
-        link: "https://orgeo.ru/event/52149",
+        reg: ["https://orgeo.ru/event/51576", "https://orgeo.ru/event/52149"],
         endReg: "2026-04-18 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -1091,7 +1033,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -1104,7 +1045,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -1115,7 +1055,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.604563, 37.963509],
-        link: "https://sportident.ru/mk/",
+        link: ["https://sportident.ru/mk/", "http://t.me/moscompass2022"],
         reg: "https://sportident.online/?en&d=2026&c=6&land=643&reg=50",
         start: "MSK_COMPASS",
         o_gps: 24818,
@@ -1129,7 +1069,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.604563, 37.963509],
-        link: "https://sportident.ru/mk/",
+        link: ["https://sportident.ru/mk/", "http://t.me/moscompass2022"],
         reg: "https://sportident.online/?en&d=2026&c=6&land=643&reg=50",
         start: "MSK_COMPASS",
         o_gps: {
@@ -1147,7 +1087,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.641228, 37.556114],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1161,7 +1100,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1172,7 +1110,6 @@ let mskEvents2026 = [
         place: "Кусково",
         type: "VELO",
         fmt: "велокросс - классика",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK",
         map: '20250403_280'
@@ -1185,7 +1122,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51924",
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
@@ -1198,9 +1134,7 @@ let mskEvents2026 = [
         place: "Яхрома",
         type: "VELO",
         fmt: "велокросс - классика",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: 'jahroma_1972'
     },
     {
@@ -1211,7 +1145,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51924",
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
@@ -1235,9 +1168,7 @@ let mskEvents2026 = [
         place: "Красногорск",
         type: "VELO",
         fmt: "велокросс-спринт",
-        link: "https://mosorient.ru/",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search="
     },
     {
         id: 'MSK_20260503_2',
@@ -1247,7 +1178,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51924",
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
@@ -1272,7 +1202,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.693329, 37.772224],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20250403_463'
     },
@@ -1286,7 +1215,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20230130_140'
     },
@@ -1299,7 +1227,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.674133, 37.848701],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/52161",
         endReg: "2026-05-08 22:00",
         map: '20210103_183'
@@ -1322,7 +1249,6 @@ let mskEvents2026 = [
         place: "Лыткарино",
         type: "VELO",
         fmt: "велокросс - классика",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK"
     },
@@ -1334,7 +1260,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.855258, 37.485581],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/50450",
         endReg: "2026-05-09 15:00",
         owner: "CLEVER_MSK",
@@ -1364,11 +1289,9 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.340324, 38.802586],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51748",
         endReg: "2026-05-08 09:55",
         bulletin: "https://docs.google.com/document/d/1yU_MEgXXt03DeCTzRuBBZgUhEzhLi94GEUG5HkOQIfQ/edit?usp=sharing",
-        owner: "FSO_MSK",
         map: 'horlovo_2024'
     },
     {
@@ -1381,7 +1304,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1393,7 +1315,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.826338, 37.487866],
-        link: "http://horoshevo-o-team.ru/",
+        link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
         reg: "https://sportident.online/?en&c=6&land=643&reg=77",
         map: '20230130_140'
     },
@@ -1418,7 +1340,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.626858, 37.544853],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1440,7 +1361,6 @@ let mskEvents2026 = [
         place: "парк Победы",
         type: "ORIENT",
         fmt: "кросс-выбор",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK"
     },
@@ -1485,11 +1405,9 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс - эст. 3 этапа",
         coord: [55.638416, 37.493855],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/52569",
         endReg: "2026-05-14 23:55",
         bulletin: "https://docs.google.com/document/d/1dHoFBDxttjcQkJuM58g7m4hyu5OQ3xhpeKf-UrE3xT4/edit?usp=sharing",
-        owner: "FSO_MSK",
         map: '20210103_264'
     },
     {
@@ -1512,7 +1430,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.622139, 37.523602],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1526,7 +1443,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760006, 37.398121],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20230130_884'
     },
@@ -1538,7 +1454,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.596264, 37.58189],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51922",
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
@@ -1554,7 +1469,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.596264, 37.58189],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51922",
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
@@ -1570,7 +1484,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-лонг",
         coord: [55.596264, 37.58189],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/51922",
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
@@ -1607,7 +1520,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.624519, 37.546818],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1621,7 +1533,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.62772, 37.538666],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1634,7 +1545,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.660739, 37.76887],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222"
     },
     {
@@ -1646,7 +1556,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-общ. старт (нокаут)",
         coord: [55.661641, 37.755904],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         map: '20200907_909'
     },
@@ -1668,7 +1577,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-эст. 4 этапа",
         coord: [55.734703, 37.849088],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         map: 'novokosino_2025'
     },
@@ -1703,7 +1611,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.610455, 37.561783],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1728,7 +1635,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1751,7 +1657,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.694963, 37.843986],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/52914",
         endReg: "2026-06-05 21:00"
     },
@@ -1786,7 +1691,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77261, 37.377436],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/52915",
         endReg: "2026-06-06 21:00",
         map: 'rublevo_2005'
@@ -1811,7 +1715,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -1835,7 +1738,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20250404_702'
     },
@@ -1847,7 +1749,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "8",
         coord: [55.628707, 37.541171],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/52917",
         endReg: "2026-06-11 21:00",
         owner: "CLEVER_MSK",
@@ -1862,9 +1763,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классическая дистанция",
         coord: [55.81104, 37.463455],
-        link: "https://orgeo.ru/event/53530",
         bulletin: "https://docs.google.com/document/d/1fwMDQz-iDC938Nw8IYWIpGoZM41EZUrgmvSo4nPv8OY/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/133",
+        reg: ["https://buyrun.ru/event/133", "https://orgeo.ru/event/53530"],
         res: "https://orgeo.ru/files/event/file/53530_41fd45a297.xls",
         start: "MSK_MALAKHIT",
         map: "vsehsvjatskaya_roscha_2025"
@@ -1912,7 +1812,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/52918",
         endReg: "2026-06-16 23:55",
         map: '20230130_140'
@@ -1927,7 +1826,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.741791, 37.391487],
-        link: "https://vk.link/okuncevo",
         endReg: "2026-06-13 23:55",
         bulletin: "https://docs.google.com/document/d/1laYyreN63kj4AvwJc7y4EKhS56kdIqGICvIZ4cOT6cU/edit?tab=t.0",
         map: '20210531_872'
@@ -1941,7 +1839,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760614, 37.399821],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53124",
         endReg: "2026-06-18 23:55",
         map: '20230130_884'
@@ -1955,8 +1852,7 @@ let mskEvents2026 = [
         fmt: "классическая дистанция",
         coord: [55.849688, 37.408756],
         bulletin: "https://docs.google.com/document/d/1TyQAsATd6S9Idqo_nqwJFl7wMalM6HnB19IdJg0RtHA/edit?usp=sharing",
-        link: "https://orgeo.ru/event/53529",
-        reg: "https://buyrun.ru/event/132",
+        reg: ["https://buyrun.ru/event/132", "https://orgeo.ru/event/53529"],
         res: "https://orgeo.ru/files/event/file/53529_cc119d4d42.xlsx",
         owner: "MLKHT",
         map: "20200919_688"
@@ -1992,8 +1888,7 @@ let mskEvents2026 = [
         fmt: "городской спринт",
         coord: [55.805663, 37.464491],
         bulletin: "https://docs.google.com/document/d/1bRF7dK6UMVZ_rN92Y5GnFdlJ5fNB-Hj7aHdHDqTo_5o/edit?usp=sharing",
-        link: "https://orgeo.ru/event/53633",
-        reg: "https://buyrun.ru/event/134",
+        reg: ["https://buyrun.ru/event/134", "https://orgeo.ru/event/53633"],
         res: "https://orgeo.ru/files/event/file/53633_3c46efb227.xlsx",
         owner: "MLKHT",
         map: 'yunost_2026'
@@ -2007,7 +1902,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53125",
         map: '20210104_258'
     },
@@ -2020,7 +1914,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.739014, 37.794541],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53126",
         endReg: "2026-06-25 23:55",
         map: '20250403_280'
@@ -2043,9 +1936,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "городской спринт",
         coord: [55.794355, 37.462981],
-        link: "https://orgeo.ru/event/53737",
-        reg: "https://buyrun.ru/event/135",
-        bulletin: "https://docs.google.com/document/d/1hL33gH9ac8hRpkf3dKGuTc-_7BskLMlWW57kcx9YFLs/edit?usp=sharing",
+        reg: ["https://buyrun.ru/event/135", "https://orgeo.ru/event/53737"],
+        bulletin: "https://docs.google.com/document/d/1hL33gH9ac8hRpkf3dKGuTc-_7BskLMlWW57kcx9YFLs/edit?tab=t.0",
         res: "https://orgeo.ru/files/event/file/53737_6ecbb72e32.xlsx",
         owner: "MLKHT",
         map: "rogova_2026"
@@ -2070,9 +1962,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "Классика",
         coord: [55.754234, 37.423019],
-        link: "https://orgeo.ru/event/53738",
         bulletin: "https://docs.google.com/document/d/1MFvSQf49wPltYZY6JDIrwjrZr4Nntm2v4hIYXP3v03M/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/136",
+        reg: ["https://buyrun.ru/event/136", "https://orgeo.ru/event/53738"],
         res: "https://orgeo.ru/files/event/file/53738_6ecbb72e32.xlsx",
         owner: "MLKHT",
         map: "20210531_610"
@@ -2086,7 +1977,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53127",
         endReg: "2026-06-30 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -2101,7 +1991,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.711741, 37.5825],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53128",
         endReg: "2026-07-02 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -2116,8 +2005,7 @@ let mskEvents2026 = [
         fmt: "классическая дистанция",
         coord: [55.848409, 37.400586],
         bulletin: "https://docs.google.com/document/d/1zlaWM_m1naIsxxYRL2SaCN2dDMYtmXoeMF3UmM1VnzQ/edit?usp=sharing",
-        link: "https://orgeo.ru/event/53880",
-        reg: "https://buyrun.ru/event/138",
+        reg: ["https://buyrun.ru/event/138", "https://orgeo.ru/event/53880"],
         res: "https://orgeo.ru/files/event/file/53880_3773e2f36a.xlsx",
         owner: "MLKHT",
         map: "bratsevo_2026"
@@ -2162,7 +2050,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "городской спринт",
         coord: [55.781779, 37.447422],
-        link: "https://docs.google.com/document/d/1-81u57Qh1-_iwZbnEU4ppwHkEBbvVWBDBqmZWp3EiqU/edit?usp=sharing",
+        bulletin: "https://docs.google.com/document/d/1-81u57Qh1-_iwZbnEU4ppwHkEBbvVWBDBqmZWp3EiqU/edit?usp=sharing",
         reg: "https://buyrun.ru/event/139",
         res: "https://orgeo.ru/files/event/file/53881_37b8d778a5.xlsx",
         owner: "MLKHT",
@@ -2177,7 +2065,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77966, 37.445883],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53129",
         endReg: "2026-07-07 23:55",
         map: '20210529_930'
@@ -2191,7 +2078,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.638538, 37.735537],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53130",
         endReg: "2026-07-09 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
@@ -2204,9 +2090,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "Классическая дистанция + городской спринт",
         coord: [55.802366, 37.449027],
-        link: "https://orgeo.ru/event/53970",
         bulletin: "https://docs.google.com/document/d/17HFFtaHYmDdoVw6WYe1LOB7SeNM9qT5w4iMdXK_ZJGQ/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/141",
+        reg: ["https://buyrun.ru/event/141", "https://orgeo.ru/event/53970"],
         res: "https://orgeo.ru/files/event/file/53970_b8d55d2265.xlsx",
         owner: "MLKHT",
         map: "lysaya_gora_2026"
@@ -2256,9 +2141,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "Классическая дистанция + городской спринт",
         coord: [55.799366, 37.41195],
-        link: "https://orgeo.ru/event/53971",
         bulletin: "https://docs.google.com/document/d/1GHIu7NujSWUQ4MBNHkLqs8wfahQRGCQAgBebzx00RI0/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/142",
+        reg: ["https://buyrun.ru/event/142", "https://orgeo.ru/event/53971"],
         res: "https://orgeo.ru/files/event/file/53971_d56b6ba998.xlsx",
         owner: "MLKHT",
         map: "yantar_stdm_2026"
@@ -2272,7 +2156,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.668066, 37.538981],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53131",
         endReg: "2026-07-14 23:55",
         map: '20230130_474'
@@ -2286,7 +2169,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.854337, 37.468636],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53132",
         endReg: "2026-07-16 23:55",
         map: '20250404_210'
@@ -2299,9 +2181,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "городской спринт",
         coord: [55.845124, 37.507398],
-        link: "https://orgeo.ru/event/54075",
         bulletin: "https://docs.google.com/document/d/1pp4qrn7J_CO98KbO4Nnd_UJWS1TYw0Xj4XNsnR94QuE/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/144",
+        reg: ["https://buyrun.ru/event/144", "https://orgeo.ru/event/54075"],
         res: "https://orgeo.ru/files/event/file/54075_e148f60037.xlsx",
         owner: "MLKHT",
         map: "mikhalkovo_2026"
@@ -2314,9 +2195,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классическая дистанция",
         coord: [55.842426, 37.520948],
-        link: "https://orgeo.ru/event/54074",
         bulletin: "https://docs.google.com/document/d/1bCG9WFrAky-Pj3eFeMuTSeajI94zfAC4vac9KEuGSOk/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/145",
+        reg: ["https://buyrun.ru/event/145", "https://orgeo.ru/event/54074"],
         res: "https://orgeo.ru/files/event/file/54074_3b8068d5f9.xlsx",
         owner: "MLKHT",
         map: "mikhalkovo_2026"
@@ -2341,7 +2221,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53133",
         endReg: "2026-07-21 23:55",
         map: '20210104_258'
@@ -2355,7 +2234,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.642059, 37.743034],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53134",
         endReg: "2026-07-23 23:55"
     },
@@ -2367,9 +2245,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "Лонг",
         coord: [55.825578, 37.531646],
-        link: "https://orgeo.ru/event/54109",
         bulletin: "https://docs.google.com/document/d/1n48RcIsfIjyqbGCeBCN7tJ7tPwugQQDKAhqWpG5qmwo/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/143",
+        reg: ["https://buyrun.ru/event/143", "https://orgeo.ru/event/54109"],
         res: "https://orgeo.ru/files/event/file/54109_4b8674bc63.xlsx",
         owner: "MLKHT",
         map: "20210104_9"
@@ -2386,6 +2263,7 @@ let mskEvents2026 = [
     },
     {
         id: 'MSK_20260726_1',
+        owner: "OPEN_BAND",
         date: "2026-07-26",
         name: "Большой летний аэророгейн",
         place: "парк Марьинский ручей",
@@ -2393,7 +2271,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.569202, 37.346882],
-        link: "https://orientband.ru/",
         endReg: "2026-07-23 23:55"
     },
     {
@@ -2404,9 +2281,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "городской спринт",
         coord: [55.810622, 37.458825],
-        link: "https://orgeo.ru/event/54173",
         bulletin: "https://docs.google.com/document/d/1ZvqcT8qqgxIj5CAI7TQLjyCiXiYHZIheNG0IRMfzaqU/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/143",
+        reg: ["https://buyrun.ru/event/143", "https://orgeo.ru/event/54173"],
         res: "https://orgeo.ru/files/event/file/54173_842379b3cb.xlsx",
         owner: "MLKHT",
         map: 'aviatsionnaya_2026'
@@ -2443,7 +2319,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.787618, 37.531301],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53135",
         endReg: "2026-07-28 23:55",
         map: 'hodynskoe_pole_2024'
@@ -2467,7 +2342,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53136",
         endReg: "2026-07-30 23:55",
         map: '20230130_140'
@@ -2480,9 +2354,8 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.803028, 37.448659],
-        link: "https://orgeo.ru/event/53995",
-        reg: "https://buyrun.ru/event/143",
-        bulletin: "https://docs.google.com/document/d/1tAcOR2qmWmbiVGgGWUkyxXxSvOGEgBmF3OXqtTt9W-U/edit?usp=sharing",
+        reg: ["https://buyrun.ru/event/143", "https://orgeo.ru/event/53995"],
+        bulletin: "https://docs.google.com/document/d/1LqJHYfyuoD79UEhZQDfkBL4W5LrFWUBJiYrqYXSmK28/edit?usp=sharing",
         res: "https://orgeo.ru/files/event/file/53995_35a8e81e5c.xlsx",
         owner: "MLKHT",
         map: "schukino_rogaine_2026",
@@ -2497,7 +2370,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.725956, 37.7919],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53137",
         endReg: "2026-08-04 23:55",
         map: '20250403_280'
@@ -2511,7 +2383,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77966, 37.445883],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53138",
         endReg: "2026-08-06 23:55",
         map: '20210529_930'
@@ -2548,7 +2419,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.855258, 37.485581],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53139",
         endReg: "2026-08-11 23:55",
         map: '20250404_210'
@@ -2562,7 +2432,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.631605, 37.742981],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/53140",
         endReg: "2026-08-13 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
@@ -2577,16 +2446,19 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
         id: 'MSK_20260814_1',
-        date: "2026-08-14", name: "Open Band Sprint Weekend", link: "https://orientband.ru/"
+        owner: "OPEN_BAND",
+        date: "2026-08-14",
+        name: "Open Band Sprint Weekend"
     },
     {
         id: 'MSK_20260815_1',
-        date: "2026-08-15", name: "Open Band Sprint Weekend", link: "https://orientband.ru/"
+        owner: "OPEN_BAND",
+        date: "2026-08-15",
+        name: "Open Band Sprint Weekend"
     },
     {
         id: 'MSK_20260815_2',
@@ -2596,6 +2468,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.704941, 37.640316],
         reg: "https://orgeo.ru/event/54060",
+        owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
     },
@@ -2607,12 +2480,15 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.765114, 37.64185],
         reg: "https://orgeo.ru/event/54061",
+        owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
     },
     {
         id: 'MSK_20260816_1',
-        date: "2026-08-16", name: "Open Band Sprint Weekend", link: "https://orientband.ru/"
+        owner: "OPEN_BAND",
+        date: "2026-08-16",
+        name: "Open Band Sprint Weekend"
     },
     {
         id: 'MSK_20260816_2',
@@ -2622,6 +2498,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.765114, 37.64185],
         reg: "https://orgeo.ru/event/54062",
+        owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
     },
@@ -2635,7 +2512,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.773251, 37.377041],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -2648,7 +2524,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -2659,9 +2534,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "спринт",
         coord: [55.728356, 37.576236],
-        link: "https://orgeo.ru/event/54609",
         bulletin: "https://docs.google.com/document/d/1sZwkpDfBo0OjyZmG8Gv_kObY17mhT3I9CQsA90ynPAA/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/150",
+        reg: ["https://buyrun.ru/event/150", "https://orgeo.ru/event/54609"],
         res: "https://orgeo.ru/files/event/file/54609_64d3b59374.xlsx",
         owner: "MLKHT",
         map: 'trubetskih_2026'
@@ -2674,9 +2548,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "лонг",
         coord: [55.807892, 37.550774],
-        link: "https://orgeo.ru/event/54611",
         bulletin: "https://docs.google.com/document/d/1E-tdch9LBZ0oFOJT5YqDDrgjpjzG4otBrAv9H2Bzi4s/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/151",
+        reg: ["https://buyrun.ru/event/151", "https://orgeo.ru/event/54611"],
         res: "https://orgeo.ru/files/event/file/54611_217a9c5ecf.xlsx",
         owner: "MLKHT",
         map: "20210104_9"
@@ -2691,7 +2564,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.693329, 37.772224],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20250403_463'
     },
@@ -2705,7 +2577,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -2718,7 +2589,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.769496, 37.935015],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54496",
         endReg: "2026-08-28 21:00"
     },
@@ -2730,7 +2600,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.769496, 37.935015],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         owner: "CLEVER_MSK"
     },
@@ -2766,7 +2635,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.772479, 37.936232],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54496",
         endReg: "2026-08-28 21:00"
     },
@@ -2778,7 +2646,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.772479, 37.936232],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         owner: "CLEVER_MSK"
     },
@@ -2822,7 +2689,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -2847,7 +2713,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -2870,7 +2735,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.767518, 37.76987],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54580",
         endReg: "2026-09-04 21:50"
     },
@@ -2897,7 +2761,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-эстафета 2х",
         coord: [55.826338, 37.487866],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         owner: "CLEVER_MSK",
         map: '20230130_140'
@@ -2923,7 +2786,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.624519, 37.546818],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -2937,7 +2799,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.626858, 37.544853],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -2948,7 +2809,6 @@ let mskEvents2026 = [
         place: "Кусково",
         type: "VELO",
         fmt: "велокросс - классика",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK",
         map: '20250403_280'
@@ -2962,7 +2822,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77275, 37.81539],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54582",
         endReg: "2026-09-11 21:00"
     },
@@ -3003,7 +2862,6 @@ let mskEvents2026 = [
         place: "на согласовании",
         type: "ORIENT",
         fmt: "кросс-эст. 8 этапов",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK"
     },
@@ -3050,7 +2908,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -3064,7 +2921,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -3087,7 +2943,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54583",
         endReg: "2026-09-18 21:00",
         map: '20250404_702'
@@ -3137,11 +2992,9 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс - лонг",
         coord: [55.338741, 38.903175],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/54829",
         endReg: "2026-09-17 23:55",
         bulletin: "https://docs.google.com/document/d/1BcvBNomUrfcUjd7ceWLv8h0L1DB6-X7LjhsHuhCy8yU/edit?tab=t.0",
-        owner: "FSO_MSK",
         map: 'fosforitny_2022'
     },
     {
@@ -3176,7 +3029,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.62772, 37.538666],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -3190,7 +3042,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.693329, 37.772224],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20250403_463'
     },
@@ -3221,7 +3072,6 @@ let mskEvents2026 = [
         place: "по назначению",
         type: "VELO",
         fmt: "велокросс - классика",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK"
     },
@@ -3234,7 +3084,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-эстафета 2х",
         coord: [55.721404, 37.510822],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54727",
         endReg: "2026-09-25 14:00",
         owner: "CLEVER_MSK"
@@ -3247,7 +3096,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классическая дистанция",
         coord: [55.750462, 37.491646],
-        link: "https://docs.google.com/document/d/1IP48LPI_TArSETd_KRuwzhDELkKYb7dUUahT7NtcxSQ/edit?usp=sharing",
+        bulletin: "https://docs.google.com/document/d/1IP48LPI_TArSETd_KRuwzhDELkKYb7dUUahT7NtcxSQ/edit?usp=sharing",
         reg: "https://buyrun.ru/event/152",
         res: "https://orgeo.ru/files/event/file/55235_e07d9b2205.xls",
         owner: "MLKHT",
@@ -3286,9 +3135,7 @@ let mskEvents2026 = [
         place: "Парк Победы",
         type: "ORIENT",
         fmt: "кросс-эст.4чел.",
-        link: "https://mosorient.ru/",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search="
     },
     {
         id: 'MSK_20260927_2',
@@ -3322,7 +3169,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20230130_140'
     },
@@ -3346,7 +3192,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760006, 37.398121],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20230130_884'
     },
@@ -3368,9 +3213,7 @@ let mskEvents2026 = [
         place: "Люберцы",
         type: "VELO",
         fmt: "велокросс-общ.старт",
-        link: "https://mosorient.ru/",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search="
     },
     {
         id: 'MSK_20261003_2',
@@ -3380,7 +3223,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "City Race",
         coord: [55.769581, 37.651557],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54726",
         endReg: "2026-10-02 20:00",
         owner: "CLEVER_MSK",
@@ -3394,9 +3236,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "парковый спринт",
         coord: [55.784728, 37.516126],
-        link: "https://orgeo.ru/event/55441",
         bulletin: "https://docs.google.com/document/d/1vXEvIZ7cvLzEHkgECojcS_OxuXzoMXz2QhvS_8cTPKU/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/153",
+        reg: ["https://buyrun.ru/event/153", "https://orgeo.ru/event/55441"],
         res: "https://orgeo.ru/files/event/file/55441_6290608b4d.xls",
         owner: "MLKHT",
         map: "birch_grove_2026"
@@ -3419,9 +3260,7 @@ let mskEvents2026 = [
         place: "Битцевский Лес",
         type: "VELO",
         fmt: "велокросс-эст. 2 чел.",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK",
         map: '20210105_869'
     },
     {
@@ -3432,7 +3271,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.67416, 37.849253],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54731",
         endReg: "2026-10-03 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -3491,7 +3329,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.62772, 37.538666],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'big_bitsa_2024'
     },
@@ -3516,7 +3353,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.779381, 37.42537],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20210529_930'
     },
@@ -3530,7 +3366,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.762188, 37.403176],
-        link: "https://vk.link/okuncevo",
         endReg: "2026-10-07 23:55",
         bulletin: "https://docs.google.com/document/d/1TuJB5i0r748oRKIRpes1M8vLjbm2k9PCODAh_CfExAQ/edit?usp=sharing",
         map: 'krylatskoe_1990'
@@ -3543,7 +3378,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "http://horoshevo-o-team.ru/",
+        link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
         reg: "https://sportident.online/?en&c=6&land=643&reg=77",
         map: '20230130_140'
     },
@@ -3556,7 +3391,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.821803, 37.565762],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         map: '20230130_803'
     },
@@ -3593,7 +3427,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.613575, 37.576565],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/46826",
         owner: "FSO_MSK",
         map: 'big_bitsa_2024'
@@ -3629,7 +3462,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.779381, 37.42537],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20210529_930'
     },
@@ -3654,7 +3486,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.647988, 37.466378],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: 'troparevo_2019'
     },
@@ -3666,7 +3497,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.826338, 37.487866],
-        link: "http://horoshevo-o-team.ru/",
+        link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
         reg: "https://sportident.online/?en&c=6&land=643&reg=77",
         map: '20230130_140'
     },
@@ -3679,7 +3510,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54739",
         endReg: "2026-10-16 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -3698,17 +3528,15 @@ let mskEvents2026 = [
     {
         id: 'MSK_20261018_1',
         date: "2026-10-18",
-        name: "ЧиП Москвы, One Man Relay, 11-ый этап Кубка Спормастер Pro",
+        name: "ЧиП Москвы, One Man Relay",
         start: 'MSK',
         place: "Осташово",
         type: "ORIENT",
         fmt: "кросс-лонг-общ. старт",
         coord: [55.371487, 38.812763],
-        link: ["https://mosorient.ru/","https://orgeo.ru/event/56478"],
-        reg: "https://orgeo.ru/event/55386",
+        reg: ["https://orgeo.ru/event/55386", "https://orgeo.ru/event/56478"],
         endReg: "2026-10-14 23:55",
         bulletin: "https://docs.google.com/document/d/1OwlT3U-VS7wQVgTyNdULP5Uv1wocD-4DpWHCnfP6MNk/edit?tab=t.0",
-        owner: "FSO_MSK",
         map: 'ostashovo_2024'
     },
     {
@@ -3732,7 +3560,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.598554, 37.524075],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N",
         map: '20210103_146'
     },
@@ -3746,7 +3573,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.662663, 37.500954],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -3769,7 +3595,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.628707, 37.541171],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54740",
         endReg: "2026-10-23 21:10",
         map: 'big_bitsa_2024'
@@ -3804,7 +3629,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-эстафета 3х",
         coord: [55.734524, 37.800192],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/organizer/24222",
         owner: "CLEVER_MSK",
         map: '20250403_280'
@@ -3852,7 +3676,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.656926, 37.504983],
-        link: "https://mosmeridian.website.yandexcloud.net/",
         owner: "SYTV_N"
     },
     {
@@ -3863,9 +3686,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "Ночная классическая дистанция",
         coord: [55.754982, 37.414317],
-        link: "https://orgeo.ru/event/56412",
         bulletin: "https://docs.google.com/document/d/1DID6DMyjEtu0XLz_lBX7ht_wv21yYyEnEh9MvWkBWq8/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/158",
+        reg: ["https://buyrun.ru/event/158", "https://orgeo.ru/event/56412"],
         res: "https://malahit-sprint.ru/events/start-2026-10-29-nochnaya-kross-klvssika-krylatskie-holmy",
         owner: "MLKHT",
         map: '20210531_610'
@@ -3889,7 +3711,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760614, 37.399821],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54741",
         endReg: "2026-10-30 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -3914,7 +3735,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.628707, 37.541171],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54742",
         endReg: "2026-10-31 21:00",
         map: 'big_bitsa_2024'
@@ -3939,7 +3759,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.624685, 37.89125],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54737",
         endReg: "2026-11-03 21:00"
     },
@@ -3951,9 +3770,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "парковый спринт",
         coord: [55.792382, 37.364131],
-        link: "https://orgeo.ru/event/56529",
         bulletin: "https://docs.google.com/document/d/12E_ygODYGZqvJbS3WlLwnp7bhdqI7xxf-Gjk1Qspjko/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/159",
+        reg: ["https://buyrun.ru/event/159", "https://orgeo.ru/event/56529"],
         res: "https://malahit-sprint.ru/events/start-2026-11-04-parkovyj-sprint-park-lipovaya-roscha",
         owner: "MLKHT",
         map: 'lipovaya_roscha_2026'
@@ -3997,7 +3815,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.711741, 37.5825],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54743",
         endReg: "2026-11-06 21:00",
         map: 'neskuchny_2026'
@@ -4010,9 +3827,8 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.842697, 37.401472],
-        link: "https://orgeo.ru/event/56554",
         bulletin: "https://docs.google.com/document/d/1f_96ftcglbiSh_zYfm3H6e9gr5Is6vM89FjMuAMDius/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/160",
+        reg: ["https://buyrun.ru/event/160", "https://orgeo.ru/event/56554"],
         res: "https://malahit-sprint.ru/live/start-2026-11-07-mikrogejn-bratcevo",
         owner: "MLKHT",
         map: 'bratsevo_2026'
@@ -4036,7 +3852,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54744",
         endReg: "2026-11-07 21:00",
         map: '20230130_140'
@@ -4084,7 +3899,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77261, 37.377436],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54745",
         endReg: "2026-11-13 21:00",
         map: 'rublevo_2005'
@@ -4099,7 +3913,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.762188, 37.403176],
-        link: "https://vk.link/okuncevo",
         endReg: "2026-11-12 23:55",
         bulletin: "https://docs.google.com/document/d/1F7G92AA2MWIlq9dpb8_lT2mLyIIUn4eWLfIB7SpVsXc/edit?usp=sharing",
         map: 'krylatskoe_1990'
@@ -4128,7 +3941,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.813183, 37.541855],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54746",
         endReg: "2026-11-14 21:00",
         map: 'timiryazevsky_2026'
@@ -4152,8 +3964,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "ночная классическая дистанция",
         coord: [55.835108, 37.382668],
-        link: "https://orgeo.ru/event/56857",
-        reg: "https://buyrun.ru/event/162",
+        reg: ["https://buyrun.ru/event/162", "https://orgeo.ru/event/56857"],
         res: "https://malahit-sprint.ru/events/start-2026-11-19-nochnaya-kross-klassika-landshaftnyj-park-mitino",
         bulletin: "https://docs.google.com/document/d/1dtLL0oaDm1tAZPWGslc80WMyiwreSB_Ofk7jm9GRcx8/edit?usp=sharing"
     },
@@ -4166,7 +3977,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.739584, 37.39364],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54747",
         endReg: "2026-11-20 21:00",
         map: '20250404_702'
@@ -4191,13 +4001,16 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.611174, 37.761518],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54748",
         endReg: "2026-11-21 21:00"
     },
     {
         id: 'MSK_20261122_2',
-        date: "2026-11-22", name: "Аэророгейн", type: "ROGAINE", fmt: "рогейн", link: "https://orientband.ru/"
+        owner: "OPEN_BAND",
+        date: "2026-11-22",
+        name: "Аэророгейн",
+        type: "ROGAINE",
+        fmt: "рогейн"
     },
     {
         id: 'MSK_20261122_3',
@@ -4242,7 +4055,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.67416, 37.849253],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54749",
         endReg: "2026-11-27 21:00",
         map: '20210103_183'
@@ -4275,7 +4087,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54735",
         endReg: "2026-11-28 20:25",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -4290,9 +4101,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "ночной спринт",
         coord: [55.873166, 37.654401],
-        link: "https://orgeo.ru/event/57129",
         bulletin: "https://docs.google.com/document/d/1Ah2JEdScP9-fZdgqRu7R6zG7L_4QI2Keyh6c4OsoC9o/edit?usp=sharing",
-        reg: "https://buyrun.ru/event/164",
+        reg: ["https://buyrun.ru/event/164", "https://orgeo.ru/event/57129"],
         owner: "MLKHT"
     },
     {
@@ -4304,7 +4114,6 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.74573, 37.619607],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/54736",
         endReg: "2026-12-04 21:00"
     },
@@ -4324,7 +4133,6 @@ let mskEvents2026 = [
         place: "на согласовании",
         type: "ORIENT",
         fmt: "кросс-выбор",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK"
     },
@@ -4368,6 +4176,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.704941, 37.640316],
         reg: "https://orgeo.ru/event/56459",
+        owner: "OPEN_BAND",
         endReg: "2026-12-03 23:55"
     },
     {
@@ -4388,7 +4197,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.88257, 37.477713],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/56884",
         endReg: "2026-12-11 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -4403,7 +4211,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.618874, 37.531153],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/56885",
         endReg: "2026-12-12 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -4437,7 +4244,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.855258, 37.485581],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/56886",
         endReg: "2026-12-18 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -4452,7 +4258,6 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.644514, 37.461288],
-        link: "https://orienteering.moscow/",
         reg: "https://orgeo.ru/event/56887",
         endReg: "2026-12-19 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
@@ -4465,7 +4270,6 @@ let mskEvents2026 = [
         place: "по назначению",
         type: "SKI",
         fmt: "лг-мт",
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
         owner: "FSO_MSK"
     },
@@ -4496,7 +4300,6 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.569206, 37.559811],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/56839",
         endReg: "2026-12-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56839_19e99a1333.docx",
@@ -4510,11 +4313,21 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.569206, 37.559811],
-        link: "https://mosorient.ru/",
         reg: "https://orgeo.ru/event/56839",
         endReg: "2026-12-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56839_19e99a1333.docx",
         owner: "FSO_MSK"
+    },
+    {
+        id: 'MSK_20261231_1',
+        date: "2026-12-31",
+        name: "Побег из 26-го",
+        place: "Большой газон МГУ",
+        type: "ROGAINE",
+        coord: [55.71056, 37.535004],
+        reg: "https://orgeo.ru/event/57180",
+        endReg: "2026-12-29 23:55",
+        bulletin: "https://forestadventure.ru/fa2026-info/"
     },
     {
         id: 'MSK_20270102_1',

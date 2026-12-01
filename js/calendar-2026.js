@@ -157,10 +157,7 @@ let events2026 = [
         start: 'SPB_CHAMP',
         o_site: '26011718',
         bulletin: 'https://o-site.spb.ru/_races/26011718/25011718_info3_2.pdf',
-        reg: [
-            'http://o-reg.spb.ru/?filter[day_id]=1710',
-            'http://o-reg.spb.ru/?filter[day_id]=1711'
-        ],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1710', 'http://o-reg.spb.ru/?filter[day_id]=1711', 'https://orgeo.ru/event/49323'],
         o_gps: {
             'М17/45/55/Ф-Сл': 24138,
             'Все КП': 24123
@@ -241,10 +238,7 @@ let events2026 = [
         start: 'SPB_CHAMP',
         o_site: '260201_ChiP',
         bulletin: 'https://o-site.spb.ru/_races/260201_ChiP/260201_info3_1.pdf',
-        reg: [
-            'http://o-reg.spb.ru/?filter[day_id]=1712',
-            'http://o-reg.spb.ru/?filter[day_id]=1713'
-        ],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1712', 'http://o-reg.spb.ru/?filter[day_id]=1713', 'https://orgeo.ru/event/49649'],
         o_gps: {
             '31 Все КП': 24167,
             'М17/45': 24178,
@@ -307,10 +301,7 @@ let events2026 = [
         name: 'Февральская лыжня',
         o_site: '260208',
         bulletin: 'https://o-site.spb.ru/_races/260208/250208_info_2.pdf',
-        reg: [
-            'http://o-reg.spb.ru/?filter[day_id]=1716',
-            'http://o-reg.spb.ru/?filter[day_id]=1717'
-        ],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1716', 'http://o-reg.spb.ru/?filter[day_id]=1717', 'https://orgeo.ru/event/49976'],
         type: 'SKI',
         fmt: 'спринт, классика',
         coord: [60.463142, 30.26553],
@@ -363,7 +354,7 @@ let events2026 = [
         place: 'Зеркальный',
         o_site: '260214',
         bulletin: 'https://o-site.spb.ru/_races/260214/260214_info2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1718',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1718', 'https://orgeo.ru/event/50222'],
         type: 'SKI',
         fmt: 'спринт',
         coord: [60.24202, 29.133184],
@@ -391,10 +382,7 @@ let events2026 = [
         place: 'Зеркальный',
         o_site: '260217',
         bulletin: 'https://o-site.spb.ru/_races/260217/260217_info.pdf',
-        reg: [
-            'http://o-reg.spb.ru/?filter[day_id]=1719',
-            'http://o-reg.spb.ru/?filter[day_id]=1720'
-        ],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1719', 'http://o-reg.spb.ru/?filter[day_id]=1720', 'https://orgeo.ru/event/50247'],
         o_gps: 24257,
         type: 'SKI',
         fmt: 'классика, спринт',
@@ -423,8 +411,7 @@ let events2026 = [
         coord: [60.460217, 30.298832],
         o_site: '260221R',
         bulletin: 'https://o-site.spb.ru/_races/260221R/260221_info1.pdf',
-        reg: 'https://orgeo.ru/event/48446',
-        link: 'https://orgeo.ru/event/50640',
+        reg: ['https://orgeo.ru/event/48446', 'https://orgeo.ru/event/50640'],
         endReg: '2026-02-20 19:00',
         o_gps: 24300,
         map: 'lembolovo_orekhovo_peski_gk_2026',
@@ -494,7 +481,7 @@ let events2026 = [
         start: 'SPB_CHAMP',
         place: 'Орехово',
         o_site: '260228_ChiP',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1722',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1722', 'https://orgeo.ru/event/50638'],
         bulletin: 'https://o-site.spb.ru/_races/260228_ChiP/260301_info2_final3.pdf',
         type: 'SKI',
         fmt: 'масстарт',
@@ -519,7 +506,7 @@ let events2026 = [
         name: 'Региональные соревнования (Маркир)',
         place: 'Орехово',
         o_site: '260301_Reg',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1723',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1723', 'https://orgeo.ru/event/50655'],
         bulletin: 'https://o-site.spb.ru/_races/260301_Reg/260301_info2_final3.pdf',
         type: 'SKI',
         fmt: 'маркир',
@@ -565,7 +552,7 @@ let events2026 = [
         place: 'Пулковский парк',
         o_site: '260308_ST',
         bulletin: 'https://o-site.spb.ru/_races/260308_ST/260308_info-3.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1721',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1721', 'https://orgeo.ru/event/50853'],
         info: 'С лабиринтом и бабочками.',
         reskeep: 843,
         o_gps: {
@@ -880,8 +867,7 @@ let events2026 = [
         coord: [60.254215, 29.798157],
         o_site: '260305_bn',
         bulletin: 'https://o-site.spb.ru/_races/260305_bn/260405_info.pdf',
-        reg: 'https://orgeo.ru/event/51441',
-        link: 'https://orgeo.ru/event/51491',
+        reg: ['https://orgeo.ru/event/51441', 'https://orgeo.ru/event/51491'],
         endReg: '2026-04-04 20:00',
         info: '<span class="restricted-text">Закрытый район.</span>',
         reskeep: 853,
@@ -1162,7 +1148,7 @@ let events2026 = [
         place: 'Петергоф (ПУНК)',
         o_site: '260425_open_season',
         bulletin: 'https://o-site.spb.ru/_races/260425_open_season/260425_info2_1.pdf',
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1727',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1727', 'https://orgeo.ru/event/51226'],
         o_gps: 24835,
         planner: 'SVCHK',
         info: 'Тест бесконтактной SFR-отметки.',
@@ -1368,7 +1354,7 @@ let events2026 = [
         place: 'Стеклянный',
         o_site: '260509',
         bulletin: 'https://o-site.spb.ru/_races/260509/Info_090526.pdf',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1728',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1728', 'https://orgeo.ru/event/52698'],
         o_gps: 24950,
         photo: 'https://vk.com/album-154221178_311076066',
         fmt: 'классика',
@@ -1425,7 +1411,7 @@ let events2026 = [
         place: 'Аньялово',
         o_site: '260511_chemp',
         bulletin: 'https://o-site.spb.ru/_races/260511_chemp/260511_info3.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1730',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1730', 'https://orgeo.ru/event/52464'],
         o_gps: {
             'ALL':24993,
             'ALL2':25024,
@@ -1656,7 +1642,7 @@ let events2026 = [
         date: '2026-05-23',
         endDate: '2026-05-24',
         name: 'Майские старты',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1734','http://o-reg.spb.ru/?filter[day_id]=1735'],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1734', 'http://o-reg.spb.ru/?filter[day_id]=1735', 'https://orgeo.ru/event/52945'],
         photo: 'https://vk.com/album-230167293_313624527',
         o_gps: 25153,
         reskeep: [891,890],
@@ -1982,8 +1968,8 @@ let events2026 = [
         name: 'УТС ККП',
         place: 'Пруды',
         coord: [60.747391, 28.93955],
-        link: ['https://o-nw.ru/kkp', 'https://orgeo.ru/event/53603'],
-        reg: 'https://sportident.online/entry/?id=6852',
+        link: ['https://o-nw.ru/kkp'],
+        reg: ['https://sportident.online/entry/?id=6852', 'https://orgeo.ru/event/53603'],
         video: [
             'https://www.youtube.com/watch?v=0PsRgupRTQQ',
             'https://www.youtube.com/watch?v=SRoN5kj8OK4',
@@ -2319,8 +2305,7 @@ let events2026 = [
         start: 'KBN',
         place: 'Мичуринское, Петриченко',
         coord: [60.590874, 29.885193],
-        reg: 'https://orgeo.ru/event/54029',
-        link: 'https://orgeo.ru/event/54183',
+        reg: ['https://orgeo.ru/event/54029', 'https://orgeo.ru/event/54183'],
         endReg: '2026-07-18 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/54029_dec17b7dd0.pdf',
         map: 'michurinskoe_2022'
@@ -2767,7 +2752,7 @@ let events2026 = [
         coord: [60.631023, 30.126431],
         o_site: '260906',
         bulletin: 'https://o-site.spb.ru/_races/260906/PetOs_060926.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1755',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1755', 'https://orgeo.ru/event/55083'],
         reskeep: 920,
         o_gps: {
             'M50':25896,
@@ -2868,7 +2853,7 @@ let events2026 = [
         o_site: '260926',
         bulletin: 'https://o-site.spb.ru/_races/260926/260926_info_1.pdf',
         photo: 'https://vk.ru/album-230167293_314610935',
-        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1756','http://www.o-reg.spb.ru/?filter[day_id]=1757','http://www.o-reg.spb.ru/?filter[day_id]=1758'],
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1756', 'http://www.o-reg.spb.ru/?filter[day_id]=1757', 'http://www.o-reg.spb.ru/?filter[day_id]=1758', 'https://orgeo.ru/event/55690'],
         owner: 'SFSO_SPB',
         map: 'zerkalny_2002'
     },
@@ -2987,7 +2972,7 @@ let events2026 = [
         name: 'Марафон на холмах Яппиля, ЧиП СПб',
         start: 'SPB_CHAMP',
         place: 'Яппиля',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1752',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1752', 'https://orgeo.ru/event/55701'],
         fmt: 'лонг',
         coord: [60.20274, 29.144857],
         o_site: '260927',
@@ -3760,7 +3745,7 @@ let events2026 = [
         name: 'Осенний марафон',
         place: 'Цвелодубово',
         o_site: '261104_OM',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1762',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1762', 'https://orgeo.ru/event/56647'],
         bulletin: 'https://o-site.spb.ru/_races/261104_OM/Info_OM_041126.pdf',
         fmt: 'лонг',
         coord: [60.367405, 29.553411],
@@ -3990,7 +3975,7 @@ let events2026 = [
         name: 'Снежная тропа',
         place: 'парк Сосновка',
         o_site: '261122_st',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1763',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1763', 'https://orgeo.ru/event/38447'],
         start: 'SNOW_WAY',
         fmt: 'спринт',
         coord: [60.029278, 30.353764],
@@ -4097,6 +4082,17 @@ let events2026 = [
         coord: [59.667462, 30.801598],
         reg: 'https://orgeo.ru/event/57148',
         endReg: '2026-12-03 23:55'
+    },
+    {
+        id: 'SPB_20261205_3',
+        date: '2026-12-05',
+        name: 'Кубок Белых ночей 5 этап',
+        start: 'KBN',
+        place: 'Колтушские высоты',
+        coord: [59.96645, 30.636086],
+        reg: 'https://orgeo.ru/event/57207',
+        endReg: '2026-12-04 20:00',
+        bulletin: 'https://orgeo.ru/files/event/file/57207_f0cc356540.pdf'
     },
 /*
     {

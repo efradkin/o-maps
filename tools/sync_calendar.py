@@ -51,12 +51,12 @@ sync_calendar.py — получение и обновление записей �
 
 Как источник находит запись календаря:
   1. по ссылке: o-site — записи с тем же o_site (одна страница о-сайта может
-     описывать серию: все записи с одинаковым o_site); orgeo — записи, в reg
+     описывать серию: все записи с одинаковым o_site); orgeo — записи, в reg или link
      которых ссылка на это событие (orgeo.ru/event/<номер или псевдоним>);
   2. по перекрёстной ссылке: страница о-сайта ведёт на событие orgeo («Заявка»)
      или страница orgeo — на о-сайт («Сайт соревнований»), а у записи уже есть
      вторая из ссылок. Так же заменяется o_site записи, если её страницы на
-     о-сайте больше нет, а событие orgeo из её reg ведёт на новую страницу;
+     о-сайте больше нет, а событие orgeo из её reg или link ведёт на новую страницу;
   3. по дате и словам («уверенное совпадение», как в fill_ogps.py): даты
      события и записи пересекаются; общие значимые слова названия и места
      (основы из 6 букв без служебных слов fill_ogps.STOP); сокращение «ЧиП»
@@ -85,13 +85,12 @@ sync_calendar.py — получение и обновление записей �
 
 Что обновляется (приоритет: o-site, затем orgeo):
   * перезаписываются значением источника:
-      reg       o-site: ссылки «Заявка…» страницы (одна — строка, несколько —
-                массив); orgeo: ссылка на событие — только если reg пуст или
-                ведёт на список (orgeo.ru/event/organizer/…, …/index/…). Если reg
-                содержит конкретную ссылку регистрации другого сервиса, ссылка
-                orgeo добавляется в link, а reg сохраняется. Ссылки на одно событие orgeo
-                в разной форме (номер/псевдоним, /info/, /participants/) считаются
-                одинаковыми;
+      reg       ссылки регистрации и страницы событий Orgeo; если уже есть
+                ссылка на регистрацию другого сервиса, ссылка Orgeo добавляется
+                в массив reg. Ссылки Orgeo, найденные в link, переносятся в reg;
+                остальные информационные ссылки остаются в link. Ссылки на одно
+                событие Orgeo в разной форме (номер/псевдоним, /info/,
+                /participants/) считаются одинаковыми;
       bulletin  «Информационный бюллетень» с наибольшим номером (как в
                 fill_bulletins.py, с раскладкой по записям серии); если в
                 записи массив бюллетеней — не заменяется, только в отчёт;
@@ -228,7 +227,7 @@ import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не мен
     (раньше), id MSK_YYYYMMDD_N; старты из сводной таблицы и «Малахита»
     создают их импортёры (шаги msk, malakhit идут раньше), а событие orgeo
     сначала ищется среди их записей; импортёры, в свою очередь, находят
-    записи, созданные из orgeo (same_event: та же ссылка orgeo в reg или
+    записи, созданные из orgeo (same_event: та же ссылка orgeo в reg/link или
     общие слова названия и места в тот же день);
   * не создаются, а выводятся в «Не созданы»: серии; старты без разобранной
     даты (с -v); когда нет файла calendar-YYYY.js; когда в названии и месте
@@ -1112,15 +1111,17 @@ def https_orgeo(cal, scope, rep):
 
 def same_event(name, place, reg, recs, alone=False, common=frozenset()):
     """Для импортёров Москвы: какая из записей recs (той же даты, ещё не сопоставленных; словари с
-    name, place, reg) — тот же старт, что строка таблицы/документа, хотя название записано иначе
-    (например, запись создана из orgeo). Ссылка на то же событие orgeo в reg — сразу; иначе общие
+    name, place, reg, link) — тот же старт, что строка таблицы/документа, хотя название записано иначе
+    (например, запись создана из orgeo). Ссылка на то же событие orgeo в reg или link — сразу; иначе общие
     значимые слова названия и места (fill_ogps.toks): не меньше двух у лучшей записи, у следующей —
     меньше; alone — в этот день это единственная свободная запись и единственная несопоставленная
     строка: хватит одного общего слова; common — частые слова файла («москвы», «этап», «кубок»…), они
     не считаются. -> запись или None."""
     ref = orgeo_ref(reg) if reg else None
     if ref:
-        hit = [r for r in recs if r.get('reg') and orgeo_ref(r['reg']) == ref]
+        hit = [r for r in recs if any(orgeo_ref(u) == ref
+                                      for k in ('reg', 'link') for u in aslist(r.get(k))
+                                      if isinstance(u, str))]
         if len(hit) == 1:
             return hit[0]
     t = OG.toks((name or '') + ' ' + (place or '')) - common
@@ -1188,6 +1189,110 @@ def norm_url(u):
     path = re.sub(r'^/event/(?:info|registration|participants)/', '/event/', p.path).rstrip('/')
     q = ('?' + p.query) if p.query else ''
     return host + urllib.parse.unquote(path) + q
+
+
+FSO_MSK_REDUNDANT_LINKS = {
+    norm_url('https://mosorient.ru/'),
+    norm_url('https://vk.com/mosorient'),
+    norm_url('https://t.me/mosorient'),
+}
+
+CLEVER_MSK_REDUNDANT_LINKS = {
+    norm_url('https://orienteering.moscow/'),
+    norm_url('https://vk.com/moscow_orienteering'),
+    norm_url('https://t.me/moscoworienteering'),
+}
+
+O_KUNTSEVO_REDUNDANT_LINKS = {
+    norm_url('https://vk.link/okuncevo'),
+    norm_url('https://vk.com/okuncevo'),
+    norm_url('https://t.me/okuncevo'),
+}
+
+OPEN_BAND_REDUNDANT_LINKS = {
+    norm_url('https://orientband.ru/'),
+    norm_url('https://vk.com/orientband'),
+    norm_url('https://t.me/openband_team'),
+}
+
+
+def compact_values(values):
+    """Скаляр для одного значения, список для нескольких, None для пустого."""
+    if not values:
+        return None
+    return values[0] if len(values) == 1 else values
+
+
+def start_owner_codes(start, owners_of_start=None):
+    """Организаторы серий из starts.js для одного или нескольких start-кодов."""
+    out = set()
+    if not owners_of_start:
+        return out
+    for code in aslist(start):
+        if not isinstance(code, str):
+            continue
+        raw = owners_of_start.get(code)
+        if isinstance(raw, (list, tuple, set)):
+            out.update(x for x in raw if isinstance(x, str))
+        elif isinstance(raw, str):
+            # start_owners() возвращает исходное JS-значение owner:
+            # 'OWNER' или ['OWNER_1', 'OWNER_2'].
+            out.update(re.findall(r"['\\\"]([^'\\\"]+)['\\\"]", raw))
+    return out
+
+
+def infer_open_band_owner(owner, name, values):
+    """Добавить OPEN_BAND по названию Open Band/OBSW или ссылкам orientband/openband."""
+    by_name = bool(re.search(r'\b(?:open[\s_-]*band|obsw)\b', name or '', re.I))
+    by_link = any(
+        isinstance(value, str)
+        and '://' in value
+        and re.search(r'(?:orientband|openband)', value, re.I)
+        for value in values
+    )
+    if not (by_name or by_link):
+        return owner, False
+
+    owners = [x for x in aslist(owner) if isinstance(x, str)]
+    if 'OPEN_BAND' in owners:
+        return owner, False
+    if not owners:
+        return 'OPEN_BAND', True
+    owners.append('OPEN_BAND')
+    return compact_values(owners), True
+
+
+def clean_redundant_link_value(owner, value, start=None, name=None, owners_of_start=None):
+    """Удалить из link ссылки организаторов и серий, уже заданные в их описаниях."""
+    if value is None:
+        return value, False
+
+    # У «Московского Меридиана» поле link не используется вообще.
+    if re.search(r'московский\s+меридиан', name or '', re.I):
+        return None, True
+
+    owners = set(x for x in aslist(owner) if isinstance(x, str))
+    owners.update(start_owner_codes(start, owners_of_start))
+    redundant = set()
+    if 'FSO_MSK' in owners:
+        redundant.update(FSO_MSK_REDUNDANT_LINKS)
+    if 'CLEVER_MSK' in owners:
+        redundant.update(CLEVER_MSK_REDUNDANT_LINKS)
+    if 'O_KUNTSEVO' in owners:
+        redundant.update(O_KUNTSEVO_REDUNDANT_LINKS)
+    if 'OPEN_BAND' in owners:
+        redundant.update(OPEN_BAND_REDUNDANT_LINKS)
+    if not redundant:
+        return value, False
+
+    links = aslist(value)
+    remaining = [
+        url for url in links
+        if not (isinstance(url, str) and norm_url(url) in redundant)
+    ]
+    if len(remaining) == len(links):
+        return value, False
+    return compact_values(remaining), True
 
 
 def same(k, a, b):
@@ -1675,20 +1780,44 @@ def generic_reg(v):
     return not urls or all(ORGEO_GENERIC.search(u) and not orgeo_ref(u) for u in urls)
 
 
-def append_record_links(record, urls, why):
-    """Добавить ссылки в link, сохранив существующие значения и формат строки/массива."""
-    old = record.get('link')
-    links = [x for x in aslist(old) if x not in (None, '')]
-    known = {url_key(x) for x in links if isinstance(x, str)}
-    before = list(links)
+def append_record_reg(record, urls, why):
+    """Добавить ссылки в reg, сохранив существующие регистрации и формат строки/массива."""
+    old = record.get('reg')
+    regs = [x for x in aslist(old) if x not in (None, '')]
+    known = {url_key(x) for x in regs if isinstance(x, str)}
+    before = list(regs)
     for url in urls:
         key = url_key(url)
         if key not in known:
-            links.append(url)
+            regs.append(url)
             known.add(key)
-    if links != before:
-        value = links[0] if len(links) == 1 and not isinstance(old, list) else links
-        record.set('link', value, why)
+    if regs != before:
+        value = regs[0] if len(regs) == 1 and not isinstance(old, list) else regs
+        record.set('reg', value, why)
+
+
+def move_orgeo_links_to_reg(record, why='Orgeo: перенос ссылки из link в reg'):
+    """Перенести ссылки на события Orgeo из link в reg; остальные ссылки сохранить."""
+    if record.locked('*'):
+        return
+    old = record.get('link')
+    links = [x for x in aslist(old) if x not in (None, '')]
+    orgeo_links = [x for x in links if isinstance(x, str) and orgeo_ref(x)]
+    if not orgeo_links:
+        return
+    reg_keys = {url_key(x) for x in aslist(record.get('reg')) if isinstance(x, str)}
+    to_add = [x for x in orgeo_links if url_key(x) not in reg_keys]
+    if to_add and not record.locked('reg'):
+        append_record_reg(record, to_add, why)
+    reg_keys = {url_key(x) for x in aslist(record.get('reg')) if isinstance(x, str)}
+    moved = [x for x in orgeo_links if url_key(x) in reg_keys]
+    if not moved or record.locked('link') or record.locked('*'):
+        return
+    moved_keys = {url_key(x) for x in moved}
+    remaining = [x for x in links if not (isinstance(x, str) and url_key(x) in moved_keys)]
+    if remaining == links:
+        return
+    record.set('link', compact_values(remaining), why)
 
 
 def parse_orgeo_dates(s):
@@ -1996,7 +2125,9 @@ def near(cal, region, name, place, d0, d1):
             continue
         if not in_region(r, region) or not overlap(r.d0, r.d1, a, b):
             continue
-        if r.get('o_site') or any(orgeo_ref(u) for u in aslist(r.get('reg')) if isinstance(u, str)):
+        if (r.get('o_site') or
+                any(orgeo_ref(u) for u in aslist(r.get('reg')) + aslist(r.get('link'))
+                    if isinstance(u, str))):
             continue
         pool.append(r)
     return match_words(cal, pool, name, place, a, b)
@@ -2047,12 +2178,15 @@ def link_osite(cal, events, orgeo_events, rep, scope):
             by_osite[r.get('o_site')].append(r)
     by_orgeo = defaultdict(list)
     for r in cal.recs:
-        for u in aslist(r.get('reg')):
+        for u in aslist(r.get('reg')) + aslist(r.get('link')):
             ref = orgeo_ref(u)
             if ref:
                 by_orgeo[ref].append(r)
     missing = {x for x, e in events.items() if e.error == 'страницы нет'}
-    pool = [r for r in word_pool(cal, 'SPB', scope) if not r.get('o_site') or r.get('o_site') in missing]
+    pool = [r for r in word_pool(cal, 'SPB', scope)
+            if (not r.get('o_site') or r.get('o_site') in missing)
+            and not any(orgeo_ref(u) for u in aslist(r.get('reg')) + aslist(r.get('link'))
+                        if isinstance(u, str))]
     claims = defaultdict(list)
     for ev in events.values():
         if ev.id in by_osite:
@@ -2146,7 +2280,7 @@ def link_osite(cal, events, orgeo_events, rep, scope):
 def link_orgeo(cal, events, rep, scope):
     by_ref = defaultdict(list)
     for r in cal.recs:
-        # Orgeo может быть ссылкой регистрации (reg) или информационной ссылкой (link).
+        # Старые календари могут содержать Orgeo в reg или link; оба поля участвуют в поиске.
         for u in aslist(r.get('reg')) + aslist(r.get('link')):
             ref = orgeo_ref(u) if isinstance(u, str) else None
             if ref:
@@ -2162,13 +2296,15 @@ def link_orgeo(cal, events, rep, scope):
             continue
         direct = list(dict.fromkeys(r for ref in ev.refs for r in by_ref.get(ref, [])))
         same_day = [r for r in direct if r.d0 and ev.d0 and r.d0 == ev.d0 and r.d1 == ev.d1]
-        if len(same_day) > 1:       # одно событие orgeo в reg двух записей тех же дат — скорее всего, дубль
-            rep.manual('orgeo %s «%s»: возможно, дубль — оно в reg у %s' % (
+        if len(same_day) > 1:       # одно событие orgeo в ссылках двух записей тех же дат — скорее всего, дубль
+            rep.manual('orgeo %s «%s»: возможно, дубль — ссылка есть у %s' % (
                 ev.id, ev.name, ', '.join('%s «%s»' % (r.id, r.get('name')) for r in same_day)))
         if direct:
             for r in direct:
                 r.orgeo.append(ev)
-                r.how['orgeo ' + ev.id] = 'reg'
+                r.how['orgeo ' + ev.id] = 'reg' if any(
+                    orgeo_ref(u) in ev.refs for u in aslist(r.get('reg')) if isinstance(u, str)
+                ) else 'link'
             ev.recs = direct
             continue
         if not (ev.d0 and scope.hits(ev.d0, ev.d1)):
@@ -2194,7 +2330,10 @@ def link_orgeo(cal, events, rep, scope):
         area = ev.area or ev.region
         if area not in pools:
             continue
-        pool = [r for r in pools[area] if generic_reg(r.get('reg')) or not any(orgeo_ref(u) for u in aslist(r.get('reg')))]
+        pool = [r for r in pools[area]
+                if (generic_reg(r.get('reg')) or
+                    not any(orgeo_ref(u) for u in aslist(r.get('reg')) if isinstance(u, str)))
+                and not any(orgeo_ref(u) for u in aslist(r.get('link')) if isinstance(u, str))]
         sure, maybe = match_words(cal, pool, ev.name, ev.place, ev.d0, ev.d1, ev.d1 > ev.d0,
                                   (ev.d1 - ev.d0).days >= SERIES_DAYS)
         for r in sure:
@@ -2290,7 +2429,7 @@ def merge(cal, osite_events, rep, scope):
     for ev in osite_events.values():        # записи серии, у которых reg — другое событие orgeo
         if ev.page and len(ev.recs) > 1 and ev.orgeo_refs:
             for r in list(ev.recs):
-                refs = {orgeo_ref(u) for u in aslist(r.get('reg'))} - {None}
+                refs = {orgeo_ref(u) for u in aslist(r.get('reg')) + aslist(r.get('link'))} - {None}
                 if refs and not refs & set(ev.orgeo_refs):
                     rep.manual('%s: o_site %s, но страница о-сайта ведёт на orgeo %s, а reg записи — %s; '
                                'данные о-сайта в запись не переносятся' % (
@@ -2300,8 +2439,6 @@ def merge(cal, osite_events, rep, scope):
     for r in cal.recs:
         ev = r.osite if r.osite and r.osite.page else None
         ogs = [e for e in r.orgeo if e and e.page]
-        if not ev and not ogs:
-            continue
         if not r.new and not (r.d0 and scope.hits(r.d0, r.d1)):
             continue                    # запись вне обрабатываемых дат (например, другой этап серии)
         own = bool(DATE_FILE.fullmatch(r.cf.name))       # даты перезаписываются
@@ -2309,25 +2446,38 @@ def merge(cal, osite_events, rep, scope):
         series = bool(ev and ev.series)
         tag_os = 'o-site'
         tag_og = 'orgeo' + (' ' + og.id if og else '')
-        # reg (у серии ссылка «Заявка» страницы о-сайта может относиться к одному этапу — не переносится)
+        # Ссылки на регистрацию O-Site дополняют reg по прежнему приоритету.
         if ev and ev.regs and not series:
             r.set('reg', ev.regs[0] if len(ev.regs) == 1 else list(ev.regs), tag_os)
-        elif ogs:
-            reg_refs = {ref for u in aslist(r.get('reg')) for ref in [orgeo_ref(u)] if ref}
-            link_refs = {ref for u in aslist(r.get('link')) for ref in [orgeo_ref(u)] if ref}
-            known = reg_refs | link_refs
-            if not any(e.refs & known for e in ogs):
-                if generic_reg(r.get('reg')):
-                    urls = [e.url() for e in ogs]
-                    r.set('reg', urls[0] if len(urls) == 1 else urls, tag_og)
-                elif not reg_refs:
-                    # В reg уже стоит конкретная регистрационная ссылка другого
-                    # сервиса (O-Reg, BuyRun и т.п.). Сохраняем её, а Orgeo
-                    # добавляем как информационную ссылку в link.
-                    append_record_links(r, [e.url() for e in ogs], tag_og + ', информационная ссылка')
+        # Ссылка на событие Orgeo всегда хранится в reg, рядом с регистрацией
+        # другого сервиса. Существующие значения не теряются.
+        if ogs:
+            append_record_reg(r, [e.url() for e in ogs], tag_og)
+        # Старые записи, где Orgeo был записан в link, нормализуются отдельно.
+        move_orgeo_links_to_reg(r, tag_og + ', перенос из link')
+        if not ev and not ogs:
+            continue
+        # Срок заявки можно получить непосредственно со страницы Orgeo независимо
+        # от того, какие ещё ссылки регистрации находятся в массиве reg.
+        if og and og.endreg:
+            deadlines = {}
+            for found in og.endreg:
+                try:
+                    deadlines.setdefault(FE.normalize(*found), []).append(og.url())
+                except ValueError:
+                    pass
+            if len(deadlines) > 1:
+                rep.manual('%s: разные сроки заявок на Orgeo: %s' % (
+                    r.head(), ' | '.join('%s ← %s' % (v, ', '.join(us))
+                                         for v, us in sorted(deadlines.items()))))
+            elif deadlines:
+                deadline = next(iter(deadlines))
+                last = r.get('endDate') or r.get('date')
+                if deadline[:10] > last:
+                    rep.manual('%s: окончание заявок Orgeo %s позже последнего дня старта %s — не записано' % (
+                        r.head(), deadline, last))
                 else:
-                    rep.manual('%s: reg %s, а событие orgeo — %s' % (
-                        r.head(), short(r.get('reg')), ', '.join(e.url() for e in ogs)))
+                    r.set('endReg', deadline, tag_og)
         # даты
         if not r.new and r.d0:
             src = None
@@ -2441,7 +2591,7 @@ def start_owners(path):
     for m in re.finditer(r'\n    (\w+): \{(.*?)\n    \},', s, re.S):
         own = re.findall(r"\bowner:\s*(\[[^\]]*\]|'[^']*'|\"[^\"]*\")", m.group(2))
         if own:
-            out[m.group(1)] = own[0]
+            out[m.group(1)] = own[-1]
     return out
 
 
@@ -2803,8 +2953,8 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
                     values.setdefault(FE.normalize(*f), []).append(u)
                 except ValueError:
                     pass
-        # Orgeo может быть информационной ссылкой в link, а reg — на BuyRun.
-        # Срок регистрации всё равно берём со страницы сопоставленного события.
+        # Срок регистрации берём со страницы сопоставленного события Orgeo,
+        # независимо от других ссылок регистрации в reg.
         for ev in ogs:
             for f in ev.endreg:
                 try:
@@ -3438,6 +3588,43 @@ def run_external(cmd, title):
     return p.returncode
 
 
+def cleanup_redundant_links(src, scope, starts_path=None):
+    """Удалить из link ссылки, заданные в описаниях организаторов, и особые исключения."""
+    cal = Calendar(src)
+    owners_of_start = start_owners(starts_path) if starts_path else {}
+    owners_added = 0
+    links_cleaned = 0
+    for record in cal.recs:
+        if not record.d0 or not scope.hits(record.d0, record.d1):
+            continue
+        values = [value for key in set(record.v) | set(record.changes)
+                  for value in aslist(record.get(key))]
+        owner, inferred = infer_open_band_owner(
+            record.get('owner'), record.get('name') or '', values)
+        if inferred and record.set('owner', owner, 'Open Band определён по названию или ссылкам'):
+            owners_added += 1
+        value, remove = clean_redundant_link_value(
+            owner, record.get('link'), record.get('start'),
+            record.get('name'), owners_of_start)
+        if remove and record.set('link', value, 'ссылки организатора указаны в описании старта'):
+            links_cleaned += 1
+    if not (owners_added or links_cleaned):
+        return 0, 0
+    for cfile in cal.files.values():
+        if not any(record.changes for record in cfile.recs):
+            continue
+        text = cal.render(cfile)
+        if text == cfile.text:
+            continue
+        err = FB.node_check(text, cfile.eol, cfile.enc)
+        if err:
+            print('\n!! %s: node --check не прошёл, очистка ссылок FSO_MSK не записана:\n%s' %
+                  (cfile.name, err))
+            continue
+        FB.write_js(cfile.path, text, cfile.enc, cfile.eol)
+    return owners_added, links_cleaned
+
+
 def step_sites(work, scope, steps, workers, verbose, starts_js):
     rep = Report(verbose)
     fetcher = Fetcher()
@@ -3460,7 +3647,7 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
     if 'orgeo' in steps:
         orgeo_events, alias = orgeo_list(fetcher, scope, rep)
         for r in in_scope:
-            for u in aslist(r.get('reg')):
+            for u in aslist(r.get('reg')) + aslist(r.get('link')):
                 ref = orgeo_ref(u) if isinstance(u, str) else None
                 if ref and ref not in orgeo_events and ref not in alias:
                     orgeo_events[ref] = OrgeoEvent(ref, ref)
@@ -3699,6 +3886,13 @@ def main():
             elif scope.kind == 'years' and len(scope.years) == 1:
                 cmd += ['--year', str(scope.years[0])]
             run_external(cmd, 'GPS-трансляции (fill_ogps.py)')
+
+        open_band_owners_added, removed_org_links = cleanup_redundant_links(
+            work, scope, os.path.join(src, 'starts.js'))
+        if open_band_owners_added:
+            print('OPEN_BAND: назначен owner в %d записях' % open_band_owners_added)
+        if removed_org_links:
+            print('Организаторы: удалены служебные ссылки из link в %d записях' % removed_org_links)
 
         changed = []
         for f in names:

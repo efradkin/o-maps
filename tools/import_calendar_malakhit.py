@@ -32,7 +32,7 @@ import_calendar_malakhit.py — импорт календаря клуба «М�
     Дата                     -> date   (+ id MSK_YYYYMMDD_N)
     Место                    -> place  ("Название: Место" -> name + place)
     Заявка                   -> reg
-    Информационный бюллетень -> link
+    Информационный бюллетень -> bulletin
     Точка старта             -> coord  (только координаты, без ссылки на карту)
     Сплиты                   -> res
 Всем записям ставится owner: "MLKHT".
@@ -41,10 +41,12 @@ import_calendar_malakhit.py — импорт календаря клуба «М�
 информационного бюллетеня (отключается ключом --no-bulletins).
 
 Сопоставление с существующими записями: запись с тем же owner MLKHT и той же
-датой, либо запись с той же ссылкой на заявку (reg; событие orgeo — по номеру
-или псевдониму в ссылке), либо запись той же даты без owner со словом
-«Малахит» в названии или месте (такие создаёт sync_calendar.py из orgeo). У найденной записи
-обновляются reg/link/coord/res/owner (только непустыми значениями из документа);
+датой, запись с той же ссылкой на заявку или Orgeo в reg/link, либо запись
+той же даты с start MSK_MALAKHIT и совпадающим местом/близкими координатами.
+Также учитываются записи без owner со словом «Малахит» в названии или месте.
+У найденной записи обновляются reg/bulletin/coord/res/owner (только непустыми значениями из документа);
+ссылки reg объединяются с уже имеющимися, а не заменяют их. Ссылки Orgeo из
+link переносит в reg основной sync_calendar.py.
 name/place/type/fmt заполняются, только если их ещё нет (ручные правки не трогаем).
 
 Строка документа, для которой есть закомментированная запись (/* … */ или
@@ -61,6 +63,7 @@ name/place/type/fmt заполняются, только если их ещё н
 """
 
 import argparse
+import math
 import os
 import re
 import shutil
@@ -77,7 +80,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 import fill_bulletins as FB                                   # noqa: E402  разбор записей
 from sync_calendar import (Ignored, commented_fields, fix_links, locked_fields, norm_fmt, rogaine_fmt,  # noqa: E402
-                           orgeo_ref, patch_record, same, same_event)  # удалённые записи, «// !», правка на месте
+                           orgeo_ref, patch_record, same, same_event, url_key)  # удалённые записи, «// !», ссылки
 
 DOC_ID = "1uZyPOj4ksADFaDgNujK6B1QxRRYWYNwrl9r7SY9hJ7k"
 DOC_EXPORT = "https://docs.google.com/document/d/{id}/export?format={fmt}"
@@ -89,9 +92,9 @@ DEFAULT_TYPE = "ORIENT"
 
 # Порядок полей в новых записях (как в остальном файле)
 FIELD_ORDER = ["id", "date", "name", "place", "type", "fmt",
-               "coord", "link", "reg", "res", "owner", "start"]
+               "coord", "link", "bulletin", "reg", "res", "owner", "start"]
 # Поля, которые документ «ведёт» — обновляются всегда (если в документе есть значение)
-DOC_FIELDS = ["reg", "link", "coord", "res", "owner"]
+DOC_FIELDS = ["reg", "bulletin", "coord", "res", "owner"]
 # Поля, которые заполняются только при отсутствии
 SOFT_FIELDS = ["name", "place", "type", "fmt"]
 
@@ -99,7 +102,7 @@ HEADER_ALIASES = {
     "date": ["дата"],
     "place": ["место"],
     "reg": ["заявка"],
-    "link": ["информационный бюллетень", "бюллетень"],
+    "bulletin": ["информационный бюллетень", "бюллетень"],
     "coord": ["точка старта", "старт"],
     "res": ["сплиты"],
     "results": ["результаты"],
@@ -269,9 +272,9 @@ def parse_doc(html):
             if rc and rc["links"]:
                 rec["reg"] = rc["links"][0]["href"]
 
-            lc = cell("link")
+            lc = cell("bulletin")
             if lc and lc["links"]:
-                rec["link"] = lc["links"][0]["href"]
+                rec["bulletin"] = lc["links"][0]["href"]
 
             cc = cell("coord")
             if cc:
@@ -316,7 +319,7 @@ def enrich(rec, use_bulletins):
     name = rec.pop("_name_from_place", None)
     b_name, b_fmt = (None, None)
     if use_bulletins:
-        b_name, b_fmt = bulletin_info(rec.get("link"))
+        b_name, b_fmt = bulletin_info(rec.get("bulletin"))
     rec["name"] = name or b_name or DEFAULT_NAME
     blob = (rec["name"] + " " + rec.get("place", "")).lower()
     rogaine = "рогейн" in blob
@@ -439,6 +442,111 @@ def render_record(fields, nl, base="    "):
 def coord_of(raw):
     nums = re.findall(r"-?\d+(?:\.\d+)?", raw or "")
     return [float(x) for x in nums] if len(nums) == 2 else None
+
+
+def js_strings(raw):
+    """Строковое значение или строки из JS-массива ссылок."""
+    if not raw:
+        return []
+    value = js_unquote(raw)
+    if value is not None:
+        return [value]
+    out = []
+    i = 0
+    while i < len(raw):
+        if raw[i] in "'\"":
+            try:
+                j = scan_string(raw, i)
+            except ValueError:
+                break
+            out.append(re.sub(r"\\(.)", r"\1", raw[i + 1:j - 1]))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def place_key(value):
+    return re.sub(r"\W+", " ", (value or "").lower().replace("ё", "е")).strip()
+
+
+def distance_m(a, b):
+    if not a or not b or len(a) != 2 or len(b) != 2:
+        return None
+    lat1, lon1 = map(math.radians, a)
+    lat2, lon2 = map(math.radians, b)
+    dlat, dlon = lat2 - lat1, lon2 - lon1
+    h = math.sin(dlat / 2) ** 2 + math.cos(lat1) * math.cos(lat2) * math.sin(dlon / 2) ** 2
+    return 6371000 * 2 * math.asin(min(1, math.sqrt(h)))
+
+
+def merge_url_values(old_raw, new_values):
+    """Объединить ссылки из документа с существующими, не удаляя старые."""
+    old_urls = js_strings(old_raw)
+    new_urls = new_values if isinstance(new_values, list) else [new_values]
+    merged = list(old_urls)
+    known = {url_key(x) for x in merged}
+    for url in new_urls:
+        key = url_key(url)
+        if key not in known:
+            merged.append(url)
+            known.add(key)
+    if merged == old_urls:
+        return None
+    return merged[0] if len(merged) == 1 and not (old_raw or "").strip().startswith("[") else merged
+
+
+def find_malakhit_match(dr, records):
+    """Найти запись Малахита, в том числе ранее созданную из Orgeo.
+
+    Для записей с start MSK_MALAKHIT требуется совпадение места или близость
+    координат. Одного совпадения даты и кода серии недостаточно.
+    """
+    day = dr["date"]
+    same_day = [r for r in records if r["date"] == day]
+    dr_reg = dr.get("reg")
+    dr_ref = orgeo_ref(dr_reg) if dr_reg else None
+    dr_bulletin = dr.get("bulletin")
+    direct = []
+    for r in same_day:
+        if dr_reg and any(url_key(dr_reg) == url_key(x) for x in r["reg_urls"]):
+            direct.append(r)
+            continue
+        refs = {orgeo_ref(x) for x in r["reg_urls"] + r["link_urls"] if orgeo_ref(x)}
+        if dr_ref and dr_ref in refs:
+            direct.append(r)
+            continue
+        if dr_bulletin and any(url_key(dr_bulletin) == url_key(x) for x in r["bulletin_urls"]):
+            direct.append(r)
+    if len(direct) == 1:
+        return direct[0]
+
+    owned = [r for r in same_day if r["owner"] == OWNER]
+    candidates = owned or [r for r in same_day if r["owner"] in ("", OWNER)
+                           and "MSK_MALAKHIT" in r["start_codes"]]
+    located = []
+    wanted_place = place_key(dr.get("place"))
+    for r in candidates:
+        exact_place = bool(wanted_place and wanted_place == place_key(r["place"]))
+        dist = distance_m(dr.get("coord"), r["coord"])
+        if exact_place or (dist is not None and dist <= 300):
+            located.append((2 if exact_place else 1, r))
+    if located:
+        best = max(score for score, _ in located)
+        hits = [r for score, r in located if score == best]
+        if len(hits) == 1:
+            return hits[0]
+    if len(owned) == 1:
+        return owned[0]
+
+    # Старый резервный способ для записей, где в названии/месте явно есть «Малахит».
+    cands = [r for r in records if r["date"] == day and not r["owner"]
+             and re.search(r"малахит", r["name"] + " " + r["place"], re.I)]
+    if dr.get("name") or dr.get("place"):
+        match = same_event(dr.get("name"), dr.get("place"), dr.get("reg"), cands)
+        if match:
+            return match
+    return cands[0] if len(cands) == 1 else None
 
 
 # --------------------------------------------------------------------------
@@ -572,7 +680,12 @@ def main():
                         "owner": js_unquote(d.get("owner", "")) or "",
                         "name": js_unquote(d.get("name", "")) or "",
                         "place": js_unquote(d.get("place", "")) or "",
-                        "reg": js_unquote(d.get("reg", "")) or ""})
+                        "reg": js_unquote(d.get("reg", "")) or "",
+                        "reg_urls": js_strings(d.get("reg", "")),
+                        "link_urls": js_strings(d.get("link", "")),
+                        "bulletin_urls": js_strings(d.get("bulletin", "")),
+                        "start_codes": set(js_strings(d.get("start", ""))),
+                        "coord": coord_of(d.get("coord", ""))})
 
     prefixes = [re.match(r"([A-Z]+)_\d{8}_\d+$", r["id"]) for r in records]
     prefixes = [m.group(1) for m in prefixes if m]
@@ -585,20 +698,7 @@ def main():
     ignored = Ignored().add_text(text).recs
 
     for dr in doc_recs:
-        match = None
-        for r in records:
-            if r["owner"] == OWNER and r["date"] == dr["date"]:
-                match = r
-                break
-        if match is None and dr.get("reg"):
-            ref = orgeo_ref(dr["reg"])
-            match = next((r for r in records if r["reg"] and (r["reg"] == dr["reg"] or (
-                ref and orgeo_ref(r["reg"]) == ref))), None)
-        if match is None:   # запись создана sync_calendar.py из orgeo: без owner, «… Малахит …», тот же день
-            cands = [r for r in records if r["date"] == dr["date"] and not r["owner"]
-                     and re.search(r"малахит", r["name"] + " " + r["place"], re.I)]
-            match = same_event(dr.get("name"), dr.get("place"), dr.get("reg"), cands) or (
-                cands[0] if len(cands) == 1 else None)
+        match = find_malakhit_match(dr, records)
         if match is None and any((r.get("owner") == OWNER and r.get("date") == dr["date"])
                                  or (dr.get("reg") and r.get("reg") == dr["reg"]) for r in ignored):
             n_ign += 1                      # запись закомментирована — старт не нужен
@@ -618,13 +718,23 @@ def main():
                     return                  # поле зафиксировано комментарием «// !»
                 if any(same(k, v, x) for x in match["rejected"].get(k, [])):
                     return                  # это значение закомментировано в записи — отвергнуто вручную
+                if k == "reg" and k in keys:
+                    i = keys.index(k)
+                    value = merge_url_values(fields[i][1], v)
+                    if value is None:
+                        return
+                    raw = js_value(k, value, nl, "        ")
+                    fields[i] = (k, raw)
+                    upd[k] = raw
+                    changed.append(k)
+                    return
                 raw = js_value(k, v, nl, "        ")
                 if k in keys:
                     i = keys.index(k)
                     old = fields[i][1]
-                    same = (coord_of(old) == [round(x, 6) for x in v]) if k == "coord" \
+                    is_same = (coord_of(old) == [round(x, 6) for x in v]) if k == "coord" \
                         else js_unquote(old) == v
-                    if not same:
+                    if not is_same:
                         fields[i] = (k, raw)
                         upd[k] = raw
                         changed.append(k)
@@ -653,8 +763,6 @@ def main():
                 # правка на месте: комментарии и порядок полей записи сохраняются
                 replacements.append((st, en, patch_record(text[st:en], upd, FIELD_ORDER, nl)))
                 n_upd += 1
-                d = dict(fields)
-                print(f"m {dr['date']} {js_unquote(d.get('name', '')) or dr['name']}")
             else:
                 n_same += 1
             continue
@@ -683,7 +791,6 @@ def main():
             txt = block + "," + nl + "    " if records else nl + "    " + block + nl
             inserts.append((pos, txt, dr["date"]))
         n_new += 1
-        print(f"c {dr['date']} {dr['name']}")
 
     stats = (f"Прочитано из документа: {len(doc_recs)}, "
              f"создано: {n_new}, обновлено: {n_upd}"

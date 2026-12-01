@@ -211,7 +211,7 @@ let owners = {
         logo: 'navigator.webp'
     },
     OPEN_BAND: {
-        name: 'OpenBand, Прозоров Андрей - <a href="https://orientband.ru">сайт</a> и <a href="https://vk.com/openband_ru">ВК</a>',
+        name: 'OpenBand, Прозоров Андрей - <a href="https://orientband.ru">сайт</a>, <a href="https://vk.com/openband_ru">ВК</a>, <a href="https://t.me/openband_team">Telegram</a>',
         logo: 'openband.gif',
         rogaine: true
     },
@@ -406,7 +406,7 @@ let owners = {
         name: 'Правообладатель - Пахнин Игорь (+79804244527, <a href = "https://t.me/igorpakhnin" >Telegram</a>)'
     },
     CLEVER_MSK: {
-        title: 'Event-Агентство CLEVER',
+        title: '<a href="https://orienteering.moscow/">Event-Агентство CLEVER</a> (<a href="https://vk.ru/moscow_orienteering">ВК</a>, <a href="https://t.me/moscoworienteering">Telegram</a>)',
         name: 'Массовые старты по ориентированию и рогейну в Москве, Event-Агентство CLEVER',
         logo: 'clever_msk.gif'
     },
@@ -415,7 +415,7 @@ let owners = {
         logo: 'kt.gif'
     },
     FSO_MSK: {
-        title: '<a href="https://mosorient.ru/">Федерация спортивного ориентирования Москвы</a>',
+        title: '<a href="https://mosorient.ru/">Федерация спортивного ориентирования Москвы</a> (<a href="https://vk.ru/mosorient">ВК</a>, <a href="https://t.me/mosorient">Telegram</a>)',
         name: 'ФСО Москвы, 8 (962) 947 17-88',
         logo: 'fso_msk.jpg'
     },
@@ -493,6 +493,7 @@ let owners = {
         name: 'Охотников С.В.'
     },
     O_KUNTSEVO: {
+        title: '<a href="https://vk.ru/okuncevo">КСО о-Кунцево</a> (<a href="https://t.me/okuncevo">Telegram</a>)',
         name: 'КСО о-Кунцево',
         logo: 'o-kuntsevo.webp'
     },

@@ -15529,7 +15529,7 @@ let commonEvents = [
         place: 'Стеклянный',
         o_site: 'velo2026',
         bulletin: 'https://o-site.spb.ru/_races/velo2026/Infbul3_.pdf',
-        reg: 'http://sportident.online/entry/?id=7099',
+        reg: ['http://sportident.online/entry/?id=7099', 'https://orgeo.ru/event/53207'],
         video: 'https://vk.com/video-220245153_456239095',
         type: 'VELO',
         fmt: 'классика, масстарт',

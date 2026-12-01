@@ -16296,14 +16296,10 @@ let fsorEvents = [
         date: '2026-02-19',
         endDate: '2026-02-24',
         place: 'Красноярский край, Подгорный',
+        reg: 'https://orgeo.ru/event/48687',
         name: 'Чемпионат России',
         bulletin: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/ib-1-chr-podgornyij.pdf',
-        link: [
-            'https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)',
-            'https://orgeo.ru/event/48687',
-            'https://www.krascsp.ru/infocentr/novosti/chempionat_rossii_po_sportivnomy_orienti3298/',
-            'https://t.me/ksyushaorient/4886'
-        ],
+        link: ['https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)', 'https://www.krascsp.ru/infocentr/novosti/chempionat_rossii_po_sportivnomy_orienti3298/', 'https://t.me/ksyushaorient/4886'],
         video: [
             'https://vkvideo.ru/video-229568771_456239048',
             'https://t.me/lamporient/9170',
@@ -16312,6 +16308,7 @@ let fsorEvents = [
         ],
         type: 'SKI',
         fmt: 'маркир, эстафета 3х, комбинация, лонг',
+        coord: [56.11948, 93.444092],
         res: 'https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)',
         start: 'SKI_RUS',
         o_gps: {
@@ -16323,7 +16320,8 @@ let fsorEvents = [
             '22-Ж': 24272,
             '23-М': 24265,
             '23-Ж': 24273
-        }
+        },
+        endReg: '2026-02-18 20:00'
     },
     {
         id: 'MAJOR_20260220_1',
@@ -16409,14 +16407,13 @@ let fsorEvents = [
         date: '2026-03-15',
         endDate: '2026-03-21',
         place: 'Коми, Сыктывкар',
+        reg: 'https://orgeo.ru/event/49143',
         name: 'Чемпионат России, лично-командные',
         bulletin: 'https://orgeo.ru/files/event/file/49143_71ece08cea.pdf',
         type: 'SKI',
         fmt: 'классика, эстафета 3х, спринт, марафон',
-        link: [
-            'https://orgeo.ru/event/chr2026sykt',
-            'https://progoroduhta.ru/novosti-regiona/88367'
-        ],
+        coord: [61.656281, 50.782066],
+        link: ['https://progoroduhta.ru/novosti-regiona/88367'],
         res: [
             'https://orgeo.ru/live/#/chr2026sykt',
             'https://orgeo.ru/event/chr2026sykt'
@@ -16435,7 +16432,8 @@ let fsorEvents = [
             '18-Ж': 24432,
             '20-М': 24442,
             '20-Ж': 24443
-        }
+        },
+        endReg: '2026-03-13 23:55'
     },
     {
         id: 'MAJOR_20260316_1',
@@ -16521,19 +16519,12 @@ let fsorEvents = [
         date: '2026-05-12',
         endDate: '2026-05-18',
         place: 'Иркутск',
+        reg: 'https://orgeo.ru/event/51213',
         name: 'Чемпионат России',
         bulletin: 'https://orgeo.ru/files/event/file/51213_8f4a2cb333.pdf',
         fmt: 'спринт, спринт-масстарт, эстафета 2х, эстафета 4х',
         coord: [52.263466, 104.263321],
-        link: [
-            'https://o-baikal.ru/roc2026',
-            'https://orgeo.ru/event/51213',
-            'https://ms.r52.ru/2026/05/18/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-16/',
-            'https://t.me/thebestmapmaker/589',
-            'https://t.me/thebestmapmaker/590',
-            'https://t.me/kuleshow1/352',
-            'https://t.me/maxmishany/319'
-        ],
+        link: ['https://o-baikal.ru/roc2026', 'https://ms.r52.ru/2026/05/18/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-16/', 'https://t.me/thebestmapmaker/589', 'https://t.me/thebestmapmaker/590', 'https://t.me/kuleshow1/352', 'https://t.me/maxmishany/319'],
         res: 'https://orgeo.ru/live/#/51213/14',
         photo: [
             'https://vk.com/album-9752432_310905153',
@@ -16666,17 +16657,13 @@ let fsorEvents = [
         date: '2026-06-25',
         endDate: '2026-06-29',
         place: 'Нижний Новгород',
+        reg: 'https://orgeo.ru/event/51805',
         name: 'Чемпионат России',
         bulletin: 'https://fsono.ru/dokument/260625CR00A52.pdf',
         type: 'VELO',
         fmt: 'многодневные, эстафета 2х',
         coord: [56.329918, 44.009193],
-        link: [
-            'https://orgeo.ru/event/51805',
-            'https://progorod33.ru/news/131062',
-            'https://radio1.ru/news/podmoskove/podmoskovnii-sportsmen-vzyal-medali-chempionata-rossii-po-sportivnomu-orientirovaniyu/',
-            'https://t.me/pahat_nelzya_otdyhat/417'
-        ],
+        link: ['https://progorod33.ru/news/131062', 'https://radio1.ru/news/podmoskove/podmoskovnii-sportsmen-vzyal-medali-chempionata-rossii-po-sportivnomu-orientirovaniyu/', 'https://t.me/pahat_nelzya_otdyhat/417'],
         res: 'https://fsono.ru/sorevnovaniya/result-main-module/rezultaty-2026/ChR_N_Novgorod_25-29_06_2026_velo.rar',
         photo: [
             'https://vk.com/album-365697_310219746',
@@ -16788,17 +16775,13 @@ let fsorEvents = [
         date: '2026-09-02',
         endDate: '2026-09-07',
         place: 'Московская обл, Химки',
+        reg: 'https://orgeo.ru/event/53679',
         region: 'MSK',
         name: 'Чемпионат России, лично-командные',
         type: 'VELO',
         fmt: 'спринт, лонг, эстафета 3х, масстарт',
         coord: [55.92181, 37.364571],
-        link: [
-            'https://сшгорелова.рф/чемпионат-россии-химки-2026/',
-            'https://orgeo.ru/event/53679',
-            'https://radio1.ru/news/podmoskove/podmoskove-poluchilo-dve-nagradi-chempionata-rossii-po-sportivnomu-orientirovaniyu/',
-            'https://ms.r52.ru/2026/09/07/%d0%b4%d0%b2%d0%b5-%d0%b1%d1%80%d0%be%d0%bd%d0%b7%d1%8b-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82%d0%b0-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b8-%d0%b2%d1%81%d0%b5%d1%80%d0%be%d1%81/'
-        ],
+        link: ['https://сшгорелова.рф/чемпионат-россии-химки-2026/', 'https://radio1.ru/news/podmoskove/podmoskove-poluchilo-dve-nagradi-chempionata-rossii-po-sportivnomu-orientirovaniyu/', 'https://ms.r52.ru/2026/09/07/%d0%b4%d0%b2%d0%b5-%d0%b1%d1%80%d0%be%d0%bd%d0%b7%d1%8b-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82%d0%b0-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b8-%d0%b2%d1%81%d0%b5%d1%80%d0%be%d1%81/'],
         bulletin: 'https://сшгорелова.рф/wp-content/uploads/2026/09/Чемпионат-России-Вело-2026-Химки-33.pdf',
         res: 'https://сшгорелова.рф/wp-content/uploads/2026/09/Отчет-ЧР-вело-Химки-публикация.pdf',
         photo: 'https://photo.o-stuff.net/gallery/oja4teoPnsLvapqyDAzz8lla',
@@ -16941,16 +16924,10 @@ let fsorEvents = [
         date: '2026-09-22',
         endDate: '2026-09-28',
         place: 'Якшур-Бодья, Удмуртия',
+        reg: 'https://orgeo.ru/event/51024',
         name: 'Чемпионат России, лично-командные',
         fmt: 'классика, лонг, многодневный, эстафета 3х',
-        link: [
-            'https://orgeo.ru/event/51024',
-            'https://informpskov.ru/news/519173.html',
-            'https://ms.r52.ru/2026/09/30/чемпионат-россии-по-спортивному-орие-18/',
-            'https://t.me/kuleshow1/368',
-            'https://t.me/kustolaz/286',
-            'https://t.me/kustolaz/289'
-        ],
+        link: ['https://informpskov.ru/news/519173.html', 'https://ms.r52.ru/2026/09/30/чемпионат-россии-по-спортивному-орие-18/', 'https://t.me/kuleshow1/368', 'https://t.me/kustolaz/286', 'https://t.me/kustolaz/289'],
         bulletin: 'https://udmfso.ru/files/2026/ChRus/Бюлетень%20№3.pdf',
         res: 'https://udmfso.ru/files/2026/ChRus/Официальные%20протоколы.zip',
         coord: [57.18611, 53.16111],
@@ -16964,7 +16941,8 @@ let fsorEvents = [
             '27-М': 26035,
             '27-Ж': 26036
         },
-        start: 'RUS'
+        start: 'RUS',
+        endReg: '2026-09-18 20:00'
     },
     {
         id: 'MAJOR_20260923_1',

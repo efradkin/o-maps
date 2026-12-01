@@ -222,7 +222,6 @@ let starts = {
         short: 'Спринт-Тур',
         name: '<a href="https://vk.com/sprinttourspb">Спринт-Тур</a>',
         link: 'https://vk.com/sprinttourspb',
-        owner: 'KUZMOLOVO',
         logo: 'st.jpg',
         owner: 'KUZMOLOVO',
         region: 'SPB'
@@ -990,7 +989,6 @@ let starts = {
     MSK: {
         short: 'ЧиП Москвы',
         name: 'Чемпионат и Первенство Москвы',
-        owner: 'CLEVER_MSK',
         owner: 'FSO_MSK',
         logo: 'fso_msk.jpg',
         region: 'MSK'
@@ -1004,7 +1002,7 @@ let starts = {
     },
     MSK_MERIDIAN: {
         short: 'Московский Меридиан',
-        name: 'Московский Меридиан',
+        name: '<a href="https://mosmeridian.website.yandexcloud.net/">Московский Меридиан</a>',
         logo: 'mm.webp',
         region: 'MSK',
         hidden: true
