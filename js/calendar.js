@@ -616,3 +616,33 @@ function writeStickyHeader() {
         initCalendarFloatingHeader();
     }
 }
+
+// Выбор года (?startYear=): «Ранние» — до первого года, далее годы по отдельности.
+// Обычные годы в списке — те, где есть старты, и текущий.
+function initCalendar(firstYear) {
+    const current = String(new Date().getFullYear());
+    const requested = START_YEAR_PARAM ?? current;
+    const years = new Set([current]);
+    for (const e of oEvents) {
+        const sy = startYear(e);
+        if (sy && Number(sy) >= firstYear) years.add(String(sy));
+    }
+    const selector = document.getElementById('year_selector');
+    const all = selector.querySelector('option[value="ALL"]');
+    for (const yr of [...years].sort()) {
+        const opt = document.createElement('option');
+        opt.value = opt.textContent = yr;
+        selector.insertBefore(opt, all);
+    }
+    const y = (requested === 'EARLY' || requested === 'ALL' || years.has(requested))
+        ? requested : current;
+    selector.value = y;
+    if (y === 'EARLY') {
+        oEvents = oEvents.filter(e => {
+            const sy = startYear(e);
+            return sy && Number(sy) < firstYear;
+        });
+    } else if (y !== 'ALL') {
+        oEvents = oEvents.filter(e => String(startYear(e)) === y);
+    }
+}

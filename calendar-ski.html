@@ -52,6 +52,11 @@
     <div class="sheet-filters">
         <script src="js/sheet-filter.js?v=73"></script>
 
+        <select id="year_selector" class="header_selector" onchange="updateUrlParam('startYear', this.value)">
+            <option value="EARLY">Ранние</option>
+            <option value="ALL">Все годы</option>
+        </select>
+
         <select id="event_type_selector" class="header_selector" onchange="updateUrlParam('calendar', this.value)">
             <option value="ALL">все гонки</option>
             <option value="actual">Текущие</option>
@@ -126,6 +131,10 @@
     <script src="js/calendar.js?v=75"></script>
     <script src="js/calendar-mobile.js?v=76"></script>
     <script src="js/slide-popup.js?v=73"></script>
+
+    <script>
+        initCalendar(2025);
+    </script>
 
     <noscript>
         <div id="noscript_content">

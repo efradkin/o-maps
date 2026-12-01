@@ -142,43 +142,16 @@
             ...irfEvents,
         ];
 
-        // Выбор года (?startYear=): «Ранние» — до 2014 года, далее годы по отдельности.
-        // Обычные годы в списке — те, где есть свои (LOCAL_EVENTS) старты, и текущий.
-        (function () {
-            const FIRST_REGULAR_YEAR = 2014;
-            const current = String(new Date().getFullYear());
-            const requested = START_YEAR_PARAM ?? current;
-            const years = new Set([current]);
-            for (const e of LOCAL_EVENTS) {
-                const sy = startYear(e);
-                if (sy && Number(sy) >= FIRST_REGULAR_YEAR) years.add(String(sy));
-            }
-            const selector = document.getElementById('year_selector');
-            const all = selector.querySelector('option[value="ALL"]');
-            for (const yr of [...years].sort()) {
-                const opt = document.createElement('option');
-                opt.value = opt.textContent = yr;
-                selector.insertBefore(opt, all);
-            }
-            const y = (requested === 'EARLY' || requested === 'ALL' || years.has(requested))
-                ? requested : current;
-            selector.value = y;
-            if (y === 'EARLY') {
-                oEvents = oEvents.filter(e => {
-                    const sy = startYear(e);
-                    return sy && Number(sy) < FIRST_REGULAR_YEAR;
-                });
-            } else if (y !== 'ALL') {
-                oEvents = oEvents.filter(e => String(startYear(e)) === y);
-            }
-        })();
-
         const popupMessage = 'Если Вы хотели бы добавить какую-то информацию в этот календарь или сделать новый ' +
             '(например, для другого региона или вида спорта), <a href="help/contacts.html">напишите мне</a>.';
     </script>
     <script src="js/calendar.js?v=75"></script>
     <script src="js/calendar-mobile.js?v=76"></script>
     <script src="js/slide-popup.js?v=73"></script>
+
+    <script>
+        initCalendar(2014);
+    </script>
 
     <noscript>
         <div id="noscript_content">

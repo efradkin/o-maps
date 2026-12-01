@@ -146,43 +146,16 @@
             ...irfEvents,
         ];
 
-        // Выбор года (?startYear=): «Ранние» — до 2013 года, далее годы по отдельности.
-        // Обычные годы в списке — те, где есть свои (LOCAL_EVENTS) старты, и текущий.
-        (function () {
-            const FIRST_REGULAR_YEAR = 2013;
-            const current = String(new Date().getFullYear());
-            const requested = START_YEAR_PARAM ?? current;
-            const years = new Set([current]);
-            for (const e of LOCAL_EVENTS) {
-                const sy = startYear(e);
-                if (sy && Number(sy) >= FIRST_REGULAR_YEAR) years.add(String(sy));
-            }
-            const selector = document.getElementById('year_selector');
-            const all = selector.querySelector('option[value="ALL"]');
-            for (const yr of [...years].sort()) {
-                const opt = document.createElement('option');
-                opt.value = opt.textContent = yr;
-                selector.insertBefore(opt, all);
-            }
-            const y = (requested === 'EARLY' || requested === 'ALL' || years.has(requested))
-                ? requested : current;
-            selector.value = y;
-            if (y === 'EARLY') {
-                oEvents = oEvents.filter(e => {
-                    const sy = startYear(e);
-                    return sy && Number(sy) < FIRST_REGULAR_YEAR;
-                });
-            } else if (y !== 'ALL') {
-                oEvents = oEvents.filter(e => String(startYear(e)) === y);
-            }
-        })();
-
         const popupMessage = 'Если Вашего старта нет в таблице, или Вы знаете ссылки на фото, видео и GPS-трансляции для стартов, ' +
             'которые тут уже есть, <a href="help/contacts.html">сообщите мне</a>, и я добавлю. Спасибо заранее!';
     </script>
     <script src="js/calendar.js?v=75"></script>
     <script src="js/calendar-mobile.js?v=76"></script>
     <script src="js/slide-popup.js?v=73"></script>
+
+    <script>
+        initCalendar(2013);
+    </script>
 
     <noscript>
         <div id="noscript_content">
