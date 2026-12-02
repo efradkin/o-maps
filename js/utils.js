@@ -2083,9 +2083,11 @@ function isOutdated(date) {
     return (date < now) && (Math.abs(date - now) > DAY_TIME_RANGE);
 }
 
+const wideActualRange = 'ROGAINE' === urlParams.get('calendar') || location.pathname.includes('calendar-ski.html');
+
 function isActual(date) {
     const now = new Date();
-    const actualRange = ('ROGAINE' === urlParams.get('calendar') ? WEEK_TIME_RANGE*4 : WEEK_TIME_RANGE);
+    const actualRange = (wideActualRange ? WEEK_TIME_RANGE*4 : WEEK_TIME_RANGE);
     return !isOutdated(date) && (date - now < actualRange);
 }
 
