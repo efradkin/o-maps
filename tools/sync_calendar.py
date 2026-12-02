@@ -3066,7 +3066,7 @@ def otime_name_tokens(value):
 
 def otime_name_signature(value):
     """Нормализованное название для точного сравнения (техника хода не учитывается)."""
-    value = re.sub(r'\(\s*(?:СВ|КЛ)\s*\)', ' ', value or '', flags=re.I)
+    value = re.sub(r'\(\s*(?:СВ|КЛ|своб\.|св\.|класс\.)', ' ', value or '', flags=re.I)
     value = re.sub(r'[^\w]+', ' ', value.lower(), flags=re.U)
     return ' '.join(value.split())
 
@@ -3598,15 +3598,22 @@ class OTimeEvent:
                     value = otime_distance_value(m)
                     if value not in distances:
                         distances.append(value)
+        title = self.name or ''
+        if re.search(r'\(\s*(?:КЛ|класс\.)', title, re.I) or re.search(r'\bклассик', title, re.I):
+            technique = 'классика'
+        elif re.search(r'\(\s*(?:СВ|своб\.|св\.)', title, re.I) or re.search(r'\bсвободн', title, re.I):
+            technique = 'свободный'
+        else:
+            technique = None
+        fmt_parts = []
         if distances:
-            title = self.name or ''
-            if re.search(r'\(\s*КЛ\s*\)', title, re.I) or re.search(r'\bклассик', title, re.I):
-                technique = 'классика'
-            elif re.search(r'\(\s*СВ\s*\)', title, re.I) or re.search(r'\bсвободн', title, re.I):
-                technique = 'свободный'
-            else:
-                technique = None
-            self.fmt = ', '.join(distances) + ((' ' + technique) if technique else '')
+            fmt_parts.append(', '.join(distances) + ((' ' + technique) if technique else ''))
+        elif technique:
+            fmt_parts.append(technique)
+        if re.search(r'\(\s*эст\.\s*\)', title, re.I):
+            fmt_parts.append('эстафета')
+        if fmt_parts:
+            self.fmt = ', '.join(fmt_parts)
 
         # price: 0 — бесплатно или явно указано 0 ₽; 1 — присутствует платный взнос.
         # Проверяем всю страницу: текст о бесплатном участии может быть вне таблицы тарифов.
