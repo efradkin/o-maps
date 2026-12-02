@@ -240,6 +240,9 @@ import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не мен
     «мира», «Европы» (такие записи ведутся в calendar-fsor.js/calendar-common.js);
     отменённые старты.
 
+Массивы при изменении: до 2 элементов — в строку, от 3 — многострочно.
+place: начальные п., д., ст., гор. удаляются во всех календарях, включая старые записи; // ! соблюдается.
+
 Общие правила: правка на месте в --src, повторный запуск с теми же ключами
 ничего не меняет, файлы без изменений не перезаписываются, кодировка и
 переводы строк сохраняются; перед запуском держите git чистым и смотрите -n.
@@ -421,7 +424,7 @@ NOAUTO_FILES = OG.NOAUTO_FILES
 NOAUTO_TYPES = OG.NOAUTO_TYPES
 NEW_ORDER = ['id', 'date', 'endDate', 'name', 'start', 'place', 'type', 'fmt', 'coord',
              'o_site', 'reg', 'endReg', 'bulletin', 'owner']
-SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord',
+SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord', 'o_site',
                  'o_time', 'link', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
 # после какого поля вставлять новое поле существующей записи (первое найденное)
 ANCHORS = {
@@ -882,6 +885,85 @@ def fnum(x):
     return s if s not in ('-0', '') else '0'
 
 
+PLACE_PREFIX = re.compile(r'^\s*(?:(?:г\.о|г|п|д|ст|гор)\.\s*)+', re.I)
+
+
+def normalize_place(value):
+    if not isinstance(value, str) or isinstance(value, Raw):
+        return value
+    result = PLACE_PREFIX.sub('', value)
+    return result if result.strip() else value
+
+
+def normalize_event_text(value):
+    """Строгая нормализация названия/места для точного сопоставления записей."""
+    if not isinstance(value, str):
+        return ''
+    value = unicodedata.normalize('NFKC', html.unescape(value)).casefold().replace('ё', 'е')
+    return ' '.join(re.sub(r'[^\w]+', ' ', value, flags=re.UNICODE).split())
+
+
+def exact_orgeo_matches(ev, records, region=None):
+    """Записи с полностью совпадающими датами, нормализованными названием и местом.
+
+    Такое совпадение считается однозначной идентификацией старта даже тогда,
+    когда у записи уже есть ссылка на другой ID Orgeo.
+    """
+    if not ev.d0 or not ev.name or not ev.place:
+        return []
+    event_name = normalize_event_text(ev.name)
+    event_place = normalize_event_text(normalize_place(ev.place))
+    if not event_name or not event_place:
+        return []
+    event_end = ev.d1 or ev.d0
+    matches = []
+    for record in records:
+        if region and not in_region(record, region):
+            continue
+        if record.d0 != ev.d0 or (record.d1 or record.d0) != event_end:
+            continue
+        if normalize_event_text(record.get('name')) != event_name:
+            continue
+        if normalize_event_text(normalize_place(record.get('place'))) != event_place:
+            continue
+        matches.append(record)
+    return matches
+
+
+def format_array_js(raw, indent, unit='    '):
+    """Format a changed JS array without rewriting its element expressions."""
+    raw = raw.strip()
+    if not (raw.startswith('[') and raw.endswith(']')):
+        return raw
+    items, start, i, depth = [], 1, 1, 0
+    while i < len(raw) - 1:
+        c = raw[i]
+        if c in "'\"`":
+            i = FB._skip_string(raw, i)
+            continue
+        j = FB._skip_comment(raw, i)
+        if j != i:
+            # Do not move comments or change their association with elements.
+            return raw
+        if c in '([{':
+            depth += 1
+        elif c in ')]}':
+            depth -= 1
+        elif c == ',' and depth == 0:
+            items.append(raw[start:i].strip())
+            start = i + 1
+        i += 1
+    tail = raw[start:-1].strip()
+    if tail:
+        items.append(tail)
+    if depth or any(not x for x in items):
+        return raw
+    if len(items) < 3:
+        return '[' + ', '.join(items) + ']'
+    child = indent + unit
+    return '[\n' + child + (',\n' + child).join(items) + '\n' + indent + ']'
+
+
 class CalFile:
     def __init__(self, path):
         self.path, self.name = path, os.path.basename(path)
@@ -895,7 +977,8 @@ class CalFile:
         if k == 'coord' and isinstance(v, list):
             return '[' + ', '.join(fnum(x) for x in v) + ']'      # в строку: [55.371487, 38.812763]
         if isinstance(v, list):
-            return '[' + ', '.join(self.js(k, x, indent) for x in v) + ']'
+            return format_array_js('[' + ', '.join(self.js(k, x, indent) for x in v) + ']',
+                                   indent, self.ind2[len(self.ind1):] or '    ')
         if isinstance(v, bool):
             return 'true' if v else 'false'
         if isinstance(v, (int, float)):
@@ -946,6 +1029,7 @@ class Rec:
 
     def set(self, k, val, why):
         """Записать новое значение поля; -> True, если оно изменилось."""
+        val = normalize_place(val) if k == 'place' else val
         val = fix_links(val)
         old = self.get(k)
         if same(k, old, val):
@@ -1203,7 +1287,7 @@ def patch_record(block, changes, order, nl='\n'):
                 for a, b, rep_ in FB.removal(t, flds, flds.index(f)):
                     edits.append((a, b, rep_, seq)); seq += 1
             else:
-                edits.append((f['vstart'], f['vend'], raw, seq)); seq += 1
+                edits.append((f['vstart'], f['vend'], format_array_js(raw, indent_of(t, f['kpos'])) if raw.strip().startswith('[') else raw, seq)); seq += 1
         elif raw is not None:
             anchor = None
             if not removing and k in order:
@@ -1218,7 +1302,7 @@ def patch_record(block, changes, order, nl='\n'):
         anchor = items[0][0]
         ind = indent_of(t, anchor['kpos'])
         items.sort(key=lambda x: order.index(x[1]) if x[1] in order else len(order))
-        body = (',\n' + ind).join('%s: %s' % (k, raw) for _, k, raw in items)
+        body = (',\n' + ind).join('%s: %s' % (k, format_array_js(raw, ind) if raw.strip().startswith('[') else raw) for _, k, raw in items)
         for pos, txt in insertion(t, anchor, body):
             edits.append((pos, pos, txt, seq)); seq += 1
     for a, b, rep_, _ in sorted(edits, key=lambda e: (e[0], e[3]), reverse=True):
@@ -1417,7 +1501,7 @@ class Calendar:
         r.changes = {'id': rid}
         for key, val in fields.items():
             if val is not None:
-                r.changes[key] = val
+                r.changes[key] = normalize_place(val) if key == 'place' else val
         r.refresh_dates()
         r.spb, r.msk, r.smr = prefix == 'SPB', prefix == 'MSK', prefix == 'SMR'
         r.src.append(src)
@@ -2385,6 +2469,17 @@ def link_orgeo(cal, events, rep, scope):
         area = ev.area or ev.region
         if area not in pools:
             continue
+        # Полное совпадение дат, названия и места — однозначно тот же старт,
+        # даже если в reg уже записан другой ID Orgeo.
+        exact = exact_orgeo_matches(ev, cal.recs, area)
+        if len(exact) == 1:
+            claims[exact[0]].append((ev, 'точное совпадение даты, названия и места'))
+            continue
+        if len(exact) > 1:
+            rep.manual('orgeo %s «%s»: несколько записей с полностью совпадающими датами, названием и местом: %s' % (
+                ev.id, ev.name, ', '.join(r.id for r in exact)))
+            ev.recs.append(None)      # не создавать ещё одну запись при нескольких старых дублях
+            continue
         pool = [r for r in pools[area]
                 if (generic_reg(r.get('reg')) or
                     not any(orgeo_ref(u) for u in aslist(r.get('reg')) if isinstance(u, str)))
@@ -2398,16 +2493,17 @@ def link_orgeo(cal, events, rep, scope):
                 ev.id, ev.d0, ev.name, '; '.join('%s «%s» (%.1f: %s)' % (r.id, r.get('name'), sc, ','.join(c))
                                                  for r, sc, c in maybe)))
     for r, evs in claims.items():
-        if len(evs) > 1:
+        if len(evs) > 1 and not all(
+                how == 'точное совпадение даты, названия и места' for _, how in evs):
             rep.manual('%s: подходят несколько событий orgeo: %s' % (
                 r.head(), ', '.join('%s «%s»' % (e.id, e.name) for e, _ in evs)))
             for e, _ in evs:
                 e.recs.append(None)     # чтобы не создать запись
             continue
-        ev, how = evs[0]
-        r.orgeo.append(ev)
-        r.how['orgeo ' + ev.id] = how
-        ev.recs.append(r)
+        for ev, how in evs:
+            r.orgeo.append(ev)
+            r.how['orgeo ' + ev.id] = how
+            ev.recs.append(r)
     # новые записи
     for ev in events.values():
         if 'skiing' in ev.sports or ev.recs or not ev.page or not ev.d0 or not scope.hits(ev.d0, ev.d1):
@@ -3706,8 +3802,120 @@ def parse_orgeo_ski(ev, page, final, disciplines):
         ev.price = int(any(x > 0 for x in amounts))
 
 
+def orgeo_ski_event_fields(ev, rep):
+    """Все данные страницы Orgeo, которые должны попасть в лыжную запись."""
+    fields = {
+        'date': ev.d0.isoformat() if ev.d0 else None,
+        'endDate': ev.d1.isoformat() if ev.d1 and ev.d0 and ev.d1 != ev.d0 else None,
+        'name': ev.name,
+        'place': ev.place,
+        'type': 'SK_RACE',
+        'fmt': ev.fmt,
+        'coord': ev.coord,
+        'reg': ev.url(),
+        'owner': ev.owner,
+        'start': ev.start,
+        'price': ev.price,
+    }
+
+    # Срок регистрации: только однозначный срок, не позже последнего дня старта.
+    deadlines = {}
+    for found in ev.endreg:
+        try:
+            deadlines.setdefault(FE.normalize(*found), []).append(ev.url())
+        except (TypeError, ValueError):
+            pass
+    if len(deadlines) > 1:
+        rep.manual('Orgeo ski %s: разные сроки регистрации: %s' % (
+            ev.id, ' | '.join('%s ← %s' % (value, ', '.join(urls))
+                              for value, urls in sorted(deadlines.items()))))
+    elif deadlines:
+        deadline = next(iter(deadlines))
+        last = (ev.d1 or ev.d0).isoformat()
+        if deadline[:10] > last:
+            rep.manual('Orgeo ski %s: окончание регистрации %s позже последнего дня старта %s — не записано' % (
+                ev.id, deadline, last))
+        else:
+            fields['endReg'] = deadline
+
+    # Бюллетень выбирается только при однозначном результате.
+    if ev.cands:
+        choice = FB.choose(ev.cands, ev.url())
+        if choice.get('status') == 'ok':
+            fields['bulletin'] = choice['url']
+        else:
+            rep.manual('Orgeo ski %s: не удалось однозначно выбрать бюллетень: %s' % (
+                ev.id, choice.get('detail', 'неоднозначный результат')))
+
+    if len(ev.osite_refs) == 1:
+        fields['o_site'] = ev.osite_refs[0]
+    elif len(ev.osite_refs) > 1:
+        rep.manual('Orgeo ski %s: несколько ссылок на o-site: %s' % (
+            ev.id, ', '.join(ev.osite_refs)))
+
+    links = aslist(ev.link)
+    cleaned, _ = otime_clean_links(fields.get('owner'), compact_values(links), fields.get('start'))
+    fields['link'] = cleaned
+    return {key: value for key, value in fields.items() if value is not None}
+
+
+def merge_orgeo_ski_fields(record, fields, tag, rep):
+    """Перенести в запись все доступные данные Orgeo, не затирая ручные значения."""
+    # Основные сведения: заполняем пустые поля, существующие значения сохраняем.
+    for key in ('endDate', 'name', 'place', 'type', 'fmt', 'coord', 'o_site', 'endReg', 'price'):
+        value = fields.get(key)
+        current = record.get(key)
+        if value is None:
+            continue
+        if current in (None, '') or (key == 'price' and current == -1):
+            record.set(key, value, tag)
+        elif key == 'type' and current != value:
+            if value not in record.types():
+                rep.diffs.append('%s: type %s, %s: %s' % (
+                    record.head(), short(current), tag, short(value)))
+        elif key == 'o_site' and current != value:
+            rep.manual('%s: уже указан o_site %s, Orgeo ссылается на %s — существующее значение сохранено' % (
+                record.head(), current, value))
+
+    # Организаторы и серии могут дополнять уже имеющиеся значения.
+    for key in ('owner', 'start'):
+        incoming = aslist(fields.get(key))
+        if not incoming:
+            continue
+        current = aslist(record.get(key))
+        merged = list(current)
+        for value in incoming:
+            if value not in merged:
+                merged.append(value)
+        value = compact_values(merged)
+        if value != record.get(key):
+            record.set(key, value, tag)
+
+    # Ссылки регистрации и обычные ссылки всегда объединяются без потерь.
+    if fields.get('reg'):
+        append_record_reg(record, aslist(fields['reg']), tag)
+    links = list(aslist(record.get('link')))
+    for url in aslist(fields.get('link')):
+        if url not in links:
+            links.append(url)
+    cleaned, _ = otime_clean_links(record.get('owner'), compact_values(links), record.get('start'))
+    if cleaned != record.get('link'):
+        record.set('link', cleaned, tag)
+
+    # Бюллетени не затирают ранее внесённые: добавляем новый URL, если его ещё нет.
+    incoming_bulletins = aslist(fields.get('bulletin'))
+    if incoming_bulletins:
+        current = list(aslist(record.get('bulletin')))
+        for url in incoming_bulletins:
+            if url not in current:
+                current.append(url)
+        value = compact_values(current)
+        if value != record.get('bulletin'):
+            record.set('bulletin', value, tag)
+
+
 def link_orgeo_ski(cal, events, rep, scope):
-    """Лыжные старты Orgeo: отдельный пул calendar-ski.js, reg вместо o_time."""
+    """Лыжные старты Orgeo: calendar-ski.js; при совпадении дополняются все данные."""
     fn = 'calendar-ski.js'
     records = [r for r in cal.recs if r.cf.name == fn]
     for ev in sorted(events.values(), key=lambda e: (e.d0 or dt.date.min, e.id)):
@@ -3728,46 +3936,47 @@ def link_orgeo_ski(cal, events, rep, scope):
                 r'\b(?:let|const|var)\s+skiEvents\s*=\s*\[', cal.files[fn].text):
             rep.notnew.append(tag + ': нет доступного ' + fn)
             continue
-        def refs(r):
-            return {ORGEO_ALIAS.get(x, x) for u in aslist(r.get('reg')) + aslist(r.get('link'))
+
+        def refs(record):
+            return {ORGEO_ALIAS.get(x, x) for u in aslist(record.get('reg')) + aslist(record.get('link'))
                     if isinstance(u, str) for x in [orgeo_ref(u)] if x}
+
         direct = [r for r in records if refs(r) & ev.refs]
         if len(direct) > 1:
             rep.manual(tag + ': несколько записей с этой ссылкой Orgeo')
             continue
         if direct:
-            r = direct[0]
-            if not r.d0 or not scope.hits(r.d0, r.d1):
+            record = direct[0]
+            if not record.d0 or not scope.hits(record.d0, record.d1):
                 continue
         else:
-            if re.search(r'отмен', ev.name or '', re.I) or ev.level in ORGEO_NATIONAL_LEVEL:
+            exact = exact_orgeo_matches(ev, records)
+            if len(exact) == 1:
+                record = exact[0]
+            elif len(exact) > 1:
+                rep.manual(tag + ': несколько записей с полностью совпадающими датами, названием и местом: %s' %
+                           ', '.join(r.id for r in exact))
                 continue
-            pool = [r for r in records if not refs(r)]
-            r, how = otime_unlinked_match(cal, ev, pool, rep, source='Orgeo ski')
-            if how == 'ambiguous':
-                continue
-            if r is None:
-                if not ev.name or not ev.place:
-                    rep.notnew.append(tag + ': не найдено название или место')
+            else:
+                if re.search(r'отмен', ev.name or '', re.I) or ev.level in ORGEO_NATIONAL_LEVEL:
                     continue
-                r = cal.new_record(fn, dict(date=ev.d0.isoformat(),
-                    endDate=ev.d1.isoformat() if ev.d1 != ev.d0 else None,
-                    name=ev.name, type='SK_RACE'), tag)
-                records.append(r)
-        r.orgeo.append(ev)
-        ev.recs.append(r)
-        append_record_reg(r, [ev.url()], tag)
-        for key in ('owner', 'start', 'price'):
-            val = getattr(ev, key)
-            if val is not None and (r.get(key) in (None, '') or key == 'price' and r.get(key) == -1):
-                r.set(key, val, tag)
-        links = list(aslist(r.get('link')))
-        for url in aslist(ev.link):
-            if url not in links:
-                links.append(url)
-        cleaned, _ = otime_clean_links(r.get('owner'), compact_values(links), r.get('start'))
-        if cleaned != r.get('link'):
-            r.set('link', cleaned, tag)
+                pool = [r for r in records if not refs(r)]
+                record, how = otime_unlinked_match(cal, ev, pool, rep, source='Orgeo ski')
+                if how == 'ambiguous':
+                    continue
+
+        fields = orgeo_ski_event_fields(ev, rep)
+        if record is None:
+            if not fields.get('name') or not fields.get('place'):
+                rep.notnew.append(tag + ': не найдено название или место')
+                continue
+            record = cal.new_record(fn, fields, tag)
+            records.append(record)
+        else:
+            merge_orgeo_ski_fields(record, fields, tag, rep)
+
+        record.orgeo.append(ev)
+        ev.recs.append(record)
 
 
 def otime_results_list(fetcher, scope, rep):
@@ -4525,6 +4734,57 @@ def print_report(cal, rep):
             print('  ' + s)
 
 
+def normalize_calendar_output(src, work, names):
+    """Final pass: normalize places and format only new/changed array values.
+    Also covers external importers and URL-only edits. Existing locks are respected.
+    """
+    old = Calendar(src)
+    current = Calendar(work)
+    places = arrays = 0
+    for fn in names:
+        before, after = old.files.get(fn), current.files.get(fn)
+        if after is None or after.error or (before and before.error):
+            continue
+        old_by_id = {r.id: r for r in before.recs if r.id} if before else {}
+        # First apply place changes through Rec.set so locks and rejected values work.
+        for r in after.recs:
+            v = r.get('place')
+            new = normalize_place(v)
+            if new != v and r.set('place', new, 'географический префикс'):
+                places += 1
+        t = current.render(after)
+        # Reparse after place edits to keep offsets valid.
+        edits = []
+        for a, b in FB.find_records(t):
+            fields = FB.parse_fields(t, a, b)
+            rid = next((parse_value(t[f['vstart']:f['vend']]) for f in fields if f['key'] == 'id'), None)
+            prev = old_by_id.get(rid) if isinstance(rid, str) else None
+            for f in fields:
+                raw = t[f['vstart']:f['vend']]
+                if not raw.strip().startswith('['):
+                    continue
+                previous = prev.by.get(f['key']) if prev else None
+                if previous:
+                    original = before.text[previous['vstart']:previous['vend']]
+                    # An unchanged raw value (including formatting) is never touched.
+                    if raw == original:
+                        continue
+                unit = after.ind2[len(after.ind1):] or '    '
+                formatted = format_array_js(raw, indent_of(t, f['kpos']), unit)
+                if formatted != raw:
+                    edits.append((f['vstart'], f['vend'], formatted))
+        for a, b, v in sorted(edits, reverse=True):
+            t = t[:a] + v + t[b:]
+        if t != after.text:
+            err = FB.node_check(t, after.eol, after.enc)
+            if err:
+                print('\n!! %s: нормализация place/массивов не записана:\n%s' % (fn, err))
+                continue
+            FB.write_js(after.path, t, after.enc, after.eol)
+            arrays += len(edits)
+    return places, arrays
+
+
 def main():
     ap = argparse.ArgumentParser(description='Получение и обновление записей calendar-*.js '
                                              '(подробности — в шапке файла).')
@@ -4605,6 +4865,10 @@ def main():
             print('OPEN_BAND: назначен owner в %d записях' % open_band_owners_added)
         if removed_org_links:
             print('Организаторы: удалены служебные ссылки из link в %d записях' % removed_org_links)
+
+        places_normalized, arrays_formatted = normalize_calendar_output(src, work, names)
+        if places_normalized or arrays_formatted:
+            print('Нормализация: place — %d, массивы — %d' % (places_normalized, arrays_formatted))
 
         changed = []
         for f in names:

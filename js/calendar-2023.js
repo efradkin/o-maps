@@ -589,7 +589,7 @@ let events2023 = [
         name: 'Noname Sprint Tour SPb 2023, 1 этап',
         start: 'SPRINT_TOUR',
         coord: [59.944309, 30.225912],
-        reg: 'https://orgeo.ru/event/27977',
+        reg: ['https://orgeo.ru/event/27977','https://orgeo.ru/event/27978'],
         endReg: '2023-04-11 23:55',
         reskeep: 570,
         map: 'smolenka_2014',
@@ -887,7 +887,7 @@ let events2023 = [
         date: '2023-05-07',
         name: 'Перспектива 100 КП',
         start: 'PERSPEKTIVA',
-        place: 'п.Вьюн',
+        place: 'Вьюн',
         coord: [60.387558, 30.286098],
         reg: 'https://orgeo.ru/event/28135',
         endReg: '2023-05-06 15:00',
@@ -2523,7 +2523,7 @@ let events2023 = [
         name: 'Мартыновский тренировочный старт',
         place: 'Мартыновский сквер',
         coord: [60.02359, 30.258944],
-        reg: 'https://orgeo.ru/event/31239',
+        reg: ['https://orgeo.ru/event/31239','https://orgeo.ru/event/31378'],
         endReg: '2023-10-19 23:00'
     },
     {

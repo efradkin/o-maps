@@ -1652,7 +1652,7 @@ let events2025 = [
         date: '2025-06-27',
         name: 'Чемпионат и первенство Ленинградской области',
         start: 'LO_CHAMP',
-        place: 'п.Раздолье',
+        place: 'Раздолье',
         o_site: '250627',
         reg: 'http://o-reg.spb.ru/?filter[day_id]=1687'
     },

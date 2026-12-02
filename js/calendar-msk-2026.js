@@ -28,7 +28,7 @@ let mskEvents2026 = [
         id: 'MSK_20260110_1',
         date: "2026-01-10",
         name: "Тренировочный старт",
-        place: "г. Раменское, ул. Советская д.36",
+        place: "Раменское, ул. Советская д.36",
         type: "ORIENT",
         coord: [55.569538, 38.228806],
         reg: "https://orgeo.ru/event/49065",
@@ -65,7 +65,7 @@ let mskEvents2026 = [
         date: "2026-01-17",
         name: "ЧиП Москвы",
         start: 'MSK',
-        place: "ст. \"Медик\"",
+        place: "Медик", // !
         type: "SKI",
         fmt: "лг-мт",
         coord: [55.738086, 37.386742],
@@ -608,7 +608,7 @@ let mskEvents2026 = [
         date: "2026-03-26",
         name: "Открытая тренировка СК Малахит. Ночной спринт",
         start: 'MSK_MALAKHIT',
-        place: "г. Москва, Ландшафтный парк Митино",
+        place: "Ландшафтный парк Митино", // !
         type: "ORIENT",
         coord: [55.835155, 37.382748],
         reg: "https://orgeo.ru/event/51151",
@@ -1153,7 +1153,7 @@ let mskEvents2026 = [
         id: 'MSK_20260502_3',
         date: "2026-05-02",
         name: "Открытые соревнования в дисциплине велокросс - классика",
-        place: "д. Минеево",
+        place: "Минеево",
         type: "VELO",
         coord: [56.254971, 37.558743],
         reg: "https://orgeo.ru/event/52393",
@@ -1733,7 +1733,7 @@ let mskEvents2026 = [
         date: "2026-06-11",
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
-        place: "ст. \"Медик\"",
+        place: "Медик", // !
         reg: "https://orgeo.ru/event/53527",
         type: "ORIENT",
         fmt: "кросс-классика",
@@ -1774,7 +1774,7 @@ let mskEvents2026 = [
         date: "2026-06-13",
         endDate: "2026-06-16",
         name: "SM FEST ORIENT ROGAINE",
-        place: "Ст. Медик (у турников)",
+        place: "Медик (у турников)",
         type: "ROGAINE",
         coord: [55.741791, 37.391487],
         reg: "https://orgeo.ru/event/53623"
@@ -1973,7 +1973,7 @@ let mskEvents2026 = [
         date: "2026-06-30",
         name: "Московское Лето",
         start: 'MSK_SUMMER',
-        place: "ст. \"Медик\"",
+        place: "Медик", // !
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
@@ -2939,7 +2939,7 @@ let mskEvents2026 = [
         date: "2026-09-19",
         name: "Московская Осень",
         start: 'MSK_AUTUMN',
-        place: "ст. \"Медик\"",
+        place: "Медик", // !
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
@@ -3743,7 +3743,7 @@ let mskEvents2026 = [
         id: 'MSK_20261101_2',
         date: "2026-11-01",
         name: "Рогейн \"ПРОгулка\" 3 часа",
-        place: "д. Кельцы. С-В",
+        place: "Кельцы. С-В",
         type: "ROGAINE",
         coord: [54.902481, 40.007263],
         reg: "https://orgeo.ru/event/55935",
@@ -3960,7 +3960,7 @@ let mskEvents2026 = [
         date: "2026-11-19",
         name: "Открытая тренировка СК Малахит. Ночной спринт",
         start: 'MSK_MALAKHIT',
-        place: "г. Москва, Ландшафтный парк Митино",
+        place: "Ландшафтный парк Митино", // !
         type: "ORIENT",
         fmt: "ночная классическая дистанция",
         coord: [55.835108, 37.382668],
@@ -3973,7 +3973,7 @@ let mskEvents2026 = [
         date: "2026-11-21",
         name: "Московская Осень",
         start: 'MSK_AUTUMN',
-        place: "Ст. \"Медик\"",
+        place: "Медик", // !
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.739584, 37.39364],
