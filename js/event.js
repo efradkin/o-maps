@@ -359,19 +359,20 @@
 
         // Окончание приёма заявок (поле endReg): срок и бейдж «осталось …»,
         // цвет бейджа - как в календаре (buildEventEndReg в utils.js).
-        const endReg = evt.reg && !ctx.status.past ? endRegState(evt) : null;
+        const endReg = getEventRegLinks(evt).length && !ctx.status.past ? endRegState(evt) : null;
         if (endReg) html += infoRow('Приём заявок', endRegHtml(endReg));
 
         // Действия - кнопки Bootstrap. Регистрация - главная, пока событие не
         // прошло и приём заявок не закончился.
         const actions = [];
         const btn = (d, cls) => linkChipHtml(d, 'btn btn-sm ' + cls + ' me-2 mb-2');
-        if (evt.reg && !ctx.status.past && !evt.cancelled) {
+        const regLinks = getEventRegLinks(evt);
+        if (regLinks.length && !ctx.status.past && !evt.cancelled) {
             const regCls = endReg?.level === 'closed' ? 'btn-outline-secondary' : 'btn-success';
-            asList(evt.reg).forEach(r => {
+            regLinks.forEach(r => {
                 const d = describeLinkItem(r, 'reg');
                 d.title = d.label;
-                d.label = asList(evt.reg).length > 1 ? 'Регистрация: ' + d.label : 'Регистрация';
+                d.label = regLinks.length > 1 ? 'Регистрация: ' + d.label : 'Регистрация';
                 actions.push(btn(d, regCls));
             });
         }
@@ -449,7 +450,7 @@
     // --- секции ---------------------------------------------------------------------
 
     function buildResultsSection(evt) {
-        let html = infoRow('Результаты', linkChipsHtml(evt.res, 'res'));
+        let html = infoRow('Результаты', linkChipsHtml(getEventResultLinks(evt), 'res'));
         html += infoRow('Сплиты', linkChipsHtml(evt.split, 'res'));
         if (evt.reskeep) {
             const urls = asList(evt.reskeep).map(r => 'https://reskeep.ru/event/get?id=' + r);
@@ -513,7 +514,8 @@
             html += infoRow('Информационный бюллетень', asList(evt.bulletin).map(b =>
                 linkChipHtml({ href: b, label: describeLinkItem(b).label, img: 'images/info.png' })).join(', '));
         }
-        if (evt.reg) html += infoRow('Регистрация', linkChipsHtml(evt.reg, 'reg'));
+        const regLinks = getEventRegLinks(evt);
+        if (regLinks.length) html += infoRow('Регистрация', linkChipsHtml(regLinks, 'reg'));
         html += infoRow('Организаторы', buildOwnersHtml(evt));
         html += infoRow('Планирование дистанций', buildPlanners(evt, null, true));
         if (evt.o_site) {
@@ -808,9 +810,10 @@
     // только пока событие не прошло и не отменено; только http(s)-ссылки из reg.
     // Цена - лишь когда известно, что участие бесплатное (price: 0).
     function ldOffers(evt, ctx) {
-        if (!evt.reg || ctx.status.past || evt.cancelled) return [];
+        const regLinks = getEventRegLinks(evt);
+        if (!regLinks.length || ctx.status.past || evt.cancelled) return [];
         const endReg = endRegState(evt);
-        return asList(evt.reg).filter(r => /^https?:\/\//i.test(r)).map(r => {
+        return regLinks.filter(r => /^https?:\/\//i.test(r)).map(r => {
             const offer = { '@type': 'Offer', url: r };
             if (evt.price === 0) {
                 offer.price = 0;

@@ -4186,6 +4186,7 @@ let mskEvents2026 = [
         place: "Усадьба Михалково",
         reg: "https://orgeo.ru/event/57236",
         type: "ORIENT",
+        fmt: "ночная кросс-классика",
         coord: [55.842426, 37.520948],
         owner: "MLKHT",
         bulletin: "https://docs.google.com/document/d/1-PORA_PBNAYSEFeNeGIMK5MEvICFtb_xeVIQMc3EbD8/edit?usp=sharing"

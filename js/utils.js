@@ -598,6 +598,64 @@ function eventSortDate(evt) {
     return evt.date ?? (evt.year ? evt.year + '-01-01' : undefined);
 }
 
+// Ссылка O-Time хранится в календаре только числовым ID. Для прошедших
+// событий она относится к результатам, для будущих и текущих - к регистрации.
+function eventHasPassed(evt) {
+    let date = evt?.endDate || evt?.date;
+    if (Array.isArray(date)) date = date[date.length - 1];
+    if (date) {
+        const value = String(date).substring(0, 10);
+        if (/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+            const now = new Date();
+            const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'),
+                String(now.getDate()).padStart(2, '0')].join('-');
+            return value < today;
+        }
+    }
+    // Если известен только год, текущий год ещё не считаем прошедшим:
+    // точной даты соревнования в записи нет.
+    return !!evt?.year && Number(evt.year) < new Date().getFullYear();
+}
+
+function isOTimeRaceUrl(url) {
+    return /o-time\.ru\/race\/\d+/i.test(String(url ?? ''));
+}
+
+function getEventOTimeLinks(evt) {
+    const links = [];
+    if (evt?.o_time !== undefined && evt.o_time !== null && evt.o_time !== '') {
+        links.push('https://reg.o-time.ru/race/' + encodeURIComponent(String(evt.o_time)));
+    }
+    for (const url of [...asList(evt?.reg), ...asList(evt?.res)]) {
+        if (isOTimeRaceUrl(url)) links.push(url);
+    }
+
+    // Оставляем по одной ссылке на каждый ID. Если ID задан в o_time,
+    // предпочитаем построенный по нему канонический адрес.
+    const result = [];
+    const seen = new Set();
+    for (const url of links) {
+        const id = String(url).match(/o-time\.ru\/race\/(\d+)/i)?.[1];
+        if (id && !seen.has(id)) {
+            seen.add(id);
+            result.push(url);
+        }
+    }
+    return result;
+}
+
+function getEventRegLinks(evt) {
+    const links = [...asList(evt?.reg).filter(Boolean).filter(url => !isOTimeRaceUrl(url))];
+    if (!eventHasPassed(evt)) links.push(...getEventOTimeLinks(evt));
+    return [...new Set(links)];
+}
+
+function getEventResultLinks(evt) {
+    const links = [...asList(evt?.res).filter(Boolean).filter(url => !isOTimeRaceUrl(url))];
+    if (eventHasPassed(evt)) links.push(...getEventOTimeLinks(evt));
+    return [...new Set(links)];
+}
+
 function getLastDate(events) {
     let date = null;
     if (events) {
@@ -2435,11 +2493,19 @@ function buildEventStart(evt, withoutLogo, justTitle, withEventPage) {
         if (evt.price === -1) {
             result += ' (закрытый)'
         }
-        if (evt.reg) {
+        if (getEventRegLinks(evt).length) {
             result += ' <span title="Регистрация">' + buildEventReg(evt) + '</span>';
             // окончание приёма заявок - бейджем после регистрации (только в календаре)
             if (withEventPage) {
                 result += buildEventEndReg(evt);
+            }
+        }
+        // В одновидовом лыжном календаре нет отдельной колонки результатов.
+        // Поэтому ссылку O-Time у прошедшего старта показываем рядом с названием.
+        if (withEventPage && onlyOneSport && eventHasPassed(evt)) {
+            const oTimeLinks = getEventOTimeLinks(evt);
+            if (oTimeLinks.length) {
+                result += ' <span title="Результаты">' + oTimeLinks.map(r => buildOneEventResult(r)).join(' ') + '</span>';
             }
         }
         // информационный бюллетень - иконкой после регистрации (только в календаре)
@@ -2596,17 +2662,7 @@ function buildEventBulletin(evt) {
 }
 
 function buildEventReg(evt) {
-    let reg = '';
-    if (evt.reg) {
-        if (Array.isArray(evt.reg)) {
-            for (const r of evt.reg) {
-                reg += ' ' + buildOneEventReg(r);
-            }
-        } else {
-            reg = buildOneEventReg(evt.reg);
-        }
-    }
-    return reg;
+    return getEventRegLinks(evt).map(buildOneEventReg).join(' ');
 }
 
 function buildOneEventReg(reg) {
@@ -2776,7 +2832,7 @@ function buildOneEventResult(r, title) {
 
 function buildEventResults(evt) {
     let res = '';
-    for (const r of [].concat(evt.res ?? [])) {
+    for (const r of getEventResultLinks(evt)) {
         res += buildOneEventResult(r);
     }
     // сплиты (поле split: ссылка или массив) - любые сервисы и файлы, не только O-Site

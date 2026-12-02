@@ -270,9 +270,10 @@
 
     function eventIconsHtml(meta, date, endDate, flags) {
         if (!meta) return '';
+        const eventMeta = {...meta, date: date, endDate: endDate};
         const icons = [];
         if (meta.o_site || meta.link) icons.push(buildEventSiteIcons(meta));
-        if (meta.reg) icons.push(buildEventReg(meta));
+        if (getEventRegLinks(eventMeta).length) icons.push(buildEventReg(eventMeta));
         if (meta.bulletin) icons.push(buildEventBulletin(meta));
 
         const mapNames = [].concat(meta.map ?? []).filter(Boolean);
@@ -292,7 +293,7 @@
         }
 
         if (meta.maps || meta.o_stuff) icons.push(buildEventExternalMaps(meta));
-        if (meta.res || meta.split || meta.reskeep) icons.push(buildEventResults(meta));
+        if (getEventResultLinks(eventMeta).length || meta.split || meta.reskeep) icons.push(buildEventResults(eventMeta));
         if (meta.gps || meta.o_gps || meta.livelox || meta.rg || meta.photo || meta.video || (HAS_ME_PARAM && meta.strava)) {
             icons.push(buildEventReports(meta, true));
         }
