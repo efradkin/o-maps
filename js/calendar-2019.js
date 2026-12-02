@@ -75,10 +75,14 @@ let events2019 = [
         date: '2019-01-20',
         name: 'Чемпионат и Первенство ЛО на лыжах',
         type: 'SKI',
+        coord: [59.278816, 32.380589],
         start: 'LO_CHAMP',
         place: 'Будогощь',
+        fmt: 'маркированная трасса, классика, многодневная',
         o_site: '190117-20LO',
-        bulletin: 'https://o-site.spb.ru/_races/190117-20LO/190118-20_info1-2LO.pdf'
+        reg: 'https://orgeo.ru/event/8345',
+        bulletin: 'https://o-site.spb.ru/_races/190117-20LO/190118-20_info1-2LO.pdf',
+        endReg: '2019-01-16 20:00'
     },
     {
         id: 'SPB_20190120_2',
@@ -97,6 +101,18 @@ let events2019 = [
         bulletin: 'https://o-site.spb.ru/_races/190120/19011920_info_3.pdf',
         reskeep: 103,
         o_gps: 4907
+    },
+    {
+        id: 'SPB_20190124_2',
+        date: '2019-01-24',
+        endDate: '2019-01-27',
+        name: 'ЧиП ЦФО',
+        place: 'База отдыха "Мечта", Будогощь',
+        type: 'SKI',
+        fmt: 'маркированная трасса, классика, эстафета 3х',
+        coord: [59.278816, 32.380589],
+        reg: 'https://orgeo.ru/event/8334',
+        endReg: '2019-01-22 22:00'
     },
     {
         id: 'SPB_20190126_1',
@@ -167,6 +183,7 @@ let events2019 = [
         coord: [59.688885, 30.445818],
         name: 'Весёлый ветер',
         reg: 'https://orgeo.ru/event/registration/vv',
+        endReg: '2019-02-20 23:55',
         res: 'https://o-site.spb.ru/_races/190224/190224_res.pdf',
         o_site: '190224',
         bulletin: 'https://o-site.spb.ru/_races/190224/190224_info2.pdf',
@@ -480,7 +497,7 @@ let events2019 = [
         place: 'Баболовский парк',
         fmt: 'выбор', // !
         coord: [59.705376, 30.371605],
-        reg: 'http://o-reg.spb.ru/entry-list?id=1009',
+        reg: ['http://o-reg.spb.ru/entry-list?id=1009', 'https://orgeo.ru/event/9491'],
         res: 'https://orgeo.ru/live/#/9491',
         info: 'Организаторы: СПБ ГБУ ЦФКСЗ "Царское Село".',
         o_site: '190427',
@@ -620,6 +637,15 @@ let events2019 = [
         bulletin: 'https://o-site.spb.ru/_races/190509/190509.pdf',
         reskeep: 132,
         owner: 'AZIMUT'
+    },
+    {
+        id: 'SPB_20190509_2',
+        date: '2019-05-09',
+        name: 'Тренировочный старт г. Луга',
+        place: 'Озеро Омчино',
+        coord: [58.7183, 29.820068],
+        reg: 'https://orgeo.ru/event/8945',
+        endReg: '2019-05-09 08:30'
     },
     {
         id: 'SPB_20190510_1',
@@ -1021,7 +1047,7 @@ let events2019 = [
         place: 'Сосново',
         fmt: 'эстафета 2х, эстафета 3х, эстафета - клубная',
         coord: [60.591782, 30.222816],
-        reg: ['http://o-reg.spb.ru/entry-list?id=1010', 'http://o-reg.spb.ru/entry-list?id=1011', 'http://o-reg.spb.ru/entry-list?id=1012'],
+        reg: ['http://o-reg.spb.ru/entry-list?id=1010', 'http://o-reg.spb.ru/entry-list?id=1011', 'http://o-reg.spb.ru/entry-list?id=1012', 'https://orgeo.ru/event/10004'],
         res: 'https://orgeo.ru/live/#/10004/2',
         photo: 'http://vk.com/album-9087078_264070934',
         o_site: '190624-26',
@@ -1049,6 +1075,7 @@ let events2019 = [
         date: '2019-06-29',
         place: 'Санкт-Петербург',
         reg: 'https://orgeo.ru/event/8137',
+        endReg: '2019-06-26 00:00',
         name: 'Пальмира Севера',
         type: 'ROGAINE',
         fmt: '6, 3',
@@ -1160,7 +1187,8 @@ let events2019 = [
         fmt: 'классика, спринт - общий старт',
         coord: [60.288475, 29.311214],
         name: 'Ретро-старт',
-        reg: 'http://o-reg.spb.ru/entry-list?id=1057',
+        reg: ['http://o-reg.spb.ru/entry-list?id=1057', 'https://orgeo.ru/event/9067'],
+        endReg: '2019-07-21 20:00',
         res: 'https://o-site.spb.ru/_races/190804/Wbefore60.pdf',
         info: '4 августа в районе Линдуловской рощи (Выборгский р-н, Ленобласть), где в далёком 1959-м году прошли самые первые официальные соревнования по ориентированию, пройдёт настоящий ретро-старт – по адаптированной чёрно-белой карте старого формата рисовки и с отметкой карандашом в карточке! Всё как в старые добрые времена!',
         o_site: '190804',
@@ -1578,9 +1606,13 @@ let events2019 = [
         name: 'ЧиП ЛО, велокросс',
         start: 'LO_CHAMP',
         place: 'Будогощь',
+        fmt: 'спринт, классика',
         type: 'VELO',
+        coord: [59.278816, 32.380589],
         o_site: '19092829_velo',
-        bulletin: 'https://o-site.spb.ru/_races/19092829_velo/19092829velo.pdf'
+        reg: 'https://orgeo.ru/event/10544',
+        bulletin: 'https://o-site.spb.ru/_races/19092829_velo/19092829velo.pdf',
+        endReg: '2019-09-26 22:00'
     },
     {
         id: 'SPB_20190929_3',
@@ -1672,7 +1704,7 @@ let events2019 = [
         coord: [60.618397, 30.231712],
         name: 'Чемпионат и Первенство СПб - классика',
         start: 'SPB_CHAMP',
-        reg: 'http://o-reg.spb.ru/entry-list?id=1093',
+        reg: ['http://o-reg.spb.ru/entry-list?id=1093', 'https://orgeo.ru/event/10882'],
         res: 'https://o-site.spb.ru/_races/191006/061019_rez.htm',
         video: 'http://northernwind.spb.ru/videosplit/2019/chspbs_middle',
         o_site: '191006',
@@ -1703,6 +1735,15 @@ let events2019 = [
         photo: 'https://vk.ru/album-92124592_267344035',
         endReg: '2019-10-09 09:00',
         map: 'ozerki_2013'
+    },
+    {
+        id: 'SPB_20191010_1',
+        date: '2019-10-10',
+        name: 'Кузьмоловские старты',
+        place: 'Токсово, Изумрудное оз',
+        coord: [60.146965, 30.486351],
+        reg: 'https://orgeo.ru/event/10295',
+        endReg: '2019-10-10 12:00'
     },
     {
         id: 'SPB_20191011_1',
@@ -2032,7 +2073,7 @@ let events2019 = [
         fmt: 'классика',
         coord: [59.664055, 30.797693],
         name: 'По Саблинским тропам Козьмы',
-        reg: 'http://o-reg.spb.ru/entry-list?id=1109',
+        reg: ['http://o-reg.spb.ru/entry-list?id=1109', 'https://orgeo.ru/event/11152'],
         res: 'https://orgeo.ru/live/#/11152',
         o_site: '191110',
         bulletin: 'https://o-site.spb.ru/_races/191110/191110_info2.pdf',
@@ -2207,6 +2248,16 @@ let events2019 = [
         strava: 2932167797,
         reskeep: 291,
         map: 'orovo_2019'
+    },
+    {
+        id: 'SPB_20191214_3',
+        date: '2019-12-14',
+        name: 'Кузьмоловская тропа - 1 этап',
+        place: 'поселок Кузьмоловский',
+        fmt: 'спринт',
+        coord: [60.10915, 30.499659],
+        reg: 'https://orgeo.ru/event/11451',
+        endReg: '2019-12-14 08:30'
     },
     {
         id: 'SPB_20191215_1',

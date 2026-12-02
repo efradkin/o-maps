@@ -62,6 +62,18 @@ let events2016 = [
         bulletin: 'https://o-site.spb.ru/_races/16012324/16012324_info.pdf'
     },
     {
+        id: 'SPB_20160128_1',
+        date: '2016-01-28',
+        endDate: '2016-01-31',
+        name: 'Зимний GRANDPRIX среди ветеранов (КИРИШИ)',
+        place: 'База отдыха "Мечта", Будогощь',
+        type: 'SKI',
+        fmt: 'маркированная трасса 0830203811я, комбинация 0830223811я, спринт 0830133811я',
+        coord: [59.278816, 32.380589],
+        reg: 'https://orgeo.ru/event/2421',
+        endReg: '2016-01-27 23:00'
+    },
+    {
         id: 'SPB_20160129_1',
         date: '2016-01-29',
         endDate: '2016-01-31',
@@ -71,7 +83,8 @@ let events2016 = [
         type: 'SKI',
         coord: [59.278816, 32.380589],
         start: 'LO_CHAMP',
-        reg: 'https://orgeo.ru',
+        reg: 'https://orgeo.ru/event/2420',
+        endReg: '2016-01-27 23:00',
         res: 'https://o-site.spb.ru/_races/16012931/160129_res.htm',
         o_site: '16012931',
         bulletin: 'https://o-site.spb.ru/_races/16012931/16012931_info2.htm',

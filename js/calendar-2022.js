@@ -22,6 +22,7 @@ let events2022 = [
         date: '2022-01-08',
         place: 'Орехово',
         reg: 'https://orgeo.ru/event/19421',
+        endReg: '2022-01-07 19:00',
         name: 'Горный кросс',
         type: 'ROGAINE',
         fmt: '5, 2',
@@ -186,6 +187,7 @@ let events2022 = [
         date: '2022-02-19',
         place: 'Луга, оз Штолль',
         reg: 'https://orgeo.ru/event/19724',
+        endReg: '2022-02-15 23:55',
         name: 'Лужский лыжный рогейн',
         type: 'ROGAINE',
         fmt: '8, 4',
@@ -290,6 +292,7 @@ let events2022 = [
         date: '2022-03-19',
         place: 'Токсово',
         reg: 'https://orgeo.ru/event/20878',
+        endReg: '2022-03-18 09:00',
         name: 'HARD-Rogaine | Snow',
         start: 'HARD',
         type: 'ROGAINE',
@@ -303,6 +306,9 @@ let events2022 = [
         date: '2022-04-06',
         place: 'Сестрорецкая ул',
         name: 'Noname Sprint Tour SPb 2022, 1 этап',
+        coord: [59.986183, 30.285269],
+        reg: 'https://orgeo.ru/event/21348',
+        endReg: '2022-04-06 01:00',
         strava: 6940867365,
         start: 'SPRINT_TOUR',
         reskeep: 515,
@@ -392,7 +398,7 @@ let events2022 = [
         place: 'Детские Дюны',
         fmt: 'спринт',
         name: 'Открытие сезона',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1409',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1409', 'https://orgeo.ru/event/21678'],
         res: 'https://o-site.spb.ru/_races/220417/220417_results.htm',
         bulletin: 'https://o-site.spb.ru/_races/220417/220417_inf1.pdf',
         info: 'Региональные соревнования по спортивному ориентированию в кроссовых дисциплинах «Открытие сезона» (с выполнением массовых разрядов). Организатор: РФСОО «Спортивная Федерация спортивного ориентирования Санкт-Петербурга»',
@@ -414,6 +420,9 @@ let events2022 = [
         date: '2022-04-20',
         place: 'м Новочеркасская',
         name: 'Noname Sprint Tour SPb 2022, 2 этап',
+        coord: [59.925922, 30.405281],
+        reg: 'https://orgeo.ru/event/21652',
+        endReg: '2022-04-19 23:55',
         strava: 7013752140,
         start: 'SPRINT_TOUR',
         reskeep: 516,
@@ -458,10 +467,13 @@ let events2022 = [
     {
         id: 'SPB_20220423_5',
         date: '2022-04-23',
-        place: 'Луга',
-        name: 'Лужский Меридиан',
+        place: 'Луга, ЗЕЛЕНОЕ оз',
+        name: 'Лужский Меридиан НМ-59',
         type: 'ROGAINE',
         fmt: '4, 2',
+        coord: [58.777988, 29.910791],
+        reg: 'https://orgeo.ru/event/20892',
+        endReg: '2022-04-20 00:00',
         link: 'https://vk.com/club91656163',
         video: ['https://www.youtube.com/watch?v=Y_HDRdoJcSM','https://www.youtube.com/watch?v=F0j-YBSyvH0'],
         start: 'LM'
@@ -485,7 +497,7 @@ let events2022 = [
         name: 'Царскосельский азимут',
         res: 'https://o-site.spb.ru/_races/220424_/220424_res_tsa.htm',
         o_site: '220424_',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1413',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1413', 'https://orgeo.ru/event/21835'],
         bulletin: 'https://o-site.spb.ru/_races/220424_/',
         map: 'pushkin_babolovsky_2019',
         owner: 'EGRV_EGR'
@@ -553,7 +565,7 @@ let events2022 = [
         place: 'Кузьмолово, Энколово, Охта-парк',
         fmt: 'спринт, классика общий старт, лонг',
         coord: [60.120312, 30.422249],
-        reg: 'https://orgeo.ru/event/info/21216',
+        reg: ['https://orgeo.ru/event/info/21216','https://orgeo.ru/event/22054'],
         endReg: '2022-04-29 08:30',
         res: 'http://sportident.online/ol/?id=704',
         bulletin: 'https://o-site.spb.ru/_races/220403/22050103_info12.pdf',
@@ -631,6 +643,9 @@ let events2022 = [
         name: 'Рогейн 110, 1 этап',
         place: 'Токсово',
         type: 'ROGAINE',
+        coord: [60.13821, 30.570808],
+        reg: 'https://orgeo.ru/event/21454',
+        endReg: '2022-05-07 21:00',
         res: 'https://o-site.spb.ru/_races/220508_110/220508_res.htm',
         bulletin: 'https://o-site.spb.ru/_races/220508_110/220508_110_1.pdf',
         strava: 7107906115,
@@ -654,7 +669,7 @@ let events2022 = [
         fmt: 'классика',
         coord: [60.204876, 29.742239],
         name: 'Соревнования, посвященные Дню Победы',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1417',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1417', 'https://orgeo.ru/event/22106'],
         res: 'https://o-site.spb.ru/_races/220509/Res_090522.htm',
         info: 'Официальный старт, включённый в календарь физкультурно-спортивных мероприятий Санкт-Петербурга, с выполнением массовых разрядов',
         strava: 7112699577,
@@ -827,6 +842,15 @@ let events2022 = [
         endReg: '2022-05-13 20:00'
     },
     {
+        id: 'SPB_20220515_5',
+        date: '2022-05-15',
+        name: 'Тренировка МТВО СШОР "Экран"',
+        place: 'Орехово',
+        coord: [60.456219, 30.287008],
+        reg: 'https://orgeo.ru/event/22240',
+        endReg: '2022-05-14 15:55'
+    },
+    {
         id: 'SPB_20220517_1',
         date: '2022-05-17',
         place: 'Ржевка',
@@ -853,6 +877,9 @@ let events2022 = [
         map: 'vyborgsky_ddjut_2017',
         name: 'Noname Sprint Tour SPb 2022, 4 этап',
         start: 'SPRINT_TOUR',
+        coord: [60.035671, 30.346691],
+        reg: 'https://orgeo.ru/event/22306',
+        endReg: '2022-05-17 23:55',
         strava: 7164374564,
         reskeep: 518,
         photo: 'https://vk.ru/album-92124592_284193747',
@@ -944,7 +971,7 @@ let events2022 = [
         coord: [60.142532, 30.233826],
         name: 'Чемпионат и Первенство Санкт-Петербурга, кросс-спринт',
         start: 'SPB_CHAMP',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1431',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1431', 'https://orgeo.ru/event/22427'],
         res: 'https://o-site.spb.ru/_races/220522_sprint/220522_res.htm',
         strava: 7183713519,
         o_site: '220522_sprint',
@@ -961,6 +988,7 @@ let events2022 = [
         date: '2022-05-22',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/20894',
+        endReg: '2022-05-18 23:55',
         name: 'Лужский Меридиан',
         type: 'ROGAINE',
         fmt: '5',
@@ -1006,7 +1034,7 @@ let events2022 = [
         coord: [60.142532, 30.233826],
         name: 'Чемпионат и Первенство Санкт-Петербурга, эстафета',
         start: 'SPB_CHAMP',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1443', 'http://o-reg.spb.ru/?filter[day_id]=1445'],
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1443', 'http://o-reg.spb.ru/?filter[day_id]=1445', 'https://orgeo.ru/event/22427'],
         res: 'https://orgeo.ru/live/#/22427/2>',
         info: 'Уважаемые участники, по техническим причинам заявка на Чемпионат и Первенство Санкт-Петербурга в дисциплине кросс-эстафета–3 человека будет открыта во вторник (24 мая)',
         o_site: '220528_relay',
@@ -1112,6 +1140,9 @@ let events2022 = [
         res: 'https://o-site.spb.ru/_races/220529_lo/220529_RES_SPRINT.htm',
         bulletin: 'https://o-site.spb.ru/_races/220529_lo/220529_reg.pdf',
         o_site: '220529_lo',
+        coord: [60.20274, 29.144857],
+        reg: ['https://orgeo.ru/event/21783','https://orgeo.ru/event/21784'],
+        endReg: '2022-05-27 13:30',
         o_gps: {
             'Спринт': 13198,
             'Эстафета': 13199
@@ -1171,6 +1202,7 @@ let events2022 = [
         start: 'GORNY_CROSS',
         o_site: '2022GK',
         reg: 'https://orgeo.ru/event/22034',
+        endReg: '2022-06-02 20:00',
         bulletin: 'https://o-site.spb.ru/_races/2022GK/220604R_info.pdf'
     },
     {
@@ -1288,7 +1320,8 @@ let events2022 = [
         place: 'Сосново',
         type: 'ROGAINE',
         coord: [60.590275, 30.229116],
-        reg: 'https://orgeo.ru/event/22473'
+        reg: 'https://orgeo.ru/event/22473',
+        endReg: '2022-06-10 21:00'
     },
     {
         id: 'SPB_20220617_2',
@@ -1337,6 +1370,16 @@ let events2022 = [
         map: 'snegirevka_2021'
     },
     {
+        id: 'SPB_20220620_3',
+        date: '2022-06-20',
+        endDate: '2022-06-23',
+        name: 'Тренировочные полигоны перед многодневкой Белые Ночи',
+        place: 'Петяярви, Волчья река',
+        coord: [60.60619, 30.100185],
+        reg: 'https://orgeo.ru/event/22563',
+        endReg: '2022-06-21 23:55'
+    },
+    {
         id: 'SPB_20220624_1',
         date: '2022-06-24',
         endDate: '2022-06-26',
@@ -1381,6 +1424,7 @@ let events2022 = [
         endDate: '2022-06-26',
         place: 'Лахденпохский р-н',
         reg: 'https://orgeo.ru/event/21489',
+        endReg: '2022-06-24 00:00',
         name: 'HARD-Rogaine | Ladoga',
         start: 'HARD',
         type: 'ROGAINE',
@@ -1388,6 +1432,17 @@ let events2022 = [
         coord: [61.143764, 29.887537],
         link: 'https://vk.com/hardrogaine',
         o_gps: 13476
+    },
+    {
+        id: 'SPB_20220625_2',
+        date: '2022-06-25',
+        name: '"Пальмира Севера" - 4й этап кубка "Золотой Маршрут" 2022',
+        place: 'Исторический центр Санкт-Петербурга',
+        type: 'ROGAINE',
+        coord: [59.940285, 30.31291],
+        reg: 'https://orgeo.ru/event/19367',
+        endReg: '2022-06-22 23:50',
+        start: 'ZM'
     },
     {
         id: 'SPB_20220626_1',
@@ -1456,6 +1511,7 @@ let events2022 = [
         endDate: '2022-07-10',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/22091',
+        endReg: '2022-07-04 23:55',
         name: 'Лужский приключенческий рогейн',
         type: 'ROGAINE',
         fmt: '24, 6',
@@ -1502,6 +1558,7 @@ let events2022 = [
         date: '2022-07-23',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/22676',
+        endReg: '2022-07-22 20:00',
         name: 'Лужский Меридиан',
         type: 'ROGAINE',
         fmt: '5',
@@ -1528,7 +1585,8 @@ let events2022 = [
         place: 'п.Поляны',
         type: 'ROGAINE',
         coord: [60.297531, 29.317329],
-        reg: 'https://orgeo.ru/event/22989'
+        reg: 'https://orgeo.ru/event/22989',
+        endReg: '2022-07-22 21:00'
     },
     {
         id: 'SPB_20220730_1',
@@ -1563,6 +1621,7 @@ let events2022 = [
         date: '2022-07-30',
         place: 'Лахденпохский р-н',
         reg: 'https://orgeo.ru/event/22183',
+        endReg: '2022-07-28 20:00',
         name: 'HARD-Rogaine | Ladoga II',
         start: 'HARD',
         type: 'ROGAINE',
@@ -1731,6 +1790,9 @@ let events2022 = [
         o_gps: 14009,
         name: 'Noname Sprint Tour SPb - 2023, 6 этап',
         start: 'SPRINT_TOUR',
+        coord: [59.998482, 30.319336],
+        reg: 'https://orgeo.ru/event/23864',
+        endReg: '2022-09-06 02:00',
         reskeep: 555,
         photo: 'https://vk.ru/album-92124592_286471507'
     },
@@ -1905,6 +1967,7 @@ let events2022 = [
         start: 'GORNY_CROSS',
         o_site: '220924GK',
         reg: 'https://orgeo.ru/event/23855',
+        endReg: '2022-09-23 19:00',
         bulletin: 'https://o-site.spb.ru/_races/220924GK/220924R_info1.pdf'
     },
     {
@@ -1975,6 +2038,15 @@ let events2022 = [
         link: 'https://seiklushunt.ee/uritus/rogain-narva22/'
     },
     {
+        id: 'SPB_20220924_7',
+        date: '2022-09-24',
+        name: 'Кубок Колпино',
+        place: 'чухонка',
+        fmt: 'спринт',
+        coord: [59.735348, 30.594612],
+        reg: 'https://orgeo.ru/event/24330'
+    },
+    {
         id: 'SPB_20220925_1',
         date: '2022-09-25',
         place: 'Яппиля',
@@ -2028,7 +2100,7 @@ let events2022 = [
         fmt: 'классика',
         coord: [60.374237, 30.264151],
         name: 'Петербургская осень',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1466',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1466', 'https://orgeo.ru/event/24448'],
         res: 'https://orgeo.ru/live/#/24448',
         info: 'Официальный старт, включённый в календарь физкультурно-спортивных мероприятий Санкт-Петербурга, с выполнением массовых разрядов',
         o_site: '221001',
@@ -2064,6 +2136,7 @@ let events2022 = [
         date: '2022-10-01',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/23263',
+        endReg: '2022-09-28 23:55',
         name: 'На Лужских берегах',
         type: 'ROGAINE',
         fmt: '6',
@@ -2137,6 +2210,17 @@ let events2022 = [
         reg: 'https://orgeo.ru/event/24537',
         endReg: '2022-10-06 12:00',
         map: 'toksovo_kombyt_2017'
+    },
+    {
+        id: 'SPB_20221006_3',
+        date: '2022-10-06',
+        endDate: '2022-10-10',
+        name: 'Невский спринт',
+        place: 'Исторический центр Санкт-Петербурга',
+        fmt: 'спринт, многодневный, эстафета 2х',
+        coord: [59.940285, 30.31291],
+        reg: 'https://orgeo.ru/event/23011',
+        endReg: '2022-10-02 23:55'
     },
     {
         id: 'SPB_20221008_1',
@@ -2308,11 +2392,24 @@ let events2022 = [
         place: 'Чёрная речка, ул Дибуновская',
         name: 'Noname Sprint Tour SPb - 2022, 9 этап',
         start: 'SPRINT_TOUR',
+        coord: [59.986233, 30.285011],
+        reg: 'https://orgeo.ru/event/24786',
+        endReg: '2022-10-21 21:05',
         reskeep: 571,
         o_gps: 14471,
         map: 'dibunovskaya_2022',
         photo: 'https://vk.ru/album-92124592_287589995'
     },
+/*
+    {
+        id: 'SPB_20221022_5',
+        date: '2022-10-22',
+        endDate: '2022-10-23',
+        name: '50 вёрст 2022',
+        place: 'Калининский',
+        reg: 'https://orgeo.ru/event/24834'
+    },
+*/
     {
         id: 'SPB_20221023_1',
         date: '2022-10-23',
@@ -2461,7 +2558,7 @@ let events2022 = [
         fmt: 'спринт-масстарт', // !
         coord: [59.73605, 30.400644],
         name: 'Первенство клуба Forest Team',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1479',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1479', 'https://orgeo.ru/event/25029'],
         res: 'https://orgeo.ru/live/#/25029',
         info: 'В пятницу, 04 ноября, приглашаем в Пушкин на клубный некоммерческий неофициальный старт. Район 1-ого дня "Невского спринта". Спринт-общий старт. Для детей - тёплая раздевалка. Старт по группам с 16 часов, с 17-ти награждение. SFR. Заявки - до вечера среды. На месте заявки не будет.',
         o_site: '221104',
@@ -2550,6 +2647,7 @@ let events2022 = [
         start: 'GORNY_CROSS',
         o_site: '221112R',
         reg: 'https://orgeo.ru/event/24609',
+        endReg: '2022-11-11 19:00',
         bulletin: 'https://o-site.spb.ru/_races/221112R/221112R_info1.pdf',
         o_gps: 14609
     },
@@ -2582,9 +2680,10 @@ let events2022 = [
         date: '2022-11-13',
         place: 'Лемболово',
         name: 'Маркир 110%',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1474',
-        res: 'https://o-site.spb.ru/_races/221113/https://orgeo.ru/live/#/25152/1',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1474','https://orgeo.ru/event/25152'],
+        res: 'https://orgeo.ru/live/#/25152/1',
         fmt: 'личные соревнования на маркированной трассе «Вариант Д», бегом.',
+        coord: [60.416939, 30.327948],
         strava: 8112409206,
         start: 'MARKIR_110',
         fmt: 'маркир',
@@ -2646,7 +2745,7 @@ let events2022 = [
         fmt: 'кросс спринт',
         coord: [59.970383, 30.431116],
         name: 'День Матери',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1484',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1484', 'https://orgeo.ru/event/25347'],
         res: 'https://o-site.spb.ru/_races/221126/221126_off.pdf',
         strava: 8170213687,
         o_site: '221126',
@@ -2698,7 +2797,8 @@ let events2022 = [
         name: '«ТОЧНЫЙ АЗИМУТ 2022», финал (С 10:00 (МСК) 29 ноября до 10:00 (МСК) 30 ноября)',
         place: 'Аннинские укрепления',
         coord: [60.719032, 28.729204],
-        reg: 'http://forms.yandex.ru/cloud/636d0ae92530c205eae4cc20/',
+        reg: ['http://forms.yandex.ru/cloud/636d0ae92530c205eae4cc20/', 'https://orgeo.ru/event/21056'],
+        endReg: '2022-11-28 12:30',
         res: 'http://disk.yandex.ru/i/3pvLSbc80DIFcA',
         info: 'Финальное мероприятие «Всероссийские игры по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций» Всероссийского фестиваля среди обучающихся, обучающихся с ограниченными возможностями здоровья и инвалидов по ориентированию на местности.',
         o_site: '221129_az',

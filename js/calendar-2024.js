@@ -55,11 +55,12 @@ let events2024 = [
         id: 'SPB_20240108_2',
         date: '2024-01-08',
         place: 'Псков',
+        reg: 'https://orgeo.ru/event/32150',
         region: 'PSKOV',
         name: 'Псковский Новогодний рогейн',
         type: 'ROGAINE',
-        fmt: '3.0',
-        link: 'https://orgeo.ru/event/32150'
+        coord: [57.817478, 28.32019],
+        fmt: '3.0'
     },
     {
         id: 'SPB_20240112_1',
@@ -123,11 +124,14 @@ let events2024 = [
         start: 'LO_CHAMP',
         type: 'SKI',
         fmt: 'маркир',
+        coord: [59.278816, 32.380589],
         o_site: '24011921',
+        reg: 'https://orgeo.ru/event/32362',
         map: 'budogosch_svetloe_winter_2024',
         maps: [
             'https://o-site.spb.ru/_races/24011921/240119_map.pdf'
-        ]
+        ],
+        endReg: '2024-01-17 20:00'
     },
     {
         id: 'SPB_20240120_1',
@@ -221,11 +225,11 @@ let events2024 = [
         date: '2024-02-03',
         place: 'Луга, Штоль',
         reg: 'https://orgeo.ru/event/32042',
+        endReg: '2024-01-29 23:55',
         name: 'ЛужSki рогейн',
         type: 'ROGAINE',
         fmt: '3 / 6',
         coord: [58.726433, 29.812019],
-        link: 'https://orgeo.ru/event/participants/32042',
         res: [
             'https://vk.com/doc482749_671075732?hash=To73cT5QHBVSaTUIuZymFhiwQ2hEzbSIPWzzPnXzsZH',
             'https://vk.com/event166397868?w=wall-166397868_4110'
@@ -291,6 +295,16 @@ let events2024 = [
         endReg: '2024-02-15 20:00'
     },
     {
+        id: 'SPB_20240218_3',
+        date: '2024-02-18',
+        name: 'Старт в Зеркальном',
+        place: 'п. Зеркальный',
+        type: 'SKI',
+        fmt: 'маркированная трасса',
+        coord: [60.24511, 29.132259],
+        reg: 'https://orgeo.ru/event/33723'
+    },
+    {
         id: 'SPB_20240221_1',
         date: '2024-02-21',
         name: 'Ориентирование на лыжах в Курортном районе',
@@ -326,19 +340,35 @@ let events2024 = [
         fmt: '5, 2',
         start: 'GORNY_CROSS',
         o_site: '240224R',
+        coord: [60.416939, 30.327948],
+        reg: 'https://orgeo.ru/event/32649',
+        endReg: '2024-02-23 19:00',
         bulletin: 'https://o-site.spb.ru/_races/240224R/240224R_info.pdf',
         map: 'lembolovo_orekhovo_peski_gk_2026',
         o_gps: 18461
     },
     {
+        id: 'SPB_20240224_3',
+        date: '2024-02-24',
+        name: 'Контрольный старт',
+        place: 'Удельный парк (Нежинская ул.)',
+        coord: [60.008266, 30.32148],
+        reg: 'https://orgeo.ru/event/33766',
+        endReg: '2024-02-23 21:00',
+        bulletin: 'https://orgeo.ru/files/event/file/33766_2989e6fb62.pdf'
+    },
+    {
         id: 'SPB_20240225_1',
+        endReg: '2024-02-24 15:00',
+        bulletin: 'https://orgeo.ru/files/event/file/33767_acc6f68d0f.pdf',
         date: '2024-02-25',
         place: 'Сосновка',
+        reg: 'https://orgeo.ru/event/33767',
         name: 'Контрольный старт. Мини рогейн',
         start: 'CONTROLNY_START',
         type: 'ROGAINE',
         fmt: '1.0',
-        link: 'https://orgeo.ru/event/33767',
+        coord: [60.029278, 30.353764],
         res: 'https://vk.com/wall-92124592_1894',
         o_gps: 18468,
         strava: 10832167769,
@@ -351,7 +381,7 @@ let events2024 = [
         name: 'Hard Adventure Winter Fest',
         type: 'ROGAINE',
         fmt: '4.0',
-        link: 'https://reg.o-time.ru/start/24160',
+        reg: 'https://reg.o-time.ru/start/24160',
         res: 'https://hardrogaine.ru/Results_Hard_Rogaine_winter_2024.htm',
         o_gps: 18502
     },
@@ -363,7 +393,9 @@ let events2024 = [
         start: 'CONTROLNY_START',
         type: 'ROGAINE',
         fmt: '1.0',
-        link: 'https://orgeo.ru/event/33952',
+        reg: 'https://orgeo.ru/event/33952',
+        bulletin: 'https://orgeo.ru/files/event/file/33952_0a2b4b465f.pdf',
+        coord: [60.110912, 30.246861],
         res: 'https://o-site.spb.ru/_races/231105_P/Results%20-%20SportOrg.pdf',
         o_gps: 18504,
         strava: 10882033709,
@@ -568,11 +600,11 @@ let events2024 = [
         date: '2024-04-13',
         place: 'Луга, Омчино',
         reg: 'https://orgeo.ru/event/33379',
+        endReg: '2024-04-07 22:55',
         name: 'Лужский меридиан',
         type: 'ROGAINE',
         fmt: '4 (OMR)',
         coord: [58.71888, 29.814526],
-        link: 'https://orgeo.ru/event/info/33379',
         res: 'https://vk.com/doc17383066_673298132?hash=n2x8gjMtY5CYdlKsO3ErLi1QZAMy4Jnpkm4Z4aCmLZL',
         o_gps: 18894,
         start: 'LM',
@@ -587,7 +619,7 @@ let events2024 = [
         //fmt: 'кросс-классика',
         coord: [59.960522, 30.492346],
         name: 'Открытие сезона',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1597',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1597', 'https://orgeo.ru/event/34995'],
         res: 'https://orgeo.ru/live/#/34995/1',
         o_site: '340414_os',
         bulletin: 'https://o-site.spb.ru/_races/340414_os/140429%20_info3.pdf',
@@ -607,6 +639,15 @@ let events2024 = [
         coord: [59.315155, 32.408333],
         reg: 'https://orgeo.ru/event/34514',
         endReg: '2024-04-12 20:00'
+    },
+    {
+        id: 'SPB_20240414_3',
+        date: '2024-04-14',
+        name: 'Чемпионат и Первенство Всеволожского района',
+        place: 'Орово',
+        coord: [59.966633, 30.634708],
+        reg: 'https://orgeo.ru/event/34779',
+        endReg: '2024-04-12 23:00'
     },
     {
         id: 'SPB_20240420_1',
@@ -641,6 +682,9 @@ let events2024 = [
         place: 'руч Оккервиль',
         name: 'Noname Спринт Тур 2024, 1 этап',
         start: 'SPRINT_TOUR',
+        coord: [59.928295, 30.432705],
+        reg: 'https://orgeo.ru/event/35081',
+        endReg: '2024-04-22 23:55',
         strava: 11247373096,
         reskeep: 643,
         map: 'okkervil_2024',
@@ -671,6 +715,16 @@ let events2024 = [
         o_site: '240427_d',
         bulletin: 'https://o-site.spb.ru/_races/240427_d/240427_info.pdf',
         map: 'kavgolovo_2017'
+    },
+    {
+        id: 'SPB_20240427_2',
+        date: '2024-04-27',
+        name: 'Ориентирование – спорт допризывной молодёжи!',
+        place: 'Кавголово',
+        coord: [60.168079, 30.532871],
+        reg: 'https://orgeo.ru/event/35224',
+        endReg: '2024-04-26 22:00',
+        bulletin: 'https://orgeo.ru/files/event/file/35224_8fc1207963.pdf'
     },
     {
         id: 'SPB_20240428_1',
@@ -725,7 +779,7 @@ let events2024 = [
         coord: [60.204876, 29.742239],
         name: 'Чемпионат и Первенство Санкт-Петербурга, кросс-спринт',
         start: 'SPB_CHAMP',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1599',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1599', 'https://orgeo.ru/event/31914'],
         res: 'https://orgeo.ru/live/#/31914',
         photo: 'http://vk.com/album-154221178_302584074',
         video: 'https://www.youtube.com/watch?v=6aIzgw29eVY',
@@ -755,6 +809,7 @@ let events2024 = [
         start: 'GORNY_CROSS',
         o_site: '240430R',
         reg: 'https://orgeo.ru/event/34365',
+        endReg: '2024-04-29 19:00',
         bulletin: 'https://o-site.spb.ru/_races/240430R/240430R_info.pdf',
         o_gps: 19206,
     },
@@ -817,14 +872,12 @@ let events2024 = [
         date: '2024-05-04',
         place: 'Яппиля',
         reg: 'https://orgeo.ru/event/33547',
+        endReg: '2024-04-29 23:55',
         name: 'Рогейн на холмах Яппиля',
         type: 'ROGAINE',
         fmt: '4.0',
         coord: [60.216953, 29.162174],
-        link: [
-            'https://orgeo.ru/event/33547',
-            'https://vk.com/event166397868'
-        ],
+        link: 'https://vk.com/event166397868',
         strava: 11330077100,
         res: 'https://vk.com/event166397868?w=wall-166397868_4225',
         o_gps: 19280,
@@ -839,6 +892,17 @@ let events2024 = [
         reg: 'https://orgeo.ru/event/35342',
         endReg: '2024-05-03 20:00',
         map: 'rzhevsky_2024'
+    },
+    {
+        id: 'SPB_20240504_5',
+        date: '2024-05-04',
+        name: 'NONAME Спринт Тур СПб - 2 этап',
+        place: 'Ул.Ленина 48 (Старо-Ленинский сквер)',
+        coord: [59.964928, 30.296406],
+        reg: 'https://orgeo.ru/event/35404',
+        endReg: '2024-05-03 20:00',
+        bulletin: 'https://orgeo.ru/files/event/file/35404_e0075d3493.pdf',
+        start: 'SPRINT_TOUR'
     },
     {
         id: 'SPB_20240505_1',
@@ -1000,16 +1064,16 @@ let events2024 = [
         id: 'SPB_20240512_2',
         date: '2024-05-12',
         place: 'Токсово/Кузьмолово',
+        reg: 'https://orgeo.ru/event/35037',
         name: 'Рогейн 110%',
         type: 'ROGAINE',
         fmt: '3.0',
-        link: [
-            'https://orgeo.ru/event/35037',
-            'https://vk.com/rogaine110'
-        ],
+        coord: [60.125389, 30.517485],
+        link: 'https://vk.com/rogaine110',
         res: 'https://vk.com/rogaine110?w=wall-197270357_995',
         o_gps: 19401,
-        start: 'ROGAINE_110'
+        start: 'ROGAINE_110',
+        endReg: '2024-05-10 23:55'
     },
     {
         id: 'SPB_20240512_3',
@@ -1113,12 +1177,16 @@ let events2024 = [
     {
         id: 'SPB_20240519_2',
         date: '2024-05-19',
-        name: 'Тренировочный старт',
+        name: 'Тренировочный старт от Kuzmolovo YP 1 этап',
         place: 'Кузьмолово',
         res: 'https://o-site.spb.ru/_races/240519_KYP/YP_1_r.pdf',
         o_site: '240519_KYP',
+        coord: [60.13821, 30.570808],
+        reg: 'https://orgeo.ru/event/35678',
+        endReg: '2024-05-17 23:00',
         bulletin: 'https://o-site.spb.ru/_races/240519_KYP/2_5336967443371804198.pdf',
-        o_gps: 19477
+        o_gps: 19477,
+        owner: 'KUZMOLOVO'
     },
     {
         id: 'SPB_20240520_1',
@@ -1227,6 +1295,7 @@ let events2024 = [
         start: 'GORNY_CROSS',
         o_site: '240601R',
         reg: 'https://orgeo.ru/event/34554',
+        endReg: '2024-05-28 19:00',
         bulletin: 'https://o-site.spb.ru/_races/240601R/240601R_info.pdf',
         o_gps: 19658
     },
@@ -1269,6 +1338,16 @@ let events2024 = [
         res: 'https://vk.com/wall-163764238_11599',
         o_gps: 19630,
         map: 'vorobjevo_bn_2013'
+    },
+    {
+        id: 'SPB_20240601_6',
+        date: '2024-06-01',
+        endDate: '2024-06-02',
+        name: 'Чемпионат Вузов СПб, Начало ЛЕТА',
+        place: 'Лемболово',
+        fmt: 'спринт, класика',
+        coord: [60.416939, 30.327948],
+        reg: 'https://orgeo.ru/event/36161'
     },
     {
         id: 'SPB_20240604_1',
@@ -1340,6 +1419,15 @@ let events2024 = [
         o_gps: 19740,
         start: 'ROGAINE_110',
         map: 'michurinskoe_redfox_2014'
+    },
+    {
+        id: 'SPB_20240609_2',
+        date: '2024-06-09',
+        name: 'Тренировочный старт',
+        place: 'Яппиля (Плетневое озеро)',
+        coord: [60.207333, 29.126875],
+        reg: 'https://orgeo.ru/event/36229',
+        endReg: '2024-06-07 23:55'
     },
     {
         id: 'SPB_20240610_1',
@@ -1427,10 +1515,10 @@ let events2024 = [
         endDate: '2024-06-22',
         place: 'Санкт-Петербург',
         reg: 'https://orgeo.ru/event/32478',
+        endReg: '2024-06-20 00:00',
         name: 'Пальмира Севера (ЗМ)',
         type: 'ROGAINE',
         coord: [59.940285, 30.31291],
-        link: 'https://orgeo.ru/event/ps2024',
         res: 'https://fractal.mosplay.ru/events/310274394/days/310274412/results-table',
         o_gps: 19787,
         video: 'https://www.youtube.com/watch?v=cmXsR-PUdho'
@@ -1440,14 +1528,12 @@ let events2024 = [
         date: '2024-06-23',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/34859',
+        endReg: '2024-06-20 22:00',
         name: 'Лужский меридиан',
         type: 'ROGAINE',
         fmt: '3, 6 (OMR)',
         coord: [58.790726, 29.96991],
-        link: [
-            'https://orgeo.ru/event/34859',
-            'https://vk.com/wall-91656163_2350'
-        ],
+        link: 'https://vk.com/wall-91656163_2350',
         res: 'https://vk.com/doc17383066_675610275?hash=TS6ZwLzVx1HkHbnyDZ01fhWPnzoIrzozdMa4hOhZTrD',
         o_gps: 19863,
         start: 'LM',
@@ -1503,12 +1589,20 @@ let events2024 = [
         map: 'aviatorov_2020'
     },
     {
+        id: 'SPB_20240629_4',
+        date: '2024-06-29',
+        name: 'Мега гонка "Путь единства"',
+        place: 'парк АВИАТОРОВ',
+        coord: [59.865173, 30.301865],
+        reg: 'https://orgeo.ru/event/36598'
+    },
+    {
         id: 'SPB_20240630_1',
         date: '2024-06-30',
         name: 'Слет молодежи Ломоносовского р-на',
         place: 'Раздельный парк',
         coord: [59.711834, 30.420385],
-        reg: 'https://orgeo.ru/event/36603'
+        reg: ['https://orgeo.ru/event/36603','https://orgeo.ru/event/36604']
     },
     {
         id: 'SPB_20240701_1',
@@ -1534,6 +1628,7 @@ let events2024 = [
         start: 'GORNY_CROSS',
         o_site: '240706_GK',
         reg: 'https://orgeo.ru/event/36435',
+        endReg: '2024-07-05 19:00',
         bulletin: 'https://o-site.spb.ru/_races/240706_GK/GK102-bul.pdf',
         o_gps: 20024
     },
@@ -1553,11 +1648,14 @@ let events2024 = [
     {
         id: 'SPB_20240706_4',
         date: '2024-07-06',
+        endDate: '2024-07-07',
         place: 'Псков',
         region: 'PSKOV',
         name: 'Кубок реки Великой 2024',
         type: 'ROGAINE',
-        link: 'https://orgeo.ru/event/info/36109',
+        coord: [57.868763, 28.142906],
+        reg: 'https://orgeo.ru/event/36109',
+        endReg: '2024-07-03 23:55',
         res: 'https://vk.com/velikayarivercub?w=wall-40068620_1185',
         map: 'delta_velikaya_river'
     },
@@ -1638,10 +1736,7 @@ let events2024 = [
         type: 'ROGAINE',
         fmt: '6, 16',
         coord: [58.666775, 29.81864],
-        link: [
-            'https://vk.com/event166397868',
-            'https://orgeo.ru/event/36062'
-        ]
+        link: 'https://vk.com/event166397868'
     },
     {
         id: 'SPB_20240728_1',
@@ -1666,10 +1761,11 @@ let events2024 = [
         name: 'Рогейн 110%',
         type: 'ROGAINE',
         fmt: '3.0',
-        link: [
-            'https://orgeo.ru/event/36650',
-            'https://vk.com/rogaine110'
-        ],
+        reg: 'https://orgeo.ru/event/36650',
+        coord: [60.378979, 29.581701],
+        endReg: '2024-07-26 23:55',
+        bulletin: 'https://orgeo.ru/files/event/file/36650_139084728a.pdf',
+        link: 'https://vk.com/rogaine110',
         res: 'https://vk.com/rogaine110?w=wall-197270357_1040',
         o_gps: 20114,
         start: 'ROGAINE_110',
@@ -1868,10 +1964,11 @@ let events2024 = [
         name: 'Рогейн 110%',
         type: 'ROGAINE',
         fmt: '3.0',
-        link: [
-            'https://vk.com/rogaine110',
-            'https://orgeo.ru/event/37188'
-        ],
+        reg: 'https://orgeo.ru/event/37188',
+        endReg: '2024-08-30 23:55',
+        bulletin: 'https://orgeo.ru/files/event/file/37188_a404c93044.pdf',
+        coord: [60.358387, 29.739576],
+        link: 'https://vk.com/rogaine110',
         res: 'https://vk.com/rogaine110?w=wall-197270357_1063',
         o_gps: 20355,
         start: 'ROGAINE_110',
@@ -1919,7 +2016,7 @@ let events2024 = [
         fmt: 'классика',
         coord: [60.416939, 30.327948],
         name: 'Петербургская осень',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1633',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1633', 'https://orgeo.ru/event/37698'],
         res: 'https://o-site.spb.ru/_races/240908/Res_240908.htm',
         info: 'Традиционный старт КСО "Азимут"',
         o_site: '240908',
@@ -2004,6 +2101,7 @@ let events2024 = [
         place: 'ГБУ ДО ЦДЮТТ «Охта»',
         coord: [59.977673, 30.479654],
         reg: 'https://orgeo.ru/event/participants/37889',
+        endReg: '2024-09-18 23:55',
         res: 'https://o-site.spb.ru/_races/240920_zo/240920_split.htm',
         o_site: '240920_zo',
         bulletin: 'https://o-site.spb.ru/_races/240920_zo/240920_info1_zo.pdf'
@@ -2020,6 +2118,7 @@ let events2024 = [
         start: 'GORNY_CROSS',
         o_site: '240921R',
         reg: 'https://orgeo.ru/event/37049',
+        endReg: '2024-09-20 19:00',
         bulletin: 'https://o-site.spb.ru/_races/240921R/240921R_info.pdf',
         o_gps: 20578
     },
@@ -2058,7 +2157,7 @@ let events2024 = [
         coord: [60.809151, 30.116699],
         name: 'Чемпионат и Первенство Санкт-Петербурга, кросс-классика',
         start: 'SPB_CHAMP',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1628',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1628', 'https://orgeo.ru/event/38071'],
         res: 'https://orgeo.ru/live/#/38071/1',
         o_site: '240922',
         bulletin: 'https://o-site.spb.ru/_races/240922/240922_info2.pdf',
@@ -2187,7 +2286,7 @@ let events2024 = [
         place: 'Зеркальный',
         fmt: 'эстафета',
         coord: [60.24202, 29.133184],
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1632',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1632', 'https://orgeo.ru/event/38241'],
         res: 'https://orgeo.ru/event/38241',
         o_site: '240929',
         bulletin: 'https://o-site.spb.ru/_races/240929/240929%20info.pdf',
@@ -2389,6 +2488,15 @@ let events2024 = [
         map: 'vsevolozhsk_rumbolovo_2014'
     },
     {
+        id: 'SPB_20241013_2',
+        date: '2024-10-13',
+        name: 'Чемпионат и Первенство Всеволожского района',
+        place: 'Кавголово',
+        coord: [60.172356, 30.525661],
+        reg: 'https://orgeo.ru/event/38221',
+        endReg: '2024-10-10 23:00'
+    },
+    {
         id: 'SPB_20241017_1',
         date: '2024-10-17',
         name: 'Первенство Кировского р-на', // !
@@ -2415,6 +2523,7 @@ let events2024 = [
         fmt: 'классика', // !
         coord: [59.960522, 30.492346],
         reg: 'https://orgeo.ru/event/participants/38276#tab',
+        endReg: '2024-10-16 02:00',
         res: 'https://o-site.spb.ru/_races/241019/241019_split-1.htm',
         strava: 12691370592,
         o_site: '241019',
@@ -2437,6 +2546,7 @@ let events2024 = [
         start: 'GORNY_CROSS',
         o_site: '241019GK',
         reg: 'https://orgeo.ru/event/38542',
+        endReg: '2024-10-18 19:00',
         bulletin: 'https://o-site.spb.ru/_races/241019GK/241019GK_info.pdf',
         map: 'kavgolovo_2017'
     },
@@ -2586,7 +2696,7 @@ let events2024 = [
         place: 'Цвелодубово',
         fmt: 'лонг',
         coord: [60.378113, 29.582766],
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1640',
+        reg: ['http://www.o-reg.spb.ru/?filter[day_id]=1640', 'https://orgeo.ru/event/39012'],
         res: 'https://o-site.spb.ru/_races/241104_OM/Res1_OM_241104.htm',
         photo: 'http://photos.app.goo.gl/2VZttyFAQ4PyErVCA',
         info: 'Традиционные праздничные соревнования КСО "Азимут"',
@@ -2614,6 +2724,7 @@ let events2024 = [
         start: 'GORNY_CROSS',
         o_site: '241109R',
         reg: 'https://orgeo.ru/event/37680',
+        endReg: '2024-11-08 19:00',
         bulletin: 'https://o-site.spb.ru/_races/241109R/241109R_info.pdf',
         o_gps: 21084
     },
@@ -2684,7 +2795,9 @@ let events2024 = [
         place: 'Орово',
         name: 'Чемпионат и Первенство Ленинградской области',
         start: 'LO_CHAMP',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1643',
+        reg: ['http://o-reg.spb.ru/?filter[day_id]=1643','https://orgeo.ru/event/39248'],
+        fmt: 'спринт - общий старт',
+        coord: [59.912926, 30.516476],
         res: 'https://orgeo.ru/live/#/39248',
         strava: 12920500574,
         o_site: '241117',
@@ -2744,6 +2857,15 @@ let events2024 = [
         coord: [59.903667, 30.462872],
         reg: 'https://orgeo.ru/event/39229',
         endReg: '2024-11-22 20:00'
+    },
+    {
+        id: 'SPB_20241123_4',
+        date: '2024-11-23',
+        name: 'Кубок турклуба "Ассоль". Перевенство Киришского муниципального района по спортивному ориентированию',
+        place: 'Кириши, Клуб Ассоль',
+        coord: [59.441673, 32.011719],
+        reg: 'https://orgeo.ru/event/38950',
+        endReg: '2024-11-22 12:00'
     },
     {
         id: 'SPB_20241124_1',
@@ -2923,6 +3045,16 @@ let events2024 = [
             'М11': 21265,
             'Фитнес': 21266
         }
+    },
+    {
+        id: 'SPB_20241216_1',
+        date: '2024-12-16',
+        name: 'ТУРНИР ПО ФОТООРИЕНТИРОВАНИЮ',
+        place: 'парк Малиновка',
+        coord: [59.94561, 30.475878],
+        reg: 'https://orgeo.ru/event/39647',
+        endReg: '2024-12-15 23:00',
+        type: 'FUN'
     },
     {
         id: 'SPB_20241221_1',

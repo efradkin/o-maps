@@ -139,7 +139,7 @@ let events2020 = [
         place: 'Павловск',
         fmt: 'классика',
         coord: [59.689499, 30.44532],
-        reg: 'http://o-reg.spb.ru/entry-list?id=1126',
+        reg: ['http://o-reg.spb.ru/entry-list?id=1126', 'https://orgeo.ru/event/11853'],
         res: 'https://orgeo.ru/live/#/11853',
         video: 'https://www.youtube.com/watch?v=T8iwv22Ew-I',
         o_site: '200126',
@@ -480,6 +480,15 @@ let events2020 = [
         map: 'manezh_alekseeva_2015'
     },
     {
+        id: 'SPB_20200410_2',
+        date: '2020-04-10',
+        name: 'Тренировочный полигон. ДДЮТ Выборгского р',
+        place: 'ДДЮТ Выборгского р',
+        coord: [60.034519, 30.349815],
+        reg: 'https://orgeo.ru/event/12548',
+        endReg: '2020-04-09 20:00'
+    },
+    {
         id: 'SPB_20200411_1',
         date: '2020-04-11',
         name: 'Онлайн-старт по трейл-ориентированию',
@@ -710,6 +719,16 @@ let events2020 = [
         owner: 'MULTSPORT'
     },
     {
+        id: 'SPB_20200617_1',
+        date: '2020-06-17',
+        endDate: '2020-06-18',
+        name: 'Чемпионат Западного военного округа',
+        place: 'Раздельный парк',
+        fmt: 'эстафета 3х',
+        coord: [59.711834, 30.420385],
+        reg: 'https://orgeo.ru/event/12813'
+    },
+    {
         id: 'SPB_20200618_1',
         date: '2020-06-18',
         name: 'Чемпионат Западного военного округа',
@@ -903,6 +922,7 @@ let events2020 = [
         endDate: '2020-07-19',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/12694',
+        endReg: '2020-07-16 20:00',
         name: 'Лужский приключенческий рогейн',
         type: 'ROGAINE',
         fmt: '24, 6',
@@ -991,6 +1011,7 @@ let events2020 = [
         date: '2020-08-01',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/12950',
+        endReg: '2020-07-30 20:00',
         name: 'На лужских берегах',
         type: 'ROGAINE',
         fmt: '8, 4',
@@ -1226,6 +1247,16 @@ let events2020 = [
         type: 'ROGAINE',
         fmt: '3+3',
         link: 'https://vk.com/club190501849'
+    },
+    {
+        id: 'SPB_20200905_2',
+        date: '2020-09-05',
+        name: 'Дуатлон/рогейн',
+        place: 'Шалово, озеро Чёрное',
+        type: 'ROGAINE',
+        coord: [58.770721, 29.953579],
+        reg: 'https://orgeo.ru/event/13214',
+        endReg: '2020-09-03 20:00'
     },
     {
         id: 'SPB_20200909_1',
@@ -1677,6 +1708,7 @@ let events2020 = [
         date: '2020-10-10',
         place: 'Луга',
         reg: 'https://orgeo.ru/event/13682',
+        endReg: '2020-10-08 20:00',
         name: 'О-трейл-рогейн',
         video: 'https://www.youtube.com/watch?v=G1tGFtoV8iY',
         type: 'ROGAINE',
@@ -1863,6 +1895,7 @@ let events2020 = [
         date: '2020-10-31',
         place: 'Луга, Шалово',
         reg: 'https://orgeo.ru/event/13685',
+        endReg: '2020-10-29 20:00',
         name: 'Финал КПР',
         type: 'ROGAINE',
         fmt: '4',
@@ -1891,7 +1924,7 @@ let events2020 = [
         place: 'Буферный парк, Пушкин',
         fmt: 'классика',
         coord: [59.742741, 30.41395],
-        reg: 'http://o-reg.spb.ru/',
+        reg: ['http://o-reg.spb.ru/', 'https://orgeo.ru/event/14268'],
         res: 'https://o-site.spb.ru/_races/200711/201107_rez3.htm',
         o_site: '200711',
         reskeep: 393,
@@ -2042,6 +2075,15 @@ let events2020 = [
         reskeep: 400
     },
     {
+        id: 'SPB_20201121_2',
+        date: '2020-11-21',
+        name: 'XXVI летнее Первенство п. Кузьмоловский',
+        place: 'Токсово, Изумрудное оз',
+        coord: [60.146965, 30.486351],
+        reg: 'https://orgeo.ru/event/14312',
+        endReg: '2020-11-20 21:00'
+    },
+    {
         id: 'SPB_20201122_1',
         date: '2020-11-22',
         place: 'Орехово, база ПАН',
@@ -2128,7 +2170,8 @@ let events2020 = [
         endDate: '2020-12-03',
         place: 'Онлайн',
         name: 'Открытое онлайн-первенство по трейлО',
-        reg: 'http://forms.gle/qfZVVcJogXwJs6C28',
+        reg: ['http://forms.gle/qfZVVcJogXwJs6C28', 'https://orgeo.ru/event/14381'],
+        endReg: '2020-11-29 15:00',
         res: 'https://o-site.spb.ru/_races/201203_trailo/Predv_prot_Sport_dlya_vsekh_TreylO.pdf',
         info: 'Открытое Первенство среди обучающихся школьных спортивных клубов ОУ СПб «Спорт для всех» по видам спорта» среди обучающихся с ОВЗ. Все желающие, не относящиеся к школьникам, могут участвовать в группе «Оpen».',
         type: 'TRAIL_O',

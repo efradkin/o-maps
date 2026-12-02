@@ -769,6 +769,7 @@ let events2025 = [
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
         reg: 'https://orgeo.ru/event/43173',
+        endReg: '2025-04-24 11:00',
         map: 'kuzmolovo_zona_z_2018'
     },
     {
@@ -1279,6 +1280,7 @@ let events2025 = [
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
         reg: 'https://orgeo.ru/event/43175',
+        endReg: '2025-05-22 11:00',
         o_gps: 22660,
         map: 'toksovo_vifk_2020'
     },
@@ -1357,6 +1359,7 @@ let events2025 = [
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
         reg: 'https://orgeo.ru/event/43176',
+        endReg: '2025-05-29 11:00',
         o_gps: 22829,
         map: 'vartemjagi_south_2018'
     },

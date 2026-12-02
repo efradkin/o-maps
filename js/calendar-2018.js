@@ -89,6 +89,15 @@ let events2018 = [
         bulletin: 'https://o-site.spb.ru/_races/180121/18012021_info2_3.pdf'
     },
     {
+        id: 'SPB_20180124_1',
+        date: '2018-01-24',
+        endDate: '2018-01-27',
+        name: 'ЧиП СЗФО',
+        place: 'База отдыха "Мечта", Будогощь',
+        coord: [59.278816, 32.380589],
+        reg: 'https://orgeo.ru/event/8333'
+    },
+    {
         id: 'SPB_20180126_1',
         date: '2018-01-26',
         endDate: '2018-01-28',
@@ -98,6 +107,7 @@ let events2018 = [
         type: 'SKI',
         coord: [59.278816, 32.380589],
         reg: 'https://orgeo.ru/event/registration/5769',
+        endReg: '2018-01-24 13:00',
         res: 'https://o-site.spb.ru/_races/18012628/180126_res.pdf',
         o_site: '18012628',
         bulletin: 'https://o-site.spb.ru/_races/18012628/18012628_info1.pdf',
@@ -381,6 +391,15 @@ let events2018 = [
         reg: 'https://orgeo.ru/event/6251'
     },
     {
+        id: 'SPB_20180318_2',
+        date: '2018-03-18',
+        name: 'Соревнования по спортивному ориентированию среди жителей Красногвардейского района Санкт-Петербурга',
+        place: 'ул. Коммуны д.51 к.1',
+        coord: [59.977673, 30.479654],
+        reg: 'https://orgeo.ru/event/6269',
+        endReg: '2018-03-17 23:00'
+    },
+    {
         id: 'SPB_20180331_1',
         date: '2018-03-31',
         place: 'Пушкин',
@@ -421,7 +440,8 @@ let events2018 = [
         coord: [60.145702, 30.205418],
         name: 'Всеволожская тропа:Сертолово',
         start: 'VSEVOLOZHSK_WAY',
-        reg: 'http://o-reg.spb.ru/entry-list?id=865',
+        reg: ['http://o-reg.spb.ru/entry-list?id=865', 'https://orgeo.ru/event/6328'],
+        endReg: '2018-04-05 20:00',
         res: 'https://o-site.spb.ru/_races/180408/180804_res.htm',
         o_site: '180408',
         bulletin: 'https://o-site.spb.ru/_races/180408/180408_info.pdf',
@@ -1833,7 +1853,7 @@ let events2018 = [
         endDate: '2018-10-21', // !
         place: 'Пальцево',
         name: 'Золотая осень',
-        reg: 'http://o-reg.spb.ru/entry-list?id=951',
+        reg: ['http://o-reg.spb.ru/entry-list?id=951', 'https://orgeo.ru/event/7867'],
         res: 'https://o-site.spb.ru/_races/181020/res1.htm',
         video: ['https://www.youtube.com/watch?v=Exf5pftDSBk','https://www.youtube.com/watch?v=tvYLbNkshfc'],
         owner: 'VYBORG',
@@ -2211,6 +2231,17 @@ let events2018 = [
         map: 'pukhtolova_gora_2009'
     },
     {
+        id: 'SPB_20181209_2',
+        date: '2018-12-09',
+        name: 'Спортивные соревнования Ленинградской области',
+        place: 'Шапки',
+        type: 'SKI',
+        fmt: 'маркированная трасса',
+        coord: [59.604321, 31.194151],
+        reg: 'https://orgeo.ru/event/8075',
+        endReg: '2018-12-07 08:30'
+    },
+    {
         id: 'SPB_20181215_1',
         date: '2018-12-15',
         place: 'Кавголово',
@@ -2229,7 +2260,7 @@ let events2018 = [
         coord: [60.00499, 30.392418],
         name: 'Снежная тропа, 4 этап',
         start: 'SNOW_WAY',
-        reg: 'http://www.o-reg.spb.ru/entry-list?id=976',
+        reg: ['http://www.o-reg.spb.ru/entry-list?id=976', 'https://orgeo.ru/event/8228'],
         res: 'https://o-site.spb.ru/_races/181216/https://orgeo.ru/live/#/8228',
         o_site: '181216',
         bulletin: 'https://o-site.spb.ru/_races/181216/181216_info2.pdf',
@@ -2277,6 +2308,15 @@ let events2018 = [
         video: 'http://www.northernwind.spb.ru/videosplit/2018/nyrelay/',
         o_site: 'new_year_relay_2018',
         map: 'lembolovo_winter_2019'
+    },
+    {
+        id: 'SPB_20181230_2',
+        date: '2018-12-30',
+        name: 'Новогодняя тренировка',
+        place: 'Клубная тренировка',
+        coord: [60.007133, 30.616449],
+        reg: 'https://orgeo.ru/event/8309',
+        endReg: '2018-12-28 23:00'
     },
     {
         id: 'SPB_20181231_1',

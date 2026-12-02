@@ -77,6 +77,17 @@ let events2017 = [
         bulletin: 'https://o-site.spb.ru/_races/170121-22_SP/170121-22_info2.pdf'
     },
     {
+        id: 'SPB_20170126_1',
+        date: '2017-01-26',
+        endDate: '2017-01-29',
+        name: 'Чемпионат и Первенство Ленинградской области по спортивному ориентированию на лыжах',
+        place: 'База отдыха "Мечта", Будогощь',
+        type: 'SKI',
+        coord: [59.278816, 32.380589],
+        reg: 'https://orgeo.ru/event/3856',
+        endReg: '2017-01-24 22:00'
+    },
+    {
         id: 'SPB_20170127_1',
         date: '2017-01-27',
         endDate: '2017-01-29',
@@ -959,6 +970,15 @@ let events2017 = [
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         res: 'https://reg.o-time.ru/race/17086',
         map: 'elagin_2017'
+    },
+    {
+        id: 'SPB_20170524_3',
+        date: '2017-05-24',
+        name: 'Кузьмолово - День ориентирования',
+        place: 'КШСО',
+        coord: [60.107933, 30.492723],
+        reg: 'https://orgeo.ru/event/4666',
+        endReg: '2017-05-23 22:00'
     },
     {
         id: 'SPB_20170525_1',
@@ -2134,7 +2154,7 @@ let events2017 = [
         fmt: 'спринт',
         coord: [59.869026, 30.196257],
         start: 'SNOW_WAY',
-        reg: 'http://o-reg.spb.ru/entry-list?id=818',
+        reg: ['http://o-reg.spb.ru/entry-list?id=818', 'https://orgeo.ru/event/5596'],
         res: 'https://o-site.spb.ru/_races/171126/171126_res.htm',
         photo: 'https://o-site.spb.ru/_races/171126/171126_photos.rar',
         bulletin: 'https://o-site.spb.ru/_races/171126/171126_info1-3.pdf',

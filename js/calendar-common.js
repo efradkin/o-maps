@@ -2941,7 +2941,7 @@ let commonEvents = [
         name: 'XXIV Мемориал Михаила Святкина',
         place: 'Коробицыно',
         coord: [59.875996, 29.873159],
-        reg: 'http://o-reg.spb.ru/entry-list?id=594',
+        reg: ['http://o-reg.spb.ru/entry-list?id=594', 'https://orgeo.ru/event/3140'],
         res: 'https://o-site.spb.ru/_races/20160624/160626_res.htm',
         video: [
             'https://www.youtube.com/watch?v=83b-nz750Ho',
@@ -6719,13 +6719,15 @@ let commonEvents = [
     },
     {
         id: 'MAJOR_20200813_1',
+        endReg: '2020-07-29 11:00',
         date: '2020-08-13',
         endDate: '2020-08-17',
         place: 'Иваново',
+        reg: 'https://orgeo.ru/event/12566',
         name: 'Всероссийские соревнования «Ситцевый бриллиант»',
-        link: 'https://rufso.orgeo.ru/event/12566',
         info: 'Не состоялись: в архиве ФСОР — «Ситцевый путь», 13–17.08.2020, «Отмена соревнований». Личные соревнования. Группы: МЖ-14, 16, 18, МЖ-Элита. По календарю ФСОР: 20.08–28.08.2020 (предварительно 13–17.08), вместе со Всемирными военными кадетскими играми.',
         fmt: 'спринт, общий старт, многодневный',
+        coord: [56.992409, 40.967789],
         cancelled: true,
         owner: 'FSOR'
     },
@@ -7039,7 +7041,8 @@ let commonEvents = [
         place: 'г. Выборг, Старый город',
         type: 'TRAIL_O',
         coord: [60.711761, 28.735624],
-        reg: 'http://forms.gle/CM1GnyiCiLJRmfYQA',
+        reg: ['http://forms.gle/CM1GnyiCiLJRmfYQA', 'https://orgeo.ru/event/14574'],
+        endReg: '2021-01-25 10:00',
         photo: 'http://drive.google.com/drive/folders/1tXxzW3dKMnLB-ml3mOgyfcuPbirnAgAI?usp=sharing',
         info: '1 этап Первых Всероссийских игр по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций. В программе: виртуальная О-дистанция по исторической части Выборга! 22 января в 16:00 (МСК) на платформе ZOOM состоится Всероссийский обучающий семинар "Трейл-ориентирование - спорт равных возможностей", на котором представители оргкомитета расскажут о специфике прохождения дистанции 1 этапа Игр в онлайн-формате.',
         o_site: '270120',
@@ -7475,10 +7478,10 @@ let commonEvents = [
         date: '2021-05-08',
         endDate: '2021-05-09',
         place: 'Обашево, Владимирская обл.',
+        reg: 'https://orgeo.ru/event/12636',
         name: '18-й Чемпионат России по рогейну',
         link: [
             'https://zalesye2021.ru/',
-            'https://orgeo.ru/event/12636',
             'https://rogaining.ru/download/doc/rrc2021_post_press.pdf',
             'https://rogaining.ru/news/rrf-news/rrc2021-2022',
             'https://rogaining.ru/news/rrf-news/rrc2021-entry',
@@ -7515,7 +7518,8 @@ let commonEvents = [
         fmt: '24, 8, 4, 8 вело',
         planner: 'BRV_D',
         type: 'ROGAINE',
-        start: 'RRC'
+        start: 'RRC',
+        endReg: '2021-05-01 23:55'
     },
     {
         id: 'MAJOR_20210528_1',
@@ -7820,13 +7824,13 @@ let commonEvents = [
         id: 'SPB_20210703_2',
         date: '2021-07-03',
         place: 'Себеж',
+        reg: 'https://orgeo.ru/event/17122',
         name: 'Чемпионат России по рогейну на байдарках',
         type: ['ROGAINE','WATER'],
         start: 'RRC',
         fmt: '12',
         link: [
             'https://vk.com/gornycross',
-            'https://orgeo.ru/event/17122',
             'https://vk.com/club31941981',
             'https://rogaining.ru/download/doc/gk82_story.pdf',
             'https://rogaining.ru/news/rrf-news/kayak-rrc-2021-results',
@@ -7841,7 +7845,8 @@ let commonEvents = [
         bulletin: 'https://rogaining.ru/download/doc/gk82_bul_4.pdf',
         endDate: '2021-07-04',
         coord: [56.3155, 28.4251],
-        info: 'Победители: Александр Рамазанов, Денис Соколов (Выборгский р., СПб, МО) – 68 из 81; 2. Александр Павлов, Наталья Орлова (SN, В. Луки, XV) – 67; 3. Антон Ивашкин, Дмитрий Соломатин (ТАНДЕМ, MV) – 57. Команд — 7, участников — 14.'
+        info: 'Победители: Александр Рамазанов, Денис Соколов (Выборгский р., СПб, МО) – 68 из 81; 2. Александр Павлов, Наталья Орлова (SN, В. Луки, XV) – 67; 3. Антон Ивашкин, Дмитрий Соломатин (ТАНДЕМ, MV) – 57. Команд — 7, участников — 14.',
+        endReg: '2021-06-28 21:00'
     },
     {
         id: 'MAJOR_20210710_1',
@@ -9266,10 +9271,10 @@ let commonEvents = [
         date: '2022-07-30',
         endDate: '2022-07-31',
         place: 'Кыштым, Слюдорудник',
+        reg: 'https://orgeo.ru/event/20337',
         name: '19-й Чемпионат России по рогейну',
         link: [
             'https://vk.com/rogein74',
-            'https://orgeo.ru/event/20337',
             'https://rogaining.ru/news/rrf-news/rrc2022',
             'https://rogaining.ru/news/rrf-news/rrc2022-bul2',
             'https://rogaining.ru/news/rrf-news/rrc2022-results'
@@ -9290,7 +9295,8 @@ let commonEvents = [
         fmt: '24, 6',
         planner: 'KZLV_V',
         type: 'ROGAINE',
-        start: 'RRC'
+        start: 'RRC',
+        endReg: '2022-07-28 20:35'
     },
     {
         id: 'MAJOR_20220811_1',
@@ -12380,6 +12386,10 @@ let commonEvents = [
         start: 'WN',
         region: 'SPB',
         o_site: 'bn_2024',
+        fmt: 'спринт, лонг, классика',
+        coord: [60.918476, 30.315439],
+        reg: 'https://orgeo.ru/event/35944',
+        endReg: '2024-06-24 21:00',
         bulletin: 'https://o-site.spb.ru/_races/bn_2024/bn_2024_info.pdf',
         map: ['wn_2024_06_28', 'wn_2024_06_29', 'wn_2024_06_30'],
         o_gps: {
@@ -12622,11 +12632,11 @@ let commonEvents = [
         date: '2024-08-17',
         endDate: '2024-08-18',
         place: 'Тимонино, Богородский р-н',
+        reg: 'https://orgeo.ru/event/33262',
         name: '21-й Чемпионат России по рогейну',
         link: [
             'https://web.archive.org/web/20240917073446/https://rogaincup.ru/',
             'https://vk.com/kukorog',
-            'https://orgeo.ru/event/33262',
             'https://rogaining.ru/news/rrf-news/rrc2024-reg',
             'https://rogaining.ru/news/rrf-news/rrc2024-reg-1',
             'https://rogaining.ru/news/rrf-news/rrc2024-results'
@@ -12648,7 +12658,8 @@ let commonEvents = [
         coord: [56.091893, 43.229598],
         fmt: '24, 8, 4, 8 вело',
         type: 'ROGAINE',
-        start: 'RRC'
+        start: 'RRC',
+        endReg: '2024-08-11 23:55'
     },
     {
         id: 'MAJOR_20240821_1',

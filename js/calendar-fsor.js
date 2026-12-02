@@ -3030,11 +3030,9 @@ let fsorEvents = [
         date: '2011-12-13',
         endDate: '2011-12-15',
         place: 'Златоуст, Челябинская обл',
+        reg: 'https://orgeo.ru/event/56',
         name: 'Чемпионат России',
-        link: [
-            'http://roc2011.info/',
-            'https://orgeo.ru/event/56'
-        ],
+        link: 'http://roc2011.info/',
         type: 'SKI',
         fmt: 'общий старт, спринт, классика',
         coord: [55.16667, 59.66667],
@@ -3081,8 +3079,8 @@ let fsorEvents = [
         date: '2012-02-13',
         endDate: '2012-02-18',
         place: 'Нижний Новгород',
+        reg: 'https://orgeo.ru/event/65',
         name: 'Чемпионат России',
-        link: 'https://orgeo.ru/event/65',
         type: 'SKI',
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, лонг',
         res: 'https://moscompass.ru/news/2012/20120214-17chr.zip',
@@ -3140,11 +3138,9 @@ let fsorEvents = [
         date: '2012-03-13',
         endDate: '2012-03-19',
         place: 'Томск',
+        reg: 'https://orgeo.ru/event/71',
         name: 'Чемпионат России',
-        link: [
-            'http://www.orient.tomsk.ru',
-            'https://orgeo.ru/event/71'
-        ],
+        link: 'http://www.orient.tomsk.ru',
         type: 'SKI',
         fmt: 'спринт, классика, эстафета 3х, марафон',
         bulletin: 'https://moscompass.ru/news/2012/tomsk1.pdf',
@@ -3301,14 +3297,13 @@ let fsorEvents = [
         date: '2012-09-13',
         endDate: '2012-09-19',
         place: 'Абзаково, Башкортостан',
+        reg: 'https://orgeo.ru/event/239',
         name: 'Чемпионат России, финал',
-        link: [
-            'http://vsorient-ufa.ru/node/14',
-            'https://orgeo.ru/event/239'
-        ],
+        link: 'http://vsorient-ufa.ru/node/14',
         fmt: 'классика, лонг, лонг, общий старт, эстафета 3х',
         coord: [53.82944, 58.59417],
-        start: 'RUS'
+        start: 'RUS',
+        endReg: '2012-09-09 00:00'
     },
     {
         id: 'MAJOR_20120914_1',
@@ -3667,11 +3662,9 @@ let fsorEvents = [
         date: '2013-06-26',
         endDate: '2013-07-01',
         place: 'Октябрьский, Башкортостан',
+        reg: 'https://orgeo.ru/event/531',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/531',
-            'https://vel0rem0nt.livejournal.com/3593.html'
-        ],
+        link: 'https://vel0rem0nt.livejournal.com/3593.html',
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         res: 'https://moscompass.ru/news/2013/20130630_kom.xlsx',
@@ -3684,7 +3677,8 @@ let fsorEvents = [
             'https://web.archive.org/web/20140830025507id_/http://cuberussia.ru/f/upload/images/mtbo_5.jpg',
             'https://web.archive.org/web/20140829203226id_/http://cuberussia.ru/f/upload/images/mtbo_7.jpg',
             'https://web.archive.org/web/20140830030726id_/http://cuberussia.ru/f/upload/images/mtbo_8.jpg'
-        ]
+        ],
+        endReg: '2013-06-20 18:00'
     },
     {
         id: 'MAJOR_20130627_1',
@@ -3900,11 +3894,12 @@ let fsorEvents = [
         date: '2014-02-07',
         endDate: '2014-02-11',
         place: 'Пермь',
+        reg: 'https://orgeo.ru/event/732',
         name: 'Чемпионат России',
-        link: 'https://orgeo.ru/event/732',
         info: 'Решением исполкома ФСОР перенесён на 11–15 декабря 2014 года. Личные соревнования. Чемпионат и Первенство города Москвы. Группы: МЖ-Элита, МЖ-Элита, МЖ-14, 17, 20.',
         type: 'SKI',
         fmt: 'многодневная, лонг, классика, эстафета 3х',
+        coord: [58.03688, 56.416512],
         cancelled: true,
         start: 'SKI_RUS'
     },
@@ -4426,10 +4421,10 @@ let fsorEvents = [
         date: '2014-12-12',
         endDate: '2014-12-14',
         place: 'Пермь',
+        reg: 'https://orgeo.ru/event/1362',
         name: 'Чемпионат России',
         link: [
             'http://o-perm.com/rocperm2014/',
-            'https://orgeo.ru/event/1362',
             'http://o-gps-center.ru/viewer/event/334',
             'http://o-gps-center.ru/viewer/event/335',
             'https://drive.google.com/file/d/0BwGzL7u1ioxjTnc5Zkk0Ymlqdnc/view?usp=sharing'
@@ -4511,11 +4506,11 @@ let fsorEvents = [
         date: '2015-02-01',
         endDate: '2015-02-05',
         place: 'Котовск, Тамбовская обл',
+        reg: 'https://orgeo.ru/event/1649',
         name: 'Чемпионат и Первенство России',
         info: 'Группы: МЖ-Элита, МЖ 14, 17, 20.',
         link: [
             'https://vrnfso.ru/index.php/home/12-sorevnovaniya-2015/105-chempionat-i-pervenstvo-rossii-po-lyzhnomu-orientirovaniyu-g-kotovsk',
-            'https://orgeo.ru/event/1649',
             'https://leaorient.livejournal.com/1159.html'
         ],
         type: 'SKI',
@@ -4579,10 +4574,10 @@ let fsorEvents = [
         date: '2015-03-02',
         endDate: '2015-03-08',
         place: 'Вологда',
+        reg: 'https://orgeo.ru/event/1322',
         name: 'Чемпионат России',
         link: [
             'http://www.legenda35.ru/',
-            'https://orgeo.ru/event/1322',
             'https://leaorient.livejournal.com/1484.html'
         ],
         type: 'SKI',
@@ -4595,7 +4590,8 @@ let fsorEvents = [
             'https://vk.com/album-11624164_212609391'
         ],
         video: 'https://www.youtube.com/watch?v=_u3cPsMwIoo',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        endReg: '2015-02-20 21:00'
     },
     {
         id: 'MAJOR_20150303_1',
@@ -4713,11 +4709,10 @@ let fsorEvents = [
         date: '2015-05-22',
         endDate: '2015-05-25',
         place: 'Челябинск',
+        reg: ['https://orgeo.ru/event/1663', 'https://orgeo.ru/event/2030'],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20150618201137/http://russia.o-chel.ru/',
-            'https://orgeo.ru/event/1663',
-            'https://orgeo.ru/event/2030',
             'https://rufso.ru/wp-content/uploads/2018/08/2015№3-ЧР2015-Парк-майского-периода.pdf'
         ],
         fmt: 'спринт, спринт, общий старт',
@@ -4759,11 +4754,10 @@ let fsorEvents = [
         date: '2015-05-26',
         endDate: '2015-05-29',
         place: 'Миасс, Челябинская обл',
+        reg: ['https://orgeo.ru/event/1520', 'https://orgeo.ru/event/2031'],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20150618201137/http://russia.o-chel.ru/',
-            'https://orgeo.ru/event/1520',
-            'https://orgeo.ru/event/2031',
             'https://rufso.ru/wp-content/uploads/2018/08/2015№3-ЧР2015-Парк-майского-периода.pdf'
         ],
         fmt: 'классика, общий старт, лонг',
@@ -4942,11 +4936,10 @@ let fsorEvents = [
         date: '2015-09-09',
         endDate: '2015-09-14',
         place: 'Пермь',
+        reg: ['https://orgeo.ru/event/1939', 'https://orgeo.ru/event/2106'],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20151011035904/http://o-perm.com/чемпионат-россии-09-14-09-2015/',
-            'https://orgeo.ru/event/1939',
-            'https://orgeo.ru/event/2106',
             'https://rufso.ru/wp-content/uploads/2018/08/2015№5-ЧР2015-в-Перми.pdf'
         ],
         fmt: 'выбор, эстафета 3х, лонг, общий старт, многодневный',
@@ -5049,12 +5042,10 @@ let fsorEvents = [
         date: '2015-11-08',
         endDate: '2015-11-13',
         place: 'Сочи',
+        reg: ['https://orgeo.ru/event/1905', 'https://orgeo.ru/event/2300', 'https://orgeo.ru/event/2315'],
         name: 'Чемпионат России',
         link: [
             'http://www.sochi2015.org/',
-            'https://orgeo.ru/event/1905',
-            'https://orgeo.ru/event/2300',
-            'https://orgeo.ru/event/2315',
             'https://rufso.ru/wp-content/uploads/2018/08/2016№1-ЧР-и-ПР2015-в-Сочи.pdf'
         ],
         fmt: 'классика, эстафета 2х, эстафета 4х (2М+2Ж), марафон',
@@ -5137,11 +5128,10 @@ let fsorEvents = [
         date: '2015-12-14',
         endDate: '2015-12-18',
         place: 'Октябрьский, Башкортостан',
+        reg: ['https://orgeo.ru/event/2467', 'https://orgeo.ru/event/2273'],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20160529130226/http://fsorb.ru/prezidium/sportivno-tehnicheskaya-kommisiya/pr-kr-chr-vs-2015-oktyabrskii',
-            'https://orgeo.ru/event/2273',
-            'https://orgeo.ru/event/2467',
             'https://leaorient.livejournal.com/1916.html'
         ],
         type: 'SKI',
@@ -7849,7 +7839,6 @@ let fsorEvents = [
         endDate: '2018-12-06',
         place: 'Томск',
         name: 'Кубок России',
-        link: 'https://rufso.orgeo.ru/event/7853',
         info: 'Личные соревнования. Группы: МЖ-Элита. Призёры по онлайн-результатам orgeo (не официальный протокол): М: Александр Злобин (Красноярский край) - 1, Андрей Григорьев (Красноярский край) - 2, Игорь Линкевич (Красноярский край) - 3; Ж: Марина Вяткина (Красноярский край) - 1, Дарья Шупикова (Красноярский край) - 2, Елизавета Моисеенко (Томская обл.) - 3.',
         type: 'SKI',
         fmt: 'лонг, спринт, марафон',
@@ -7864,14 +7853,13 @@ let fsorEvents = [
         endDate: '2018-12-17',
         place: 'Октябрьский, Башкортостан',
         name: 'Кубок и Первенство России',
-        link: 'https://rufso.orgeo.ru/event/8013',
         info: 'Личные соревнования. Группы: МЖ-Элита, МЖ-14, 17, 20.',
         type: 'SKI',
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [54.461819, 53.536488],
         res: 'https://rufso.orgeo.ru/event/results/8013',
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/8014',
+        reg: ['https://orgeo.ru/event/8014', 'https://orgeo.ru/event/8013'],
         endReg: '2018-12-03 16:00',
         o_gps: {
             '13-М': 4786,
@@ -8467,6 +8455,7 @@ let fsorEvents = [
         type: 'VELO',
         coord: [60.165051, 30.554522],
         reg: 'https://o-site.spb.ru/_races/19062830_velo/https://orgeo.ru/event/9654',
+        endReg: '2019-06-24 08:30',
         res: 'https://o-site.spb.ru/_races/19062830_velo/19062830_ofres.zip',
         owner: 'SFSO_LO',
         o_site: '19062830_velo',
@@ -9012,9 +9001,9 @@ let fsorEvents = [
         date: '2019-12-16',
         endDate: '2019-12-20',
         place: 'Златоуст, Челябинская обл',
+        reg: 'https://orgeo.ru/event/10939',
         name: 'Чемпионат России',
         link: [
-            'https://orgeo.ru/event/10939',
             'https://rufso.ru/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-17/',
             'https://o-chel.ru/competition/zima-2019-2020/chempionat-rossii-i-vserossijjskie-sorevnovanija-po-sportivnomu-orientirovaniju-na-lyzhakh/'
         ],
@@ -9030,7 +9019,8 @@ let fsorEvents = [
             '19-Ж': 6860,
             '20-М': 6862,
             '20-Ж': 6861
-        }
+        },
+        endReg: '2019-12-09 12:00'
     },
     {
         id: 'MAJOR_20191216_2',
@@ -9067,14 +9057,16 @@ let fsorEvents = [
     },
     {
         id: 'MAJOR_20191221_1',
+        endReg: '2019-12-14 23:55',
         date: '2019-12-21',
         endDate: '2019-12-25',
         place: 'Новосибирск',
+        reg: 'https://orgeo.ru/event/11156',
         name: 'Кубок России',
-        link: 'https://rufso.orgeo.ru/event/11156',
         info: 'Отменён (rufso.orgeo.ru/event/11156). Личные соревнования. Группы: МЖ-Элита.',
         type: 'SKI',
         fmt: 'лонг, спринт, марафон',
+        coord: [54.847027, 83.095444],
         cancelled: true,
         start: 'RUS_CUP'
     },
@@ -9333,13 +9325,15 @@ let fsorEvents = [
     },
     {
         id: 'MAJOR_20200416_1',
+        endReg: '2020-04-07 23:55',
         date: '2020-04-16',
         endDate: '2020-04-20',
         place: 'Волгоград',
+        reg: 'https://orgeo.ru/event/11792',
         name: 'Кубок России',
-        link: 'https://orgeo.ru/event/vlg2020sprint',
         info: 'Перенесён на 14–18 мая 2020 года, затем на неопределённый срок; Кубок России в Волгограде прошёл в апреле 2021 года. Группы: МЖ-Элита.',
         fmt: 'спринт, многодневный, общий старт',
+        coord: [48.718079, 44.504639],
         cancelled: true,
         start: 'RUS_CUP'
     },
@@ -9694,11 +9688,11 @@ let fsorEvents = [
         date: '2020-10-17',
         endDate: '2020-10-20',
         place: 'Бузулук, Оренбургская обл',
+        reg: 'https://orgeo.ru/event/13661',
         name: 'Чемпионат России',
         link: [
             'https://rufso.ru/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-27/',
             'https://ms.r52.ru/2020/10/17/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-2/',
-            'https://orgeo.ru/event/13661'
         ],
         fmt: 'лонг, классика, общий старт, эстафета 3х, марафон',
         coord: [52.76667, 52.26667],
@@ -9716,7 +9710,8 @@ let fsorEvents = [
             '19-Ж': 8401,
             '20-М': 8376,
             '20-Ж': 8409
-        }
+        },
+        endReg: '2020-10-15 01:00'
     },
     {
         id: 'MAJOR_20201017_2',
@@ -11230,9 +11225,9 @@ let fsorEvents = [
         date: '2021-12-17',
         endDate: '2021-12-19',
         place: 'Сочи, Краснодарский край',
+        reg: 'https://orgeo.ru/event/19161',
         name: 'Чемпионат России',
         link: [
-            'https://orgeo.ru/event/19161',
             'https://rufso.ru/%d0%bf%d0%b5%d1%80%d0%b5%d0%bd%d0%be%d1%81-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9-2/',
             'http://www.o-kuban.ru/'
         ],
@@ -11247,7 +11242,8 @@ let fsorEvents = [
         o_gps: {
             '17': 11587,
             '19': 11589
-        }
+        },
+        endReg: '2021-12-09 12:00'
     },
     {
         id: 'MAJOR_20211217_2',
@@ -11324,20 +11320,19 @@ let fsorEvents = [
         date: '2021-12-22',
         endDate: '2021-12-25',
         place: 'Златоуст, Челябинская обл',
+        reg: 'https://orgeo.ru/event/19360',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/19360',
-            'https://rufso.ru/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d0%b8-%d0%bf%d0%b5%d1%80%d0%b2%d0%b5%d0%bd%d1%81%d1%82%d0%b2%d0%be-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bb%d1%8b%d0%b6%d0%bd%d1%8b%d0%b5/'
-        ],
+        link: 'https://rufso.ru/чемпионат-и-первенство-россии-лыжные/',
         type: 'SKI',
         fmt: 'спринт, лонг, многодневная, эстафета 2х',
         bulletin: 'https://drive.google.com/file/d/19x4fXZXlykuVrAPRtBkLtUmBZUzn1xVL/view',
-        res: 'http://azvs-krsk.ru/assets/img/downloadFile/%D0%A7%D0%A0_%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D1%83%D1%81%D1%82_%D0%BB%D1%8B%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0.pdf',
+        res: 'azvs-krsk.ru/assets/img/downloadFile/ЧР_Златоуст_лыжная%20гонка.pdf',
         coord: [55.16667, 59.66667],
         start: 'SKI_RUS',
         o_gps: {
             '22': 11746
-        }
+        },
+        endReg: '2021-12-15 23:00'
     },
     {
         id: 'MAJOR_20211222_2',
@@ -11347,7 +11342,7 @@ let fsorEvents = [
         info: 'М: Владислав Киселев (Пермский край) - 1, Эдуард Хренников (Пермский край) - 2, Егор Зорин (Челябинская обл.) - 3; Ж: Марина Вяткина (Красноярский край) - 1, Полина Фролова (Красноярский край) - 2, Мария Кечкина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'спринт',
-        res: 'http://azvs-krsk.ru/assets/img/downloadFile/%D0%A7%D0%A0_%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D1%83%D1%81%D1%82_%D0%BB%D1%8B%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0.pdf',
+        res: 'azvs-krsk.ru/assets/img/downloadFile/ЧР_Златоуст_лыжная%20гонка.pdf',
         start: 'SKI_RUS'
     },
     {
@@ -12386,7 +12381,6 @@ let fsorEvents = [
         endDate: '2022-11-14',
         place: 'Сочи, Краснодарский край',
         name: 'Кубок и Первенство России',
-        link: 'https://rufso.orgeo.ru/event/23187',
         info: 'Личные соревнования. Группы: МЖ-Элита, МЖ-14, 16, 18, 20. М: Дмитрий Масловский (Белгородская обл.) - 1, Михаил Кулешов (Воронежская обл.) - 2, Игорь Попов (Ленинградская обл.) - 3; Ж: Ольга Елизарова (Санкт-Петербург) - 1, Александра Войтова (Воронежская обл.) - 2, Анастасия Григорьева (Белгородская обл.) - 3.',
         fmt: 'спринт, общий старт, эстафета 2х, эстафета 4х',
         coord: [43.391121, 39.99379],
@@ -12414,10 +12408,7 @@ let fsorEvents = [
         endDate: '2022-12-13',
         place: 'Югорск, ХМАО',
         name: 'Кубок России',
-        link: [
-            'https://rufso.orgeo.ru/event/24343',
-            'https://spacesports.ru/2022/12/21/%D0%B2-%D1%85%D0%B0%D0%BD%D1%82%D1%8B-%D0%BC%D0%B0%D0%BD%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%BC-%D0%B0%D0%B2%D1%82%D0%BE%D0%BD%D0%BE%D0%BC%D0%BD%D0%BE%D0%BC-%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B5/'
-        ],
+        link: 'https://spacesports.ru/2022/12/21/%D0%B2-%D1%85%D0%B0%D0%BD%D1%82%D1%8B-%D0%BC%D0%B0%D0%BD%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%BC-%D0%B0%D0%B2%D1%82%D0%BE%D0%BD%D0%BE%D0%BC%D0%BD%D0%BE%D0%BC-%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B5/',
         info: 'Личные соревнования. Группы: МЖ-Элита. Лыжная гонка-лонг-общий старт — М: Сергей Горланов (Хабаровский край) - 1, Владислав Киселев (Пермский край) - 2, Степан Малиновский (Вологодская обл.) - 3; Ж: Мария Кечкина (Пермский край) - 1, Татьяна Оборина (Пермский край) - 2, Александра Русакова (Респ. Карелия) - 3. Лыжная гонка-многодневная — М: Сергей Горланов (Хабаровский край) - 1, Владислав Киселев (Пермский край) - 2, Степан Малиновский (Вологодская обл.) - 3; Ж: Александра Русакова (Респ. Карелия) - 1, Мария Кечкина (Пермский край) - 2, Татьяна Оборина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'лонг, общий старт, многодневная, марафон',
@@ -12454,7 +12445,6 @@ let fsorEvents = [
         endDate: '2022-12-20',
         place: 'Югорск, ХМАО',
         name: 'Чемпионат России',
-        link: 'https://rufso.orgeo.ru/event/24366',
         info: 'Личные соревнования. Группы: МЖ-Элита. Сводного протокола многодневной гонки и результатов эстафеты 19.12 на orgeo нет. Лыжная гонка-лонг-общий старт — М: Сергей Горланов (Хабаровский край) - 1, Степан Малиновский (Вологодская обл.) - 2, Владислав Киселев (Пермский край) - 3; Ж: Александра Русакова (Респ. Карелия) - 1, Алена Трапезникова (Хабаровский край) - 2, Татьяна Оборина (Пермский край) - 3. Лыжная гонка-классика — М: Сергей Горланов (Хабаровский край) - 1, Александр Павленко (Пермский край) - 2, Степан Малиновский (Вологодская обл.) - 3; Ж: Александра Русакова (Респ. Карелия) - 1, Алена Трапезникова (Хабаровский край) - 2, Татьяна Оборина (Пермский край) - 3. Лыжная гонка-многодневная — М: Сергей Горланов (Хабаровский край) - 1, Александр Павленко (Пермский край) - 2, Николай Таран (Хабаровский край) - 3; Ж: Александра Русакова (Респ. Карелия) - 1, Татьяна Оборина (Пермский край) - 2, Алена Трапезникова (Хабаровский край) - 3. Лыжная гонка-лонг / многодневная — М: Степан Малиновский (Вологодская обл.) - 1, Эдуард Хренников (Пермский край) - 2, Артем Дорма (Челябинская обл.) - 3; Ж: Мария Кечкина (Пермский край) - 1, Александра Русакова (Респ. Карелия) - 2, Татьяна Оборина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'лонг, общий старт, классика, многодневная, эстафета 2х',
@@ -13699,13 +13689,12 @@ let fsorEvents = [
     },
     {
         id: 'MAJOR_20231214_1',
+        endReg: '2023-12-07 08:00',
         date: '2023-12-14',
         endDate: '2023-12-18',
         place: 'Горнозаводск, Пермский край',
+        reg: 'https://orgeo.ru/event/31033',
         name: 'Чемпионат России',
-        link: [
-            'https://orgeo.ru/event/31033'
-        ],
         type: 'SKI',
         fmt: 'спринт, лонг, многодневная, эстафета 2х',
         bulletin: 'https://orgeo.ru/files/event/file/31033_39eecb1261.pdf',
@@ -13894,19 +13883,17 @@ let fsorEvents = [
         date: '2024-01-15',
         endDate: '2024-01-19',
         place: 'Кыштым, Челябинская обл',
+        reg: 'https://orgeo.ru/event/30683',
         name: 'Чемпионат России',
-        link: [
-            'https://o-chel.ru/',
-            'https://orgeo.ru/event/30683',
-            'https://t.me/evseniaa/2638'
-        ],
+        link: ['https://o-chel.ru/', 'https://t.me/evseniaa/2638'],
         type: 'SKI',
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация',
         bulletin: 'https://orgeo.ru/files/event/file/30683_65d74ecb5a.pdf',
         res: 'https://rufso.orgeo.ru/files/event/file/30683_6fbb9d50cc.zip',
         coord: [55.7, 60.55],
         video: 'https://t.me/lamporient/3291',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        endReg: '2024-01-13 16:00'
     },
     {
         id: 'MAJOR_20240116_1',
@@ -14017,11 +14004,9 @@ let fsorEvents = [
         date: '2024-03-05',
         endDate: '2024-03-11',
         place: 'Иркутск',
+        reg: 'https://orgeo.ru/event/31850',
         name: 'Чемпионат России',
-        link: [
-            'https://vk.com/fso_irk',
-            'https://orgeo.ru/event/31850'
-        ],
+        link: 'https://vk.com/fso_irk',
         type: 'SKI',
         fmt: 'классика, лонг, эстафета 2х, эстафета 3х',
         res: 'https://orientdv.ru/wp-content/uploads/2024/03/ОФИЦИАЛЬНЫЕ-ПРОТОКОЛЫ.zip',
@@ -14038,7 +14023,8 @@ let fsorEvents = [
             '09-Ж': 18538,
             '10-М': 18552,
             '10-Ж': 18550
-        }
+        },
+        endReg: '2024-03-04 08:00'
     },
     {
         id: 'MAJOR_20240306_1',
@@ -14116,11 +14102,9 @@ let fsorEvents = [
         date: '2024-03-14',
         endDate: '2024-03-18',
         place: 'Семинский перевал, Алтай',
+        reg: 'https://orgeo.ru/event/33606',
         name: 'Чемпионат России',
-        link: [
-            'http://www.altaicompass.com',
-            'https://orgeo.ru/event/33606'
-        ],
+        link: 'http://www.altaicompass.com',
         type: 'SKI',
         fmt: 'классика, общий старт, марафон',
         bulletin: 'https://disk.yandex.ru/i/zdcpsaIR4Rp_7Q',
@@ -14130,7 +14114,8 @@ let fsorEvents = [
         o_gps: {
             '15': 18686,
             '17': 18685
-        }
+        },
+        endReg: '2024-03-12 18:00'
     },
     {
         id: 'MAJOR_20240315_1',
@@ -14403,12 +14388,10 @@ let fsorEvents = [
         date: '2024-06-27',
         endDate: '2024-07-01',
         place: 'Москва',
+        reg: 'https://orgeo.ru/event/36580',
         region: 'MSK',
         name: 'Чемпионат России',
-        link: [
-            'https://mosorient.ru/novosti/mtbo-msk/',
-            'https://orgeo.ru/event/36580'
-        ],
+        link: 'https://mosorient.ru/novosti/mtbo-msk/',
         type: 'VELO',
         fmt: 'эстафета 2х, общий старт',
         bulletin: 'https://mosorient.ru/wp-content/uploads/2024/06/mtbo_msk2024_bul3.pdf',
@@ -14621,13 +14604,9 @@ let fsorEvents = [
         date: '2024-09-03',
         endDate: '2024-09-09',
         place: 'Нижний Новгород',
+        reg: 'https://orgeo.ru/event/36999',
         name: 'Чемпионат России',
-        link: [
-            'https://vk.com/orientnino',
-            'https://orgeo.ru/event/36999',
-            'https://t.me/pahat_nelzya_otdyhat/131',
-            'https://t.me/pahat_nelzya_otdyhat/134'
-        ],
+        link: ['https://vk.com/orientnino', 'https://t.me/pahat_nelzya_otdyhat/131', 'https://t.me/pahat_nelzya_otdyhat/134'],
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         res: 'https://rufso.orgeo.ru/event/results/36999',
@@ -14643,7 +14622,8 @@ let fsorEvents = [
             '07-Ж': 20380,
             '08-М': 20450,
             '08-Ж': 20451
-        }
+        },
+        endReg: '2024-09-01 23:55'
     },
     {
         id: 'MAJOR_20240904_1',
@@ -14752,11 +14732,11 @@ let fsorEvents = [
         date: '2024-09-17',
         endDate: '2024-09-23',
         place: 'Слюдорудник, Кыштым, Челябинская обл',
+        reg: 'https://orgeo.ru/event/36257',
         name: 'Чемпионат России',
         link: [
             'https://o-chel.ru/competition/leto-2024/chempionat-rossii/',
-            'https://orgeo.ru/event/36257',
-            'https://ms.r52.ru/2024/09/21/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-12/',
+            'https://ms.r52.ru/2024/09/21/чемпионат-россии-по-спортивному-орие-12/',
             'https://t.me/kuleshow1/181',
             'https://t.me/kustolaz/130',
             'https://t.me/katya_bezhit/3',
@@ -14776,7 +14756,8 @@ let fsorEvents = [
             '18-Ж': 20531,
             '19-М': 20530,
             '19-Ж': 20543
-        }
+        },
+        endReg: '2024-09-16 15:00'
     },
     {
         id: 'MAJOR_20240918_1',
@@ -14914,11 +14895,9 @@ let fsorEvents = [
         date: '2024-10-02',
         endDate: '2024-10-07',
         place: 'Находка, Приморский край',
+        reg: 'https://orgeo.ru/event/34852',
         name: 'Чемпионат России',
-        link: [
-            'https://pkfso.ru/competition/chempionat-rossii-po-sportivnomu-orientirovaniyu-02-10-07-10-2024/',
-            'https://orgeo.ru/event/34852'
-        ],
+        link: 'https://pkfso.ru/competition/chempionat-rossii-po-sportivnomu-orientirovaniyu-02-10-07-10-2024/',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Дмитрий Наконечный (Калининградская обл.) - 2, Валентин Козявин (Приморский край) - 3; Ж: Ольга Шмайлова (Санкт-Петербург) - 1, Юлия Новикова (Новгородская обл.) - 2, Анастасия Рудная (Владимирская обл.) - 3.',
         fmt: 'многодневный',
         bulletin: 'https://pkfso.ru/wp-content/uploads/2024/04/info_CHempionat_RUS_Livadiya_-для-сайта.pdf',
@@ -14937,25 +14916,27 @@ let fsorEvents = [
             '05-Ж': 20699,
             '06-М': 20701,
             '06-Ж': 20700
-        }
+        },
+        endReg: '2024-09-30 10:00'
     },
     {
         id: 'MAJOR_20241017_1',
         date: '2024-10-17',
         endDate: '2024-10-21',
         place: 'Выползово, Рязанская обл',
+        reg: 'https://orgeo.ru/event/37240',
         name: 'Чемпионат России',
         link: [
             'https://vk.com/chr_2024',
-            'https://orgeo.ru/event/37240',
-            'https://ms.r52.ru/2024/10/18/%D1%87%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B8-%D0%B8-%D0%B2%D1%81%D0%B5%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%BE%D1%80-5/',
+            'https://ms.r52.ru/2024/10/18/чемпионат-россии-и-всероссийские-сор-5/',
             'https://t.me/kuleshow1/187'
         ],
         fmt: 'выбор, марафон',
         bulletin: 'https://orgeo.ru/files/event/file/37240_670d4cd069.pdf',
         res: 'https://rufso.orgeo.ru/event/results/37240',
         coord: [54.52232, 40.18184],
-        start: 'RUS'
+        start: 'RUS',
+        endReg: '2024-10-09 20:00'
     },
     {
         id: 'MAJOR_20241018_1',
@@ -14993,18 +14974,19 @@ let fsorEvents = [
         date: '2024-11-01',
         endDate: '2024-11-05',
         place: 'Майкоп, Адыгея',
+        reg: 'https://orgeo.ru/event/37314',
         name: 'Чемпионат России',
         link: [
             'https://fso-ra.ucoz.ru/news/chempionat_rossii_vserossijskie_sorevnovanija_festival_fso_respubliki_adygeja/2024-10-31-480',
-            'https://orgeo.ru/event/37314',
-            'https://ms.r52.ru/2024/11/02/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-13/'
+            'https://ms.r52.ru/2024/11/02/чемпионат-россии-по-спортивному-орие-13/'
         ],
         fmt: 'классика, общий старт, лонг, общий старт',
         bulletin: 'https://orgeo.ru/files/event/file/37314_d1c5607978.pdf',
         res: 'https://disk.yandex.ru/d/s9cCBbZ0nlJV5w',
         coord: [44.611, 40.111],
         photo: 'https://disk.yandex.ru/d/UuL3B-SQLiG6jA',
-        start: 'RUS'
+        start: 'RUS',
+        endReg: '2024-10-22 23:55'
     },
     {
         id: 'MAJOR_20241102_1',
@@ -15103,10 +15085,10 @@ let fsorEvents = [
         date: '2024-12-12',
         endDate: '2024-12-16',
         place: 'Томск',
+        reg: 'https://orgeo.ru/event/38693',
         name: 'Чемпионат России',
         link: [
             'https://orient.tomsk.ru/',
-            'https://orgeo.ru/event/38693',
             'https://t.me/evseniaa/2941',
             'https://t.me/ksyushaorient/3595'
         ],
@@ -15124,7 +15106,8 @@ let fsorEvents = [
             '14-Ж': 21268,
             '15-М': 21270,
             '15-Ж': 21271
-        }
+        },
+        endReg: '2024-12-10 17:00'
     },
     {
         id: 'MAJOR_20241213_1',
