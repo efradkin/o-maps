@@ -16,6 +16,8 @@ sync_calendar.py — получение и обновление записей �
             МСК и Самара (только местные), будущие и прошедшие события; собрания, лекции и
             семинары пропускаются; из подраздела Самары — только старты в
             Самарской области (там бывают и соседние регионы);
+            Лыжные гонки и лыжероллеры (skiing), только СПб/ЛО: calendar-ski.js,
+            type SK_RACE, ссылка в reg, сопоставление также с записями O-Time.
   otime     reg.o-time.ru: календарь будущих соревнований и результаты прошедших;
             только лыжные соревнования, только в skiEvents файла calendar-ski.js;
             каждая страница соревнования (новый /race/ID или старый /start.php?event=ID) — отдельный старт; сначала ищется точный o_time ID,
@@ -363,7 +365,7 @@ OTIME_BLACKLIST_RULES = (
 EXTRA_CA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra_ca.pem')
 ORGEO_REGIONS = ['spb', 'lenobl', 'moscow+mosobl', 'samara']
 # В Orgeo это самостоятельные категории спорта; одной «Ориентировки» недостаточно.
-ORGEO_TYPES = ('orienteering', 'rogaining')
+ORGEO_TYPES = ('orienteering', 'rogaining', 'skiing')
 ORGEO_SKIP_LEVEL = {'Собрания, лекции, коференции'}
 ORGEO_NATIONAL_LEVEL = {'Всероссийские ФСОР'}
 SEMINAR = re.compile(r'семинар', re.I)
@@ -420,7 +422,7 @@ NOAUTO_TYPES = OG.NOAUTO_TYPES
 NEW_ORDER = ['id', 'date', 'endDate', 'name', 'start', 'place', 'type', 'fmt', 'coord',
              'o_site', 'reg', 'endReg', 'bulletin', 'owner']
 SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord',
-                 'o_time', 'link', 'reg', 'endReg', 'owner', 'start', 'price', 'map']
+                 'o_time', 'link', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
 # после какого поля вставлять новое поле существующей записи (первое найденное)
 ANCHORS = {
     'endDate': ['date'], 'name': ['endDate', 'date'], 'place': ['name'],
@@ -1905,6 +1907,7 @@ class OrgeoEvent:
         self.region = self.addr = None
         self.coord = self.fmt = None
         self.typ = None
+        self.link = self.owner = self.start = self.price = None
         self.cands, self.osite_refs, self.endreg = [], [], []
         self.page = self.error = None
         self.recs = []
@@ -1976,6 +1979,11 @@ class OrgeoEvent:
             html.unescape(x) for x in re.findall(r'o-site\.spb\.ru/race\.php\?id=([^&"\'#\s<>]+)', page)))
         self.cands = bulletins(page, final)
         self.endreg = FE.SITES[0]['find'](page)
+        if 'skiing' in self.sports or (not self.sports and re.search(
+                r'Лыжные гонки, лыжероллеры', clean(page), re.I)):
+            self.sports.add('skiing')
+            self.typ = 'SK_RACE'
+            parse_orgeo_ski(self, page, final, disc)
 
 
 PLACE_DATE = re.compile(r'\b\d{1,2}(?:-\d{1,2})?[./]\d{1,2}(?:[./]\d{2,4})?\b|'
@@ -2011,7 +2019,7 @@ def orgeo_list(fetcher, scope, rep):
     today = dt.date.today()
     jobs = []
     for sport in ORGEO_TYPES:
-        for reg in ORGEO_REGIONS:
+        for reg in (('spb', 'lenobl') if sport == 'skiing' else ORGEO_REGIONS):
             base = 'type/' + sport + '%s/region/' + reg + '/no_national/true'
             if scope.kind == 'years':
                 for y in scope.years:
@@ -2201,7 +2209,7 @@ def word_pool(cal, region, scope):
     """Записи, которые можно сопоставлять по словам."""
     out = []
     for r in cal.recs:
-        if not r.d0 or (r.d1 - r.d0).days > UMBRELLA_DAYS or r.cf.name in NOAUTO_FILES:
+        if not r.d0 or (r.d1 - r.d0).days > UMBRELLA_DAYS or r.cf.name in NOAUTO_FILES or r.cf.name == 'calendar-ski.js':
             continue
         if not scope.hits(r.d0, r.d1):
             continue
@@ -2216,7 +2224,7 @@ def link_osite(cal, events, orgeo_events, rep, scope):
     """Сопоставить события o-site с записями; создать новые записи."""
     back = defaultdict(set)          # o_site -> события orgeo, ведущие на эту страницу
     for e in orgeo_events.values():
-        if e.page:
+        if e.page and 'skiing' not in e.sports:
             for x in e.osite_refs:
                 back[x] |= e.refs
     by_osite = defaultdict(list)
@@ -2339,7 +2347,7 @@ def link_orgeo(cal, events, rep, scope):
     pools = {x: word_pool(cal, x, scope) for x in ('SPB', 'MSK', 'SAMARA')}
     claims = defaultdict(list)
     for ev in events.values():
-        if not ev.page:
+        if not ev.page or 'skiing' in ev.sports:
             continue
         direct = list(dict.fromkeys(r for ref in ev.refs for r in by_ref.get(ref, [])))
         same_day = [r for r in direct if r.d0 and ev.d0 and r.d0 == ev.d0 and r.d1 == ev.d1]
@@ -2402,7 +2410,7 @@ def link_orgeo(cal, events, rep, scope):
         ev.recs.append(r)
     # новые записи
     for ev in events.values():
-        if ev.recs or not ev.page or not ev.d0 or not scope.hits(ev.d0, ev.d1):
+        if 'skiing' in ev.sports or ev.recs or not ev.page or not ev.d0 or not scope.hits(ev.d0, ev.d1):
             continue
         if ev.level in ORGEO_SKIP_LEVEL or SEMINAR.search(ev.name or ''):
             continue
@@ -2526,7 +2534,7 @@ def merge(cal, osite_events, rep, scope):
                 else:
                     r.set('endReg', deadline, tag_og)
         # даты
-        if not r.new and r.d0:
+        if not r.new and r.d0 and r.cf.name != 'calendar-ski.js':
             src = None
             if ev and not series:
                 src, tag = (ev.d0, ev.d1), tag_os
@@ -3221,7 +3229,7 @@ def otime_similar_records(cal, ev, records):
     return out
 
 
-def otime_unlinked_match(cal, ev, records, rep):
+def otime_unlinked_match(cal, ev, records, rep, source='O-Time'):
     """Найти уже существующую запись без o_time по дате, месту и названию.
 
     Записи, уже связанные с любой другой страницей O-Time, исключаются:
@@ -3245,9 +3253,11 @@ def otime_unlinked_match(cal, ev, records, rep):
     candidates = []
     for record in records:
         # Fuzzy matching применяем ТОЛЬКО к ещё не связанным с O-Time записям.
-        if otime_ids(record.get('o_time')):
+        if source == 'O-Time' and otime_ids(record.get('o_time')):
             continue
         if not record.d0 or record.d0 != ev.d0:
+            continue
+        if (source != 'O-Time' or any(orgeo_ref(u) for u in aslist(record.get('reg')) if isinstance(u, str))) and ski_technique_conflict(ev.name, ev.fmt, record.get('name'), record.get('fmt')):
             continue
         old_name = otime_name_tokens(record.get('name') or '')
         old_place = OG.toks(record.get('place') or '')
@@ -3279,9 +3289,9 @@ def otime_unlinked_match(cal, ev, records, rep):
             seen.add(record.id)
             ambiguous.append(record)
     rep.manual(
-        'O-Time %s «%s»: найдены похожие, ещё не связанные с O-Time записи, '
+        '%s %s «%s»: найдены похожие, ещё не связанные с этим источником записи, '
         'но совпадение неоднозначно; новая запись не создана: %s' % (
-            ev.id, ev.name or '',
+            source, ev.id, ev.name or '',
             '; '.join('%s %s «%s» (%s)' % (
                 r.id, r.get('date') or '?', r.get('name') or '',
                 r.get('place') or '?') for r in ambiguous)
@@ -3633,6 +3643,131 @@ class OTimeEvent:
         self.owner = tags.get('owner')
         self.start = tags.get('start')
         self.link, _ = otime_clean_links(self.owner, self.link, self.start)
+
+
+def ski_technique_conflict(name1, fmt1, name2, fmt2):
+    def styles(name, fmt):
+        text = ' '.join(x for x in (name, fmt) if isinstance(x, str))
+        out = set()
+        if re.search(r'\bклассик|\bклассич|\(\s*(?:КЛ\s*\)|класс\.)', text, re.I):
+            out.add('classic')
+        if re.search(r'\bсвободн|\bконьков|\(\s*(?:СВ\s*\)|своб\.|св\.)', text, re.I):
+            out.add('skate')
+        return out
+    a, b = styles(name1, fmt1), styles(name2, fmt2)
+    return bool(a and b and not a & b)
+
+
+def parse_orgeo_ski(ev, page, final, disciplines):
+    """Лыжный формат из программы, групп и краткого описания Orgeo."""
+    # Не используем всю страницу: расстояния до места старта и рекламные
+    # ссылки не являются дистанциями соревнований.
+    groups = re.search(r'Участвующие группы(.*?)(?:Информация|</body>)', page, re.I | re.S)
+    group_text = clean(groups.group(1)) if groups else ''
+    desc = re.findall(r'<meta\b[^>]*name=["\']description["\'][^>]*content=["\']([^"\']*)', page, re.I)
+    # В программе встречаются «Старт на дистанции 50 км» без слова «гонка».
+    program = re.search(r'Программа мероприятий(.*?)(?:Место проведения|Участвующие группы|Информация)', page, re.I | re.S)
+    program_text = clean(program.group(1)) if program else ''
+    text = ' '.join([ev.name or '', *disciplines, program_text, group_text, *map(html.unescape, desc)])
+    text = re.sub(r'(?<=\d)\s*километр\w*', ' км', text, flags=re.I)
+    distances = list(dict.fromkeys(otime_distance_value(m) for m in OTIME_DISTANCE.finditer(text)))
+    # «50, 30, 20 км» — единица измерения относится ко всему списку.
+    for m in re.finditer(r'(?<![\d.,])((?:\d+(?:[.,]\d+)?\s*,\s+)+\d+(?:[.,]\d+)?)\s*км\b', text, re.I):
+        for number in re.split(r',\s+', m.group(1)):
+            value = ('%.3f' % float(number.strip().replace(',', '.'))).rstrip('0').rstrip('.')
+            if value not in distances:
+                distances.append(value)
+    distances.sort(key=lambda x: (0, -float(x)) if re.fullmatch(r'\d+(?:\.\d+)?', x) else (1, x))
+    classic = bool(re.search(r'\(\s*(?:КЛ\s*\)|класс\.)|\bклассич|\bклассика', text, re.I))
+    skate = bool(re.search(r'\(\s*(?:СВ\s*\)|своб\.|св\.)|\bсвободн|\bконьков', text, re.I))
+    technique = 'классика' if classic and not skate else 'свободный' if skate and not classic else None
+    parts = [', '.join(distances) + (' ' + technique if technique else '')] if distances else ([technique] if technique else [])
+    if re.search(r'\(\s*эст\.\s*\)|\bэстафет', text, re.I) and not any('эстафета' in x for x in parts):
+        parts.append('эстафета')
+    if not parts and ev.fmt:
+        parts.append(ev.fmt)
+    ev.fmt = ', '.join(parts) or None
+    # Только явные ссылки «Сайт соревнований» / «Сайт организатора».
+    links = []
+    for href, label in re.findall(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', page, re.I | re.S):
+        if not re.search(r'сайт (?:соревнований|организатора|мероприятия)', clean(label), re.I):
+            continue
+        url = urllib.parse.urljoin(final, html.unescape(href))
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme in ('http', 'https') and parsed.hostname not in ('orgeo.ru', 'www.orgeo.ru') and url not in links:
+            links.append(url)
+    ev.link = compact_values(links)
+    tags = otime_tags(ev)
+    ev.owner, ev.start = tags.get('owner'), tags.get('start')
+    # Цена — только из раздела групп/тарифов, не из всей страницы.
+    amounts = [float(m.group(1).replace(' ', '').replace('\xa0', '').replace(',', '.'))
+               for m in OTIME_MONEY.finditer(group_text)]
+    if amounts:
+        ev.price = int(any(x > 0 for x in amounts))
+
+
+def link_orgeo_ski(cal, events, rep, scope):
+    """Лыжные старты Orgeo: отдельный пул calendar-ski.js, reg вместо o_time."""
+    fn = 'calendar-ski.js'
+    records = [r for r in cal.recs if r.cf.name == fn]
+    for ev in sorted(events.values(), key=lambda e: (e.d0 or dt.date.min, e.id)):
+        if 'skiing' not in ev.sports or not ev.page or not ev.d0 or not scope.hits(ev.d0, ev.d1):
+            continue
+        if ev.level in ORGEO_SKIP_LEVEL or SEMINAR.search(ev.name or ''):
+            continue
+        tag = 'orgeo ski %s %s «%s»' % (ev.id, ev.d0, ev.name)
+        # Списки региона содержат и соседние регионы; нужна подтверждённая область.
+        if ev.addr not in SPB_REGIONS | {'Ленинградская', 'Ленинградская область'}:
+            if rep.verbose:
+                rep.notnew.append(tag + ': место проведения — %s' % (ev.addr or '?'))
+            continue
+        if ev.refs & cal.ignored.orgeo:
+            rep.ignored.append(tag)
+            continue
+        if fn not in cal.files or cal.files[fn].error or not re.search(
+                r'\b(?:let|const|var)\s+skiEvents\s*=\s*\[', cal.files[fn].text):
+            rep.notnew.append(tag + ': нет доступного ' + fn)
+            continue
+        def refs(r):
+            return {ORGEO_ALIAS.get(x, x) for u in aslist(r.get('reg')) + aslist(r.get('link'))
+                    if isinstance(u, str) for x in [orgeo_ref(u)] if x}
+        direct = [r for r in records if refs(r) & ev.refs]
+        if len(direct) > 1:
+            rep.manual(tag + ': несколько записей с этой ссылкой Orgeo')
+            continue
+        if direct:
+            r = direct[0]
+            if not r.d0 or not scope.hits(r.d0, r.d1):
+                continue
+        else:
+            if re.search(r'отмен', ev.name or '', re.I) or ev.level in ORGEO_NATIONAL_LEVEL:
+                continue
+            pool = [r for r in records if not refs(r)]
+            r, how = otime_unlinked_match(cal, ev, pool, rep, source='Orgeo ski')
+            if how == 'ambiguous':
+                continue
+            if r is None:
+                if not ev.name or not ev.place:
+                    rep.notnew.append(tag + ': не найдено название или место')
+                    continue
+                r = cal.new_record(fn, dict(date=ev.d0.isoformat(),
+                    endDate=ev.d1.isoformat() if ev.d1 != ev.d0 else None,
+                    name=ev.name, type='SK_RACE'), tag)
+                records.append(r)
+        r.orgeo.append(ev)
+        ev.recs.append(r)
+        append_record_reg(r, [ev.url()], tag)
+        for key in ('owner', 'start', 'price'):
+            val = getattr(ev, key)
+            if val is not None and (r.get(key) in (None, '') or key == 'price' and r.get(key) == -1):
+                r.set(key, val, tag)
+        links = list(aslist(r.get('link')))
+        for url in aslist(ev.link):
+            if url not in links:
+                links.append(url)
+        cleaned, _ = otime_clean_links(r.get('owner'), compact_values(links), r.get('start'))
+        if cleaned != r.get('link'):
+            r.set('link', cleaned, tag)
 
 
 def otime_results_list(fetcher, scope, rep):
@@ -4300,6 +4435,8 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
         link_osite(cal, osite_events, orgeo_events, rep, scope)
     if 'orgeo' in steps:
         link_orgeo(cal, orgeo_events, rep, scope)
+    if 'orgeo' in steps:
+        link_orgeo_ski(cal, orgeo_events, rep, scope)
     merge(cal, osite_events, rep, scope)
     if 'reskeep' in steps:
         rk = reskeep_list(fetcher, rep)

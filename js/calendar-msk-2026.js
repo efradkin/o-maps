@@ -4184,9 +4184,11 @@ let mskEvents2026 = [
         date: "2026-12-10",
         name: "Открытая тренировка",
         place: "Усадьба Михалково",
+        reg: "https://orgeo.ru/event/57236",
         type: "ORIENT",
         coord: [55.842426, 37.520948],
-        owner: "MLKHT"
+        owner: "MLKHT",
+        bulletin: "https://docs.google.com/document/d/1-PORA_PBNAYSEFeNeGIMK5MEvICFtb_xeVIQMc3EbD8/edit?usp=sharing"
     },
     {
         id: 'MSK_20261212_1',
