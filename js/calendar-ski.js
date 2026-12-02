@@ -17,8 +17,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '9, 5.4 классика',
         o_time: 25036,
-        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
-        owner: 'KLLG'
+        owner: ['KLLG', 'FLG_SPB']
     },
     {
         id: 'SKI_20250106_1',
@@ -26,8 +25,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга (спринт КЛ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25171,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25171
     },
     {
         id: 'SKI_20250106_2',
@@ -35,8 +34,8 @@ let skiEvents = [
         name: 'Чемпионат Санкт-Петербурга (спринт КЛ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25170,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25170
     },
     {
         id: 'SKI_20250106_3',
@@ -46,7 +45,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6.4, 3.2, 1.8, 1, 0.5',
         o_time: 25046,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
         owner: 'GARBOLOVO'
     },
     {
@@ -57,7 +55,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '4.5, 3',
         o_time: 25104,
-        link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
         owner: 'MASS_SPORT'
     },
     {
@@ -67,8 +64,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10 свободный',
-        o_time: 25169,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25169
     },
     {
         id: 'SKI_20250108_2',
@@ -77,8 +74,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 5',
-        o_time: 25105,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg']
+        owner: 'KLLG',
+        o_time: 25105
     },
     {
         id: 'SKI_20250109_1',
@@ -95,8 +92,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга (спринт СВ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25173,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25173
     },
     {
         id: 'SKI_20250112_1',
@@ -105,8 +102,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 5, 3 свободный',
-        o_time: 25172,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25172
     },
     {
         id: 'SKI_20250115_1',
@@ -133,7 +130,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3, 1 свободный',
         o_time: 25072,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -152,8 +148,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '3 классика',
-        o_time: 25206,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25206
     },
     {
         id: 'SKI_20250118_2',
@@ -163,7 +159,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 3',
         o_time: 25079,
-        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/',
         start: 'SPORTDRIVE'
     },
     {
@@ -194,7 +190,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5',
         o_time: 25050,
-        link: 'https://vk.com/sport_v_garbolovo',
         owner: 'GARBOLOVO'
     },
     {
@@ -212,8 +207,8 @@ let skiEvents = [
         name: 'Региональные соревнования "Спринт на Неве"',
         place: 'Крестовский остров',
         type: 'SK_RACE',
-        o_time: 25219,
-        link: ['https://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25219
     },
     {
         id: 'SKI_20250126_1',
@@ -221,8 +216,8 @@ let skiEvents = [
         name: 'Региональные соревнования "Олимпийские надежды" (Спринт)',
         place: 'Крестовский остров',
         type: 'SK_RACE',
-        o_time: 25207,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25207
     },
     {
         id: 'SKI_20250126_2',
@@ -232,7 +227,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '26, 12.8, 5, 1.3',
         o_time: 25061,
-        link: ['https://www.multsport.ru/starts/orehovo-12km25/rules.html', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/orehovo-12km25/rules.html',
         owner: 'MULTSPORT'
     },
     {
@@ -243,7 +238,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10, 4.5 свободный',
         o_time: 25037,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -254,7 +248,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10, 5, 4.5 классика',
         o_time: 25038,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -265,7 +258,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1 свободный',
         o_time: 25073,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -331,7 +323,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5',
         o_time: 25236,
-        link: ['http://xn--f1aeajlgnja8g0b.xn--p1ai/', 'https://vk.com/flgspb']
+        link: 'http://xn--f1aeajlgnja8g0b.xn--p1ai/',
+        owner: 'FLG_SPB'
     },
     {
         id: 'SKI_20250208_4',
@@ -341,7 +334,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 3',
         o_time: 25081,
-        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-orekhovo-cup-2025/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-orekhovo-cup-2025/',
         start: 'SPORTDRIVE'
     },
     {
@@ -352,7 +345,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '49, 28, 14',
         o_time: 25051,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
         owner: 'GARBOLOVO'
     },
     {
@@ -383,8 +375,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 6, 4.5, 4 свободный',
         o_time: 25039,
-        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
-        owner: 'KLLG'
+        owner: ['KLLG', 'FLG_SPB']
     },
     {
         id: 'SKI_20250212_1',
@@ -394,7 +385,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3, 1 классика',
         o_time: 25074,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -434,7 +424,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '14, 7, 3, 1, 0.5 свободный',
         o_time: 25052,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
         owner: 'GARBOLOVO'
     },
     {
@@ -464,8 +453,8 @@ let skiEvents = [
         place: 'г. Зеленогорск',
         type: 'SK_RACE',
         fmt: '5, 3',
-        o_time: 25223,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25223
     },
     {
         id: 'SKI_20250222_1',
@@ -483,8 +472,8 @@ let skiEvents = [
         place: 'п. Парголово, стадион СШОР по ЛВС',
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1 классика',
-        o_time: 25256,
-        link: ['http://ski-spb.ru', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25256
     },
     {
         id: 'SKI_20250222_3',
@@ -501,8 +490,8 @@ let skiEvents = [
         place: 'г. Выборг',
         type: 'SK_RACE',
         fmt: '30, 10, 5, 1, 0.5',
-        o_time: 25053,
-        link: 'https://vk.com/vyborgmarathon'
+        start: 'VYBORG_SKI',
+        o_time: 25053
     },
     {
         id: 'SKI_20250223_1',
@@ -543,7 +532,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 12.5 классика',
         o_time: 25054,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
         owner: 'GARBOLOVO'
     },
     {
@@ -554,7 +542,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10, 5, 1 свободный',
         o_time: 25075,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -563,8 +550,8 @@ let skiEvents = [
         name: 'Региональные соревнования "Олимпийские надежды" (ЭСТ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25265,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25265
     },
     {
         id: 'SKI_20250301_1',
@@ -594,7 +581,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '28, 14, 5, 1.2 свободный',
         o_time: 25062,
-        link: ['https://www.multsport.ru/starts/oreh-ski-2025/', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/oreh-ski-2025/',
         owner: 'MULTSPORT'
     },
     {
@@ -614,7 +601,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '28, 14, 5, 1.3 классика',
         o_time: 25063,
-        link: ['https://www.multsport.ru/starts/oreh-ski-2025/', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/oreh-ski-2025/',
         owner: 'MULTSPORT'
     },
     {
@@ -624,8 +611,8 @@ let skiEvents = [
         place: 'г. Зеленогорск',
         type: 'SK_RACE',
         coord: [60.195194, 29.717516],
-        o_time: 25293,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25293
     },
     {
         id: 'SKI_20250305_1',
@@ -643,7 +630,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1 классика',
         o_time: 25076,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -654,7 +640,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 10, 5',
         o_time: 25083,
-        link: ['https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/',
         start: 'SPORTDRIVE'
     },
     {
@@ -704,8 +690,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '20, 15, 10, 5 свободный',
-        o_time: 25305,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25305
     },
     {
         id: 'SKI_20250311_2',
@@ -723,8 +709,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга (см. эстафеты)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25279,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25279
     },
     {
         id: 'SKI_20250313_1',
@@ -732,8 +718,8 @@ let skiEvents = [
         name: 'Чемпионат Санкт-Петербурга (Спринт СВ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25311,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25311
     },
     {
         id: 'SKI_20250314_1',
@@ -742,8 +728,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '20, 15 свободный',
-        o_time: 25280,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25280
     },
     {
         id: 'SKI_20250315_1',
@@ -761,8 +747,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '3 свободный',
-        o_time: 25281,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25281
     },
     {
         id: 'SKI_20250315_3',
@@ -782,7 +768,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1',
         o_time: 25301,
-        link: ['https://ski-spb.ru/', 'https://vk.com/shkrsl']
+        link: 'https://vk.com/shkrsl',
+        owner: 'FLG_SPB'
     },
     {
         id: 'SKI_20250318_1',
@@ -801,7 +788,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3, 1 свободный',
         o_time: 25077,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -812,7 +798,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '51, 34, 13, 3, 0.4 свободный',
         o_time: 25064,
-        link: ['https://www.multsport.ru/starts/ski-marathon-nut-2025/rules.html', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/ski-marathon-nut-2025/rules.html',
         owner: 'MULTSPORT'
     },
     {
@@ -823,8 +809,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 4.5 классика',
         o_time: 25060,
-        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
-        owner: 'KLLG'
+        owner: ['KLLG', 'FLG_SPB']
     },
     {
         id: 'SKI_20250323_1',
@@ -834,7 +819,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3, 1 свободный',
         o_time: 25078,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -845,7 +829,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5',
         o_time: 25056,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
         owner: 'GARBOLOVO'
     },
     {
@@ -855,8 +838,8 @@ let skiEvents = [
         place: 'УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 7.5, 4 свободный',
-        o_time: 25304,
-        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg']
+        owner: ['FLG_SPB', 'KLLG'],
+        o_time: 25304
     },
     {
         id: 'SKI_20250531_1',
@@ -866,7 +849,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '4.5, 3, 1.5',
         o_time: 25414,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -877,7 +859,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 4.5, 3, 1.5',
         o_time: 25459,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -888,7 +869,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5, 4',
         o_time: 25411,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -898,8 +878,8 @@ let skiEvents = [
         place: 'Дворцовая площадь',
         type: 'SK_RACE',
         fmt: '3',
-        o_time: 25392,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25392
     },
     {
         id: 'SKI_20250809_1',
@@ -908,7 +888,6 @@ let skiEvents = [
         place: 'п. Пески',
         type: 'SK_RACE',
         o_time: 25504,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -919,7 +898,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5',
         o_time: 25505,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -930,7 +908,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10, 7.5, 5, 3',
         o_time: 25412,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -940,8 +917,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '2, 1',
-        o_time: 25570,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25570
     },
     {
         id: 'SKI_20250924_1',
@@ -950,8 +927,8 @@ let skiEvents = [
         place: 'п. Токсово УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '3',
-        o_time: 25571,
-        link: 'https://vk.com/club_llg'
+        owner: 'KLLG',
+        o_time: 25571
     },
     {
         id: 'SKI_20250925_1',
@@ -960,8 +937,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '3, 1.5',
-        o_time: 25600,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25600
     },
     {
         id: 'SKI_20250927_1',
@@ -969,8 +946,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга по лыжным гонкам (Cпринт КЛ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25573,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25573
     },
     {
         id: 'SKI_20250927_2',
@@ -978,8 +955,8 @@ let skiEvents = [
         name: 'Чемпионат Санкт-Петербурга по лыжным гонкам (Спринт КЛ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25572,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25572
     },
     {
         id: 'SKI_20250928_1',
@@ -988,8 +965,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10 свободный',
-        o_time: 25609,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25609
     },
     {
         id: 'SKI_20250928_2',
@@ -998,8 +975,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10, 7.5 свободный',
-        o_time: 25608,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25608
     },
     {
         id: 'SKI_20250929_1',
@@ -1007,8 +984,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга по лыжным гонкам (Спринт КЛ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 25610,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25610
     },
     {
         id: 'SKI_20251002_1',
@@ -1027,7 +1004,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5',
         o_time: 25588,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -1038,7 +1014,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '3.75, 2.5, 1 свободный',
         o_time: 25632,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -1076,8 +1051,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10, 5 классика',
-        o_time: 25641,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25641
     },
     {
         id: 'SKI_20251227_1',
@@ -1087,7 +1062,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5 свободный',
         o_time: 25636,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -1106,8 +1080,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10 классика',
-        o_time: 25645,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25645
     },
     {
         id: 'SKI_20251229_1',
@@ -1116,8 +1090,8 @@ let skiEvents = [
         place: 'УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5 свободный',
-        o_time: 25644,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 25644
     },
     {
         id: 'SKI_20260104_1',
@@ -1135,8 +1109,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга (спринт СВ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 26049,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26049
     },
     {
         id: 'SKI_20260105_2',
@@ -1144,8 +1118,8 @@ let skiEvents = [
         name: 'Чемпионат Санкт-Петербурга (Спринт СВ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 26047,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26047
     },
     {
         id: 'SKI_20260106_1',
@@ -1154,8 +1128,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10 свободный',
-        o_time: 26048,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26048
     },
     {
         id: 'SKI_20260106_2',
@@ -1165,7 +1139,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1.3',
         o_time: 25629,
-        link: ['https://www.multsport.ru/starts/orehovo-open26/rules.html', 'https://vk.com/multsport', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/orehovo-open26/rules.html',
         owner: 'MULTSPORT'
     },
     {
@@ -1176,7 +1150,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '4.5, 3',
         o_time: 26155,
-        link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
         owner: 'MASS_SPORT'
     },
     {
@@ -1186,8 +1159,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 5, 4, 1 свободный',
-        o_time: 26134,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg']
+        owner: 'KLLG',
+        o_time: 26134
     },
     {
         id: 'SKI_20260108_1',
@@ -1195,8 +1168,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга (Спринт СВ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 26050,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26050
     },
     {
         id: 'SKI_20260109_1',
@@ -1205,8 +1178,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 5, 3 свободный',
-        o_time: 26051,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26051
     },
     {
         id: 'SKI_20260110_1',
@@ -1225,7 +1198,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '5, 3, 1 классика',
         o_time: 26121,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -1235,8 +1207,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '3 классика',
-        o_time: 26052,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26052
     },
     {
         id: 'SKI_20260114_1',
@@ -1264,7 +1236,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 3',
         o_time: 26045,
-        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/',
         start: 'SPORTDRIVE'
     },
     {
@@ -1275,7 +1247,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5',
         o_time: 26103,
-        link: ['https://vk.com/sport_v_garbolovo', 'https://t.me/nashatrassa'],
         owner: 'GARBOLOVO'
     },
     {
@@ -1293,8 +1264,8 @@ let skiEvents = [
         name: 'Региональные соревнования "Олимпийские надежды" (Спринт)',
         place: 'Крестовский остров',
         type: 'SK_RACE',
-        o_time: 26053,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26053
     },
     {
         id: 'SKI_20260120_1',
@@ -1302,8 +1273,8 @@ let skiEvents = [
         name: 'Региональные соревнования "Спринт на Неве"',
         place: 'Крестовский остров',
         type: 'SK_RACE',
-        o_time: 26054,
-        link: ['https://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26054
     },
     {
         id: 'SKI_20260121_1',
@@ -1313,7 +1284,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5, 1 свободный',
         o_time: 26122,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -1339,7 +1309,6 @@ let skiEvents = [
         fmt: '15, 10, 5 классика<br/>15М классика<br/>10М, 10Ж классика<br/>5М, 5Ж классика',
         coord: [60.1792273, 30.5382775],
         o_time: 26214,
-        link: 'https://vk.com/club_llg',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -1353,7 +1322,6 @@ let skiEvents = [
         fmt: '15, 10, 5 свободный<br/>15М свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный',
         coord: [60.1792273, 30.5382775],
         o_time: 26214,
-        link: 'https://vk.com/club_llg',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -1367,7 +1335,7 @@ let skiEvents = [
         fmt: '26, 12.8, 5,1 свободный',
         coord: [60.462416, 30.29462],
         o_time: 26203,
-        link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/orehovo-12km26/rules.html', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/orehovo-12km26/rules.html',
         owner: 'MULTSPORT',
         price: 1
     },
@@ -1388,8 +1356,8 @@ let skiEvents = [
         place: 'УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '15, 10, 5, 4.5 свободный',
-        o_time: 26136,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg']
+        owner: 'KLLG',
+        o_time: 26136
     },
     {
         id: 'SKI_20260125_5',
@@ -1461,8 +1429,8 @@ let skiEvents = [
         place: 'Зеленогорск, ул. Объездная, д.7',
         type: 'SK_RACE',
         fmt: '5, 3',
-        o_time: 26074,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26074
     },
     {
         id: 'SKI_20260131_3',
@@ -1497,8 +1465,8 @@ let skiEvents = [
         place: 'г. Зеленогорск',
         type: 'SK_RACE',
         coord: [60.196649, 29.71857],
-        o_time: 26076,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26076
     },
     {
         id: 'SKI_20260201_3',
@@ -1554,7 +1522,6 @@ let skiEvents = [
         fmt: '50, 25, 12.5 классика<br/>50М, 50Ж классика<br/>25М, 25Ж классика<br/>12.5М, 12.5Ж классика',
         coord: [60.338019, 30.500704],
         o_time: 26099,
-        link: ['https://vk.com/sport_v_garbolovo', 'http://trassa.garbolovo.info'],
         owner: 'GARBOLOVO',
         price: 1,
         map: 'garbolovo_zmeinoe_2022'
@@ -1634,7 +1601,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5 свободный<br/>10М (до50) свободный<br/>10Ж (до 50) свободный<br/>5М (>50), 5Ж (>50) свободный',
         coord: [60.1792273, 30.5382775],
-        link: 'https://vk.com/club_llg',
         owner: 'KLLG',
         price: 0,
         map: 'kavgolovo_1989'
@@ -1841,7 +1807,6 @@ let skiEvents = [
         fmt: '14, 7, 3, 1, 0.5 свободный<br/>14М, 14Ж свободный<br/>3М (11-14), 3Ж (11-14) свободный<br/>1М (7-10), 1Ж (7-10) свободный<br/>0.5М (5-6), 0.5Ж (5-6) свободный',
         coord: [60.338019, 30.500704],
         o_time: 26102,
-        link: ['https://vk.com/sport_v_garbolovo', 'http://trassa.garbolovo.info', 'https://t.me/nashatrassa'],
         owner: 'GARBOLOVO',
         price: 1,
         map: 'garbolovo_zmeinoe_2022'
@@ -1855,7 +1820,6 @@ let skiEvents = [
         fmt: '7.5, 5, 1 свободный<br/>7.5 (М>18) свободный<br/>5М (14-16), 5М (>60) свободный<br/>5Ж (14-16), 5Ж (>60) свободный<br/>1М (8-12), 1Ж (8-12) свободный',
         coord: [60.075954, 30.276791],
         o_time: 26123,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT',
         start: 'VYBORG_SKI',
         price: 1
@@ -1883,7 +1847,7 @@ let skiEvents = [
         fmt: '20, 10, 5, 3 свободный<br/>20М<br/>10М, 10Ж<br/>10М (15-16), 10Ж (15-16)<br/>5М, 5Ж<br/>5М (11-14), 5Ж (11-14)<br/>3М, 3Ж',
         coord: [60.462416, 30.29462],
         o_time: 26230,
-        link: ['https://vk.com/public207072134', 'https://sportdrivecompany.ru/lyzhnaya-gonka-orekhovo-cup-2025/'],
+        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-orekhovo-cup-2025/',
         start: 'SPORTDRIVE',
         price: 1
     },
@@ -1896,7 +1860,6 @@ let skiEvents = [
         fmt: '30, 10, 5, 1, 0.5 свободный<br/>30М, 30Ж свободный<br/>10М (16-18), 10 Ж(18) свободный<br/>5М, 5Ж свободный<br/>5М (12-14), 5Ж (12-16) свободный<br/>1М (до 12), 1Ж (до 12) свободный<br/>0.5М (до 12), 0.5Ж (до 12) свободный',
         coord: [60.745131, 28.748437],
         o_time: 26024,
-        link: 'https://vk.com/vyborgmarathon',
         start: 'VYBORG_SKI',
         price: 1
     },
@@ -1909,7 +1872,7 @@ let skiEvents = [
         fmt: '50, 30, 10, 5 свободный<br/>50М свободный<br/>30М, 30Ж свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный',
         coord: [60.153023, 30.55947],
         o_time: 26082,
-        link: ['https://vk.com/public207072134', 'https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/'],
+        link: 'https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/',
         start: 'SPORTDRIVE',
         price: 1,
         map: 'toksovo_krivoe_2014'
@@ -1923,7 +1886,6 @@ let skiEvents = [
         fmt: '20, 10, 5 классика<br/>20М классика<br/>10М (>60), Ж классика<br/>5М (>75), 5Ж (>60) классика',
         coord: [60.1792273, 30.5382775],
         o_time: 26137,
-        link: 'https://vk.com/club_llg',
         owner: 'KLLG',
         price: 1,
         map: 'kavgolovo_1989'
@@ -2018,7 +1980,7 @@ let skiEvents = [
         fmt: '10, 5, 1 свободный<br/>10М, 10Ж свободный<br/>5М, 5Ж свободный<br/>1М (до12), 1Ж (до 12) свободный',
         coord: [60.075954, 30.276791],
         o_time: 26034,
-        link: ['https://vk.com/mass_sport', 'https://hardadventure.ru/ski2026', 'https://vk.com/hardadventure', 'https://t.me/hardadventure_ru'],
+        link: ['https://hardadventure.ru/ski2026', 'https://vk.com/hardadventure', 'https://t.me/hardadventure_ru'],
         owner: 'MASS_SPORT',
         price: 1
     },
@@ -2029,7 +1991,6 @@ let skiEvents = [
         place: 'Орехово, новый лыжный стадион Мультиспорт',
         type: 'SK_RACE',
         fmt: '1.2 свободный',
-        link: 'https://vk.com/multsport',
         reg: 'https://www.multsport.ru/starts/oreh-ski-2026/registration.html',
         owner: 'MULTSPORT',
         price: 1
@@ -2056,7 +2017,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '28, 14, 5, 1.3 свободный<br/>28М, 28Ж свободный<br/>14М, 14Ж свободный<br/>5М (16-18), 5Ж (16-18) свободный<br/>5М (13-16), 5Ж (13-16) свободный<br/>1.3М (10-12), 1.3Ж (8-10) свободный<br/>1.3М (8-10), 1.3Ж (8-10) свободный',
         o_time: 26096,
-        link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/oreh-ski-2026/rules.html', 'https://t.me/mult_sport'],
+        link: 'https://www.multsport.ru/starts/oreh-ski-2026/rules.html',
         owner: 'MULTSPORT',
         price: 1
     },
@@ -2108,8 +2069,8 @@ let skiEvents = [
         fmt: '5, 3 свободный',
         type: 'SK_RACE',
         coord: [60.1792273, 30.5382775],
+        owner: 'FLG_SPB',
         o_time: 26059,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb'],
         price: -1,
         map: 'kavgolovo_1989'
     },
@@ -2149,7 +2110,6 @@ let skiEvents = [
         fmt: '50, 30, 10, 5 свободный<br/>50М свободный<br/>30М, 30Ж свободный<br/>10, 10Ж свободный<br/>10М (15-16), 10Ж (15-16) свободный<br/>5М, 5Ж свободный<br/>5М (11-12), 5Ж (11-12) свободный<br/>5М (13-14), 5Ж (13-14) свободный',
         coord: [60.462416, 30.29462],
         o_time: 26044,
-        link: 'https://vk.com/public207072134',
         start: 'SPORTDRIVE',
         price: 1
     },
@@ -2175,7 +2135,6 @@ let skiEvents = [
         fmt: '10, 7.5, 5 свободный<br/>10М (до50) свободный<br/>10Ж (до 50) свободный<br/>5М (>50), 5Ж (>50) свободный',
         coord: [60.1792273, 30.5382775],
         o_time: 26137,
-        link: 'https://vk.com/club_llg',
         owner: 'KLLG',
         price: 0,
         map: 'kavgolovo_1989'
@@ -2202,7 +2161,6 @@ let skiEvents = [
         fmt: '10, 5, 3, 1, 0.5 свободный<br/>10М, 10Ж свободный<br/>5М,5Ж свободный<br/>3М (11-14), 3Ж (11-14) свободный<br/>1М (8-10), 1Ж (8-10) свободный<br/>0.5М (5-6), 0.5Ж (5-6) свободный',
         coord: [60.338019, 30.500704],
         o_time: 26294,
-        link: 'https://vk.com/sport_v_garbolovo',
         owner: 'GARBOLOVO',
         price: 1,
         map: 'garbolovo_zmeinoe_2022'
@@ -2216,7 +2174,7 @@ let skiEvents = [
         fmt: '51, 34, 13, 3, 0.8 свободный<br/>51М свободный<br/>34М, 34Ж свободный<br/>13М, 13Ж свободный<br/>3М (10-12), 3Ж (10-12) свободный<br/>3М (8-10), 3Ж (8-10) свободный<br/>0.8М (6-8), 0.8Ж (6-8) свободный',
         coord: [60.460402, 30.316331],
         o_time: 26098,
-        link: ['https://vk.com/multsport', 'https://www.multsport.ru/starts/ski-marathon-nut-2026/rules.html'],
+        link: 'https://www.multsport.ru/starts/ski-marathon-nut-2026/rules.html',
         owner: 'MULTSPORT',
         price: 1,
         cancelled: true
@@ -2284,7 +2242,6 @@ let skiEvents = [
         fmt: '10, 5, 1 свободный<br/>10М, 10Ж свободный<br/>5М (14-16), 5М (>60) свободный<br/>5Ж свободный<br/>1М (8-12), 1Ж (8-12) свободный',
         coord: [60.1792273, 30.5382775],
         o_time: 26124,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT',
         price: 1,
         map: 'kavgolovo_1989'
@@ -2298,8 +2255,7 @@ let skiEvents = [
         fmt: '10, 5 свободный<br/>10М(<60), 10Ж(<60) свободный<br/>5М(>60), 5Ж(>60) свободный',
         coord: [60.1792273, 30.5382775],
         o_time: 26139,
-        link: ['https://vk.com/club_llg', 'http://ski-spb.ru/', 'https://vk.com/flgspb'],
-        owner: 'KLLG',
+        owner: ['KLLG', 'FLG_SPB'],
         price: 1,
         map: 'kavgolovo_1989'
     },
@@ -2312,7 +2268,6 @@ let skiEvents = [
         fmt: '10, 7.5, 5 свободный<br/>10М (до50) свободный<br/>7.5Ж (до 50) свободный<br/>5М (>50), 5Ж (>50) свободный',
         coord: [60.1792273, 30.5382775],
         o_time: 26137,
-        link: 'https://vk.com/club_llg',
         owner: 'KLLG',
         map: 'kavgolovo_1989'
     },
@@ -2379,8 +2334,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '20, 10, 5, 4.5 классика',
         o_time: 26138,
-        link: ['http://ski-spb.ru/', 'https://vk.com/club_llg'],
-        owner: 'KLLG'
+        owner: ['KLLG', 'FLG_SPB']
     },
     {
         id: 'SKI_20260224_1',
@@ -2388,8 +2342,8 @@ let skiEvents = [
         name: 'Региональные соревнования "Олимпийские надежды" (ЭСТ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 26055,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26055
     },
     {
         id: 'SKI_20260225_1',
@@ -2426,8 +2380,8 @@ let skiEvents = [
         place: 'п. Парголово, стадион СШОР по ЛВС',
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5 классика',
-        o_time: 26056,
-        link: ['http://ski-spb.ru', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26056
     },
     {
         id: 'SKI_20260301_4',
@@ -2455,8 +2409,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '20, 15, 7.5',
-        o_time: 26057,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26057
     },
     {
         id: 'SKI_20260303_2',
@@ -2464,8 +2418,8 @@ let skiEvents = [
         name: 'Первенство Санкт-Петербурга (эстафеты)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 26058,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26058
     },
     {
         id: 'SKI_20260305_2',
@@ -2520,8 +2474,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '10, 5, 3, 1, 0.5 свободный',
-        o_time: 26062,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26062
     },
     {
         id: 'SKI_20260314_2',
@@ -2547,8 +2501,8 @@ let skiEvents = [
         name: 'Чемпионат Санкт-Петербурга (Спринт КЛ)',
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
-        o_time: 26060,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26060
     },
     {
         id: 'SKI_20260325_2',
@@ -2557,8 +2511,8 @@ let skiEvents = [
         place: 'п. Токсово, УТЦ Кавголово',
         type: 'SK_RACE',
         fmt: '20, 15 свободный',
-        o_time: 26061,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26061
     },
     {
         id: 'SKI_20260517_1',
@@ -2568,7 +2522,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3',
         o_time: 26375,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -2579,7 +2532,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '7.5, 5, 2.5',
         o_time: 26427,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -2589,7 +2541,6 @@ let skiEvents = [
         place: 'п. Токсово УТЦ Кавголово',
         type: 'SK_RACE',
         o_time: 26377,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -2600,7 +2551,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '9, 6',
         o_time: 26378,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -2611,7 +2561,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3',
         o_time: 26379,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -2622,7 +2571,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5',
         o_time: 26428,
-        link: ['http://kllg.su/', 'https://vk.com/club_llg'],
         owner: 'KLLG'
     },
     {
@@ -2632,8 +2580,8 @@ let skiEvents = [
         place: 'Парголово',
         type: 'SK_RACE',
         fmt: '3, 2, 1',
-        o_time: 26065,
-        link: ['http://ski-spb.ru/', 'https://vk.com/flgspb']
+        owner: 'FLG_SPB',
+        o_time: 26065
     },
     {
         id: 'SKI_20261001_1',
@@ -2642,8 +2590,8 @@ let skiEvents = [
         place: 'п. Парголово, стадион СШОР по ЛВС',
         type: 'SK_RACE',
         fmt: '3, 2, 1',
-        o_time: 26064,
-        link: 'https://vk.com/club_llg'
+        owner: 'KLLG',
+        o_time: 26064
     },
     {
         id: 'SKI_20261003_1',
@@ -2653,7 +2601,6 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '9, 6',
         o_time: 26380,
-        link: 'https://vk.com/mass_sport',
         owner: 'MASS_SPORT'
     },
     {
@@ -2676,7 +2623,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.177385, 30.536232],
         o_time: 26669,
-        link: 'https://vk.com/mass_sport',
         endReg: '2026-12-20',
         owner: 'MASS_SPORT',
         price: 1
@@ -2701,7 +2647,7 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.462416, 30.29462],
         o_time: 26666,
-        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-pervyj-sneg-2024/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-pervyj-sneg-2024/',
         endReg: '2026-12-24',
         start: 'SPORTDRIVE',
         price: 1
@@ -2718,6 +2664,19 @@ let skiEvents = [
         price: 1
     },
     {
+        id: 'SKI_20270105_1',
+        date: '2027-01-05',
+        name: 'Открытие зимнего сезона в Орехово',
+        place: 'п. Орехово',
+        type: 'SK_RACE',
+        fmt: '5, 10, 1.2',
+        coord: [60.462242, 30.294813],
+        o_time: 27129,
+        link: ['https://www.multsport.ru/starts/orehovo-open26/rules.html', 'https://www.multsport.ru/starts/orehovo-open27/rules.html'],
+        owner: 'MULTSPORT',
+        price: 1
+    },
+    {
         id: 'SKI_20270107_1',
         date: '2027-01-07',
         name: 'Лыжный Ретро-забег',
@@ -2726,9 +2685,20 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.153756, 30.557557],
         o_time: 27095,
-        link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
         endReg: '2027-01-05',
         owner: 'MASS_SPORT',
+        price: 1
+    },
+    {
+        id: 'SKI_20270108_1',
+        date: '2027-01-08',
+        name: 'Рождественская гонка (СВ)',
+        place: 'п. Рощино',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 свободный',
+        o_time: 27127,
+        endReg: '2027-01-06',
+        owner: 'KLLG',
         price: 1
     },
     {
@@ -2751,7 +2721,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.179271, 30.538635],
         o_time: 27071,
-        link: 'https://vk.com/mass_sport',
         endReg: '2027-01-11',
         owner: 'MASS_SPORT',
         price: 1
@@ -2776,7 +2745,7 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.462416, 30.29462],
         o_time: 27063,
-        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-proryv-2025/',
         endReg: '2027-01-13',
         start: 'SPORTDRIVE',
         price: 1
@@ -2790,7 +2759,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.338032, 30.500735],
         o_time: 27092,
-        link: ['https://vk.com/sport_v_garbolovo', 'https://t.me/nashatrassa'],
         endReg: '2027-01-22',
         owner: 'GARBOLOVO',
         price: 1
@@ -2815,7 +2783,6 @@ let skiEvents = [
         fmt: '10, 5, 1 классика',
         coord: [60.177385, 30.536232],
         o_time: 27072,
-        link: 'https://vk.com/mass_sport',
         endReg: '2027-01-24',
         owner: 'MASS_SPORT',
         price: 1
@@ -2829,7 +2796,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.338032, 30.500735],
         o_time: 27093,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo'],
         endReg: '2027-02-05',
         owner: 'GARBOLOVO',
         price: 1
@@ -2842,7 +2808,6 @@ let skiEvents = [
         fmt: '1',
         o_time: 27073,
         type: 'SK_RACE',
-        link: 'https://vk.com/mass_sport',
         endReg: '2027-02-08',
         owner: 'MASS_SPORT',
         price: 1
@@ -2895,7 +2860,7 @@ let skiEvents = [
         fmt: '50, 30, 10, 5, 3',
         coord: [60.462416, 30.29462],
         o_time: 27064,
-        link: ['https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/', 'https://vk.com/public207072134'],
+        link: 'https://sportdrivecompany.ru/lyzhnyj-marafon-orekhovo-ski-2025/',
         endReg: '2027-02-19',
         start: 'SPORTDRIVE',
         price: 1
@@ -2935,7 +2900,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.179271, 30.538635],
         o_time: 27074,
-        link: 'https://vk.com/mass_sport',
         endReg: '2027-02-23',
         owner: 'MASS_SPORT',
         price: 1
@@ -2949,7 +2913,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.338032, 30.500735],
         o_time: 27091,
-        link: ['http://trassa.garbolovo.info', 'https://vk.com/sport_v_garbolovo', 'https://t.me/nashatrassa'],
         endReg: '2027-02-26',
         owner: 'GARBOLOVO',
         price: 1
@@ -2963,7 +2926,6 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [60.177385, 30.536232],
         o_time: 27058,
-        link: ['https://www.mass-sport.ru/news/mass-events', 'https://vk.com/mass_sport'],
         endReg: '2027-03-01',
         owner: 'MASS_SPORT',
         price: 1
@@ -2976,7 +2938,6 @@ let skiEvents = [
         fmt: '5, 3, 1',
         o_time: 27075,
         type: 'SK_RACE',
-        link: 'https://vk.com/mass_sport',
         endReg: '2027-03-08',
         owner: 'MASS_SPORT',
         price: 1

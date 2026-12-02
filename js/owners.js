@@ -182,7 +182,7 @@ let owners = {
         logo: 'kirovsk_everest.jpg'
     },
     MULTSPORT: {
-        name: '<a href="https://www.multsport.ru/">Мультиспорт</a>',
+        name: '<a href="https://www.multsport.ru/">Мультиспорт</a> (<a href="https://vk.com/multsport">ВК</a>, <a href="https://t.me/mult_sport">Telegram</a>)',
         logo: 'multsport.webp',
         rogaine: true
     },
@@ -731,7 +731,7 @@ let owners = {
         logo: 'minsport.gif'
     },
     GARBOLOVO: {
-        name: 'НАША ТРАССА в <a href="https://vk.com/sport_v_garbolovo">Гарболово</a>',
+        name: 'НАША ТРАССА в <a href="https://vk.ru/sport_v_garbolovo">Гарболово</a> (<a href="https://t.me/nashatrassa">Telegram</a>)',
         logo: 'garbolovo_ski.webp'
     },
     HERO_LEAGUE: {
@@ -767,8 +767,11 @@ let owners = {
         logo: 'demino.gif'
     },
     MASS_SPORT: {
-        name: '<a href="https://mass-sport.ru/">Масс-спорт</a>',
+        name: '<a href="https://mass-sport.ru/">Масс-спорт</a> (<a href="https://vk.ru/mass_sport">ВК</a>)',
         logo: 'mass-sport.webp'
+    },
+    FLG_SPB: {
+        name: '<a href="http://ski-spb.ru/">Федерация лыжных гонок СПб</a> (<a href="https://vk.ru/flgspb">ВК</a>)',
     },
     FRUNZ_SPORT: {
         name: '<a href="http://fizkult-frunz.ru/">ЦФКСиЗ Фрунзенского р-она</a>',

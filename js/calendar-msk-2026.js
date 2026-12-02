@@ -4115,7 +4115,7 @@ let mskEvents2026 = [
         fmt: "2",
         coord: [55.74573, 37.619607],
         reg: "https://orgeo.ru/event/54736",
-        endReg: "2026-12-04 21:00"
+        endReg: "2026-12-04 15:00"
     },
     {
         id: 'MSK_20261205_2',

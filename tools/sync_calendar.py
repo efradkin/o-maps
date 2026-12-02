@@ -3082,14 +3082,111 @@ OTIME_TAG_RULES = (
     ('start', 'sportdrive', 'SPORTDRIVE'),
 )
 
+# Ссылки организаторов, которые должны храниться в описаниях owner, а не в link.
+# Для VK/Telegram учитывается конкретная страница, для сайтов — весь домен.
+OTIME_OWNER_LINKS = {
+    'MULTSPORT': (('vk.com', '/multsport'), ('t.me', '/mult_sport')),
+    'MASS_SPORT': (('mass-sport.ru', '/news/mass-events'), ('vk.com', '/mass_sport')),
+    'GARBOLOVO': (('vk.com', '/sport_v_garbolovo'),
+                  ('trassa.garbolovo.info', '/'), ('t.me', '/nashatrassa')),
+    'KLLG': (('kllg.su', '/'), ('vk.com', '/club_llg')),
+    'FLG_SPB': (('ski-spb.ru', '/'), ('vk.com', '/flgspb')),
+}
+
+# Ссылки, соответствующие сериям (start), а не организаторам (owner).
+OTIME_START_LINKS = {
+    'SPORTDRIVE': (('vk.com', '/public207072134'),),
+    'VYBORG_SKI': (('vk.com', '/vyborgmarathon'),),
+}
+
+OTIME_LINK_OWNER_RULES = (
+    ('KLLG', r'(?:^|\.)kllg\.su/|vk\.com/club_llg(?:/|$)'),
+    ('FLG_SPB', r'(?:^|\.)ski-spb\.ru/|vk\.com/flgspb(?:/|$)'),
+)
+
+OTIME_LINK_START_RULES = (
+    ('VYBORG_SKI', r'vk\.com/vyborgmarathon(?:/|$)'),
+)
+
+
+def otime_link_owner(url):
+    """Организатор, определяемый по специальной ссылке O-Time."""
+    try:
+        parsed = urllib.parse.urlsplit(url)
+    except ValueError:
+        return None
+    host = (parsed.hostname or '').lower()
+    path = urllib.parse.unquote(parsed.path or '/').rstrip('/') or '/'
+    for owner, pattern in OTIME_LINK_OWNER_RULES:
+        if re.search(pattern, host + path, re.I):
+            return owner
+    return None
+
+
+def otime_link_start(url):
+    """Код серии, определяемый по специальной ссылке O-Time."""
+    try:
+        parsed = urllib.parse.urlsplit(url)
+    except ValueError:
+        return None
+    host = (parsed.hostname or '').lower()
+    path = urllib.parse.unquote(parsed.path or '/').rstrip('/') or '/'
+    for start, pattern in OTIME_LINK_START_RULES:
+        if re.search(pattern, host + path, re.I):
+            return start
+    return None
+
+
+def otime_clean_links(owner, value, start=None):
+    """Удалить из link ссылки, уже представленные в свойствах owner или start."""
+    owners = {x for x in aslist(owner) if isinstance(x, str)}
+    starts = {x for x in aslist(start) if isinstance(x, str)}
+    if value is None or not (owners or starts):
+        return value, False
+    redundant = set()
+    for code in owners:
+        redundant.update(OTIME_OWNER_LINKS.get(code, ()))
+    for code in starts:
+        redundant.update(OTIME_START_LINKS.get(code, ()))
+    if not redundant:
+        return value, False
+    links = aslist(value)
+    remaining = []
+    for url in links:
+        if not isinstance(url, str):
+            remaining.append(url)
+            continue
+        try:
+            parsed = urllib.parse.urlsplit(url)
+        except ValueError:
+            remaining.append(url)
+            continue
+        host = (parsed.hostname or '').lower()
+        if host.startswith('www.'):
+            host = host[4:]
+        path = urllib.parse.unquote(parsed.path or '/').rstrip('/') or '/'
+        if (host, path) not in redundant:
+            remaining.append(url)
+    if len(remaining) == len(links):
+        return value, False
+    return compact_values(remaining), True
+
 
 def otime_tags(ev):
     """owner/start по подстрокам в названии и ссылках контактов O-Time."""
-    text = ' '.join([ev.name or ''] + [x for x in aslist(ev.link) if isinstance(x, str)])
+    links = [x for x in aslist(ev.link) if isinstance(x, str)]
+    text = ' '.join([ev.name or ''] + links)
     found = {'owner': [], 'start': []}
     for field, needle, code in OTIME_TAG_RULES:
         if re.search(re.escape(needle), text, re.I) and code not in found[field]:
             found[field].append(code)
+    for url in links:
+        code = otime_link_owner(url)
+        if code and code not in found['owner']:
+            found['owner'].append(code)
+        code = otime_link_start(url)
+        if code and code not in found['start']:
+            found['start'].append(code)
     return {field: (values[0] if len(values) == 1 else values)
             for field, values in found.items() if values}
 
@@ -3528,6 +3625,7 @@ class OTimeEvent:
         tags = otime_tags(self)
         self.owner = tags.get('owner')
         self.start = tags.get('start')
+        self.link, _ = otime_clean_links(self.owner, self.link, self.start)
 
 
 def otime_results_list(fetcher, scope, rep):
@@ -3694,14 +3792,22 @@ def otime_update_record(record, ev, how, rep):
     # При нескольких адресах сохраняем массив; одиночную новую ссылку — строкой.
     if ev.link:
         old_link = record.get('link')
+        # Учитываем также owner/start, уже заданные вручную в календаре:
+        # ссылка из контактов не должна вернуться при обновлении записи.
+        owner = compact_values(list(dict.fromkeys(
+            [x for x in aslist(record.get('owner')) + aslist(ev.owner) if isinstance(x, str)])))
+        start = compact_values(list(dict.fromkeys(
+            [x for x in aslist(record.get('start')) + aslist(ev.start) if isinstance(x, str)])))
+        event_links, _ = otime_clean_links(owner, ev.link, start)
         links = list(aslist(old_link))
         before = list(links)
-        for url in aslist(ev.link):
+        for url in aslist(event_links):
             if url not in links:
                 links.append(url)
-        if links != before:
-            value = links[0] if len(links) == 1 and not isinstance(old_link, list) else links
-            record.set('link', value, 'O-Time, контакты организаторов')
+        cleaned, _ = otime_clean_links(owner, links, start)
+        cleaned = compact_values(aslist(cleaned))
+        if cleaned != old_link:
+            record.set('link', cleaned, 'O-Time, контакты организаторов')
 
     ids = otime_ids(record.get('o_time'))
     if int(ev.id) not in ids:
@@ -3847,6 +3953,36 @@ def step_otime(work, scope, workers, verbose):
         return []
 
     records = [r for r in cal.recs if r.cf.name == 'calendar-ski.js']
+    # Нормализуем старые записи лыжного календаря: определяем KLLG/FLG_SPB
+    # по ссылкам и убираем ссылки перечисленных организаторов из link.
+    owner_links_added = links_cleaned = 0
+    for record in records:
+        if not record.d0 or not scope.hits(record.d0, record.d1):
+            continue
+        owners = [x for x in aslist(record.get('owner')) if isinstance(x, str)]
+        starts = [x for x in aslist(record.get('start')) if isinstance(x, str)]
+        inferred_owners, inferred_starts = [], []
+        for url in aslist(record.get('link')):
+            if not isinstance(url, str):
+                continue
+            code = otime_link_owner(url)
+            if code and code not in owners and code not in inferred_owners:
+                inferred_owners.append(code)
+            code = otime_link_start(url)
+            if code and code not in starts and code not in inferred_starts:
+                inferred_starts.append(code)
+        if inferred_owners and record.set(
+                'owner', compact_values(owners + inferred_owners),
+                'организатор определён по ссылке'):
+            owner_links_added += 1
+        if inferred_starts:
+            record.set('start', compact_values(starts + inferred_starts),
+                       'start определён по ссылке')
+        value, remove = otime_clean_links(
+            record.get('owner'), record.get('link'), record.get('start'))
+        if remove and record.set('link', value, 'ссылки организатора указаны в описании старта'):
+            links_cleaned += 1
+
     existing_refs = {str(oid) for r in records for oid in otime_ids(r.get('o_time'))}
     print('\n== O-Time: лыжные соревнования (%s) ==' % scope)
     print('Записей skiEvents: %d; уже связанных с O-Time: %d' % (len(records), len(existing_refs)))
@@ -3982,6 +4118,9 @@ def step_otime(work, scope, workers, verbose):
     print('O-Time: новых записей %d; сопоставлено с существующими %d '
           '(по o_time: %d; по дате/месту/названию: %d); исключено чёрным списком: %d' %
           (added, updated, matched_exact, matched_fuzzy, excluded_blacklist))
+    if owner_links_added or links_cleaned:
+        print('O-Time: добавлено owner по ссылкам: %d; очищено link: %d' %
+              (owner_links_added, links_cleaned))
     print_report(cal, rep)
 
     changed = []
