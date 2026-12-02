@@ -4340,7 +4340,9 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.769496, 37.935015],
-        reg: "https://orgeo.ru/event/organizer/24222",
+        reg: "https://orgeo.ru/event/57258",
+        endReg: "2026-12-31 21:00",
+        bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=1992625078#gid=1992625078",
         owner: "CLEVER_MSK"
     },
     {

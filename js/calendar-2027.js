@@ -65,6 +65,15 @@ let events2027 = [
         fmt: 'спринт'
     },
     {
+        id: 'SPB_20270206_2',
+        date: '2027-02-06',
+        name: 'ЛужSki рогейн - 2027',
+        place: 'Луга, б/о Штоль',
+        type: 'ROGAINE',
+        coord: [58.726257, 29.812109],
+        reg: 'https://orgeo.ru/event/57252'
+    },
+    {
         id: 'SPB_20270207_1',
         date: '2027-02-07',
         place: 'Стеклянный',
@@ -156,6 +165,16 @@ let events2027 = [
         name: 'ЧиП СПб',
         start: 'SPB_CHAMP',
         fmt: 'эстафета 2х2, эстафета 2х3'
+    },
+    {
+        id: 'SPB_20270424_2',
+        date: '2027-04-24',
+        name: 'Кубок коротких рогейнов 2027 - 1-й этап',
+        start: 'KKR',
+        place: 'Шалово, озеро Торошино',
+        type: 'ROGAINE',
+        coord: [58.771473, 29.924406],
+        reg: 'https://orgeo.ru/event/57253'
     },
     {
         id: 'SPB_20270425_1',
@@ -301,6 +320,16 @@ let events2027 = [
         owner: 'NW'
     },
     {
+        id: 'SPB_20270619_1',
+        date: '2027-06-19',
+        name: 'Кубок коротких рогейнов 2027 - 2-й этап',
+        start: 'KKR',
+        place: 'Ламмин-Суо',
+        type: 'ROGAINE',
+        coord: [60.248142, 29.806665],
+        reg: 'https://orgeo.ru/event/57254'
+    },
+    {
         id: 'SPB_20270703_1',
         date: '2027-07-03',
         place: 'Орехово',
@@ -308,6 +337,17 @@ let events2027 = [
         type: 'ROGAINE',
         fmt: '6(5), 3',
         start: 'GORNY_CROSS'
+    },
+    {
+        id: 'SPB_20270724_1',
+        date: '2027-07-24',
+        endDate: '2027-07-25',
+        name: '8-й Лужский приключенческий рогейн',
+        place: 'озеро Малые Толони',
+        type: 'ROGAINE',
+        coord: [58.695415, 29.846569],
+        reg: 'https://orgeo.ru/event/57260',
+        owner: 'SHBN'
     },
     {
         id: 'SPB_20270731_1',
@@ -318,6 +358,16 @@ let events2027 = [
         info: 'Учебно-тренировочный сбор. Восхождение на Эльбрус с севера.',
         region: 'STAVROPOL',
         owner: 'GORNY_CROSS'
+    },
+    {
+        id: 'SPB_20270807_1',
+        date: '2027-08-07',
+        name: 'Кубок коротких рогейнов 2027 - 3-й этап /Рогейн на холмах Яппиля',
+        start: 'KKR',
+        place: 'Яппиля, Озеро Смолянское',
+        type: 'ROGAINE',
+        coord: [60.250626, 29.118456],
+        reg: 'https://orgeo.ru/event/57255'
     },
     {
         id: 'SPB_20270808_1',
@@ -428,6 +478,15 @@ let events2027 = [
         start: 'GORNY_CROSS'
     },
     {
+        id: 'SPB_20271009_3',
+        date: '2027-10-09',
+        name: 'BikeAdventure осень 2027',
+        start: 'BA',
+        place: 'Приозерский',
+        type: 'ROGAINE',
+        reg: 'https://orgeo.ru/event/57259'
+    },
+    {
         id: 'SPB_20271010_2',
         date: '2027-10-10',
         place: 'Ленинградская область',
@@ -451,6 +510,16 @@ let events2027 = [
         name: 'Чемпионат СПб',
         start: 'SPB_CHAMP',
         fmt: 'выбор, ночное'
+    },
+    {
+        id: 'SPB_20271016_3',
+        date: '2027-10-16',
+        endDate: '2027-10-17',
+        name: 'Осенний Марш-Бросок 2027',
+        start: 'MB',
+        place: 'Приозерский',
+        type: 'ROGAINE',
+        reg: 'https://orgeo.ru/event/57257'
     },
     {
         id: 'SPB_20271017_1',
@@ -499,6 +568,17 @@ let events2027 = [
         fmt: '6(5), 3',
         info: 'Финал Кубка ГК.',
         start: 'GORNY_CROSS'
+    },
+    {
+        id: 'SPB_20271113_1',
+        date: '2027-11-13',
+        name: 'Кубок коротких рогейнов 2027 - 4-й этап /Рогейн на Лужских берегах',
+        start: 'KKR',
+        place: 'Луга, б/о Штоль',
+        type: 'ROGAINE',
+        coord: [58.726257, 29.812109],
+        reg: 'https://orgeo.ru/event/57256',
+        owner: 'SHBN'
     },
     {
         id: 'SPB_20271114_1',

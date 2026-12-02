@@ -4108,10 +4108,9 @@ let events2026 = [
         date: '2026-12-06',
         place: 'Приозерск, Новая Корела',
         name: 'XII Кубок Весты №6, П-во Приозерска',
-        link: 'https://vk.ru/wall-30365190_9785',
+        link: 'https://vk.ru/wall-30365190_9812',
         owner: 'VESTA_PRIOZERSK',
-        map: 'priozersk_drsu',
-        cancelled: true
+        map: 'priozersk_drsu'
     },
     {
         id: 'SPB_20261206_3',
