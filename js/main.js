@@ -358,59 +358,287 @@ function loadTrack(t, path) {
 // Отдельные LineString считаются независимо: разрывы маршрута не соединяем.
 function getUploadedTrackStats(layer) {
     const stats = {
-        distanceKm: 0,
-        pointCount: 0,
-        elevationMin: Infinity,
-        elevationMax: -Infinity,
-        elevationCount: 0,
-        ascent: 0,
-        descent: 0
+        distanceKm: 0, pointCount: 0,
+        elevationMin: Infinity, elevationMax: -Infinity,
+        elevationCount: 0, ascent: 0, descent: 0,
+        startTime: null, endTime: null, durationSec: null,
+        avgPaceSecKm: null, avgSpeedKmh: null, maxSpeedKmh: null,
+        avgHeartRate: null, maxHeartRate: null
     };
 
-    function processLatLngs(latLngs) {
-        if (!Array.isArray(latLngs) || !latLngs.length) return;
+    const lines = [];
+    const timeArrays = [];
+    const heartRateArrays = [];
+    const seenFeatures = new Set();
 
-        if (latLngs[0] && Number.isFinite(latLngs[0].lat) && Number.isFinite(latLngs[0].lng)) {
-            stats.pointCount += latLngs.length;
-            for (let i = 0; i < latLngs.length; i++) {
-                const point = latLngs[i];
-                if (i > 0) {
-                    stats.distanceKm += latLngs[i - 1].distanceTo(point) / 1000;
-                }
-                if (Number.isFinite(point.alt)) {
-                    stats.elevationMin = Math.min(stats.elevationMin, point.alt);
-                    stats.elevationMax = Math.max(stats.elevationMax, point.alt);
-                    stats.elevationCount++;
-                    if (i > 0 && Number.isFinite(latLngs[i - 1].alt)) {
-                        const delta = point.alt - latLngs[i - 1].alt;
-                        if (delta > 0) stats.ascent += delta;
-                        else stats.descent -= delta;
-                    }
-                }
-            }
-            return;
-        }
-
-        latLngs.forEach(processLatLngs);
+    function flattenValues(value, target) {
+        if (!Array.isArray(value)) return;
+        value.forEach(item => Array.isArray(item) ? flattenValues(item, target) : target.push(item));
     }
 
     function visit(current) {
         if (!current) return;
-        if (current instanceof L.Polyline) {
-            processLatLngs(current.getLatLngs());
+        if (current.feature && current.feature.properties && !seenFeatures.has(current.feature)) {
+            seenFeatures.add(current.feature);
+            const props = current.feature.properties;
+            if (props.coordTimes) timeArrays.push(props.coordTimes);
+            if (props.heartRates) heartRateArrays.push(props.heartRates);
         }
-        if (current.eachLayer) {
-            current.eachLayer(visit);
+        if (current instanceof L.Polyline && !(current instanceof L.Polygon)) {
+            const latlngs = current.getLatLngs();
+            collectLines(latlngs);
+        }
+        if (current.eachLayer) current.eachLayer(visit);
+    }
+
+    function collectLines(latlngs) {
+        if (!Array.isArray(latlngs) || !latlngs.length) return;
+        if (latlngs[0] && Number.isFinite(latlngs[0].lat) && Number.isFinite(latlngs[0].lng)) {
+            lines.push(latlngs);
+        } else {
+            latlngs.forEach(collectLines);
         }
     }
 
     visit(layer);
+
+    const times = [];
+    timeArrays.forEach(a => flattenValues(a, times));
+    const heartRates = [];
+    heartRateArrays.forEach(a => flattenValues(a, heartRates));
+
+    let timeIndex = 0;
+    const speedIntervals = [];
+    const validTimes = [];
+
+    // Расстояние от точки до отрезка между соседними точками.
+    // Локальная проекция достаточна для коротких GPS-интервалов.
+    function distanceToSegment(point, start, end) {
+        const latScale = 111320;
+        const lngScale = latScale * Math.cos(point.lat * Math.PI / 180);
+        const ax = (start.lng - point.lng) * lngScale;
+        const ay = (start.lat - point.lat) * latScale;
+        const bx = (end.lng - point.lng) * lngScale;
+        const by = (end.lat - point.lat) * latScale;
+        const dx = bx - ax;
+        const dy = by - ay;
+        const lengthSquared = dx * dx + dy * dy;
+        if (!lengthSquared) return Math.hypot(ax, ay);
+        const projection = Math.max(0, Math.min(1, -(ax * dx + ay * dy) / lengthSquared));
+        return Math.hypot(ax + projection * dx, ay + projection * dy);
+    }
+
+    // Удаляем только одиночную точку, которая резко уходит в сторону
+    // и возвращается к соседней траектории. Абсолютного ограничения скорости нет.
+    function isIsolatedGpsSpike(previous, current, next) {
+        if (![previous.timestamp, current.timestamp, next.timestamp].every(Number.isFinite)) return false;
+        if (current.timestamp <= previous.timestamp || next.timestamp <= current.timestamp) return false;
+
+        const firstLeg = previous.point.distanceTo(current.point);
+        const secondLeg = current.point.distanceTo(next.point);
+        const directDistance = previous.point.distanceTo(next.point);
+        const detourDistance = firstLeg + secondLeg;
+        if (detourDistance < 60) return false;
+
+        const returnsNearTrack = directDistance <= Math.max(25, detourDistance * 0.15);
+        const largeDetour = detourDistance - directDistance >= 50;
+        const farFromNeighbourLine = distanceToSegment(current.point, previous.point, next.point) >= 30;
+        return returnsNearTrack && largeDetour && farFromNeighbourLine;
+    }
+
+    lines.forEach(line => {
+        stats.pointCount += line.length;
+        const samples = [];
+        for (let i = 0; i < line.length; i++) {
+            const point = line[i];
+            if (i > 0) {
+                const distanceKm = line[i - 1].distanceTo(point) / 1000;
+                stats.distanceKm += distanceKm;
+                if (Number.isFinite(point.alt) && Number.isFinite(line[i - 1].alt)) {
+                    const delta = point.alt - line[i - 1].alt;
+                    if (delta > 0) stats.ascent += delta;
+                    else stats.descent -= delta;
+                }
+            }
+            if (Number.isFinite(point.alt)) {
+                stats.elevationMin = Math.min(stats.elevationMin, point.alt);
+                stats.elevationMax = Math.max(stats.elevationMax, point.alt);
+                stats.elevationCount++;
+            }
+            const rawTime = times[timeIndex++];
+            const timestamp = rawTime ? Date.parse(rawTime) : NaN;
+            if (Number.isFinite(timestamp)) validTimes.push(timestamp);
+            samples.push({ point, timestamp });
+        }
+
+        // Сначала исключаем одиночные геометрические выбросы.
+        // Сам трек, его длина и высотные характеристики остаются нетронутыми.
+        const cleanSamples = samples.filter((sample, index) => {
+            if (index === 0 || index === samples.length - 1) return true;
+            return !isIsolatedGpsSpike(samples[index - 1], sample, samples[index + 1]);
+        });
+
+        const intervals = [];
+        for (let i = 1; i < cleanSamples.length; i++) {
+            const previous = cleanSamples[i - 1];
+            const current = cleanSamples[i];
+            const seconds = (current.timestamp - previous.timestamp) / 1000;
+            const km = previous.point.distanceTo(current.point) / 1000;
+            intervals.push({
+                speed: Number.isFinite(seconds) && seconds > 0 && km > 0
+                    ? km / (seconds / 3600) : 0,
+                seconds
+            });
+        }
+
+        // Настройки фильтра GPS-выбросов.
+        // Очень быстрые, но кратковременные скачки отсекаются отдельно от
+        // адаптивного фильтра. Это не ограничение скорости: длинные серии
+        // быстрых интервалов сохраняются независимо от значения скорости.
+        const extremeJumpSpeedKmh = 180; // Порог экстремального скачка
+        const extremeJumpMaxDurationSec = 10; // Максимальная длительность такого скачка
+        const spikeMinSpeedKmh = 20; // Минимальная скорость для поиска коротких всплесков
+        const spikeMultiplier = 2.5; // Во сколько раз всплеск должен превышать обычную скорость
+        const spikeMaxDurationSec = 60; // Максимальная длительность всплеска
+        const baselineWindow = 3; // Количество соседних интервалов для оценки обычной скорости
+/*
+        Как менять чувствительность:
+        - Более чувствительный фильтр: уменьшать spikeMultiplier (например, с 2.5 до 2).
+        - Менее чувствительный: увеличивать его до 3–4.
+        - Для более продолжительных выбросов увеличивать spikeMaxDurationSec.
+*/
+
+        function median(values) {
+            if (!values.length) return 0;
+            const sorted = values.slice().sort((a, b) => a - b);
+            const middle = Math.floor(sorted.length / 2);
+            return sorted.length % 2
+                ? sorted[middle]
+                : (sorted[middle - 1] + sorted[middle]) / 2;
+        }
+
+        // Фильтр кратковременных экстремальных скачков.
+        // Например, перемещение на километры за секунду или короткий кластер
+        // GPS-прыжков. Обязательно требуем нормальные интервалы с обеих сторон:
+        // устойчивое быстрое движение не отбрасывается.
+        for (let i = 0; i < intervals.length;) {
+            if (intervals[i].speed <= extremeJumpSpeedKmh) {
+                i++;
+                continue;
+            }
+
+            const runStart = i;
+            let runDuration = 0;
+            while (i < intervals.length && intervals[i].speed > extremeJumpSpeedKmh) {
+                runDuration += intervals[i].seconds > 0 ? intervals[i].seconds : 0;
+                i++;
+            }
+            const runEnd = i - 1;
+            const hasNormalBefore = runStart > 0 &&
+                intervals[runStart - 1].speed <= extremeJumpSpeedKmh;
+            const hasNormalAfter = runEnd < intervals.length - 1 &&
+                intervals[runEnd + 1].speed <= extremeJumpSpeedKmh;
+
+            if (runDuration > 0 && runDuration <= extremeJumpMaxDurationSec &&
+                hasNormalBefore && hasNormalAfter) {
+                for (let j = runStart; j <= runEnd; j++) {
+                    intervals[j].ignoreForMaxSpeed = true;
+                }
+            }
+        }
+
+        // Находим короткие последовательности быстрых интервалов,
+        // резко выделяющиеся на фоне движения до и после них.
+        for (let i = 0; i < intervals.length;) {
+            if (intervals[i].speed <= spikeMinSpeedKmh) {
+                i++;
+                continue;
+            }
+
+            const runStart = i;
+            let runDuration = 0;
+            while (i < intervals.length && intervals[i].speed > spikeMinSpeedKmh) {
+                runDuration += intervals[i].seconds > 0 ? intervals[i].seconds : 0;
+                i++;
+            }
+            const runEnd = i - 1;
+
+            if (runDuration <= 0 || runDuration > spikeMaxDurationSec ||
+                runStart === 0 || runEnd === intervals.length - 1) {
+                continue;
+            }
+
+            const before = intervals
+                .slice(Math.max(0, runStart - baselineWindow), runStart)
+                .map(item => item.speed)
+                .filter(speed => speed > 0 && speed <= spikeMinSpeedKmh);
+            const after = intervals
+                .slice(runEnd + 1, Math.min(intervals.length, runEnd + 1 + baselineWindow))
+                .map(item => item.speed)
+                .filter(speed => speed > 0 && speed <= spikeMinSpeedKmh);
+
+            // Нужен обычный участок с обеих сторон: без него нельзя уверенно
+            // отличить GPS-всплеск от действительно продолжительного движения.
+            if (!before.length || !after.length) continue;
+
+            const baselineSpeed = median(before.concat(after));
+            const threshold = Math.max(spikeMinSpeedKmh, baselineSpeed * spikeMultiplier);
+            const isSpikeBurst = baselineSpeed > 0 &&
+                intervals.slice(runStart, runEnd + 1)
+                    .every(item => item.speed > threshold);
+
+            if (isSpikeBurst) {
+                for (let j = runStart; j <= runEnd; j++) {
+                    intervals[j].ignoreForMaxSpeed = true;
+                }
+            }
+        }
+
+        intervals.forEach(interval => {
+            if (!interval.ignoreForMaxSpeed && interval.speed > 0) {
+                speedIntervals.push(interval.speed);
+            }
+        });
+    });
+
     stats.distanceKm = Number(stats.distanceKm.toFixed(3));
     stats.ascent = Math.round(stats.ascent);
     stats.descent = Math.round(stats.descent);
     stats.elevationMin = stats.elevationCount ? Math.round(stats.elevationMin) : null;
     stats.elevationMax = stats.elevationCount ? Math.round(stats.elevationMax) : null;
+
+    if (validTimes.length >= 2) {
+        stats.startTime = Math.min(...validTimes);
+        stats.endTime = Math.max(...validTimes);
+        stats.durationSec = Math.round((stats.endTime - stats.startTime) / 1000);
+        if (stats.durationSec > 0 && stats.distanceKm > 0) {
+            stats.avgSpeedKmh = stats.distanceKm / (stats.durationSec / 3600);
+            stats.avgPaceSecKm = stats.durationSec / stats.distanceKm;
+        }
+    }
+    const validSpeeds = speedIntervals.filter(v => Number.isFinite(v) && v > 0);
+    if (validSpeeds.length) stats.maxSpeedKmh = Math.max(...validSpeeds);
+
+    const validHeartRates = heartRates.map(Number).filter(v => Number.isFinite(v) && v > 0 && v < 260);
+    if (validHeartRates.length) {
+        stats.avgHeartRate = Math.round(validHeartRates.reduce((a, b) => a + b, 0) / validHeartRates.length);
+        stats.maxHeartRate = Math.max(...validHeartRates);
+    }
     return stats;
+}
+
+function formatUploadedDuration(seconds) {
+    if (!Number.isFinite(seconds) || seconds <= 0) return '';
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor((seconds % 3600) / 60);
+    const secs = seconds % 60;
+    return hours ? `${hours}:${String(minutes).padStart(2, '0')}:${String(secs).padStart(2, '0')}` : `${minutes}:${String(secs).padStart(2, '0')}`;
+}
+
+function formatUploadedPace(secondsPerKm) {
+    if (!Number.isFinite(secondsPerKm) || secondsPerKm <= 0) return '';
+    const total = Math.round(secondsPerKm);
+    return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')} мин/км`;
 }
 
 function buildUploadedTrackPopup(filename, format, stats) {
@@ -421,17 +649,30 @@ function buildUploadedTrackPopup(filename, format, stats) {
     result += '<img src="./logo/o-maps.webp" alt="O-Maps" class="popup-logo" />';
     result += '<div class="popup-text"><b>' + safeName + '</b><hr />';
 
-    if (stats.distanceKm > 0) {
-        result += '<b>Длина:</b> ' + stats.distanceKm.toFixed(2) + ' км.<br />';
+    if (stats.startTime !== null) {
+        const start = new Date(stats.startTime);
+        const end = new Date(stats.endTime);
+        const dateText = start.toLocaleDateString('ru-RU');
+        const timeText = start.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+        result += '<b>Дата:</b> ' + dateText + '<br />';
+        result += '<b>Начало:</b> ' + timeText;
+        const endText = end.toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+        result += ' — ' + endText + '<br />';
     }
-    if (stats.pointCount > 0) {
-        result += '<b>Точек:</b> ' + stats.pointCount.toLocaleString('ru-RU') + '.<br />';
-    }
+    if (stats.distanceKm > 0) result += '<b>Длина:</b> ' + stats.distanceKm.toFixed(2) + ' км.<br />';
+    if (stats.durationSec !== null) result += '<b>Продолжительность:</b> ' + formatUploadedDuration(stats.durationSec) + '.<br />';
+    if (stats.avgPaceSecKm !== null) result += '<b>Средний темп:</b> ' + formatUploadedPace(stats.avgPaceSecKm) + '.<br />';
+    if (stats.avgSpeedKmh !== null) result += '<b>Средняя скорость:</b> ' + stats.avgSpeedKmh.toFixed(1).replace('.', ',') + ' км/ч.<br />';
+    if (stats.maxSpeedKmh !== null) result += '<b>Максимальная скорость:</b> ' + stats.maxSpeedKmh.toFixed(1).replace('.', ',') + ' км/ч.<br />';
+    if (stats.pointCount > 0) result += '<b>Точек:</b> ' + stats.pointCount.toLocaleString('ru-RU') + '.<br />';
     if (stats.elevationMin !== null && stats.elevationMax !== null) {
         result += '<b>Высота:</b> ' + stats.elevationMin + '–' + stats.elevationMax + ' м.';
         result += ' (набор ' + stats.ascent + ' м, сброс ' + stats.descent + ' м)<br />';
     }
-
+    if (stats.avgHeartRate !== null) {
+        result += '<b>Пульс:</b> ' + stats.avgHeartRate + ' уд./мин в среднем';
+        result += ', максимум ' + stats.maxHeartRate + ' уд./мин.<br />';
+    }
     result += '</div>';
     return result;
 }
