@@ -880,7 +880,7 @@ function isMapHidden(m) {
 }
 
 function isMajor(m) {
-    let major = m.major;
+    let major = m.major || m.russialoppet;
     if (!major) {
         if (m.start) {
             if (Array.isArray(m.start)) {

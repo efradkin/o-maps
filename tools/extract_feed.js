@@ -235,7 +235,7 @@ function isEventOther(evt) {
 }
 
 function isMajor(evt) {
-    if (evt.major) return true;
+    if (evt.major || evt.russialoppet) return true;
     for (const s of asArray(evt.start)) {
         if (starts[s] && starts[s].major) return true;
     }

@@ -9107,7 +9107,6 @@ let skiEvents = [
         logo: 'toksovo_marafon.webp',
         link: 'https://russialoppet.ru/events/toksovo2027.html',
         russialoppet: true,
-        region: 'SPB',
         price: 1
     },
     {
@@ -9143,7 +9142,6 @@ let skiEvents = [
         fmt: '25, 10 классика',
         logo: 'toksovo_marafon_classic.webp',
         russialoppet: true,
-        region: 'SPB',
         price: 1
     },
     {
