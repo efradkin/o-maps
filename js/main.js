@@ -354,6 +354,88 @@ function loadTrack(t, path) {
     }
 }
 
+// Собирает характеристики загруженного пользователем GPX/KML.
+// Отдельные LineString считаются независимо: разрывы маршрута не соединяем.
+function getUploadedTrackStats(layer) {
+    const stats = {
+        distanceKm: 0,
+        pointCount: 0,
+        elevationMin: Infinity,
+        elevationMax: -Infinity,
+        elevationCount: 0,
+        ascent: 0,
+        descent: 0
+    };
+
+    function processLatLngs(latLngs) {
+        if (!Array.isArray(latLngs) || !latLngs.length) return;
+
+        if (latLngs[0] && Number.isFinite(latLngs[0].lat) && Number.isFinite(latLngs[0].lng)) {
+            stats.pointCount += latLngs.length;
+            for (let i = 0; i < latLngs.length; i++) {
+                const point = latLngs[i];
+                if (i > 0) {
+                    stats.distanceKm += latLngs[i - 1].distanceTo(point) / 1000;
+                }
+                if (Number.isFinite(point.alt)) {
+                    stats.elevationMin = Math.min(stats.elevationMin, point.alt);
+                    stats.elevationMax = Math.max(stats.elevationMax, point.alt);
+                    stats.elevationCount++;
+                    if (i > 0 && Number.isFinite(latLngs[i - 1].alt)) {
+                        const delta = point.alt - latLngs[i - 1].alt;
+                        if (delta > 0) stats.ascent += delta;
+                        else stats.descent -= delta;
+                    }
+                }
+            }
+            return;
+        }
+
+        latLngs.forEach(processLatLngs);
+    }
+
+    function visit(current) {
+        if (!current) return;
+        if (current instanceof L.Polyline) {
+            processLatLngs(current.getLatLngs());
+        }
+        if (current.eachLayer) {
+            current.eachLayer(visit);
+        }
+    }
+
+    visit(layer);
+    stats.distanceKm = Number(stats.distanceKm.toFixed(3));
+    stats.ascent = Math.round(stats.ascent);
+    stats.descent = Math.round(stats.descent);
+    stats.elevationMin = stats.elevationCount ? Math.round(stats.elevationMin) : null;
+    stats.elevationMax = stats.elevationCount ? Math.round(stats.elevationMax) : null;
+    return stats;
+}
+
+function buildUploadedTrackPopup(filename, format, stats) {
+    const safeName = htmlEscape(filename || 'Загруженный трек');
+    const safeFormat = htmlEscape(String(format || 'gpx').toUpperCase());
+    let result = '<div class="popup-header popup-left-header">O-MAPS</div>';
+    result += '<div class="popup-header popup-right-header">' + safeFormat + ' · МАРШРУТ</div>';
+    result += '<img src="./logo/o-maps.webp" alt="O-Maps" class="popup-logo" />';
+    result += '<div class="popup-text"><b>' + safeName + '</b><hr />';
+
+    if (stats.distanceKm > 0) {
+        result += '<b>Длина:</b> ' + stats.distanceKm.toFixed(2) + ' км.<br />';
+    }
+    if (stats.pointCount > 0) {
+        result += '<b>Точек:</b> ' + stats.pointCount.toLocaleString('ru-RU') + '.<br />';
+    }
+    if (stats.elevationMin !== null && stats.elevationMax !== null) {
+        result += '<b>Высота:</b> ' + stats.elevationMin + '–' + stats.elevationMax + ' м.';
+        result += ' (набор ' + stats.ascent + ' м, сброс ' + stats.descent + ' м)<br />';
+    }
+
+    result += '</div>';
+    return result;
+}
+
 function finishTracksLoad() {
     tracksLoaded = true;
     hideSpinner();
@@ -1110,32 +1192,62 @@ if (mapElement) {
     }
 
     // --- GPX/KML viewer (https://github.com/makinacorpus/Leaflet.FileLayer)
-    if (!hiddenButtonsMode) {
-        var style = {
-            color: 'red',
+    // Сам контрол и его drag-and-drop обработчик нужны также на страницах,
+    // где панель инструментов скрыта (например, ski-tracks.html).
+    {
+        const style = {
+            color: '#e53935',
             opacity: 1.0,
             fillOpacity: 1.0,
-            weight: 3,
-            clickable: false
+            weight: 4,
+            interactive: true
         };
         L.Control.FileLayerLoad.LABEL = '<img class="icon" src="./images/gpx-file-format-symbol-24.png" alt="Просмотр GPX/KML" style="margin-top: 3px;"/>';
-        let gpxViewerControl = L.Control.fileLayerLoad({
+        const gpxViewerControl = L.Control.fileLayerLoad({
             fitBounds: true,
             fileSizeLimit: 10240,
             layerOptions: {
                 style: style,
                 pointToLayer: function (data, latlng) {
-                    return L.circleMarker(
-                        latlng,
-                        {style: style}
-                    );
+                    return L.circleMarker(latlng, {
+                        radius: 5,
+                        color: style.color,
+                        fillColor: '#fff',
+                        fillOpacity: 1,
+                        weight: 2,
+                        interactive: true
+                    });
                 }
             }
         });
         gpxViewerControl.addTo(map);
+
+        // В режиме скрытых кнопок оставляем drag-and-drop активным,
+        // но не показываем отдельную кнопку загрузки.
+        if (hiddenButtonsMode && gpxViewerControl.getContainer()) {
+            gpxViewerControl.getContainer().style.display = 'none';
+        }
+
         gpxViewerControl.loader.on('data:loaded', function (e) {
-            let distance = getDistance(e.layer.getLayers()[0].getLatLngs());
-            notificationControl.info('Трек', 'Длина трека <b>' + e.filename + '</b> - ' + distance + ' км.');
+            const stats = getUploadedTrackStats(e.layer);
+            const popup = buildUploadedTrackPopup(e.filename, e.format, stats);
+
+            // В GeoJSON из GPX линии могут быть разбиты на несколько
+            // независимых LineString. Каждой линии назначаем один попап.
+            e.layer.eachLayer(function attachPopup(layer) {
+                if (layer instanceof L.Polyline && !(layer instanceof L.Polygon)) {
+                    layer.bindPopup(popup, {maxWidth: popupWidth});
+                } else if (layer.eachLayer) {
+                    layer.eachLayer(attachPopup);
+                }
+            });
+
+            if (stats.distanceKm > 0) {
+                notificationControl.info(
+                    'Трек',
+                    'Длина трека <b>' + htmlEscape(e.filename) + '</b> — ' + stats.distanceKm.toFixed(2) + ' км.'
+                );
+            }
         });
         gpxViewerControl.loader.on('data:error', function (e) {
             notificationControl.alert('Трек', 'Ошибка загрузки трека: ' + e.error);
