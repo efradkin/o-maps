@@ -4120,7 +4120,8 @@ let events2026 = [
         coord: [59.94035, 30.286095],
         reg: 'https://orgeo.ru/event/57144',
         endReg: '2026-12-05 14:00',
-        bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf',
+        owner: 'WN'
     },
     {
         id: 'SPB_20261206_4',
