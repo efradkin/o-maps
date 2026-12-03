@@ -4103,6 +4103,7 @@ let mskEvents2026 = [
         coord: [55.873166, 37.654401],
         bulletin: "https://docs.google.com/document/d/1Ah2JEdScP9-fZdgqRu7R6zG7L_4QI2Keyh6c4OsoC9o/edit?usp=sharing",
         reg: ["https://buyrun.ru/event/164", "https://orgeo.ru/event/57129"],
+        res: "https://malahit-sprint.ru/live/start-2026-12-03-nochnaya-kross-klassika-babushkinskij-park-skver-po-oloneckomu-proezdu",
         owner: "MLKHT"
     },
     {
@@ -4184,7 +4185,7 @@ let mskEvents2026 = [
         date: "2026-12-10",
         name: "Открытая тренировка",
         place: "Усадьба Михалково",
-        reg: "https://orgeo.ru/event/57236",
+        reg: ["https://orgeo.ru/event/57236", "https://buyrun.ru/event/165"],
         type: "ORIENT",
         fmt: "ночная кросс-классика",
         coord: [55.842426, 37.520948],
@@ -4346,12 +4347,92 @@ let mskEvents2026 = [
         owner: "CLEVER_MSK"
     },
     {
+        id: 'MSK_20270114_1',
+        date: "2027-01-14",
+        name: "Открытая тренировка",
+        place: "Строгино Янтарь",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270121_1',
+        date: "2027-01-21",
+        name: "Открытая тренировка",
+        place: "Всехсвятская роща",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270128_1',
+        date: "2027-01-28",
+        name: "Открытая тренировка",
+        place: "Щукинский парк",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270204_1',
+        date: "2027-02-04",
+        name: "Открытая тренировка",
+        place: "Березовая роща",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270211_1',
+        date: "2027-02-11",
+        name: "Открытая тренировка",
+        place: "Ул. Рогова - Октябрь",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
         id: 'MSK_20270213_1',
         date: "2027-02-13",
         name: "Лыжный Компот-рогейн 2027",
         place: "Сергиево-Посадский",
         type: "ROGAINE",
         reg: "https://orgeo.ru/event/57096"
+    },
+    {
+        id: 'MSK_20270218_1',
+        date: "2027-02-18",
+        name: "Открытая тренировка",
+        place: "Сквер Жадова",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270225_1',
+        date: "2027-02-25",
+        name: "Открытая тренировка",
+        place: "Авиационная ул.",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270304_1',
+        date: "2027-03-04",
+        name: "Открытая тренировка",
+        place: "3-й микрорайон Сходненской Поймы",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270311_1',
+        date: "2027-03-11",
+        name: "Открытая тренировка",
+        place: "Сквер Юность",
+        type: "ORIENT",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270318_1',
+        date: "2027-03-18",
+        name: "Открытая тренировка",
+        place: "Набережная Новикова-Прибоя",
+        type: "ORIENT",
+        owner: "MLKHT"
     },
     {
         id: 'MSK_20270323_1',

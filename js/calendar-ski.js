@@ -8619,6 +8619,7 @@ let skiEvents = [
         coord: [60.177384, 30.536378],
         o_time: 26682,
         owner: 'KLLG',
+        price: 1,
         link: 'https://t.me/utc_kavgolovo'
     },
     {

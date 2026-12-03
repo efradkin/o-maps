@@ -4132,7 +4132,7 @@ let events2026 = [
         map: 'vyborg_kalinina_2015',
         coord: [60.764484, 28.653257],
         owner: 'VYBORG',
-        endReg: '2026-12-03',
+        endReg: '2026-12-04',
         bulletin: 'https://o-site.spb.ru/_races/261206/261206_info1.pdf'
     },
     {
@@ -4167,5 +4167,14 @@ let events2026 = [
         endReg: '2026-12-17',
         bulletin: 'https://o-site.spb.ru/_races/261220/261220_info.pdf',
         owner: 'WN'
+    },
+    {
+        id: 'SPB_20261226_1',
+        date: '2026-12-26',
+        name: 'Физкультурные соревнования по спортивному ориентированию "Приз Деда Мороза"',
+        place: 'МБОУ Лицей №8',
+        coord: [59.893131, 29.09503],
+        reg: 'https://orgeo.ru/event/57179',
+        endReg: '2026-12-23 23:00'
     }
 ];
