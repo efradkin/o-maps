@@ -504,6 +504,7 @@ let REGION_NAME_PARAM = urlParams.get('region');
 let ORDER_STATUS_PARAM = urlParams.get('order-status');
 const HAS_POI_PARAM = urlParams.has('poi');
 const HAS_OOPT_PARAM = urlParams.has('oopt');
+const IS_MAJOR_PARAM = urlParams.has('major') && (!urlParams.get('major') || urlParams.get('major') === '1');
 
 const HAS_MOBILE_PARAM = urlParams.has('mobile');
 const MOBILE_PARAM = urlParams.get('mobile');

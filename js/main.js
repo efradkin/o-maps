@@ -1281,6 +1281,10 @@ function createEventMarkers(evt) {
 }
 
 function createEventMarker(evt, evtMap) {
+    if (IS_MAJOR_PARAM && !isMajor(evt)) {
+        return;
+    }
+
     const currentDate = new Date(eventSortDate(evt));
     let now = new Date();
 
