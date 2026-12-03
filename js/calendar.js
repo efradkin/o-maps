@@ -416,10 +416,12 @@ function buildNumber(event, i) {
         }
     }
     if (event.price === 1) {
-        icon += '&nbsp;💰';
+        icon += '&nbsp;<span title="Платное участие">💰</span>';
+    } else if (event.price === 0) {
+        icon += '&nbsp;<span title="Бесплатное участие">🆓</span>';
     }
     if (event.closed) {
-        icon += '&nbsp;🔒';
+        icon += '&nbsp;<span title="Закрытый старт">🔒</span>';
     }
     let checkbox = '', myEvent = '', isMyEvent = false;
     if (event.id) {

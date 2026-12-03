@@ -336,6 +336,7 @@
         if (isMajor(evt)) head += badge('Важный старт', 'bg-warning text-dark');
         if (evt.price === -1) head += badge('Закрытое мероприятие', 'bg-light text-dark border');
         if (evt.price === 1) head += badge('💰 Платное участие', 'bg-light text-dark border');
+        else if (evt.price === 0) head += badge('🆓 Бесплатное участие', 'bg-light text-dark border');
         if (evt.russialoppet) head += badge('Russialoppet', 'bg-light text-dark border');
         let html = `<h3>${head}</h3>`;
 
