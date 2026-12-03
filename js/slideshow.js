@@ -12,7 +12,7 @@ function createSlides() {
     modalContent.innerHTML = '';
     images.forEach((img, index) => {
         const slide = document.createElement('div');
-        slide.className = `slide ${index === 0 ? 'active' : ''}`;
+        slide.className = `slideshow-slide ${index === 0 ? 'active' : ''}`;
         slide.innerHTML = `<img src="${img}" alt="Slide ${index + 1}">`;
         modalContent.appendChild(slide);
     });
@@ -20,7 +20,7 @@ function createSlides() {
 
 // Показываем слайд
 function showSlide(n) {
-    const slides = document.querySelectorAll('.slide');
+    const slides = modalContent.querySelectorAll('.slideshow-slide');
 
     if (n >= slides.length) {
         currentSlide = 0;
