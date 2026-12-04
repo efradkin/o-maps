@@ -4089,10 +4089,11 @@ let events2026 = [
         name: 'Кубок Белых ночей 5 этап',
         start: 'KBN',
         place: 'Колтушские высоты',
+        o_site: '261205_WN',
         coord: [59.96645, 30.636086],
         reg: 'https://orgeo.ru/event/57207',
         endReg: '2026-12-04 20:00',
-        bulletin: 'https://orgeo.ru/files/event/file/57207_f0cc356540.pdf',
+        bulletin: 'https://o-site.spb.ru/_races/261205_WN/261205_info.pdf',
         map: 'orovo_2019'
     },
 /*
