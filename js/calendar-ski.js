@@ -8620,7 +8620,8 @@ let skiEvents = [
         o_time: 26682,
         owner: 'KLLG',
         price: 1,
-        link: 'https://t.me/utc_kavgolovo'
+        link: 'https://t.me/utc_kavgolovo',
+        endReg: '2026-12-25'
     },
     {
         id: 'SKI_20261228_1',
@@ -8744,6 +8745,17 @@ let skiEvents = [
         endReg: '2027-01-13',
         start: 'SPORTDRIVE',
         price: 1
+    },
+    {
+        id: 'SKI_20270117_1',
+        date: '2027-01-17',
+        name: '"Гонка памяти" тренера Пшеничникова А.А.',
+        place: 'Липово, биатлонный комплекс МАОУ ДО СШ «Малахит»',
+        type: 'SK_RACE',
+        fmt: '9, 4.5, 3, 0.8',
+        coord: [59.930376, 29.06188],
+        o_time: 27128,
+        price: 0
     },
     {
         id: 'SKI_20270124_1',
