@@ -706,7 +706,11 @@ function buildTrackPopup(t, gpxLayer) {
     } else if (logos.length > 0) {
         pic = './logo/' + logos[0];
     } else if (t.pics) {
-        pic = './tracks/' + t.pics[0] + '/pic_1.webp';
+        let number = 1;
+        if (t.pics.length > 2) {
+            number = t.pics[2];
+        }
+        pic = `./tracks/${t.pics[0]}/pic_${number}.webp`;
     } else {
         pic = './logo/o-maps.webp';
     }

@@ -9,10 +9,19 @@ let skiTracks = [
         type: ['SKI']
     },
     {
+        name: 'Московский парк Победы',
+        info: 'Самотопный круг по прудам парка. Часто есть и классика, и конёк.',
+        gpx: 'tracks/ski/victory_park_lakes_ski_omaps.gpx',
+        pics: ['ski/pobedy',3, 2],
+        ski_kind: 'FURROW',
+        type: ['SKI']
+    },
+    {
         name: 'Парк Авиаторов',
         info: 'Абсолютно плоский самотопный круг, но можно покататься с единственной горки на северо-западе парка.',
         gpx: 'tracks/ski/aviatorov_park_ski_omaps.gpx',
         ski_kind: 'WALKWAY',
+        pics: ['ski/aviatorov',1],
         type: ['SKI']
     },
     {
