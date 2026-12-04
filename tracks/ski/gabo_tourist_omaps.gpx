@@ -70,7 +70,7 @@
   </wpt>
   <trk>
     <name><![CDATA[Трасса Турист 18км сезон 21/22]]></name>
-    <src>AllTrails</src>
+    
     <trkseg>
       <trkpt lat="56.10552" lon="37.34203">
         <ele>222.74</ele>
@@ -1570,7 +1570,7 @@
   </trk>
   <trk>
     <name><![CDATA[Трасса Турист 18км сезон 21/22]]></name>
-    <src>AllTrails</src>
+    
     <trkseg>
       <trkpt lat="56.11881" lon="37.35627">
         <ele>184.85</ele>
@@ -1660,7 +1660,7 @@
   </trk>
   <trk>
     <name><![CDATA[Трасса Турист 18км сезон 21/22]]></name>
-    <src>AllTrails</src>
+    
     <trkseg>
       <trkpt lat="56.12017" lon="37.3592">
         <ele>192.0</ele>

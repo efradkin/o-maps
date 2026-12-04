@@ -371,11 +371,7 @@
 
   <trk>
     <name>Поселок-Сиверская оптимальный</name>
-    <extensions>
-      <gpxx:TrackExtension>
-        <gpxx:DisplayColor>Red</gpxx:DisplayColor>
-      </gpxx:TrackExtension>
-    </extensions>
+    
     <trkseg>
       <trkpt lat="59.368082480505109" lon="30.29759181663394">
         <ele>0</ele>

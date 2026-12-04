@@ -3,10 +3,7 @@
 <metadata><bounds minlat="59.934376999999998" minlon="30.647601999999999" maxlat="59.942076999999998" maxlon="30.659109000000001"/></metadata>                  
 <trk>
   <name>3.90 km Generic on 12_07_2023</name>
-  <extensions>
-    <ogr:begin>2023/12/05 09:25:47+00</ogr:begin>
-    <ogr:end>2023/12/05 09:43:24+00</ogr:end>
-  </extensions>
+  
   <trkseg>
     <trkpt lat="59.936856" lon="30.651716">
     </trkpt>

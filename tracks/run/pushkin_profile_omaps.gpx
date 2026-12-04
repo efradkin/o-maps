@@ -7,9 +7,7 @@
 </metadata>
 <rte>
 <name>p1</name>
-<extensions>
-<gpsm:color>904684ff</gpsm:color>
-</extensions>
+
 <rtept lat="59.71603077" lon="30.42022526">
 </rtept>
 <rtept lat="59.71616197" lon="30.42042911">
@@ -421,6 +419,4 @@
 <rtept lat="59.71597666" lon="30.42026281">
 </rtept>
 </rte>
-<extensions>
-<gpsm:color>904684ff</gpsm:color>
-</extensions></gpx>
+</gpx>

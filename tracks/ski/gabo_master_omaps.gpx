@@ -94,7 +94,7 @@
   </wpt>
   <trk>
     <name><![CDATA[Трасса Мастер 12км]]></name>
-    <src>AllTrails</src>
+    
     <trkseg>
       <trkpt lat="56.10583" lon="37.34172">
         <ele>215.61</ele>

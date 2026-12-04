@@ -8,11 +8,7 @@
 
 	<trk>
 		<name>Авангард Орехово, seg1</name>
-		<extensions>
-		  <gpxx:TrackExtension>
-			<gpxx:DisplayColor>Blue</gpxx:DisplayColor>
-		  </gpxx:TrackExtension>
-		</extensions>
+		
 		<trkseg>
 			<trkpt lat="60.460880" lon="30.307901" />
 			<trkpt lat="60.460930" lon="30.307964" />

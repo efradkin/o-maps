@@ -2,9 +2,7 @@
 <gpx version="1.1" creator="GDAL 3.5.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ogr="http://osgeo.org/gdal" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
 <metadata><bounds minlat="59.874986806392045" minlon="31.582019183411745" maxlat="59.893505802138719" maxlon="31.592123886993615"/></metadata>                  
 <rte>
-  <extensions>
-    <ogr:Имя>NULL1</ogr:Имя>
-  </extensions>
+  
   <rtept lat="59.876948695744439" lon="31.58810996189515">
   </rtept>
   <rtept lat="59.876870864890108" lon="31.587999186899999">

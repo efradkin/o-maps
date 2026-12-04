@@ -1321,13 +1321,7 @@
     </trkpt>
     <trkpt lat="60.07703" lon="30.315595">
         <ele>0.0</ele>
-        <extensions>
-        <gpxtpx:TrackPointExtension>
-        <gpxtpx:Extensions>
-            <surface>unpaved</surface>
-        </gpxtpx:Extensions>
-        </gpxtpx:TrackPointExtension>
-        </extensions>
+        
     </trkpt>
     <trkpt lat="60.077029999999986" lon="30.315549">
         <ele>39.1</ele>
