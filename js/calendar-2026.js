@@ -4081,6 +4081,7 @@ let events2026 = [
         place: 'р Тосна, катакомбы «Штаны»',
         coord: [59.667462, 30.801598],
         reg: 'https://orgeo.ru/event/57148',
+        video: 'https://t.me/orient_spb/13021/57562',
         endReg: '2026-12-03 23:55'
     },
     {
@@ -4122,6 +4123,8 @@ let events2026 = [
         reg: 'https://orgeo.ru/event/57144',
         endReg: '2026-12-05 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf',
+        photo: 'https://vk.ru/album-196511971_312537365',
+        video: 'https://t.me/orient_spb/13021/57565',
         owner: 'WN'
     },
     {

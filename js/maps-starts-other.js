@@ -830,6 +830,20 @@ let otherStartsMaps = [
         owner: 'RYZHOV',
         type: ['FOTO','ROGAINE']
     },
+    {
+        name: 'Удельная',
+        date: '2026-12',
+        about: 'https://vk.ru/wall-227807023_592',
+        info: 'Декабрь, фото-рогейн.',
+        url: './maps/rogaine/kkm/udelnaya_KKM_2026_12.webp',
+        link: ['https://psv4.vkuserphoto.ru/s/v1/d2/P-4mnBbB8nHt6AcEqi8-_ozk6redsOwzFqPzL0asCazhUft1gSmiitQEnJ_kvrlH0qqfjuS0mSvet3y-8iGCYVPD4A6MlJ-Q3BxkjbiTvjdVycXUkSgFxRHM_E5zY1Cc54Iayr-6P4JV/KKM_12_2026.jpg?dl=1','https://psv4.vkuserphoto.ru/s/v1/d2/_vCwku1BxSlTsAbqoGRuNGBAHyh1CqjgQHl3sbfda32k3o0JrOuTK0AQknRFGDpDVfVmgZlLT1lpQ7v3zar2u0O3gGWVoCKndPzDv9czRc-9RXaLGPxHgNm2l5VDkjcklKlkz2Rl8N3i/SETKA12_2026.jpg?dl=1'],
+        local_link: ['./external/original_maps/rogaine/kkm/udelnaya_KKM_2026_12_1_omaps.jpg','./external/original_maps/rogaine/kkm/udelnaya_KKM_2026_12_2_omaps.jpg'],
+        bounds: [[60.0322298, 30.2948427], [60.032337, 30.3760815], [60.00081, 30.2948427]],
+        o_gps: 26396,
+        start: ['FOTO_ROGAINE','KKM'],
+        owner: 'RYZHOV',
+        type: ['FOTO','ROGAINE']
+    },
 
     /* --- Бекетов --- */
 
