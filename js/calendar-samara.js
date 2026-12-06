@@ -7050,6 +7050,15 @@ let samaraEvents2026 = [
         coord: [53.499386, 49.30077],
         reg: 'https://orgeo.ru/event/56990',
         endReg: '2026-11-28 08:00'
+    },
+    {
+        id: 'SMR_20261213_1',
+        date: '2026-12-13',
+        name: 'Снежный спринт тур 1 этап',
+        place: '1 этап ССТ',
+        coord: [53.488274, 49.847813],
+        reg: 'https://orgeo.ru/event/57310',
+        endReg: '2026-12-11 23:55'
     }
 
 ];  
