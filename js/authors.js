@@ -577,7 +577,10 @@ let authors = {
         name: 'Янин Юрий', // Брониславович
         about: 'https://o-moscow.ru/people/YaninUB.html'
     },
-    JASHPTRV: { name: 'Яшпатров Геннадий' },
+    JASHPTRV: {
+        name: 'Яшпатров Геннадий',
+        about: 'https://rufso.ru/wp-content/uploads/2023/01/Яшпатров-Г.Т..pdf'
+    },
     KBRV_M: { name: 'Кубарев М.' },
     KCHRNA: { name: 'Качурина Ирина' },
     KCHNV_D: { name: 'Кочнов Дмитрий' },

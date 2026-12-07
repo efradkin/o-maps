@@ -78,6 +78,7 @@ const GLOBAL_MENU_ITEMS = [
                     { title: '📑 Таблица карт', page: 'sheet-all' },
                     { title: '🔢 Статистика', page: 'charts-all' },
                     { title: '⛷️ Лыжные трассы', page: 'ski-tracks.html' },
+                    { title: '🔢 Статистика маршрутов', page: 'charts-tracks' },
                 ],
             },
         ],

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Маршруты. Статистика — O-Maps</title>
+    <meta name="description" content="O-Maps. Диаграммы и статистика маршрутов.">
+    <link rel="icon" type="image/png" href="favicon.png"/>
+    <link href='./css/google-fonts.css' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/leaflet.css" />
+    <link rel="stylesheet" href="css/main.css?v=36"/>
+    <link rel="stylesheet" href="css/theme.css?v=36"/>
+    <script src="js/theme-toggle.js?v=77"></script>
+
+    <meta property="og:title" content="O-Maps. Маршруты. Статистика">
+    <meta property="og:site_name" content="Спортивные карты O-Maps: ориентирование и рогейн">
+    <meta property="og:url" content="https://o-maps.spb.ru/charts-tracks.html">
+    <meta property="og:description" content="O-Maps. Диаграммы и статистика маршрутов.">
+    <meta property="og:image" content="https://o-maps.spb.ru/o-maps-preview-25.jpg">
+
+    <script src="./js/ext/chart-4.4.8.js"></script>
+
+    <base target="_blank">
+</head>
+<body class="stat-body">
+    <script src="js/utils-common.js?v=77"></script>
+    <script src="js/broken_links.js?v=20"></script>
+    <script src="js/utils.js?v=94"></script>
+    <header class="page-header">
+        <nav class="page-header-actions" aria-label="Навигация по странице">
+            <a href="index.html" target="_self" class="stat-map-link stat-map-link-right" title="Главная страница"><img src="images/home.png" alt="Главная страница" /></a>
+
+            <a href="tracks.html" target="_self" class="stat-map-link stat-map-link-right" title="Маршруты на карте"><img src="images/map_24.png" alt="Маршруты на карте" /></a>
+
+            <script src="js/global-menu.js?v=79"></script>
+            <script>
+                writeGlobalMenuHtml();
+            </script>
+        </nav>
+    </header>
+
+    <div class="charts-grid" style="max-width: 840px;">
+        <h1 class="page-title">Статистика маршрутов</h1>
+
+        <section class="chart-card">
+            <div class="chart-container">
+                <canvas id="track_type_chart" role="img" aria-label="Количество GPX-треков по типам"></canvas>
+            </div>
+            <p><strong>Всего GPX-треков: <span id="total_tracks"></span></strong><br />
+                Записей маршрутов: <span id="total_routes"></span>.</p>
+            <p class="stat_result_article">Один трек может относиться к нескольким типам.</p>
+        </section>
+
+        <section class="chart-card">
+            <div class="chart-container">
+                <canvas id="ski_kind_chart" role="img" aria-label="Количество лыжных GPX-треков по характеру трассы"></canvas>
+            </div>
+            <p><strong>Всего лыжных треков: <span id="total_ski_tracks"></span></strong></p>
+        </section>
+
+        <section class="chart-card" style="grid-column: 1 / -1; width: 100%; max-width: 850px; justify-self: center;">
+            <p><label for="track_type_selector">Тип маршрута:</label>
+                <select id="track_type_selector" class="header_selector">
+                    <option value="ALL">Все типы</option>
+                </select></p>
+            <div class="chart-container" id="region_chart_container" style="position: relative;">
+                <canvas id="track_region_chart" role="img" aria-label="Количество GPX-треков по регионам"></canvas>
+            </div>
+            <p><strong>Регионов: <span id="total_regions"></span>. GPX-треков: <span id="region_tracks"></span>.</strong></p>
+        </section>
+    </div>
+
+    <script src="js/ext/bootstrap.min.js"></script>
+    <script src="js/ext/bootstrap5-dropdown-ml-hack.js"></script>
+    <script src="js/ext/jquery.slim.min.js"></script>
+    <script src="js/welcome.js?v=77"></script>
+    <script src="js/tracks-run.js?v=77"></script>
+    <script src="js/tracks-ski.js?v=77"></script>
+    <script src="js/tracks.js?v=77"></script>
+    <script>
+        // Статистика по тем же источникам, что и сводная таблица маршрутов.
+        (() => {
+            const routes = [...runTracks, ...skiTracks, ...tracks];
+            const typeNames = { WALK: 'Пешие', RUN: 'Беговые', SKI: 'Лыжные', VELO: 'Вело', WATER: 'Водные' };
+            const types = Object.keys(typeNames);
+            const routeTypes = route => Array.isArray(route.type) ? route.type : [route.type];
+            const trackCount = route => Array.isArray(route.gpx) ? route.gpx.filter(Boolean).length : countEntries(route.gpx);
+            const total = entries => entries.reduce((sum, route) => sum + trackCount(route), 0);
+            const hasType = (route, type) => routeTypes(route).includes(type);
+            const showNumber = (id, number) => document.getElementById(id).textContent = number.toLocaleString('ru-RU');
+
+            function buildTrackChart(id, labels, values, label, horizontal = false, colors = '#9BD0F5') {
+                const textColor = getComputedStyle(document.body).color;
+                return new Chart(document.getElementById(id), {
+                    type: 'bar',
+                    data: {
+                        labels,
+                        datasets: [{ label, data: values, backgroundColor: colors, borderColor: '#36A2EB', borderWidth: 1 }]
+                    },
+                    options: {
+                        indexAxis: horizontal ? 'y' : 'x',
+                        responsive: true,
+                        maintainAspectRatio: !horizontal,
+                        scales: {
+                            x: { ticks: { color: textColor, precision: horizontal ? 0 : undefined }, beginAtZero: horizontal },
+                            y: { ticks: { color: textColor, precision: horizontal ? undefined : 0 }, beginAtZero: !horizontal }
+                        },
+                        plugins: { legend: { labels: { color: textColor, font: { size: 14 } } } }
+                    }
+                });
+            }
+
+            const typeValues = types.map(type => total(routes.filter(route => hasType(route, type))));
+            const otherCount = total(routes.filter(route => !types.some(type => hasType(route, type))));
+            const typeLabels = types.map(type => typeNames[type]);
+            if (otherCount) {
+                typeLabels.push('Прочие');
+                typeValues.push(otherCount);
+            }
+            buildTrackChart('track_type_chart', typeLabels, typeValues, 'Количество GPX-треков');
+            showNumber('total_tracks', total(routes));
+            showNumber('total_routes', routes.length);
+
+            const skiRoutes = routes.filter(route => hasType(route, 'SKI'));
+            const kinds = Object.keys(skiTrackKind);
+            const kindLabels = kinds.map(kind => skiTrackKind[kind].name);
+            const kindValues = kinds.map(kind => total(skiRoutes.filter(route => route.ski_kind === kind)));
+            kindLabels.push('Не указан');
+            kindValues.push(total(skiRoutes.filter(route => !kinds.includes(route.ski_kind))));
+            buildTrackChart('ski_kind_chart', kindLabels, kindValues, 'Лыжные трассы по типу подготовки');
+            showNumber('total_ski_tracks', total(skiRoutes));
+
+            const selector = document.getElementById('track_type_selector');
+            for (const type of types) {
+                selector.add(new Option(typeNames[type], type));
+            }
+            if (types.includes(TRACK_TYPE_PARAM)) selector.value = TRACK_TYPE_PARAM;
+
+            let regionChart;
+            function renderRegions() {
+                const selected = selector.value;
+                const selectedRoutes = selected === 'ALL' ? routes : routes.filter(route => hasType(route, selected));
+                const counts = new Map();
+                for (const route of selectedRoutes) {
+                    const code = route.region || 'SPB';
+                    const name = code === 'SPB' ? 'СПб и Ленинградская обл.' : regions[code]?.name || code;
+                    const count = trackCount(route);
+                    if (count) counts.set(name, (counts.get(name) || 0) + count);
+                }
+                const rows = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ru'));
+                if (regionChart) regionChart.destroy();
+                document.getElementById('region_chart_container').style.height = Math.max(180, 70 + rows.length * 25) + 'px';
+                regionChart = buildTrackChart('track_region_chart', rows.map(row => row[0]), rows.map(row => row[1]),
+                    'GPX-треки по регионам', true);
+                showNumber('total_regions', rows.length);
+                showNumber('region_tracks', total(selectedRoutes));
+            }
+            selector.addEventListener('change', renderRegions);
+            renderRegions();
+        })();
+
+        writeWelcomeButton();
+    </script>
+
+    <noscript>
+        <div id="noscript_content">
+            <p class="h1">O-Maps. Диаграммы и статистика маршрутов</p>
+            <p>Для корректной работы сайта необходимо включить JavaScript в настройках браузера.</p>
+        </div>
+    </noscript>
+    <script src="js/seo-meta.js?v=56"></script>
+</body>
+</html>
