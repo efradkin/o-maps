@@ -3,6 +3,9 @@
 const DAY_TIME_RANGE = 1000 * 60 * 60 * 24;
 const WEEK_TIME_RANGE = DAY_TIME_RANGE * 7;
 
+// Таймаут загрузки базовой подложки и API Яндекс Карт (мс).
+const BASE_LAYER_TIMEOUT = 10000;
+
 const O_SITE_ADDRESS_PREFIX = 'https://o-site.spb.ru/race.php?id=';
 
 // Сервисы ссылок: подпись и иконка по адресу. Порядок важен: первое совпадение.
@@ -787,6 +790,104 @@ function setActiveBackground() {
         case BACKGROUND_SATELLITE: activeLayers.push(yandexSatelliteLayer); break;
         default: activeLayers.push(yandexLayer);
     }
+}
+
+// Проверяет загрузку выбранной базовой подложки. Если за BASE_LAYER_TIMEOUT не пришёл
+// ни один тайл (OSM/Topo) или не инициализировался слой Яндекса, пробует
+// альтернативу: для Яндекса — OSM, для всех остальных — Яндекс Схему.
+// Если и альтернативная подложка не заработала, карта остаётся без фона.
+function monitorBaseLayerAvailability(map, layers, initialLayer) {
+    if (!map || !layers) return;
+
+    const yandexLayers = [layers.yandex, layers.satellite].filter(Boolean);
+    let timer = null;
+    let generation = 0;
+    let watchedLayer = null;
+    let watchedHandlers = null;
+    let attemptedLayers = new Set();
+    // За время жизни карты автоматическое переключение допускается только один раз.
+    // Флаг не сбрасывается событиями baselayerchange, которые могут возникнуть
+    // вследствие обновления/пересинхронизации контрола слоёв.
+    let automaticFallbackUsed = false;
+
+    function clearWatch() {
+        if (timer !== null) clearTimeout(timer);
+        timer = null;
+        if (watchedLayer && watchedHandlers) {
+            watchedLayer.off('tileload', watchedHandlers.success);
+            watchedLayer.off('load', watchedHandlers.success);
+            watchedLayer.off('error', watchedHandlers.failure);
+        }
+        watchedLayer = null;
+        watchedHandlers = null;
+    }
+
+    function isYandex(layer) {
+        return yandexLayers.includes(layer);
+    }
+
+    function hasLoadedTile(layer) {
+        return !!(layer && layer._tiles && Object.values(layer._tiles).some(tile => tile.loaded));
+    }
+
+    function watch(layer, manualSelection = false) {
+        clearWatch();
+        if (!layer || !map.hasLayer(layer)) return;
+        if (manualSelection && !automaticFallbackUsed) attemptedLayers = new Set();
+        attemptedLayers.add(layer);
+        const currentGeneration = ++generation;
+        watchedLayer = layer;
+
+        const success = () => {
+            if (currentGeneration !== generation) return;
+            clearWatch();
+        };
+        const failure = () => {
+            if (currentGeneration !== generation) return;
+            clearWatch();
+            const fallback = isYandex(layer) ? layers.osm : layers.yandex;
+
+            // После неудачи второй подложки больше ничего не переключаем и не удаляем:
+            // она может загрузиться с большой задержкой, а карта останется работоспособной.
+            if (automaticFallbackUsed || attemptedLayers.has(fallback) || !fallback || fallback === layer) {
+                if (typeof notificationControl !== 'undefined' && notificationControl) {
+                    notificationControl.info('Подложка', 'Подложка пока не загрузилась. Оставляем попытку загрузки; карта продолжает работать.');
+                }
+                return;
+            }
+
+            // Фиксируем единственную автоматическую попытку ДО изменения карты.
+            // Даже если событие смены базового слоя придёт повторно, цикл невозможен.
+            automaticFallbackUsed = true;
+            if (map.hasLayer(layer)) map.removeLayer(layer);
+            attemptedLayers.add(fallback);
+            map.addLayer(fallback);
+            watch(fallback);
+        };
+        watchedHandlers = {success, failure};
+
+        if (isYandex(layer)) {
+            // Ждём первый реально загруженный тайл, а не только готовность API.
+            if (layer._hasLoadedTiles) {
+                success();
+                return;
+            }
+            layer.on('tileload', success);
+            layer.on('error', failure);
+        } else {
+            if (hasLoadedTile(layer)) {
+                success();
+                return;
+            }
+            layer.on('tileload', success);
+            layer.on('load', success);
+        }
+        timer = setTimeout(failure, BASE_LAYER_TIMEOUT);
+    }
+
+    // Реагируем и на первоначальный слой, и на ручное переключение в контроле.
+    map.on('baselayerchange', event => watch(event.layer, true));
+    if (initialLayer) watch(initialLayer, true);
 }
 
 let skiTrackKind = {
@@ -3288,8 +3389,22 @@ async function addSiteBaseLayer(lmap, logPrefix, root = '') {
         return;
     }
     try {
-        if (typeof ymaps === 'undefined') await loadScriptOnce(YANDEX_MAPS_API_URL);
-        if (typeof L.yandex !== 'function') await loadScriptOnce(root + YANDEX_LEAFLET_PLUGIN_URL);
+        const withTimeout = (promise, message) => new Promise((resolve, reject) => {
+            const timer = setTimeout(() => reject(new Error(message)), BASE_LAYER_TIMEOUT);
+            promise.then(value => {
+                clearTimeout(timer);
+                resolve(value);
+            }, error => {
+                clearTimeout(timer);
+                reject(error);
+            });
+        });
+        if (typeof ymaps === 'undefined') {
+            await withTimeout(loadScriptOnce(YANDEX_MAPS_API_URL), 'таймаут загрузки API Яндекс Карт');
+        }
+        if (typeof L.yandex !== 'function') {
+            await withTimeout(loadScriptOnce(root + YANDEX_LEAFLET_PLUGIN_URL), 'таймаут загрузки плагина Яндекс Карт');
+        }
         const options = {maxZoom: 17, attribution: attribution};
         if (bg === BACKGROUND_SATELLITE) options.type = 'satellite';
         L.yandex(options).addTo(lmap);

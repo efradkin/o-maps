@@ -859,6 +859,13 @@ if (mapElement) {
         contextmenuWidth: 190,
         contextmenuItems: buildContextmenuItems()
     });
+    const initialBaseLayer = activeLayers.find(layer =>
+        [osmLayer, openTopoLayer, yandexLayer, yandexSatelliteLayer].includes(layer));
+    monitorBaseLayerAvailability(map, {
+        osm: osmLayer,
+        yandex: yandexLayer,
+        satellite: yandexSatelliteLayer
+    }, initialBaseLayer);
 
     // Специализированный порядок слоёв лыжной страницы:
     // карты (overlayPane 400) → OpenSnowMap (420) →

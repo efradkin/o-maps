@@ -52,6 +52,8 @@ L.Yandex = L.Layer.extend({
 		if (!this._container) {
 			this._container = this._initContainer(mapPane);
 			map.once('unload', this._destroy, this);
+		}
+		if (!this._yandex && !this._apiPending) {
 			this._initApi();
 		}
 		mapPane.appendChild(this._container);
@@ -66,6 +68,11 @@ L.Yandex = L.Layer.extend({
 
 	onRemove: function (map) {
 		map._removeZoomLimit(this);
+		// Слой может быть снят до готовности API (например, по таймауту).
+		// В этом случае _setEvents ещё не установил обработчик remove.
+		if (this._container && this._container.parentNode) {
+			this._container.remove();
+		}
 	},
 
 	_destroy: function (e) {
@@ -135,7 +142,29 @@ L.Yandex = L.Layer.extend({
 	},
 
 	_initApi: function () { // to be extended in addons
-		ymaps.ready(this._initMapObject, this);
+		var self = this;
+		this._apiPending = true;
+		var started = Date.now();
+		var timeout = setTimeout(function () {
+			if (self._apiPending) {
+				self._apiPending = false;
+				self.fire('error', {error: new Error('Yandex Maps API timeout')});
+			}
+		}, BASE_LAYER_TIMEOUT);
+		function waitForApi() {
+			if (!self._apiPending) return;
+			if (typeof ymaps !== 'undefined' && ymaps.ready) {
+				ymaps.ready(function () {
+					if (!self._apiPending) return;
+					self._apiPending = false;
+					clearTimeout(timeout);
+					self._initMapObject();
+				}, self);
+				return;
+			}
+			if (Date.now() - started < BASE_LAYER_TIMEOUT) setTimeout(waitForApi, 100);
+		}
+		waitForApi();
 	},
 
 	_mapType: function () {
@@ -160,6 +189,21 @@ L.Yandex = L.Layer.extend({
 		}
 		this._container.remove();
 		this._yandex = ymap;
+		this._hasLoadedTiles = false;
+		var leafletLayer = this;
+		// Отслеживаем фактическую загрузку тайлов Яндекса. Само событие load
+		// выше означает лишь готовность API и не гарантирует доступность подложки.
+		this._yandex.layers.each(function (layer) {
+			if (layer.events && layer.events.add) {
+				layer.events.add('tileloadchange', function (event) {
+					var ready = event.get('readyTileNumber') || 0;
+					if (ready > 0 && !leafletLayer._hasLoadedTiles) {
+						leafletLayer._hasLoadedTiles = true;
+						leafletLayer.fire('tileload');
+					}
+				});
+			}
+		});
 		if (this._map) { this.onAdd(this._map); }
 
 		this.fire('load');
