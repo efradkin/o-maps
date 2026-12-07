@@ -68,10 +68,7 @@ let hbm = localStorage.getItem('hiddenButtonsMode');
 if (HAS_NO_BUTTONS_PARAM || hbm != null) {
     hiddenButtonsMode = HAS_NO_BUTTONS_PARAM || (hbm === 'true');
 }
-loadTracksRequired = (typeof loadTracksRequired !== 'undefined') && loadTracksRequired;
-if (loadTracksRequired) {
-    hiddenButtonsMode = true;
-}
+const shouldLoadTracks = typeof loadTracksRequired !== 'undefined' && loadTracksRequired;
 let timeline = false;
 let tl = localStorage.getItem('timeline');
 if (tl != null) {
@@ -169,7 +166,7 @@ function isTrackAcceptable(t) {
 }
 
 function loadTracks() {
-    if (!map || !loadTracksRequired) {
+    if (!map || !shouldLoadTracks) {
         return;
     }
 
@@ -833,7 +830,7 @@ if (mapElement) {
     } else if (START_NAME_PARAM === 'major' && !isNull(groupRetro)) {
         activeLayers.push(groupRetro, group90th);
     }
-    if (!loadTracksRequired && (TRACK_NAME_PARAM || HAS_TRACKS_PARAM)) {
+    if (!shouldLoadTracks && (TRACK_NAME_PARAM || HAS_TRACKS_PARAM)) {
         activeLayers.push(tracksGroup);
     }
     let x = centerX;
@@ -921,7 +918,7 @@ if (mapElement) {
     // хватает и на сдвиг, и на зум: догрузить карты у экрана и пересобрать DOM.
     map.on('moveend resize', function () {
         loadMaps();
-        if (loadTracksRequired) {
+        if (shouldLoadTracks) {
             loadTracks();
         }
         syncMaps();
@@ -934,7 +931,7 @@ if (mapElement) {
     map.on('overlayadd', function (e) {
         activateLayer(overlayMapsContents[e.name]);
         syncMaps();
-        if (loadTracksRequired && allOrientGroups.includes(e.layer)) {
+        if (shouldLoadTracks && allOrientGroups.includes(e.layer)) {
             loadTracks();
         }
     });
@@ -1205,7 +1202,8 @@ if (mapElement) {
     // --- help ---
     if (!hiddenButtonsMode) {
         L.easyButton('button-icon help-icon', function (btn, map) {
-            location.href = './help/help.html';
+            const isTracksPage = /(?:^|\/)(?:ski-)?tracks\.html$/.test(location.pathname);
+            location.href = isTracksPage ? './help/help-tracks.html' : './help/help.html';
         }, 'Справка').addTo(map)
     }
 
@@ -1225,7 +1223,7 @@ if (mapElement) {
     if (!HAS_EMBEDDED_PARAM) {
         L.easyButton('button-icon papers-icon', function (btn, map) {
             downloadSheet();
-        }, 'Сводная таблица ' + (loadTracksRequired ? 'маршрутов' : 'карт')).addTo(map)
+        }, 'Сводная таблица ' + (shouldLoadTracks ? 'маршрутов' : 'карт')).addTo(map)
     }
 
     // --- Leaflet.QgsMeasure (https://github.com/gabriel-russo/Leaflet.QgsMeasure)
@@ -1539,7 +1537,7 @@ if (mapElement) {
 
         loadMaps();
 
-        if (loadTracksRequired) {
+        if (shouldLoadTracks) {
             setTimeout(loadTracks, 1000);
         }
 

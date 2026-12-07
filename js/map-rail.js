@@ -314,7 +314,7 @@ function buildMapRail(map) {
     // ---- наполнение: ИНФОРМАЦИЯ ----
     infoItem('Статистика',      barByIcon('statistics-icon'));
     infoItem('Сводная таблица', barByIcon('papers-icon'));
-    infoItem('Как пользоваться', barByIcon('help-icon'));
+    infoItem('Справка', barByIcon('help-icon'));
     infoItem('О проекте',        barByIcon('welcome-icon'));
 
     // ---- поведение раскрывашек ----------------------------------------
