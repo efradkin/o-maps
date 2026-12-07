@@ -211,7 +211,7 @@ let owners = {
         logo: 'navigator.webp'
     },
     OPEN_BAND: {
-        name: 'OpenBand, Прозоров Андрей - <a href="https://orientband.ru">сайт</a>, <a href="https://vk.com/openband_ru">ВК</a>, <a href="https://t.me/openband_team">Telegram</a>',
+        name: '<a href="https://orientband.ru">OpenBand</a>, Прозоров Андрей - <a href="https://vk.com/openband_ru">ВК</a>, <a href="https://t.me/openband_team">Telegram</a>',
         logo: 'openband.gif',
         rogaine: true
     },
@@ -378,7 +378,7 @@ let owners = {
     /* --- МОСКВА --- */
 
     ALDBV: {
-        name: 'По вопросам использования карты обращайтесь к <a href="https://vk.com/iskatel_captain">Максиму Алдобаеву</a>.',
+        name: '<a href="https://vk.com/iskatel_captain">Максим Алдобаев</a>',
         logo: 'makson.gif'
     },
     ALFRV: {

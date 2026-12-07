@@ -1307,10 +1307,10 @@ let moscowMaps = [
         owner: 'NLTV_D'
     },
     {
-        name: 'Ландшафтный заказник "Тёплый стан"',
-        year: 2026,
-        url: './maps/moscow/sz/teply_stan_2026.webp',
-        link: './original_maps/moscow/sz/teply_stan_2026_omaps.webp',
+        name: 'Тёплый стан',
+        year: 2025,
+        url: './maps/moscow/sz/teply_stan_2025.webp',
+        link: './original_maps/moscow/sz/teply_stan_2025_omaps.webp',
         local_link: './external/original_maps/moscow/o-mephi/20210103_264_omaps.jpg', // 2024
         bounds: [[55.6473981, 37.4716187], [55.6418764, 37.5177956], [55.6256700, 37.4637651]],
         author: ['JASHPTRV','LUK_V','ZUEV_A'],
@@ -6849,7 +6849,7 @@ let moscowMaps = [
         url: './maps/moscow/lr/moscow_center_2026.webp',
         link: './original_maps/moscow/lr/moscow_center_2026_omaps.webp',
         bounds: [[55.7802416, 37.5829411], [55.7703694, 37.6659822], [55.7251767, 37.5628996]],
-        author: ['MNKV','MSTPNV','KPTNV_M','DRN_E','PRZRV','ALDBV'],
+        author: ['MNKV','MSTPNV','KPTNV_M','DRN_E','PRZRV','ALDBV','SMRNV_K'],
         owner: ['ERMCHNKV_A','OPEN_BAND','ALDBV'],
         type: ['CITY','SPRINT']
     },
