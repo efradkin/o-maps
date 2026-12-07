@@ -1,5 +1,4 @@
 let hasAuthors = false;
-let hasPlanners = false;
 
 const theOrdersPage = isOrdersPage();
 
@@ -74,10 +73,6 @@ window.onload = function() {
         if (!hasAuthors) {
             document.querySelector('.o-sheet th:nth-child(9)').innerHTML = '&nbsp;';
             document.querySelector('.o-sheet th:nth-child(9)').style.maxWidth = 0;
-        }
-        if (!hasPlanners) {
-            document.querySelector('.o-sheet th:nth-child(10)').innerHTML = '&nbsp;';
-            document.querySelector('.o-sheet th:nth-child(10)').style.maxWidth = 0;
         }
     }
     if ((START_NAME_PARAM || isDocumentsPage() && !isUnknownPage() && !isBooksPage())) {
@@ -186,13 +181,6 @@ function renderMapsTable() {
             td(m, row, authors);
         }
         if (!isMapsOnStorePage()) {
-            if (!isDocumentsPage() && !theOrdersPage) {
-                const plannersInfo = buildPlanners(m, cal);
-                if (plannersInfo) {
-                    hasPlanners = true;
-                }
-                td(m, row, plannersInfo);
-            }
             if (!isDocumentsPage() || isBooksPage()) {
                 td(m, row, buildOwners(m, true));
             }
@@ -392,6 +380,11 @@ function buildInfo(m, cal, events) {
             }
         }
         result += buildPublish(m);
+    } else {
+        const plannersInfo = buildPlanners(m, cal, true);
+        if (plannersInfo) {
+            result += ' Планирование: ' + plannersInfo;
+        }
     }
     return result;
 }

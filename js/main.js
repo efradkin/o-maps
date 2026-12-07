@@ -2401,11 +2401,11 @@ function buildMapEventsDescription(m, events) {
         let idx = 1;
         for (const e of events) {
             if (e !== m) {
-                if (idx++ > 5) break;
+                if (idx++ > 3) break;
                 result += buildEventDescription(e) + '<br />';
             }
         }
-        if (idx > 6) {
+        if (idx > 4) {
             const mapInfoLink = './map-info.html?map=' + extractFileName(m.url);
             result += `...${buildOneLink(mapInfoLink, "полный список стартов.")} <br />`;
         }
