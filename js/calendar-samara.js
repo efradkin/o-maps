@@ -7058,7 +7058,8 @@ let samaraEvents2026 = [
         place: '1 этап ССТ',
         coord: [53.488274, 49.847813],
         reg: 'https://orgeo.ru/event/57310',
-        endReg: '2026-12-11 23:55'
+        endReg: '2026-12-11 23:55',
+        start: '?'
     }
 
 ];  

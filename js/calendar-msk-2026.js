@@ -3760,7 +3760,8 @@ let mskEvents2026 = [
         fmt: "2",
         coord: [55.624685, 37.89125],
         reg: "https://orgeo.ru/event/54737",
-        endReg: "2026-11-03 21:00"
+        endReg: "2026-11-03 21:00",
+        maps: 'https://o-mephi.net/cup/prot/MosNanorogaine_2026_1_cont1.jpg'
     },
     {
         id: 'MSK_20261104_2',
@@ -4116,7 +4117,9 @@ let mskEvents2026 = [
         fmt: "2",
         coord: [55.74573, 37.619607],
         reg: "https://orgeo.ru/event/54736",
-        endReg: "2026-12-04 19:00"
+        endReg: "2026-12-04 19:00",
+        map: 'moscow_center_2026',
+        maps: 'https://o-mephi.net/cup/prot/MosNanorogaine_2026_2_cont1.jpg'
     },
     {
         id: 'MSK_20261205_2',

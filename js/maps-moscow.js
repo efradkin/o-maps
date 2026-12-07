@@ -330,8 +330,7 @@ let moscowMaps = [
         url: './maps/moscow/ak/chernaja_grjaz_1973.webp',
         link: './original_maps/moscow/ak/chernaja_grjaz_1973_omaps.jpg',
         info: 'IV Первенство МИИГАиК.',
-        bounds: [[55.9938689, 37.3209858], [55.9925248, 37.3699951], [55.962654, 37.31987]],
-        type: ['CITY']
+        bounds: [[55.9938689, 37.3209858], [55.9925248, 37.3699951], [55.962654, 37.31987]]
     },
     {
         name: 'Родники',
@@ -565,6 +564,16 @@ let moscowMaps = [
         bounds: [[55.5897448, 37.5186539], [55.5871376, 37.5628996], [55.5529978, 37.5110579]],
         author: ['JASHPTRV','GRV_S'],
         owner: 'NLTV_D'
+    },
+    {
+        name: 'Бутово',
+        year: 2026,
+        url: './maps/moscow/ak/butovo_2026.webp',
+        link: './original_maps/moscow/ak/butovo_2026_omaps.webp',
+        bounds: [[55.5955891, 37.5156927], [55.5885807, 37.5796366], [55.5548063, 37.5018311]],
+        author: ['LUK_V','KLZHNY'],
+        areas: [80,20],
+        owner: 'FSO_MSK'
     },
     {
         name: 'Бутово',
@@ -901,6 +910,7 @@ let moscowMaps = [
         author: ['MNKV','ALDBV','MSTPNV','DRN_E','SMRNV_K'],
         areas: [50,25,13,8,4],
         owner: ['ERMCHNKV_A','OPEN_BAND','ALDBV'],
+        excluded: true,
         type: ['CITY','SPRINT']
     },
     {
@@ -913,28 +923,6 @@ let moscowMaps = [
         owner: 'ALDBV',
         excluded: true,
         type: ['CITY','SPRINT']
-    },
-    {
-        name: 'Китай-Город',
-        year: 2021,
-        url: './maps/moscow/o-mephi/20220426_526.webp',
-        link: 'http://o-mephi.net/cup/maps/20220426_526.jpg',
-        local_link: './external/original_maps/moscow/o-mephi/20220426_526_omaps.jpg',
-        bounds: [[55.7606397, 37.6327658], [55.7587562, 37.6494169], [55.7542886, 37.6303411]],
-        author: 'GRCHV_D',
-        owner: 'GRCHV_D',
-        type: ['CITY']
-    },
-    {
-        name: 'Сретенка',
-        year: 2024,
-        info: '<a href="https://t.me/moscow_orient/761">SRETENKA-SPRINT 03.07</a>',
-        url: './maps/moscow/sretenka_2024.webp',
-        link: './original_maps/moscow/sz/sretenka_2024_omaps.gif',
-        bounds: [[55.7734955, 37.6247191], [55.7726627, 37.6332164], [55.7672431, 37.6225519]],
-        author: 'GRCHV_D',
-        owner: 'GRCHV_D',
-        type: ['SPRINT','CITY']
     },
     {
         name: 'Коломенское',
@@ -1320,12 +1308,12 @@ let moscowMaps = [
     },
     {
         name: 'Ландшафтный заказник "Тёплый стан"',
-        year: 2024,
-        url: './maps/moscow/o-mephi/20210103_264.webp',
-        link: 'http://o-mephi.net/cup/maps/20250614_907.jpg',
-        local_link: './external/original_maps/moscow/o-mephi/20210103_264_omaps.jpg',
-        bounds: [[55.6465263, 37.4716187], [55.6424819, 37.5130749], [55.6252823, 37.465353]],
-        author: ['LUK_V','ZUEV_A'],
+        year: 2026,
+        url: './maps/moscow/sz/teply_stan_2026.webp',
+        link: './original_maps/moscow/sz/teply_stan_2026_omaps.webp',
+        local_link: './external/original_maps/moscow/o-mephi/20210103_264_omaps.jpg', // 2024
+        bounds: [[55.6473981, 37.4716187], [55.6418764, 37.5177956], [55.6256700, 37.4637651]],
+        author: ['JASHPTRV','LUK_V','ZUEV_A'],
         owner: 'FSO_MSK',
         type: ['PARK']
     },
@@ -6842,21 +6830,6 @@ let moscowMaps = [
         type: ['CITY']
     },
     {
-        name: 'Баррикадная',
-        date: '2025-08-02',
-        excluded: true,
-        area: .257,
-        url: './maps/moscow/ak/barrikadnaya_obsw_2025.webp',
-        link: './original_maps/moscow/ak/barrikadnaya_obsw_2025_omaps.png',
-        info: 'Гонка преследования',
-        bounds: [[55.7698383, 37.5779629], [55.7699711, 37.5867391], [55.7630663, 37.5781989]],
-        author: ['MSTPNV','DRN_E','ALDBV'],
-        areas: [90,5,5],
-        owner: 'OPEN_BAND',
-        start: 'OBSW',
-        type: ['CITY','SPRINT']
-    },
-    {
         name: 'МЕГА Белая Дача',
         date: '2025-08-02',
         area: .212,
@@ -6871,14 +6844,28 @@ let moscowMaps = [
         type: ['INDOOR']
     },
     {
-        name: 'Патриаршие пруды, Якиманка',
+        name: 'Москва, центр города',
         year: 2026,
-        area: 8.2,
-        url: './maps/moscow/lr/patriki_yakimanka_2026.webp',
-        link: './original_maps/moscow/lr/patriki_yakimanka_2026_omaps.webp',
-        bounds: [[55.7724213, 37.5806236], [55.7654204, 37.640233], [55.724935, 37.5630713]],
+        url: './maps/moscow/lr/moscow_center_2026.webp',
+        link: './original_maps/moscow/lr/moscow_center_2026_omaps.webp',
+        bounds: [[55.7802416, 37.5829411], [55.7703694, 37.6659822], [55.7251767, 37.5628996]],
         author: ['MNKV','MSTPNV','KPTNV_M','DRN_E','PRZRV','ALDBV'],
-        owner: ['ERMCHNKV_A','OPEN_BAND'],
+        owner: ['ERMCHNKV_A','OPEN_BAND','ALDBV'],
+        type: ['CITY','SPRINT']
+    },
+    {
+        name: 'Баррикадная',
+        date: '2025-08-02',
+        excluded: true,
+        area: .257,
+        url: './maps/moscow/ak/barrikadnaya_obsw_2025.webp',
+        link: './original_maps/moscow/ak/barrikadnaya_obsw_2025_omaps.png',
+        info: 'Гонка преследования',
+        bounds: [[55.7698383, 37.5779629], [55.7699711, 37.5867391], [55.7630663, 37.5781989]],
+        author: ['MSTPNV','DRN_E','ALDBV'],
+        areas: [90,5,5],
+        owner: 'OPEN_BAND',
+        start: 'OBSW',
         type: ['CITY','SPRINT']
     },
     {
@@ -6936,6 +6923,28 @@ let moscowMaps = [
         owner: 'OPEN_BAND',
         excluded: true,
         type: ['CITY','SPRINT']
+    },
+    {
+        name: 'Сретенка',
+        year: 2024,
+        info: '<a href="https://t.me/moscow_orient/761">SRETENKA-SPRINT 03.07</a>',
+        url: './maps/moscow/sretenka_2024.webp',
+        link: './original_maps/moscow/sz/sretenka_2024_omaps.gif',
+        bounds: [[55.7734955, 37.6247191], [55.7726627, 37.6332164], [55.7672431, 37.6225519]],
+        author: 'GRCHV_D',
+        owner: 'GRCHV_D',
+        type: ['SPRINT','CITY']
+    },
+    {
+        name: 'Китай-Город',
+        year: 2021,
+        url: './maps/moscow/o-mephi/20220426_526.webp',
+        link: 'http://o-mephi.net/cup/maps/20220426_526.jpg',
+        local_link: './external/original_maps/moscow/o-mephi/20220426_526_omaps.jpg',
+        bounds: [[55.7606397, 37.6327658], [55.7587562, 37.6494169], [55.7542886, 37.6303411]],
+        author: 'GRCHV_D',
+        owner: 'GRCHV_D',
+        type: ['CITY']
     },
     {
         name: 'Жуковский городской ПКиО, стд Метеор',
@@ -7125,6 +7134,7 @@ let moscowMaps = [
         bounds: [[55.7488545, 37.6250839], [55.7491322, 37.6392674], [55.7357126, 37.6257491]],
         author: ['MSTPNV','ALDBV'],
         owner: 'OPEN_BAND',
+        excluded: true,
         type: ['CITY','SPRINT']
     },
     {
