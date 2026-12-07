@@ -3392,7 +3392,8 @@ let events2026 = [
         endReg: '2026-10-14 23:55',
         bulletin: 'https://o-site.spb.ru/_races/261017_PZVP/261017_pzvp_info2.pdf',
         fmt: 'спринт',
-        coord: [60.165207, 29.82189]
+        coord: [60.165207, 29.82189],
+        map: 'pukhtolova_gora_2025'
     },
     {
         id: 'SPB_20261017_4',
@@ -4082,7 +4083,8 @@ let events2026 = [
         coord: [59.667462, 30.801598],
         reg: 'https://orgeo.ru/event/57148',
         video: 'https://t.me/orient_spb/13021/57562',
-        endReg: '2026-12-03 23:55'
+        endReg: '2026-12-03 23:55',
+        map: 'sablino_zhemchug_cave_2023'
     },
     {
         id: 'SPB_20261205_3',
@@ -4125,7 +4127,8 @@ let events2026 = [
         bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf',
         photo: 'https://vk.ru/album-196511971_312537365',
         video: 'https://t.me/orient_spb/13021/57565',
-        owner: 'WN'
+        owner: 'WN',
+        map: 'vasiljevsky_wn_2024'
     },
     {
         id: 'SPB_20261206_4',
@@ -4154,11 +4157,12 @@ let events2026 = [
         date: '2026-12-12',
         name: 'Кубок Белых ночей 6 этап',
         start: 'KBN',
-        place: 'Пухтолова',
+        place: 'Пухтолова гора',
         coord: [60.232857, 29.660374],
         reg: 'https://orgeo.ru/event/57369',
         endReg: '2026-12-11 21:00',
-        bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf',
+        map: 'pukhtolova_gora_2023'
     },
     {
         id: 'SPB_20261213_1',
@@ -4180,9 +4184,11 @@ let events2026 = [
         place: 'Кавголово',
         o_site: '261220',
         reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1766',
+        coord: [60.173629, 30.524763],
         endReg: '2026-12-17',
         bulletin: 'https://o-site.spb.ru/_races/261220/261220_info.pdf',
-        owner: 'WN'
+        owner: 'WN',
+        map: 'kavgolovo_2017'
     },
     {
         id: 'SPB_20261226_1',

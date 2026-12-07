@@ -3690,7 +3690,7 @@ let events2025 = [
         reg: 'https://orgeo.ru/event/48286',
         endReg: '2025-12-11 22:55',
         photo: 'https://vk.ru/album-222424338_309589045',
-        map: 'sablino_zhemchug_cave',
+        map: 'sablino_zhemchug_cave_2023',
         maps: [
             'https://orgeo.ru/files/event/file/48286_d5c744c5e3.pdf'
         ]
