@@ -4150,6 +4150,17 @@ let events2026 = [
         endReg: '2026-12-07 12:00'
     },
     {
+        id: 'SPB_20261212_1',
+        date: '2026-12-12',
+        name: 'Кубок Белых ночей 6 этап',
+        start: 'KBN',
+        place: 'Пухтолова',
+        coord: [60.232857, 29.660374],
+        reg: 'https://orgeo.ru/event/57369',
+        endReg: '2026-12-11 21:00',
+        bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf'
+    },
+    {
         id: 'SPB_20261213_1',
         date: '2026-12-13',
         name: 'Снежная тропа',
@@ -4159,7 +4170,7 @@ let events2026 = [
         start: 'SNOW_WAY',
         fmt: 'спринт',
         endReg: '2026-12-10',
-        bulletin: 'https://o-site.spb.ru/_races/261213_st/261213_info-1.pdf',
+        bulletin: 'https://o-site.spb.ru/_races/261213_st/260223_info-2.pdf',
         map: 'udelny_2022'
     },
     {
