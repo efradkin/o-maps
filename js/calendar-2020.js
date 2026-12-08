@@ -706,7 +706,7 @@ let events2020 = [
         id: 'SPB_20200612_1',
         date: '2020-06-12',
         endDate: '2020-06-13',
-        place: 'Онлайн',
+        place: 'Поляны',
         name: 'Онлайн-тренировка по ориентированию, посвящённая Дню России',
         res: 'https://o-site.spb.ru/_races/200612/200612_rez.pdf',
         photo: 'http://drive.google.com/drive/folders/1tvax9cc_9z9YWb7g6JodrwYHVvEevSKY?sa=D&ust=1592159831324000&usg=AFQjCNFL_1lRoEJzvMO-1rvfobSnGayRhg',
@@ -715,7 +715,7 @@ let events2020 = [
         bulletin: 'https://o-site.spb.ru/_races/200612/Byulleten_Onlayn-Orientirovanie_1.pdf',
         maps: [
             'https://o-site.spb.ru/_races/200612/Map_answers.jpg'
-        ]
+        ],
     },
     {
         id: 'SPB_20200612_2',

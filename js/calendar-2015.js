@@ -551,7 +551,8 @@ let events2015 = [
         info: 'Соревнования организует ФСО СПб в рамках праздника, приуроченного 70-летию Победы, организуемого "Комитетом по молодёжной политике и взаимодействию с общественными организациями Санкт-Петербурга" В спортивной части программы праздника: - городской спринт (по карте 2015г, автор Виктор Добрецов), - ориентирование в лабиринте, - военно-патриотический квест.',
         o_site: '150504',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#211',
-        map: 'kronshtadt_sobor_2014'
+        map: 'kronshtadt_2019',
+        maps: './original_maps/starts/other/kronshtadt_2019_05_04_m_omaps.webp'
     },
     {
         id: 'SPB_20150506_1',
@@ -1474,7 +1475,9 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_220935768',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15034'
+        res: 'https://reg.o-time.ru/race/15034',
+        map: 'ozerki_2013',
+        maps: './original_maps/starts/other/ozerki_st_2015_09_23_omaps.webp'
     },
     {
         id: 'SPB_20150924_1',

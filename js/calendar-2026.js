@@ -4174,7 +4174,8 @@ let events2026 = [
         start: 'SNOW_WAY',
         fmt: 'спринт',
         endReg: '2026-12-10',
-        bulletin: 'https://o-site.spb.ru/_races/261213_st/260223_info-2.pdf',
+        coord: [60.005233, 30.316654],
+        bulletin: 'https://o-site.spb.ru/_races/261213_st/261213_info2.pdf',
         map: 'udelny_2022'
     },
     {

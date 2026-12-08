@@ -2540,6 +2540,7 @@ let events2023 = [
         strava: 10083310628,
         reskeep: 624,
         map: 'kanneljarvi_2023',
+        maps: './original_maps/starts/other/kanneljarvi_2023_10_22_omaps.webp',
         o_gps: 17635,
         owner: 'NW'
     },

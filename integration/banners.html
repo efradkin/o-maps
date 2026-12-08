@@ -23,40 +23,47 @@
         img {
             max-width: 100%;
         }
+        pre {
+            padding: 10px 14px;
+            background: var(--o-surface-2);
+            border: 1px solid var(--o-border);
+            border-radius: var(--o-r-sm);
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            clear: both;
+        }
     </style>
 </head>
-<body class="index-body help-body integration-body stat-body">
-    <script src="../js/global-menu.js?v=80"></script>
-    <script>
-        writeGlobalMenuHtml('../');
-    </script>
+<body class="index-body help-body stat-body">
+    <header class="page-header">
+        <nav class="page-header-actions" aria-label="Навигация по странице">
+            <a href="../index.html" target="_self" class="stat-map-link stat-map-link-right" title="Главная страница"><img src="../images/home.png" alt="Главная страница" /></a>
 
-    <a href="../index.html" target="_self" class="stat-map-link stat-map-link-right" title="Главная страница"><img src="../images/home.png" alt="Главная страница" /></a>
-
-    <header class="main-header">
-        <h1>Рекламные баннеры </h1>
+            <script src="../js/global-menu.js?v=80"></script>
+            <script>
+                writeGlobalMenuHtml('../');
+            </script>
+        </nav>
     </header>
 
     <main>
         <div class="container">
-
+            <h1 class="page-title">Рекламные баннеры</h1>
             <section class="clearfix">
                 <h3>Для дружественных интернет-ресурсов</h3>
                 <p><a href="img/o-maps-banner-70.gif"><img src="img/o-maps-banner-70.gif" class="help-figure help-figure-left" title="O-Maps: карты на карте" style="margin-bottom: 20px;"/></a>
-                    - баннер для ссылки на O-Maps в интеренете. Простейший HTML-код ссылки может выглядеть, например, так:
+                    - баннер для ссылки на O-Maps в интернете. Простейший HTML-код ссылки может выглядеть, например, так:
                 </p>
-                <pre>
-                    &lt;a href="https://o-maps.spb.ru" title="O-Maps: карты на карте">&lt;img src="o-maps-banner-70.gif" />&lt;/a>
-                </pre>
+                <pre>&lt;a href="https://o-maps.spb.ru" title="O-Maps: карты на карте"&gt;&lt;img src="o-maps-banner-70.gif" /&gt;&lt;/a&gt;</pre>
             </section>
 
             <section>
                 <h3>Для полиграфии (карт, буклетов и пр.)</h3>
-                <p><a href="img/o-maps-big-banner-h.png"><img src="img/o-maps-big-banner-h.png" class="help-figure" title="O-Maps: карты на карте" /></a>
-                <p><a href="img/o-maps-big-banner-cp.png"><img src="img/o-maps-big-banner-cp.png" class="help-figure" title="O-Maps: карты на карте" /></a>
-                <p><a href="img/o-maps-big-banner-cp-olive2.png"><img src="img/o-maps-big-banner-cp-olive2.png" class="help-figure" title="O-Maps: карты на карте" /></a>
-                <p><a href="img/o-maps-big-banner-sq.png"><img src="img/o-maps-big-banner-sq.png" class="help-figure" title="O-Maps: карты на карте" /></a>
-                <p><a href="img/o-maps-big-banner-sq-border.png"><img src="img/o-maps-big-banner-sq-border.png" class="help-figure" title="O-Maps: карты на карте" /></a>
+                <p><a href="img/o-maps-big-banner-h.png"><img src="img/o-maps-big-banner-h.png" class="help-figure" title="O-Maps: карты на карте" /></a></p>
+                <p><a href="img/o-maps-big-banner-cp.png"><img src="img/o-maps-big-banner-cp.png" class="help-figure" title="O-Maps: карты на карте" /></a></p>
+                <p><a href="img/o-maps-big-banner-cp-olive2.png"><img src="img/o-maps-big-banner-cp-olive2.png" class="help-figure" title="O-Maps: карты на карте" /></a></p>
+                <p><a href="img/o-maps-big-banner-sq.png"><img src="img/o-maps-big-banner-sq.png" class="help-figure" title="O-Maps: карты на карте" /></a></p>
+                <p><a href="img/o-maps-big-banner-sq-border.png"><img src="img/o-maps-big-banner-sq-border.png" class="help-figure" title="O-Maps: карты на карте" /></a></p>
             </section>
 
         </div>
