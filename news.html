@@ -46,6 +46,10 @@
     </div>
 
     <div class="sheet-filters">
+        <select id="year_selector" class="header_selector" onchange="updateUrlParam('year', this.value)">
+            <option value="ALL">Все годы</option>
+        </select>
+
         <script src="js/sheet-filter.js?v=78" data-items-root="#news-list" data-placeholder="Текст новости, дата…" data-label="Поиск по новостям"></script>
 
         <sup class="header_checkbox_container">
@@ -95,12 +99,39 @@
             document.getElementById('only-major-news').checked = 'checked';
         }
 
+        // Заполняем фильтр годами, которые есть в новостях.
+        const yearSelector = document.getElementById('year_selector');
+        const newsYears = [...new Set(news
+            .map(n => String(n.date || '').slice(0, 4))
+            .filter(year => /^\d{4}$/.test(year))
+        )].sort((a, b) => Number(b) - Number(a));
+
+        newsYears.forEach(year => {
+            const option = document.createElement('option');
+            option.value = year;
+            option.textContent = year;
+            yearSelector.appendChild(option);
+        });
+
+        // По умолчанию показываем последний год; ALL включает все годы.
+        if (YEAR_PARAM === 'ALL') {
+            yearSelector.value = 'ALL';
+        } else if (YEAR_PARAM && newsYears.includes(YEAR_PARAM)) {
+            yearSelector.value = YEAR_PARAM;
+        } else if (newsYears.length) {
+            yearSelector.value = newsYears[0];
+        }
+        const selectedYear = yearSelector.value === 'ALL' ? null : yearSelector.value;
+
         // Массив с адресами картинок
         const images = [];
         let picCounter = 0;
 
         let container = document.getElementById('news-list');
         news.forEach(n => {
+            if (selectedYear && String(n.date || '').slice(0, 4) !== selectedYear) {
+                return;
+            }
             if (onlyMajorNews && !n.major) {
                 return;
             }
