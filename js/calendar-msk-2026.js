@@ -4231,7 +4231,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
         reg: "https://orgeo.ru/event/56917",
-        endReg: "2026-12-10 23:55"
+        endReg: "2026-12-11 23:55"
     },
     {
         id: 'MSK_20261217_1',
@@ -4239,7 +4239,9 @@ let mskEvents2026 = [
         name: "Открытая тренировка",
         place: "Головинский канал",
         type: "ORIENT",
+        fmt: "ночной спринт",
         coord: [55.845124, 37.507398],
+        bulletin: "https://docs.google.com/document/d/1kp1imtj24PmfxXdI-V5KXfMRswtA342yRmXz0LN2-HI/edit?usp=sharing",
         owner: "MLKHT"
     },
     {
@@ -4288,7 +4290,8 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.563934, 37.535591],
-        reg: "https://orgeo.ru/event/57184"
+        reg: "https://orgeo.ru/event/57184",
+        endReg: "2026-12-17 23:55"
     },
     {
         id: 'MSK_20261224_1',
