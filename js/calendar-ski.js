@@ -9065,7 +9065,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270214_RL1',
+        id: 'SKI_20270214_RL2',
         date: '2027-02-14',
         name: 'Галичское Заозерье КЛ',
         link: 'https://russialoppet.ru/events/galichcl2027.html',
@@ -9093,7 +9093,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270221_RL1',
+        id: 'SKI_20270221_RL2',
         date: '2027-02-21',
         name: 'Красногорский марафон',
         link: 'https://russialoppet.ru/events/krasnogorsk2027.html',
@@ -9107,7 +9107,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270221_RL1',
+        id: 'SKI_20270221_RL3',
         date: '2027-02-21',
         name: 'Котовский марафон Трасса Мужества',
         link: 'https://russialoppet.ru/events/kotovsk-marathon2027.html',
@@ -9121,7 +9121,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270221_RL1',
+        id: 'SKI_20270221_RL4',
         date: '2027-02-21',
         endDate: '2027-02-22',
         name: 'Веденинский марафон',
@@ -9136,7 +9136,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270221_RL1',
+        id: 'SKI_20270221_RL5',
         date: '2027-02-21',
         endDate: '2027-02-22',
         name: 'Токсово Марафон',
@@ -9150,7 +9150,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270221_RL1',
+        id: 'SKI_20270221_RL6',
         date: '2027-02-21',
         name: 'Нижегородский марафон',
         link: 'https://russialoppet.ru/events/nizhegorodskiy2027.html',
@@ -9178,7 +9178,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270222_RL1',
+        id: 'SKI_20270222_RL2',
         date: '2027-02-22',
         name: 'Токсово Марафон Классика',
         link: 'https://russialoppet.ru/events/toksovocl2027.html',
@@ -9191,7 +9191,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270222_RL1',
+        id: 'SKI_20270222_RL3',
         date: '2027-02-22',
         name: 'Европа-Азия',
         link: 'https://russialoppet.ru/events/ea2027.html',
@@ -9219,7 +9219,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270222_RL1',
+        id: 'SKI_20270222_RL4',
         date: '2027-02-22',
         endDate: '2027-02-23',
         name: 'Докторский марафон',
@@ -9248,7 +9248,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270227_RL1',
+        id: 'SKI_20270227_RL2',
         date: '2027-02-27',
         name: 'KareliaSkiFest Ладога',
         link: 'https://russialoppet.ru/events/karelia2027.html',
@@ -9261,7 +9261,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270227_RL1',
+        id: 'SKI_20270227_RL3',
         date: '2027-02-27',
         name: 'Праздник Севера',
         link: 'https://russialoppet.ru/events/murmansk2027.html',
@@ -9275,7 +9275,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270227_RL1',
+        id: 'SKI_20270227_RL4',
         date: '2027-02-27',
         name: 'Азия-Европа-Азия',
         link: 'https://russialoppet.ru/events/aea2027.html',
@@ -9303,7 +9303,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270228_RL1',
+        id: 'SKI_20270228_RL2',
         date: '2027-02-28',
         name: 'Праздник Севера Классика',
         link: 'https://russialoppet.ru/events/murmanskcl2027.html',
@@ -9345,7 +9345,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270306_RL1',
+        id: 'SKI_20270306_RL2',
         date: '2027-03-06',
         name: 'Деминский марафон',
         link: 'https://russialoppet.ru/events/demino2027.html',
@@ -9359,7 +9359,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270306_RL1',
+        id: 'SKI_20270306_RL3',
         date: '2027-03-06',
         name: 'БАМ Ангара',
         link: 'https://russialoppet.ru/events/angara2027.html',
@@ -9372,7 +9372,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270306_RL1',
+        id: 'SKI_20270306_RL4',
         date: '2027-03-06',
         name: 'Томский марафон Классика',
         link: 'https://russialoppet.ru/events/tomskct2027.html',
@@ -9386,7 +9386,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270306_RL1',
+        id: 'SKI_20270306_RL5',
         date: '2027-03-06',
         name: 'Тольяттинский марафон',
         link: 'https://russialoppet.ru/events/tolyatti2027.html',
@@ -9414,7 +9414,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270307_RL1',
+        id: 'SKI_20270307_RL2',
         date: '2027-03-07',
         name: 'Деминский марафон Классика',
         link: 'https://russialoppet.ru/events/deminocl2027.html',
@@ -9428,7 +9428,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270307_RL1',
+        id: 'SKI_20270307_RL3',
         date: '2027-03-07',
         name: 'Владимирский Проку',
         link: 'https://russialoppet.ru/events/proku2027.html',
@@ -9470,7 +9470,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270313_RL1',
+        id: 'SKI_20270313_RL2',
         date: '2027-03-13',
         name: 'Марафон МГУ',
         link: 'https://russialoppet.ru/events/msu2027.html',
@@ -9512,7 +9512,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270320_RL1',
+        id: 'SKI_20270320_RL2',
         date: '2027-03-20',
         name: 'Шижма',
         link: 'https://russialoppet.ru/events/shizhma2027.html',
@@ -9526,7 +9526,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270320_RL1',
+        id: 'SKI_20270320_RL3',
         date: '2027-03-20',
         name: 'Кузбасс-Ski',
         link: 'https://russialoppet.ru/events/kuzbass2027.html',
@@ -9540,7 +9540,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270320_RL1',
+        id: 'SKI_20270320_RL4',
         date: '2027-03-20',
         endDate: '2027-03-21',
         name: 'Кубок Устьи КЛ',
@@ -9569,7 +9569,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270321_RL1',
+        id: 'SKI_20270321_RL2',
         date: '2027-03-21',
         name: 'Шижма Классика',
         link: 'https://russialoppet.ru/events/shizhma2027cl.html',
@@ -9597,7 +9597,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270327_RL1',
+        id: 'SKI_20270327_RL2',
         date: '2027-03-27',
         name: 'Поморский марафон',
         link: 'https://russialoppet.ru/events/pomor2027.html',
@@ -9611,7 +9611,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270327_RL1',
+        id: 'SKI_20270327_RL3',
         date: '2027-03-27',
         name: 'Югорский марафон',
         link: 'https://russialoppet.ru/events/ugra2027.html',
@@ -9639,7 +9639,7 @@ let skiEvents = [
         price: 1
     },
     {
-        id: 'SKI_20270328_RL1',
+        id: 'SKI_20270328_RL2',
         date: '2027-03-28',
         name: 'Югорский марафон Классика',
         link: 'https://russialoppet.ru/events/ugracl2027.html',
