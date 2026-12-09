@@ -4210,6 +4210,16 @@ let mskEvents2026 = [
         map: '20220112_220'
     },
     {
+        id: 'MSK_20261212_2',
+        date: "2026-12-12",
+        name: "Открытая тренировка \"Стрелка\" г. Раменское",
+        place: "Холодово (Стрелка)",
+        type: "ORIENT",
+        coord: [55.59243, 38.214748],
+        reg: "https://orgeo.ru/event/57411",
+        endReg: "2026-12-11 23:55"
+    },
+    {
         id: 'MSK_20261213_1',
         date: "2026-12-13",
         name: "Снежная Тропа",
@@ -4351,6 +4361,18 @@ let mskEvents2026 = [
         endReg: "2026-12-31 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=1992625078#gid=1992625078",
         owner: "CLEVER_MSK"
+    },
+    {
+        id: 'MSK_20270110_1',
+        date: "2027-01-10",
+        name: "Салтыковский Наноподкуст 2027",
+        start: "MSK_NANO_PODKUST",
+        place: "Кучинский лесопарк северо-запад",
+        type: "ORIENT",
+        coord: [55.780998, 37.929897],
+        reg: "https://orgeo.ru/event/57402",
+        endReg: "2027-01-09 21:00",
+        bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
     {
         id: 'MSK_20270114_1',

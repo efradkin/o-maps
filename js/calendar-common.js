@@ -14175,11 +14175,11 @@ let commonEvents = [
     {
         id: 'SPB_20250626_1',
         date: '2025-06-26',
-        endDate: '2025-06-29',
+        endDate: '2025-06-30',
         place: 'Раздолье, Петяярви',
         fmt: 'спринт, лонг, классика',
         coord: [60.60619, 30.100185],
-        name: 'Белые Ночи',
+        name: 'Белые Ночи, П-во СЗФО',
         o_site: '2025_bn',
         bulletin: 'https://o-site.spb.ru/_races/2025_bn/250629_info-2.pdf',
         reg: 'https://orgeo.ru/event/info/44257',
