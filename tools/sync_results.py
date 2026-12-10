@@ -1205,8 +1205,8 @@ def _js_str(s):
 def sfr_db(text):
     """SFR event centre (2026-): таблицы рисует JavaScript из строки db — «группа|||…»: группы через
     «|||», строки через «||», ячейки через «|». Разбираем её в строки и судим как обычный протокол."""
-    if not re.search(r'SFR event centre|sportsystem\.ru', text, re.I):
-        return None
+    if not (re.search(r'SFR event centre|sportsystem\.ru', text, re.I) or re.search(r"\bdb\.split\(\s*['\"]\|\|\|", text)):
+        return None                         # подписи SFR бывает нет — тогда узнаём по разбору db.split('|||')
     m = SFR_DB.search(text)
     if not m:
         return None

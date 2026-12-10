@@ -15232,6 +15232,7 @@ let commonEvents = [
             'https://orgeo.ru/files/event/file/48589_bdc0a408f8.zip',
             'https://orgeo.ru/files/event/file/48589_0cf5d6e69d.pdf'
         ],
+        split: 'https://www.fso-sk.ru/content/files/Split_26032026.htm',
         o_gps: {
             '26': 24510,
             '26-М18': 24512,
@@ -15511,6 +15512,7 @@ let commonEvents = [
         place: 'Стеклянный',
         o_site: 'velo2026',
         bulletin: 'https://o-site.spb.ru/_races/velo2026/Infbul3_.pdf',
+        res: ['https://o-site.spb.ru/_races/velo2026/260523_24_of_results.pdf', 'http://sportident.online/ol_new/?id=2690'],
         orgeo: 53207,
         reg: 'http://sportident.online/entry/?id=7099',
         video: 'https://vk.com/video-220245153_456239095',
@@ -15648,7 +15650,7 @@ let commonEvents = [
         place: 'Пруды',
         o_site: '260616-21_KKP',
         planner: 'PLS_S',
-        res: 'https://sportident.online/ol_new/?id=2831',
+        res: ['https://sportident.online/ol_new/?id=2831', 'https://o-site.spb.ru/_races/260616-21_KKP/260616_resof.pdf'],
         o_gps: {
             'М':25367,
             'Ж':25366,
@@ -15676,7 +15678,7 @@ let commonEvents = [
         name: 'ККП #2',
         place: 'Пруды',
         o_site: '260616-21_KKP',
-        res: 'https://sportident.online/ol_new/?id=2832',
+        res: ['https://sportident.online/ol_new/?id=2832', 'https://o-site.spb.ru/_races/260616-21_KKP/260617_resof.pdf'],
         o_gps: {
             'М':25370,
             'Ж':25369,
@@ -15705,7 +15707,7 @@ let commonEvents = [
         name: 'ККП #3',
         place: 'Пруды',
         o_site: '260616-21_KKP',
-        res: 'https://sportident.online/ol_new/?id=2833',
+        res: ['https://sportident.online/ol_new/?id=2833', 'https://o-site.spb.ru/_races/260616-21_KKP/260618_resof.pdf'],
         o_gps: {
             'М':25398,
             'Ж':25397,
@@ -15734,7 +15736,7 @@ let commonEvents = [
         name: 'ККП #4',
         place: 'Пруды',
         o_site: '260616-21_KKP',
-        res: 'https://sportident.online/ol_new/?id=2834',
+        res: ['https://sportident.online/ol_new/?id=2834', 'https://o-site.spb.ru/_races/260616-21_KKP/260619_resof.pdf'],
         o_gps: {
             'М':25404,
             'Ж':25403,
@@ -15761,7 +15763,7 @@ let commonEvents = [
         name: 'ККП #5',
         place: 'Пруды',
         o_site: '260616-21_KKP',
-        res: 'https://sportident.online/ol_new/?id=2835',
+        res: ['https://sportident.online/ol_new/?id=2835', 'https://o-site.spb.ru/_races/260616-21_KKP/260620_resof.pdf'],
         o_gps: {
             'М':25409,
             'Ж':25408,
@@ -15866,6 +15868,7 @@ let commonEvents = [
         name: 'ММС #1',
         place: 'Пески, оз Ночное',
         o_site: 'mms2026',
+        split: ['https://o-site.spb.ru/_races/mms2026/split1.html', 'https://sfr-system.ru/mms/files/split1.html'],
         link: 'https://sfr-system.ru/mms/',
         o_gps: {
             'ЖЭ,18,35,40/М45,50':25514,
@@ -15888,6 +15891,8 @@ let commonEvents = [
         name: 'ММС #2, пролог',
         place: 'Пески, оз Забытое',
         o_site: 'mms2026',
+        res: 'https://o-site.spb.ru/_races/mms2026/res_classic_compressed.pdf',
+        split: ['https://o-site.spb.ru/_races/mms2026/split2a.html', 'https://sfr-system.ru/mms/files/split2.html'],
         link: 'https://sfr-system.ru/mms/',
         o_gps: {
             'ЖЭ':25518,
@@ -15917,6 +15922,8 @@ let commonEvents = [
         name: 'ММС #3, финал',
         place: 'Пески, оз Пулконлампи',
         o_site: 'mms2026',
+        res: 'https://o-site.spb.ru/_races/mms2026/res_final_compressed.pdf',
+        split: ['https://o-site.spb.ru/_races/mms2026/split3.html', 'https://sfr-system.ru/mms/files/split3.html'],
         link: 'https://sfr-system.ru/mms/',
         o_gps: {
             'МЭ':25520,
@@ -16049,6 +16056,17 @@ let commonEvents = [
         place: 'Сосново, оз Уловное',
         o_site: '260702_bn',
         bulletin: 'https://o-site.spb.ru/_races/260702_bn/260702_info.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/260702_bn/260705_WN_res.pdf',
+            'https://o-site.spb.ru/_races/260702_bn/260707_pszfo.pdf',
+            'https://o-site.spb.ru/_races/260702_bn/260707_chszfo.pdf',
+            'https://o-site.spb.ru/_races/260702_bn/sum.html'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/260702_bn/split1.html',
+            'https://o-site.spb.ru/_races/260702_bn/split2.html',
+            'https://o-site.spb.ru/_races/260702_bn/split3.html'
+        ],
         orgeo: 53317,
         endReg: '2026-06-28 23:55',
         reskeep: [902,903,904],
@@ -16363,8 +16381,9 @@ let commonEvents = [
         res: [
             'https://www.multsport.ru/starts/rogaine-rus-2026/results.html',
             'https://www.multsport.ru/images/rogRus26/results-26.pdf',
-            'https://www.multsport.ru/images/rogRus26/split.html'
+            'https://rogaining.ru/news/rogaine-news/erc2026-results'
         ],
+        split: 'https://www.multsport.ru/images/rogRus26/split.html',
         owner: 'MULTSPORT',
         map: 'vyborg_rrc_2026',
         o_gps: 25811,
@@ -16571,6 +16590,18 @@ let commonEvents = [
         region: 'SPB',
         o_site: '260913_NS',
         bulletin: 'https://o-site.spb.ru/_races/260913_NS/260910_info3_v3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/260913_NS/260911_rez.pdf',
+            'http://s3.twcstorage.ru/26289ef9-mk-test/sprintspb/260911_splits.html',
+            'https://o-site.spb.ru/_races/260913_NS/20260912_13_ofprot_.pdf',
+            'https://o-site.spb.ru/_races/260913_NS/260912_res.pdf',
+            'http://s3.twcstorage.ru/26289ef9-mk-test/sprintspb/260912_splits.html',
+            'https://o-site.spb.ru/_races/260913_NS/260913_results_festival_2.pdf',
+            'https://o-site.spb.ru/_races/260913_NS/260913_results_r.pdf',
+            'http://s3.twcstorage.ru/26289ef9-mk-test/sprintspb/260913_splits.html',
+            'https://o-site.spb.ru/_races/260913_NS/260913_summa.pdf',
+            'https://o-site.spb.ru/_races/260913_NS/260910_14_prot_vseros.zip'
+        ],
         o_gps: {
             '12-М14':25938,
             '12-Фит':25973,
@@ -16640,6 +16671,8 @@ let commonEvents = [
         place: 'Мичуринское',
         o_site: '260920',
         bulletin: 'https://o-site.spb.ru/_races/260920/260920_info.pdf',
+        res: ['https://o-site.spb.ru/_races/260920/260920_resof_fizk.pdf', 'https://o-site.spb.ru/_races/260920/260920_resof_LO.pdf'],
+        split: ['https://o-site.spb.ru/_races/260920/split1.html', 'https://o-site.spb.ru/_races/260920/split2.html'],
         orgeo: 54773,
         endReg: '2026-09-16 23:55',
         photo: [

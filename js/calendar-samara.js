@@ -6503,7 +6503,7 @@ let samaraEvents2026 = [
         endReg: '2026-02-06 23:00',
         name: 'Снежные парки',
         link: 'https://o-63.ru/data/2026/snezhnye-parki/',
-        res: 'https://t.me/TrainingoClub',
+        res: ['https://t.me/TrainingoClub', 'https://o-63.ru/rezultaty/'],
         o_gps: {
             'Короткая': 24210,
             'Средняя': 24211,
@@ -6520,7 +6520,7 @@ let samaraEvents2026 = [
         endReg: '2026-02-13 23:55',
         name: 'Снежные парки 2 этап',
         link: 'https://o-63.ru/data/2026/snezhnye-parki-2-etap/',
-        res: 'https://t.me/TrainingoClub',
+        res: ['https://t.me/TrainingoClub', 'https://o-63.ru/rezultaty/'],
         map: 'school_48_2025',
         owner: 'TRAINING_O_CLUB',
         o_gps: {
@@ -6535,7 +6535,13 @@ let samaraEvents2026 = [
         coord: [53.302944, 50.271255],
         name: 'Снежные парки 3 этап',
         link: 'https://o-63.ru/data/2026/snezhnye-parki-3-etap/',
-        res: 'https://t.me/TrainingoClub',
+        res: [
+            'https://t.me/TrainingoClub',
+            'https://o-63.ru/rezultaty/',
+            'https://o-63.ru/wp-content/uploads/результаты-3-этап.html',
+            'https://o-63.ru/wp-content/uploads/сплиты-3-этап.html'
+        ],
+        split: ['https://o-63.ru/wp-content/uploads/результаты-3-этап.html?s_splits=1', 'https://o-63.ru/wp-content/uploads/сплиты-3-этап.html?s_splits=1'],
         orgeo: 50351,
         endReg: '2026-02-20 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/50351_24d2ca074d.pdf',
@@ -6553,7 +6559,12 @@ let samaraEvents2026 = [
         link: 'https://o-63.ru/data/2026/chempionat-i-pervenstvo-g-o-samara-10/',
         orgeo: 50117,
         endReg: '2026-02-20 23:55',
-        res: 'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-23_02_26.html?sportorg=1',
+        res: [
+            'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-23_02_26.html?sportorg=1',
+            'https://o-63.ru/rezultaty/',
+            'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-23_02_26.html'
+        ],
+        split: ['https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-23_02_26.html?sportorg=1&s_splits=1', 'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-23_02_26.html?s_splits=1'],
         map: 'pribrezhny',
         owner: 'SAKSOR'
     },
@@ -6576,7 +6587,13 @@ let samaraEvents2026 = [
         orgeo: 50764,
         endReg: '2026-03-06 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/50764_d1fbc94428.pdf',
-        res: 'https://t.me/TrainingoClub',
+        res: [
+            'https://t.me/TrainingoClub',
+            'https://o-63.ru/rezultaty/',
+            'https://o-63.ru/wp-content/uploads/Результаты-08.03.26.html',
+            'https://o-63.ru/wp-content/uploads/Сплиты-08.03.26.html'
+        ],
+        split: ['https://o-63.ru/wp-content/uploads/Результаты-08.03.26.html?s_splits=1', 'https://o-63.ru/wp-content/uploads/Сплиты-08.03.26.html?s_splits=1'],
         map: 'mehzavod_2025',
         owner: 'TRAINING_O_CLUB',
         o_gps: {
@@ -6700,6 +6717,14 @@ let samaraEvents2026 = [
         orgeo: 50315,
         endReg: '2026-05-24 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/50315_01019be070.pdf',
+        res: [
+            'https://o-63.ru/rezultaty/',
+            'https://o-63.ru/data/2026/luka-2026/protokol-rezultatov-klassika-28-05-2026/',
+            'https://o-63.ru/wp-content/uploads/результаты-ночное.pdf',
+            'https://o-63.ru/wp-content/uploads/ResultList_2026.05.30.pdf',
+            'https://o-63.ru/wp-content/uploads/ResultList_2026.05.31.pdf'
+        ],
+        split: 'https://o-63.ru/data/2026/luka-2026/splity-klassika-28-05-2026/',
         owner: [
             'FSO_SAMARA',
             'SAKSOR',

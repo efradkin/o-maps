@@ -1615,7 +1615,8 @@ let irfEvents = [
         res: [
             'https://www.o-adventure.cz/stranka.php?co=2026vysledky',
             'https://www.o-adventure.cz/2026erc/erc_2026_rogaining_final_results.html',
-            'https://www.o-adventure.cz/stranka.php?co=2026vysledkycz'
+            'https://www.o-adventure.cz/stranka.php?co=2026vysledkycz',
+            'https://rogaining.ru/news/rogaine-news/erc2026-results'
         ],
         bulletin: [
             // 'https://www.o-adventure.cz/2026erc/bulletin1.pdf'

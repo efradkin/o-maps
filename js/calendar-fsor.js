@@ -16153,7 +16153,39 @@ let fsorEvents = [
         endDate: '2026-01-11',
         place: 'Пермский край, Горнозаводск',
         name: 'Кубок России, маркир',
-        res: 'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html',
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Of.-rezultaty-KR-03-11-yanvarya-2026-g.-Gornozavodsk.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Of.-rezultaty-VS-Zimnie-igry-03-11-yanvarya-2026.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-04-yanvarya-Markirovannaya-trassa-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-MT-otkrytye-gruppy-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Estafet-kopiya.html?penalty_laps=1&sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Splity-po-familiyam-i-alfavitu.pdf',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-kombinatsii-06-yanvarya-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-kombinatsii-06-yanvarya-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-Estafeta-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-Estafeta-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-otkrytye-gruppy-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-otkrytye-gruppy-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html?sportorg=1'
+        ],
+        split: [
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-04-yanvarya-Markirovannaya-trassa-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-MT-otkrytye-gruppy-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Estafet-kopiya.html?penalty_laps=1&sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-kombinatsii-06-yanvarya-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-kombinatsii-06-yanvarya-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-Estafeta-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-Estafeta-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-otkrytye-gruppy-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-08-yanvarya-otkrytye-gruppy-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html?sportorg=1&s_splits=1'
+        ],
         link: [
             'http://vs.o-perm.tilda.ws/',
             'https://t.me/KuzmolovoDragons/235'
@@ -16191,6 +16223,24 @@ let fsorEvents = [
             'https://t.me/evseniaa/3364',
             'https://t.me/ksyushaorient/4797',
             'https://t.me/KuzmolovoDragons/235'
+        ],
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Of.-rezultaty-KR-Perm-15-20-yanvarya-2026.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Of.-rezultaty-VS-15-20-yanvarya-Perm.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-16-yanvarya-LG-Sprint-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-16-yanvarya-LG-Sprint-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/rezultaty-17-yanvarya-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/rezultaty-17-yanvarya-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-19-yanvarya-LG-marafon-long-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-19-yanvarya-LG-marafon-long-kopiya.html?sportorg=1'
+        ],
+        split: [
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-16-yanvarya-LG-Sprint-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-16-yanvarya-LG-Sprint-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/rezultaty-17-yanvarya-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/rezultaty-17-yanvarya-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-19-yanvarya-LG-marafon-long-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-19-yanvarya-LG-marafon-long-kopiya.html?sportorg=1&s_splits=1'
         ],
         type: 'SKI',
         fmt: 'спринт, многодневная, лонг',
@@ -16469,7 +16519,11 @@ let fsorEvents = [
         fmt: 'спринт, спринт-масстарт, эстафета 2х, эстафета 4х',
         coord: [52.263466, 104.263321],
         link: ['https://o-baikal.ru/roc2026', 'https://ms.r52.ru/2026/05/18/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-16/', 'https://t.me/thebestmapmaker/589', 'https://t.me/thebestmapmaker/590', 'https://t.me/kuleshow1/352', 'https://t.me/maxmishany/319'],
-        res: 'https://orgeo.ru/live/#/51213/14',
+        res: [
+            'https://orgeo.ru/live/#/51213/14',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
         photo: [
             'https://vk.com/album-9752432_310905153',
             'https://vk.com/album-9752432_310880126'
@@ -16727,7 +16781,17 @@ let fsorEvents = [
         coord: [55.92181, 37.364571],
         link: ['https://сшгорелова.рф/чемпионат-россии-химки-2026/', 'https://radio1.ru/news/podmoskove/podmoskove-poluchilo-dve-nagradi-chempionata-rossii-po-sportivnomu-orientirovaniyu/', 'https://ms.r52.ru/2026/09/07/%d0%b4%d0%b2%d0%b5-%d0%b1%d1%80%d0%be%d0%bd%d0%b7%d1%8b-%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82%d0%b0-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b8-%d0%b2%d1%81%d0%b5%d1%80%d0%be%d1%81/'],
         bulletin: 'https://сшгорелова.рф/wp-content/uploads/2026/09/Чемпионат-России-Вело-2026-Химки-33.pdf',
-        res: 'https://сшгорелова.рф/wp-content/uploads/2026/09/Отчет-ЧР-вело-Химки-публикация.pdf',
+        res: [
+            'https://сшгорелова.рф/wp-content/uploads/2026/09/Отчет-ЧР-вело-Химки-публикация.pdf',
+            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/20260903_long_res.pdf',
+            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/20260904_os_res.pdf',
+            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/Отчет-ЧР-вело-Химки-публикация.pdf',
+            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/Отчет-ВСС-вело-Химки-публикация.pdf',
+            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/Протокол-результатов-ВК-эстафета-3-человека.pdf',
+            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/202609_sprint_res.pdf',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
         photo: 'https://photo.o-stuff.net/gallery/oja4teoPnsLvapqyDAzz8lla',
         start: 'MTBO_RUS',
         o_gps: {
@@ -16873,7 +16937,11 @@ let fsorEvents = [
         fmt: 'классика, лонг, многодневный, эстафета 3х',
         link: ['https://informpskov.ru/news/519173.html', 'https://ms.r52.ru/2026/09/30/чемпионат-россии-по-спортивному-орие-18/', 'https://t.me/kuleshow1/368', 'https://t.me/kustolaz/286', 'https://t.me/kustolaz/289'],
         bulletin: 'https://udmfso.ru/files/2026/ChRus/Бюлетень%20№3.pdf',
-        res: 'https://udmfso.ru/files/2026/ChRus/Официальные%20протоколы.zip',
+        res: [
+            'https://udmfso.ru/files/2026/ChRus/Официальные%20протоколы.zip',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
         coord: [57.18611, 53.16111],
         o_gps: {
             '23-М': 26027,
@@ -16900,6 +16968,7 @@ let fsorEvents = [
             'https://udmfso.ru/files/2026/ChRus/20260923_протокол_результатов.html',
             'https://orgeo.ru/live/#/51024/2'
         ],
+        split: 'https://udmfso.ru/files/2026/ChRus/20260923_протокол_результатов.html?s_splits=1',
         video: 'https://t.me/lamporient/10711',
         start: 'RUS'
     },
@@ -16915,6 +16984,7 @@ let fsorEvents = [
             'https://udmfso.ru/files/2026/ChRus/20260924_протокол_результатов.html',
             'https://orgeo.ru/live/#/51024/3'
         ],
+        split: 'https://udmfso.ru/files/2026/ChRus/20260924_протокол_результатов.html?s_splits=1',
         video: 'https://t.me/lamporient/10728',
         start: 'RUS',
         maps: [
@@ -16933,6 +17003,7 @@ let fsorEvents = [
             'https://udmfso.ru/files/2026/ChRus/20260926_протокол_результатов.html',
             'https://orgeo.ru/live/#/51024/4'
         ],
+        split: 'https://udmfso.ru/files/2026/ChRus/20260926_протокол_результатов.html?s_splits=1',
         video: [
             'https://t.me/lamporient/10744',
             'https://www.youtube.com/watch?v=E-e7hmibMxk',
@@ -16955,6 +17026,7 @@ let fsorEvents = [
             'https://udmfso.ru/files/2026/ChRus/20260927_протокол_результатов.html',
             'https://orgeo.ru/live/#/51024/5'
         ],
+        split: 'https://udmfso.ru/files/2026/ChRus/20260927_протокол_результатов.html?s_splits=1',
         video: [
             'https://t.me/lamporient/10758',
             'https://t.me/lamporient/10785'
