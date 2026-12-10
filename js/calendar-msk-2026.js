@@ -129,6 +129,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.599751, 37.553661],
         orgeo: 49268,
+        orgeo_live: true,
         endReg: "2026-01-21 23:55",
         bulletin: "https://docs.google.com/document/d/18PaRIMNF6Dpol907a0-RoBziWxNWuX5ZPYj80CkjMw0/edit?usp=sharing"
     },
@@ -427,6 +428,7 @@ let mskEvents2026 = [
         name: "XXXVIII МССИ",
         place: "Кунцево",
         orgeo: 49865,
+        orgeo_live: true,
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.738855, 37.394],
@@ -441,6 +443,7 @@ let mskEvents2026 = [
         name: "Рогейн Супремус",
         place: "Кунцево",
         orgeo: 49864,
+        orgeo_live: true,
         type: "ROGAINE",
         fmt: "лыжный рогейн",
         coord: [55.738855, 37.394],
@@ -468,6 +471,7 @@ let mskEvents2026 = [
         fmt: "общий старт",
         coord: [55.738716, 37.393753],
         orgeo: 49862,
+        orgeo_live: true,
         endReg: "2026-02-26 23:55"
     },
     {
@@ -693,6 +697,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.924011, 36.872875],
         orgeo: [51433, 51586],
+        orgeo_live: true,
         endReg: "2026-04-03 11:00"
     },
     {
@@ -779,6 +784,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: [51528, 51660],
+        orgeo_live: true,
         endReg: "2026-04-04 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -817,6 +823,7 @@ let mskEvents2026 = [
         fmt: "кросс-классика",
         coord: [55.688923, 37.800564],
         orgeo: [51346, 51446],
+        orgeo_live: true,
         bulletin: "https://orgeo.ru/files/event/file/51446_e290db9240.pdf",
         endReg: "2026-04-08 23:50"
     },
@@ -860,6 +867,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.642334, 37.475334],
         orgeo: 51672,
+        orgeo_live: true,
         endReg: "2026-04-09 23:55",
         bulletin: "https://docs.google.com/document/d/1P46PuvgpEUD9uhOLCFQV-nUistPO8DRdJLE6uax8Ync/edit?usp=sharing"
     },
@@ -881,6 +889,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: [51574, 51925],
+        orgeo_live: true,
         endReg: "2026-04-11 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -933,6 +942,7 @@ let mskEvents2026 = [
         fmt: "кросс-спринт-общ. старт (нокаут)",
         coord: [55.731434, 37.502483],
         orgeo: 51875,
+        orgeo_live: true,
         endReg: "2026-04-16 23:55",
         bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
     },
@@ -944,6 +954,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [56.234386, 37.96685],
         orgeo: 51506,
+        orgeo_live: true,
         endReg: "2026-04-16 23:55"
     },
     {
@@ -997,6 +1008,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.750114, 37.587555],
         orgeo: 51876,
+        orgeo_live: true,
         endReg: "2026-04-16 23:55",
         bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
     },
@@ -1021,6 +1033,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: [51576, 52149],
+        orgeo_live: true,
         endReg: "2026-04-18 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -1124,6 +1137,7 @@ let mskEvents2026 = [
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
         orgeo: 51924,
+        orgeo_live: true,
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
     },
@@ -1147,6 +1161,7 @@ let mskEvents2026 = [
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
         orgeo: 51924,
+        orgeo_live: true,
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
     },
@@ -1180,6 +1195,7 @@ let mskEvents2026 = [
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
         orgeo: 51924,
+        orgeo_live: true,
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
     },
@@ -1240,6 +1256,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.737576, 37.856182],
         orgeo: 47810,
+        orgeo_live: true,
         endReg: "2026-05-06 23:55",
         bulletin: "https://disk.yandex.ru/i/-CHvHAB7IX1fXA"
     },
@@ -1352,6 +1369,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.890736, 36.743176],
         orgeo: 52793,
+        orgeo_live: true,
         endReg: "2026-05-14 00:00",
         o_gps: 25046
     },
@@ -1373,6 +1391,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.890736, 36.743176],
         orgeo: 52792,
+        orgeo_live: true,
         endReg: "2026-05-15 00:00"
     },
     {
@@ -1383,6 +1402,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.837795, 37.613594],
         orgeo: 52485,
+        orgeo_live: true,
         endReg: "2026-05-12 23:55",
         bulletin: "https://docs.google.com/document/d/1YrGQqAOTQQtee29QlYtePPIxdWl626a_puW_EZNBchc/edit?usp=sharing"
     },
@@ -1456,6 +1476,7 @@ let mskEvents2026 = [
         fmt: "кросс-спринт",
         coord: [55.596264, 37.58189],
         orgeo: 51922,
+        orgeo_live: true,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
         owner: "FSO_MSK",
@@ -1471,6 +1492,7 @@ let mskEvents2026 = [
         fmt: "кросс-классика",
         coord: [55.596264, 37.58189],
         orgeo: 51922,
+        orgeo_live: true,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
         owner: "FSO_MSK",
@@ -1509,6 +1531,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.929863, 37.524033],
         orgeo: 47738,
+        orgeo_live: true,
         endReg: "2026-05-21 23:55"
     },
     {
@@ -1647,6 +1670,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 53438,
+        orgeo_live: true,
         endReg: "2026-06-03 09:00"
     },
     {
@@ -1670,6 +1694,7 @@ let mskEvents2026 = [
         fmt: "спринт",
         coord: [55.765598, 37.47916],
         orgeo: 53153,
+        orgeo_live: true,
         endReg: "2026-06-05 17:20",
         bulletin: "https://orgeo.ru/files/event/file/53153_37e353334a.pdf"
     },
@@ -1681,6 +1706,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.622974, 37.686581],
         orgeo: 53290,
+        orgeo_live: true,
         endReg: "2026-06-04 23:55"
     },
     {
@@ -1704,6 +1730,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.830826, 37.63636],
         orgeo: 52514,
+        orgeo_live: true,
         endReg: "2026-06-04 23:55"
     },
     {
@@ -1727,6 +1754,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.924011, 36.872875],
         orgeo: 53572,
+        orgeo_live: true,
         endReg: "2026-06-10 00:00"
     },
     {
@@ -1779,7 +1807,8 @@ let mskEvents2026 = [
         place: "Медик (у турников)",
         type: "ROGAINE",
         coord: [55.741791, 37.391487],
-        orgeo: 53623
+        orgeo: 53623,
+        orgeo_live: true
     },
     {
         id: 'MSK_20260613_3',
@@ -1790,6 +1819,7 @@ let mskEvents2026 = [
         fmt: "классика",
         coord: [55.773151, 37.81432],
         orgeo: 53154,
+        orgeo_live: true,
         endReg: "2026-06-12 13:55",
         bulletin: "https://orgeo.ru/files/event/file/53154_4a5f25aaf3.pdf"
     },
@@ -1802,6 +1832,7 @@ let mskEvents2026 = [
         fmt: "лонг",
         coord: [55.773151, 37.81432],
         orgeo: 53155,
+        orgeo_live: true,
         endReg: "2026-06-12 18:55",
         bulletin: "https://orgeo.ru/files/event/file/53155_b8723d9f3c.pdf"
     },
@@ -1825,6 +1856,7 @@ let mskEvents2026 = [
         start: 'O_KUNTSEVO',
         place: "Кунцево",
         orgeo: 48981,
+        orgeo_live: true,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.741791, 37.391487],
@@ -1869,6 +1901,7 @@ let mskEvents2026 = [
         fmt: "спринт",
         coord: [55.635281, 37.489151],
         orgeo: 53156,
+        orgeo_live: true,
         endReg: "2026-06-19 14:55",
         bulletin: "https://orgeo.ru/files/event/file/53156_3431c80a74.pdf"
     },
@@ -1880,6 +1913,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.763153, 38.087746],
         orgeo: 47741,
+        orgeo_live: true,
         endReg: "2026-06-18 23:55"
     },
     {
@@ -1956,6 +1990,7 @@ let mskEvents2026 = [
         fmt: "классика - общий старт",
         coord: [55.635353, 37.490189],
         orgeo: 53157,
+        orgeo_live: true,
         endReg: "2026-06-26 13:55",
         bulletin: "https://orgeo.ru/files/event/file/53157_e752e0f987.pdf"
     },
@@ -2025,6 +2060,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.650368, 37.57357],
         orgeo: 53823,
+        orgeo_live: true,
         endReg: "2026-07-03 22:00",
         bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4"
     },
@@ -2036,6 +2072,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.650368, 37.57357],
         orgeo: 53824,
+        orgeo_live: true,
         endReg: "2026-07-03 22:00",
         bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4"
     },
@@ -2047,6 +2084,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.638351, 37.493855],
         orgeo: 53493,
+        orgeo_live: true,
         o_gps: 25552
     },
     {
@@ -2220,6 +2258,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.762539, 37.782669],
         orgeo: 53867,
+        orgeo_live: true,
         endReg: "2026-07-18 11:55",
         bulletin: "https://orgeo.ru/files/event/file/53867_609b11c967.pdf"
     },
@@ -2280,6 +2319,7 @@ let mskEvents2026 = [
         name: "Большой летний аэророгейн",
         place: "парк Марьинский ручей",
         orgeo: 53878,
+        orgeo_live: true,
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.569202, 37.346882],
@@ -2409,6 +2449,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.919197, 36.857101],
         orgeo: 54366,
+        orgeo_live: true,
         endReg: "2026-08-02 00:00"
     },
     {
@@ -2482,6 +2523,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.704941, 37.640316],
         orgeo: 54060,
+        orgeo_live: true,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
@@ -2494,6 +2536,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.765114, 37.64185],
         orgeo: 54061,
+        orgeo_live: true,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
@@ -2512,6 +2555,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.765114, 37.64185],
         orgeo: 54062,
+        orgeo_live: true,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
@@ -2627,6 +2671,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.759167, 37.822655],
         orgeo: 54476,
+        orgeo_live: true,
         endReg: "2026-08-27 23:55"
     },
     {
@@ -2639,6 +2684,7 @@ let mskEvents2026 = [
         fmt: "спринт, классика",
         coord: [55.649727, 37.586727],
         orgeo: 54690,
+        orgeo_live: true,
         endReg: "2026-08-28 23:55",
         bulletin: "https://orgeo.ru/files/event/file/54690_e28b9b1940.docx"
     },
@@ -2673,6 +2719,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.766567, 37.818607],
         orgeo: 54477,
+        orgeo_live: true,
         endReg: "2026-08-27 23:55"
     },
     {
@@ -2716,6 +2763,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 51577,
+        orgeo_live: true,
         endReg: "2026-05-02 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -2740,7 +2788,8 @@ let mskEvents2026 = [
         place: "Шаховская, Дятлово/Красное Село, р. Руза",
         type: "ORIENT",
         coord: [55.93565, 35.509792],
-        orgeo: 54989
+        orgeo: 54989,
+        orgeo_live: true
     },
     {
         id: 'MSK_20260905_1',
@@ -2789,6 +2838,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 54900,
+        orgeo_live: true,
         endReg: "2026-09-05 20:00",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -2849,6 +2899,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.604774, 37.965733],
         orgeo: 54805,
+        orgeo_live: true,
         endReg: "2026-09-09 23:55"
     },
     {
@@ -2869,6 +2920,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.927757, 37.82423],
         orgeo: 47739,
+        orgeo_live: true,
         endReg: "2026-09-10 23:55"
     },
     {
@@ -2911,6 +2963,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 54904,
+        orgeo_live: true,
         endReg: "2026-09-13 23:55",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -2948,6 +3001,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.924011, 36.872875],
         orgeo: 55455,
+        orgeo_live: true,
         endReg: "2026-09-17 22:50"
     },
     {
@@ -2996,6 +3050,7 @@ let mskEvents2026 = [
         fmt: "выбор, код 0830121811я",
         coord: [55.601685, 37.553543],
         orgeo: 55011,
+        orgeo_live: true,
         endReg: "2026-09-16 23:55",
         bulletin: "https://orgeo.ru/files/event/file/55011_a095f97892.pdf"
     },
@@ -3032,6 +3087,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 54905,
+        orgeo_live: true,
         endReg: "2026-09-20 23:55",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -3172,6 +3228,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 54906,
+        orgeo_live: true,
         endReg: "2026-09-27 23:55",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -3196,6 +3253,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.70129, 37.537113],
         orgeo: 55639,
+        orgeo_live: true,
         endReg: "2026-09-29 23:55"
     },
     {
@@ -3219,6 +3277,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.765892, 37.803577],
         orgeo: 55423,
+        orgeo_live: true,
         endReg: "2026-09-30 23:55"
     },
     {
@@ -3267,6 +3326,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.773151, 37.81432],
         orgeo: 55424,
+        orgeo_live: true,
         endReg: "2026-09-30 23:55"
     },
     {
@@ -3311,6 +3371,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.914005, 36.896114],
         orgeo: 55710,
+        orgeo_live: true,
         endReg: "2026-10-03 16:00"
     },
     {
@@ -3380,6 +3441,7 @@ let mskEvents2026 = [
         start: 'O_KUNTSEVO',
         place: "Крылатское",
         orgeo: 55649,
+        orgeo_live: true,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.762188, 37.403176],
@@ -3434,6 +3496,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.788242, 37.799885],
         orgeo: 55751,
+        orgeo_live: true,
         endReg: "2026-10-08 20:55"
     },
     {
@@ -3490,6 +3553,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.785545, 37.782391],
         orgeo: 56082,
+        orgeo_live: true,
         endReg: "2026-10-14 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56082_039dc43c46.docx"
     },
@@ -3540,6 +3604,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.913288, 36.415527],
         orgeo: 54202,
+        orgeo_live: true,
         endReg: "2026-10-15 18:00"
     },
     {
@@ -3564,6 +3629,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.6273, 37.488148],
         orgeo: 56083,
+        orgeo_live: true,
         endReg: "2026-10-19 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56083_895813186e.docx"
     },
@@ -3600,6 +3666,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.601208, 37.920067],
         orgeo: 56084,
+        orgeo_live: true,
         endReg: "2026-10-22 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56084_f994dc7eb5.docx"
     },
@@ -3624,6 +3691,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.766628, 37.666378],
         orgeo: 55908,
+        orgeo_live: true,
         endReg: "2026-10-23 19:55"
     },
     {
@@ -3670,6 +3738,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.602821, 37.909904],
         orgeo: 56131,
+        orgeo_live: true,
         endReg: "2026-10-24 20:00",
         bulletin: "https://telegra.ph/ZOV-TIGRA-2026---oficialnaya-stranica-meropriyatiya-10-11"
     },
@@ -3681,6 +3750,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [56.142078, 37.467937],
         orgeo: 47733,
+        orgeo_live: true,
         endReg: "2026-10-23 23:55",
         o_gps: 26197
     },
@@ -3814,6 +3884,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [56.250767, 37.987385],
         orgeo: 56340,
+        orgeo_live: true,
         endReg: "2026-11-03 20:55"
     },
     {
@@ -3862,6 +3933,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.422443, 37.749142],
         orgeo: 56588,
+        orgeo_live: true,
         endReg: "2026-11-06 11:00"
     },
     {
@@ -3947,6 +4019,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [54.901299, 37.496712],
         orgeo: 56344,
+        orgeo_live: true,
         endReg: "2026-11-13 00:10",
         bulletin: "https://forestadventure.ru/bno2026-info/",
         o_gps: 26310,
@@ -4012,6 +4085,7 @@ let mskEvents2026 = [
         fmt: "общий старт",
         coord: [55.41869, 37.778851],
         orgeo: 56754,
+        orgeo_live: true,
         endReg: "2026-11-20 11:00"
     },
     {
@@ -4052,6 +4126,7 @@ let mskEvents2026 = [
         fmt: "старт рогейна",
         coord: [55.418228, 37.41843],
         orgeo: 56658,
+        orgeo_live: true,
         endReg: "2026-11-20 10:00",
         bulletin: "https://docs.google.com/document/d/1uo_8UK4yxC6zVL9q-9yElFIA5apTRIOXdJTDGIgJaUA/edit?tab=t.0",
         o_gps: 26364
@@ -4170,6 +4245,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.704941, 37.640316],
         orgeo: 56458,
+        orgeo_live: true,
         endReg: "2026-12-03 23:55",
         bulletin: "https://docs.google.com/document/d/1elnB8x4GV85tNIsFssjTGDuOOTrskgafxS-RK4qxZms/edit?usp=sharing"
     },
@@ -4181,6 +4257,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.738113, 37.794353],
         orgeo: 57104,
+        orgeo_live: true,
         endReg: "2026-12-03 23:55",
         bulletin: "https://docs.google.com/document/d/1OEPijQkBM1RXN-PBCAem81omW-A7Xn7XKbX0ksBY-rc/edit?tab=t.0"
     },
@@ -4371,6 +4448,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.71056, 37.535004],
         orgeo: 57180,
+        orgeo_live: true,
         endReg: "2026-12-29 23:55",
         bulletin: "https://forestadventure.ru/fa2026-info/"
     },
@@ -4508,6 +4586,7 @@ let mskEvents2026 = [
         fmt: "классика, спринт, многодневный",
         coord: [54.920074, 38.796062],
         orgeo: 54678,
+        orgeo_live: true,
         endReg: "2027-05-04 23:00"
     },
     {

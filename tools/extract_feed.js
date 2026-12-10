@@ -407,6 +407,19 @@ function oRegDayRef(url) {
     return m ? m[1] : null;
 }
 
+/** Live-трансляции orgeo (поле orgeo_live: true — события из orgeo, число/массив — номера) — повторяет
+ *  getEventOrgeoLiveLinks(): без тех, на которые уже ссылаются res или split. */
+const ORGEO_LIVE_URL = 'https://orgeo.ru/live/#/';
+function orgeoLiveUrls(evt) {
+    const v = evt.orgeo_live;
+    if (!v) return [];
+    const nums = (v === true ? asArray(evt.orgeo) : asArray(v)).map(x => String(x ?? '').trim())
+        .filter(x => /^[\w-]+$/.test(x));
+    const shown = new Set([...asArray(evt.res), ...asArray(evt.split)]
+        .map(u => (String(u ?? '').match(/orgeo\.ru\/live\/#\/([\w-]+)/i) || [])[1]).filter(Boolean));
+    return [...new Set(nums)].filter(n => !shown.has(n)).map(n => ORGEO_LIVE_URL + n);
+}
+
 /** Ссылки регистрации события: o_reg, reg и страницы событий orgeo — повторяет getEventRegLinks() без o_time. */
 function eventRegUrls(evt) {
     const refs = v => [...new Set(asArray(v).map(x => String(x ?? '').trim()).filter(Boolean))];
@@ -642,6 +655,10 @@ function buildLinks(evt) {
     // Сплиты — любые сервисы и файлы; значок — как у результатов.
     for (const sp of asArray(evt.split)) {
         add({ kind: 'split', label: splitLabel(sp), url: sp, icon: resIcon(String(sp), true) });
+    }
+    // Live-трансляция orgeo (поле orgeo_live) — как getEventOrgeoLiveLinks() в js/utils.js.
+    for (const url of orgeoLiveUrls(evt)) {
+        add({ kind: 'res', label: 'Orgeo Live', url, icon: 'orgeo_live.webp' });
     }
     for (const r of asArray(evt.reskeep)) {
         add({ kind: 'reskeep', label: 'Reskeep', url: RESKEEP_PREFIX + r, icon: 'r-k.gif' });

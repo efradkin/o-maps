@@ -31,7 +31,8 @@ let events2025 = [
         place: 'полюстровский парк',
         fmt: 'спринт',
         coord: [59.962582, 30.430367],
-        orgeo: 40281
+        orgeo: 40281,
+        orgeo_live: true
     },
     {
         id: 'SPB_20250107_1',
@@ -89,6 +90,7 @@ let events2025 = [
         fmt: 'ЛГ-спринт',
         coord: [59.898834, 31.001806],
         orgeo: 'kirovsk_ski_o_sprint',
+        orgeo_live: 40659,
         endReg: '2025-01-10 12:00',
         bulletin: 'https://orgeo.ru/files/event/file/39459_c3ccadda4a.pdf',
         res: 'https://o-site.spb.ru/_races/250112/240112_prot.zip',
@@ -250,7 +252,8 @@ let events2025 = [
         type: 'SKI',
         fmt: 'маркированная трасса, спринт',
         coord: [60.24202, 29.133184],
-        orgeo: 41338
+        orgeo: 41338,
+        orgeo_live: true
     },
     {
         id: 'SPB_20250215_1',
@@ -563,6 +566,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/250329_kav/250329_info.pdf',
         split: 'https://o-site.spb.ru/_races/250329_kav/250329_res.htm',
         orgeo: 42296,
+        orgeo_live: true,
         endReg: '2025-03-28 20:00',
         o_gps: 22019,
         owner: 'WN',
@@ -630,6 +634,7 @@ let events2025 = [
         name: 'Кубок Белых Ночей №8',
         start: 'KBN',
         orgeo: 42402,
+        orgeo_live: true,
         endReg: '2025-04-04 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/42402_751879a230.pdf',
         o_gps: 22105,
@@ -647,6 +652,7 @@ let events2025 = [
         name: 'Физкультурное мероприятие по спортивному ориентированию',
         o_site: '250406_Sert',
         orgeo: 42435,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/250406_Sert/250406_info2.pdf',
         res: 'https://o-site.spb.ru/_races/250406_Sert/250406_rez.pdf',
         o_gps: 22089,
@@ -801,6 +807,7 @@ let events2025 = [
         coord: [59.91724, 30.34469],
         name: 'Urban sprint Звенигородская',
         orgeo: 43078,
+        orgeo_live: true,
         endReg: '2025-04-18 12:50',
         bulletin: 'https://orgeo.ru/files/event/file/43078_faa6a3394b.pdf',
         photo: 'https://vk.com/album-196511971_307063618',
@@ -819,6 +826,7 @@ let events2025 = [
         start: 'SOSNOVOBORSKY_DUNY',
         o_site: '250420_SD',
         orgeo: 43242,
+        orgeo_live: true,
         o_reg: [1660, 1661],
         bulletin: 'https://o-site.spb.ru/_races/250420_SD/250420_info-2.pdf',
         res: [
@@ -871,6 +879,7 @@ let events2025 = [
         res: 'https://o-site.spb.ru/_races/250426/250426_res.htm',
         split: 'https://o-site.spb.ru/_races/250426/250426_split.htm',
         orgeo: 42889,
+        orgeo_live: true,
         endReg: '2025-04-24 21:00',
         map: 'kudrovo_evropy_2024'
     },
@@ -913,6 +922,7 @@ let events2025 = [
         name: 'Кубок Белых Ночей №10',
         start: 'KBN',
         orgeo: 43282,
+        orgeo_live: true,
         endReg: '2025-04-26 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/43282_0daa03b18a.pdf',
         photo: 'https://vk.com/album-196511971_307146519',
@@ -942,6 +952,7 @@ let events2025 = [
         name: 'Открытие сезона',
         link: 'https://www.o-site.spb.ru/race.php?id=250427_OS',
         orgeo: 43435,
+        orgeo_live: true,
         o_reg: 1664,
         bulletin: 'https://o-site.spb.ru/_races/250427_OS/250427_info.pdf',
         res: 'https://o-site.spb.ru/_races/250427_OS/250427_resof.pdf',
@@ -979,6 +990,7 @@ let events2025 = [
         coord: [60.346527, 30.50141],
         o_site: '250501',
         orgeo: 43102,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/250501/250501_info.pdf',
         split: 'https://o-site.spb.ru/_races/250501/250501_split.htm',
         o_gps: 22425,
@@ -1038,6 +1050,7 @@ let events2025 = [
         coord: [59.954746, 30.624722],
         name: 'Всеволожский ориентир и Весеннее Первенство Белых ночей',
         orgeo: 42696,
+        orgeo_live: true,
         endReg: '2025-05-01 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/42696_e6dd8e6b80.pdf',
         o_gps: 22445,
@@ -1091,6 +1104,7 @@ let events2025 = [
         name: 'Кубок Белых Ночей №11',
         start: 'KBN',
         orgeo: 43467,
+        orgeo_live: true,
         endReg: '2025-05-03 12:00',
         bulletin: 'https://orgeo.ru/files/event/file/43467_7c18b6cedd.pdf',
         map: 'vorontsovskoe_simagino_2021'
@@ -1105,6 +1119,7 @@ let events2025 = [
         o_site: '250508_bn',
         bulletin: 'https://o-site.spb.ru/_races/250508_bn/250508_info.pdf',
         orgeo: 43588,
+        orgeo_live: true,
         endReg: '2025-05-07 12:00',
         o_gps: 22572,
         map: 'stekljanny_2021'
@@ -1145,6 +1160,7 @@ let events2025 = [
         name: 'Соревнования памяти Дня Победы',
         o_site: '250509',
         orgeo: 43701,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/250509/Info_090525.pdf',
         res: ['https://o-site.spb.ru/_races/250509/Res_of_090525.pdf', 'https://o-site.spb.ru/_races/250509/Res2_090525.htm'],
         split: 'https://o-site.spb.ru/_races/250509/Split2_090525.htm',
@@ -1233,6 +1249,7 @@ let events2025 = [
         o_site: '250511_bn',
         bulletin: 'https://o-site.spb.ru/_races/250511_bn/250511_info.pdf',
         orgeo: 43589,
+        orgeo_live: true,
         endReg: '2025-05-10 12:00',
         map: 'michurinskoe_2022',
         o_gps: 22568
@@ -1262,7 +1279,8 @@ let events2025 = [
         place: '536 школа',
         fmt: 'спринт',
         coord: [59.861794, 30.352221],
-        orgeo: 43879
+        orgeo: 43879,
+        orgeo_live: true
     },
     {
         id: 'SPB_20250515_1',
@@ -1331,6 +1349,7 @@ let events2025 = [
         coord: [59.705376, 30.371605],
         o_site: '250517',
         orgeo: 43695,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/250517/251705_IB22.pdf',
         res: [
             'https://o-site.spb.ru/_races/250517/250517_off_compressed_compressed.pdf',
@@ -1641,6 +1660,7 @@ let events2025 = [
         coord: [60.6828, 29.205626],
         o_site: '250608_Ch_P',
         orgeo: 44457,
+        orgeo_live: true,
         o_reg: [1680, 1681],
         bulletin: 'https://o-site.spb.ru/_races/250608_Ch_P/25060708_info3.pdf',
         res: [
@@ -2253,7 +2273,8 @@ let events2025 = [
         place: 'ж/д ст. Кавголово',
         fmt: 'классика',
         coord: [60.172356, 30.525661],
-        orgeo: 45839
+        orgeo: 45839,
+        orgeo_live: true
     },
     {
         id: 'SPB_20250904_1',
@@ -2263,6 +2284,7 @@ let events2025 = [
         fmt: 'спринт+лабиринт',
         coord: [59.952087, 30.283287],
         orgeo: 46018,
+        orgeo_live: true,
         map: 'petrovsky_stadium_2025'
     },
     {
@@ -2397,6 +2419,7 @@ let events2025 = [
         place: 'парк Интернационалистов',
         coord: [59.85854, 30.398029],
         orgeo: 46207,
+        orgeo_live: true,
         bulletin: 'https://orgeo.ru/files/event/file/46207_56ae5da58d.pdf'
     },
     {
@@ -2480,6 +2503,7 @@ let events2025 = [
         res: ['https://o-site.spb.ru/_races/250914_ch/250914-res-of.pdf', 'https://o-site.spb.ru/_races/250914_ch/250914_res.htm'],
         split: 'https://o-site.spb.ru/_races/250914_ch/250914_split.htm',
         orgeo: 45841,
+        orgeo_live: true,
         o_reg: 1695,
         reskeep: 796,
         o_gps: {
@@ -2531,6 +2555,7 @@ let events2025 = [
         coord: [59.963627, 30.426975],
         o_site: '250919_zo',
         orgeo: 45724,
+        orgeo_live: true,
         endReg: '2025-09-16 23:00',
         o_gps: 23439,
         map: 'polyustrovsky_2022'
@@ -2616,6 +2641,7 @@ let events2025 = [
         res: ['https://o-site.spb.ru/_races/250921/250921_resof_FM.pdf', 'https://o-site.spb.ru/_races/250921/250921_res_of%20LO.pdf'],
         split: ['https://o-site.spb.ru/_races/250921/split1.htm', 'https://o-site.spb.ru/_races/250921/split2.htm'],
         orgeo: 'alekseeva2025',
+        orgeo_live: 46727,
         endReg: '2025-09-17 19:00',
         o_gps: {
             'МЭ': 23442,
@@ -3096,6 +3122,7 @@ let events2025 = [
         place: 'ДДЮТ Выборгского р-на', // !
         coord: [60.034519, 30.349815],
         orgeo: 47173,
+        orgeo_live: true,
         map: 'vyborgsky_ddjut_2017'
     },
     {
@@ -3119,6 +3146,7 @@ let events2025 = [
         name: 'Золотая осень им.Б.В.Фролова',
         o_site: '251019_ZO',
         orgeo: 47267,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/251019_ZO/251019-info-3.pdf',
         res: ['https://o-site.spb.ru/_races/251019_ZO/251019_res_of_ZO.pdf', 'https://o-site.spb.ru/_races/251019_ZO/251019_resof.pdf'],
         split: ['https://o-site.spb.ru/_races/251019_ZO/251018_split.htm', 'https://o-site.spb.ru/_races/251019_ZO/251019_split.htm'],
@@ -3144,6 +3172,7 @@ let events2025 = [
         coord: [59.901394, 30.518728],
         name: 'Кубок Кудрово',
         orgeo: 46695,
+        orgeo_live: true,
         endReg: '2025-10-16 14:00',
         map: 'kudrovo_evropy_2024'
     },
@@ -3185,6 +3214,7 @@ let events2025 = [
         res: ['https://o-site.spb.ru/_races/251019_PZVP/251019_rez.htm', 'https://o-site.spb.ru/_races/251019_PZVP/Of_protokol___.pdf'],
         split: 'https://o-site.spb.ru/_races/251019_PZVP/251019_split.htm',
         orgeo: 46779,
+        orgeo_live: true,
         endReg: '2025-10-16 23:55',
         reskeep: 808,
         o_gps: 23712,
@@ -3201,6 +3231,7 @@ let events2025 = [
         coord: [59.982498, 30.417212],
         name: 'Тренировка в ДР Ирины Степановой',
         orgeo: 'ivs25',
+        orgeo_live: 47226,
         endReg: '2025-10-19 13:00',
         map: 'sakharova_2015'
     },
@@ -3212,6 +3243,7 @@ let events2025 = [
         fmt: 'ночное',
         coord: [59.441673, 32.011719],
         orgeo: 'night_o_2025',
+        orgeo_live: 47035,
         endReg: '2025-10-20 23:55',
         map: 'kirishi_assol_2024',
         owner: 'MLV_AL'
@@ -3319,6 +3351,7 @@ let events2025 = [
         place: 'Колосковo',
         coord: [60.601505, 30.197718],
         orgeo: 47423,
+        orgeo_live: true,
         map: 'krivko_2021',
         start: 'SPB_AUTUMN'
     },
@@ -3412,6 +3445,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251103_bn/251103_info.pdf',
         split: 'https://o-site.spb.ru/_races/251103_bn/251103_res.htm',
         orgeo: 47191,
+        orgeo_live: true,
         endReg: '2025-11-02 22:00',
         o_gps: 23804,
         map: 'topograph_2017',
@@ -3429,6 +3463,7 @@ let events2025 = [
         res: 'https://o-site.spb.ru/_races/251104_OM/251104_rezy.htm',
         split: 'https://o-site.spb.ru/_races/251104_OM/251104_split.htm',
         orgeo: 47611,
+        orgeo_live: true,
         o_reg: 1703,
         o_gps: {
             'М14/16': 23812,
@@ -3570,6 +3605,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251116_feniks/251116_info.pdf',
         split: 'https://o-site.spb.ru/_races/251116_feniks/251116%20split.htm',
         orgeo: 47763,
+        orgeo_live: true,
         endReg: '2025-11-15 13:00',
         o_gps: 23863,
         info: 'Новая карта.',
@@ -3595,7 +3631,8 @@ let events2025 = [
         place: 'Обводный канал',
         fmt: 'спринт',
         coord: [59.909794, 30.31238],
-        orgeo: 47884
+        orgeo: 47884,
+        orgeo_live: true
     },
     {
         id: 'SPB_20251122_1',
@@ -3606,6 +3643,7 @@ let events2025 = [
         start: 'KBN',
         link: 'https://t.me/whitenightesspb/728',
         orgeo: 47911,
+        orgeo_live: true,
         endReg: '2025-11-21 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/47911_d54e3d0339.pdf',
         o_gps: 23882,
@@ -3724,6 +3762,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251129_bn/251129_info.pdf',
         split: 'https://o-site.spb.ru/_races/251129_bn/251129_res.htm',
         orgeo: 'malina',
+        orgeo_live: 51195,
         endReg: '2025-11-28 20:00',
         o_gps: 23918,
         reskeep: 824,
@@ -3783,6 +3822,7 @@ let events2025 = [
         name: 'Кубок Белых Ночей №4',
         start: 'KBN',
         orgeo: 47732,
+        orgeo_live: true,
         endReg: '2025-11-29 16:00',
         bulletin: 'https://orgeo.ru/files/event/file/47732_e61e6f2074.pdf',
         res: 'https://t.me/whitenightesspb/759',
@@ -3866,6 +3906,7 @@ let events2025 = [
         fmt: 'спринт',
         coord: [59.90263, 30.507326],
         orgeo: 47288,
+        orgeo_live: true,
         endReg: '2025-12-05 23:00',
         o_gps: 23947,
         map: 'kudrovo_vena_2025',
@@ -3976,6 +4017,7 @@ let events2025 = [
         res: ['https://o-site.spb.ru/_races/251214_ST/251214%20_ofrez_comp3.pdf', 'https://o-site.spb.ru/_races/251214_ST/251214_lab_res.htm'],
         split: 'https://o-site.spb.ru/_races/251214_ST/251214_split.htm',
         orgeo: 48536,
+        orgeo_live: true,
         o_reg: 1709,
         o_gps: {
             'М20,21,35': 23968,
@@ -4095,6 +4137,7 @@ let events2025 = [
         res: 'https://o-site.spb.ru/_races/251228_markir/251228_results_2.htm',
         split: 'https://o-site.spb.ru/_races/251228_markir/251228_splits_2.htm',
         orgeo: 48645,
+        orgeo_live: true,
         endReg: '2025-12-26 11:00',
         photo: 'https://vk.ru/album-220245153_312176887',
         map: 'toksovo_vifk_2020',

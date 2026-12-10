@@ -708,6 +708,22 @@ function getEventResultLinks(evt) {
     return [...new Set(links)];
 }
 
+// Live-трансляция orgeo: поле orgeo_live (ставит tools/sync_results.py, как только на странице
+// события orgeo появилась вкладка Live). true - трансляции событий из поля orgeo (номер или
+// псевдоним), число или массив - номера событий. Ссылка https://orgeo.ru/live/#/<номер или псевдоним>;
+// трансляция, ссылка на которую уже стоит в res или split, второй раз не показывается.
+const ORGEO_LIVE_URL = 'https://orgeo.ru/live/#/';
+
+function getEventOrgeoLiveLinks(evt) {
+    const v = evt?.orgeo_live;
+    if (!v) return [];
+    const nums = (v === true ? getEventOrgeoRefs(evt) : asList(v).map(x => String(x ?? '').trim()))
+        .filter(x => /^[\w-]+$/.test(x));
+    const shown = new Set([...asList(evt?.res), ...asList(evt?.split)]
+        .map(u => (String(u ?? '').match(/orgeo\.ru\/live\/#\/([\w-]+)/i) || [])[1]).filter(Boolean));
+    return [...new Set(nums)].filter(n => !shown.has(n)).map(n => ORGEO_LIVE_URL + n);
+}
+
 function getLastDate(events) {
     let date = null;
     if (events) {
@@ -2994,6 +3010,10 @@ function buildEventResults(evt) {
     // сплиты (поле split: ссылка или массив) - любые сервисы и файлы, не только O-Site
     for (const sp of [].concat(evt.split ?? [])) {
         res += ' ' + buildOneEventResult(sp, 'Сплиты');
+    }
+    const live = getEventOrgeoLiveLinks(evt);
+    if (live.length) {
+        res += buildLink(live, ` <img src="./images/orgeo_live.webp" alt="Live" class="sheet-icon" />`, 'Live-трансляция Orgeo', true);
     }
     if (evt.reskeep) {
         let reskeep = evt.reskeep;

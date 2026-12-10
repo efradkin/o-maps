@@ -308,7 +308,7 @@ for (const [id, {e, file}] of eventsById) {
     const eventMeta = {};
     for (const key of [
         'o_site', 'link', 'orgeo', 'o_reg', 'reg', 'endReg', 'bulletin', 'maps', 'o_stuff',
-        'res', 'split', 'reskeep', 'gps', 'o_gps', 'livelox', 'rg',
+        'res', 'split', 'orgeo_live', 'reskeep', 'gps', 'o_gps', 'livelox', 'rg',
         'photo', 'video', 'strava', 'publish', 'coord', 'track', 'map',
         'me', 'russialoppet'
     ]) {

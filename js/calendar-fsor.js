@@ -15230,6 +15230,7 @@ let fsorEvents = [
         coord: [54.597591, 55.728489],
         start: 'RUS_CUP',
         orgeo: 38101,
+        orgeo_live: true,
         endReg: '2025-01-01 23:55',
         bulletin: 'https://o-bash.ru/wp-content/uploads/2024/10/Kubok-Rossii-VS-Informatsionnyj-byulleten-1.pdf'
     },
@@ -15245,6 +15246,7 @@ let fsorEvents = [
         coord: [54.461819, 53.536488],
         start: 'RUS_CUP',
         orgeo: 39471,
+        orgeo_live: true,
         endReg: '2025-01-10 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/39471_17b1760445.pdf',
         res: 'https://rufso.orgeo.ru/event/results/39471',
@@ -15262,6 +15264,7 @@ let fsorEvents = [
         coord: [55.329231, 62.672791],
         owner: 'FSOR',
         orgeo: 'kurgan2025',
+        orgeo_live: 38992,
         endReg: '2025-02-07 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/40084_ff410d7dba.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kurgan2025',
@@ -15277,6 +15280,7 @@ let fsorEvents = [
         endDate: '2025-02-25',
         place: 'Саранск, Мордовия',
         orgeo: 39231,
+        orgeo_live: true,
         name: 'Чемпионат России',
         link: ['https://t.me/nemapredaje/947', 'https://t.me/evseniaa/3043', 'https://t.me/zamposto/1094'],
         type: 'SKI',
@@ -15339,6 +15343,7 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://orgeo.ru/live/#/39231/5',
+        orgeo_live: 39231,
         start: 'SKI_RUS'
     },
     {
@@ -15383,6 +15388,7 @@ let fsorEvents = [
         coord: [48.354332, 134.98764],
         owner: 'FSOR',
         orgeo: 39460,
+        orgeo_live: true,
         endReg: '2025-02-24 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/39460_3faeef1723.pdf',
         res: 'https://rufso.orgeo.ru/event/results/39460',
@@ -15410,6 +15416,7 @@ let fsorEvents = [
         endDate: '2025-03-15',
         place: 'Комсомольск-на-Амуре, Хабаровский край',
         orgeo: 39250,
+        orgeo_live: true,
         name: 'Чемпионат России',
         link: ['https://t.me/nemapredaje/951', 'https://t.me/nemapredaje/960'],
         type: 'SKI',
@@ -15537,6 +15544,7 @@ let fsorEvents = [
         coord: [44.601337, 39.076992],
         start: 'RUS_CUP',
         orgeo: 40489,
+        orgeo_live: true,
         endReg: '2025-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/40489',
         o_gps: 22073
@@ -15586,6 +15594,7 @@ let fsorEvents = [
         coord: [54.159142, 45.128075],
         owner: 'FSOR',
         orgeo: 41924,
+        orgeo_live: true,
         endReg: '2025-05-12 13:30',
         bulletin: 'https://orgeo.ru/files/event/file/41924_f9e29f3ed9.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41924'
@@ -15676,6 +15685,7 @@ let fsorEvents = [
         coord: [43.029625, 131.890121],
         owner: 'FSOR',
         orgeo: 41230,
+        orgeo_live: true,
         endReg: '2025-06-23 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/41230_27f88cae2f.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41230'
@@ -15691,6 +15701,7 @@ let fsorEvents = [
         coord: [54.363506, 48.543407],
         owner: 'FSOR',
         orgeo: 43375,
+        orgeo_live: true,
         endReg: '2025-07-28 23:55',
         res: 'https://rufso.orgeo.ru/event/results/43375',
         o_stuff: [7459, 7461]
@@ -15701,6 +15712,7 @@ let fsorEvents = [
         endDate: '2025-08-14',
         place: 'Казань, Татарстан',
         orgeo: 43813,
+        orgeo_live: true,
         name: 'Чемпионат России',
         link: ['https://tat-orient.ru/chempionat2025', 'https://portalvoronezh.ru/news/obschestvo/voronezhskie-orientirovschiki-stali-prizerami-chempionata-rossii.html', 'https://ms.r52.ru/2025/08/15/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-14/', 'https://t.me/zamposto/1800', 'https://t.me/kuleshow1/266', 'https://t.me/kuleshow1/271', 'https://t.me/kuleshow1/275', 'https://t.me/kustolaz/195', 'https://t.me/maxmishany/284', 'https://t.me/katya_bezhit/476', 'https://t.me/olga_shmaylova/426', 'https://t.me/evseniaa/3192', 'https://t.me/netorienttg/1029'],
         fmt: 'спринт, спринт, общий старт, эстафета 2х, эстафета 4х (2М+2Ж)',
@@ -15811,6 +15823,7 @@ let fsorEvents = [
         endDate: '2025-08-25',
         place: 'Пермь',
         orgeo: 41928,
+        orgeo_live: true,
         name: 'Чемпионат России',
         link: ['https://o-perm.ru/2025/01/23/chempionat-rossii-vserossijskie-sorevnovaniya-velokrossovye-discipliny/', 'https://t.me/pahat_nelzya_otdyhat/346', 'https://t.me/pahat_nelzya_otdyhat/352'],
         type: 'VELO',
@@ -15905,6 +15918,7 @@ let fsorEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 44158,
+        orgeo_live: true,
         endReg: '2025-08-24 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/44158_aa1387eaf7.pdf',
         res: 'https://rufso.orgeo.ru/event/results/44158'
@@ -15920,6 +15934,7 @@ let fsorEvents = [
         coord: [42.974998, 44.671894],
         owner: 'FSOR',
         orgeo: 41119,
+        orgeo_live: true,
         endReg: '2025-08-31 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/41119_6b4a783a92.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41119'
@@ -15930,6 +15945,7 @@ let fsorEvents = [
         endDate: '2025-09-17',
         place: 'Ангарск, Иркутская обл',
         orgeo: 43632,
+        orgeo_live: true,
         name: 'Чемпионат России',
         link: ['https://t.me/thebestmapmaker/396', 'https://t.me/kuleshow1/300', 'https://t.me/we_love_orienteering/1051', 'https://t.me/koss_map/6', 'https://t.me/nemapredaje/1308'],
         fmt: 'классика, лонг, эстафета 3х, многодневный',
@@ -15988,6 +16004,7 @@ let fsorEvents = [
         info: 'М: Илья Малыгин (Воронежская обл.) - 1, Дмитрий Патрин (Респ. Бурятия) - 2, Дмитрий Наконечный (Калининградская обл.) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Мария Кустова (Воронежская обл.) - 3.',
         fmt: 'лонг',
         res: 'https://orgeo.ru/live/#/43632/5',
+        orgeo_live: 43632,
         o_stuff: [7563, 7564],
         video: [
             'https://t.me/lamporient/7831',
@@ -16004,6 +16021,7 @@ let fsorEvents = [
         date: '2025-09-15',
         name: 'Чемпионат России, эстафета 3 чел.',
         link: 'https://mayaksbor.ru/news/sports/komanda_lenoblasti_pobedila_v_chempionate_rossii_po_orientirovaniyu_v_sostave_komandy_vospitannik_so/',
+        orgeo_live: 43632,
         info: 'М: Ленинградская обл. (Дмитрий Цветков, Игорь Попов, Михаил Максименко) - 1, Воронежская обл. (Алексей Яншин, Михаил Кулешов, Илья Малыгин) - 2, Владимирская обл. (Михаил Горин, Павел Брызгалов, Марк Тутынин) - 3; Ж: Владимирская обл. (Олеся Гладилкина, Анастасия Рудная, Вероника Калинина) - 1, Воронежская обл. (Александра Войтова, Ирина Ремезова, Мария Кустова) - 2, Новгородская обл. (Екатерина Никитина, Юлия Новикова, Татьяна Рябкина) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://orgeo.ru/live/#/43632/6',
@@ -16046,6 +16064,7 @@ let fsorEvents = [
         coord: [53.356339, 83.76165],
         start: 'RUS_CUP',
         orgeo: 45091,
+        orgeo_live: true,
         endReg: '2025-09-12 23:00',
         res: 'https://rufso.orgeo.ru/event/results/45091',
         o_gps: {
@@ -16074,6 +16093,7 @@ let fsorEvents = [
         endDate: '2025-10-22',
         place: 'Волгоград',
         orgeo: 46123,
+        orgeo_live: true,
         name: 'Чемпионат России',
         link: ['https://t.me/kuleshow1/310', 'https://t.me/o_lesenka_gladilkina/2886', 'https://t.me/netorienttg/1091'],
         fmt: 'выбор, классика, общий старт, лонг, общий старт, марафон',
@@ -16175,6 +16195,7 @@ let fsorEvents = [
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
         orgeo: 45896,
+        orgeo_live: true,
         endReg: '2025-12-03 08:00',
         video: [
             'https://t.me/lamporient/8555',
@@ -16187,6 +16208,7 @@ let fsorEvents = [
         endDate: '2025-12-22',
         place: 'Барсово, Сургутский р-н, ХМАО',
         orgeo: 47194,
+        orgeo_live: true,
         name: 'Чемпионат России',
         info: 'Из-за сильных морозов состоялась только одна гонка — пролог многодневной гонки 17 декабря, её результат стал итогом лыжной гонки — многодневной; остальные гонки отменены.',
         link: 'https://t.me/ksyushaorient/4720',
@@ -16326,6 +16348,7 @@ let fsorEvents = [
         coord: [54.159546, 45.12225],
         owner: 'FSOR',
         orgeo: 47865,
+        orgeo_live: true,
         endReg: '2026-02-06 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/47865_4d06fb5e16.pdf',
         res: 'https://rufso.orgeo.ru/event/results/47865',
@@ -16356,6 +16379,7 @@ let fsorEvents = [
         endDate: '2026-02-24',
         place: 'Красноярский край, Подгорный',
         orgeo: 48687,
+        orgeo_live: true,
         name: 'Чемпионат России',
         bulletin: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/ib-1-chr-podgornyij.pdf',
         link: ['https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)', 'https://www.krascsp.ru/infocentr/novosti/chempionat_rossii_po_sportivnomy_orienti3298/', 'https://t.me/ksyushaorient/4886'],
@@ -16456,6 +16480,7 @@ let fsorEvents = [
         coord: [54.591671, 55.694504],
         owner: 'FSOR',
         orgeo: 48927,
+        orgeo_live: true,
         endReg: '2026-02-28 23:55',
         bulletin: 'https://o-bash.ru/wp-content/uploads/2026/02/Informatsionnyj-byulleten-02-09.03.2026.pdf',
         res: 'https://rufso.orgeo.ru/event/results/48927',
@@ -16467,6 +16492,7 @@ let fsorEvents = [
         endDate: '2026-03-21',
         place: 'Коми, Сыктывкар',
         orgeo: [49143, 'chr2026sykt'],
+        orgeo_live: true,
         name: 'Чемпионат России, лично-командные',
         bulletin: 'https://orgeo.ru/files/event/file/49143_71ece08cea.pdf',
         type: 'SKI',
@@ -16610,6 +16636,7 @@ let fsorEvents = [
             'https://t.me/diman_trenit/1840',
             'https://t.me/kornetovatg/1298'
         ],
+        orgeo_live: 51213,
         info: 'М: Алексей Асмолов (Респ. Крым) - 1, Дмитрий Тихонов (Москва) - 2, Артём Попов (Санкт-Петербург) - 2; Ж: Вероника Калинина (Владимирская обл.) - 1, Анастасия Григорьева (Владимирская обл.) - 2, Елизавета Макаренко (Смоленская обл.) - 3.',
         fmt: 'спринт',
         res: 'https://orgeo.ru/live/#/51213/4',
@@ -16624,6 +16651,7 @@ let fsorEvents = [
         date: '2026-05-14',
         name: 'Чемпионат России, спринт, общий старт',
         link: 'https://t.me/diman_trenit/1842',
+        orgeo_live: 51213,
         info: 'М: Павел Егоров (Нижегородская обл.) - 1, Артём Попов (Санкт-Петербург) - 2, Владислав Логинов (Санкт-Петербург) - 3; Ж: Елизавета Макаренко (Смоленская обл.) - 1, Вероника Калинина (Владимирская обл.) - 2, Анастасия Григорьева (Владимирская обл.) - 3.',
         fmt: 'спринт, общий старт',
         res: 'https://orgeo.ru/live/#/51213/6',
@@ -16674,6 +16702,7 @@ let fsorEvents = [
         coord: [56.215927, 43.359737],
         owner: 'FSOR',
         orgeo: 'prdz26',
+        orgeo_live: 51213,
         endReg: '2026-05-12 19:40',
         bulletin: 'https://orgeo.ru/files/event/file/49483_669092a4a9.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz26',
@@ -16718,6 +16747,7 @@ let fsorEvents = [
         endDate: '2026-06-29',
         place: 'Нижний Новгород',
         orgeo: 51805,
+        orgeo_live: true,
         name: 'Чемпионат России',
         bulletin: 'https://fsono.ru/dokument/260625CR00A52.pdf',
         type: 'VELO',
@@ -16785,6 +16815,7 @@ let fsorEvents = [
         coord: [51.537025, 85.900993],
         owner: 'FSOR',
         orgeo: 51099,
+        orgeo_live: true,
         endReg: '2026-07-12 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51099_98eea239a7.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51099',
@@ -16802,6 +16833,7 @@ let fsorEvents = [
         coord: [55.985748, 37.209106],
         owner: 'FSOR',
         orgeo: 53849,
+        orgeo_live: true,
         endReg: '2026-08-03 23:55',
         bulletin: 'https://docs.google.com/document/d/1zSwtjFENDBw5GUaidRwT57qX_hHj3vDJPs9Hf-z2Fns/edit?usp=sharing',
         res: 'https://rufso.orgeo.ru/event/results/53849',
@@ -16882,6 +16914,7 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/20260903_long_res.pdf',
             'https://orgeo.ru/live/#/53679/2'
         ],
+        orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/hWY2UxL1Cu6XRn4PM_v3jugZ',
         video: [
             'https://vkvideo.ru/video-167450949_456239109',
@@ -16901,6 +16934,7 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/20260904_os_res.pdf',
             'https://orgeo.ru/live/#/53679/3'
         ],
+        orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/bivZAvgLIeVe-8GuM67lJB0c',
         video: [
             'https://t.me/lamporient/10630',
@@ -16939,6 +16973,7 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/202609_sprint_res.pdf',
             'https://orgeo.ru/live/#/53679/5'
         ],
+        orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/OZaUWHNMkMACC0kDPX2m4rdL',
         video: [
             'https://vkvideo.ru/video-167450949_456239112',
@@ -16957,6 +16992,7 @@ let fsorEvents = [
         coord: [48.738659, 44.551968],
         owner: 'FSOR',
         orgeo: 53967,
+        orgeo_live: true,
         endReg: '2026-08-31 11:30',
         res: 'https://rufso.orgeo.ru/event/results/53967'
     },
@@ -17024,6 +17060,7 @@ let fsorEvents = [
         date: '2026-09-23',
         name: 'Чемпионат России, классика',
         link: 'https://t.me/nemapredaje/2116',
+        orgeo_live: 51024,
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Илья Малыгин (Воронежская обл.) - 2, Сергей Рыжиков (Севастополь) - 3; Ж: Вероника Калинина (Владимирская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Татьяна Рябкина (Новгородская обл.) - 3.',
         fmt: 'классика',
         res: [
@@ -17040,6 +17077,7 @@ let fsorEvents = [
         date: '2026-09-24',
         name: 'Чемпионат России, лонг',
         link: 'https://t.me/nemapredaje/2120',
+        orgeo_live: 51024,
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Дмитрий Наконечный (Калининградская обл.) - 2, Даниил Кашин (Саратовская обл.) - 3; Ж: Вероника Калинина (Владимирская обл.) - 1, Анна Дворянская (Самарская обл.) - 2, Ирина Ремезова (Воронежская обл.) - 3, Юлия Новикова (Новгородская обл.) - 3.',
         fmt: 'лонг',
         res: [
@@ -17059,6 +17097,7 @@ let fsorEvents = [
         date: '2026-09-26',
         name: 'Чемпионат России, многодневный',
         link: 'https://t.me/nemapredaje/2128',
+        orgeo_live: 51024,
         info: 'М: Павел Брызгалов (Владимирская обл.) - 1, Илья Малыгин (Воронежская обл.) - 2, Марк Тутынин (Владимирская обл.) - 3; Ж: Вероника Калинина (Владимирская обл.) - 1, Ксения Бесхмельнова (Нижегородская обл.) - 2, Юлия Новикова (Новгородская обл.) - 3.',
         fmt: 'многодневный',
         res: [
@@ -17106,6 +17145,7 @@ let fsorEvents = [
         coord: [54.319534, 48.403313],
         owner: 'FSOR',
         orgeo: 51588,
+        orgeo_live: true,
         endReg: '2026-09-28 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51588_aa415431f5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51588',
@@ -17187,6 +17227,7 @@ let fsorEvents = [
         coord: [58.071526, 56.375397],
         owner: 'FSOR',
         orgeo: 56038,
+        orgeo_live: true,
         endReg: '2027-02-07 22:00'
     },
     {

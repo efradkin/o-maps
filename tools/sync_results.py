@@ -22,13 +22,20 @@ sync_results.py — ссылки на результаты и сплиты в з
    не распухает: локальные пути в записи не пишутся, а собираются в указатель
    external/results/records.json (см. ниже).
 4. Подхватывает файлы, скачанные вручную (external/results/manual, см. ниже).
-5. orgeo: для записей со ссылкой на событие orgeo.ru (в reg, link, res — на любую
-   вкладку страницы события: event/41230, event/info/41230, event/participants/41230,
+5. orgeo: для записей с событием orgeo.ru — в поле orgeo (номер или псевдоним)
+   или ссылкой в reg, link, res (на любую вкладку страницы события: event/41230, event/info/41230, event/participants/41230,
    live/#/41230/2, или по псевдониму: event/blacksea2025) скачивает
    онлайн-результаты каждого дня — JSON трансляции (результаты и сплиты) и
    Excel-выгрузку — в external/results/orgeo.ru/<номер события>/<день>_<дата>.json
    и .xlsx (дата — из программы на странице события; если её там нет, имя без
    даты). В календарь ссылки orgeo не пишутся: страница события и так в записи.
+   Если на странице события есть вкладка «Live» (orgeo.ru/live/#/…) или в
+   JSON дня есть финишировавшие участники, в запись пишется orgeo_live (см.
+   ниже). Для этого страницы событий orgeo читаются и у будущих стартов
+   области (только ради вкладки «Live»): за LIVE_AHEAD_DAYS (14) дней до
+   старта — раз в сутки, раньше — раз в LIVE_FAR_TTL (7) дней; когда Live
+   появилась, страница больше не перечитывается. Ссылка появляется у нас вслед
+   за появлением трансляции на orgeo.
    День привязывается к записи по дате из программы, без неё — по дате
    обновления результатов. Перекачиваются первые 30 дней после старта.
 
@@ -196,12 +203,19 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   * Комментарии внутри массивов («'…men.pdf', // мужчины») остаются при своих
     ссылках и переезжают вместе с ними; закомментированная строка массива
     («// '…' // недоступна») остаётся на месте.
+  * orgeo_live — у записи есть Live-трансляция orgeo (см. п. 5 выше), и у
+    будущих стартов тоже, ещё без результатов: true, если Live есть у всех
+    событий поля orgeo (сайт строит ссылку orgeo.ru/live/#/<номер или
+    псевдоним> по полю orgeo); иначе номер или массив номеров событий (событие
+    лежит ссылкой в reg/link или Live только у части событий). Решается по хранилищу, поэтому работает и с --offline. Поле
+    только ставится, но не снимается; «// !» и «// orgeo_live: true» соблюдаются.
   * Локальные пути в запись не пишутся — они в records.json. Если файл с
     сайта потом исчез (404), локальная копия и её вид остаются, а ссылка
     попадает в отчёт с пометкой «локальная копия есть».
   * Ссылки на файлы самого сайта ('./docs/1969/x.pdf') разбираются на месте,
     копия им не нужна.
-  * Обрабатываются только прошедшие старты из выбранной области.
+  * Обрабатываются только прошедшие старты из выбранной области (у будущих —
+    только orgeo_live).
   * «// !» после поля (или строкой «// ! res, split» в записи) — поле не
     трогается; закомментированная ссылка («// res: '…'») заново не вписывается.
   * tools/sync_results_overrides.json (необязательный) — ручные решения:
@@ -213,7 +227,8 @@ https://site/starts/x-2025/results.html), или год записи стоит 
 
 Область (как в sync_calendar.py)
 --------------------------------
-  без ключей     старты, прошедшие за последние 45 дней;
+  без ключей     старты, прошедшие за последние 45 дней (и будущие — только
+                 orgeo_live);
   --fresh N      то же за N дней;
   --year Y       старты года Y (можно повторять и задавать диапазон 2010-2019);
   --all          вся история (первый запуск: долго, но можно прерывать —
@@ -347,6 +362,8 @@ OVERRIDES = os.path.join(TOOLS, 'sync_results_overrides.json')
 USER_AGENT = 'Mozilla/5.0 (o-maps.spb.ru sync_results)'
 MAX_SIZE = 64 * 1024 * 1024
 PAGE_TTL_FRESH, ERROR_TTL = 1, 7     # дней
+LIVE_AHEAD_DAYS = 14            # будущие старты ближе этого: страница orgeo (вкладка Live) — раз в сутки,
+LIVE_FAR_TTL = 7                # дальше — раз в столько дней; после появления Live не перечитывается
 FRESH_EVENT_DAYS = 30           # столько дней после старта на странице ещё появляются протоколы
 
 # сюда не ходим: по содержимому не понять, сплиты это или результаты
@@ -370,6 +387,8 @@ KIND_RU = {'split': 'сплиты', 'res': 'результаты', 'mixed': 'р�
 _TAIL = ['bulletin', 'endReg', 'reg', 'o_site', 'link', 'coord', 'fmt', 'type', 'place', 'name']
 SC.ANCHORS[F_RES] = _TAIL
 SC.ANCHORS[F_SPLIT] = [F_RES] + _TAIL
+F_LIVE = 'orgeo_live'
+SC.ANCHORS[F_LIVE] = ['orgeo', 'o_reg', 'reg', 'link', F_SPLIT, F_RES] + _TAIL
 
 MISSING_TOOLS = set()           # чего не хватило для чтения файлов (в конец отчёта)
 
@@ -1388,6 +1407,7 @@ def pair_key(url):
 
 ORGEO_ID = re.compile(r'orgeo\.ru/(?:event/(?:view/)?|live/#/|online/finish/|event/export\?event_id=)(\d+)', re.I)
 ORGEO_EVENT = 'https://orgeo.ru/event/%s'
+ORGEO_LIVE_LINK = re.compile(r'/live/#/[\w-]+', re.I)     # вкладка «Live» на странице события
 ORGEO_PAGE_ID = re.compile(r'(?:live/#/|event_id=|event/(?:info|participants|registration|startlist|results|'
                            r'distances|protocols)/)(\d+)', re.I)
 
@@ -1591,9 +1611,16 @@ class Job:
         self.today = dt.date.today()
         ids = set(a.id or [])
         self.recs = [r for r in cal.recs if self.in_scope(r, ids)]
+        # будущие старты области: для них только проверяется, появилась ли на странице события
+        # orgeo вкладка Live (поле orgeo_live), результаты не ищутся
+        self.upcoming = [r for r in cal.recs if r.d0 and self.today < r.d0
+                         and r.get('cancelled') is not True
+                         and (r.id in ids if ids else self.scope.hits(r.d0, r.d1))]
         self.cands = {}          # id(запись) -> [(кандидат, поле, откуда, пометка)]
         self.fetched = set()
         self.moved = self.added = 0
+        self.live_set = 0        # записей, где поставлен orgeo_live
+        self.live_recs = []
         self.manual, self.records = {}, {}
         self.orgeo_by_id = {}
         self.covered = {}        # ukey(адрес) -> (ключ ручного файла в описи, вид из подпапки или None)
@@ -1868,6 +1895,25 @@ class Job:
         if self.today > closes:
             return True                     # последнее, итоговое чтение
         return age >= PAGE_TTL_FRESH
+
+    def need_live_page(self, url, first_day):
+        """Перечитать ли страницу события orgeo будущего старта (ради вкладки Live): ближе
+        LIVE_AHEAD_DAYS дней до старта — раз в сутки, раньше — раз в LIVE_FAR_TTL дней; страница,
+        где Live уже есть, больше не читается (до старта — только с --refresh)."""
+        if self.net.offline:
+            return False
+        p = self.store.pages.get(ukey(url))
+        if p is None or self.a.refresh:
+            return True
+        age = days_since(p.get('checked'))
+        if p.get('error'):
+            if p.get('status') not in (400, 401, 403, 404, 410):
+                return True
+            return self.a.retry_errors or age >= ERROR_TTL
+        if self.a.no_refresh or p.get('live'):
+            return False
+        near = first_day <= self.today + dt.timedelta(days=LIVE_AHEAD_DAYS)
+        return age >= (PAGE_TTL_FRESH if near else LIVE_FAR_TTL)
 
     def fetch_pages(self, pages, label):
         """pages: {url: последний день стартов страницы}. Кандидаты страницы — в индекс."""
@@ -2506,10 +2552,10 @@ class Job:
     # --- orgeo: онлайн-результаты (только локальные копии, в календарь не пишутся)
 
     def orgeo_groups(self):
-        """{номер события orgeo: [записи]} по ссылкам reg, link, res, split всего календаря."""
+        """{номер события orgeo: [записи]} по полю orgeo и ссылкам reg, link, res, split всего календаря."""
         groups = {}
         for r in self.cal.recs:
-            ids = set()
+            ids = {str(x) for x in SC.orgeo_refs_value(r.get('orgeo'))}
             for f in ('reg', 'link', F_RES, F_SPLIT):
                 for u in SC.aslist(r.get(f)):
                     if isinstance(u, str):
@@ -2545,10 +2591,18 @@ class Job:
         (результаты и сплиты) и Excel-выгрузка каждого дня -> external/results/orgeo.ru/<N>/."""
         groups = self.orgeo_groups()
         mine = set(map(id, self.recs))
+        soon = set(map(id, self.upcoming))
         refs = {n: recs for n, recs in groups.items() if any(id(r) in mine for r in recs)}
         last = lambda recs: max((r.d1 for r in recs if r.d1), default=None)
+        # страницы событий прошедших стартов и (только ради вкладки Live) будущих
         pages = {ORGEO_EVENT % n: last(recs) for n, recs in refs.items()}
-        todo = [u for u, d in pages.items() if self.need_page(u, d)]
+        ahead = {}
+        for n, recs in groups.items():
+            u = ORGEO_EVENT % n
+            if u not in pages and any(id(r) in soon for r in recs):
+                ahead[u] = min(r.d0 for r in recs if id(r) in soon)
+        todo = [u for u, d in pages.items() if self.need_page(u, d)] + \
+            [u for u, d in ahead.items() if self.need_live_page(u, d)]
         label = self.step('orgeo: страницы событий', len(todo))
         if todo:
             prog = OG.Progress(len(todo))
@@ -2561,7 +2615,8 @@ class Job:
                 text = decode(r.data, r.charset)
                 found = ORGEO_PAGE_ID.findall(text)
                 num = max(set(found), key=found.count) if found else None
-                return u, dict(url=u, checked=self.today.isoformat(), program=orgeo_program(text), event=num)
+                return u, dict(url=u, checked=self.today.isoformat(), program=orgeo_program(text), event=num,
+                               live=bool(ORGEO_LIVE_LINK.search(text)))
             with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
                 for k, (u, p) in enumerate(pool.map(page, todo), 1):
                     old = self.store.pages.get(ukey(u), {})
@@ -2569,6 +2624,8 @@ class Job:
                         p['program'] = old['program']
                     if p.get('error') and old.get('event'):
                         p['event'] = old['event']
+                    if p.get('error') and old.get('live'):
+                        p['live'] = old['live']
                     self.store.pages[ukey(u)] = p
                     self.store.dirty += 1
                     prog.update(k, label)
@@ -2742,6 +2799,59 @@ class Job:
                     Report.add(self.rep.manual, 'orgeo %d, день %d: в JSON %s, а Excel распознан как «%s»' % (
                         n, s, 'сплиты есть' if j['kind'] == 'mixed' else 'сплитов нет', KIND_RU[x['kind']]))
 
+    def orgeo_live(self):
+        """orgeo_live — у записи есть Live-трансляция orgeo: на странице события есть вкладка «Live»
+        (orgeo.ru/live/#/…; у будущих стартов — как только она появилась, ещё без результатов) или
+        JSON дня с финишировавшими участниками отнесён к записи. true — если Live есть у всех событий
+        поля orgeo записи (сайт строит ссылку orgeo.ru/live/#/<номер или псевдоним> по полю orgeo),
+        иначе номер или массив номеров (событие лежит ссылкой в reg/link или Live только у части
+        событий). Новых запросов нет: по страницам и файлам, прочитанным в этом и прошлых запусках.
+        Поле только ставится и дополняется, не снимается; «// !» и закомментированное значение
+        соблюдаются."""
+        def num(ref):                   # номер события: у псевдонима — со страницы события
+            ref = str(ref).strip()
+            if ref.isdigit():
+                return ref
+            ev = self.store.pages.get(ukey(ORGEO_EVENT % ref), {}).get('event')
+            return str(ev) if ev else None
+        live = {}                       # id(запись) -> {номер события}
+        recs = self.recs + [r for r in self.upcoming if r not in self.recs]
+        mine = set(map(id, recs))
+        for ref, group in self.orgeo_groups().items():
+            if self.store.pages.get(ukey(ORGEO_EVENT % ref), {}).get('live') and num(ref):
+                for r in group:
+                    if id(r) in mine:
+                        live.setdefault(id(r), set()).add(num(ref))
+        by_id = {}
+        for r in recs:
+            if r.id:
+                by_id.setdefault(r.id, []).append(r)
+        for e in self.store.files.values():
+            if e.get('fmt') == 'orgeo-json' and e.get('path') and e.get('rows'):
+                for rid in e.get('assigned') or []:
+                    for r in by_id.get(rid, []):
+                        live.setdefault(id(r), set()).add(str(e['orgeo']))
+        n = 0
+        self.live_recs = []
+        for r in recs:
+            if id(r) not in live:
+                continue
+            own = {num(x) for x in SC.orgeo_refs_value(r.get('orgeo'))} - {None}
+            cur = r.get(F_LIVE)
+            have = set(own) if cur is True else {str(x) for x in SC.aslist(cur) if str(x).isdigit()}
+            nums = have | live[id(r)]
+            val = True if own and nums == own else \
+                (int(min(nums)) if len(nums) == 1 else sorted(map(int, nums)))
+            if val == cur or (cur is True and val is True):
+                continue
+            if r.set(F_LIVE, val, 'orgeo: Live-трансляция (%s)' % ', '.join(sorted(live[id(r)]))):
+                n += 1
+                self.live_recs.append(r)
+            elif any(x[0] == F_LIVE for x in r.blocked):
+                Report.add(self.rep.blocked, '%s: orgeo_live — поле зафиксировано «// !» или значение '
+                           'закомментировано, не изменено' % r.head())
+        self.live_set = n
+
     def orgeo_rows(self):
         """Строки records.json для файлов orgeo: {id записи: {res: [...], split: [...]}}."""
         out = {}
@@ -2805,6 +2915,7 @@ class Job:
             self.discover()
         if 'orgeo' in self.sources:
             self.orgeo()
+            self.orgeo_live()
         for r in self.recs:
             self.apply(r)
         # опись: какие записи ссылаются на файл (по всему календарю, с учётом правок)
@@ -2837,7 +2948,9 @@ def print_report(job, changed_files, dry):
     kinds = {}
     for e in job.store.files.values():
         kinds[e.get('kind')] = kinds.get(e.get('kind'), 0) + 1
-    print('\nЗаписей в области: %d; запросов к сайтам: %d' % (len(job.recs), job.net.count))
+    print('\nЗаписей в области: %d%s; запросов к сайтам: %d' % (
+        len(job.recs), ' (и будущих — только orgeo_live: %d)' % len(job.upcoming) if job.upcoming else '',
+        job.net.count))
     og = [e for e in job.store.files.values() if e.get('fmt') == 'orgeo-json' and e.get('path')]
     if og:
         print('orgeo (только локальные копии): событий %d, дней %d, со сплитами %d, привязано к записям %d' % (
@@ -2859,6 +2972,14 @@ def print_report(job, changed_files, dry):
               sum(1 for r in done if not has_res(r) and not has_split(r))))
     print('\n%s записи: %d (переносов между res и split: %d, новых ссылок: %d)' % (
         'Будут обновлены' if dry else 'Обновлены', len(upd), job.moved, job.added))
+    if job.live_set:
+        print('orgeo_live: %s в %d записях (Live-трансляция orgeo)' % (
+            'будет поставлено' if dry else 'поставлено', job.live_set))
+        if job.a.full_report or job.a.verbose:
+            for r in job.live_recs:
+                for k, old, new, why in r.log:
+                    if k == F_LIVE:
+                        print('  %s — %s' % (r.head(), why))
     show = lambda v: '—' if v is None else SC.short(v, 220)
     for r in (upd if job.a.full_report else []):
         print('  ' + r.head())

@@ -453,6 +453,9 @@
     function buildResultsSection(evt) {
         let html = infoRow('Результаты', linkChipsHtml(getEventResultLinks(evt), 'res'));
         html += infoRow('Сплиты', linkChipsHtml(evt.split, 'split'));
+        const live = getEventOrgeoLiveLinks(evt);
+        html += infoRow('Live-трансляция', live.map((u, i) =>
+            linkChipHtml({ href: u, label: 'Orgeo Live' + (live.length > 1 ? ' ' + (i + 1) : ''), img: 'images/orgeo_live.webp' })).join(', '));
         if (evt.reskeep) {
             const urls = asList(evt.reskeep).map(r => 'https://reskeep.ru/event/get?id=' + r);
             html += infoRow('Анализ сплитов', urls.map((u, i) =>
