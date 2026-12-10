@@ -398,10 +398,22 @@ function orgeoEventRef(url) {
     return m && !ORGEO_NOT_EVENT.has(m[1].toLowerCase()) ? m[1] : null;
 }
 
-/** Ссылки регистрации события: reg и страницы событий orgeo — повторяет getEventRegLinks() без o_time. */
+// Регистрация o-reg (поле o_reg: номер дня или массив) — как в js/utils.js.
+const OREG_DAY_URL = 'https://o-reg.spb.ru/?filter[day_id]=';
+
+function oRegDayRef(url) {
+    const m = String(url ?? '').match(/(?:^|[/.])o-reg\.spb\.ru\/+(?:entry-list\/?)?\?(?:[^#]*?&)?(?:filter(?:\[|%5B)day_id(?:\]|%5D)|id)=(\d+)(?!\d)/i);
+    return m ? m[1] : null;
+}
+
+/** Ссылки регистрации события: o_reg, reg и страницы событий orgeo — повторяет getEventRegLinks() без o_time. */
 function eventRegUrls(evt) {
-    const orgeo = [...new Set(asArray(evt.orgeo).map(x => String(x ?? '').trim()).filter(Boolean))];
-    const links = asArray(evt.reg).filter(Boolean).filter(u => !orgeo.includes(orgeoEventRef(u)));
+    const refs = v => [...new Set(asArray(v).map(x => String(x ?? '').trim()).filter(Boolean))];
+    const orgeo = refs(evt.orgeo);
+    const oreg = refs(evt.o_reg);
+    const links = oreg.map(ref => OREG_DAY_URL + encodeURIComponent(ref));
+    links.push(...asArray(evt.reg).filter(Boolean)
+        .filter(u => !orgeo.includes(orgeoEventRef(u)) && !oreg.includes(oRegDayRef(u))));
     links.push(...orgeo.map(ref => ORGEO_EVENT_URL + encodeURIComponent(ref)));
     return [...new Set(links)];
 }
@@ -561,8 +573,8 @@ function buildLinks(evt) {
         add({ kind: 'site', label: s.label, url: s.url, iconPath: s.iconPath, slot: 'title' });
     }
 
-    // Регистрация — как getEventRegLinks() в js/utils.js: ссылки reg и страницы
-    // событий orgeo из поля orgeo (номер или псевдоним).
+    // Регистрация — как getEventRegLinks() в js/utils.js: o-reg из поля o_reg, ссылки reg
+    // и страницы событий orgeo из поля orgeo (номер или псевдоним).
     for (const r of eventRegUrls(evt)) {
         add({ kind: 'reg', label: regLabel(r), url: r, icon: regIcon(r), slot: 'title' });
     }

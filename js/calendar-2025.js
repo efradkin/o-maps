@@ -123,7 +123,7 @@ let events2025 = [
         o_site: '250119_chemp',
         coord: [60.463142, 30.26553],
         orgeo: 40659,
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1649', 'http://o-reg.spb.ru/?filter[day_id]=1648'],
+        o_reg: [1649, 1648],
         bulletin: 'https://o-site.spb.ru/_races/250119_chemp/25011819_info3.pdf',
         publish: 'https://o-site.spb.ru/race.php?id=250119_chemp',
         map: 'orekhovo_nyrkovo_winter_2012',
@@ -141,7 +141,7 @@ let events2025 = [
         fmt: 'ЛГ-спринт',
         o_site: '250201_fl',
         bulletin: 'https://o-site.spb.ru/_races/250201_fl/250201_info.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1654',
+        o_reg: 1654,
         map: 'orekhovo_nyrkovo_winter_2012',
         owner: 'SFSO_SPB',
         o_gps: 21547
@@ -157,7 +157,7 @@ let events2025 = [
         o_site: '250202_chemp',
         bulletin: 'https://o-site.spb.ru/_races/250202_chemp/250202_info2.pdf',
         publish: 'https://o-site.spb.ru/race.php?id=250202_chemp',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1650',
+        o_reg: 1650,
         o_gps: 21563,
         video: 'https://vkvideo.ru/video-218850805_456259621',
         map: 'orekhovo_nyrkovo_winter_2012',
@@ -181,7 +181,7 @@ let events2025 = [
         place: 'Орехово',
         type: 'SKI',
         o_site: '260201_vuzi',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1652',
+        o_reg: 1652,
         bulletin: 'https://o-site.spb.ru/_races/260201_vuzi/010225%20info1.pdf'
     },
     {
@@ -192,7 +192,7 @@ let events2025 = [
         name: 'Зимние старты',
         type: 'SKI',
         o_site: '250216',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1646', 'http://o-reg.spb.ru/?filter[day_id]=1647'],
+        o_reg: [1646, 1647],
         bulletin: 'https://o-site.spb.ru/_races/250216/250216_info1.pdf',
         map: 'zerkalny_tarasovskoe_winter_2023',
         o_gps: {
@@ -223,7 +223,7 @@ let events2025 = [
         type: 'SKI',
         o_site: '250215',
         bulletin: 'https://o-site.spb.ru/_races/250215/250215-info3.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1651',
+        o_reg: 1651,
         o_gps: 21654,
         photo: 'https://vk.com/album-154221178_306315249',
         map: 'zerkalny_tarasovskoe_winter_2023'
@@ -336,7 +336,7 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250223_ST',
         bulletin: 'https://o-site.spb.ru/_races/250223_ST/250223-info_2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1655',
+        o_reg: 1655,
         o_gps: 21690,
         reskeep: 681,
         map: 'piskarevsky_2024',
@@ -393,7 +393,7 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250308_ST',
         bulletin: 'https://o-site.spb.ru/_races/250308_ST/250308_info3_1.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1659',
+        o_reg: 1659,
         o_gps: {
             'Ж21,35/М45,55': 21762,
             'Все КП': 21761
@@ -749,7 +749,7 @@ let events2025 = [
         start: 'SOSNOVOBORSKY_DUNY',
         o_site: '250420_SD',
         orgeo: 43242,
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1660', 'http://o-reg.spb.ru/?filter[day_id]=1661'],
+        o_reg: [1660, 1661],
         bulletin: 'https://o-site.spb.ru/_races/250420_SD/250420_info-2.pdf',
         o_gps: {
             'М16/50': 22268,
@@ -863,7 +863,7 @@ let events2025 = [
         name: 'Открытие сезона',
         link: 'https://www.o-site.spb.ru/race.php?id=250427_OS',
         orgeo: 43435,
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1664',
+        o_reg: 1664,
         bulletin: 'https://o-site.spb.ru/_races/250427_OS/250427_info.pdf',
         o_gps: 22414,
         reskeep: 694,
@@ -1092,7 +1092,7 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250510_velo',
         bulletin: 'https://o-site.spb.ru/_races/250510_velo/250510_info_2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1691',
+        o_reg: 1691,
         publish: 'https://o-site.spb.ru/race.php?id=250510_velo',
         map: 'lembolovo_velo_relay_2025',
     },
@@ -1105,7 +1105,7 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250511_sprint',
         bulletin: 'https://o-site.spb.ru/_races/250511_sprint/250511_info2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1666',
+        o_reg: 1666,
         o_gps: 22533,
         reskeep: 687,
         video: [
@@ -1194,7 +1194,7 @@ let events2025 = [
         start: 'LO_CHAMP',
         fmt: 'эстафета 4х',
         o_site: '250517_LO',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1672', 'http://o-reg.spb.ru/?filter[day_id]=1671'],
+        o_reg: [1672, 1671],
         map: 'vsevolozhsk_peschanka_2021'
     },
     {
@@ -1249,7 +1249,7 @@ let events2025 = [
         start: 'SPB_CHAMP',
         fmt: 'лонг-масстарт',
         o_site: '250518_PSPb',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1669',
+        o_reg: 1669,
         bulletin: 'https://o-site.spb.ru/_races/250518_PSPb/250518_info2.pdf',
         o_gps: 22611,
         reskeep: 699,
@@ -1375,7 +1375,7 @@ let events2025 = [
         video: 'https://vkvideo.ru/video-220492439_456240166',
         o_site: '250531_RA',
         bulletin: 'https://o-site.spb.ru/_races/250531_RA/250531_info2.pdf',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1670', 'http://o-reg.spb.ru/?filter[day_id]=1673'],
+        o_reg: [1670, 1673],
         reskeep: 704,
         photo: 'https://vk.com/album-230167293_309922104',
         map: 'aleksandrino_north_2025',
@@ -1505,7 +1505,7 @@ let events2025 = [
         coord: [60.6828, 29.205626],
         o_site: '250608_Ch_P',
         orgeo: 44457,
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1680', 'http://o-reg.spb.ru/?filter[day_id]=1681'],
+        o_reg: [1680, 1681],
         bulletin: 'https://o-site.spb.ru/_races/250608_Ch_P/25060708_info3.pdf',
         o_gps: {
             'МЭ': 22800,
@@ -1659,7 +1659,7 @@ let events2025 = [
         start: 'LO_CHAMP',
         place: 'Раздолье',
         o_site: '250627',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1687'
+        o_reg: 1687
     },
     {
         id: 'SPB_20250628_1',
@@ -1949,7 +1949,7 @@ let events2025 = [
         fmt: 'масстарт',
         o_site: '250810',
         bulletin: 'https://o-site.spb.ru/_races/250810/250810_info2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1691',
+        o_reg: 1691,
         map: 'pukhtolova_gora_velo_2025'
     },
     {
@@ -2015,7 +2015,7 @@ let events2025 = [
         name: 'Tokma-maps',
         o_site: '250824_Tokma',
         bulletin: 'https://o-site.spb.ru/_races/250824_Tokma/250824_info-2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1690',
+        o_reg: 1690,
         o_gps: 23280,
         video: 'https://vk.com/video7973032_456239601',
         reskeep: 782,
@@ -2053,7 +2053,7 @@ let events2025 = [
         name: 'Отборочный старт Центра «Академия талантов»',
         o_site: '250830_AT',
         bulletin: 'https://o-site.spb.ru/_races/250830_AT/250830_info-1.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1693',
+        o_reg: 1693,
         reskeep: 785,
         map: 'pukhtolova_gora_2025',
         o_gps: 23431
@@ -2102,7 +2102,7 @@ let events2025 = [
         fmt: 'эстафета 2х',
         o_site: '250831_ch',
         bulletin: 'https://o-site.spb.ru/_races/250831_ch/250831_info_2_.pdf',
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1692',
+        o_reg: 1692,
         o_gps: 23330,
         reskeep: [
             787,
@@ -2222,7 +2222,7 @@ let events2025 = [
         type: 'VELO',
         o_site: '250913_velo',
         bulletin: 'https://o-site.spb.ru/_races/250913_velo/250913_info3.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1694',
+        o_reg: 1694,
         map: 'silande_velo_2025'
     },
     {
@@ -2276,7 +2276,7 @@ let events2025 = [
         o_site: '250914_ch',
         bulletin: 'https://o-site.spb.ru/_races/250914_ch/250914_info-2.pdf',
         orgeo: 45841,
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1695',
+        o_reg: 1695,
         reskeep: 796,
         o_gps: {
             'МЭ': 23398,
@@ -2526,7 +2526,7 @@ let events2025 = [
         place: 'Зеркальный',
         name: 'Старты в Зеркальном',
         o_site: '250927_Zerk',
-        reg: ['http://o-reg.spb.ru/?filter[day_id]=1697', 'http://o-reg.spb.ru/?filter[day_id]=1698'],
+        o_reg: [1697, 1698],
         bulletin: 'https://o-site.spb.ru/_races/250927_Zerk/250927_info1-2.pdf',
         photo: 'https://vk.com/album-230167293_311263696',
         map: 'zerkalny_2002',
@@ -2587,7 +2587,7 @@ let events2025 = [
         o_site: '250928_MY',
         bulletin: 'https://o-site.spb.ru/_races/250928_MY/250928_info2.pdf',
         orgeo: 46727,
-        reg: 'o-reg.spb.ru/?filter[day_id]=1696',
+        o_reg: 1696,
         reskeep: 800,
         gps: {
             'М18/50/55,Ж20/21К/35': 'https://viewer.o-gps-center.ru/viewer/event/23504/',
@@ -2803,7 +2803,7 @@ let events2025 = [
         type: 'VELO',
         o_site: '251011_velo',
         bulletin: 'https://o-site.spb.ru/_races/251011_velo/251011_info.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1701',
+        o_reg: 1701,
         photo: [
             'https://cloud.mail.ru/public/7u19/u2oH4pEz4',
             'https://vk.com/album-230167293_311390266'
@@ -3105,7 +3105,7 @@ let events2025 = [
         name: 'Петербургская осень',
         o_site: '251026',
         bulletin: 'https://o-site.spb.ru/_races/251026/Info_PetOs1_251026.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1702',
+        o_reg: 1702,
         o_gps: {
             'М16/50/55,Ж18/40': 23751,
             'М18/40/45,Ж21/35': 23748,
@@ -3128,7 +3128,7 @@ let events2025 = [
         name: 'Чемпионат СПб среди ВУЗов',
         start: 'SPB_CHAMP',
         o_site: '251026_St',
-        reg: 'http://www.o-reg.spb.ru/?filter[day_id]=1704',
+        o_reg: 1704,
         map: 'krivko_2021',
         reskeep: 814
     },
@@ -3187,7 +3187,7 @@ let events2025 = [
         o_site: '251104_OM',
         bulletin: 'https://o-site.spb.ru/_races/251104_OM/Info1_OM_041125.pdf',
         orgeo: 47611,
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1703',
+        o_reg: 1703,
         o_gps: {
             'М14/16': 23812,
             'М18/60': 23817
@@ -3375,7 +3375,7 @@ let events2025 = [
         name: 'Тренировочный старт',
         o_site: '251122',
         bulletin: 'https://o-site.spb.ru/_races/251122/251122-tren2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1706',
+        o_reg: 1706,
         owner: 'VYBORG',
         map: 'vyborg_saymenskie_dachi_2013'
     },
@@ -3398,7 +3398,7 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '251123_ST',
         bulletin: 'https://o-site.spb.ru/_races/251123_ST/251123_info-2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1705',
+        o_reg: 1705,
         o_gps: {
             'М21': 23897,
             'М45': 23885,
@@ -3542,7 +3542,7 @@ let events2025 = [
         o_site: '2025_Orientir',
         bulletin: 'https://o-site.spb.ru/_races/2025_Orientir/Info_301125.pdf',
         publish: 'https://o-site.spb.ru/race.php?id=2025_Orientir',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1708',
+        o_reg: 1708,
         o_gps: 23924,
         map: 'udelny_2021',
         strava: 16608173278,
@@ -3711,7 +3711,7 @@ let events2025 = [
         o_site: '251214_ST',
         bulletin: 'https://o-site.spb.ru/_races/251214_ST/251214_info2.pdf',
         orgeo: 48536,
-        reg: 'https://o-reg.spb.ru/?filter[day_id]=1709',
+        o_reg: 1709,
         o_gps: {
             'М20,21,35': 23968,
             'Все КП': 23969,
@@ -3780,7 +3780,7 @@ let events2025 = [
         name: 'Приз Деда Мороза',
         o_site: '2512321',
         bulletin: 'https://o-site.spb.ru/_races/2512321/251221_info2.pdf',
-        reg: 'http://o-reg.spb.ru/?filter[day_id]=1707',
+        o_reg: 1707,
         photo: 'https://vk.ru/album-196511971_309604407',
         o_gps: 23986,
         reskeep: 834,

@@ -2260,7 +2260,7 @@ let commonEvents = [
         endDate: '2015-06-28',
         place: 'Красная Долина',
         name: 'Мемориал Михаила Святкина',
-        reg: 'http://o-reg.spb.ru/entry-list?id=481',
+        o_reg: 481,
         res: 'https://o-site.spb.ru/_races/15062628/150626_RES.htm',
         video: 'https://www.youtube.com/watch?v=vGTwNTZuqT4',
         start: 'MMS',
@@ -2924,7 +2924,7 @@ let commonEvents = [
         place: 'Коробицыно',
         coord: [59.875996, 29.873159],
         orgeo: 3140,
-        reg: 'http://o-reg.spb.ru/entry-list?id=594',
+        o_reg: 594,
         res: 'https://o-site.spb.ru/_races/20160624/160626_res.htm',
         video: [
             'https://www.youtube.com/watch?v=83b-nz750Ho',

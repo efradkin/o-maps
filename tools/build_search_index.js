@@ -307,7 +307,7 @@ for (const [id, {e, file}] of eventsById) {
     // в браузере существующими функциями utils.js.
     const eventMeta = {};
     for (const key of [
-        'o_site', 'link', 'orgeo', 'reg', 'endReg', 'bulletin', 'maps', 'o_stuff',
+        'o_site', 'link', 'orgeo', 'o_reg', 'reg', 'endReg', 'bulletin', 'maps', 'o_stuff',
         'res', 'split', 'reskeep', 'gps', 'o_gps', 'livelox', 'rg',
         'photo', 'video', 'strava', 'publish', 'coord', 'track', 'map',
         'me', 'russialoppet'

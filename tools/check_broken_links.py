@@ -313,10 +313,11 @@ def tokenize_js(source):
 
 
 ORGEO_EVENT_URL = 'https://orgeo.ru/event/'
+OREG_DAY_URL = 'https://o-reg.spb.ru/?filter[day_id]='     # поле o_reg — номер дня регистрации o-reg
 
 
 def orgeo_field_refs(tokens, j):
-    """Значение поля orgeo с токена j (число, строка или массив) -> номера/псевдонимы событий.
+    """Значение поля orgeo или o_reg с токена j (число, строка или массив) -> номера/псевдонимы.
     Поле хранит только номер события orgeo; проверяется страница https://orgeo.ru/event/<orgeo>.
     Число токенизатор отдаёт по цифре (punct), поэтому цифры подряд склеиваются."""
     refs, digits, depth, last = [], '', 0, None
@@ -383,6 +384,8 @@ def extract_links(source):
             key = key.strip().lower()
             if key == 'orgeo':
                 found.extend(('orgeo', ORGEO_EVENT_URL + ref) for ref in orgeo_field_refs(tokens, i + 2))
+            elif key == 'o_reg':
+                found.extend(('o_reg', OREG_DAY_URL + ref) for ref in orgeo_field_refs(tokens, i + 2))
             elif key:
                 collect_all_strings = key in RESULT_FIELDS
                 value_index = i + 2

@@ -87,7 +87,11 @@ sync_calendar.py — получение и обновление записей �
 
 Что обновляется (приоритет: o-site, затем orgeo):
   * перезаписываются значением источника:
-      reg       ссылки регистрации других сервисов (o-reg и т. п.);
+      reg       ссылки регистрации других сервисов (sportident, o-time и т. п.);
+      o_reg     номер дня регистрации o-reg.spb.ru (массив, если дней несколько):
+                https://o-reg.spb.ru/?filter[day_id]=<o_reg>. Ссылки o-reg
+                («Заявка» на о-сайте, старые ссылки в reg) пишутся сюда
+                (как в migrate_oreg.py); o-reg.spb.ru без номера остаётся в reg;
       orgeo     номер события Orgeo (псевдоним, если номер неизвестен; массив,
                 если событий несколько): https://orgeo.ru/event/<orgeo>.
                 Событие дописывается к уже записанным, reg не трогается.
@@ -426,23 +430,24 @@ DATE_FILE = re.compile(r'calendar-(?:\d{4}|early|samara(?:-[\w-]+)?)\.js$')     
 NOAUTO_FILES = OG.NOAUTO_FILES
 NOAUTO_TYPES = OG.NOAUTO_TYPES
 NEW_ORDER = ['id', 'date', 'endDate', 'name', 'start', 'place', 'type', 'fmt', 'coord',
-             'o_site', 'orgeo', 'reg', 'endReg', 'bulletin', 'owner']
+             'o_site', 'orgeo', 'o_reg', 'reg', 'endReg', 'bulletin', 'owner']
 SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord', 'o_site',
-                 'o_time', 'link', 'orgeo', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
+                 'o_time', 'link', 'orgeo', 'o_reg', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
 # после какого поля вставлять новое поле существующей записи (первое найденное)
 ANCHORS = {
     'endDate': ['date'], 'name': ['endDate', 'date'], 'place': ['name'],
     'type': ['fmt', 'place', 'name'], 'fmt': ['place', 'name'],
     'coord': ['fmt', 'type', 'place', 'name'], 'o_site': ['place', 'name'],
-    'reg': ['orgeo', 'o_site', 'place', 'name'], 'orgeo': ['o_site', 'link', 'o_time', 'place', 'name'],
-    'o_time': ['coord', 'fmt', 'type', 'place', 'name'], 'endReg': ['reg', 'orgeo'],
-    'bulletin': ['endReg', 'reg', 'orgeo', 'o_site'],
-    'owner': ['endReg', 'reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
-    'start': ['owner', 'endReg', 'reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'reg': ['o_reg', 'orgeo', 'o_site', 'place', 'name'], 'orgeo': ['o_site', 'link', 'o_time', 'place', 'name'],
+    'o_reg': ['orgeo', 'o_site', 'link', 'o_time', 'place', 'name'],
+    'o_time': ['coord', 'fmt', 'type', 'place', 'name'], 'endReg': ['reg', 'o_reg', 'orgeo'],
+    'bulletin': ['endReg', 'reg', 'o_reg', 'orgeo', 'o_site'],
+    'owner': ['endReg', 'reg', 'o_reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'start': ['owner', 'endReg', 'reg', 'o_reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
     'link': ['coord', 'fmt', 'type', 'place', 'name'],
-    'price': ['owner', 'reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'price': ['owner', 'reg', 'o_reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
 }
-TECH = {'reg', 'orgeo', 'bulletin', 'date', 'endDate', 'coord', 'endReg'}
+TECH = {'reg', 'orgeo', 'o_reg', 'bulletin', 'date', 'endDate', 'coord', 'endReg'}
 
 # start и owner по названию записи (шаг names): (поле, код, регулярное выражение по name).
 # Правила составлены по размеченным записям календаря и актуальному js/starts.js.
@@ -1081,11 +1086,32 @@ ORGEO_ALIAS = {}       # псевдоним события orgeo -> номер (
 
 
 def url_key(u):
-    """Ключ для сравнения ссылок: событие orgeo — по номеру, остальное — norm_url."""
+    """Ключ для сравнения ссылок: событие orgeo и день o-reg — по номеру, остальное — norm_url."""
     ref = orgeo_ref(u)
     if ref:
         return 'orgeo:' + ORGEO_ALIAS.get(ref, ref)
+    ref = oreg_ref(u)
+    if ref:
+        return 'oreg:' + ref
     return norm_url(u)
+
+
+# o-reg.spb.ru: номер дня регистрации. Одна нумерация у ?filter[day_id]=N (новый сайт),
+# entry-list?id=N и ?id=N (старый); поле o_reg хранит только номер, ссылка — oreg_url.
+OREG_REF = re.compile(r'(?:^|[/.])o-reg\.spb\.ru/+(?:entry-list/?)?\?(?:[^#]*?&)?'
+                      r'(?:filter(?:\[|%5B)day_id(?:\]|%5D)|id)=(\d+)(?!\d)', re.I)
+OREG_URL = 'https://o-reg.spb.ru/?filter[day_id]=%s'
+
+
+def oreg_ref(url):
+    """Номер дня регистрации o-reg.spb.ru из ссылки, иначе None (o-reg.spb.ru/ без номера — None)."""
+    m = OREG_REF.search(url or '') if isinstance(url, str) else None
+    return m.group(1) if m else None
+
+
+def oreg_url(ref):
+    """Страница регистрации o-reg по номеру из поля o_reg."""
+    return OREG_URL % ref
 
 
 def js_comments(t):
@@ -1447,8 +1473,9 @@ def same(k, a, b):
     if k in ('reg', 'bulletin'):
         return {url_key(x) for x in aslist(a)} == {url_key(x) for x in aslist(b)} and \
             isinstance(a, list) == isinstance(b, list)
-    if k == 'orgeo':
-        return [url_key(orgeo_url(x)) for x in aslist(a)] == [url_key(orgeo_url(x)) for x in aslist(b)] and \
+    if k in ('orgeo', 'o_reg'):
+        u = orgeo_url if k == 'orgeo' else oreg_url
+        return [url_key(u(x)) for x in aslist(a)] == [url_key(u(x)) for x in aslist(b)] and \
             isinstance(a, list) == isinstance(b, list)
     if k == 'type':
         return set(aslist(a)) == set(aslist(b))
@@ -1536,14 +1563,15 @@ class Calendar:
             inserts = defaultdict(list)
             # ссылки orgeo ушли из reg целиком, а поля orgeo ещё нет: reg -> orgeo на том же месте
             # (как в migrate_orgeo.py; комментарий после значения остаётся)
-            renamed = ('reg' in removals and 'orgeo' not in r.by and r.changes.get('orgeo') is not None)
+            renamed = next((x for x in ('orgeo', 'o_reg') if 'reg' in removals and x not in r.by
+                            and r.changes.get(x) is not None), None)
             if renamed:
                 f = r.by['reg']
-                edits.append((f['kpos'], f['vend'], 'orgeo: ' + cfile.js('orgeo', r.changes['orgeo'],
-                                                                         indent_of(t, f['kpos'])), seq)); seq += 1
+                edits.append((f['kpos'], f['vend'], renamed + ': ' + cfile.js(renamed, r.changes[renamed],
+                                                                               indent_of(t, f['kpos'])), seq)); seq += 1
                 removals.remove('reg')
             for k, val in r.changes.items():
-                if renamed and k in ('reg', 'orgeo'):
+                if renamed and k in ('reg', renamed):
                     continue
                 if k in r.by:
                     f = r.by[k]
@@ -1942,15 +1970,16 @@ def orgeo_refs_value(v):
     return [x for x in aslist(v) if x not in (None, '') and isinstance(x, (int, str)) and not isinstance(x, bool)]
 
 
-def orgeo_value(refs):
-    """Список событий -> значение поля orgeo: число для номера, строка для псевдонима,
-    массив для нескольких; одно событие (по url_key) — один раз; None для пустого."""
+def orgeo_value(refs, url=None):
+    """Список событий -> значение поля orgeo (или o_reg — url=oreg_url): число для номера, строка
+    для псевдонима, массив для нескольких; одно событие (по url_key) — один раз; None для пустого."""
+    url = url or orgeo_url
     out, seen = [], set()
     for ref in refs:
         ref = str(ref).strip()
         if not ref:
             continue
-        key = url_key(orgeo_url(ref))
+        key = url_key(url(ref))
         if key not in seen:
             seen.add(key)
             out.append(int(ref) if ref.isdigit() else ref)
@@ -2013,13 +2042,30 @@ def record_orgeo_keys(record, fields=ORGEO_LINK_FIELDS):
     return {url_key(orgeo_url(x)) for x in record_orgeo_refs(record, fields)}
 
 
-def append_record_orgeo(record, refs, why):
-    """Добавить события orgeo (номера/псевдонимы) в поле orgeo записи, сохранив уже записанные."""
-    old = [str(x) for x in orgeo_refs_value(record.get('orgeo'))]
-    val = orgeo_value(old + [str(x) for x in refs])
-    if val is None or same('orgeo', record.get('orgeo'), val):
+def append_record_orgeo(record, refs, why, field='orgeo'):
+    """Добавить события orgeo (номера/псевдонимы) в поле orgeo записи, сохранив уже записанные;
+    field='o_reg' — то же для номеров дней o-reg."""
+    old = [str(x) for x in orgeo_refs_value(record.get(field))]
+    val = orgeo_value(old + [str(x) for x in refs], orgeo_url if field == 'orgeo' else oreg_url)
+    if val is None or same(field, record.get(field), val):
         return False
-    return record.set('orgeo', val, why)
+    return record.set(field, val, why)
+
+
+def append_record_oreg(record, refs, why):
+    """Добавить номера дней o-reg в поле o_reg записи, сохранив уже записанные."""
+    return append_record_orgeo(record, refs, why, 'o_reg')
+
+
+def record_oreg_refs(record, fields=('reg',)):
+    """Номера дней o-reg записи (Rec или dict): поле o_reg, затем ссылки o-reg в fields."""
+    out = [str(x) for x in orgeo_refs_value(record.get('o_reg'))]
+    for k in fields:
+        for u in aslist(record.get(k)):
+            ref = oreg_ref(u)
+            if ref:
+                out.append(ref)
+    return list(dict.fromkeys(out))
 
 
 def generic_reg(v):
@@ -2044,28 +2090,31 @@ def append_record_reg(record, urls, why):
         record.set('reg', value, why)
 
 
-def move_orgeo_links_to_field(record, why='Orgeo: перенос ссылки в поле orgeo', fields=('reg', 'link', 'res')):
+def move_orgeo_links_to_field(record, why='Orgeo: перенос ссылки в поле orgeo', fields=('reg', 'link', 'res'),
+                              target='orgeo'):
     """Перенести ссылки на события Orgeo из reg, link и res в поле orgeo (номер или псевдоним);
     остальные ссылки полей сохранить. Те же правила, что у tools/migrate_orgeo.py: поля с «// !»
-    не трогаются; если orgeo зафиксировано, ссылки остаются на месте."""
-    if record.locked('*') or record.locked('orgeo'):
+    не трогаются; если orgeo зафиксировано, ссылки остаются на месте.
+    target='o_reg' — то же для ссылок o-reg (поле o_reg, tools/migrate_oreg.py)."""
+    ref_of, url_of = (orgeo_ref, orgeo_url) if target == 'orgeo' else (oreg_ref, oreg_url)
+    if record.locked('*') or record.locked(target):
         return False
     refs, plan = [], []
     for k in fields:
         if record.locked(k):
             continue
         vals = [x for x in aslist(record.get(k)) if x not in (None, '')]
-        found = [orgeo_ref(x) for x in vals if isinstance(x, str) and orgeo_ref(x)]
+        found = [ref_of(x) for x in vals if isinstance(x, str) and ref_of(x)]
         if found:
             refs += found
             plan.append((k, vals))
     if not refs:
         return False
-    append_record_orgeo(record, refs, why)
-    have = record_orgeo_keys(record, ())
+    append_record_orgeo(record, refs, why, target)
+    have = {url_key(url_of(x)) for x in orgeo_refs_value(record.get(target))}
     for k, vals in plan:
-        rest = [x for x in vals if not (isinstance(x, str) and orgeo_ref(x)
-                                        and url_key(orgeo_url(orgeo_ref(x))) in have)]
+        rest = [x for x in vals if not (isinstance(x, str) and ref_of(x)
+                                        and url_key(url_of(ref_of(x))) in have)]
         if len(rest) != len(vals):
             record.set(k, compact_values(rest), why)
     return True
@@ -2709,17 +2758,20 @@ def merge(cal, osite_events, rep, scope):
         # Ссылки на регистрацию O-Site дополняют reg по прежнему приоритету;
         # событие orgeo из них — в поле orgeo.
         if ev and ev.regs and not series:
-            other = [u for u in ev.regs if not orgeo_ref(u)]
+            other = [u for u in ev.regs if not orgeo_ref(u) and not oreg_ref(u)]
             if other:
                 r.set('reg', other[0] if len(other) == 1 else other, tag_os)
             if not r.locked('orgeo'):
                 append_record_orgeo(r, [orgeo_ref(u) for u in ev.regs if orgeo_ref(u)], tag_os)
+            if not r.locked('o_reg'):       # регистрация o-reg — номер дня в поле o_reg
+                append_record_oreg(r, [oreg_ref(u) for u in ev.regs if oreg_ref(u)], tag_os)
         # Событие Orgeo хранится в поле orgeo (номер), рядом с регистрацией
         # другого сервиса в reg. Существующие значения не теряются.
         if ogs and not r.locked('orgeo'):
             append_record_orgeo(r, [e.id for e in ogs], tag_og)
         # Старые записи, где Orgeo был записан ссылкой в reg, link или res, нормализуются отдельно.
         move_orgeo_links_to_field(r, tag_og + ', перенос ссылки в поле orgeo')
+        move_orgeo_links_to_field(r, 'o-reg: перенос ссылки в поле o_reg', target='o_reg')
         if not ev and not ogs:
             continue
         # Срок заявки можно получить непосредственно со страницы Orgeo независимо
@@ -3185,13 +3237,13 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
             continue
         links = []
         for u in aslist(r.get('reg')):
-            if not isinstance(u, str) or orgeo_ref(u):
+            if not isinstance(u, str) or orgeo_ref(u) or oreg_ref(u):
                 continue
             site, _ = FE.classify(u)
             if site:
                 links.append((site, u.strip()))
-        for ref in record_orgeo_refs(r, ('reg',)):       # поле orgeo и ещё не перенесённые ссылки reg
-            u = orgeo_url(ref)
+        for u in ([orgeo_url(x) for x in record_orgeo_refs(r, ('reg',))] +   # поля orgeo, o_reg и ещё
+                  [oreg_url(x) for x in record_oreg_refs(r)]):                # не перенесённые ссылки reg
             site, _ = FE.classify(u)
             if site:
                 links.append((site, u))

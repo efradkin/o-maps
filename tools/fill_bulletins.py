@@ -535,12 +535,16 @@ ORGEO_EVENT_URL = 'https://orgeo.ru/event/%s'
 ORGEO_FIELD_ITEM = re.compile(r"""'([\w-]+)'|"([\w-]+)"|(\d+)""")
 
 
-def orgeo_field_urls(raw):
+OREG_DAY_URL = 'https://o-reg.spb.ru/?filter[day_id]=%s'
+
+
+def orgeo_field_urls(raw, url=ORGEO_EVENT_URL):
     """Сырое значение поля orgeo (45841, 'blacksea2025', [1, 2]) -> страницы событий orgeo
-    (как sync_calendar.orgeo_url; здесь без импорта sync_calendar — он сам импортирует этот модуль)."""
+    (как sync_calendar.orgeo_url; здесь без импорта sync_calendar — он сам импортирует этот модуль).
+    url=OREG_DAY_URL — то же для поля o_reg (как sync_calendar.oreg_url)."""
     out = []
     for a, b, n in ORGEO_FIELD_ITEM.findall(re.sub(r'//[^\n]*|/\*.*?\*/', '', raw or '', flags=re.S)):
-        u = ORGEO_EVENT_URL % (a or b or n)
+        u = url % (a or b or n)
         if u not in out:
             out.append(u)
     return out

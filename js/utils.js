@@ -670,10 +670,33 @@ function getEventOrgeoLinks(evt) {
     return getEventOrgeoRefs(evt).map(ref => ORGEO_EVENT_URL + encodeURIComponent(ref));
 }
 
+// Регистрация o-reg: поле o_reg - номер дня регистрации (число или массив чисел).
+// Старые адреса entry-list?id=N и ?id=N имеют ту же нумерацию, что и filter[day_id]=N.
+const OREG_DAY_URL = 'https://o-reg.spb.ru/?filter[day_id]=';
+
+// Номер дня из ссылки o-reg (как oreg_ref в tools/sync_calendar.py), иначе null.
+function oRegDayRef(url) {
+    const m = String(url ?? '').match(/(?:^|[/.])o-reg\.spb\.ru\/+(?:entry-list\/?)?\?(?:[^#]*?&)?(?:filter(?:\[|%5B)day_id(?:\]|%5D)|id)=(\d+)(?!\d)/i);
+    return m ? m[1] : null;
+}
+
+function getEventORegRefs(evt) {
+    return [...new Set(asList(evt?.o_reg)
+        .filter(x => x !== undefined && x !== null && String(x).trim() !== '')
+        .map(x => String(x).trim()))];
+}
+
+function getEventORegLinks(evt) {
+    return getEventORegRefs(evt).map(ref => OREG_DAY_URL + encodeURIComponent(ref));
+}
+
 function getEventRegLinks(evt) {
     const orgeo = getEventOrgeoRefs(evt);
-    const links = [...asList(evt?.reg).filter(Boolean).filter(url => !isOTimeRaceUrl(url))
-        .filter(url => !orgeo.includes(orgeoEventRef(url)))];       // то же событие, что в orgeo
+    const oreg = getEventORegRefs(evt);
+    const links = [...getEventORegLinks(evt)];
+    links.push(...asList(evt?.reg).filter(Boolean).filter(url => !isOTimeRaceUrl(url))
+        .filter(url => !orgeo.includes(orgeoEventRef(url)))          // то же событие, что в orgeo
+        .filter(url => !oreg.includes(oRegDayRef(url))));            // тот же день, что в o_reg
     links.push(...getEventOrgeoLinks(evt));
     if (!eventHasPassed(evt)) links.push(...getEventOTimeLinks(evt));
     return [...new Set(links)];
