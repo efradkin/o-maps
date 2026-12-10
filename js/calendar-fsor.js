@@ -13877,7 +13877,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Степан Малиновский (Вологодская обл.) - 2, Александр Злобин (Красноярский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Анастасия Кравченко (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'маркированная трасса',
-        res: 'https://rufso.orgeo.ru/result/view/30683/s/8',
+        split: 'https://rufso.orgeo.ru/result/view/30683/s/8',
         start: 'SKI_RUS',
         maps: [
             // 'https://t.me/evseniaa/2640?single', // 16.01.2024 маркированная трасса, Ж (фото карты)
@@ -14008,7 +14008,7 @@ let fsorEvents = [
         info: 'М: Владислав Киселев (Пермский край) - 1, Сергей Горланов (Хабаровский край) - 2, Игорь Линкевич (Красноярский край) - 3; Ж: Алена Трапезникова (Хабаровский край) - 1, Мария Кечкина (Пермский край) - 2, Татьяна Оборина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'классика',
-        res: 'https://rufso.orgeo.ru/result/view/31850/s/1',
+        split: 'https://rufso.orgeo.ru/result/view/31850/s/1',
         video: 'https://vkvideo.ru/video-9752432_456239160',
         start: 'SKI_RUS'
     },
@@ -14020,7 +14020,7 @@ let fsorEvents = [
         info: 'М: Владислав Киселев (Пермский край) - 1, Сергей Горланов (Хабаровский край) - 2, Александр Павленко (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Анастасия Кравченко (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'лонг',
-        res: 'https://rufso.orgeo.ru/result/view/31850/s/2',
+        split: 'https://rufso.orgeo.ru/result/view/31850/s/2',
         video: 'https://vkvideo.ru/video-9752432_456239161',
         start: 'SKI_RUS'
     },
@@ -14082,7 +14082,26 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, общий старт, марафон',
         bulletin: 'https://disk.yandex.ru/i/zdcpsaIR4Rp_7Q',
-        res: 'https://disk.yandex.ru/i/iPs8yXzjxQrIsg',
+        res: [
+            'https://disk.yandex.ru/i/iPs8yXzjxQrIsg',
+            'http://altaicompass.com/files/rez/20240315_results.html',
+            'https://kfso.ru/docs/24/VS%20Vmeste/240315sv-res.pdf',
+            'http://altaicompass.com/files/rez/20240316_results.html',
+            'http://altaicompass.com/files/rez/20240317_results.html',
+            'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-results-kubok_v2.pdf',
+            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-21.02-PR.pdf',
+            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-22.02-PR.pdf',
+            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-24.02-PR.pdf',
+            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-25.02-PR.pdf',
+            'https://kfso.ru/docs/24/VS%20Vmeste/2024.02.14-vs-sprint.pdf',
+            'https://kfso.ru/docs/24/VS%20Vmeste/2024.02.17-rezultat-vs-ray2.pdf',
+            'https://kfso.ru/docs/24/Spartakiada%202024/2024.02.15-rezultat-su-sprint.pdf'
+        ],
+        split: [
+            'http://altaicompass.com/files/rez/20240315_results.html?s_splits=1',
+            'http://altaicompass.com/files/rez/20240316_results.html?s_splits=1',
+            'http://altaicompass.com/files/rez/20240317_results.html?s_splits=1'
+        ],
         coord: [51.0453, 85.6042],
         start: 'SKI_RUS',
         o_gps: {
@@ -14099,7 +14118,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Владислав Киселев (Пермский край) - 2, Степан Малиновский (Вологодская обл.) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Алина Игнатова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'классика, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/33606/s/2',
+        split: 'https://rufso.orgeo.ru/result/view/33606/s/2',
         start: 'SKI_RUS'
     },
     {
@@ -14110,7 +14129,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Артемий Дорма (Челябинская обл.) - 2, Владислав Киселев (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Анастасия Кравченко (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'марафон',
-        res: 'https://rufso.orgeo.ru/result/view/33606/s/6',
+        split: 'https://rufso.orgeo.ru/result/view/33606/s/6',
         start: 'SKI_RUS'
     },
     {
@@ -14240,7 +14259,12 @@ let fsorEvents = [
         ],
         orgeo: 33466,
         endReg: '2024-05-12 23:55',
-        res: 'https://o-site.spb.ru/_races/240519_russia/240518_results_.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/240519_russia/240518_results_.pdf',
+            'https://o-site.spb.ru/_races/240519_russia/Official_results_Russia_SPb.zip',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
         photo: 'http://disk.yandex.ru/d/gauoPfUSaHxVlQ',
         info: '16-20 мая 2024 года в Санкт-Петербурге пройдёт Чемпионат России по спортивному ориентированию (спринтерские дисциплины). Проводящая организация: Федерация спортивного ориентирования Санкт-Петербурга. Программа: 16.05 (четверг) — день приезда. Работа комиссии по допуску участников с 13:00 до 17:00. Совещание представителей команд в 18:00. («Галерея 2/17» , 2-я линия Васильевского острова, д.17). 17.05 (пятница) — кросс-эстафета-4 человека (0830081811Я) 18.05 (суббота) — кросс-спринт (0830011811Я) 19.05 (воскресенье) — кросс-спринт-общий старт (0830091811Я) 20.05 (понедельник) — день отъезда',
         video: [
@@ -14297,9 +14321,9 @@ let fsorEvents = [
             'https://t.me/zamposto/246',
             'https://t.me/maxmishany/214'
         ],
+        split: 'https://rufso.orgeo.ru/result/view/33466/s/2',
         info: 'М: Павел Егоров (Нижегородская обл.) - 1, Дмитрий Поляков (Санкт-Петербург) - 2, Андрей Шубин (Смоленская обл.) - 3, Илья Малыгин (Воронежская обл.) - 3; Ж: Вероника Калинина (Владимирская обл.) - 1, Анастасия Григорьева (Белгородская обл.) - 2, Анастасия Рудная (Владимирская обл.) - 3.',
         fmt: 'спринт',
-        res: 'https://rufso.orgeo.ru/result/view/33466/s/2',
         photo: 'https://vk.com/album-154221178_302861880',
         start: ['RUS','RUS_2024']
     },
@@ -14310,7 +14334,7 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт, общий старт',
         info: 'М: Павел Егоров (Нижегородская обл.) - 1, Андрей Шубин (Смоленская обл.) - 2, Дмитрий Наконечный (Калининградская обл.) - 3; Ж: Екатерина Савкина (Ленинградская обл.) - 1, Ольга Шмайлова (Санкт-Петербург) - 2, Галина Виноградова (Алтайский край) - 3.',
         fmt: 'спринт, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/33466/s/4',
+        split: 'https://rufso.orgeo.ru/result/view/33466/s/4',
         photo: 'https://vk.com/album-154221178_302861896',
         video: [
             'https://t.me/lamporient/4206',
@@ -14402,10 +14426,10 @@ let fsorEvents = [
         date: '2024-06-30',
         name: 'Чемпионат России, общий старт',
         link: 'https://t.me/pahat_nelzya_otdyhat/90',
+        split: 'https://rufso.orgeo.ru/result/view/36580/s/3',
         info: 'М: Ярослав Шведов (Москва) - 1, Валерий Глухов (Московская обл.) - 2, Пётр Голованов (Москва) - 3; Ж: Светлана Фолифорова (Владимирская обл.) - 1, Дарья Топорова (Москва) - 2, Алена Аксенова (Санкт-Петербург) - 3.',
         type: 'VELO',
         fmt: 'общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/36580/s/3',
         o_stuff: 6767,
         photo: 'https://vk.com/album-169497358_303340979',
         video: [
@@ -14607,7 +14631,7 @@ let fsorEvents = [
         info: 'М: Григорий Медведев (Москва) - 1, Антон Фолифоров (Владимирская обл.) - 2, Алексей Кузьмин (Москва) - 3; Ж: Светлана Фолифорова (Владимирская обл.) - 1, Дарья Топорова (Москва) - 2, Ольга Шипилова-Виноградова (Владимирская обл.) - 3.',
         type: 'VELO',
         fmt: 'спринт',
-        res: 'https://rufso.orgeo.ru/result/view/36999/s/2',
+        split: 'https://rufso.orgeo.ru/result/view/36999/s/2',
         o_stuff: 6931,
         photo: [
             'https://vk.com/album-365697_302929617',
@@ -14627,7 +14651,7 @@ let fsorEvents = [
         info: 'М: Валерий Глухов (Московская обл.) - 1, Дмитрий Кузьмин (Москва) - 2, Антон Фолифоров (Владимирская обл.) - 3; Ж: Светлана Фолифорова (Владимирская обл.) - 1, Анастасия Большова (Московская обл.) - 2, Алена Аксенова (Санкт-Петербург) - 3.',
         type: 'VELO',
         fmt: 'классика',
-        res: 'https://rufso.orgeo.ru/result/view/36999/s/3',
+        split: 'https://rufso.orgeo.ru/result/view/36999/s/3',
         o_stuff: 6933,
         photo: [
             'https://vk.com/album-365697_303025070',
@@ -14666,7 +14690,7 @@ let fsorEvents = [
         info: 'М: Антон Фолифоров (Владимирская обл.) - 1, Валерий Глухов (Московская обл.) - 2, Григорий Медведев (Москва) - 3; Ж: Анастасия Большова (Московская обл.) - 1, Алена Аксенова (Санкт-Петербург) - 2, Светлана Фолифорова (Владимирская обл.) - 3.',
         type: 'VELO',
         fmt: 'лонг',
-        res: 'https://rufso.orgeo.ru/result/view/36999/s/5',
+        split: 'https://rufso.orgeo.ru/result/view/36999/s/5',
         photo: [
             'https://vk.com/album-365697_303034264',
             'https://vk.com/album-365697_302994336'
@@ -14718,7 +14742,28 @@ let fsorEvents = [
         ],
         fmt: 'классика, лонг, эстафета 2х, эстафета 3х',
         bulletin: 'https://orgeo.ru/files/event/file/36257_241fe148c4.pdf',
-        res: 'https://disk.yandex.ru/d/bwxW9ZlrdYWVzw',
+        res: [
+            'https://disk.yandex.ru/d/bwxW9ZlrdYWVzw',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130318.html',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130331.pdf',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?sportorg=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?sportorg=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?sportorg=1',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
+        split: [
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130318.html?s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?sportorg=1&s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?sportorg=1&s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?sportorg=1&s_splits=1'
+        ],
         coord: [55.66864, 60.36021],
         maps: [
             // 'https://disk.yandex.ru/i/fFYLF5QiivV6GA'
@@ -14742,9 +14787,9 @@ let fsorEvents = [
             'https://t.me/kuleshow1/179',
             'https://t.me/Yury_Masnyy/124'
         ],
+        split: 'https://rufso.orgeo.ru/result/view/36257/s/2',
         info: 'М: Михаил Кулешов (Воронежская обл.) - 1, Сергей Рыжиков (Севастополь) - 2, Алексей Асмолов (Респ. Крым) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Ольга Шмайлова (Санкт-Петербург) - 2, Юлия Новикова (Новгородская обл.) - 3.',
         fmt: 'классика',
-        res: 'https://rufso.orgeo.ru/result/view/36257/s/2',
         o_stuff: [6973, 7009],
         start: 'RUS',
         maps: [
@@ -14760,9 +14805,9 @@ let fsorEvents = [
             'https://t.me/kuleshow1/180',
             'https://t.me/Yury_Masnyy/126'
         ],
+        split: 'https://rufso.orgeo.ru/result/view/36257/s/3',
         info: 'М: Андрей Козырев (Нижегородская обл.) - 1, Михаил Кулешов (Воронежская обл.) - 2, Марк Тутынин (Владимирская обл.) - 3; Ж: Вероника Калинина (Владимирская обл.) - 1, Анастасия Рудная (Владимирская обл.) - 2, Ольга Шмайлова (Санкт-Петербург) - 3.',
         fmt: 'лонг',
-        res: 'https://rufso.orgeo.ru/result/view/36257/s/3',
         o_stuff: [6974, 7010],
         start: 'RUS',
         maps: [
@@ -14777,6 +14822,7 @@ let fsorEvents = [
         info: 'М: Саратовская обл. (Даниил Кашин, Даниил Фомин) - 1, Нижегородская обл. (Никита Курносов, Андрей Козырев) - 2, Воронежская обл. (Илья Малыгин, Михаил Кулешов) - 3; Ж: Владимирская обл. (Анастасия Рудная, Вероника Калинина) - 1, Санкт-Петербург (Ольга Шмайлова, Ольга Годлевская) - 2, Новгородская обл. (Екатерина Никитина, Татьяна Рябкина) - 3.',
         fmt: 'эстафета 2х',
         res: 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html',
+        split: 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?s_splits=1',
         o_stuff: 6975,
         start: 'RUS'
     },
@@ -14907,7 +14953,11 @@ let fsorEvents = [
         ],
         fmt: 'выбор, марафон',
         bulletin: 'https://orgeo.ru/files/event/file/37240_670d4cd069.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/37240',
+        res: [
+            'https://rufso.orgeo.ru/event/results/37240',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
         coord: [54.52232, 40.18184],
         start: 'RUS',
         endReg: '2024-10-09 20:00'
@@ -14918,9 +14968,9 @@ let fsorEvents = [
         date: '2024-10-18',
         name: 'Чемпионат России, выбор',
         link: 'https://t.me/zamposto/726',
+        split: 'https://rufso.orgeo.ru/result/view/37240/s/2',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Михаил Кулешов (Воронежская обл.) - 2, Андрей Козырев (Нижегородская обл.) - 3; Ж: Мария Кустова (Воронежская обл.) - 1, Ксения Бесхмельнова (Нижегородская обл.) - 2, Анастасия Рудная (Владимирская обл.) - 3.',
         fmt: 'выбор',
-        res: 'https://rufso.orgeo.ru/result/view/37240/s/2',
         o_stuff: 7053,
         start: 'RUS',
         maps: [
@@ -14933,9 +14983,9 @@ let fsorEvents = [
         date: '2024-10-20',
         name: 'Чемпионат России, марафон',
         link: 'https://t.me/zamposto/727',
+        split: 'https://rufso.orgeo.ru/result/view/37240/s/4',
         info: 'М: Михаил Кулешов (Воронежская обл.) - 1, Марк Тутынин (Владимирская обл.) - 2, Алексей Асмолов (Респ. Крым) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Ольга Годлевская (Санкт-Петербург) - 2, Татьяна Рябкина (Новгородская обл.) - 3.',
         fmt: 'марафон',
-        res: 'https://rufso.orgeo.ru/result/view/37240/s/4',
         o_stuff: [7054, 7055],
         start: 'RUS',
         maps: [
@@ -14956,7 +15006,11 @@ let fsorEvents = [
         ],
         fmt: 'классика, общий старт, лонг, общий старт',
         bulletin: 'https://orgeo.ru/files/event/file/37314_d1c5607978.pdf',
-        res: 'https://disk.yandex.ru/d/s9cCBbZ0nlJV5w',
+        res: [
+            'https://disk.yandex.ru/d/s9cCBbZ0nlJV5w',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
+        ],
         coord: [44.611, 40.111],
         photo: 'https://disk.yandex.ru/d/UuL3B-SQLiG6jA',
         start: 'RUS',
@@ -15069,7 +15123,15 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'спринт, многодневная, лонг, общий старт',
         bulletin: 'https://orgeo.ru/files/event/file/38693_65172fbb3c.pdf',
-        res: 'http://orient.tomsk.ru/data/2024chr_official.zip',
+        res: [
+            'http://orient.tomsk.ru/data/2024chr_official.zip',
+            'http://orient.tomsk.ru/data/20241213_res.html',
+            'http://orient.tomsk.ru/data/20241214_res.pdf',
+            'http://orient.tomsk.ru/data/20241215_res.pdf',
+            'http://orient.tomsk.ru//data/Сибирский_Меридиан_13.12.25.pdf',
+            'http://orient.tomsk.ru//data/Сибирский_Меридиан_14.12.25.pdf'
+        ],
+        split: 'http://orient.tomsk.ru/data/20241213_res.html?s_splits=1',
         coord: [56.48861, 84.95222],
         photo: 'https://vk.com/album-131607891_305532291',
         start: 'SKI_RUS',
@@ -15091,7 +15153,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Владислав Киселев (Пермский край) - 2, Александр Злобин (Красноярский край) - 3; Ж: Татьяна Оборина (Пермский край) - 1, Мария Кечкина (Пермский край) - 2, Алена Трапезникова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'спринт',
-        res: 'https://rufso.orgeo.ru/result/view/38693/s/2',
+        split: 'https://rufso.orgeo.ru/result/view/38693/s/2',
         maps: [
             // 'https://cloud.mail.ru/public/YaxX/8QFBehYJP'
             // 'https://t.me/evseniaa/2944?single', // 13.12.2024 спринт, ЖЭ (фото в Telegram)
@@ -15123,7 +15185,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Александр Павленко (Пермский край) - 2, Владислав Киселев (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Алина Игнатова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'лонг, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/38693/s/4',
+        split: 'https://rufso.orgeo.ru/result/view/38693/s/4',
         maps: [
             // 'https://cloud.mail.ru/public/AApp/rLXP5cyCu'
         ],

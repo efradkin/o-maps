@@ -12060,6 +12060,7 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240617_res1.pdf',
         strava: 11675022463,
         reskeep: 657,
         map: 'kkp_novinskoe_2024_06_17',
@@ -12089,6 +12090,7 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240618_res2.pdf',
         strava: 11681133944,
         reskeep: 658,
         map: 'kkp_novinskoe_2024_06_18',
@@ -12117,6 +12119,7 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240619_res3.pdf',
         strava: 11688407003,
         map: 'kkp_2024_06_19',
         o_gps: {
@@ -12139,6 +12142,7 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240620_res4.pdf',
         strava: 11696132252,
         reskeep: 659,
         map: 'kkp_novinskoe_2024_06_20',
@@ -12168,6 +12172,12 @@ let commonEvents = [
         start: 'MMS',
         region: 'SPB',
         o_site: 'mms2024',
+        res: ['https://o-site.spb.ru/_races/mms2024/official_compressed_.pdf', 'https://o-site.spb.ru/_races/mms2024/prolog_compressed.pdf'],
+        split: [
+            'https://o-site.spb.ru/_races/mms2024/split3.htm',
+            'https://o-site.spb.ru/_races/mms2024/split1.htm',
+            'https://o-site.spb.ru/_races/mms2024/split2.htm'
+        ],
         reskeep: [660, 661, 662],
         map: ['mms_2024_06_22','mms_2024_06_23'],
         planner: ['NKTN_I','ILVS']
@@ -12311,7 +12321,19 @@ let commonEvents = [
         endDate: '2024-06-30',
         name: 'Многодневка Белые Ночи, ЧиП СЗФО',
         place: 'Воробьево оз',
-        res: 'https://o-site.spb.ru/_races/bn_2024/240701_Perv_kom.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/bn_2024/240701_Perv_kom.pdf',
+            'https://o-site.spb.ru/_races/bn_2024/240630_RESOF_WN.pdf',
+            'https://o-site.spb.ru/_races/bn_2024/240701_chemp_kom.pdf',
+            'https://o-site.spb.ru/_races/bn_2024/240701_Perv%20SZFO_resof.pdf',
+            'https://o-site.spb.ru/_races/bn_2024/240701_Chemp%20SZFO_resof.pdf',
+            'https://o-site.spb.ru/_races/bn_2024/summa3.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/bn_2024/split1.htm',
+            'https://o-site.spb.ru/_races/bn_2024/split2.htm',
+            'https://o-site.spb.ru/_races/bn_2024/split3.htm'
+        ],
         video: [
             'https://www.youtube.com/watch?v=cS5LZSSWWho',
             'https://www.youtube.com/watch?v=NtIA9JzaYyA',
@@ -12580,8 +12602,11 @@ let commonEvents = [
         ],
         res: [
             'https://rogaining.ru/results/rrc-results/rrc2024_results.pdf',
-            'https://web.archive.org/web/20241005141732id_/https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-protokol-rezultatov-1.pdf'
+            'https://web.archive.org/web/20241005141732id_/https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-protokol-rezultatov-1.pdf',
             // 'https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-splity-2.htm' // недоступна
+            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-splity-2.htm',
+            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/8-chasov-splity-1.htm',
+            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/4-chasa-splity-2.htm'
         ],
         bulletin: 'https://web.archive.org/web/20240324193259id_/https://rogaincup.ru/wp-content/uploads/2024/01/info-1-rog-2024.pdf',
         maps: [
@@ -12828,7 +12853,13 @@ let commonEvents = [
         region: 'SPB',
         place: 'Колпино',
         fmt: 'точное ориентирование - спринт',
-        res: 'http://vk.com/trailopiter',
+        res: [
+            'http://vk.com/trailopiter',
+            'https://o-site.spb.ru/_races/240915_baltbereg/Of_res1_240914.pdf',
+            'https://o-site.spb.ru/_races/240915_baltbereg/Of_res_240914.zip',
+            'https://o-site.spb.ru/_races/240915_baltbereg/Of_res1_240915.pdf',
+            'https://o-site.spb.ru/_races/240915_baltbereg/Of_res_240915.zip'
+        ],
         info: 'Всероссийские соревнования по спортивному ориентированию в дисциплинах трейл-ориентирования «Балтийский берег» Всероссийский фестиваль среди обучающихся, обучающихся с ограниченными возможностями здоровья и инвалидов по спортивному ориентированию в 2024 году',
         type: 'TRAIL_O',
         coord: [59.732956, 30.593126],
@@ -12952,6 +12983,19 @@ let commonEvents = [
         owner: 'SFSO_SPB',
         o_site: '241014',
         bulletin: 'https://o-site.spb.ru/_races/241014/241014-info3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/241014/241012_vs_ofres.pdf',
+            'https://o-site.spb.ru/_races/241014/241013-vs-ofres.pdf',
+            'https://o-site.spb.ru/_races/241014/241013_res_sum.htm',
+            'https://o-site.spb.ru/_races/241014/241014_vs-ofres.pdf',
+            'https://o-site.spb.ru/_races/241014/241014-res-of_mm.pdf'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/241014/241012_splits.htm',
+            'https://o-site.spb.ru/_races/241014/241013_split.htm',
+            'https://o-site.spb.ru/_races/241014/241014_split.htm',
+            'https://o-site.spb.ru/_races/241014/241014_split_reg.htm'
+        ],
         video: ['https://www.youtube.com/watch?v=QqH4NTkUANw','https://www.youtube.com/watch?v=xEt_Z9K5AU4'],
         map: ['krestovsky_south_2023','kavgolovo_2024']
     },

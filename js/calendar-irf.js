@@ -1507,9 +1507,9 @@ let irfEvents = [
             'https://erc2024.rogain.ee/results24/results.htm',
             'https://erc2024.rogain.ee/results/',
             'https://erc2024.rogain.ee/resultserc/',
-            'https://erc2024.rogain.ee/results24/splits.htm',
             'https://erc2024.rogain.ee/results24/stat_controls.htm'
         ],
+        split: 'https://erc2024.rogain.ee/results24/splits.htm',
         bulletin: [
             // 'https://erc2024.rogain.ee/wp-content/uploads/2024/02/Bulletin-1-rev2.pdf'
             'https://erc2024.rogain.ee/wp-content/uploads/2024/08/Bulletin-2.pdf'
