@@ -1553,9 +1553,9 @@ let irfEvents = [
             'https://wrc2025.org/live/WRC25_OverallResults.html',
             'https://rogaine-results.com/event/results/2025/world-rogaine-champs/24hr',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/379-19th-world-rogaining-championships-quintanar-de-la-sierra-burgos-spain-2025',
-            'https://wrc2025.org/live-center/',
-            'https://wrc2025.org/live/WRC25_Splits.html'
+            'https://wrc2025.org/live-center/'
         ],
+        split: 'https://wrc2025.org/live/WRC25_Splits.html',
         bulletin: [
             // 'https://wrc2025.org/wp-content/uploads/2024/10/Bulletin-1-WRC2025-ENG.pdf'
             // 'https://wrc2025.org/wp-content/uploads/2024/12/Bulletin-2-WRC2025-ENG.pdf'

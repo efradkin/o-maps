@@ -6133,6 +6133,7 @@ let samaraEvents2026 = [
         orgeo: 'luka_samara2025',
         endReg: '2025-08-20 09:00',
         bulletin: 'https://orgeo.ru/files/event/file/45100_3fff59afc1.pdf',
+        res: 'https://o-63.ru/rezultaty/',
         map: ['grushina_2001', 'pribrezhny_2010'],
         owner: [
             'FSO_SAMARA',
@@ -6248,7 +6249,8 @@ let samaraEvents2026 = [
         place: 'Курумоч верх',
         name: 'Самарский марафон',
         link: 'https://o-63.ru/data/2025/samarskij-marafon-12/',
-        res: 'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-05.10.25.html',
+        res: ['https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-05.10.25.html', 'https://o-63.ru/rezultaty/'],
+        split: 'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-05.10.25.html?s_splits=1',
         map: 'kurumoch_2018',
         owner: [
             'SAKSOR',

@@ -13204,6 +13204,7 @@ let mskEvents2025 = [
         orgeo: 40232,
         endReg: "2025-01-09 23:55",
         res: "http://o-mephi.net/cup/prot/NT2024_10_.htm",
+        split: "http://o-mephi.net/cup/prot/NT2024_10_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13218,6 +13219,7 @@ let mskEvents2025 = [
         link: "http://moscompass.ru/news/more.php?id=5974",
         orgeo: 40464,
         res: "http://o-mephi.net/cup/prot/NT2024_11_.htm",
+        split: "http://o-mephi.net/cup/prot/NT2024_11_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13233,6 +13235,7 @@ let mskEvents2025 = [
         orgeo: 40507,
         endReg: "2025-01-17 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_1_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_1_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21424,
@@ -13291,6 +13294,7 @@ let mskEvents2025 = [
         endReg: "2025-01-25 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_2_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_2_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21487,
@@ -13364,6 +13368,7 @@ let mskEvents2025 = [
         orgeo: 40906,
         endReg: "2025-02-01 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_3_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_3_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21564
@@ -13397,6 +13402,7 @@ let mskEvents2025 = [
         endReg: "2025-02-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_4_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_4_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21601
@@ -13415,6 +13421,7 @@ let mskEvents2025 = [
         endReg: "2025-02-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_5_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_5_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21611,
@@ -13456,6 +13463,7 @@ let mskEvents2025 = [
         orgeo: 41248,
         endReg: "2025-02-14 22:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_6_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_6_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21656
@@ -13486,6 +13494,7 @@ let mskEvents2025 = [
         endReg: "2025-02-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_7_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_7_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21660,
@@ -13524,6 +13533,7 @@ let mskEvents2025 = [
         orgeo: 41384,
         endReg: "2025-02-21 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_8_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_8_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21688,
@@ -13627,6 +13637,7 @@ let mskEvents2025 = [
         orgeo: 41558,
         endReg: "2025-02-28 22:15",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_1_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_1_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13642,6 +13653,7 @@ let mskEvents2025 = [
         orgeo: 41559,
         endReg: "2025-03-01 21:50",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_2_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_2_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -13667,7 +13679,8 @@ let mskEvents2025 = [
         coord: [55.631605, 37.742981],
         link: "https://moscompass.ru/news/more.php?id=6022",
         reg: "https://orgeo.ru/event/organizer/24222",
-        res: "http://o-mephi.net/cup/prot/8marta2025_.htm",
+        res: ["http://o-mephi.net/cup/prot/8marta2025_.htm", "http://o-mephi.net/cup/prot/8marta2025_.pdf"],
+        split: "http://o-mephi.net/cup/prot/8marta2025_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -13694,6 +13707,7 @@ let mskEvents2025 = [
         orgeo: 41560,
         endReg: "2025-03-08 21:00",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_3_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_3_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_647'
     },
@@ -13734,6 +13748,7 @@ let mskEvents2025 = [
         endReg: "2025-03-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_4_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_4_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'matveevskoe_2023'
     },
@@ -13751,6 +13766,7 @@ let mskEvents2025 = [
         endReg: "2025-03-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_5_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_5_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13799,6 +13815,7 @@ let mskEvents2025 = [
         endReg: "2025-03-21 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_6_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_6_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_647'
     },
@@ -13828,6 +13845,7 @@ let mskEvents2025 = [
         endReg: "2025-03-22 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_7_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_7_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_202'
     },
@@ -13877,6 +13895,7 @@ let mskEvents2025 = [
         endReg: "2025-03-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_8_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_8_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'medvedkovo_2024'
     },
@@ -13904,6 +13923,7 @@ let mskEvents2025 = [
         endReg: "2025-03-29 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_9_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_9_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_340'
     },
@@ -13963,6 +13983,7 @@ let mskEvents2025 = [
         endReg: "2025-04-04 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_10_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_10_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -13998,7 +14019,12 @@ let mskEvents2025 = [
         coord: [55.660446, 37.651764],
         link: "https://moscompass.ru/news/more.php?id=6034",
         reg: "https://orgeo.ru/event/organizer/24222",
-        res: "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_.htm",
+        res: [
+            "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_.htm",
+            "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_.pdf",
+            "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_2.htm"
+        ],
+        split: ["http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_spl.htm", "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_3.htm"],
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -14403,6 +14429,7 @@ let mskEvents2025 = [
         endReg: "2025-05-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_11_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_11_spl.htm",
         photo: "https://vk.com/albums-78257998",
         o_gps: 22519,
         map: '20230130_140'
@@ -14433,6 +14460,7 @@ let mskEvents2025 = [
         endReg: "2025-05-08 21:30",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Den_Pobedi_2025_.htm",
+        split: "http://o-mephi.net/cup/prot/Den_Pobedi_2025_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
@@ -14451,6 +14479,7 @@ let mskEvents2025 = [
         endReg: "2025-05-09 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_12_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_12_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -14632,6 +14661,7 @@ let mskEvents2025 = [
         endReg: "2025-05-30 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_13_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_13_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -14648,6 +14678,7 @@ let mskEvents2025 = [
         endReg: "2025-05-31 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_14_.htm",
+        split: "http://o-mephi.net/cup/prot/MosVesna_2025_14_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -14831,6 +14862,7 @@ let mskEvents2025 = [
         orgeo: 44393,
         endReg: "2025-06-17 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_1_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_1_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -14847,6 +14879,7 @@ let mskEvents2025 = [
         orgeo: 44394,
         endReg: "2025-06-19 23:00",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_2_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_2_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_884'
     },
@@ -14886,6 +14919,7 @@ let mskEvents2025 = [
         orgeo: 44395,
         endReg: "2025-06-24 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_3_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_3_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -14902,6 +14936,7 @@ let mskEvents2025 = [
         orgeo: 44396,
         endReg: "2025-06-26 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_4_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_4_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
     },
@@ -14931,6 +14966,7 @@ let mskEvents2025 = [
         endReg: "2025-06-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_9_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_9_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -14947,6 +14983,7 @@ let mskEvents2025 = [
         orgeo: 44574,
         endReg: "2025-07-01 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_5_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_5_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210529_930'
     },
@@ -14963,6 +15000,7 @@ let mskEvents2025 = [
         orgeo: 44575,
         endReg: "2025-07-03 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_6_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_6_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -14998,6 +15036,7 @@ let mskEvents2025 = [
         orgeo: 44576,
         endReg: "2025-07-08 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_7_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_7_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_463'
     },
@@ -15065,6 +15104,7 @@ let mskEvents2025 = [
         orgeo: 44578,
         endReg: "2025-07-15 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_9_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_9_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_474'
     },
@@ -15092,6 +15132,7 @@ let mskEvents2025 = [
         endReg: "2025-07-17 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_10_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_10_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210531_842'
     },
@@ -15121,6 +15162,7 @@ let mskEvents2025 = [
         endReg: "2025-07-22 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_11_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_11_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -15137,6 +15179,7 @@ let mskEvents2025 = [
         orgeo: 44581,
         endReg: "2025-07-24 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_12_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_12_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15192,6 +15235,7 @@ let mskEvents2025 = [
         endReg: "2025-07-29 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_13_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_13_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'hodynskoe_pole_2024'
     },
@@ -15209,6 +15253,7 @@ let mskEvents2025 = [
         endReg: "2025-07-31 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_14_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_14_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -15284,6 +15329,7 @@ let mskEvents2025 = [
         orgeo: 44584,
         endReg: "2025-08-05 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_15_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_15_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
     },
@@ -15300,6 +15346,7 @@ let mskEvents2025 = [
         orgeo: 44585,
         endReg: "2025-08-07 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_16_.htm",
+        split: "http://o-mephi.net/cup/prot/Mosleto2025_16_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210529_930'
     },
@@ -15456,7 +15503,8 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         orgeo: 45293,
         endReg: "2025-08-29 21:00",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_3_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_3_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_3_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15470,6 +15518,7 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6102",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_3_.htm",
+        split: "http://o-mephi.net/cup/prot/mososen_2025_3_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -15507,7 +15556,8 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         orgeo: 45294,
         endReg: "2025-08-30 21:00",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_4_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_4_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_4_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15520,7 +15570,8 @@ let mskEvents2025 = [
         coord: [55.772479, 37.936232],
         link: "https://moscompass.ru/news/more.php?id=6102",
         reg: "https://orgeo.ru/event/organizer/24222",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_4_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_4_.htm", "http://o-mephi.net/cup/prot/dolgoletie_2025_sum.htm"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_4_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -15578,7 +15629,8 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         orgeo: 45295,
         endReg: "2025-09-05 21:00",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_5_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_5_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_5_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15620,7 +15672,8 @@ let mskEvents2025 = [
         orgeo: 45296,
         endReg: "2025-09-06 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_6_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_6_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_6_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15665,7 +15718,8 @@ let mskEvents2025 = [
         orgeo: 46000,
         endReg: "2025-09-12 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/PokrGoriz_2025_.htm",
+        res: ["http://o-mephi.net/cup/prot/PokrGoriz_2025_.htm", "http://o-mephi.net/cup/prot/PokrGoriz_2025_2.htm"],
+        split: ["http://o-mephi.net/cup/prot/PokrGoriz_2025_spl.htm", "http://o-mephi.net/cup/prot/PokrGoriz_2025_3.htm"],
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
@@ -15850,7 +15904,7 @@ let mskEvents2025 = [
         orgeo: 46181,
         endReg: "2025-09-27 12:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/nano_podkust_2025_11_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_11_.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
@@ -15868,7 +15922,7 @@ let mskEvents2025 = [
         orgeo: 45969,
         endReg: "2025-09-27 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/nano_podkust_2025_12_.htm",
+        split: "http://o-mephi.net/cup/prot/nano_podkust_2025_12_.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 23535,
@@ -15948,6 +16002,7 @@ let mskEvents2025 = [
         endReg: "2025-10-03 18:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Gorunov_2025_.htm",
+        split: "http://o-mephi.net/cup/prot/Gorunov_2025_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
@@ -16053,7 +16108,8 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         orgeo: 45273,
         endReg: "2025-10-10 21:00",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_2_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_2_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_2_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -16168,7 +16224,8 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         orgeo: 45449,
         endReg: "2025-10-17 23:00",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_7_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_7_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_7_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_803'
     },
@@ -16209,6 +16266,7 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6136",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/Moscompasorienta_2025_.htm",
+        split: "https://o-mephi.net/cup/prot/Moscompasorienta_2025_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_463'
@@ -16277,6 +16335,7 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8x_.htm",
+        split: "http://o-mephi.net/cup/prot/mososen_2025_8x_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_702'
     },
@@ -16293,6 +16352,7 @@ let mskEvents2025 = [
         orgeo: [47095, 47097],
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8_.htm",
+        split: "http://o-mephi.net/cup/prot/mososen_2025_8_spl.htm",
         photo: "https://vk.com/albums-78257998",
         endReg: "2025-10-24 23:30",
         map: '20250404_702'
@@ -16381,7 +16441,8 @@ let mskEvents2025 = [
         orgeo: 47403,
         endReg: "2025-11-01 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_9_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_9_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_9_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_884'
     },
@@ -16409,7 +16470,8 @@ let mskEvents2025 = [
         orgeo: 47404,
         endReg: "2025-11-02 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_10_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_10_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_10_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -16427,6 +16489,7 @@ let mskEvents2025 = [
         endReg: "2025-11-03 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_4_.htm",
+        split: "https://o-mephi.net/cup/prot/MosNanorogaine_2025_4_spl.htm",
         photo: "https://vk.com/albums-78257998",
         o_gps: 23820,
         map: 'lytkarino_bno_2016'
@@ -16444,7 +16507,8 @@ let mskEvents2025 = [
         orgeo: 47405,
         endReg: "2025-11-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_11_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_11_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_11_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -16491,7 +16555,8 @@ let mskEvents2025 = [
         orgeo: 47406,
         endReg: "2025-11-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_12_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_12_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_12_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -16530,7 +16595,8 @@ let mskEvents2025 = [
         orgeo: 47409,
         endReg: "2025-11-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_13_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_13_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_13_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'rublevo_2005'
     },
@@ -16572,7 +16638,8 @@ let mskEvents2025 = [
         orgeo: 47410,
         endReg: "2025-11-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_14_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_14_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_14_spl.htm",
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -16634,7 +16701,8 @@ let mskEvents2025 = [
         orgeo: 47411,
         endReg: "2025-11-21 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_15_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_15_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_15_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_702'
     },
@@ -16694,7 +16762,8 @@ let mskEvents2025 = [
         orgeo: 47412,
         endReg: "2025-11-22 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_16_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_16_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_16_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'aleshkino_1992'
     },
@@ -16785,7 +16854,8 @@ let mskEvents2025 = [
         orgeo: 47413,
         endReg: "2025-11-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/mososen_2025_17_.htm",
+        res: ["http://o-mephi.net/cup/prot/mososen_2025_17_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
+        split: "http://o-mephi.net/cup/prot/mososen_2025_17_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210103_183'
     },
@@ -16813,7 +16883,8 @@ let mskEvents2025 = [
         orgeo: 47014,
         endReg: "2025-11-29 15:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
-        res: "http://o-mephi.net/cup/prot/pokr_2025_.htm",
+        res: ["http://o-mephi.net/cup/prot/pokr_2025_.htm", "https://o-mephi.net/cup/prot/pokr_2025_.pdf"],
+        split: "https://o-mephi.net/cup/prot/pokr_2025_spl.htm",
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
@@ -16903,6 +16974,7 @@ let mskEvents2025 = [
         orgeo: 47840,
         endReg: "2025-12-12 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_1_.htm",
+        split: "http://o-mephi.net/cup/prot/snej_2025_1_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20220112_220'
     },
@@ -16919,6 +16991,7 @@ let mskEvents2025 = [
         orgeo: 47841,
         endReg: "2025-12-13 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_2_.htm",
+        split: "http://o-mephi.net/cup/prot/snej_2025_2_spl.htm",
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },

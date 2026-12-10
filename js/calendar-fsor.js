@@ -15245,10 +15245,8 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Артур Плехов (Хабаровский край) - 2, Владислав Киселев (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Анастасия Кравченко (Хабаровский край) - 2, Алина Игнатова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'маркированная трасса',
-        res: [
-            'https://vk.com/wall-38525488_4717',
-            'https://rufso.orgeo.ru/result/view/39231/s/2'
-        ],
+        res: 'https://vk.com/wall-38525488_4717',
+        split: 'https://rufso.orgeo.ru/result/view/39231/s/2',
         video: 'https://t.me/lamporient/6076',
         start: 'SKI_RUS',
         maps: [
@@ -15304,7 +15302,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Артур Плехов (Хабаровский край) - 2, Владислав Киселев (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алина Игнатова (Хабаровский край) - 2, Мария Воробьева (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'классика, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/39231/s/8',
+        split: 'https://rufso.orgeo.ru/result/view/39231/s/8',
         video: 'https://t.me/lamporient/6124',
         start: 'SKI_RUS',
         maps: [
@@ -15389,7 +15387,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Артур Плехов (Хабаровский край) - 2, Владислав Киселев (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Алина Игнатова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'лонг, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/39250/s/2',
+        split: 'https://rufso.orgeo.ru/result/view/39250/s/2',
         video: [
             'https://t.me/lamporient/6187',
             'https://t.me/lamporient/6190',
@@ -15408,7 +15406,7 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Артур Плехов (Хабаровский край) - 2, Игорь Линкевич (Красноярский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Алина Игнатова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'классика',
-        res: 'https://rufso.orgeo.ru/result/view/39250/s/4',
+        split: 'https://rufso.orgeo.ru/result/view/39250/s/4',
         video: [
             'https://t.me/lamporient/6207',
             'https://vkvideo.ru/video-229568771_456239026'
@@ -15441,10 +15439,8 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Владислав Киселев (Пермский край) - 2, Артур Плехов (Хабаровский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Ксения Евсикова (Москва) - 3.',
         type: 'SKI',
         fmt: 'спринт',
-        res: [
-            'https://orientdv.ru/wp-content/uploads/2025/04/Официальные-протоколы-Чемпионата-России-2025-Комсомольск-на-Амуре_.pdf',
-            'https://rufso.orgeo.ru/result/view/39250/s/8'
-        ],
+        res: 'https://orientdv.ru/wp-content/uploads/2025/04/Официальные-протоколы-Чемпионата-России-2025-Комсомольск-на-Амуре_.pdf',
+        split: 'https://rufso.orgeo.ru/result/view/39250/s/8',
         start: 'SKI_RUS',
         maps: [
             // 'https://t.me/nemapredaje/966?single', // 13.03.2025 спринт, Мужчины
@@ -15458,7 +15454,7 @@ let fsorEvents = [
         info: 'М: Артур Плехов (Хабаровский край) - 1, Степан Малиновский (Вологодская обл.) - 2, Александр Павленко (Пермский край) - 3; Ж: Алина Игнатова (Хабаровский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Мария Кечкина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'марафон',
-        res: 'https://rufso.orgeo.ru/result/view/39250/s/9',
+        split: 'https://rufso.orgeo.ru/result/view/39250/s/9',
         video: [
             'https://t.me/lamporient/6241',
             'https://vkvideo.ru/video-229568771_456239029'
@@ -15571,7 +15567,12 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'общий старт, эстафета 2х',
         bulletin: 'https://yarfso.ru/wp-content/uploads/2025/06/Вело_Информационный_бюллетень_№3.pdf',
-        res: 'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ЧР-26-30.06.2025.zip',
+        res: [
+            'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ЧР-26-30.06.2025.zip',
+            'https://yarfso.ru/wp-content/uploads/2025/06/20250627res.pdf',
+            'https://yarfso.ru/wp-content/uploads/2025/06/20250628res.pdf',
+            'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ВС-26-30.06.2025.zip'
+        ],
         coord: [57.61667, 39.85],
         photo: 'https://vk.com/album-57555841_307817096',
         start: 'MTBO_RUS',
@@ -15643,7 +15644,9 @@ let fsorEvents = [
         fmt: 'спринт, спринт, общий старт, эстафета 2х, эстафета 4х (2М+2Ж)',
         res: [
             'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
-            'https://rufso.orgeo.ru/event/results/russia_orienteering_championship_2025_kazan'
+            'https://rufso.orgeo.ru/event/results/russia_orienteering_championship_2025_kazan',
+            'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
+            'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
         coord: [55.79083, 49.11444],
         photo: 'https://vk.com/album-84294630_308140139',
@@ -15658,10 +15661,8 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт',
         info: 'М: Павел Егоров (Нижегородская обл.) - 1, Алексей Асмолов (Респ. Крым) - 2, Михаил Максименко (Ленинградская обл.) - 3; Ж: Анна Дворянская (Самарская обл.) - 1, Ольга Шмайлова (Санкт-Петербург) - 2, Елизавета Макаренко (Смоленская обл.) - 3.',
         fmt: 'спринт',
-        res: [
-            'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
-            'https://rufso.orgeo.ru/result/view/43813/s/2'
-        ],
+        res: 'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
+        split: 'https://rufso.orgeo.ru/result/view/43813/s/2',
         o_stuff: [7466, 7467],
         photo: [
             'https://vk.com/album-84294630_308132317',
@@ -15683,7 +15684,7 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт, общий старт',
         info: 'М: Павел Егоров (Нижегородская обл.) - 1, Даниил Кашин (Саратовская обл.) - 2, Илья Малыгин (Воронежская обл.) - 3; Ж: Вероника Калинина (Владимирская обл.) - 1, Мария Кустова (Воронежская обл.) - 2, Анастасия Григорьева (Белгородская обл.) - 3.',
         fmt: 'спринт, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/43813/s/3',
+        split: 'https://rufso.orgeo.ru/result/view/43813/s/3',
         o_stuff: [7469, 7470, 7479, 7480],
         photo: 'https://vk.com/album-84294630_308139476',
         video: [
@@ -15753,7 +15754,27 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         bulletin: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Byulleten-3-CHR-Velo.pdf',
-        res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html'
+        ],
+        split: [
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?sportorg=1&s_splits=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?s_splits=1'
+        ],
         coord: [58.01389, 56.24889],
         photo: 'https://vk.com/album-169497358_308344897',
         start: 'MTBO_RUS',
@@ -15884,9 +15905,9 @@ let fsorEvents = [
             'https://t.me/academiyaPRO/123',
             'https://t.me/academiyaPRO/124'
         ],
+        split: 'https://rufso.orgeo.ru/result/view/43632/s/4',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Леонид Новиков (Белгородская обл.) - 2, Валентин Новиков (Новгородская обл.) - 3; Ж: Мария Холомянская (Иркутская обл.) - 1, Анастасия Рудная (Владимирская обл.) - 2, Наталья Ефимова (Московская обл.) - 3.',
         fmt: 'классика',
-        res: 'https://rufso.orgeo.ru/result/view/43632/s/4',
         o_stuff: 7562,
         video: [
             'https://t.me/lamporient/7818',
@@ -15940,9 +15961,9 @@ let fsorEvents = [
             'https://obyektiv.press/news/sevastopolskaya-orientirovshchica-ruslana',
             'https://t.me/Yury_Masnyy/425'
         ],
+        split: 'https://rufso.orgeo.ru/result/view/43632/s/7',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Валентин Козявин (Приморский край) - 2, Дмитрий Патрин (Респ. Бурятия) - 3; Ж: Руслана Рыжикова (Севастополь) - 1, Анастасия Тонковская (Санкт-Петербург) - 2, Наталья Ефимова (Московская обл.) - 3.',
         fmt: 'многодневный',
-        res: 'https://rufso.orgeo.ru/result/view/43632/s/7',
         o_stuff: 7566,
         photo: 'https://vk.com/album-9752432_308450718',
         video: 'https://t.me/lamporient/7860',
@@ -16008,7 +16029,7 @@ let fsorEvents = [
         name: 'Чемпионат России, выбор',
         info: 'М: Сергей Рыжиков (Севастополь) - 1, Илья Малыгин (Воронежская обл.) - 2, Марк Тутынин (Владимирская обл.) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Анна Дворянская (Самарская обл.) - 2, Ксения Бесхмельнова (Нижегородская обл.) - 3.',
         fmt: 'выбор',
-        res: 'https://rufso.orgeo.ru/result/view/46123/s/2',
+        split: 'https://rufso.orgeo.ru/result/view/46123/s/2',
         photo: 'https://vk.com/album-212014066_310431730',
         video: [
             'https://t.me/lamporient/8176',
@@ -16022,9 +16043,9 @@ let fsorEvents = [
         date: '2025-10-18',
         name: 'Чемпионат России, классика, общий старт',
         link: 'https://t.me/KuzmolovoDragons/177',
+        split: 'https://rufso.orgeo.ru/result/view/46123/s/3',
         info: 'М: Сергей Рыжиков (Севастополь) - 1, Михаил Кулешов (Воронежская обл.) - 2, Евгений Годлевский (Санкт-Петербург) - 3; Ж: Юлия Новикова (Новгородская обл.) - 1, Наталья Ефимова (Московская обл.) - 2, Анна Дворянская (Самарская обл.) - 3.',
         fmt: 'классика, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/46123/s/3',
         photo: [
             'https://vk.com/album-212014066_310449570',
             'https://vk.com/album-212014066_310431735'
@@ -16044,7 +16065,7 @@ let fsorEvents = [
         name: 'Чемпионат России, лонг, общий старт',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Дмитрий Рослов (Санкт-Петербург) - 2, Сергей Рыжиков (Севастополь) - 3; Ж: Юлия Усова (Санкт-Петербург) - 1, Татьяна Рябкина (Новгородская обл.) - 2, Анастасия Рудная (Владимирская обл.) - 3.',
         fmt: 'лонг, общий старт',
-        res: 'https://rufso.orgeo.ru/result/view/46123/s/4',
+        split: 'https://rufso.orgeo.ru/result/view/46123/s/4',
         photo: 'https://vk.com/album-212014066_310442282',
         video: [
             'https://t.me/lamporient/8196',
@@ -16060,7 +16081,7 @@ let fsorEvents = [
         name: 'Чемпионат России, марафон',
         info: 'М: Илья Малыгин (Воронежская обл.) - 1, Дмитрий Наконечный (Калининградская обл.) - 2, Владислав Логинов (Санкт-Петербург) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Анна Дворянская (Самарская обл.) - 3.',
         fmt: 'марафон',
-        res: 'https://rufso.orgeo.ru/result/view/46123/s/6',
+        split: 'https://rufso.orgeo.ru/result/view/46123/s/6',
         photo: 'https://vk.com/album-212014066_310468540',
         video: [
             'https://t.me/lamporient/8229',

@@ -452,7 +452,7 @@
 
     function buildResultsSection(evt) {
         let html = infoRow('Результаты', linkChipsHtml(getEventResultLinks(evt), 'res'));
-        html += infoRow('Сплиты', linkChipsHtml(evt.split, 'res'));
+        html += infoRow('Сплиты', linkChipsHtml(evt.split, 'split'));
         if (evt.reskeep) {
             const urls = asList(evt.reskeep).map(r => 'https://reskeep.ru/event/get?id=' + r);
             html += infoRow('Анализ сплитов', urls.map((u, i) =>

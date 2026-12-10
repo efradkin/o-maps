@@ -13698,6 +13698,11 @@ let commonEvents = [
         type: 'VELO',
         o_site: '250522-26_VSMS',
         bulletin: 'https://o-site.spb.ru/_races/250522-26_VSMS/Infbul3VS_3.pdf',
+        res: [
+            'http://sportident.online/ol/?id=2286',
+            'http://sportident.online/ol/?id=2289',
+            'http://sportident.online/ol/?id=2294'
+        ],
         reg: 'http://sportident.online/entry/?id=6558',
         photo: [
             'http://cloud.mail.ru/public/2AEJ/TWonJiT4i',
@@ -13872,6 +13877,7 @@ let commonEvents = [
         name: 'Камни Карельского Перешейка',
         o_site: '250616-19_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: ['http://sportident.online/ol/?id=2317&g=25908', 'http://sportident.online/ol/?id=2318'],
         reg: 'http://sportident.online/entry/?id=6379',
         photo: 'https://vk.ru/album-227779225_309822985',
         video: 'https://www.youtube.com/watch?v=VLJFZh0gfLI',
@@ -13890,6 +13896,7 @@ let commonEvents = [
         coord: [61.036001, 29.083465],
         o_site: '250616-19_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: ['https://o-site.spb.ru/_races/250616-19_KKP/250616_res.pdf', 'https://o-site.spb.ru/_races/250616-19_KKP/2025-06-16_KKP1_result.htm'],
         start: 'KKP',
         region: 'SPB',
         strava: 14818986127,
@@ -13915,6 +13922,7 @@ let commonEvents = [
         coord: [61.036001, 29.083465],
         o_site: '250616-19_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/250616-19_KKP/250617_res.pdf',
         start: 'KKP',
         region: 'SPB',
         strava: 14830428556,
@@ -13940,6 +13948,7 @@ let commonEvents = [
         coord: [61.036001, 29.083465],
         o_site: '250616-19_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/250616-19_KKP/250618_res.pdf',
         start: 'KKP',
         region: 'SPB',
         strava: 14839302850,
@@ -13962,6 +13971,7 @@ let commonEvents = [
         coord: [61.036001, 29.083465],
         o_site: '250616-19_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        res: 'https://o-site.spb.ru/_races/250616-19_KKP/250619_res.pdf',
         start: 'KKP',
         region: 'SPB',
         strava: 14849160764,
@@ -13984,6 +13994,13 @@ let commonEvents = [
         name: 'Мемориал Михаила Святкина XXXI',
         o_site: 'mms2025',
         bulletin: 'https://o-site.spb.ru/_races/mms2025/info3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/mms2025/250620_split.htm',
+            'https://o-site.spb.ru/_races/mms2025/25062021L_res.pdf',
+            'https://o-site.spb.ru/_races/mms2025/balt_games_2025_compressed.pdf',
+            'https://o-site.spb.ru/_races/mms2025/obl_res.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/mms2025/250621_split.htm', 'https://o-site.spb.ru/_races/mms2025/250622_split.htm'],
         orgeo: 43134,
         endReg: '2025-06-17 08:00',
         reskeep: [708, 709],
@@ -14114,6 +14131,20 @@ let commonEvents = [
         name: 'Белые Ночи, П-во СЗФО',
         o_site: '2025_bn',
         bulletin: 'https://o-site.spb.ru/_races/2025_bn/250629_info-2.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/2025_bn/250630_kom_perv.pdf',
+            'https://o-site.spb.ru/_races/2025_bn/250630-kom-chemp.pdf',
+            'https://o-site.spb.ru/_races/2025_bn/250630_res_WN.pdf',
+            'https://o-site.spb.ru/_races/2025_bn/250630_PSZFO_of.pdf',
+            'https://o-site.spb.ru/_races/2025_bn/250630_CHSZFO_of.pdf',
+            'https://o-site.spb.ru/_races/2025_bn/res_relay.htm',
+            'https://o-site.spb.ru/_races/2025_bn/summa3.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/2025_bn/split1.htm',
+            'https://o-site.spb.ru/_races/2025_bn/split2.htm',
+            'https://o-site.spb.ru/_races/2025_bn/split3.htm'
+        ],
         orgeo: 44257,
         endReg: '2025-06-24 09:55',
         o_gps: {
@@ -14199,11 +14230,8 @@ let commonEvents = [
         orgeo: 41634,
         name: '22-й Чемпионат России по рогейну',
         link: ['https://galtropa.ru/rogaine/2025', 'https://galtropa.ru/sportfest', 'https://rogaining.ru/news/rrf-news/rrc2025', 'https://rogaining.ru/news/rogaine-news/gal-rogaine-2025', 'https://rogaining.ru/news/rogaine-news/gal-rogaine-rrc-2025', 'https://rogaining.ru/news/rogaine-news/rrc2025-results'],
-        res: [
-            'https://rogaining.ru/results/rrc-results/rrc2025_results.pdf',
-            'https://data.galtropa.ru/results/2025/sportfest/rogaine-results-24h.pdf',
-            'https://data.galtropa.ru/results/2025/sportfest/rogaine-results-4h.pdf'
-        ],
+        res: ['https://rogaining.ru/results/rrc-results/rrc2025_results.pdf', 'https://data.galtropa.ru/results/2025/sportfest/rogaine-results-24h.pdf'],
+        split: 'https://data.galtropa.ru/results/2025/sportfest/rogaine-results-4h.pdf',
         bulletin: [
             // 'https://data.galtropa.ru/results/2025/sportfest/polozhenie-rogaine.pdf'
             // 'https://data.galtropa.ru/results/2025/sportfest/rogaine-info.pdf'
@@ -14638,7 +14666,12 @@ let commonEvents = [
         region: 'SPB',
         orgeo: 45522,
         endReg: '2025-09-11 23:55',
-        bulletin: 'https://o-site.spb.ru/_races/250914_bb/Info_byulletn_treylO_Balt_Bereg.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/250914_bb/Info_byulletn_treylO_Balt_Bereg.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250914_bb/Of_res_PreO_12-14_130925.pdf',
+            'https://o-site.spb.ru/_races/250914_bb/Of_res_PreO_18-El_130925.pdf',
+            'https://o-site.spb.ru/_races/250914_bb/Of_res_PreO-sprint_140925.pdf'
+        ]
     },
     {
         id: 'MAJOR_20250916_3',
@@ -14746,6 +14779,19 @@ let commonEvents = [
         coord: [60.204876, 29.742239],
         o_site: '251007_NS',
         bulletin: 'https://o-site.spb.ru/_races/251007_NS/NS2025_info3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/251007_NS/251004_resof.pdf',
+            'https://o-site.spb.ru/_races/251007_NS/251004_05_RES_SUM.htm',
+            'https://o-site.spb.ru/_races/251007_NS/251005_resof.pdf',
+            'https://o-site.spb.ru/_races/251007_NS/251005_res_of_10-12.pdf',
+            'https://o-site.spb.ru/_races/251007_NS/251006_resof.pdf'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/251007_NS/251004_split.htm',
+            'https://o-site.spb.ru/_races/251007_NS/251005_split.htm',
+            'https://o-site.spb.ru/_races/251007_NS/251006_split.htm',
+            'https://o-site.spb.ru/_races/251007_NS/251006_split_1.htm'
+        ],
         orgeo: 45533,
         endReg: '2025-10-03 14:00',
         reskeep: [801, 802],

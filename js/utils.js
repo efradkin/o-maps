@@ -22,7 +22,7 @@ const SERVICES = [
     { re: /multsport/i, label: 'Multsport', img: 'images/multsport.webp' },
     { re: /sportident/i, label: 'Sportident', img: 'images/si.webp' },
     { re: /reskeep/i, label: 'Reskeep', img: 'images/r-k.gif' },
-    { re: /o-site\.spb\.ru/i, label: 'O-Site', img: 'images/o-site-r.gif', siteImg: 'images/o-site.gif' },
+    { re: /o-site\.spb\.ru/i, label: 'O-Site', img: 'images/o-site-r.gif', siteImg: 'images/o-site.gif', splitImg: 'images/o-site-s.gif' },
     { re: /vkvideo|vk\.(com|ru)\/(video|clip)/i, label: 'VK Видео', img: 'images/vkvideo.gif' },
     { re: /vk\.(com|ru)/i, label: 'ВКонтакте', img: 'images/vk.webp' },
     { re: /t\.me\//i, label: 'Telegram', img: 'images/telegram.webp' },
@@ -1217,6 +1217,8 @@ function buildOneLink(link, content, title, isDownload) {
         contentImage = 'si.webp';
     } else if (content === 'Telegram') {
         contentImage = 'telegram.webp';
+    } else if (content === 'Сплиты') {
+        contentImage = 'o-site-s.gif';
     } else if (content === 'O-Site') {
         contentImage = 'o-site-r.gif';
     } else if (content === 'Orgeo') {
@@ -2711,7 +2713,8 @@ const LINK_FILE_EXTS = ['pdf', 'zip', 'rar', 'xls', 'xlsx', 'doc', 'docx', 'jpg'
 
 // Описание ссылки для linkChipHtml(): {href, label, img | emoji}. Сервис из SERVICES -
 // его подпись и иконка, файл - «Файл PDF», прочее - хост. context: 'video' /
-// 'photo' / 'reg' / 'res' (иконки фото/видео, e-mail в регистрации, тип файла в результатах).
+// 'photo' / 'reg' / 'res' / 'split' (иконки фото/видео, e-mail в регистрации, тип файла
+// в результатах и сплитах; для сплитов - splitImg сервиса, если он задан).
 function describeLinkItem(url, context) {
     const u = String(url);
     // e-mail в регистрации - как buildOneEventReg()
@@ -2724,8 +2727,9 @@ function describeLinkItem(url, context) {
     const fileExt = LINK_FILE_EXTS.includes(ext) ? ext : null;
     if (service) {
         let label = service.label;
-        if (fileExt && context === 'res') label += ' (' + fileExt.toUpperCase() + ')';
+        if (fileExt && (context === 'res' || context === 'split')) label += ' (' + fileExt.toUpperCase() + ')';
         let img = (!service.imgOnlyFor || service.imgOnlyFor === context) ? service.img : undefined;
+        if (context === 'split' && service.splitImg) img = service.splitImg;
         if (!img && context === 'photo') img = 'images/photo-camera.png';
         if (!img && context === 'video') img = 'images/video-camera.png';
         return { href: u, label: label, img: img };
@@ -2959,7 +2963,9 @@ function builSources(t) {
 // Одна ссылка на результаты (title не задан) или сплиты (title 'Сплиты'): известный
 // сервис - его названием, остальное - значком типа файла.
 function buildOneEventResult(r, title) {
-    if (r.includes('orgeo')) {
+    if (title === 'Сплиты' && r.includes('o-site')) {
+        return buildLink(r, 'Сплиты', title);
+    } else if (r.includes('orgeo')) {
         return buildLink(r, 'Orgeo', title);
     } else if (r.includes('o-site')) {
         return buildLink(r, 'O-Site', title);

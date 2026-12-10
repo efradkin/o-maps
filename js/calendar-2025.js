@@ -8,7 +8,21 @@ let events2025 = [
         type: 'SKI',
         o_site: '250106_UTS',
         reg: 'http://sportident.online/entry/?inf&id=6477',
-        bulletin: 'https://o-site.spb.ru/_races/250106_UTS/250102-08_UTS_info2.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/250106_UTS/250102-08_UTS_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/250106_UTS/250102-06_UTS_all_result.zip',
+        split: [
+            'https://o-site.spb.ru/_races/250106_UTS/250102-06_UTS_all_result.zip',
+            'https://o-site.spb.ru/_races/250106_UTS/250102_UTS_split.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250103_UTS_split_lager.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250103_UTS_split.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250104_UTS_split_lager.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250104_UTS_split.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250105_UTS_split_lager.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250105_UTS_split.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250106_UTS_split_lager.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250106_UTS_split.htm',
+            'https://o-site.spb.ru/_races/250106_UTS/250107_rozhd_sprint_split.htm'
+        ]
     },
     {
         id: 'SPB_20250106_1',
@@ -29,6 +43,14 @@ let events2025 = [
         o_site: '250108_RS',
         reg: 'http://sportident.online/entry/?id=6414',
         bulletin: 'https://o-site.spb.ru/_races/250108_RS/250107-08_RS_info3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250108_RS/20250107_of_res.pdf',
+            'https://o-site.spb.ru/_races/250108_RS/250107_RS_result.htm',
+            'https://o-site.spb.ru/_races/250108_RS/250107-08_RS_summ.htm',
+            'https://o-site.spb.ru/_races/250108_RS/20250108_of_res.pdf',
+            'https://o-site.spb.ru/_races/250108_RS/250108_RS_result.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/250108_RS/250107_RS_split.htm', 'https://o-site.spb.ru/_races/250108_RS/250108_RS_split.htm'],
         o_gps: {
             'маркир': 21366,
             'спринт': 21375
@@ -69,6 +91,8 @@ let events2025 = [
         orgeo: 'kirovsk_ski_o_sprint',
         endReg: '2025-01-10 12:00',
         bulletin: 'https://orgeo.ru/files/event/file/39459_c3ccadda4a.pdf',
+        res: 'https://o-site.spb.ru/_races/250112/240112_prot.zip',
+        split: 'https://o-site.spb.ru/_races/250112/250112_split.pdf',
         o_gps: 21399,
         map: 'kirovsk_winter_2024'
     },
@@ -106,6 +130,12 @@ let events2025 = [
         type: 'SKI',
         o_site: '25011719',
         bulletin: 'https://orgeo.ru/files/event/file/39326_7a075be776.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/25011719/20250117-19_res.zip',
+            'https://o-site.spb.ru/_races/25011719/250117_res.pdf',
+            'https://o-site.spb.ru/_races/25011719/250118_res.pdf',
+            'https://o-site.spb.ru/_races/25011719/250119_result.pdf'
+        ],
         orgeo: 'lo_budogosh_2025',
         endReg: '2025-01-15 13:00',
         coord: [59.278465, 32.380748],
@@ -125,6 +155,8 @@ let events2025 = [
         orgeo: 40659,
         o_reg: [1649, 1648],
         bulletin: 'https://o-site.spb.ru/_races/250119_chemp/25011819_info3.pdf',
+        res: ['https://o-site.spb.ru/_races/250119_chemp/250118_of_res.pdf', 'https://o-site.spb.ru/_races/250119_chemp/250119_of_res.pdf'],
+        split: ['https://o-site.spb.ru/_races/250119_chemp/250118_split.htm', 'https://o-site.spb.ru/_races/250119_chemp/250119_split1.htm'],
         publish: 'https://o-site.spb.ru/race.php?id=250119_chemp',
         map: 'orekhovo_nyrkovo_winter_2012',
         o_gps: {
@@ -141,6 +173,8 @@ let events2025 = [
         fmt: 'ЛГ-спринт',
         o_site: '250201_fl',
         bulletin: 'https://o-site.spb.ru/_races/250201_fl/250201_info.pdf',
+        res: 'https://o-site.spb.ru/_races/250201_fl/250201_ofres.pdf',
+        split: 'https://o-site.spb.ru/_races/250201_fl/250201_SPLIT2.htm',
         o_reg: 1654,
         map: 'orekhovo_nyrkovo_winter_2012',
         owner: 'SFSO_SPB',
@@ -156,6 +190,8 @@ let events2025 = [
         fmt: 'ЛГ-лонг',
         o_site: '250202_chemp',
         bulletin: 'https://o-site.spb.ru/_races/250202_chemp/250202_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/250202_chemp/250202_resof.pdf', 'https://o-site.spb.ru/_races/250202_chemp/250202_rez.htm'],
+        split: 'https://o-site.spb.ru/_races/250202_chemp/250202_spl.htm',
         publish: 'https://o-site.spb.ru/race.php?id=250202_chemp',
         o_reg: 1650,
         o_gps: 21563,
@@ -182,7 +218,8 @@ let events2025 = [
         type: 'SKI',
         o_site: '260201_vuzi',
         o_reg: 1652,
-        bulletin: 'https://o-site.spb.ru/_races/260201_vuzi/010225%20info1.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/260201_vuzi/010225%20info1.pdf',
+        res: ['https://o-site.spb.ru/_races/260201_vuzi/Res_kom_250201.pdf', 'https://o-site.spb.ru/_races/260201_vuzi/Res_VUZ_250201_1.pdf']
     },
     {
         id: 'SPB_20250209_1',
@@ -194,6 +231,8 @@ let events2025 = [
         o_site: '250216',
         o_reg: [1646, 1647],
         bulletin: 'https://o-site.spb.ru/_races/250216/250216_info1.pdf',
+        res: ['https://o-site.spb.ru/_races/250216/250212_resof.pdf', 'https://o-site.spb.ru/_races/250216/250216_res_of.pdf'],
+        split: ['https://o-site.spb.ru/_races/250216/250212_split.htm', 'https://o-site.spb.ru/_races/250216/250216_split.htm'],
         map: 'zerkalny_tarasovskoe_winter_2023',
         o_gps: {
             '11': 21645,
@@ -223,6 +262,8 @@ let events2025 = [
         type: 'SKI',
         o_site: '250215',
         bulletin: 'https://o-site.spb.ru/_races/250215/250215-info3.pdf',
+        res: ['https://o-site.spb.ru/_races/250215/250215_res_of.pdf', 'https://o-site.spb.ru/_races/250215/250215_result.htm'],
+        split: 'https://o-site.spb.ru/_races/250215/250215_split.htm',
         o_reg: 1651,
         o_gps: 21654,
         photo: 'https://vk.com/album-154221178_306315249',
@@ -308,6 +349,7 @@ let events2025 = [
         orgeo: 39842,
         endReg: '2025-02-21 19:00',
         res: 'https://o-site.spb.ru/_races/250222R/250222R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/250222R/250222R_split.htm',
         o_gps: 21691,
         map: 'lembolovo_orekhovo_peski_gk_2026'
     },
@@ -324,6 +366,7 @@ let events2025 = [
         orgeo: 'kirovsk_ski_o_os',
         endReg: '2025-02-21 09:30',
         bulletin: 'https://orgeo.ru/files/event/file/41145_e68b3bc0f6.pdf',
+        res: ['https://o-site.spb.ru/_races/250223/250223_prot.zip', 'https://o-site.spb.ru/_races/250223/250223_res.pdf'],
         o_gps: 21695,
         map: 'kirovsk_winter_2024'
     },
@@ -336,6 +379,8 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250223_ST',
         bulletin: 'https://o-site.spb.ru/_races/250223_ST/250223-info_2.pdf',
+        res: ['https://o-site.spb.ru/_races/250223_ST/250223-resof.pdf', 'https://o-site.spb.ru/_races/250223_ST/Res_labirint_250223_1.htm'],
+        split: 'https://o-site.spb.ru/_races/250223_ST/split.htm',
         o_reg: 1655,
         o_gps: 21690,
         reskeep: 681,
@@ -367,6 +412,13 @@ let events2025 = [
         type: 'SKI',
         o_site: '250302',
         bulletin: 'https://o-site.spb.ru/_races/250302/250302_info3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250302/250301_res_of.pdf',
+            'https://o-site.spb.ru/_races/250302/250301_markir_result.htm',
+            'https://o-site.spb.ru/_races/250302/250302-res_of.pdf',
+            'https://o-site.spb.ru/_races/250302/250302_est_result.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/250302/250301_markir_split.htm', 'https://o-site.spb.ru/_races/250302/250302_est_split.htm'],
         publish: 'https://o-site.spb.ru/race.php?id=250302',
         o_gps: {
             '1': 21708,
@@ -393,6 +445,8 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250308_ST',
         bulletin: 'https://o-site.spb.ru/_races/250308_ST/250308_info3_1.pdf',
+        res: 'https://o-site.spb.ru/_races/250308_ST/250308_res_of.pdf',
+        split: 'https://o-site.spb.ru/_races/250308_ST/250308_split.htm',
         o_reg: 1659,
         o_gps: {
             'Ж21,35/М45,55': 21762,
@@ -453,6 +507,7 @@ let events2025 = [
         start: 'CONTROLNY_START',
         o_site: '250315_ks',
         bulletin: 'https://o-site.spb.ru/_races/250315_ks/250315_info2.pdf',
+        split: 'https://o-site.spb.ru/_races/250315_ks/250315_split.htm',
         orgeo: 41998,
         endReg: '2025-03-14 18:00',
         map: 'toksovo_kombyt_2017',
@@ -468,6 +523,7 @@ let events2025 = [
         name: 'Колтушская средняя',
         o_site: '250316',
         bulletin: 'https://o-site.spb.ru/_races/250316/250316_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250316/250316_res.htm',
         orgeo: 42059,
         endReg: '2025-03-15 21:00',
         o_gps: 21855,
@@ -487,6 +543,7 @@ let events2025 = [
         start: 'PERSPEKTIVA',
         o_site: '250323_p',
         bulletin: 'https://o-site.spb.ru/_races/250323_p/250323_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250323_p/250323_SPLIT.htm',
         orgeo: 42009,
         endReg: '2025-03-21 23:55',
         o_gps: 21930,
@@ -504,6 +561,7 @@ let events2025 = [
         name: 'Кавголовская средняя',
         o_site: '250329_kav',
         bulletin: 'https://o-site.spb.ru/_races/250329_kav/250329_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250329_kav/250329_res.htm',
         orgeo: 42296,
         endReg: '2025-03-28 20:00',
         o_gps: 22019,
@@ -521,6 +579,8 @@ let events2025 = [
         name: 'Dлительная серия №1',
         o_site: '250330_Dlit_1',
         bulletin: 'https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_info_2.pdf',
+        res: 'https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_result.htm',
+        split: 'https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_split.htm',
         orgeo: 42267,
         endReg: '2025-03-29 15:00',
         o_gps: 22038,
@@ -554,6 +614,8 @@ let events2025 = [
         orgeo: 42556,
         endReg: '2025-04-04 15:00',
         bulletin: 'https://o-site.spb.ru/_races/250405_Dlit_2/250405_Dlit2_inf2.pdf',
+        res: 'https://o-site.spb.ru/_races/250405_Dlit_2/250405_Dlit2_result.htm',
+        split: 'https://o-site.spb.ru/_races/250405_Dlit_2/250405_Dlit2_split.htm',
         o_gps: 22081,
         owner: 'DLITELNY',
         map: 'beloostrov_udachnoe_2007',
@@ -586,6 +648,7 @@ let events2025 = [
         o_site: '250406_Sert',
         orgeo: 42435,
         bulletin: 'https://o-site.spb.ru/_races/250406_Sert/250406_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/250406_Sert/250406_rez.pdf',
         o_gps: 22089,
         video: 'https://vkvideo.ru/video-210828901_456239072',
         map: 'sertolovo_pogranichnaya_2024',
@@ -621,6 +684,7 @@ let events2025 = [
         name: 'Охта-Парк средняя',
         o_site: '250412_ohat',
         bulletin: 'https://o-site.spb.ru/_races/250412_ohat/250412_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250412_ohat/250412_res.htm',
         orgeo: 'ohta_middle',
         endReg: '2025-04-11 20:00',
         o_gps: 22150,
@@ -638,6 +702,8 @@ let events2025 = [
         coord: [59.94561, 30.475878],
         o_site: '250412',
         bulletin: 'https://o-site.spb.ru/_races/250412/250412_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/250412/250412_offrez.pdf', 'https://o-site.spb.ru/_races/250412/250412_rez.htm'],
+        split: 'https://o-site.spb.ru/_races/250412/250412_split.htm',
         orgeo: 'krosprint',
         endReg: '2025-04-09 23:55',
         o_gps: {
@@ -665,6 +731,8 @@ let events2025 = [
         name: 'Dлительная серия №3',
         o_site: '250413_Dlit_3',
         bulletin: 'https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_inf1.pdf',
+        res: 'https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_result.htm',
+        split: 'https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_split.htm',
         orgeo: 42713,
         endReg: '2025-04-12 15:00',
         o_gps: 22170,
@@ -681,6 +749,8 @@ let events2025 = [
         name: 'Dлительная серия №4',
         o_site: '250417_Dlit_4',
         bulletin: 'https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_inf1.pdf',
+        res: 'https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_result.htm',
+        split: 'https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_split.htm',
         orgeo: 43056,
         endReg: '2025-04-16 23:55',
         o_gps: 22224,
@@ -751,6 +821,12 @@ let events2025 = [
         orgeo: 43242,
         o_reg: [1660, 1661],
         bulletin: 'https://o-site.spb.ru/_races/250420_SD/250420_info-2.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250420_SD/250419_resof.pdf',
+            'https://o-site.spb.ru/_races/250420_SD/250420_resof_Duny.pdf',
+            'https://o-site.spb.ru/_races/250420_SD/250420_resof_LO.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/250420_SD/250419_split.htm', 'https://o-site.spb.ru/_races/250420_SD/250420_split.htm'],
         o_gps: {
             'М16/50': 22268,
             'Все КП': 22248
@@ -770,6 +846,7 @@ let events2025 = [
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
+        split: 'https://o-site.spb.ru/_races/25_KS/ResultList.htm',
         orgeo: 43173,
         endReg: '2025-04-24 11:00',
         map: 'kuzmolovo_zona_z_2018'
@@ -791,6 +868,8 @@ let events2025 = [
         name: 'Кубок Обухово',
         o_site: '250426',
         bulletin: 'https://o-site.spb.ru/_races/250426/250426_info.pdf',
+        res: 'https://o-site.spb.ru/_races/250426/250426_res.htm',
+        split: 'https://o-site.spb.ru/_races/250426/250426_split.htm',
         orgeo: 42889,
         endReg: '2025-04-24 21:00',
         map: 'kudrovo_evropy_2024'
@@ -865,6 +944,8 @@ let events2025 = [
         orgeo: 43435,
         o_reg: 1664,
         bulletin: 'https://o-site.spb.ru/_races/250427_OS/250427_info.pdf',
+        res: 'https://o-site.spb.ru/_races/250427_OS/250427_resof.pdf',
+        split: 'https://o-site.spb.ru/_races/250427_OS/250427_split.htm',
         o_gps: 22414,
         reskeep: 694,
         owner: 'SFSO_SPB',
@@ -899,6 +980,7 @@ let events2025 = [
         o_site: '250501',
         orgeo: 43102,
         bulletin: 'https://o-site.spb.ru/_races/250501/250501_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250501/250501_split.htm',
         o_gps: 22425,
         photo: [
             'https://vk.com/album-128591100_307166407',
@@ -921,6 +1003,7 @@ let events2025 = [
         endReg: '2025-05-01 19:00',
         bulletin: 'https://o-site.spb.ru/_races/250502R/250502R_info.pdf',
         res: 'https://o-site.spb.ru/_races/250502R/250502R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/250502R/250502R_split.htm',
         o_gps: 22439,
         photo: 'https://vk.com/album-31941981_306303089',
         map: 'luga_omchino_gk_2023',
@@ -944,7 +1027,9 @@ let events2025 = [
         ],
         map: 'pervomayskoe_2021',
         start: 'HARD',
-        endReg: '2025-04-30 00:40'
+        endReg: '2025-04-30 00:40',
+        res: 'https://o-site.spb.ru/_races/250502/250502_results.htm',
+        split: 'https://o-site.spb.ru/_races/250502/250502_splits.htm'
     },
     {
         id: 'SPB_20250503_1',
@@ -974,6 +1059,12 @@ let events2025 = [
         orgeo: 43400,
         endReg: '2025-05-01 23:55',
         bulletin: 'https://o-site.spb.ru/_races/250503-04_Dmay/250504-03_dmai_info_02.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250503-04_Dmay/250503_result_Dmay.htm',
+            'https://o-site.spb.ru/_races/250503-04_Dmay/250503-04_summ_Dmay.htm',
+            'https://o-site.spb.ru/_races/250503-04_Dmay/250504_result_Dmay.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/250503-04_Dmay/250503_split_Dmay.htm', 'https://o-site.spb.ru/_races/250503-04_Dmay/250504_split_Dmay.htm'],
         map: 'michurinskoe_2022',
         owner: 'DLITELNY'
     },
@@ -986,6 +1077,7 @@ let events2025 = [
         start: 'PERSPEKTIVA',
         o_site: '250504_100kp',
         bulletin: 'https://o-site.spb.ru/_races/250504_100kp/250504_100kp2.pdf',
+        split: 'https://o-site.spb.ru/_races/250504_100kp/2_5242455768900334008.htm',
         orgeo: 42928,
         endReg: '2025-05-02 23:55',
         o_gps: 22452,
@@ -1037,6 +1129,8 @@ let events2025 = [
         coord: [60.631027, 30.044783],
         o_site: '250508_D2RUN_1',
         bulletin: 'https://o-site.spb.ru/_races/250508_D2RUN_1/250508_Kubok_D2Run_inf2.pdf',
+        res: 'https://o-site.spb.ru/_races/250508_D2RUN_1/250508_result_D2Run.htm',
+        split: 'https://o-site.spb.ru/_races/250508_D2RUN_1/250508_split_D2Run.htm',
         orgeo: 43544,
         endReg: '2025-05-07 14:00',
         map: 'petyajarvi_west_2019',
@@ -1052,6 +1146,8 @@ let events2025 = [
         o_site: '250509',
         orgeo: 43701,
         bulletin: 'https://o-site.spb.ru/_races/250509/Info_090525.pdf',
+        res: ['https://o-site.spb.ru/_races/250509/Res_of_090525.pdf', 'https://o-site.spb.ru/_races/250509/Res2_090525.htm'],
+        split: 'https://o-site.spb.ru/_races/250509/Split2_090525.htm',
         o_gps: 22481,
         publish: 'https://vk.com/album-230167293_309657044',
         map: 'tsvelodubovo_south_2021',
@@ -1070,6 +1166,7 @@ let events2025 = [
         coord: [60.463142, 30.26553],
         o_site: '250510_zg',
         bulletin: 'https://o-site.spb.ru/_races/250510_zg/250510_info2_.pdf',
+        res: ['https://o-site.spb.ru/_races/250510_zg/250510_res_prolog.htm', 'https://o-site.spb.ru/_races/250510_zg/250510_res_final.htm'],
         orgeo: 42668,
         endReg: '2025-05-07',
         o_gps: 22515,
@@ -1092,6 +1189,8 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250510_velo',
         bulletin: 'https://o-site.spb.ru/_races/250510_velo/250510_info_2.pdf',
+        res: ['https://o-site.spb.ru/_races/250510_velo/250510_resof.pdf', 'https://o-site.spb.ru/_races/250510_velo/250510_velo_result.htm'],
+        split: 'https://o-site.spb.ru/_races/250510_velo/250510_velo_split.htm',
         o_reg: 1691,
         publish: 'https://o-site.spb.ru/race.php?id=250510_velo',
         map: 'lembolovo_velo_relay_2025',
@@ -1105,6 +1204,8 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '250511_sprint',
         bulletin: 'https://o-site.spb.ru/_races/250511_sprint/250511_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/250511_sprint/250511_res-of.pdf',
+        split: 'https://o-site.spb.ru/_races/250511_sprint/250511_split.htm',
         o_reg: 1666,
         o_gps: 22533,
         reskeep: 687,
@@ -1172,6 +1273,7 @@ let events2025 = [
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
+        split: 'https://o-site.spb.ru/_races/25_KS/250515_Res.htm',
         orgeo: 43174,
         endReg: '2025-05-15 11:00',
         o_gps: 22595,
@@ -1194,6 +1296,12 @@ let events2025 = [
         start: 'LO_CHAMP',
         fmt: 'эстафета 4х',
         o_site: '250517_LO',
+        res: [
+            'https://o-site.spb.ru/_races/250517_LO/250517_resof_sprint.pdf',
+            'https://o-site.spb.ru/_races/250517_LO/250517-resof.pdf',
+            'https://o-site.spb.ru/_races/250517_LO/res_relay.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/250517_LO/res_sprint.htm',
         o_reg: [1672, 1671],
         map: 'vsevolozhsk_peschanka_2021'
     },
@@ -1224,6 +1332,13 @@ let events2025 = [
         o_site: '250517',
         orgeo: 43695,
         bulletin: 'https://o-site.spb.ru/_races/250517/251705_IB22.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250517/250517_off_compressed_compressed.pdf',
+            'https://o-site.spb.ru/_races/250517/251705_rez.htm',
+            'https://o-site.spb.ru/_races/250517/251705_rezDTR.htm',
+            'https://o-site.spb.ru/_races/250517/251705_splitDTR.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/250517/251705_split.htm',
         o_gps: 22607,
         owner: 'EGRV_EGR',
         map: 'pushkin_babolovsky_2019',
@@ -1251,6 +1366,8 @@ let events2025 = [
         o_site: '250518_PSPb',
         o_reg: 1669,
         bulletin: 'https://o-site.spb.ru/_races/250518_PSPb/250518_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/250518_PSPb/250518_res_of.pdf',
+        split: 'https://o-site.spb.ru/_races/250518_PSPb/split1.htm',
         o_gps: 22611,
         reskeep: 699,
         map: 'kanneljarvi_2023',
@@ -1282,6 +1399,7 @@ let events2025 = [
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
+        split: 'https://o-site.spb.ru/_races/25_KS/250522_split.htm',
         orgeo: 43175,
         endReg: '2025-05-22 11:00',
         o_gps: 22660,
@@ -1327,6 +1445,16 @@ let events2025 = [
         start: 'VYBORGSKY_TROIKA',
         o_site: '250524-25_VTR',
         bulletin: 'https://o-site.spb.ru/_races/250524-25_VTR/250525_Info_VTR_2025-4.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250524-25_VTR/250524_of_res.pdf',
+            'https://o-site.spb.ru/_races/250524-25_VTR/250524-25_VTR_summ.htm',
+            'https://o-site.spb.ru/_races/250524-25_VTR/250525_of_res.pdf'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/250524-25_VTR/250524_VTR_split_1.htm',
+            'https://o-site.spb.ru/_races/250524-25_VTR/250524_VTR_split_2.htm',
+            'https://o-site.spb.ru/_races/250524-25_VTR/250525_VTR_split_3.htm'
+        ],
         reg: 'http://sportident.online/entry/?inf&id=6573',
         reskeep: [700, 701, 702],
         map: 'kkp_paltsevo_2022_06_14',
@@ -1361,6 +1489,7 @@ let events2025 = [
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
+        split: 'https://o-site.spb.ru/_races/25_KS/250529_res.htm',
         orgeo: 43176,
         endReg: '2025-05-29 11:00',
         o_gps: 22829,
@@ -1375,6 +1504,8 @@ let events2025 = [
         video: 'https://vkvideo.ru/video-220492439_456240166',
         o_site: '250531_RA',
         bulletin: 'https://o-site.spb.ru/_races/250531_RA/250531_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/250531_RA/250531_res_of_RA.pdf',
+        split: 'https://o-site.spb.ru/_races/250531_RA/250531_split_1.htm',
         o_reg: [1670, 1673],
         reskeep: 704,
         photo: 'https://vk.com/album-230167293_309922104',
@@ -1420,6 +1551,7 @@ let events2025 = [
         endReg: '2025-05-30 16:00',
         bulletin: 'https://orgeo.ru/files/event/file/39845_907b6f150a.pdf',
         res: 'https://o-site.spb.ru/_races/250531R/250531R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/250531R/250531R_split.htm',
         o_gps: 22757,
         photo: 'https://vk.com/album-31941981_306822215',
         map: 'kuznechnoe_2009',
@@ -1462,6 +1594,8 @@ let events2025 = [
         coord: [60.468784, 30.268116],
         o_site: '250601_D2RUN_2',
         bulletin: 'https://o-site.spb.ru/_races/250601_D2RUN_2/250601_Kubok_D2Run_2_inf2.pdf',
+        res: 'https://o-site.spb.ru/_races/250601_D2RUN_2/250601_result_D2run_2.htm',
+        split: 'https://o-site.spb.ru/_races/250601_D2RUN_2/250601_split_D2run_2.htm',
         orgeo: 43859,
         endReg: '2025-05-29 23:55',
         map: 'orekhovo_borkovo_2024',
@@ -1478,6 +1612,7 @@ let events2025 = [
         orgeo: 44185,
         endReg: '2025-05-31 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/44185_3b03286625.pdf',
+        split: ['https://o-site.spb.ru/_races/250601_bn/250601_res.htm', 'http://o-site.spb.ru/_races/250601_bn/250531_res.htm'],
         map: 'vorontsovskoe_simagino_2021'
     },
     {
@@ -1489,6 +1624,7 @@ let events2025 = [
         start: 'CONTROLNY_START',
         o_site: '25_KS',
         bulletin: 'https://o-site.spb.ru/_races/25_KS/250605_info.pdf',
+        split: 'https://o-site.spb.ru/_races/25_KS/250605_ResultList.htm',
         orgeo: 43177,
         endReg: '2025-06-05 11:00',
         o_gps: 22827,
@@ -1507,6 +1643,12 @@ let events2025 = [
         orgeo: 44457,
         o_reg: [1680, 1681],
         bulletin: 'https://o-site.spb.ru/_races/250608_Ch_P/25060708_info3.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250608_Ch_P/250607_resof_compressed.pdf',
+            'https://o-site.spb.ru/_races/250608_Ch_P/250608_resof.pdf',
+            'https://o-site.spb.ru/_races/250608_Ch_P/250608_res.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/250608_Ch_P/250607_split.htm', 'https://o-site.spb.ru/_races/250608_Ch_P/250608_split.htm'],
         o_gps: {
             'МЭ': 22800,
             'ЖЭ': 22794,
@@ -1546,6 +1688,17 @@ let events2025 = [
         o_site: '250614',
         orgeo: 44448,
         bulletin: 'https://o-site.spb.ru/_races/250614/Pol_NA_2025.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250614/Res120625.htm',
+            'https://o-site.spb.ru/_races/250614/Res130625.htm',
+            'https://o-site.spb.ru/_races/250614/Res140625.htm',
+            'https://o-site.spb.ru/_races/250614/Summa123.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/250614/Split120625.htm',
+            'https://o-site.spb.ru/_races/250614/Split130625.htm',
+            'https://o-site.spb.ru/_races/250614/Split140625.htm'
+        ],
         video: [
             'https://www.youtube.com/watch?v=BlTutPcLCgU',
             'https://www.youtube.com/watch?v=n1M2CqhIsuM',
@@ -1582,6 +1735,15 @@ let events2025 = [
         name: 'Учебно-тренировочный сбор ККП',
         o_site: '250609-15_UTS_KKP',
         reg: 'http://sportident.online/entry/?id=6420',
+        split: [
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250609_split_UTS_KKP.htm',
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250610_split_UTS_KKP.htm',
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250611_split_UTS_KKP.htm',
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250612_split_UTS_KKP.htm',
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250613_split_UTS_KKP.htm',
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250614_split_UTS_KKP.htm',
+            'https://o-site.spb.ru/_races/250609-15_UTS_KKP/250615_split_UTS_KKP.htm'
+        ],
         video: [
             'https://www.youtube.com/watch?v=8FaMuAsU9BE',
             'https://www.youtube.com/watch?v=I_WDuPcUPF4',
@@ -1638,6 +1800,12 @@ let events2025 = [
         name: 'Праздник эстафет',
         o_site: '250622',
         bulletin: 'https://o-site.spb.ru/_races/250622/250622_ib.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/250622/250623_rezABC.htm',
+            'https://o-site.spb.ru/_races/250622/250623_rez.htm',
+            'https://o-site.spb.ru/_races/250622/250624_rez3.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/250622/250623_splitABC.htm',
         orgeo: 44735,
         reg: 'http://o-reg.spb.ru/',
         map: 'yappilya_tarasovskoe_2024'
@@ -1659,6 +1827,7 @@ let events2025 = [
         start: 'LO_CHAMP',
         place: 'Раздолье',
         o_site: '250627',
+        res: 'https://o-site.spb.ru/_races/250627/250627_res-of.pdf',
         o_reg: 1687
     },
     {
@@ -1668,7 +1837,8 @@ let events2025 = [
         place: 'Ладожское оз',
         o_site: '250628r',
         link: 'http://hardadventure.ru/ladoga2025',
-        res: 'http://hardrogaine.ru/2025/HR_Ladoga_2025_results.htm',
+        res: ['http://hardrogaine.ru/2025/HR_Ladoga_2025_results.htm', 'https://o-site.spb.ru/_races/250628r/HR_Ladoga_2025_results.htm'],
+        split: ['https://o-site.spb.ru/_races/250628r/HR_Ladoga_2025_splits.htm', 'https://hardrogaine.ru/2025/HR_Ladoga_2025_splits.htm'],
         type: [
             'ROGAINE',
             'WATER'
@@ -1692,6 +1862,7 @@ let events2025 = [
         endReg: '2025-07-04 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/39846_7a3a8de3fa.pdf',
         res: 'https://o-site.spb.ru/_races/250705R/250705R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/250705R/250705R_split.htm',
         photo: 'https://vk.com/album-31941981_307754452',
         map: 'lembolovo_orekhovo_peski_gk_2026',
         start: 'GORNY_CROSS'
@@ -1706,9 +1877,9 @@ let events2025 = [
         type: ['ROGAINE', 'ORIENT'],
         o_site: '250705_bn',
         bulletin: 'https://o-site.spb.ru/_races/250705_bn/250706_info.pdf',
+        split: ['https://o-site.spb.ru/_races/250705_bn/250705_res.htm', 'https://o-site.spb.ru/_races/250705_bn/250706_res.htm'],
         orgeo: ['michura_middle', 'michura_rog_2025'],
         endReg: '2025-07-05 23:00',
-        res: ['https://o-site.spb.ru/_races/250705_bn/250705_res.htm','https://o-site.spb.ru/_races/250705_bn/250706_res.htm'],
         o_gps: 23067,
         map: 'michurinskoe_2022',
         owner: 'WN'
@@ -1731,6 +1902,7 @@ let events2025 = [
         name: 'Летнее Первенство Белых Ночей',
         o_site: '250712_bn',
         bulletin: 'https://o-site.spb.ru/_races/250712_bn/250712_info.pdf',
+        split: ['https://o-site.spb.ru/_races/250712_bn/250712_res.htm', 'https://o-site.spb.ru/_races/250712_bn/250713_res.htm'],
         orgeo: 44811,
         endReg: '2025-07-11 20:00',
         reskeep: [
@@ -1749,6 +1921,8 @@ let events2025 = [
         name: 'Dлительная серия №5',
         o_site: '250712_Dlit_5',
         bulletin: 'https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_inf1.pdf',
+        res: 'https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_result.htm',
+        split: 'https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_split.htm',
         orgeo: 44871,
         endReg: '2025-07-11 22:00',
         owner: 'DLITELNY',
@@ -1763,6 +1937,8 @@ let events2025 = [
         name: 'Dлительная серия №6',
         o_site: '250713_Dlit_6',
         bulletin: 'https://o-site.spb.ru/_races/250713_Dlit_6/250713_Dlit6_inf1.pdf',
+        res: 'https://o-site.spb.ru/_races/250713_Dlit_6/250713_Dlit6_result.htm',
+        split: 'https://o-site.spb.ru/_races/250713_Dlit_6/250713_Dlit6_split.htm',
         orgeo: 44872,
         endReg: '2025-07-12 22:00',
         o_gps: 23094,
@@ -1797,6 +1973,7 @@ let events2025 = [
         start: 'PERSPEKTIVA',
         o_site: '250720_p',
         bulletin: 'https://o-site.spb.ru/_races/250720_p/250720_info1.pdf',
+        split: 'https://o-site.spb.ru/_races/250720_p/250720_Split-1.htm',
         orgeo: 45019,
         endReg: '2025-07-18 23:55',
         o_gps: 23126,
@@ -1919,6 +2096,8 @@ let events2025 = [
         coord: [60.387558, 30.286098],
         o_site: '250809_history',
         bulletin: 'https://o-site.spb.ru/_races/250809_history/250809_info2_history.pdf',
+        res: 'https://o-site.spb.ru/_races/250809_history/250908_Results_3.pdf',
+        split: 'https://o-site.spb.ru/_races/250809_history/250809_splits_3.htm',
         orgeo: 44975,
         endReg: '2025-08-06 23:55',
         o_gps: 23203,
@@ -1933,7 +2112,7 @@ let events2025 = [
         o_site: '25080910',
         orgeo: [45300, 45301],
         bulletin: 'https://o-site.spb.ru/_races/25080910/25080910_info-2.pdf',
-        res: ['https://o-site.spb.ru/_races/25080910/250809_split.htm','https://o-site.spb.ru/_races/25080910/250810_split.htm'],
+        split: ['https://o-site.spb.ru/_races/25080910/250809_split.htm', 'https://o-site.spb.ru/_races/25080910/250810_split.htm'],
         reskeep: [752, 753],
         start: 'YM_CUP',
         map: 'pervomayskoe_2021',
@@ -1949,6 +2128,8 @@ let events2025 = [
         fmt: 'масстарт',
         o_site: '250810',
         bulletin: 'https://o-site.spb.ru/_races/250810/250810_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/250810/250810_ofres.pdf', 'https://o-site.spb.ru/_races/250810/20250810_result.htm'],
+        split: 'https://o-site.spb.ru/_races/250810/20250810_split.htm',
         o_reg: 1691,
         map: 'pukhtolova_gora_velo_2025'
     },
@@ -1962,6 +2143,7 @@ let events2025 = [
         type: 'ROGAINE',
         link: 'https://hardadventure.ru/swamp2025',
         res: 'https://hardrogaine.ru/2025/HR_Swamp_results.htm',
+        split: 'https://hardrogaine.ru/2025/HR_Swamp_splits.htm',
         o_gps: 23251,
         photo: [
             'https://vk.com/album-163764238_308306673',
@@ -1999,6 +2181,8 @@ let events2025 = [
         orgeo: [45172, 45167],
         endReg: '2025-08-21 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/45167_6b47f32086.pdf',
+        res: ['https://o-site.spb.ru/_races/250823-24/250823_relay.htm', 'https://o-site.spb.ru/_races/250823-24/250824_result.htm'],
+        split: ['https://o-site.spb.ru/_races/250823-24/250824_split_kval.htm', 'https://o-site.spb.ru/_races/250823-24/250824_split.htm'],
         video: [
             'https://www.youtube.com/watch?v=c1z6ygtj6tQ',
             'https://www.youtube.com/watch?v=7R8INV1bLhQ'
@@ -2015,6 +2199,7 @@ let events2025 = [
         name: 'Tokma-maps',
         o_site: '250824_Tokma',
         bulletin: 'https://o-site.spb.ru/_races/250824_Tokma/250824_info-2.pdf',
+        split: 'https://o-site.spb.ru/_races/250824_Tokma/split.htm',
         o_reg: 1690,
         o_gps: 23280,
         video: 'https://vk.com/video7973032_456239601',
@@ -2053,6 +2238,8 @@ let events2025 = [
         name: 'Отборочный старт Центра «Академия талантов»',
         o_site: '250830_AT',
         bulletin: 'https://o-site.spb.ru/_races/250830_AT/250830_info-1.pdf',
+        res: 'https://o-site.spb.ru/_races/250830_AT/250830_.itog.pdf',
+        split: 'https://o-site.spb.ru/_races/250830_AT/250830_split.htm',
         o_reg: 1693,
         reskeep: 785,
         map: 'pukhtolova_gora_2025',
@@ -2087,6 +2274,7 @@ let events2025 = [
         name: 'Васкеловская средняя',
         o_site: '250830_bn',
         bulletin: 'https://o-site.spb.ru/_races/250830_bn/250830_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250830_bn/250830_res.htm',
         orgeo: 'vaskelovo_middle',
         endReg: '2025-08-29 20:00',
         reskeep: 786,
@@ -2102,6 +2290,8 @@ let events2025 = [
         fmt: 'эстафета 2х',
         o_site: '250831_ch',
         bulletin: 'https://o-site.spb.ru/_races/250831_ch/250831_info_2_.pdf',
+        res: ['https://o-site.spb.ru/_races/250831_ch/250831_ofprot.pdf', 'https://o-site.spb.ru/_races/250831_ch/250831_res.htm'],
+        split: 'https://o-site.spb.ru/_races/250831_ch/250831_split.htm',
         o_reg: 1692,
         o_gps: 23330,
         reskeep: [
@@ -2134,6 +2324,7 @@ let events2025 = [
         start: 'KBN',
         o_site: '250906_bn',
         bulletin: 'https://o-site.spb.ru/_races/250906_bn/250906_info.pdf',
+        split: 'https://o-site.spb.ru/_races/250906_bn/250906_res.htm',
         orgeo: 45955,
         endReg: '2025-09-05 20:00',
         o_gps: 23350,
@@ -2153,6 +2344,12 @@ let events2025 = [
         o_site: 'lo_kirovsk_2025',
         orgeo: 'sprint_kirovsk_070925',
         endReg: '2025-09-04',
+        res: [
+            'https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_off_perv.pdf',
+            'https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_off_champ.pdf',
+            'https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_res.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_split.htm',
         photo: [
             'https://vk.com/album-201330282_308352430',
             'https://disk.yandex.ru/d/IY8hUtWo4dbUEQ'
@@ -2189,6 +2386,7 @@ let events2025 = [
         o_site: '25_KS_a',
         orgeo: 46055,
         endReg: '2025-09-11 11:00',
+        split: 'https://o-site.spb.ru/_races/25_KS_a/ResultList.htm',
         info: 'Карта Бабочка',
         map: 'toksovo_malinovaya_gora_2018'
     },
@@ -2222,6 +2420,8 @@ let events2025 = [
         type: 'VELO',
         o_site: '250913_velo',
         bulletin: 'https://o-site.spb.ru/_races/250913_velo/250913_info3.pdf',
+        res: ['https://o-site.spb.ru/_races/250913_velo/250913_ofres.pdf', 'https://o-site.spb.ru/_races/250913_velo/250913%20res.pdf'],
+        split: 'https://o-site.spb.ru/_races/250913_velo/250913_split.htm',
         o_reg: 1694,
         map: 'silande_velo_2025'
     },
@@ -2261,6 +2461,8 @@ let events2025 = [
         coord: [59.732956, 30.593126],
         o_site: '250914_kolp',
         bulletin: 'https://o-site.spb.ru/_races/250914_kolp/250914_info.pdf',
+        res: 'https://o-site.spb.ru/_races/250914_kolp/250914_results.htm',
+        split: 'https://o-site.spb.ru/_races/250914_kolp/250914_splits.htm',
         orgeo: 45523,
         endReg: '2025-09-11 15:30',
         map: 'kolpino_chuhonka_2020'
@@ -2275,6 +2477,8 @@ let events2025 = [
         coord: [60.230106, 30.035511],
         o_site: '250914_ch',
         bulletin: 'https://o-site.spb.ru/_races/250914_ch/250914_info-2.pdf',
+        res: ['https://o-site.spb.ru/_races/250914_ch/250914-res-of.pdf', 'https://o-site.spb.ru/_races/250914_ch/250914_res.htm'],
+        split: 'https://o-site.spb.ru/_races/250914_ch/250914_split.htm',
         orgeo: 45841,
         o_reg: 1695,
         reskeep: 796,
@@ -2300,6 +2504,7 @@ let events2025 = [
         place: 'Выборгский р-он, шк №161',
         name: 'Спортивное ориентирование - в школу, №58',
         o_site: '250917',
+        res: ['https://o-site.spb.ru/_races/250917/250917_offrezLab.pdf', 'https://o-site.spb.ru/_races/250917/250917_offrezsprint.pdf'],
         photo: 'http://vk.com/album-230167293_311078726',
         start: 'SCHOOL',
         map: 'school_161_2025'
@@ -2314,6 +2519,7 @@ let events2025 = [
         o_site: '25_KS_a',
         orgeo: 46308,
         endReg: '2025-09-18 12:00',
+        split: 'https://o-site.spb.ru/_races/25_KS_a/1.htm',
         map: 'toksovo_oz_svetloe_2017'
     },
     {
@@ -2341,7 +2547,8 @@ let events2025 = [
         orgeo: 39879,
         endReg: '2025-09-19 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/39879_4a12f4a56b.pdf',
-        res: 'https://vk.com/wall-31941981_4738',
+        res: ['https://vk.com/wall-31941981_4738', 'https://o-site.spb.ru/_races/250920R/2509205R_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/250920R/250920R_split.htm',
         photo: 'https://vk.com/album-31941981_308581632',
         video: 'https://vk.com/video-31941981_456239087',
         o_gps: 23457,
@@ -2369,6 +2576,8 @@ let events2025 = [
         coord: [59.983475, 30.685045],
         o_site: '250920',
         bulletin: 'https://o-site.spb.ru/_races/250920/250920_info1.pdf',
+        res: 'https://o-site.spb.ru/_races/250920/250920_res.pdf',
+        split: 'https://o-site.spb.ru/_races/250920/250920_split.htm',
         orgeo: 46223,
         endReg: '2025-09-18 23:55',
         photo: 'https://vk.com/album-128591100_308572316',
@@ -2404,6 +2613,8 @@ let events2025 = [
         name: 'Гран-при Владимира Алексеева',
         o_site: '250921',
         bulletin: 'https://o-site.spb.ru/_races/250921/250921_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/250921/250921_resof_FM.pdf', 'https://o-site.spb.ru/_races/250921/250921_res_of%20LO.pdf'],
+        split: ['https://o-site.spb.ru/_races/250921/split1.htm', 'https://o-site.spb.ru/_races/250921/split2.htm'],
         orgeo: 'alekseeva2025',
         endReg: '2025-09-17 19:00',
         o_gps: {
@@ -2451,6 +2662,7 @@ let events2025 = [
         place: 'Кировский р-он, шк №221',
         name: 'Спортивное ориентирование - в школу, №59',
         o_site: '250923',
+        res: ['https://o-site.spb.ru/_races/250923/250923_offrezLab.pdf', 'https://o-site.spb.ru/_races/250923/250923_offrezsprint.pdf'],
         photo: 'https://vk.com/album-230167293_311153204',
         map: 'school_221_2025',
         start: 'SCHOOL'
@@ -2472,6 +2684,7 @@ let events2025 = [
         place: 'Фрунзенский р-он, шк №303',
         name: 'Спортивное ориентирование - в школу, №60',
         o_site: '250924',
+        res: ['https://o-site.spb.ru/_races/250924/250924_offrezLab.pdf', 'https://o-site.spb.ru/_races/250924/250924_offrezsprint.pdf'],
         photo: 'https://vk.com/album-230167293_311165957',
         map: 'school_303_2016',
         start: 'SCHOOL'
@@ -2528,6 +2741,8 @@ let events2025 = [
         o_site: '250927_Zerk',
         o_reg: [1697, 1698],
         bulletin: 'https://o-site.spb.ru/_races/250927_Zerk/250927_info1-2.pdf',
+        res: ['https://o-site.spb.ru/_races/250927_Zerk/250926_res-of.pdf', 'https://o-site.spb.ru/_races/250927_Zerk/250927_res-of.pdf'],
+        split: ['https://o-site.spb.ru/_races/250927_Zerk/250926_SPLIT.htm', 'https://o-site.spb.ru/_races/250927_Zerk/250927_split.htm'],
         photo: 'https://vk.com/album-230167293_311263696',
         map: 'zerkalny_2002',
         o_gps: {
@@ -2543,6 +2758,7 @@ let events2025 = [
         name: 'Памяти Димы Фатидинова',
         o_site: '250927',
         bulletin: 'https://o-site.spb.ru/_races/250927/250925_Info1.pdf',
+        split: 'https://o-site.spb.ru/_races/250927/250927_split.htm',
         o_gps: 23487,
         orgeo: 45984,
         endReg: '2025-09-25 23:55',
@@ -2586,6 +2802,8 @@ let events2025 = [
         coord: [60.24202, 29.133184],
         o_site: '250928_MY',
         bulletin: 'https://o-site.spb.ru/_races/250928_MY/250928_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/250928_MY/250928_resof.pdf',
+        split: 'https://o-site.spb.ru/_races/250928_MY/250928_split.htm',
         orgeo: 46727,
         o_reg: 1696,
         reskeep: 800,
@@ -2627,6 +2845,7 @@ let events2025 = [
         o_site: '25_KS_a',
         orgeo: 46828,
         endReg: '2025-10-02 12:00',
+        split: 'https://o-site.spb.ru/_races/25_KS_a/251002_split.htm',
         map: 'sertolovo_2016'
     },
     {
@@ -2693,6 +2912,7 @@ let events2025 = [
         o_site: '25_KS_a',
         orgeo: 46972,
         endReg: '2025-10-09 12:00',
+        split: 'https://o-site.spb.ru/_races/25_KS_a/251009_split.htm',
         map: 'shuvalovsky_rogaine_2024'
     },
     {
@@ -2704,6 +2924,7 @@ let events2025 = [
         name: 'Легенда осени',
         o_site: '251011',
         bulletin: 'https://o-site.spb.ru/_races/251011/251011_info.pdf',
+        res: 'https://o-site.spb.ru/_races/251011/251011_offrezPech.pdf',
         orgeo: 'legendaoseni25',
         endReg: '2025-10-09 00:00',
         map: 'polyustrovsky_2022'
@@ -2730,6 +2951,8 @@ let events2025 = [
         fmt: 'ночная эстафета',
         o_site: '251011_50',
         bulletin: 'https://o-site.spb.ru/_races/251011_50/251011_info_50_vyorst_2025.pdf',
+        res: 'https://o-site.spb.ru/_races/251011_50/251011_50V_result.htm',
+        split: 'https://o-site.spb.ru/_races/251011_50/251011_50V_split.htm',
         reg: 'https://sportident.online/entry/?id=6732',
         o_gps: {
             'М1': 23623,
@@ -2756,6 +2979,8 @@ let events2025 = [
         fmt: 'детская эстафета',
         o_site: '251011_50',
         bulletin: 'https://o-site.spb.ru/_races/251011_50/251011_info_50_vyorst_2025.pdf',
+        res: 'https://o-site.spb.ru/_races/251011_50/251012_5V_result.htm',
+        split: ['https://o-site.spb.ru/_races/251011_50/251012_5V_split.htm', 'https://o-site.spb.ru/_races/251011_50/251012_tren_split.htm'],
         reg: 'http://sportident.online/entry/?id=6733',
         photo: [
             'https://byzinaphoto.ru/disk/12-10-2025-50-vyorst-deti-llk1dm',
@@ -2788,6 +3013,7 @@ let events2025 = [
         type: 'ROGAINE',
         o_site: '251011R',
         bulletin: 'https://o-site.spb.ru/_races/251011R/251011R_info2.pdf',
+        split: 'https://o-site.spb.ru/_races/251011R/250111R_split.htm',
         orgeo: 39880,
         endReg: '2025-10-10 19:00',
         map: 'kavgolovo_2017',
@@ -2803,6 +3029,8 @@ let events2025 = [
         type: 'VELO',
         o_site: '251011_velo',
         bulletin: 'https://o-site.spb.ru/_races/251011_velo/251011_info.pdf',
+        res: 'https://o-site.spb.ru/_races/251011_velo/251011_ofrez.pdf',
+        split: 'https://o-site.spb.ru/_races/251011_velo/251011_spl.htm',
         o_reg: 1701,
         photo: [
             'https://cloud.mail.ru/public/7u19/u2oH4pEz4',
@@ -2819,6 +3047,7 @@ let events2025 = [
         name: 'Легенда осени',
         o_site: '251011',
         bulletin: 'https://o-site.spb.ru/_races/251011/251011_info.pdf',
+        res: 'https://o-site.spb.ru/_races/251011/251011_offrezPech.pdf',
         orgeo: 'legendaoseni25',
         endReg: '2025-10-09 00:00',
         map: 'polyustrovsky_2022'
@@ -2891,6 +3120,8 @@ let events2025 = [
         o_site: '251019_ZO',
         orgeo: 47267,
         bulletin: 'https://o-site.spb.ru/_races/251019_ZO/251019-info-3.pdf',
+        res: ['https://o-site.spb.ru/_races/251019_ZO/251019_res_of_ZO.pdf', 'https://o-site.spb.ru/_races/251019_ZO/251019_resof.pdf'],
+        split: ['https://o-site.spb.ru/_races/251019_ZO/251018_split.htm', 'https://o-site.spb.ru/_races/251019_ZO/251019_split.htm'],
         o_gps: {
             'Спринт': 23708,
             'Классика': 23707
@@ -2951,6 +3182,8 @@ let events2025 = [
         name: 'Памяти Зои Пятаковой',
         o_site: '251019_PZVP',
         bulletin: 'https://o-site.spb.ru/_races/251019_PZVP/251019_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/251019_PZVP/251019_rez.htm', 'https://o-site.spb.ru/_races/251019_PZVP/Of_protokol___.pdf'],
+        split: 'https://o-site.spb.ru/_races/251019_PZVP/251019_split.htm',
         orgeo: 46779,
         endReg: '2025-10-16 23:55',
         reskeep: 808,
@@ -3034,7 +3267,8 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_Kubok_D2Run_4_info1.pdf',
         orgeo: 47228,
         endReg: '2025-10-23 23:55',
-        res: 'https://t.me/dlitelnyy/355',
+        res: ['https://t.me/dlitelnyy/355', 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_result.htm'],
+        split: ['https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_tren_split.htm', 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_split.htm'],
         video: [
             'https://rutube.ru/video/216997ead3de6a02137df69df57f27b6/',
             'https://www.youtube.com/watch?v=1J4VobkEBK4'
@@ -3105,6 +3339,7 @@ let events2025 = [
         name: 'Петербургская осень',
         o_site: '251026',
         bulletin: 'https://o-site.spb.ru/_races/251026/Info_PetOs1_251026.pdf',
+        split: 'https://o-site.spb.ru/_races/251026/251026_split_osen.htm',
         o_reg: 1702,
         o_gps: {
             'М16/50/55,Ж18/40': 23751,
@@ -3128,6 +3363,8 @@ let events2025 = [
         name: 'Чемпионат СПб среди ВУЗов',
         start: 'SPB_CHAMP',
         o_site: '251026_St',
+        res: ['https://o-site.spb.ru/_races/251026_St/251026_res_s.pdf', 'https://o-site.spb.ru/_races/251026_St/251026_res_team1.pdf'],
+        split: 'https://o-site.spb.ru/_races/251026_St/251026_split_student.htm',
         o_reg: 1704,
         map: 'krivko_2021',
         reskeep: 814
@@ -3141,6 +3378,8 @@ let events2025 = [
         o_site: '251102_univerliga',
         orgeo: 47397,
         endReg: '2025-10-30 13:35',
+        res: ['https://o-site.spb.ru/_races/251102_univerliga/251102_univerliga_team_result.pdf', 'https://o-site.spb.ru/_races/251102_univerliga/251102_univerliga_result.htm'],
+        split: 'https://o-site.spb.ru/_races/251102_univerliga/251102_univerliga_split.htm',
         photo: [
             'https://vk.com/album-230167293_311600115',
             'https://disk.yandex.ru/d/iI6nAlnk4E5Yjw'
@@ -3171,6 +3410,7 @@ let events2025 = [
         name: 'Агалатовская средняя',
         o_site: '251103_bn',
         bulletin: 'https://o-site.spb.ru/_races/251103_bn/251103_info.pdf',
+        split: 'https://o-site.spb.ru/_races/251103_bn/251103_res.htm',
         orgeo: 47191,
         endReg: '2025-11-02 22:00',
         o_gps: 23804,
@@ -3186,6 +3426,8 @@ let events2025 = [
         coord: [60.6222, 29.909517],
         o_site: '251104_OM',
         bulletin: 'https://o-site.spb.ru/_races/251104_OM/Info1_OM_041125.pdf',
+        res: 'https://o-site.spb.ru/_races/251104_OM/251104_rezy.htm',
+        split: 'https://o-site.spb.ru/_races/251104_OM/251104_split.htm',
         orgeo: 47611,
         o_reg: 1703,
         o_gps: {
@@ -3223,6 +3465,8 @@ let events2025 = [
         coord: [60.456219, 30.287008],
         o_site: '251108R',
         bulletin: 'https://o-site.spb.ru/_races/251108R/251108R_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/251108R/251108R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/251108R/251108R_split.htm',
         orgeo: 39881,
         endReg: '2025-11-07 19:00',
         o_gps: 23833,
@@ -3239,6 +3483,7 @@ let events2025 = [
         coord: [60.416359, 30.328569],
         o_site: '251109',
         bulletin: 'https://o-site.spb.ru/_races/251109/251109_info1.pdf',
+        split: 'https://o-site.spb.ru/_races/251109/251109_split.htm',
         publish: 'https://o-site.spb.ru/race.php?id=251109',
         orgeo: 47234,
         endReg: '2025-11-06 23:55',
@@ -3323,6 +3568,7 @@ let events2025 = [
         name: 'Тренировка от Феникса',
         o_site: '251116_feniks',
         bulletin: 'https://o-site.spb.ru/_races/251116_feniks/251116_info.pdf',
+        split: 'https://o-site.spb.ru/_races/251116_feniks/251116%20split.htm',
         orgeo: 47763,
         endReg: '2025-11-15 13:00',
         o_gps: 23863,
@@ -3375,6 +3621,7 @@ let events2025 = [
         name: 'Тренировочный старт',
         o_site: '251122',
         bulletin: 'https://o-site.spb.ru/_races/251122/251122-tren2.pdf',
+        res: 'https://o-site.spb.ru/_races/251122/251122_res.pdf',
         o_reg: 1706,
         owner: 'VYBORG',
         map: 'vyborg_saymenskie_dachi_2013'
@@ -3398,6 +3645,8 @@ let events2025 = [
         fmt: 'спринт',
         o_site: '251123_ST',
         bulletin: 'https://o-site.spb.ru/_races/251123_ST/251123_info-2.pdf',
+        res: ['https://o-site.spb.ru/_races/251123_ST/251123_of_res.pdf', 'https://o-site.spb.ru/_races/251123_ST/251123_lab_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/251123_ST/split.htm',
         o_reg: 1705,
         o_gps: {
             'М21': 23897,
@@ -3448,6 +3697,12 @@ let events2025 = [
         name: 'День матери',
         o_site: '251129',
         bulletin: 'https://o-site.spb.ru/_races/251129/251129_iB.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/251129/251129_offrezPech.pdf',
+            'https://o-site.spb.ru/_races/251129/251129_rez.htm',
+            'https://o-site.spb.ru/_races/251129/251129_semrez.pdf'
+        ],
+        split: 'https://o-site.spb.ru/_races/251129/251129_split.htm',
         orgeo: 'dm25',
         endReg: '2025-11-26 00:00',
         o_gps: {
@@ -3467,6 +3722,7 @@ let events2025 = [
         name: 'Токсовская классика',
         o_site: '251129_bn',
         bulletin: 'https://o-site.spb.ru/_races/251129_bn/251129_info.pdf',
+        split: 'https://o-site.spb.ru/_races/251129_bn/251129_res.htm',
         orgeo: 'malina',
         endReg: '2025-11-28 20:00',
         o_gps: 23918,
@@ -3541,6 +3797,8 @@ let events2025 = [
         name: 'НатАлка',
         o_site: '2025_Orientir',
         bulletin: 'https://o-site.spb.ru/_races/2025_Orientir/Info_301125.pdf',
+        res: 'https://o-site.spb.ru/_races/2025_Orientir/Res_301125.htm',
+        split: 'https://o-site.spb.ru/_races/2025_Orientir/Split_301125.htm',
         publish: 'https://o-site.spb.ru/race.php?id=2025_Orientir',
         o_reg: 1708,
         o_gps: 23924,
@@ -3565,7 +3823,8 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251206_Dlit_11/251206_Dlit11_info1.pdf',
         orgeo: 48224,
         endReg: '2025-12-05 21:00',
-        res: 'https://t.me/dlitelnyy/404',
+        res: ['https://t.me/dlitelnyy/404', 'https://o-site.spb.ru/_races/251206_Dlit_11/251206_Dlit11_result.htm'],
+        split: 'https://o-site.spb.ru/_races/251206_Dlit_11/251206_Dlit11_split.htm',
         map: 'shuvalovsky_rogaine_2024',
         owner: 'DLITELNY',
         reskeep: 827
@@ -3622,6 +3881,7 @@ let events2025 = [
         name: 'Кавголовская классика',
         o_site: '251207_bn',
         bulletin: 'https://o-site.spb.ru/_races/251207_bn/251207_info.pdf',
+        split: 'https://o-site.spb.ru/_races/251207_bn/251207_res.htm',
         orgeo: 'kavgolovo_middle_2025',
         endReg: '2025-12-06 20:00',
         map: 'kavgolovo_old_ski_track_2023',
@@ -3646,6 +3906,8 @@ let events2025 = [
         name: 'Длительная серия №12',
         o_site: '251211_Dlit_12',
         bulletin: 'https://o-site.spb.ru/_races/251211_Dlit_12/251211_Dlit12_info1.pdf',
+        res: 'https://o-site.spb.ru/_races/251211_Dlit_12/251211_Dlit12_result.htm',
+        split: 'https://o-site.spb.ru/_races/251211_Dlit_12/251211_Dlit12_split.htm',
         orgeo: 48415,
         endReg: '2025-12-11 12:00',
         map: 'sosnovka_2024',
@@ -3661,6 +3923,7 @@ let events2025 = [
         coord: [60.121532, 30.419151],
         o_site: '251213_bn',
         bulletin: 'https://o-site.spb.ru/_races/251213_bn/251213_info.pdf',
+        split: 'https://o-site.spb.ru/_races/251213_bn/251213_res.htm',
         orgeo: 'mistolovo',
         endReg: '2025-12-12 20:00',
         o_gps: 23960,
@@ -3710,6 +3973,8 @@ let events2025 = [
         coord: [60.009998, 30.355232],
         o_site: '251214_ST',
         bulletin: 'https://o-site.spb.ru/_races/251214_ST/251214_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/251214_ST/251214%20_ofrez_comp3.pdf', 'https://o-site.spb.ru/_races/251214_ST/251214_lab_res.htm'],
+        split: 'https://o-site.spb.ru/_races/251214_ST/251214_split.htm',
         orgeo: 48536,
         o_reg: 1709,
         o_gps: {
@@ -3780,6 +4045,8 @@ let events2025 = [
         name: 'Приз Деда Мороза',
         o_site: '2512321',
         bulletin: 'https://o-site.spb.ru/_races/2512321/251221_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/2512321/251221_res_of.pdf',
+        split: 'https://o-site.spb.ru/_races/2512321/SPLIT.htm',
         o_reg: 1707,
         photo: 'https://vk.ru/album-196511971_309604407',
         o_gps: 23986,
@@ -3804,6 +4071,8 @@ let events2025 = [
         name: 'Длительная серия №15',
         o_site: '251227_Dlit_15',
         bulletin: 'https://o-site.spb.ru/_races/251227_Dlit_15/251227_Dlit15_info1.pdf',
+        res: 'https://o-site.spb.ru/_races/251227_Dlit_15/251227_Dlit15_result.htm',
+        split: 'https://o-site.spb.ru/_races/251227_Dlit_15/251227_Dlit15_split.htm',
         orgeo: 48742,
         endReg: '2025-12-26 20:00',
         reskeep: 835,
@@ -3823,6 +4092,8 @@ let events2025 = [
         publish: 'https://o-site.spb.ru/race.php?id=251228_markir',
         o_site: '251228_markir',
         bulletin: 'https://o-site.spb.ru/_races/251228_markir/28122025_markir_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/251228_markir/251228_results_2.htm',
+        split: 'https://o-site.spb.ru/_races/251228_markir/251228_splits_2.htm',
         orgeo: 48645,
         endReg: '2025-12-26 11:00',
         photo: 'https://vk.ru/album-220245153_312176887',

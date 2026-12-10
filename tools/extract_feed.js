@@ -367,8 +367,9 @@ function regIcon(url) {
  * Иконка сервиса результатов. У O-Site для результатов — значок с «R»
  * (o-site-r.gif, как в SERVICES), обычный o-site.gif — для страниц сайта.
  */
-function resIcon(url) {
+function resIcon(url, split) {
     if (url.includes('orgeo')) return 'orgeo.webp';
+    if (split && url.includes('o-site')) return 'o-site-s.gif';
     if (url.includes('o-site')) return 'o-site-r.gif';
     if (url.includes('o-time')) return 'otime.webp';
     if (url.includes('multsport')) return 'multsport.webp';
@@ -640,7 +641,7 @@ function buildLinks(evt) {
     }
     // Сплиты — любые сервисы и файлы; значок — как у результатов.
     for (const sp of asArray(evt.split)) {
-        add({ kind: 'split', label: splitLabel(sp), url: sp, icon: resIcon(String(sp)) });
+        add({ kind: 'split', label: splitLabel(sp), url: sp, icon: resIcon(String(sp), true) });
     }
     for (const r of asArray(evt.reskeep)) {
         add({ kind: 'reskeep', label: 'Reskeep', url: RESKEEP_PREFIX + r, icon: 'r-k.gif' });
