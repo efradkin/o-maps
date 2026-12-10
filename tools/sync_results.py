@@ -22,9 +22,9 @@ sync_results.py — ссылки на результаты и сплиты в з
    не распухает: локальные пути в записи не пишутся, а собираются в указатель
    external/results/records.json (см. ниже).
 4. Подхватывает файлы, скачанные вручную (external/results/manual, см. ниже).
-5. orgeo: для записей с событием orgeo.ru — поле orgeo (номер или псевдоним) или ссылка
-   в reg, link, res, split на любую вкладку страницы события: event/41230, event/info/41230,
-   event/participants/41230, live/#/41230/2, или по псевдониму: event/blacksea2025 — скачивает
+5. orgeo: для записей со ссылкой на событие orgeo.ru (в reg, link, res — на любую
+   вкладку страницы события: event/41230, event/info/41230, event/participants/41230,
+   live/#/41230/2, или по псевдониму: event/blacksea2025) скачивает
    онлайн-результаты каждого дня — JSON трансляции (результаты и сплиты) и
    Excel-выгрузку — в external/results/orgeo.ru/<номер события>/<день>_<дата>.json
    и .xlsx (дата — из программы на странице события; если её там нет, имя без
@@ -326,7 +326,8 @@ import fill_ogps as OG          # noqa: E402  токены слов, прогр�
 import fill_bulletins as FB     # noqa: E402  запись calendar-*.js, node --check
 import sync_calendar as SC      # noqa: E402  разбор и правка записей календаря
 
-CLF_VERSION = 5                 # версия правил классификации: при смене файлы хранилища пересматриваются
+SFR_JS_CLF = 7                  # с этой версии читаются SFR event centre (таблица в JS) и сжатый SportOrg
+CLF_VERSION = 7                 # версия правил классификации: при смене файлы хранилища пересматриваются
 F_RES, F_SPLIT = 'res', 'split'
 MANUAL = 'manual'               # подкаталог хранилища для файлов, скачанных вручную
 SOURCES = ['res', 'osite', 'link', 'reskeep', 'orgeo']
@@ -358,7 +359,7 @@ KIND_RU = {'split': 'сплиты', 'res': 'результаты', 'mixed': 'р�
            'dead': 'недоступен'}
 
 # куда вставлять новые поля существующей записи (первое найденное, как в sync_calendar)
-_TAIL = ['bulletin', 'endReg', 'reg', 'orgeo', 'o_site', 'link', 'coord', 'fmt', 'type', 'place', 'name']
+_TAIL = ['bulletin', 'endReg', 'reg', 'o_site', 'link', 'coord', 'fmt', 'type', 'place', 'name']
 SC.ANCHORS[F_RES] = _TAIL
 SC.ANCHORS[F_SPLIT] = [F_RES] + _TAIL
 
@@ -1114,6 +1115,24 @@ LABEL_DATE = re.compile(r'(?<![\d.])(\d{1,2})\.(\d{1,2})(?:\.(\d{4}|\d{2}))?\.?(
 DAYS_HEAD = re.compile(r'(?:\d\s*[-‑]?\s*(?:й\s*)?(?:день|этап|day|stage)\b.*){2,}', re.I | re.S)
 
 
+PERSON_ROW = re.compile(r'\s*\d{1,4}\s+\D')       # «1 Иванова Евгения … 19.12.1996 МС 0:27:58 1»
+
+
+def head_dates(heads, rows, first):
+    """Даты события из заголовка протокола. В строках участников бывают даты рождения («1 Иванова
+    Евгения … 19.12.1996 МС 0:27:58 1»), их не берём: строки с временами ниже первой строки
+    участника и строки «номер, фамилия, дата». Шапку ищем в первых 80 строках: из PDF она иногда
+    приходит не первой, а после таблицы. Если дат всё равно много или они разбросаны по годам —
+    это даты рождения (участники без номера и времени): дату события по ним не узнать, даты нет."""
+    top = [r for i, r in enumerate(rows[:80]) if r.strip()
+           and (not TIME.search(r) or i < first < len(rows))
+           and not (PERSON_ROW.match(r) and D_NUM.search(r))]
+    days = text_dates((' '.join(heads[:6]) + ' ' + ' '.join(top))[:4000])
+    if len(days) > 4 or (days and (dt.date.fromisoformat(days[-1]) - dt.date.fromisoformat(days[0])).days > 60):
+        return []       # много дат или разброс по годам — это список участников, а не шапка
+    return days
+
+
 def judge_rows(rows, heads, fmt):
     """Сплиты или результаты — по строкам протокола."""
     counts = [len(TIME.findall(r)) for r in rows]
@@ -1129,7 +1148,7 @@ def judge_rows(rows, heads, fmt):
     m_head = len(HEAD_SFR.findall(body)) + len(HEAD_WO.findall(body))
     m_cell = len(CELL_PLACE.findall(body))
     words = bool(W_SPLIT.search(top))
-    kw = dict(title=title, dates=text_dates(top), n=n)
+    kw = dict(title=title, dates=head_dates(heads, rows, first), n=n)
     if W_START.search(top) and not re.search(r'результат|result', top, re.I):
         return verdict('other', fmt, 'high', 'стартовый протокол или список участников', **kw)
     if n < 3:
@@ -1170,6 +1189,71 @@ def judge_rows(rows, heads, fmt):
         return verdict('res', fmt, 'high' if med <= 3 else 'medium', **kw)
     kw['why'] = stat + '; смешанная картина'
     return verdict('res', fmt, 'low', **kw)
+
+
+SFR_DB = re.compile(r'\b(?:const|var|let)\s+db\s*=\s*"((?:[^"\\]|\\.)*)"')
+SFR_NAME = re.compile(r'\b(?:const|var|let)\s+eventName\s*=\s*"((?:[^"\\]|\\.)*)"')
+
+
+def _js_str(s):
+    try:
+        return json.loads('"%s"' % s)
+    except ValueError:
+        return s.replace('\\"', '"')
+
+
+def sfr_db(text):
+    """SFR event centre (2026-): таблицы рисует JavaScript из строки db — «группа|||…»: группы через
+    «|||», строки через «||», ячейки через «|». Разбираем её в строки и судим как обычный протокол."""
+    if not re.search(r'SFR event centre|sportsystem\.ru', text, re.I):
+        return None
+    m = SFR_DB.search(text)
+    if not m:
+        return None
+    db = _js_str(m.group(1))
+    heads, rows = [], []
+    nm = SFR_NAME.search(text)
+    if nm:
+        heads.append(' '.join(html.unescape(_js_str(nm.group(1))).split()))
+    for g in db.split('|||'):
+        parts = [x for x in g.split('||') if x.strip()]
+        if not parts:
+            continue
+        rows.append(parts[0].split('|')[0])                       # название группы
+        for r in parts[1:]:
+            cells = [' '.join(html.unescape(re.sub(r'<br\s*/?>|<[^>]+>', ' ', c)).split()) for c in r.split('|')]
+            rows.append(' \t '.join(cells))
+    if not rows:
+        return None
+    return judge_rows(rows, heads, 'sfr-js')
+
+
+SPORTORG_PACKED = re.compile(r'\bvar\s+race\s*=\s*["\']([A-Za-z0-9+/=\s]{100,})["\']')
+
+
+def sportorg_packed(text):
+    """SportOrg (2026-): данные забега сжаты — var race = "H4sI…" (gzip + base64), страница
+    распаковывает их в браузере. Распаковываем сами и считаем участников и отсечки."""
+    m = SPORTORG_PACKED.search(text)
+    if not m or not re.search(r'sportorg', text, re.I):
+        return None
+    try:
+        import base64
+        import gzip
+        race = json.loads(gzip.decompress(base64.b64decode(re.sub(r'\s', '', m.group(1)))).decode('utf-8'))
+        results = race.get('results') or []
+        info = race.get('data') or {}
+    except Exception:
+        return verdict('unknown', 'sportorg-html', 'low', 'SportOrg: сжатые данные не распакованы')
+    n = len(results)
+    sp = sum(1 for r in results if isinstance(r, dict) and r.get('splits'))
+    toggle = 's_splits=1' in text            # шаблон «результаты»: сплиты — по галочке или ?s_splits=1
+    kind = ('mixed' if toggle else 'split') if sp else 'res'
+    why = ('SportOrg (сжатый): результатов %d, с отсечками %d' % (n, sp) +
+           ('; по умолчанию — результаты, сплиты — по адресу с ?s_splits=1' if toggle and sp else ''))
+    title = ' '.join(str(info.get('title') or '').split())[:160]
+    return verdict(kind, 'sportorg-html', 'high' if n else 'low', why, n=n, title=title,
+                   dates=text_dates(str(info.get('start_datetime') or '')))
 
 
 def analyse(data, name='', charset='', depth=0):
@@ -1239,6 +1323,9 @@ def analyse(data, name='', charset='', depth=0):
                            dates=text_dates(' '.join(re.findall(r'<Date>([^<]+)</Date>', text)[:3])))
         return verdict('other', 'xml', 'medium', 'XML, но не список результатов IOF')
     if kind == 'html':
+        packed = sportorg_packed(text)
+        if packed:
+            return packed
         if re.search(r'\bvar\s+race\s*=\s*\{', text) and re.search(r'sportorg|"persons"\s*:', text, re.I):
             sp = len(re.findall(r'"splits"\s*:\s*\[\s*\{', text))
             n = len(re.findall(r'"bib"\s*:', text))
@@ -1250,6 +1337,9 @@ def analyse(data, name='', charset='', depth=0):
             return verdict(kind, 'sportorg-html', 'high', why, n=n,
                            title=' '.join(html.unescape(tm.group(1)).split())[:160] if tm else '',
                            dates=text_dates(' '.join(re.findall(r'"start_datetime"\s*:\s*"([^"]+)"', text)[:1])))
+        sfr = sfr_db(text)
+        if sfr:
+            return sfr
         p = html_rows(text)
         fmt = ('sfr-html' if re.search(r'SFR event centre|sportsystem\.ru', text[:6000], re.I) else
                'winorient-html' if re.search(r'WinOrient', text[:6000], re.I) else
@@ -1585,6 +1675,9 @@ class Job:
         if (e.get('kind') == 'other' and not e.get('path') and e.get('clf') != CLF_VERSION
                 and not str(e.get('fmt', '')).endswith('html')):
             return True                                  # прежние правила не сохраняли такие файлы
+        if (e.get('kind') == 'other' and not e.get('path') and (e.get('clf') or 0) < SFR_JS_CLF
+                and str(e.get('fmt', '')).endswith('html')):
+            return True                                  # новый формат SFR (таблица в JS) раньше не читался
         return False
 
     def fetch_files(self, urls, label):
@@ -1891,10 +1984,20 @@ class Job:
         hits = [r for r in dated if any(ukey(u) == k for f in (F_RES, F_SPLIT) for u in self.urls(r, f))]
         if len(hits) == 1:
             return hits, 'ссылка уже в записи', ''
-        # 0. отказ — только по содержимому: даты в заголовке протокола есть, и ни одна не в датах записей;
+        # 0. дата в имени файла попадает в даты записей — содержимое не проверяем (в протоколе бывают
+        #    даты рождения участников, и шапку не всегда удаётся прочитать)
+        days = self.name_dates(c['url'])
+        hits = [r for d in days for r in cover([d])]
+        if hits:
+            recs, flag = self.best(list(dict.fromkeys(hits)), c['label'])
+            return recs, 'дата в имени файла', flag
+        # 0а. отказ — только по содержимому: даты в заголовке протокола есть, и ни одна не в датах записей;
         #    и по явно другому году в подписи («Результаты 2024» на странице старта 2025 года)
         e = self.entry(c['url'])
         content = [dt.date.fromisoformat(d) for d in (e or {}).get('dates', [])]
+        # дата намного (больше 2 лет) раньше записей — скорее дата рождения участника (протокол без
+        # даты в шапке, ЧиП с полными датами рождения), а не дата события: её не считаем
+        content = [d for d in content if (min(r.d0 for r in dated) - d).days <= 730]
         typo = ''
         if content and not any(cover([d]) for d in content):
             # опечатка в годе (протокол сделан по прошлогоднему шаблону): день и месяц совпадают с днём
@@ -1917,23 +2020,16 @@ class Job:
         if years and not years & own:
             return [], '', 'в подписи год %s, а у записей — %s' % (
                 ', '.join(map(str, sorted(years))), ', '.join(map(str, sorted(own))))
-        # 0а. «пара» ссылки из записи (сплиты к уже записанным результатам: …_5_.htm -> …_5_spl.htm) —
+        # 0б. «пара» ссылки из записи (сплиты к уже записанным результатам: …_5_.htm -> …_5_spl.htm) —
         #     та же запись
         pk = pair_key(c['url'])
         if pk:
             hits = [r for r in dated if any(pair_key(u) == pk for f in (F_RES, F_SPLIT) for u in self.urls(r, f))]
             if len(hits) == 1:
                 return hits, 'пара к ссылке в записи', typo
-        # 1. дата в имени файла — если попадает в даты записей; не попадает — имя не в счёт (бывают
-        #    опечатки: «240112_prot.zip» на странице старта 12.01.2025), решают другие признаки
-        days = self.name_dates(c['url'])
-        name_off = []
-        if days:
-            hits = [r for d in days for r in cover([d])]
-            if hits:
-                recs, flag = self.best(list(dict.fromkeys(hits)), c['label'])
-                return recs, 'дата в имени файла', '; '.join(x for x in (flag, typo) if x)
-            name_off = days
+        # 1. дата в имени файла не попала в даты записей (см. шаг 0) — имя не в счёт (бывают опечатки:
+        #    «240112_prot.zip» на странице старта 12.01.2025), решают другие признаки
+        name_off = self.name_dates(c['url'])
         days = self.label_dates(c['label'], dated)
         hits = [r for d in days for r in cover([d])]
         if hits:
@@ -2402,10 +2498,10 @@ class Job:
     # --- orgeo: онлайн-результаты (только локальные копии, в календарь не пишутся)
 
     def orgeo_groups(self):
-        """{номер события orgeo: [записи]} по полю orgeo и ссылкам reg, link, res, split всего календаря."""
+        """{номер события orgeo: [записи]} по ссылкам reg, link, res, split всего календаря."""
         groups = {}
         for r in self.cal.recs:
-            ids = {str(x) for x in SC.orgeo_refs_value(r.get('orgeo'))}
+            ids = set()
             for f in ('reg', 'link', F_RES, F_SPLIT):
                 for u in SC.aslist(r.get(f)):
                     if isinstance(u, str):

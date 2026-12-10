@@ -1980,6 +1980,10 @@ let events2026 = [
         link: ['https://o-nw.ru/kkp'],
         orgeo: 53603,
         reg: 'https://sportident.online/entry/?id=6852',
+        res: [
+            'https://o-site.spb.ru/_races/260616-21_KKP/260608_res_uts_kkp.html',
+            'https://o-site.spb.ru/_races/260616-21_KKP/260609_res_uts_kkp.html',
+        ],
         video: [
             'https://www.youtube.com/watch?v=0PsRgupRTQQ',
             'https://www.youtube.com/watch?v=SRoN5kj8OK4',
