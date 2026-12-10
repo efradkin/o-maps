@@ -312,6 +312,39 @@ def tokenize_js(source):
     return tokens
 
 
+ORGEO_EVENT_URL = 'https://orgeo.ru/event/'
+
+
+def orgeo_field_refs(tokens, j):
+    """Значение поля orgeo с токена j (число, строка или массив) -> номера/псевдонимы событий.
+    Поле хранит только номер события orgeo; проверяется страница https://orgeo.ru/event/<orgeo>.
+    Число токенизатор отдаёт по цифре (punct), поэтому цифры подряд склеиваются."""
+    refs, digits, depth, last = [], '', 0, None
+    while j < len(tokens):
+        kind, val, pos = tokens[j]
+        is_digit = kind == 'punct' and isinstance(val, str) and val.isdigit()
+        if digits and not (is_digit and last is not None and pos == last + 1):
+            refs.append(digits)
+            digits = ''
+        if is_digit:
+            digits += val
+            last = pos
+        elif kind == 'string' and isinstance(val, str) and val.strip():
+            refs.append(val.strip())
+        elif val == '[':
+            depth += 1
+        elif val == ']':
+            depth -= 1
+            if depth <= 0:
+                break
+        elif depth == 0 and val in (',', '}'):
+            break
+        j += 1
+    if digits:
+        refs.append(digits)
+    return list(dict.fromkeys(refs))
+
+
 def is_url_value(value):
     """True, если строковое значение начинается с http или www."""
     return isinstance(value, str) and value.strip().lower().startswith(('http', 'www'))
@@ -348,7 +381,9 @@ def extract_links(source):
         if is_record_property and is_property_key:
             key = token[1] if isinstance(token[1], str) else ''
             key = key.strip().lower()
-            if key:
+            if key == 'orgeo':
+                found.extend(('orgeo', ORGEO_EVENT_URL + ref) for ref in orgeo_field_refs(tokens, i + 2))
+            elif key:
                 collect_all_strings = key in RESULT_FIELDS
                 value_index = i + 2
 

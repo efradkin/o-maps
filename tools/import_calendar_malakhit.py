@@ -31,7 +31,7 @@ import_calendar_malakhit.py — импорт календаря клуба «М�
 Колонки документа -> поля записи:
     Дата                     -> date   (+ id MSK_YYYYMMDD_N)
     Место                    -> place  ("Название: Место" -> name + place)
-    Заявка                   -> reg
+    Заявка                   -> reg (ссылка на событие orgeo -> orgeo: номер или псевдоним)
     Информационный бюллетень -> bulletin
     Точка старта             -> coord  (только координаты, без ссылки на карту)
     Сплиты                   -> res
@@ -41,16 +41,17 @@ import_calendar_malakhit.py — импорт календаря клуба «М�
 информационного бюллетеня (отключается ключом --no-bulletins).
 
 Сопоставление с существующими записями: запись с тем же owner MLKHT и той же
-датой, запись с той же ссылкой на заявку или Orgeo в reg/link, либо запись
+датой, запись с той же ссылкой на заявку или тем же событием Orgeo (поле orgeo,
+старая ссылка в reg/link), либо запись
 той же даты с start MSK_MALAKHIT и совпадающим местом/близкими координатами.
 Также учитываются записи без owner со словом «Малахит» в названии или месте.
-У найденной записи обновляются reg/bulletin/coord/res/owner (только непустыми значениями из документа);
-ссылки reg объединяются с уже имеющимися, а не заменяют их. Ссылки Orgeo из
-link переносит в reg основной sync_calendar.py.
+У найденной записи обновляются orgeo/reg/bulletin/coord/res/owner (только непустыми значениями из документа);
+ссылки reg и события orgeo объединяются с уже имеющимися, а не заменяют их. Старые ссылки
+Orgeo из reg/link переносит в orgeo основной sync_calendar.py (и migrate_orgeo.py).
 name/place/type/fmt заполняются, только если их ещё нет (ручные правки не трогаем).
 
 Строка документа, для которой есть закомментированная запись (/* … */ или
-«//») с owner MLKHT и той же датой или с той же reg, пропускается — так
+«//») с owner MLKHT и той же датой или с той же reg (тем же orgeo), пропускается — так
 удаляют ненужный старт, чтобы он не появился снова (как в sync_calendar.py).
 
 Значение, закомментированное в записи («// fmt: "…",»), не вписывается снова.
@@ -80,7 +81,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 import fill_bulletins as FB                                   # noqa: E402  разбор записей
 from sync_calendar import (Ignored, commented_fields, fix_links, locked_fields, norm_fmt, rogaine_fmt,  # noqa: E402
-                           orgeo_ref, patch_record, same, same_event, url_key)  # удалённые записи, «// !», ссылки
+                           patch_record, same, same_event, url_key,
+                           orgeo_refs_value, orgeo_value, parse_value, record_orgeo_keys,
+                           take_orgeo_links)  # удалённые записи, «// !», ссылки, orgeo
 
 DOC_ID = "1uZyPOj4ksADFaDgNujK6B1QxRRYWYNwrl9r7SY9hJ7k"
 DOC_EXPORT = "https://docs.google.com/document/d/{id}/export?format={fmt}"
@@ -92,9 +95,9 @@ DEFAULT_TYPE = "ORIENT"
 
 # Порядок полей в новых записях (как в остальном файле)
 FIELD_ORDER = ["id", "date", "name", "place", "type", "fmt",
-               "coord", "link", "bulletin", "reg", "res", "owner", "start"]
+               "coord", "link", "bulletin", "orgeo", "reg", "res", "owner", "start"]
 # Поля, которые документ «ведёт» — обновляются всегда (если в документе есть значение)
-DOC_FIELDS = ["reg", "bulletin", "coord", "res", "owner"]
+DOC_FIELDS = ["orgeo", "reg", "bulletin", "coord", "res", "owner"]
 # Поля, которые заполняются только при отсутствии
 SOFT_FIELDS = ["name", "place", "type", "fmt"]
 
@@ -286,6 +289,7 @@ def parse_doc(html):
             if res:
                 rec["res"] = res
 
+            take_orgeo_links(rec, ("reg",))     # событие orgeo из «Заявки» -> поле orgeo
             rows_out.append(rec)
     return rows_out
 
@@ -427,6 +431,9 @@ def js_value(key, val, nl, ind):
         return "'" + val + "'"
     if key == "coord":
         return "[" + ", ".join(js_num(v) for v in val) + "]"     # в строку: [55.371487, 38.812763]
+    if key == "orgeo":          # номер — числом, псевдоним — строкой
+        one = lambda v: str(v) if isinstance(v, int) else js_str(str(v))     # noqa: E731
+        return "[" + ", ".join(one(v) for v in val) + "]" if isinstance(val, list) else one(val)
     if isinstance(val, list):
         return "[" + ", ".join(js_str(v) for v in val) + "]"
     return js_str(val)
@@ -505,15 +512,14 @@ def find_malakhit_match(dr, records):
     day = dr["date"]
     same_day = [r for r in records if r["date"] == day]
     dr_reg = dr.get("reg")
-    dr_ref = orgeo_ref(dr_reg) if dr_reg else None
+    dr_keys = record_orgeo_keys({"orgeo": dr.get("orgeo"), "reg": dr_reg})
     dr_bulletin = dr.get("bulletin")
     direct = []
     for r in same_day:
         if dr_reg and any(url_key(dr_reg) == url_key(x) for x in r["reg_urls"]):
             direct.append(r)
             continue
-        refs = {orgeo_ref(x) for x in r["reg_urls"] + r["link_urls"] if orgeo_ref(x)}
-        if dr_ref and dr_ref in refs:
+        if dr_keys & record_orgeo_keys({"orgeo": r["orgeo"], "reg": r["reg_urls"], "link": r["link_urls"]}):
             direct.append(r)
             continue
         if dr_bulletin and any(url_key(dr_bulletin) == url_key(x) for x in r["bulletin_urls"]):
@@ -543,7 +549,7 @@ def find_malakhit_match(dr, records):
     cands = [r for r in records if r["date"] == day and not r["owner"]
              and re.search(r"малахит", r["name"] + " " + r["place"], re.I)]
     if dr.get("name") or dr.get("place"):
-        match = same_event(dr.get("name"), dr.get("place"), dr.get("reg"), cands)
+        match = same_event(dr.get("name"), dr.get("place"), dr.get("reg"), cands, orgeo=dr.get("orgeo"))
         if match:
             return match
     return cands[0] if len(cands) == 1 else None
@@ -680,6 +686,7 @@ def main():
                         "owner": js_unquote(d.get("owner", "")) or "",
                         "name": js_unquote(d.get("name", "")) or "",
                         "place": js_unquote(d.get("place", "")) or "",
+                        "orgeo": parse_value(d["orgeo"]) if "orgeo" in d else None,
                         "reg": js_unquote(d.get("reg", "")) or "",
                         "reg_urls": js_strings(d.get("reg", "")),
                         "link_urls": js_strings(d.get("link", "")),
@@ -700,7 +707,9 @@ def main():
     for dr in doc_recs:
         match = find_malakhit_match(dr, records)
         if match is None and any((r.get("owner") == OWNER and r.get("date") == dr["date"])
-                                 or (dr.get("reg") and r.get("reg") == dr["reg"]) for r in ignored):
+                                 or (dr.get("reg") and r.get("reg") == dr["reg"])
+                                 or (dr.get("orgeo") is not None and {str(x) for x in orgeo_refs_value(dr["orgeo"])}
+                                     & set(r.get("orgeo") or ())) for r in ignored):
             n_ign += 1                      # запись закомментирована — старт не нужен
             print(f"- {dr['date']} {dr['name']} (запись закомментирована)")
             continue
@@ -718,6 +727,17 @@ def main():
                     return                  # поле зафиксировано комментарием «// !»
                 if any(same(k, v, x) for x in match["rejected"].get(k, [])):
                     return                  # это значение закомментировано в записи — отвергнуто вручную
+                if k == "orgeo" and k in keys:      # события дописываются к уже записанным
+                    i = keys.index(k)
+                    old = parse_value(fields[i][1])
+                    value = orgeo_value([str(x) for x in orgeo_refs_value(old)] + [str(x) for x in orgeo_refs_value(v)])
+                    if same(k, old, value):
+                        return
+                    raw = js_value(k, value, nl, "        ")
+                    fields[i] = (k, raw)
+                    upd[k] = raw
+                    changed.append(k)
+                    return
                 if k == "reg" and k in keys:
                     i = keys.index(k)
                     value = merge_url_values(fields[i][1], v)

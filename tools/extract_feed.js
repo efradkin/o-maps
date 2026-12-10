@@ -389,6 +389,23 @@ function videoIcon(url) {
 }
 
 /** Подпись кнопки регистрации — повторяет buildOneEventReg(). */
+// Событие orgeo (поле orgeo: номер, псевдоним или массив) — как в js/utils.js.
+const ORGEO_EVENT_URL = 'https://orgeo.ru/event/';
+const ORGEO_NOT_EVENT = new Set(['organizer', 'index', 'archive', 'create', 'info', 'registration', 'participants']);
+
+function orgeoEventRef(url) {
+    const m = String(url ?? '').match(/orgeo\.ru\/event\/(?:info\/|registration\/|participants\/)?([\w-]+)\/?(?:[#?].*)?$/i);
+    return m && !ORGEO_NOT_EVENT.has(m[1].toLowerCase()) ? m[1] : null;
+}
+
+/** Ссылки регистрации события: reg и страницы событий orgeo — повторяет getEventRegLinks() без o_time. */
+function eventRegUrls(evt) {
+    const orgeo = [...new Set(asArray(evt.orgeo).map(x => String(x ?? '').trim()).filter(Boolean))];
+    const links = asArray(evt.reg).filter(Boolean).filter(u => !orgeo.includes(orgeoEventRef(u)));
+    links.push(...orgeo.map(ref => ORGEO_EVENT_URL + encodeURIComponent(ref)));
+    return [...new Set(links)];
+}
+
 function regLabel(url) {
     const table = [
         ['orgeo', 'Orgeo'], ['o-reg', 'O-Reg'], ['vk.com', 'VK'], ['vk.ru', 'VK'],
@@ -544,7 +561,9 @@ function buildLinks(evt) {
         add({ kind: 'site', label: s.label, url: s.url, iconPath: s.iconPath, slot: 'title' });
     }
 
-    for (const r of asArray(evt.reg)) {
+    // Регистрация — как getEventRegLinks() в js/utils.js: ссылки reg и страницы
+    // событий orgeo из поля orgeo (номер или псевдоним).
+    for (const r of eventRegUrls(evt)) {
         add({ kind: 'reg', label: regLabel(r), url: r, icon: regIcon(r), slot: 'title' });
     }
 

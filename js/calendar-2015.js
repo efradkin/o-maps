@@ -138,7 +138,7 @@ let events2015 = [
         start: 'LO_CHAMP',
         res: 'https://o-site.spb.ru/_races/15021315_LO/150213_res.htm',
         o_site: '15021315_LO',
-        reg: 'https://orgeo.ru/event/1469',
+        orgeo: 1469,
         bulletin: 'https://o-site.spb.ru/_races/15021315_LO/15021315_info.pdf',
         endReg: '2015-02-12 22:00'
     },
@@ -836,7 +836,7 @@ let events2015 = [
         place: 'Облучье',
         coord: [59.304283, 32.222488],
         name: 'Соревнования памяти Юрия Березюка',
-        reg: 'https://orgeo.ru/event/1755',
+        orgeo: 1755,
         endReg: '2015-05-28 23:50',
         res: 'https://o-site.spb.ru/_races/150530_Bud/150530_res.htm',
         o_site: '150530_Bud',
@@ -1943,7 +1943,7 @@ let events2015 = [
         res: 'https://o-site.spb.ru/_races/151122_ST/151122_res.htm',
         bulletin: 'https://o-site.spb.ru/_races/151122_ST/151122_info4.htm',
         o_site: '151122_ST',
-        reg: 'https://orgeo.ru/event/2327',
+        orgeo: 2327,
         o_gps: 780
     },
     {
@@ -2084,7 +2084,7 @@ let events2015 = [
         info: 'Вид программы: Ориентирование по выбору с обязательным первым КП.',
         video: 'http://www.northernwind.spb.ru/online/video/',
         o_site: '151220_ST',
-        reg: 'https://orgeo.ru/event/2327',
+        orgeo: 2327,
         map: 'piskarevsky_2012',
         o_gps: 815
     },

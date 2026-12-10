@@ -3030,7 +3030,7 @@ let fsorEvents = [
         date: '2011-12-13',
         endDate: '2011-12-15',
         place: 'Златоуст, Челябинская обл',
-        reg: 'https://orgeo.ru/event/56',
+        orgeo: 56,
         name: 'Чемпионат России',
         link: 'http://roc2011.info/',
         type: 'SKI',
@@ -3079,7 +3079,7 @@ let fsorEvents = [
         date: '2012-02-13',
         endDate: '2012-02-18',
         place: 'Нижний Новгород',
-        reg: 'https://orgeo.ru/event/65',
+        orgeo: 65,
         name: 'Чемпионат России',
         type: 'SKI',
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, лонг',
@@ -3138,7 +3138,7 @@ let fsorEvents = [
         date: '2012-03-13',
         endDate: '2012-03-19',
         place: 'Томск',
-        reg: 'https://orgeo.ru/event/71',
+        orgeo: 71,
         name: 'Чемпионат России',
         link: 'http://www.orient.tomsk.ru',
         type: 'SKI',
@@ -3297,7 +3297,7 @@ let fsorEvents = [
         date: '2012-09-13',
         endDate: '2012-09-19',
         place: 'Абзаково, Башкортостан',
-        reg: 'https://orgeo.ru/event/239',
+        orgeo: 239,
         name: 'Чемпионат России, финал',
         link: 'http://vsorient-ufa.ru/node/14',
         fmt: 'классика, лонг, лонг, общий старт, эстафета 3х',
@@ -3433,7 +3433,7 @@ let fsorEvents = [
         fmt: 'многодневная',
         coord: [61.614262, 50.711834],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/286',
+        orgeo: 286,
         endReg: '2012-12-01 12:00'
     },
     {
@@ -3447,7 +3447,7 @@ let fsorEvents = [
         fmt: 'эстафета 6х (1М+1Ж), общий старт, многодневная',
         coord: [61.614262, 50.711834],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/286',
+        orgeo: 286,
         endReg: '2012-12-01 12:00'
     },
     {
@@ -3461,7 +3461,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, лонг, общий старт',
         coord: [54.625389, 55.653294],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/344',
+        orgeo: 344,
         endReg: '2012-12-29 00:00'
     },
     {
@@ -3492,7 +3492,7 @@ let fsorEvents = [
         fmt: 'эстафета, маркированная трасса 3 чел., маркированная трасса, лонг, эстафета 3х, классика',
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/363',
+        orgeo: 363,
         endReg: '2013-02-23 00:00'
     },
     {
@@ -3560,7 +3560,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [58.101013, 56.278408],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/445',
+        orgeo: 445,
         endReg: '2013-05-03 00:00'
     },
     {
@@ -3662,7 +3662,7 @@ let fsorEvents = [
         date: '2013-06-26',
         endDate: '2013-07-01',
         place: 'Октябрьский, Башкортостан',
-        reg: 'https://orgeo.ru/event/531',
+        orgeo: 531,
         name: 'Чемпионат России',
         link: 'https://vel0rem0nt.livejournal.com/3593.html',
         type: 'VELO',
@@ -3835,7 +3835,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х',
         coord: [56.463989, 84.962547],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/672',
+        orgeo: 672,
         endReg: '2013-11-15 00:00'
     },
     {
@@ -3871,7 +3871,7 @@ let fsorEvents = [
         fmt: 'общий старт, классика, спринт, лонг',
         coord: [57.204014, 60.118446],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/693',
+        orgeo: 693,
         endReg: '2013-12-28 23:55'
     },
     {
@@ -3885,7 +3885,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, многодневная',
         coord: [54.461819, 53.536488],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/722',
+        orgeo: 722,
         endReg: '2014-01-10 10:00',
         map: 'oktyabrsky_spartak_winter_2006'
     },
@@ -3894,7 +3894,7 @@ let fsorEvents = [
         date: '2014-02-07',
         endDate: '2014-02-11',
         place: 'Пермь',
-        reg: 'https://orgeo.ru/event/732',
+        orgeo: 732,
         name: 'Чемпионат России',
         info: 'Решением исполкома ФСОР перенесён на 11–15 декабря 2014 года. Личные соревнования. Чемпионат и Первенство города Москвы. Группы: МЖ-Элита, МЖ-Элита, МЖ-14, 17, 20.',
         type: 'SKI',
@@ -4010,7 +4010,7 @@ let fsorEvents = [
         fmt: 'эстафета 3х, лонг, общий старт, маркированная трасса, эстафета',
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/735',
+        orgeo: 735,
         endReg: '2014-02-28'
     },
     {
@@ -4023,7 +4023,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт, многодневный, ',
         coord: [44.574947, 38.069569],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/768',
+        orgeo: 768,
         endReg: '2014-02-15 00:00'
     },
     {
@@ -4036,7 +4036,7 @@ let fsorEvents = [
         fmt: 'марафон',
         coord: [44.574947, 38.069569],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/769',
+        orgeo: 769,
         endReg: '2014-02-15 00:00'
     },
     {
@@ -4071,7 +4071,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт, многодневный, классика, лонг',
         coord: [44.581573, 38.07],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/882',
+        orgeo: 882,
         endReg: '2014-04-16 00:00'
     },
     {
@@ -4085,7 +4085,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, эстафета, лонг',
         coord: [54.461819, 53.536488],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/919',
+        orgeo: 919,
         endReg: '2014-04-25 18:00',
         map: 'oktyabrsky_spartak_winter_2006'
     },
@@ -4270,7 +4270,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 4х, эстафета 2х',
         coord: [59.187107, 37.377064],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/1101',
+        orgeo: 1101,
         endReg: '2014-08-07 22:00'
     },
     {
@@ -4283,7 +4283,7 @@ let fsorEvents = [
         fmt: 'эстафета 4х, эстафета 2х',
         coord: [59.187107, 37.377064],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/1101',
+        orgeo: 1101,
         endReg: '2014-08-07 22:00'
     },
     {
@@ -4297,7 +4297,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, эстафета 3х, лонг',
         coord: [51.582817, 45.931198],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/1118'
+        orgeo: 1118
     },
     {
         id: 'MAJOR_20140919_1',
@@ -4413,7 +4413,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х',
         coord: [56.236931, 84.963531],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/1288',
+        orgeo: 1288,
         endReg: '2014-11-20 00:00'
     },
     {
@@ -4421,7 +4421,7 @@ let fsorEvents = [
         date: '2014-12-12',
         endDate: '2014-12-14',
         place: 'Пермь',
-        reg: 'https://orgeo.ru/event/1362',
+        orgeo: 1362,
         name: 'Чемпионат России',
         link: [
             'http://o-perm.com/rocperm2014/',
@@ -4470,7 +4470,7 @@ let fsorEvents = [
         fmt: 'многодневная, марафон',
         coord: [58.03688, 56.416512],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/1264',
+        orgeo: 1264,
         endReg: '2014-12-07 00:00'
     },
     {
@@ -4484,7 +4484,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х',
         coord: [56.23542, 43.445271],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/1647',
+        orgeo: 1647,
         res: 'https://rufso.orgeo.ru/event/results/1647'
     },
     {
@@ -4498,7 +4498,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, многодневная',
         coord: [56.365253, 41.305138],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/1648',
+        orgeo: 1648,
         res: 'https://rufso.orgeo.ru/event/results/1648'
     },
     {
@@ -4506,7 +4506,7 @@ let fsorEvents = [
         date: '2015-02-01',
         endDate: '2015-02-05',
         place: 'Котовск, Тамбовская обл',
-        reg: 'https://orgeo.ru/event/1649',
+        orgeo: 1649,
         name: 'Чемпионат и Первенство России',
         info: 'Группы: МЖ-Элита, МЖ 14, 17, 20.',
         link: [
@@ -4574,7 +4574,7 @@ let fsorEvents = [
         date: '2015-03-02',
         endDate: '2015-03-08',
         place: 'Вологда',
-        reg: 'https://orgeo.ru/event/1322',
+        orgeo: 1322,
         name: 'Чемпионат России',
         link: [
             'http://www.legenda35.ru/',
@@ -4664,7 +4664,7 @@ let fsorEvents = [
         fmt: 'многодневный, классика, общий старт',
         coord: [51.660019, 39.197411],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/1845',
+        orgeo: 1845,
         res: 'https://rufso.orgeo.ru/event/results/1845',
         o_gps: {
             '24-М': 479,
@@ -4697,10 +4697,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-14, 16, 18, 20.',
         fmt: 'спринт, общий старт, классика',
         owner: 'FSOR',
-        reg: [
-            'https://orgeo.ru/event/2071',
-            'https://orgeo.ru/event/1555'
-        ],
+        orgeo: [2071, 1555],
         endReg: '2015-05-01 00:00',
         res: 'https://rufso.orgeo.ru/event/results/2071'
     },
@@ -4709,7 +4706,7 @@ let fsorEvents = [
         date: '2015-05-22',
         endDate: '2015-05-25',
         place: 'Челябинск',
-        reg: ['https://orgeo.ru/event/1663', 'https://orgeo.ru/event/2030'],
+        orgeo: [1663, 2030],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20150618201137/http://russia.o-chel.ru/',
@@ -4754,7 +4751,7 @@ let fsorEvents = [
         date: '2015-05-26',
         endDate: '2015-05-29',
         place: 'Миасс, Челябинская обл',
-        reg: ['https://orgeo.ru/event/1520', 'https://orgeo.ru/event/2031'],
+        orgeo: [1520, 2031],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20150618201137/http://russia.o-chel.ru/',
@@ -4910,10 +4907,7 @@ let fsorEvents = [
         info: 'Лично-командные соревнования. Группы: МЖ-14, 16, 18, 20.',
         fmt: 'эстафета 3х, общий старт',
         owner: 'FSOR',
-        reg: [
-            'https://orgeo.ru/event/2033',
-            'https://orgeo.ru/event/1936'
-        ],
+        orgeo: [2033, 1936],
         endReg: '2015-07-29 00:00',
         res: 'https://rufso.orgeo.ru/event/results/2033'
     },
@@ -4927,7 +4921,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт',
         coord: [52.787498, 41.315899],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/2069',
+        orgeo: 2069,
         res: 'https://rufso.orgeo.ru/event/results/2069',
         o_stuff: [1081, 1082, 1083, 1084, 1085]
     },
@@ -4936,7 +4930,7 @@ let fsorEvents = [
         date: '2015-09-09',
         endDate: '2015-09-14',
         place: 'Пермь',
-        reg: ['https://orgeo.ru/event/1939', 'https://orgeo.ru/event/2106'],
+        orgeo: [1939, 2106],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20151011035904/http://o-perm.com/чемпионат-россии-09-14-09-2015/',
@@ -5017,10 +5011,7 @@ let fsorEvents = [
         info: 'Спринт, марафон. Личные соревнования. Группы: МЖ-Элита. Спринт — М: Валентин Козявин (Приморский край) - 1, Андрей Барышников (Московская обл.) - 2, Александр Афиногенов (Приморский край) - 3; Ж: Анастасия Потапенко (Приморский край) - 1, Анна Выборнова (Хабаровский край) - 2, Ольга Новичкова (Алтайский край) - 3. Общий старт-спринт — М: Валентин Козявин (Приморский край) - 1, Павел Шестаков (Нижегородская обл.) - 2, Андрей Барышников (Московская обл.) - 3; Ж: Алена Свистун (Приморский край) - 1, Татьяна Розова (Московская обл.) - 2, Ольга Новичкова (Алтайский край) - 3. Выбор — М: Павел Шестаков (Нижегородская обл.) - 1, Валентин Козявин (Приморский край) - 2, Алексей Асмолов (Респ. Крым) - 3; Ж: Татьяна Розова (Московская обл.) - 1, Анна Выборнова (Хабаровский край) - 2, Анастасия Потапенко (Приморский край) - 3. Марафон — М: Павел Шестаков (Нижегородская обл.) - 1, Валентин Козявин (Приморский край) - 2, Денис Михайлов (Приморский край) - 3; Ж: Вероника Кортылева (Хабаровский край) - 1, Наталья Орехова (Камчатский край) - 2, Татьяна Розова (Московская обл.) - 3.',
         fmt: 'спринт, общий старт, выбор, марафон',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/2313',
-            'https://orgeo.ru/event/2081'
-        ],
+        orgeo: [2313, 2081],
         endReg: '2015-10-14 20:00',
         res: 'https://rufso.orgeo.ru/event/results/2313'
     },
@@ -5034,7 +5025,7 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 2х, эстафета 4х',
         coord: [43.657482, 39.675709],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/2314',
+        orgeo: 2314,
         res: 'https://rufso.orgeo.ru/event/results/2314'
     },
     {
@@ -5042,7 +5033,11 @@ let fsorEvents = [
         date: '2015-11-08',
         endDate: '2015-11-13',
         place: 'Сочи',
-        reg: ['https://orgeo.ru/event/1905', 'https://orgeo.ru/event/2300', 'https://orgeo.ru/event/2315'],
+        orgeo: [
+            1905,
+            2300,
+            2315
+        ],
         name: 'Чемпионат России',
         link: [
             'http://www.sochi2015.org/',
@@ -5111,10 +5106,7 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'общий старт, классика, многодневная, эстафета 3х',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/2465',
-            'https://orgeo.ru/event/2272'
-        ],
+        orgeo: [2465, 2272],
         endReg: '2015-11-30 13:00',
         bulletin: 'http://fsorb.ru/prezidium/sportivno-tehnicheskaya-kommisiya/pr-kr-chr-vs-2015-oktyabrskii/byulleten-no1-2',
         res: 'https://rufso.orgeo.ru/event/results/2465',
@@ -5128,7 +5120,7 @@ let fsorEvents = [
         date: '2015-12-14',
         endDate: '2015-12-18',
         place: 'Октябрьский, Башкортостан',
-        reg: ['https://orgeo.ru/event/2467', 'https://orgeo.ru/event/2273'],
+        orgeo: [2467, 2273],
         name: 'Чемпионат России',
         link: [
             'https://web.archive.org/web/20160529130226/http://fsorb.ru/prezidium/sportivno-tehnicheskaya-kommisiya/pr-kr-chr-vs-2015-oktyabrskii',
@@ -5194,10 +5186,10 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/2470',
-            'https://orgeo.ru/event/2305',
-            'https://orgeo.ru/event/2436'
+        orgeo: [
+            2470,
+            2305,
+            2436
         ],
         bulletin: 'http://fsorb.ru/prezidium/sportivno-tehnicheskaya-kommisiya/kr-i-vs-03-08-01.2016/byulleten-no1',
         res: 'https://rufso.orgeo.ru/event/results/2470'
@@ -5212,10 +5204,7 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг, спринт, марафон, многодневная',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/2471',
-            'https://orgeo.ru/event/2202'
-        ],
+        orgeo: [2471, 2202],
         endReg: '2016-01-05 20:00',
         res: 'https://rufso.orgeo.ru/event/results/2471'
     },
@@ -5230,7 +5219,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета 3х, комбинация',
         coord: [56.23698, 41.261192],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/2757',
+        orgeo: 2757,
         res: 'https://rufso.orgeo.ru/event/results/2757'
     },
     {
@@ -5373,10 +5362,7 @@ let fsorEvents = [
         info: 'Спринтерская программа. Группы: МЖ-Элита. Спринт — М: Сергей Добрынин (Челябинская обл.) - 1, Артем Попов (Санкт-Петербург) - 2, Андрей Храмов (Новгородская обл.) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Инна Сомова (Краснодарский край) - 2, Анастасия Рудная (Новгородская обл.) - 3. Общий старт-спринт — М: Андрей Храмов (Новгородская обл.) - 1, Александр Малыгин (Воронежская обл.) - 2, Дмитрий Наконечный (Калининградская обл.) - 3; Ж: Наталья Виноградова (Владимирская обл.) - 1, Галина Виноградова (Алтайский край) - 2, Светлана Миронова (Нижегородская обл.) - 3.',
         fmt: 'спринт, общий старт, эстафета 4х',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/2763',
-            'https://orgeo.ru/event/2392'
-        ],
+        orgeo: [2763, 2392],
         res: 'https://rufso.orgeo.ru/event/results/2763',
         map: 'sochi_ahun_2001'
     },
@@ -5390,7 +5376,7 @@ let fsorEvents = [
         fmt: 'классика, многодневный, марафон',
         coord: [45.046249, 41.925663],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/2796',
+        orgeo: 2796,
         res: 'https://rufso.orgeo.ru/event/results/2796',
         video: 'https://www.youtube.com/watch?v=Lf9Wk3IaC_k',
         o_stuff: [1245, 1246, 1247, 1250, 1262, 1263, 1264]
@@ -5405,7 +5391,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт, эстафета 4х',
         coord: [52.7211, 41.417351],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/2949',
+        orgeo: 2949,
         res: 'https://rufso.orgeo.ru/event/results/2949',
         o_gps: {
             '06-Ж18': 1065,
@@ -5490,7 +5476,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [52.523228, 48.071354],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/2972',
+        orgeo: 2972,
         res: 'https://rufso.orgeo.ru/event/results/2972',
         o_stuff: 1709
     },
@@ -5569,7 +5555,7 @@ let fsorEvents = [
         fmt: 'выбор, общий старт, эстафета 2х',
         coord: [51.879799, 106.058548],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/3273',
+        orgeo: 3273,
         res: 'https://rufso.orgeo.ru/event/results/3273',
         o_stuff: [1485, 1486, 1493, 1494, 1504, 1505, 1506, 1507, 1508]
     },
@@ -5583,7 +5569,7 @@ let fsorEvents = [
         fmt: 'общий старт, эстафета 3х, классика, выбор',
         coord: [55.3773, 41.616249],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/3275',
+        orgeo: 3275,
         res: 'https://rufso.orgeo.ru/event/results/3275',
         o_gps: {
             '12-М18': 1333,
@@ -5682,7 +5668,7 @@ let fsorEvents = [
         fmt: 'эстафета 3х, лонг',
         coord: [54.846409, 83.095573],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/3118',
+        orgeo: 3118,
         endReg: '2016-09-12 00:00',
         bulletin: 'http://orient.nsk.ru/2016/09/2016-sibirskie_prostory-bulletin_no2.pdf'
     },
@@ -5737,10 +5723,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-Элита. Общий старт-классика — М: Денис Сергеев (Забайкальский край) - 1, Владислав Митяков (Хабаровский край) - 2, Вячеслав Чекун (Хабаровский край) - 3; Ж: Анна Выборнова (Хабаровский край) - 1, Вероника Кортылева (Хабаровский край) - 2, Ольга Нечкина (Приморский край) - 3. Кросс — М: Денис Сергеев (Забайкальский край) - 1, Вячеслав Чекун (Хабаровский край) - 2, Василий Бочаров (Приморский край) - 3; Ж: Анастасия Потапенко (Приморский край) - 1, Вероника Кортылева (Хабаровский край) - 2, Ольга Нечкина (Приморский край) - 3.',
         fmt: 'классика, общий старт, эстафета 3х',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/3567',
-            'https://orgeo.ru/event/3410'
-        ],
+        orgeo: [3567, 3410],
         endReg: '2016-09-28 00:00',
         res: 'https://rufso.orgeo.ru/event/results/3567'
     },
@@ -5754,7 +5737,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х, классика, общий старт',
         coord: [44.131283, 43.02599],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/3909',
+        orgeo: 3909,
         res: 'https://rufso.orgeo.ru/event/results/3909'
     },
     {
@@ -5916,7 +5899,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х, маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, классика, общий старт, эстафета 3х',
         coord: [54.627182, 55.66581],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/3655',
+        orgeo: 3655,
         endReg: '2016-12-30 20:00',
         bulletin: 'http://fsorb.ru/prezidium/kubok-rossii-vserossiiskie-sorevnovaniya-sredi-komand-uchrezhdenii-dopolnitelnogo-obrazovaniya/byulleten-1'
     },
@@ -6077,7 +6060,7 @@ let fsorEvents = [
         fmt: 'лонг, эстафета 3х, спринт',
         coord: [54.159142, 45.128075],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/3743',
+        orgeo: 3743,
         endReg: '2017-02-18 23:55'
     },
     {
@@ -6384,7 +6367,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, эстафета 3х, классика, выбор',
         coord: [55.113052, 60.348656],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/4750',
+        orgeo: 4750,
         endReg: '2017-08-07 19:00'
     },
     {
@@ -6443,7 +6426,7 @@ let fsorEvents = [
         fmt: 'общий старт, эстафета 3х, классика',
         coord: [54.792648, 39.83646],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/4763',
+        orgeo: 4763,
         endReg: '2017-08-31 23:55'
     },
     {
@@ -6596,7 +6579,7 @@ let fsorEvents = [
         fmt: 'общий старт, эстафета 3х, лонг',
         coord: [54.785507, 83.034309],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/4946',
+        orgeo: 4946,
         endReg: '2017-09-17 23:55'
     },
     {
@@ -6639,7 +6622,7 @@ let fsorEvents = [
         fmt: 'спринт, выбор, лонг, общий старт',
         coord: [43.127155, 131.898697],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/5136',
+        orgeo: 5136,
         endReg: '2017-10-12 08:30'
     },
     {
@@ -6679,7 +6662,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, лонг, спринт',
         coord: [43.577946, 39.725945],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/4050',
+        orgeo: 4050,
         endReg: '2017-10-26 22:00',
         o_gps: {
             '04-М': 3063,
@@ -6797,10 +6780,10 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг, общий старт, классика, многодневная',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/5150',
-            'https://orgeo.ru/event/5691',
-            'https://orgeo.ru/event/5675'
+        orgeo: [
+            5150,
+            5691,
+            5675
         ],
         endReg: '2017-12-01 23:55',
         res: [
@@ -6904,7 +6887,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, марафон',
         coord: [53.36105, 84.017563],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/5505',
+        orgeo: 5505,
         endReg: '2017-12-13 00:00'
     },
     {
@@ -6918,7 +6901,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, классика, общий старт, эстафета 2х',
         coord: [59.152897, 39.343178],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/5794',
+        orgeo: 5794,
         res: 'https://rufso.orgeo.ru/event/results/5794'
     },
     {
@@ -7026,7 +7009,7 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг, эстафета 3х, спринт',
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/6076',
+        orgeo: 6076,
         res: 'https://rufso.orgeo.ru/event/results/6076'
     },
     {
@@ -7186,7 +7169,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-Элита. Кросс-многодневный, пролог 1 — М: Дмитрий Наконечный (Калининградская обл.) - 1, Андрей Храмов (Новгородская обл.) - 2, Валентин Новиков (Новгородская обл.) - 3; Ж: Татьяна Рябкина (Новгородская обл.) - 1, Светлана Миронова (Нижегородская обл.) - 2, Юлия Новикова (Новгородская обл.) - 3. Кросс-многодневный, финал (чистое время) — М: Андрей Ухванов (Ульяновская обл.) - 1, Юрий Тамбасов (Воронежская обл.) - 2, Сергей Добрынин (Челябинская обл.) - 3; Ж: Татьяна Рябкина (Новгородская обл.) - 1, Анастасия Боровкова (Краснодарский край) - 2, Анастасия Рудная (Новгородская обл.) - 3. Кросс-лонг-общий старт — М: Юрий Тамбасов (Воронежская обл.) - 1, Владислав Малышев (Белгородская обл.) - 2, Евгений Годлевский (Санкт-Петербург) - 3; Ж: Анна Дворянская (Самарская обл.) - 1, Ирина Нюберг (Владимирская обл.) - 2, Екатерина Рязанова (Краснодарский край) - 3.',
         fmt: 'многодневный, лонг, общий старт',
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/6934',
+        orgeo: 6934,
         res: 'https://rufso.orgeo.ru/event/results/6934',
         o_stuff: [2334, 2401]
     },
@@ -7219,7 +7202,7 @@ let fsorEvents = [
         fmt: 'спринт',
         coord: [55.828636, 49.18235],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/5871',
+        orgeo: 5871,
         endReg: '2018-05-01 20:10'
     },
     {
@@ -7285,7 +7268,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [57.095402, 53.183388],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/6337',
+        orgeo: 6337,
         endReg: '2018-05-04 23:55',
         o_gps: {
             '10-М18': 3771,
@@ -7463,7 +7446,7 @@ let fsorEvents = [
         fmt: 'классика, спринт, общий старт, эстафета 4х',
         coord: [54.05991, 45.87064],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/7631',
+        orgeo: 7631,
         res: 'https://rufso.orgeo.ru/event/results/7631'
     },
     {
@@ -7513,7 +7496,7 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 3х, лонг, общий старт',
         coord: [54.05991, 45.87064],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/7631',
+        orgeo: 7631,
         res: 'https://rufso.orgeo.ru/event/results/7631'
     },
     {
@@ -7539,7 +7522,7 @@ let fsorEvents = [
         fmt: 'эстафета 3х, общий старт, классика',
         coord: [55.673409, 60.344799],
         start: 'MTBO_RUS',
-        reg: 'https://orgeo.ru/event/7148',
+        orgeo: 7148,
         endReg: '2018-09-13 00:00'
     },
     {
@@ -7642,10 +7625,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-Элита. По календарю ФСОР: Хабаровск, 27.09.2018–01.10.2018. Кросс-выбор — М: Максим Оспельников (Хабаровский край) - 1, Антон Мельниченко (Хабаровский край) - 2, Иван Козорез (Хабаровский край) - 3; Ж: Наталья Ефимова (Московская обл.) - 1, Алия Ситдикова (Московская обл.) - 2, Анна Выборнова (Хабаровский край) - 3. Кросс-марафон — М: Конст Серебряницкий (Ленинградская обл.) - 1, Антон Мельниченко (Хабаровский край) - 2, Семен Петров (Санкт-Петербург) - 3; Ж: Алена Трапезникова (Хабаровский край) - 1, Анна Выборнова (Хабаровский край) - 2, Наталья Ефимова (Московская обл.) - 3.',
         fmt: 'эстафета 3х, выбор, марафон',
         start: 'RUS_CUP',
-        reg: [
-            'https://orgeo.ru/event/7641',
-            'https://orgeo.ru/event/7284'
-        ],
+        orgeo: [7641, 7284],
         endReg: '2018-09-21 00:00',
         res: 'https://rufso.orgeo.ru/event/results/7641'
     },
@@ -7687,7 +7667,7 @@ let fsorEvents = [
         fmt: 'общий старт, лонг, эстафета 3х',
         coord: [54.847027, 83.095444],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/7137',
+        orgeo: 7137,
         endReg: '2018-09-23 23:55'
     },
     {
@@ -7729,7 +7709,7 @@ let fsorEvents = [
         info: 'Лично-командные соревнования. Группы: МЖ-Элита, МЖ-14, 16, 18, 20. Кросс-лонг — М: Валентин Новиков (Новгородская обл.) - 1, Игорь Попов (Ленинградская обл.) - 1, Владислав Малышев (Московская обл.) - 3; Ж: Юлия Новикова (Новгородская обл.) - 1, Анастасия Боровкова (Краснодарский край) - 2, Наталья Ефимова (Московская обл.) - 3. Кросс-классика-общий старт — М: Валентин Новиков (Новгородская обл.) - 1, Сергей Попов (Москва) - 2, Сергей Добрынин (Челябинская обл.) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Надежда Орлова (Тульская обл.) - 3.',
         fmt: 'лонг, классика, общий старт, эстафета 2х',
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/7968',
+        orgeo: 7968,
         res: 'https://rufso.orgeo.ru/event/results/7968',
         o_gps: {
             '02-1': 4631,
@@ -7844,7 +7824,7 @@ let fsorEvents = [
         fmt: 'лонг, спринт, марафон',
         coord: [56.236931, 84.963531],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/7853',
+        orgeo: 7853,
         endReg: '2018-11-30 00:00'
     },
     {
@@ -7859,7 +7839,7 @@ let fsorEvents = [
         coord: [54.461819, 53.536488],
         res: 'https://rufso.orgeo.ru/event/results/8013',
         start: 'RUS_CUP',
-        reg: ['https://orgeo.ru/event/8014', 'https://orgeo.ru/event/8013'],
+        orgeo: [8014, 8013],
         endReg: '2018-12-03 16:00',
         o_gps: {
             '13-М': 4786,
@@ -7967,7 +7947,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, классика, общий старт, эстафета 2х',
         coord: [54.461819, 53.536488],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/8081',
+        orgeo: 8081,
         endReg: '2018-12-30 22:00'
     },
     {
@@ -8040,10 +8020,7 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'спринт, эстафета 3х, лонг',
         owner: 'FSOR',
-        reg: [
-            'https://orgeo.ru/event/7396',
-            'https://orgeo.ru/event/8116'
-        ],
+        orgeo: [7396, 8116],
         res: 'https://rufso.orgeo.ru/event/results/7396',
         o_gps: {
             '15-М20': 5002,
@@ -8070,10 +8047,7 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, лонг, общий старт',
         owner: 'FSOR',
-        reg: [
-            'https://orgeo.ru/event/8845',
-            'https://orgeo.ru/event/8247'
-        ],
+        orgeo: [8845, 8247],
         endReg: '2019-02-17 23:00',
         res: 'https://rufso.orgeo.ru/event/results/8845',
         o_gps: 5046,
@@ -8253,7 +8227,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [44.412766, 33.716579],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/8457',
+        orgeo: 8457,
         endReg: '2019-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/8457'
     },
@@ -8276,7 +8250,7 @@ let fsorEvents = [
         fmt: 'классика, лонг',
         coord: [44.550163, 33.956154],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/8624',
+        orgeo: 8624,
         endReg: '2019-03-31 23:00',
         res: 'https://rufso.orgeo.ru/event/results/8624',
         o_stuff: 2872
@@ -8311,7 +8285,7 @@ let fsorEvents = [
         fmt: 'общий старт, классика, эстафета 2х (1М+1Ж)',
         coord: [54.768459, 32.049599],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/9010',
+        orgeo: 9010,
         endReg: '2019-05-01 08:00'
     },
     {
@@ -8454,7 +8428,7 @@ let fsorEvents = [
         fmt: 'лонг, эстафета 2х, спринт',
         type: 'VELO',
         coord: [60.165051, 30.554522],
-        reg: 'https://o-site.spb.ru/_races/19062830_velo/https://orgeo.ru/event/9654',
+        orgeo: 9654,
         endReg: '2019-06-24 08:30',
         res: 'https://o-site.spb.ru/_races/19062830_velo/19062830_ofres.zip',
         owner: 'SFSO_LO',
@@ -8577,7 +8551,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт, эстафета 4х',
         coord: [56.087219, 40.437428],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/10301',
+        orgeo: 10301,
         res: 'https://rufso.orgeo.ru/event/results/10301',
         video: [
             'https://youtu.be/XessFz3mInU',
@@ -8623,7 +8597,7 @@ let fsorEvents = [
         fmt: 'общий старт, эстафета 3х, классика',
         coord: [56.298077, 41.206554],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/10081',
+        orgeo: 10081,
         endReg: '2019-08-26 23:55'
     },
     {
@@ -8767,7 +8741,7 @@ let fsorEvents = [
         fmt: 'спринт, эстафета 3х (2М+1Ж), лонг',
         coord: [54.847027, 83.095444],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/10206',
+        orgeo: 10206,
         endReg: '2019-09-05 23:55'
     },
     {
@@ -8810,7 +8784,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х, выбор, лонг, общий старт',
         coord: [43.127121, 131.898788],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/10451',
+        orgeo: 10451,
         endReg: '2019-10-02 06:00',
         res: 'https://rufso.orgeo.ru/event/results/10451'
     },
@@ -8851,7 +8825,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 3х, марафон, лонг',
         coord: [45.038795, 41.955059],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/10237',
+        orgeo: 10237,
         endReg: '2019-10-22 23:55',
         res: 'https://rufso.orgeo.ru/event/results/10237'
     },
@@ -8960,7 +8934,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [55.156544, 59.698799],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/10938',
+        orgeo: 10938,
         endReg: '2019-12-09 12:00',
         res: 'https://rufso.orgeo.ru/event/results/10938'
     },
@@ -9001,7 +8975,7 @@ let fsorEvents = [
         date: '2019-12-16',
         endDate: '2019-12-20',
         place: 'Златоуст, Челябинская обл',
-        reg: 'https://orgeo.ru/event/10939',
+        orgeo: 10939,
         name: 'Чемпионат России',
         link: [
             'https://rufso.ru/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-17/',
@@ -9061,7 +9035,7 @@ let fsorEvents = [
         date: '2019-12-21',
         endDate: '2019-12-25',
         place: 'Новосибирск',
-        reg: 'https://orgeo.ru/event/11156',
+        orgeo: 11156,
         name: 'Кубок России',
         info: 'Отменён (rufso.orgeo.ru/event/11156). Личные соревнования. Группы: МЖ-Элита.',
         type: 'SKI',
@@ -9081,7 +9055,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, лонг, общий старт, эстафета 2х',
         coord: [58.03688, 56.416512],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/10932',
+        orgeo: 10932,
         endReg: '2020-01-02 09:00'
     },
     {
@@ -9156,7 +9130,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, общий старт, эстафета 3х, лонг',
         coord: [55.629574, 37.87059],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/11382',
+        orgeo: 11382,
         endReg: '2020-02-11 00:00',
         res: 'https://rufso.orgeo.ru/event/results/11382',
         video: [
@@ -9259,7 +9233,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация',
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/11395',
+        orgeo: 11395,
         endReg: '2020-03-13 00:00',
         res: 'https://rufso.orgeo.ru/event/results/11395'
     },
@@ -9329,7 +9303,7 @@ let fsorEvents = [
         date: '2020-04-16',
         endDate: '2020-04-20',
         place: 'Волгоград',
-        reg: 'https://orgeo.ru/event/11792',
+        orgeo: 11792,
         name: 'Кубок России',
         info: 'Перенесён на 14–18 мая 2020 года, затем на неопределённый срок; Кубок России в Волгограде прошёл в апреле 2021 года. Группы: МЖ-Элита.',
         fmt: 'спринт, многодневный, общий старт',
@@ -9347,7 +9321,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [48.248581, 40.481236],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/11908',
+        orgeo: 11908,
         endReg: '2020-03-21 23:55'
     },
     {
@@ -9531,7 +9505,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х (1М+1Ж), эстафета 3х (2М+1Ж), спринт, лонг',
         coord: [54.847027, 83.095444],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/13171',
+        orgeo: 13171,
         endReg: '2020-09-18 23:55'
     },
     {
@@ -9652,7 +9626,7 @@ let fsorEvents = [
         fmt: 'выбор, спринт, общий старт, эстафета 2х',
         coord: [48.619072, 135.070724],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/13872',
+        orgeo: 13872,
         endReg: '2020-10-09 13:00',
         res: 'https://rufso.orgeo.ru/event/results/13872'
     },
@@ -9688,7 +9662,7 @@ let fsorEvents = [
         date: '2020-10-17',
         endDate: '2020-10-20',
         place: 'Бузулук, Оренбургская обл',
-        reg: 'https://orgeo.ru/event/13661',
+        orgeo: 13661,
         name: 'Чемпионат России',
         link: [
             'https://rufso.ru/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-27/',
@@ -9770,7 +9744,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 4х, марафон, лонг',
         coord: [44.676056, 34.416641],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/14030',
+        orgeo: 14030,
         endReg: '2020-10-29 23:00',
         res: 'https://rufso.orgeo.ru/event/results/14030',
         o_gps: {
@@ -9838,7 +9812,7 @@ let fsorEvents = [
         fmt: 'классика, многодневный, эстафета 3х, лонг, общий старт',
         coord: [44.477699, 33.860062],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/14076',
+        orgeo: 14076,
         endReg: '2020-11-05 23:55',
         res: 'https://rufso.orgeo.ru/event/results/14076'
     },
@@ -9996,7 +9970,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, многодневная, марафон',
         coord: [56.416473, 75.302429],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/14159',
+        orgeo: 14159,
         endReg: '2020-11-25 23:55'
     },
     {
@@ -10040,7 +10014,7 @@ let fsorEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/gornaz',
+        orgeo: 'gornaz',
         endReg: '2020-12-09 13:00',
         res: 'https://rufso.orgeo.ru/event/results/gornaz'
     },
@@ -10085,7 +10059,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/14299',
+        orgeo: 14299,
         endReg: '2020-12-15 20:00',
         res: 'https://rufso.orgeo.ru/event/results/14299'
     },
@@ -10160,7 +10134,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, классика, общий старт, эстафета 2х',
         coord: [58.334614, 58.386513],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/14469',
+        orgeo: 14469,
         endReg: '2021-01-02 10:00'
     },
     {
@@ -10234,7 +10208,7 @@ let fsorEvents = [
         fmt: 'лонг, спринт, марафон',
         coord: [54.461819, 53.536488],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/14997',
+        orgeo: 14997,
         res: 'https://rufso.orgeo.ru/event/results/14997'
     },
     {
@@ -10278,7 +10252,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, классика, общий старт',
         coord: [55.211201, 44.129539],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/14366',
+        orgeo: 14366,
         endReg: '2021-02-08 17:00',
         res: 'https://rufso.orgeo.ru/event/results/14366'
     },
@@ -10360,7 +10334,7 @@ let fsorEvents = [
         fmt: 'спринт, эстафета 3х, лонг',
         coord: [64.462059, 40.945724],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/14978',
+        orgeo: 14978,
         endReg: '2021-03-03 00:00',
         res: 'https://rufso.orgeo.ru/event/results/14978'
     },
@@ -10448,7 +10422,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [48.248581, 40.481236],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/ocup2021',
+        orgeo: 'ocup2021',
         endReg: '2021-03-27 09:00',
         res: 'https://rufso.orgeo.ru/event/results/ocup2021',
         o_stuff: [4190, 4191],
@@ -10474,7 +10448,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт',
         coord: [48.718079, 44.504639],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/kubok_rossii2021',
+        orgeo: 'kubok_rossii2021',
         endReg: '2021-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/kubok_rossii2021',
         o_gps: {
@@ -10519,7 +10493,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-14, 16, 18, 20.',
         fmt: 'спринт',
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/16792',
+        orgeo: 16792,
         res: 'https://rufso.orgeo.ru/event/results/16792'
     },
     {
@@ -10533,7 +10507,7 @@ let fsorEvents = [
         fmt: 'общий старт, классика, эстафета 2х (1М+1Ж)',
         coord: [56.215927, 43.359737],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/12717',
+        orgeo: 12717,
         endReg: '2021-04-30 23:00',
         bulletin: 'https://fsono.ru/wp-content/uploads/2021/04/202105_dzer_infobul2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/12717',
@@ -10587,7 +10561,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-14, 16, 18, 20.',
         fmt: 'многодневный',
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/16852',
+        orgeo: 16852,
         res: 'https://rufso.orgeo.ru/event/results/16852',
         o_gps: {
             '07': 9698,
@@ -10821,7 +10795,7 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
         coord: [54.785507, 83.034309],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/berdsk',
+        orgeo: 'berdsk',
         endReg: '2021-07-14 23:55',
         res: 'https://rufso.orgeo.ru/event/results/berdsk',
         o_gps: {
@@ -10872,7 +10846,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х, спринт, общий старт',
         coord: [58.281528, 56.30463],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/pr2021',
+        orgeo: 'pr2021',
         endReg: '2021-08-04 08:00',
         res: 'https://rufso.orgeo.ru/event/results/pr2021',
         o_gps: 10648,
@@ -10888,7 +10862,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 3х, марафон',
         coord: [55.673409, 60.344799],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/16219',
+        orgeo: 16219,
         endReg: '2021-08-12 08:00',
         res: 'https://rufso.orgeo.ru/event/results/16219'
     },
@@ -11017,7 +10991,7 @@ let fsorEvents = [
         fmt: 'спринт, эстафета 3х (2М+1Ж), лонг',
         coord: [54.785507, 83.034309],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/prostory2021',
+        orgeo: 'prostory2021',
         endReg: '2021-09-05 23:55'
     },
     {
@@ -11123,7 +11097,7 @@ let fsorEvents = [
         fmt: 'эстафета 4х, классика, лонг',
         coord: [51.554958, 45.921677],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/17443',
+        orgeo: 17443,
         endReg: '2021-10-05 20:40',
         res: 'https://rufso.orgeo.ru/event/results/17443'
     },
@@ -11225,7 +11199,7 @@ let fsorEvents = [
         date: '2021-12-17',
         endDate: '2021-12-19',
         place: 'Сочи, Краснодарский край',
-        reg: 'https://orgeo.ru/event/19161',
+        orgeo: 19161,
         name: 'Чемпионат России',
         link: [
             'https://rufso.ru/%d0%bf%d0%b5%d1%80%d0%b5%d0%bd%d0%be%d1%81-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9-2/',
@@ -11280,7 +11254,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [55.147797, 59.757679],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/19355',
+        orgeo: 19355,
         endReg: '2021-12-15 23:00',
         res: 'https://rufso.orgeo.ru/event/results/19355',
         o_gps: 11741
@@ -11320,7 +11294,7 @@ let fsorEvents = [
         date: '2021-12-22',
         endDate: '2021-12-25',
         place: 'Златоуст, Челябинская обл',
-        reg: 'https://orgeo.ru/event/19360',
+        orgeo: 19360,
         name: 'Чемпионат России',
         link: 'https://rufso.ru/чемпионат-и-первенство-россии-лыжные/',
         type: 'SKI',
@@ -11389,7 +11363,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, эстафета 2х, классика, общий старт',
         coord: [54.421131, 53.445721],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/19398',
+        orgeo: 19398,
         endReg: '2021-12-31 23:55'
     },
     {
@@ -11463,7 +11437,7 @@ let fsorEvents = [
         fmt: 'классика, спринт, лонг',
         coord: [58.993954, 38.407375],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/19246',
+        orgeo: 19246,
         endReg: '2022-01-23 10:00',
         res: 'https://rufso.orgeo.ru/event/results/19246',
         video: 'https://t.me/lamporient/180'
@@ -11509,7 +11483,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация',
         coord: [52.305813, 104.35894],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/19383',
+        orgeo: 19383,
         endReg: '2022-02-04 00:00',
         res: 'https://rufso.orgeo.ru/event/results/19383'
     },
@@ -11573,7 +11547,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 3х, спринт, лонг',
         coord: [56.38736, 43.737259],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/19280',
+        orgeo: 19280,
         endReg: '2022-02-15 23:55',
         res: 'https://rufso.orgeo.ru/event/results/19280'
     },
@@ -11656,7 +11630,7 @@ let fsorEvents = [
         fmt: 'спринт',
         coord: [44.135117, 43.03157],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/19546',
+        orgeo: 19546,
         endReg: '2022-04-05 09:00',
         res: 'https://rufso.orgeo.ru/event/results/19546',
         o_gps: {
@@ -11686,7 +11660,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт',
         coord: [44.136578, 43.045334],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/19552',
+        orgeo: 19552,
         endReg: '2022-04-13 18:00',
         res: 'https://rufso.orgeo.ru/event/results/19552',
         o_gps: {
@@ -11744,7 +11718,7 @@ let fsorEvents = [
         fmt: 'спринт',
         coord: [55.855579, 52.409389],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/20269',
+        orgeo: 20269,
         endReg: '2022-04-26 22:00',
         res: 'https://rufso.orgeo.ru/event/results/20269',
         o_gps: {
@@ -11790,7 +11764,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [55.855579, 52.409389],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/20269',
+        orgeo: 20269,
         endReg: '2022-04-26 22:00',
         res: 'https://rufso.orgeo.ru/event/results/20269',
         o_stuff: 4829
@@ -11816,7 +11790,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [58.372765, 33.298676],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/22102',
+        orgeo: 22102,
         endReg: '2022-05-29 23:55',
         res: 'https://rufso.orgeo.ru/event/results/22102'
     },
@@ -11899,7 +11873,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [58.7183, 29.820068],
         link: 'https://t.me/obolt46/196',
-        reg: 'https://orgeo.ru/event/21496',
+        orgeo: 21496,
         endReg: '2022-06-03 23:55',
         res: [
             'http://sportident.online/ol/?id=774&g=5',
@@ -11931,7 +11905,7 @@ let fsorEvents = [
         fmt: 'выбор, лонг, классика, общий старт',
         coord: [50.27494, 127.534142],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/22382',
+        orgeo: 22382,
         endReg: '2022-07-20 07:00',
         res: 'https://rufso.orgeo.ru/event/results/22382',
         o_gps: {
@@ -11952,7 +11926,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х',
         coord: [52.7211, 41.417351],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/22105',
+        orgeo: 22105,
         endReg: '2022-07-30 23:00',
         res: 'https://rufso.orgeo.ru/event/results/22105',
         o_gps: {
@@ -11981,7 +11955,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, лонг, эстафета 3х',
         coord: [54.538719, 40.147541],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/22599',
+        orgeo: 22599,
         endReg: '2022-08-19 20:00',
         res: 'https://rufso.orgeo.ru/event/results/22599'
     },
@@ -12025,7 +11999,7 @@ let fsorEvents = [
         fmt: 'общий старт, эстафета 3х, классика',
         coord: [52.9856, 36.1017],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/23678',
+        orgeo: 23678,
         res: 'https://rufso.orgeo.ru/event/results/23678'
     },
     {
@@ -12156,7 +12130,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х (1М+1Ж), эстафета 3х (2М+1Ж), спринт, лонг',
         coord: [54.846836, 83.095421],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/prostory2022',
+        orgeo: 'prostory2022',
         endReg: '2022-09-16 23:55',
         res: 'https://rufso.orgeo.ru/event/results/prostory2022'
     },
@@ -12266,7 +12240,7 @@ let fsorEvents = [
         fmt: 'выбор, лонг, общий старт, классика, марафон',
         coord: [48.358021, 135.119568],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/23472',
+        orgeo: 23472,
         endReg: '2022-09-27 08:00',
         res: 'https://rufso.orgeo.ru/event/results/23472',
         o_gps: {
@@ -12386,7 +12360,7 @@ let fsorEvents = [
         coord: [43.391121, 39.99379],
         res: 'https://rufso.orgeo.ru/event/results/23187',
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/23187',
+        orgeo: 23187,
         endReg: '2022-10-30 12:00',
         video: 'https://t.me/lamporient/1033',
         o_stuff: [5335, 5336]
@@ -12415,7 +12389,7 @@ let fsorEvents = [
         coord: [61.319016, 63.275417],
         res: 'https://rufso.orgeo.ru/event/results/24343',
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/24343',
+        orgeo: 24343,
         endReg: '2022-12-07 00:00'
     },
     {
@@ -12451,7 +12425,7 @@ let fsorEvents = [
         coord: [61.319016, 63.275417],
         res: 'https://rufso.orgeo.ru/event/results/24366',
         start: 'SKI_RUS',
-        reg: 'https://orgeo.ru/event/24366',
+        orgeo: 24366,
         endReg: '2022-12-07 00:00'
     },
     {
@@ -12487,7 +12461,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [61.319016, 63.275417],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/24366',
+        orgeo: 24366,
         endReg: '2022-12-07 00:00',
         res: 'https://rufso.orgeo.ru/event/results/24366'
     },
@@ -12502,7 +12476,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, эстафета 2х, классика, общий старт',
         coord: [56.23542, 43.445271],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/22947',
+        orgeo: 22947,
         endReg: '2022-12-26 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/22947_224e631dbe.pdf',
         video: 'https://t.me/lamporient/1300'
@@ -12548,7 +12522,7 @@ let fsorEvents = [
         fmt: 'лонг, спринт, марафон',
         coord: [56.387833, 43.736897],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/25121',
+        orgeo: 25121,
         endReg: '2023-01-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/25121'
     },
@@ -12613,7 +12587,7 @@ let fsorEvents = [
         fmt: 'спринт, эстафета 3х, лонг, общий старт',
         coord: [51.581604, 45.936356],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/25449',
+        orgeo: 25449,
         endReg: '2023-02-14 23:00',
         res: 'https://rufso.orgeo.ru/event/results/25449'
     },
@@ -12769,7 +12743,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт',
         coord: [44.577709, 38.080212],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/27236',
+        orgeo: 27236,
         endReg: '2023-04-04 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/27236_1d1dc959a5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/27236',
@@ -12823,7 +12797,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [54.718834, 37.249088],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/28427',
+        orgeo: 28427,
         res: 'https://rufso.orgeo.ru/event/results/28427',
         o_gps: 15907
     },
@@ -12846,7 +12820,7 @@ let fsorEvents = [
         fmt: 'спринт',
         coord: [58.003384, 56.255268],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/25832',
+        orgeo: 25832,
         endReg: '2023-04-28 11:40',
         res: 'https://rufso.orgeo.ru/event/results/25832',
         o_gps: 15925,
@@ -12864,7 +12838,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, эстафета 3х, общий старт',
         coord: [55.641144, 37.555973],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/28598',
+        orgeo: 28598,
         res: 'https://rufso.orgeo.ru/event/results/28598'
     },
     {
@@ -12877,7 +12851,7 @@ let fsorEvents = [
         fmt: 'многодневный',
         coord: [58.003384, 56.255268],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/25872',
+        orgeo: 25872,
         endReg: '2023-04-28 11:40',
         res: 'https://rufso.orgeo.ru/event/results/25872',
         o_stuff: [5607, 5608, 5609]
@@ -12892,7 +12866,7 @@ let fsorEvents = [
         fmt: 'выбор, спринт, эстафета 4х',
         coord: [52.9856, 36.1017],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/28855',
+        orgeo: 28855,
         res: 'https://rufso.orgeo.ru/event/results/28855',
         video: 'https://www.youtube.com/watch?v=0sud_AmZp0E'
     },
@@ -12931,9 +12905,9 @@ let fsorEvents = [
         name: 'Первенство России (Лемболово, вело)',
         region: 'SPB',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/230511/https://orgeo.ru/event/28751',
         owner: 'SFSO_LO',
         o_site: '230511',
+        orgeo: 28751,
         bulletin: 'https://o-site.spb.ru/_races/230511/info_1.pdf',
         map: 'lembolovo_velo_2023'
     },
@@ -13018,7 +12992,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, эстафета 3х',
         coord: [54.775906, 39.820454],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/27264',
+        orgeo: 27264,
         endReg: '2023-05-18 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/27264_9db8add1bd.pdf',
         res: 'https://rufso.orgeo.ru/event/results/27264'
@@ -13101,7 +13075,7 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
         coord: [52.04295, 113.50058],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/o_zab2023',
+        orgeo: 'o_zab2023',
         endReg: '2023-07-10 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/27050_0655373f58.pdf',
         res: 'https://rufso.orgeo.ru/event/results/o_zab2023',
@@ -13148,7 +13122,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х, спринт, общий старт',
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/27781',
+        orgeo: 27781,
         endReg: '2023-08-01 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/27781_33f61ab2a5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/27781'
@@ -13163,7 +13137,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, эстафета 3х',
         coord: [55.673409, 60.344799],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/27781',
+        orgeo: 27781,
         endReg: '2023-08-01 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/27781_33f61ab2a5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/27781'
@@ -13206,7 +13180,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт',
         coord: [56.992409, 40.967789],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/29190',
+        orgeo: 29190,
         endReg: '2023-08-14 23:55',
         bulletin: 'https://www.ivfso.ru/positions/2023/230817-21_info_3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/29190'
@@ -13231,7 +13205,7 @@ let fsorEvents = [
         fmt: 'спринт, классика, общий старт',
         coord: [51.558956, 45.948032],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/29444',
+        orgeo: 29444,
         endReg: '2023-08-15 23:00',
         res: 'https://rufso.orgeo.ru/event/results/29444'
     },
@@ -13346,7 +13320,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х, спринт, общий старт',
         coord: [51.660019, 39.197411],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/30402',
+        orgeo: 30402,
         res: 'https://rufso.orgeo.ru/event/results/30402',
         o_gps: {
             '02-Ж20': 17105,
@@ -13437,7 +13411,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х, эстафета 3х, эстафета 3х (2М+1Ж), лонг',
         coord: [54.846836, 83.095421],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/prostory2023',
+        orgeo: 'prostory2023',
         endReg: '2023-09-20 11:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2023/09/2023-sibirskie-prostory-bulletin-no2-v2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prostory2023'
@@ -13605,7 +13579,7 @@ let fsorEvents = [
         fmt: 'марафон',
         coord: [54.06007, 45.870354],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/30145',
+        orgeo: 30145,
         endReg: '2023-10-11 23:55',
         res: 'https://rufso.orgeo.ru/event/results/30145'
     },
@@ -13639,7 +13613,7 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/30659',
+        orgeo: 30659,
         endReg: '2023-11-28 06:00'
     },
     {
@@ -13683,7 +13657,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, многодневная',
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/31032',
+        orgeo: 31032,
         endReg: '2023-12-07 07:00',
         o_gps: 17941
     },
@@ -13693,7 +13667,7 @@ let fsorEvents = [
         date: '2023-12-14',
         endDate: '2023-12-18',
         place: 'Горнозаводск, Пермский край',
-        reg: 'https://orgeo.ru/event/31033',
+        orgeo: 31033,
         name: 'Чемпионат России',
         type: 'SKI',
         fmt: 'спринт, лонг, многодневная, эстафета 2х',
@@ -13757,7 +13731,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, эстафета 2х, лонг',
         coord: [55.33168, 62.670731],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/29458',
+        orgeo: 29458,
         endReg: '2023-12-25 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/29458_b7eabc4436.pdf',
         res: [
@@ -13836,7 +13810,7 @@ let fsorEvents = [
         fmt: 'классика, спринт, марафон',
         coord: [55.673409, 60.344799],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/30437',
+        orgeo: 30437,
         endReg: '2024-01-10 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/30437_f0a74f3e8a.doc',
         res: [
@@ -13883,7 +13857,7 @@ let fsorEvents = [
         date: '2024-01-15',
         endDate: '2024-01-19',
         place: 'Кыштым, Челябинская обл',
-        reg: 'https://orgeo.ru/event/30683',
+        orgeo: 30683,
         name: 'Чемпионат России',
         link: ['https://o-chel.ru/', 'https://t.me/evseniaa/2638'],
         type: 'SKI',
@@ -13950,7 +13924,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация',
         coord: [56.513966, 85.072243],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/32308',
+        orgeo: 32308,
         endReg: '2024-02-05 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/32308_93f4bfebcb.pdf',
         res: [
@@ -13969,7 +13943,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, классика, общий старт, эстафета 3х',
         coord: [54.805351, 56.035713],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/32346',
+        orgeo: 32346,
         endReg: '2024-02-18 23:00',
         res: [
             'https://rufso.orgeo.ru/event/results/32346',
@@ -14004,7 +13978,7 @@ let fsorEvents = [
         date: '2024-03-05',
         endDate: '2024-03-11',
         place: 'Иркутск',
-        reg: 'https://orgeo.ru/event/31850',
+        orgeo: 31850,
         name: 'Чемпионат России',
         link: 'https://vk.com/fso_irk',
         type: 'SKI',
@@ -14084,7 +14058,7 @@ let fsorEvents = [
         fmt: 'марафон',
         coord: [54.573959, 20.197046],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/34361',
+        orgeo: 34361,
         endReg: '2024-03-08 23:00',
         res: 'https://rufso.orgeo.ru/event/results/34361'
     },
@@ -14102,7 +14076,7 @@ let fsorEvents = [
         date: '2024-03-14',
         endDate: '2024-03-18',
         place: 'Семинский перевал, Алтай',
-        reg: 'https://orgeo.ru/event/33606',
+        orgeo: 33606,
         name: 'Чемпионат России',
         link: 'http://www.altaicompass.com',
         type: 'SKI',
@@ -14149,7 +14123,7 @@ let fsorEvents = [
         fmt: 'многодневный, лонг, общий старт',
         coord: [43.031231, 44.67577],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/rsoalania24',
+        orgeo: 'rsoalania24',
         endReg: '2024-03-29 17:00',
         bulletin: 'https://www.fso-sk.ru/content/files/Кубок%20России_Чемп.%20и%20перв._РСО%20Алания_ИБ%202_24-1.pdf',
         res: 'https://rufso.orgeo.ru/event/results/rsoalania24',
@@ -14183,7 +14157,7 @@ let fsorEvents = [
         fmt: 'спринт, многодневный',
         coord: [56.134609, 40.427448],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/35250',
+        orgeo: 35250,
         res: 'https://rufso.orgeo.ru/event/results/35250',
         o_gps: {
             '03': 19237,
@@ -14206,7 +14180,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, эстафета 2х',
         coord: [56.732498, 35.903675],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/35597',
+        orgeo: 35597,
         res: 'https://rufso.orgeo.ru/event/results/35597'
     },
     {
@@ -14219,7 +14193,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х, эстафета 3х, эстафета 4х',
         coord: [53.190262, 44.998466],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/34244',
+        orgeo: 34244,
         endReg: '2024-05-01',
         bulletin: 'https://orgeo.ru/files/event/file/34244_a700665469.pdf'
     },
@@ -14264,7 +14238,7 @@ let fsorEvents = [
             'https://t.me/olga_shmaylova/368',
             'https://t.me/diman_trenit/711'
         ],
-        reg: 'https://orgeo.ru/event/info/33466',
+        orgeo: 33466,
         endReg: '2024-05-12 23:55',
         res: 'https://o-site.spb.ru/_races/240519_russia/240518_results_.pdf',
         photo: 'http://disk.yandex.ru/d/gauoPfUSaHxVlQ',
@@ -14358,7 +14332,7 @@ let fsorEvents = [
         fmt: 'общий старт, классика',
         coord: [55.605457, 37.899368],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/35988',
+        orgeo: 35988,
         res: 'https://rufso.orgeo.ru/event/results/35988'
     },
     {
@@ -14388,7 +14362,7 @@ let fsorEvents = [
         date: '2024-06-27',
         endDate: '2024-07-01',
         place: 'Москва',
-        reg: 'https://orgeo.ru/event/36580',
+        orgeo: 36580,
         region: 'MSK',
         name: 'Чемпионат России',
         link: 'https://mosorient.ru/novosti/mtbo-msk/',
@@ -14450,7 +14424,7 @@ let fsorEvents = [
         fmt: 'выбор, лонг, эстафета 2х',
         coord: [56.463989, 84.962547],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/34906',
+        orgeo: 34906,
         endReg: '2024-07-02 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/34906_6985acad50.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34906',
@@ -14469,7 +14443,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х, лонг, общий старт',
         coord: [56.705101, 36.374249],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/pr2024',
+        orgeo: 'pr2024',
         endReg: '2024-07-28 21:00',
         res: 'https://rufso.orgeo.ru/event/results/pr2024',
         o_stuff: [6841, 6842, 6843, 6844],
@@ -14485,7 +14459,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х, лонг, общий старт',
         coord: [54.780247, 39.800583],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/36366',
+        orgeo: 36366,
         endReg: '2024-07-30 20:00',
         res: 'https://rufso.orgeo.ru/event/results/36366',
         o_stuff: [6848, 6849, 6850, 6851]
@@ -14500,7 +14474,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, общий старт',
         coord: [55.507236, 31.843441],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/34240',
+        orgeo: 34240,
         endReg: '2024-08-15 23:00',
         bulletin: 'https://smolfso.ru/wp-content/uploads/2024/07/bjulleten-2.-smolensk-kr-vs-19-26.08.2024.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34240'
@@ -14543,7 +14517,7 @@ let fsorEvents = [
         fmt: 'общий старт, эстафета 3х',
         coord: [53.278191, 83.615997],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/36269',
+        orgeo: 36269,
         endReg: '2024-08-21 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/36269_f6210a88d1.pdf',
         res: 'https://rufso.orgeo.ru/event/results/36269'
@@ -14559,7 +14533,7 @@ let fsorEvents = [
         fmt: 'выбор, спринт, общий старт',
         coord: [55.893566, 37.460403],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/kubok2024',
+        orgeo: 'kubok2024',
         endReg: '2024-08-26',
         bulletin: 'https://orgeo.ru/files/event/file/36992_a66db3d97a.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kubok2024',
@@ -14604,7 +14578,7 @@ let fsorEvents = [
         date: '2024-09-03',
         endDate: '2024-09-09',
         place: 'Нижний Новгород',
-        reg: 'https://orgeo.ru/event/36999',
+        orgeo: 36999,
         name: 'Чемпионат России',
         link: ['https://vk.com/orientnino', 'https://t.me/pahat_nelzya_otdyhat/131', 'https://t.me/pahat_nelzya_otdyhat/134'],
         type: 'VELO',
@@ -14709,7 +14683,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 3х, лонг, общий старт',
         coord: [57.127163, 53.16713],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/36472',
+        orgeo: 36472,
         endReg: '2024-08-31 23:00',
         res: 'https://rufso.orgeo.ru/event/results/36472',
         o_gps: {
@@ -14732,7 +14706,7 @@ let fsorEvents = [
         date: '2024-09-17',
         endDate: '2024-09-23',
         place: 'Слюдорудник, Кыштым, Челябинская обл',
-        reg: 'https://orgeo.ru/event/36257',
+        orgeo: 36257,
         name: 'Чемпионат России',
         link: [
             'https://o-chel.ru/competition/leto-2024/chempionat-rossii/',
@@ -14829,7 +14803,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х (1М+1Ж), эстафета 3х (2М+1Ж), спринт, лонг',
         coord: [54.846836, 83.095421],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/prostory2024',
+        orgeo: 'prostory2024',
         endReg: '2024-09-13 23:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-bulletin-no2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prostory2024'
@@ -14885,7 +14859,7 @@ let fsorEvents = [
         fmt: 'эстафета 2х (1М+1Ж), эстафета 3х (2М+1Ж), спринт, лонг',
         coord: [54.846836, 83.095421],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/prostory2024',
+        orgeo: 'prostory2024',
         endReg: '2024-09-13 23:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-bulletin-no2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prostory2024'
@@ -14895,7 +14869,7 @@ let fsorEvents = [
         date: '2024-10-02',
         endDate: '2024-10-07',
         place: 'Находка, Приморский край',
-        reg: 'https://orgeo.ru/event/34852',
+        orgeo: 34852,
         name: 'Чемпионат России',
         link: 'https://pkfso.ru/competition/chempionat-rossii-po-sportivnomu-orientirovaniyu-02-10-07-10-2024/',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Дмитрий Наконечный (Калининградская обл.) - 2, Валентин Козявин (Приморский край) - 3; Ж: Ольга Шмайлова (Санкт-Петербург) - 1, Юлия Новикова (Новгородская обл.) - 2, Анастасия Рудная (Владимирская обл.) - 3.',
@@ -14924,7 +14898,7 @@ let fsorEvents = [
         date: '2024-10-17',
         endDate: '2024-10-21',
         place: 'Выползово, Рязанская обл',
-        reg: 'https://orgeo.ru/event/37240',
+        orgeo: 37240,
         name: 'Чемпионат России',
         link: [
             'https://vk.com/chr_2024',
@@ -14974,7 +14948,7 @@ let fsorEvents = [
         date: '2024-11-01',
         endDate: '2024-11-05',
         place: 'Майкоп, Адыгея',
-        reg: 'https://orgeo.ru/event/37314',
+        orgeo: 37314,
         name: 'Чемпионат России',
         link: [
             'https://fso-ra.ucoz.ru/news/chempionat_rossii_vserossijskie_sorevnovanija_festival_fso_respubliki_adygeja/2024-10-31-480',
@@ -15022,7 +14996,7 @@ let fsorEvents = [
         fmt: 'спринт, общий старт, эстафета 4х, классика',
         coord: [43.391121, 39.99379],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/36312',
+        orgeo: 36312,
         endReg: '2024-11-05 16:00',
         res: 'https://rufso.orgeo.ru/event/results/36312',
         o_gps: {
@@ -15046,7 +15020,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, многодневная, лонг',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/37081',
+        orgeo: 37081,
         endReg: '2024-12-04 08:00',
         video: 'https://t.me/lamporient/5671'
     },
@@ -15085,7 +15059,7 @@ let fsorEvents = [
         date: '2024-12-12',
         endDate: '2024-12-16',
         place: 'Томск',
-        reg: 'https://orgeo.ru/event/38693',
+        orgeo: 38693,
         name: 'Чемпионат России',
         link: [
             'https://orient.tomsk.ru/',
@@ -15168,7 +15142,7 @@ let fsorEvents = [
         fmt: 'классика, многодневная, лонг, общий старт',
         coord: [53.278191, 83.615997],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/38521',
+        orgeo: 38521,
         endReg: '2024-12-17 20:00',
         res: [
             'https://rufso.orgeo.ru/event/results/38521',
@@ -15193,7 +15167,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, лонг, общий старт, классика',
         coord: [54.597591, 55.728489],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/38101',
+        orgeo: 38101,
         endReg: '2025-01-01 23:55',
         bulletin: 'https://o-bash.ru/wp-content/uploads/2024/10/Kubok-Rossii-VS-Informatsionnyj-byulleten-1.pdf'
     },
@@ -15208,7 +15182,7 @@ let fsorEvents = [
         fmt: 'спринт, многодневная, марафон',
         coord: [54.461819, 53.536488],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/39471',
+        orgeo: 39471,
         endReg: '2025-01-10 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/39471_17b1760445.pdf',
         res: 'https://rufso.orgeo.ru/event/results/39471',
@@ -15225,7 +15199,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, лонг, общий старт',
         coord: [55.329231, 62.672791],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/kurgan2025',
+        orgeo: 'kurgan2025',
         endReg: '2025-02-07 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/40084_ff410d7dba.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kurgan2025',
@@ -15240,7 +15214,7 @@ let fsorEvents = [
         date: '2025-02-18',
         endDate: '2025-02-25',
         place: 'Саранск, Мордовия',
-        reg: 'https://orgeo.ru/event/39231',
+        orgeo: 39231,
         name: 'Чемпионат России',
         link: ['https://t.me/nemapredaje/947', 'https://t.me/evseniaa/3043', 'https://t.me/zamposto/1094'],
         type: 'SKI',
@@ -15348,7 +15322,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 3х, спринт, многодневная',
         coord: [48.354332, 134.98764],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/39460',
+        orgeo: 39460,
         endReg: '2025-02-24 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/39460_3faeef1723.pdf',
         res: 'https://rufso.orgeo.ru/event/results/39460',
@@ -15375,7 +15349,7 @@ let fsorEvents = [
         date: '2025-03-08',
         endDate: '2025-03-15',
         place: 'Комсомольск-на-Амуре, Хабаровский край',
-        reg: 'https://orgeo.ru/event/39250',
+        orgeo: 39250,
         name: 'Чемпионат России',
         link: ['https://t.me/nemapredaje/951', 'https://t.me/nemapredaje/960'],
         type: 'SKI',
@@ -15504,7 +15478,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, многодневный',
         coord: [44.601337, 39.076992],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/40489',
+        orgeo: 40489,
         endReg: '2025-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/40489',
         o_gps: 22073
@@ -15519,7 +15493,7 @@ let fsorEvents = [
         fmt: 'спринт, многодневный',
         coord: [56.228409, 43.374485],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/prdz25',
+        orgeo: 'prdz25',
         endReg: '2025-04-24 23:30',
         bulletin: 'https://orgeo.ru/files/event/file/38801_e21406d2d3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz25',
@@ -15539,7 +15513,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 2х',
         coord: [55.62748, 37.54147],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/43563',
+        orgeo: 43563,
         res: 'https://rufso.orgeo.ru/event/results/43563'
     },
     {
@@ -15553,7 +15527,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 2х',
         coord: [54.159142, 45.128075],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/41924',
+        orgeo: 41924,
         endReg: '2025-05-12 13:30',
         bulletin: 'https://orgeo.ru/files/event/file/41924_f9e29f3ed9.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41924'
@@ -15569,7 +15543,7 @@ let fsorEvents = [
         fmt: 'классика, эстафета 2х',
         coord: [55.003475, 41.31329],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/41465',
+        orgeo: 41465,
         endReg: '2025-05-24 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/41465_2185a55b2e.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41465'
@@ -15584,14 +15558,14 @@ let fsorEvents = [
         fmt: 'эстафета 2х, эстафета 3х, эстафета 4х',
         coord: [56.340424, 41.221184],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/kovrov2025'
+        orgeo: 'kovrov2025'
     },
     {
         id: 'MAJOR_20250626_1',
         date: '2025-06-26',
         endDate: '2025-06-30',
         place: 'Ярославль',
-        reg: 'https://orgeo.ru/event/42783',
+        orgeo: 42783,
         name: 'Чемпионат России',
         link: ['https://yarfso.ru/вело/', 'https://t.me/pahat_nelzya_otdyhat/320'],
         type: 'VELO',
@@ -15638,7 +15612,7 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
         coord: [43.029625, 131.890121],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/41230',
+        orgeo: 41230,
         endReg: '2025-06-23 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/41230_27f88cae2f.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41230'
@@ -15653,7 +15627,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 3х',
         coord: [54.363506, 48.543407],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/43375',
+        orgeo: 43375,
         endReg: '2025-07-28 23:55',
         res: 'https://rufso.orgeo.ru/event/results/43375',
         o_stuff: [7459, 7461]
@@ -15663,7 +15637,7 @@ let fsorEvents = [
         date: '2025-08-08',
         endDate: '2025-08-14',
         place: 'Казань, Татарстан',
-        reg: 'https://orgeo.ru/event/43813',
+        orgeo: 43813,
         name: 'Чемпионат России',
         link: ['https://tat-orient.ru/chempionat2025', 'https://portalvoronezh.ru/news/obschestvo/voronezhskie-orientirovschiki-stali-prizerami-chempionata-rossii.html', 'https://ms.r52.ru/2025/08/15/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8%d0%b5-14/', 'https://t.me/zamposto/1800', 'https://t.me/kuleshow1/266', 'https://t.me/kuleshow1/271', 'https://t.me/kuleshow1/275', 'https://t.me/kustolaz/195', 'https://t.me/maxmishany/284', 'https://t.me/katya_bezhit/476', 'https://t.me/olga_shmaylova/426', 'https://t.me/evseniaa/3192', 'https://t.me/netorienttg/1029'],
         fmt: 'спринт, спринт, общий старт, эстафета 2х, эстафета 4х (2М+2Ж)',
@@ -15773,7 +15747,7 @@ let fsorEvents = [
         date: '2025-08-19',
         endDate: '2025-08-25',
         place: 'Пермь',
-        reg: 'https://orgeo.ru/event/41928',
+        orgeo: 41928,
         name: 'Чемпионат России',
         link: ['https://o-perm.ru/2025/01/23/chempionat-rossii-vserossijskie-sorevnovaniya-velokrossovye-discipliny/', 'https://t.me/pahat_nelzya_otdyhat/346', 'https://t.me/pahat_nelzya_otdyhat/352'],
         type: 'VELO',
@@ -15847,7 +15821,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, эстафета 3х, общий старт',
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/44158',
+        orgeo: 44158,
         endReg: '2025-08-24 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/44158_aa1387eaf7.pdf',
         res: 'https://rufso.orgeo.ru/event/results/44158'
@@ -15862,7 +15836,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 3х',
         coord: [42.974998, 44.671894],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/41119',
+        orgeo: 41119,
         endReg: '2025-08-31 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/41119_6b4a783a92.pdf',
         res: 'https://rufso.orgeo.ru/event/results/41119'
@@ -15872,7 +15846,7 @@ let fsorEvents = [
         date: '2025-09-11',
         endDate: '2025-09-17',
         place: 'Ангарск, Иркутская обл',
-        reg: 'https://orgeo.ru/event/43632',
+        orgeo: 43632,
         name: 'Чемпионат России',
         link: ['https://t.me/thebestmapmaker/396', 'https://t.me/kuleshow1/300', 'https://t.me/we_love_orienteering/1051', 'https://t.me/koss_map/6', 'https://t.me/nemapredaje/1308'],
         fmt: 'классика, лонг, эстафета 3х, многодневный',
@@ -15988,7 +15962,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, общий старт, эстафета 3х',
         coord: [53.356339, 83.76165],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/45091',
+        orgeo: 45091,
         endReg: '2025-09-12 23:00',
         res: 'https://rufso.orgeo.ru/event/results/45091',
         o_gps: {
@@ -16006,7 +15980,7 @@ let fsorEvents = [
         fmt: 'выбор, спринт, общий старт',
         coord: [57.803921, 28.328215],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/45770',
+        orgeo: 45770,
         endReg: '2025-09-21 20:00',
         res: 'https://rufso.orgeo.ru/event/results/45770',
         video: 'https://t.me/lamporient/8006'
@@ -16016,7 +15990,7 @@ let fsorEvents = [
         date: '2025-10-16',
         endDate: '2025-10-22',
         place: 'Волгоград',
-        reg: 'https://orgeo.ru/event/46123',
+        orgeo: 46123,
         name: 'Чемпионат России',
         link: ['https://t.me/kuleshow1/310', 'https://t.me/o_lesenka_gladilkina/2886', 'https://t.me/netorienttg/1091'],
         fmt: 'выбор, классика, общий старт, лонг, общий старт, марафон',
@@ -16117,7 +16091,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 2х',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
-        reg: 'https://orgeo.ru/event/45896',
+        orgeo: 45896,
         endReg: '2025-12-03 08:00',
         video: [
             'https://t.me/lamporient/8555',
@@ -16129,7 +16103,7 @@ let fsorEvents = [
         date: '2025-12-16',
         endDate: '2025-12-22',
         place: 'Барсово, Сургутский р-н, ХМАО',
-        reg: 'https://orgeo.ru/event/47194',
+        orgeo: 47194,
         name: 'Чемпионат России',
         info: 'Из-за сильных морозов состоялась только одна гонка — пролог многодневной гонки 17 декабря, её результат стал итогом лыжной гонки — многодневной; остальные гонки отменены.',
         link: 'https://t.me/ksyushaorient/4720',
@@ -16218,7 +16192,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, лонг, классика, общий старт',
         coord: [54.159546, 45.12225],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/47865',
+        orgeo: 47865,
         endReg: '2026-02-06 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/47865_4d06fb5e16.pdf',
         res: 'https://rufso.orgeo.ru/event/results/47865',
@@ -16248,7 +16222,7 @@ let fsorEvents = [
         date: '2026-02-19',
         endDate: '2026-02-24',
         place: 'Красноярский край, Подгорный',
-        reg: 'https://orgeo.ru/event/48687',
+        orgeo: 48687,
         name: 'Чемпионат России',
         bulletin: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/ib-1-chr-podgornyij.pdf',
         link: ['https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)', 'https://www.krascsp.ru/infocentr/novosti/chempionat_rossii_po_sportivnomy_orienti3298/', 'https://t.me/ksyushaorient/4886'],
@@ -16348,7 +16322,7 @@ let fsorEvents = [
         fmt: 'спринт, многодневная, эстафета 3х, классика, лонг, общий старт',
         coord: [54.591671, 55.694504],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/48927',
+        orgeo: 48927,
         endReg: '2026-02-28 23:55',
         bulletin: 'https://o-bash.ru/wp-content/uploads/2026/02/Informatsionnyj-byulleten-02-09.03.2026.pdf',
         res: 'https://rufso.orgeo.ru/event/results/48927',
@@ -16359,17 +16333,14 @@ let fsorEvents = [
         date: '2026-03-15',
         endDate: '2026-03-21',
         place: 'Коми, Сыктывкар',
-        reg: 'https://orgeo.ru/event/49143',
+        orgeo: [49143, 'chr2026sykt'],
         name: 'Чемпионат России, лично-командные',
         bulletin: 'https://orgeo.ru/files/event/file/49143_71ece08cea.pdf',
         type: 'SKI',
         fmt: 'классика, эстафета 3х, спринт, марафон',
         coord: [61.656281, 50.782066],
         link: ['https://progoroduhta.ru/novosti-regiona/88367'],
-        res: [
-            'https://orgeo.ru/live/#/chr2026sykt',
-            'https://orgeo.ru/event/chr2026sykt'
-        ],
+        res: 'https://orgeo.ru/live/#/chr2026sykt',
         photo: [
             'https://vk.com/album-50849337_309262967',
             'https://vk.com/album-58194307_309258716'
@@ -16458,7 +16429,7 @@ let fsorEvents = [
         fmt: 'многодневный, спринт',
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/pervenstvo2026',
+        orgeo: 'pervenstvo2026',
         endReg: '2026-04-29 16:00',
         res: 'https://rufso.orgeo.ru/event/results/pervenstvo2026',
         o_gps: {
@@ -16471,7 +16442,7 @@ let fsorEvents = [
         date: '2026-05-12',
         endDate: '2026-05-18',
         place: 'Иркутск',
-        reg: 'https://orgeo.ru/event/51213',
+        orgeo: 51213,
         name: 'Чемпионат России',
         bulletin: 'https://orgeo.ru/files/event/file/51213_8f4a2cb333.pdf',
         fmt: 'спринт, спринт-масстарт, эстафета 2х, эстафета 4х',
@@ -16565,7 +16536,7 @@ let fsorEvents = [
         fmt: 'классика, общий старт, эстафета 2х',
         coord: [56.215927, 43.359737],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/prdz26',
+        orgeo: 'prdz26',
         endReg: '2026-05-12 19:40',
         bulletin: 'https://orgeo.ru/files/event/file/49483_669092a4a9.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz26',
@@ -16609,7 +16580,7 @@ let fsorEvents = [
         date: '2026-06-25',
         endDate: '2026-06-29',
         place: 'Нижний Новгород',
-        reg: 'https://orgeo.ru/event/51805',
+        orgeo: 51805,
         name: 'Чемпионат России',
         bulletin: 'https://fsono.ru/dokument/260625CR00A52.pdf',
         type: 'VELO',
@@ -16676,7 +16647,7 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
         coord: [51.537025, 85.900993],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/51099',
+        orgeo: 51099,
         endReg: '2026-07-12 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51099_98eea239a7.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51099',
@@ -16693,7 +16664,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 3х',
         coord: [55.985748, 37.209106],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/53849',
+        orgeo: 53849,
         endReg: '2026-08-03 23:55',
         bulletin: 'https://docs.google.com/document/d/1zSwtjFENDBw5GUaidRwT57qX_hHj3vDJPs9Hf-z2Fns/edit?usp=sharing',
         res: 'https://rufso.orgeo.ru/event/results/53849',
@@ -16717,7 +16688,7 @@ let fsorEvents = [
         fmt: 'спринт, лонг, эстафета 3х',
         coord: [55.6642, 37.652271],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/53265',
+        orgeo: 53265,
         endReg: '2026-08-17 13:05',
         bulletin: 'https://docs.google.com/document/d/1krqDmgPOwSG4Nf4elPi3B6ebRnDHz1xbLpoCOx359RI/edit?tab=t.0',
         res: 'https://rufso.orgeo.ru/event/results/53265'
@@ -16727,7 +16698,7 @@ let fsorEvents = [
         date: '2026-09-02',
         endDate: '2026-09-07',
         place: 'Московская обл, Химки',
-        reg: 'https://orgeo.ru/event/53679',
+        orgeo: 53679,
         region: 'MSK',
         name: 'Чемпионат России, лично-командные',
         type: 'VELO',
@@ -16838,7 +16809,7 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 3х',
         coord: [48.738659, 44.551968],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/53967',
+        orgeo: 53967,
         endReg: '2026-08-31 11:30',
         res: 'https://rufso.orgeo.ru/event/results/53967'
     },
@@ -16876,7 +16847,7 @@ let fsorEvents = [
         date: '2026-09-22',
         endDate: '2026-09-28',
         place: 'Якшур-Бодья, Удмуртия',
-        reg: 'https://orgeo.ru/event/51024',
+        orgeo: 51024,
         name: 'Чемпионат России, лично-командные',
         fmt: 'классика, лонг, многодневный, эстафета 3х',
         link: ['https://informpskov.ru/news/519173.html', 'https://ms.r52.ru/2026/09/30/чемпионат-россии-по-спортивному-орие-18/', 'https://t.me/kuleshow1/368', 'https://t.me/kustolaz/286', 'https://t.me/kustolaz/289'],
@@ -16979,7 +16950,7 @@ let fsorEvents = [
         fmt: 'эстафета 4х, классика, общий старт, спринт',
         coord: [54.319534, 48.403313],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/51588',
+        orgeo: 51588,
         endReg: '2026-09-28 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51588_aa415431f5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51588',
@@ -17060,7 +17031,7 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, лонг, общий старт',
         coord: [58.071526, 56.375397],
         owner: 'FSOR',
-        reg: 'https://orgeo.ru/event/56038',
+        orgeo: 56038,
         endReg: '2027-02-07 22:00'
     },
     {

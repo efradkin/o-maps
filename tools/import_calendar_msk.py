@@ -38,7 +38,8 @@ import_calendar_msk.py — импорт «Неофициального свод�
     5  Место проведения    -> place
     7  Координаты          -> coord
     8, 9, 10  Сайт/ВК/ТГ   -> link (все ссылки), owner/start по домену
-    11 Регистрация         -> reg (ссылки объединяются с уже имеющимися)
+    11 Регистрация         -> reg (ссылки объединяются с уже имеющимися);
+                              ссылка на событие orgeo (в 8-11) -> orgeo (номер или псевдоним)
 
 Строка таблицы, для которой есть закомментированная запись (/* … */ или «//»)
 с той же датой и тем же названием или местом, пропускается — так удаляют
@@ -54,17 +55,18 @@ import_calendar_msk.py — импорт «Неофициального свод�
 та же дата и то же название (и место, если таких несколько); если название
 поменялось — та же дата и то же место; если и так не нашлось (например, запись
 создана sync_calendar.py из orgeo под названием orgeo) — среди ещё не
-сопоставленных записей той же даты запись со ссылкой на то же событие orgeo в
-reg или с общими значимыми словами названия и места (не меньше двух, без
+сопоставленных записей той же даты запись с тем же событием orgeo (поле orgeo
+или старая ссылка в reg) или с общими значимыми словами названия и места (не меньше двух, без
 равного соперника; одного — если в этот день это единственная свободная запись
 и единственная несопоставленная строка; sync_calendar.same_event). Тогда name/place и остальные
 поля берутся из таблицы. Поля, которых нет в таблице
 (res, photo и т. п.), и пустые ячейки существующие значения не стирают. Ссылки
-reg и link дополняются, а не заменяют существующие; Orgeo в link переносится
-в reg основным sync_calendar.py.
-Ссылка reg на страницу события orgeo (orgeo.ru/event/<id>) не заменяется
-ссылкой таблицы на список событий (orgeo.ru/event/organizer/…, …/index/…) —
-такую ссылку на событие вписывает sync_calendar.py.
+reg, link и orgeo дополняются, а не заменяют существующие. Ссылка на событие
+orgeo из таблицы пишется в поле orgeo (номер или псевдоним), не в reg/link;
+старые ссылки orgeo в reg/link переносит sync_calendar.py (и migrate_orgeo.py).
+Если у записи есть событие orgeo (поле orgeo или ссылка в reg), ссылка таблицы
+на список событий (orgeo.ru/event/organizer/…, …/index/…) в reg не добавляется —
+событие вписывает sync_calendar.py.
 
 Только стандартная библиотека Python (XLSX читается через zipfile + ElementTree).
 """
@@ -91,7 +93,8 @@ import fill_bulletins as FB                                   # noqa: E402  ра
 from collections import Counter                               # noqa: E402
 from fill_ogps import toks                                    # noqa: E402  значимые слова (как в sync_calendar)
 from sync_calendar import (Ignored, commented_fields, fix_links, locked_fields, norm_fmt, rogaine_fmt,  # noqa: E402
-                           patch_record, same, same_event, url_key, clean_redundant_link_value, start_owners, infer_open_band_owner)  # удалённые записи, «// !», формат, ссылки
+                           patch_record, same, same_event, url_key, clean_redundant_link_value, start_owners, infer_open_band_owner,
+                           orgeo_refs_value, orgeo_value, parse_value, record_orgeo_refs, take_orgeo_links)  # удалённые записи, «// !», формат, ссылки, orgeo
 
 SHEET_URL = ("https://docs.google.com/spreadsheets/d/"
              "1D0_ybH3A0TBZaC4sjPHkkthQrTiwUdudkz1VES1Ai7Y/edit?gid=257262853")
@@ -101,8 +104,8 @@ HEADER_ROWS = 2
 SKIP_OWNERS = {"MLKHT"}          # записи из других импортов не трогаем
 
 FIELD_ORDER = ["id", "date", "name", "place", "type", "fmt",
-               "coord", "link", "reg", "res", "owner", "start"]
-SHEET_FIELDS = ["name", "place", "type", "fmt", "coord", "link", "reg", "owner", "start"]
+               "coord", "link", "orgeo", "reg", "res", "owner", "start"]
+SHEET_FIELDS = ["name", "place", "type", "fmt", "coord", "link", "orgeo", "reg", "owner", "start"]
 
 UA = "Mozilla/5.0 (o-maps import_calendar_msk)"
 
@@ -357,6 +360,7 @@ def parse_sheet(xlsx):
         if skip or "date" not in ev:
             continue
         ev["_row"] = row[0].row
+        take_orgeo_links(ev)            # событие orgeo из ссылок -> поле orgeo
         events.append(ev)
     return events
 
@@ -556,6 +560,9 @@ def js_value(key, val, nl, ind):
         return "'" + val + "'"
     if key == "coord":
         return "[" + ", ".join(js_num(v) for v in val) + "]"     # в строку: [55.371487, 38.812763]
+    if key == "orgeo":          # номер — числом, псевдоним — строкой
+        one = lambda v: str(v) if isinstance(v, int) else js_str(str(v))     # noqa: E731
+        return "[" + ", ".join(one(v) for v in val) + "]" if isinstance(val, list) else one(val)
     if isinstance(val, list):
         return "[" + ", ".join(js_str(v) for v in val) + "]"
     return js_str(val)
@@ -616,10 +623,12 @@ ORGEO_LIST = re.compile(r"orgeo\.ru/(?:event/(?:organizer|index|archive)\b|u\d+|
 ORGEO_EVENT = re.compile(r"orgeo\.ru/event/(?:info/)?(?!organizer\b|index\b|archive\b)[\w-]+/?$", re.I)
 
 
-def keep_reg(old_raw, new):
-    """True — не добавлять ссылку на список, если в reg уже есть страница события Orgeo."""
+def keep_reg(old_raw, new, has_orgeo=False):
+    """True — не добавлять ссылку на список, если у записи уже есть событие Orgeo
+    (поле orgeo — has_orgeo — или страница события в reg)."""
     old = js_strings(old_raw)
-    return bool(any(ORGEO_EVENT.search(u.strip()) for u in old) and ORGEO_LIST.search(new or ""))
+    has = has_orgeo or any(ORGEO_EVENT.search(u.strip()) for u in old)
+    return bool(has and any(ORGEO_LIST.search(u or "") for u in (new if isinstance(new, list) else [new])))
 
 
 def parse_years(values):
@@ -721,6 +730,7 @@ def main():
                         "id": js_unquote(d.get("id", "")) or "",
                         "name": js_unquote(d.get("name", "")),
                         "place": js_unquote(d.get("place", "")),
+                        "orgeo": parse_value(d["orgeo"]) if "orgeo" in d else None,
                         "reg": js_strings(d.get("reg", "")),
                         "link": js_strings(d.get("link", "")),
                         "owner": js_unquote(d.get("owner", "")) or ""})
@@ -739,7 +749,7 @@ def main():
 
     # сопоставление в два прохода: сначала точное (дата + название/место) для всех строк, потом для
     # оставшихся — тот же старт под другим названием среди ещё свободных записей той же даты
-    # (например, запись создана sync_calendar.py из orgeo): та же ссылка orgeo в reg или общие слова
+    # (например, запись создана sync_calendar.py из orgeo): то же событие orgeo или общие слова
     matches, loose = {}, set()
     for i, ev in enumerate(sheet):
         m = find_match(ev, records, taken)
@@ -758,7 +768,7 @@ def main():
         cands = [r for r in records if r["date"] == ev["date"] and r["owner"] not in SKIP_OWNERS
                  and id(r) not in taken]
         m = same_event(ev.get("name"), ev.get("place"), ev.get("reg"), cands, alone=rest[ev["date"]] == 1,
-                       common=common)
+                       common=common, orgeo=ev.get("orgeo"))
         if m:
             taken.add(id(m))
             matches[i] = m
@@ -779,9 +789,15 @@ def main():
                     continue                # поле зафиксировано комментарием «// !»
                 if any(same(k, v, x) for x in match["rejected"].get(k, [])):
                     continue                # это значение закомментировано в записи — отвергнуто вручную
+                if k == "orgeo":         # события дописываются к уже записанным
+                    old = orgeo_refs_value(match["orgeo"])
+                    value = orgeo_value([str(x) for x in old] + [str(x) for x in orgeo_refs_value(v)])
+                    if not same("orgeo", match["orgeo"], value):
+                        upd[k] = js_value(k, value, nl, ind)
+                    continue
                 if k in ("link", "reg"):
                     old = old_vals.get(k)
-                    if k == "reg" and keep_reg(old, v):
+                    if k == "reg" and keep_reg(old, v, bool(record_orgeo_refs(match) or ev.get("orgeo"))):
                         continue
                     value = merge_url_values(old, v)
                     if value is not None:

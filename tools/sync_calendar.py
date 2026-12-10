@@ -52,12 +52,13 @@ sync_calendar.py — получение и обновление записей �
 
 Как источник находит запись календаря:
   1. по ссылке: o-site — записи с тем же o_site (одна страница о-сайта может
-     описывать серию: все записи с одинаковым o_site); orgeo — записи, в reg или link
-     которых ссылка на это событие (orgeo.ru/event/<номер или псевдоним>);
+     описывать серию: все записи с одинаковым o_site); orgeo — записи, в поле orgeo
+     которых номер или псевдоним этого события (а также записи, где событие ещё
+     записано ссылкой orgeo.ru/event/<номер или псевдоним> в reg или link);
   2. по перекрёстной ссылке: страница о-сайта ведёт на событие orgeo («Заявка»)
      или страница orgeo — на о-сайт («Сайт соревнований»), а у записи уже есть
      вторая из ссылок. Так же заменяется o_site записи, если её страницы на
-     о-сайте больше нет, а событие orgeo из её reg или link ведёт на новую страницу;
+     о-сайте больше нет, а событие orgeo из её поля orgeo ведёт на новую страницу;
   3. по дате и словам («уверенное совпадение», как в fill_ogps.py): даты
      события и записи пересекаются; общие значимые слова названия и места
      (основы из 6 букв без служебных слов fill_ogps.STOP); сокращение «ЧиП»
@@ -82,16 +83,18 @@ sync_calendar.py — получение и обновление записей �
      ставится — в «Проверить вручную», как и «возможные» совпадения.
      Проверка на записях 2025–2026 годов, у которых ссылки уже есть: из
      уверенных совпадений неверных не было, найдено ~80% связей.
-  Найденной записи вписывается o_site (o-site) или reg (orgeo, см. ниже).
+  Найденной записи вписывается o_site (o-site) или orgeo (orgeo, см. ниже).
 
 Что обновляется (приоритет: o-site, затем orgeo):
   * перезаписываются значением источника:
-      reg       ссылки регистрации и страницы событий Orgeo; если уже есть
-                ссылка на регистрацию другого сервиса, ссылка Orgeo добавляется
-                в массив reg. Ссылки Orgeo, найденные в link, переносятся в reg;
-                остальные информационные ссылки остаются в link. Ссылки на одно
-                событие Orgeo в разной форме (номер/псевдоним, /info/,
-                /participants/) считаются одинаковыми;
+      reg       ссылки регистрации других сервисов (o-reg и т. п.);
+      orgeo     номер события Orgeo (псевдоним, если номер неизвестен; массив,
+                если событий несколько): https://orgeo.ru/event/<orgeo>.
+                Событие дописывается к уже записанным, reg не трогается.
+                Ссылки на события Orgeo, найденные в reg, link или res,
+                переносятся в orgeo (как в migrate_orgeo.py); остальные ссылки
+                остаются на месте. Одно событие в разной форме (номер/псевдоним,
+                /info/, /participants/) считается одним;
       bulletin  «Информационный бюллетень» с наибольшим номером (как в
                 fill_bulletins.py, с раскладкой по записям серии); если в
                 записи массив бюллетеней — не заменяется, только в отчёт;
@@ -142,7 +145,7 @@ sync_calendar.py — получение и обновление записей �
     или дата не разобрана): date, endDate, name, place, fmt и reg с о-сайта не
     переносятся («Заявка» на странице серии часто ведёт на один из этапов),
     coord только заполняется, bulletin раскладывается по записям. Запись серии,
-    в reg которой другое событие orgeo, чем «Заявка» на странице о-сайта, —
+    в orgeo которой другое событие orgeo, чем «Заявка» на странице о-сайта, —
     в отчёт, данные о-сайта в неё не переносятся (o_site, вероятно, ошибочен);
   * записи Москвы: главные источники — сводная таблица и «Малахит»; orgeo
     дополняет их по общим правилам (reg-список заменяется ссылкой на событие,
@@ -163,9 +166,9 @@ o-site с этим o_site (или ссылкой race.php?id=…), событи�
 создают запись заново по строке таблицы/документа с той же датой и тем же
 названием или местом (у «Малахита» — с той же датой или reg). Вместо записи
 целиком хватает и одной строки, например  // o_site: '261128'  или
-// reg: 'https://orgeo.ru/event/55996'.
+// orgeo: 55996  (или старое  // reg: 'https://orgeo.ru/event/55996').
 Записи, которые остаются на сайте, это не касается: связь по действующим o_site и
-reg работает как обычно. Отменённый старт по-прежнему помечается cancelled: true.
+orgeo работает как обычно. Отменённый старт по-прежнему помечается cancelled: true.
 
 start и owner по названию (шаг names). Правила NAME_RULES (регулярные
 выражения по name, в начале скрипта) составлены по записям календаря: у записей
@@ -193,7 +196,7 @@ reskeep (шаг reskeep). Главная страница reskeep.ru — вес�
 слов — ссылки со страницы протокола (она загружается только для ещё не
 вписанных номеров): каталог о-сайта «…/_races/<каталог>/…» или race.php?id= —
 запись с этим o_site или со ссылкой в этот каталог; событие orgeo (в т.ч.
-orgeo.ru/live/#/N) — запись с ним в reg; та же ссылка — в любом поле записи
+orgeo.ru/live/#/N) — запись с ним в поле orgeo; та же ссылка — в любом поле записи
 (res, split…); из нескольких таких записей — однодневная в день протокола. Номер,
 уже стоящий в какой-либо записи, не трогается; номер в комментарии
 («// reskeep: 123» или ссылка …event/get?id=123) не вписывается. Неуверенные
@@ -228,7 +231,7 @@ import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не мен
     (раньше), id MSK_YYYYMMDD_N; старты из сводной таблицы и «Малахита»
     создают их импортёры (шаги msk, malakhit идут раньше), а событие orgeo
     сначала ищется среди их записей; импортёры, в свою очередь, находят
-    записи, созданные из orgeo (same_event: та же ссылка orgeo в reg/link или
+    записи, созданные из orgeo (same_event: то же событие orgeo в поле orgeo или
     общие слова названия и места в тот же день);
   * не создаются, а выводятся в «Не созданы»: серии; старты без разобранной
     даты (с -v); когда нет файла calendar-YYYY.js; когда в названии и месте
@@ -423,22 +426,23 @@ DATE_FILE = re.compile(r'calendar-(?:\d{4}|early|samara(?:-[\w-]+)?)\.js$')     
 NOAUTO_FILES = OG.NOAUTO_FILES
 NOAUTO_TYPES = OG.NOAUTO_TYPES
 NEW_ORDER = ['id', 'date', 'endDate', 'name', 'start', 'place', 'type', 'fmt', 'coord',
-             'o_site', 'reg', 'endReg', 'bulletin', 'owner']
+             'o_site', 'orgeo', 'reg', 'endReg', 'bulletin', 'owner']
 SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord', 'o_site',
-                 'o_time', 'link', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
+                 'o_time', 'link', 'orgeo', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
 # после какого поля вставлять новое поле существующей записи (первое найденное)
 ANCHORS = {
     'endDate': ['date'], 'name': ['endDate', 'date'], 'place': ['name'],
     'type': ['fmt', 'place', 'name'], 'fmt': ['place', 'name'],
     'coord': ['fmt', 'type', 'place', 'name'], 'o_site': ['place', 'name'],
-    'reg': ['o_site', 'place', 'name'], 'o_time': ['coord', 'fmt', 'type', 'place', 'name'], 'endReg': ['reg'],
-    'bulletin': ['endReg', 'reg', 'o_site'],
-    'owner': ['endReg', 'reg', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
-    'start': ['owner', 'endReg', 'reg', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'reg': ['orgeo', 'o_site', 'place', 'name'], 'orgeo': ['o_site', 'link', 'o_time', 'place', 'name'],
+    'o_time': ['coord', 'fmt', 'type', 'place', 'name'], 'endReg': ['reg', 'orgeo'],
+    'bulletin': ['endReg', 'reg', 'orgeo', 'o_site'],
+    'owner': ['endReg', 'reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'start': ['owner', 'endReg', 'reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
     'link': ['coord', 'fmt', 'type', 'place', 'name'],
-    'price': ['owner', 'reg', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
+    'price': ['owner', 'reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
 }
-TECH = {'reg', 'bulletin', 'date', 'endDate', 'coord', 'endReg'}
+TECH = {'reg', 'orgeo', 'bulletin', 'date', 'endDate', 'coord', 'endReg'}
 
 # start и owner по названию записи (шаг names): (поле, код, регулярное выражение по name).
 # Правила составлены по размеченным записям календаря и актуальному js/starts.js.
@@ -1122,7 +1126,7 @@ CMT_FIELD = re.compile(r"""\b(id|date|name|place|owner|reg|o_site|o_time)\s*:\s*
 class Ignored:
     """Закомментированные записи и ссылки в calendar-*.js — «удалённые» старты, которые
     скрипты не создают заново: o_site, события orgeo и O-Time, id и записи {…}
-    (date, name, place, owner, reg) — для импортёров."""
+    (date, name, place, owner, reg, orgeo — список) — для импортёров."""
 
     def __init__(self):
         self.osite, self.orgeo, self.otime, self.ids, self.recs = set(), set(), set(), set(), []
@@ -1138,10 +1142,15 @@ class Ignored:
                 ref = orgeo_ref(u)
                 if ref:
                     self.orgeo.add(ref)
+            for raw in re.findall(r'\borgeo\s*:\s*(\[[^\]]*\]|\d+|[\'"][\w-]+[\'"])', c):
+                self.orgeo.update(re.findall(r'[\w-]+', raw))
             for blk in braces(c):
                 rec = {}
                 for m in CMT_FIELD.finditer(blk):
                     rec.setdefault(m.group(1), m.group(3))
+                m = re.search(r'\borgeo\s*:\s*(\[[^\]]*\]|\d+|[\'"][\w-]+[\'"])', blk)
+                if m:
+                    rec['orgeo'] = re.findall(r'[\w-]+', m.group(1))
                 if rec.get('date'):
                     self.recs.append(rec)
                 if rec.get('id'):
@@ -1242,19 +1251,18 @@ def https_orgeo(cal, scope, rep):
             rep.https_recs += 1
 
 
-def same_event(name, place, reg, recs, alone=False, common=frozenset()):
+def same_event(name, place, reg, recs, alone=False, common=frozenset(), orgeo=None):
     """Для импортёров Москвы: какая из записей recs (той же даты, ещё не сопоставленных; словари с
-    name, place, reg, link) — тот же старт, что строка таблицы/документа, хотя название записано иначе
-    (например, запись создана из orgeo). Ссылка на то же событие orgeo в reg или link — сразу; иначе общие
+    name, place, orgeo, reg, link) — тот же старт, что строка таблицы/документа, хотя название записано иначе
+    (например, запись создана из orgeo). То же событие orgeo (поле orgeo, ссылка в reg или link) — сразу; иначе общие
     значимые слова названия и места (fill_ogps.toks): не меньше двух у лучшей записи, у следующей —
     меньше; alone — в этот день это единственная свободная запись и единственная несопоставленная
     строка: хватит одного общего слова; common — частые слова файла («москвы», «этап», «кубок»…), они
-    не считаются. -> запись или None."""
-    ref = orgeo_ref(reg) if reg else None
-    if ref:
-        hit = [r for r in recs if any(orgeo_ref(u) == ref
-                                      for k in ('reg', 'link') for u in aslist(r.get(k))
-                                      if isinstance(u, str))]
+    не считаются; orgeo — событие(я) строки (значение поля orgeo), reg — ссылка(и) регистрации строки.
+    -> запись или None."""
+    keys = record_orgeo_keys({'orgeo': orgeo, 'reg': reg})
+    if keys:
+        hit = [r for r in recs if keys & record_orgeo_keys(r)]
         if len(hit) == 1:
             return hit[0]
     t = OG.toks((name or '') + ' ' + (place or '')) - common
@@ -1439,6 +1447,9 @@ def same(k, a, b):
     if k in ('reg', 'bulletin'):
         return {url_key(x) for x in aslist(a)} == {url_key(x) for x in aslist(b)} and \
             isinstance(a, list) == isinstance(b, list)
+    if k == 'orgeo':
+        return [url_key(orgeo_url(x)) for x in aslist(a)] == [url_key(orgeo_url(x)) for x in aslist(b)] and \
+            isinstance(a, list) == isinstance(b, list)
     if k == 'type':
         return set(aslist(a)) == set(aslist(b))
     return a == b
@@ -1523,7 +1534,17 @@ class Calendar:
                 continue
             removals = [k for k, v in r.changes.items() if v is None and k in r.by]
             inserts = defaultdict(list)
+            # ссылки orgeo ушли из reg целиком, а поля orgeo ещё нет: reg -> orgeo на том же месте
+            # (как в migrate_orgeo.py; комментарий после значения остаётся)
+            renamed = ('reg' in removals and 'orgeo' not in r.by and r.changes.get('orgeo') is not None)
+            if renamed:
+                f = r.by['reg']
+                edits.append((f['kpos'], f['vend'], 'orgeo: ' + cfile.js('orgeo', r.changes['orgeo'],
+                                                                         indent_of(t, f['kpos'])), seq)); seq += 1
+                removals.remove('reg')
             for k, val in r.changes.items():
+                if renamed and k in ('reg', 'orgeo'):
+                    continue
                 if k in r.by:
                     f = r.by[k]
                     if val is None:
@@ -1907,6 +1928,100 @@ def orgeo_ref(url):
     return None
 
 
+ORGEO_EVENT_URL = ORGEO + 'event/%s'
+ORGEO_LINK_FIELDS = ('reg', 'link')     # где раньше лежали ссылки на события orgeo (для поиска записи)
+
+
+def orgeo_url(ref):
+    """Страница события orgeo по номеру или псевдониму из поля orgeo."""
+    return ORGEO_EVENT_URL % ref
+
+
+def orgeo_refs_value(v):
+    """Значение поля orgeo (число, строка или массив) -> список номеров/псевдонимов как есть."""
+    return [x for x in aslist(v) if x not in (None, '') and isinstance(x, (int, str)) and not isinstance(x, bool)]
+
+
+def orgeo_value(refs):
+    """Список событий -> значение поля orgeo: число для номера, строка для псевдонима,
+    массив для нескольких; одно событие (по url_key) — один раз; None для пустого."""
+    out, seen = [], set()
+    for ref in refs:
+        ref = str(ref).strip()
+        if not ref:
+            continue
+        key = url_key(orgeo_url(ref))
+        if key not in seen:
+            seen.add(key)
+            out.append(int(ref) if ref.isdigit() else ref)
+    return compact_values(out)
+
+
+def record_orgeo_refs(record, fields=ORGEO_LINK_FIELDS):
+    """События orgeo записи (Rec или dict): поле orgeo, затем ссылки на события в fields
+    (там они остаются, пока запись не перенесена migrate_orgeo.py или поле правили вручную)."""
+    refs = [str(x) for x in orgeo_refs_value(record.get('orgeo'))]
+    for k in fields:
+        for u in aslist(record.get(k)):
+            ref = orgeo_ref(u) if isinstance(u, str) else None
+            if ref:
+                refs.append(ref)
+    out, seen = [], set()
+    for ref in refs:
+        key = url_key(orgeo_url(ref))
+        if key not in seen:
+            seen.add(key)
+            out.append(ref)
+    return out
+
+
+def split_orgeo_links(values):
+    """Ссылки (строка или массив) -> (события orgeo из ссылок на них, остальные значения).
+    Для импортёров: ссылка на событие orgeo идёт в поле orgeo, а не в reg/link."""
+    refs, rest = [], []
+    for v in aslist(values):
+        ref = orgeo_ref(v) if isinstance(v, str) else None
+        if ref:
+            refs.append(ref)
+        elif v not in (None, ''):
+            rest.append(v)
+    return refs, rest
+
+
+def take_orgeo_links(ev, fields=('reg', 'link')):
+    """Словарь нового старта (импортёры): ссылки на события orgeo из fields -> ev['orgeo'];
+    в полях остаются прочие ссылки (пустое поле удаляется)."""
+    refs = [str(x) for x in orgeo_refs_value(ev.get('orgeo'))]
+    for k in fields:
+        if k not in ev:
+            continue
+        found, rest = split_orgeo_links(ev[k])
+        if found:
+            refs += found
+            if rest:
+                ev[k] = rest[0] if len(rest) == 1 and not isinstance(ev[k], list) else rest
+            else:
+                del ev[k]
+    val = orgeo_value(refs)
+    if val is not None:
+        ev['orgeo'] = val
+    return ev
+
+
+def record_orgeo_keys(record, fields=ORGEO_LINK_FIELDS):
+    """Ключи url_key событий orgeo записи (для сравнения с событием orgeo)."""
+    return {url_key(orgeo_url(x)) for x in record_orgeo_refs(record, fields)}
+
+
+def append_record_orgeo(record, refs, why):
+    """Добавить события orgeo (номера/псевдонимы) в поле orgeo записи, сохранив уже записанные."""
+    old = [str(x) for x in orgeo_refs_value(record.get('orgeo'))]
+    val = orgeo_value(old + [str(x) for x in refs])
+    if val is None or same('orgeo', record.get('orgeo'), val):
+        return False
+    return record.set('orgeo', val, why)
+
+
 def generic_reg(v):
     """reg пуст или ведёт на список событий orgeo (а не на страницу события)."""
     urls = aslist(v)
@@ -1929,28 +2044,31 @@ def append_record_reg(record, urls, why):
         record.set('reg', value, why)
 
 
-def move_orgeo_links_to_reg(record, why='Orgeo: перенос ссылки из link в reg'):
-    """Перенести ссылки на события Orgeo из link в reg; остальные ссылки сохранить."""
-    if record.locked('*'):
-        return
-    old = record.get('link')
-    links = [x for x in aslist(old) if x not in (None, '')]
-    orgeo_links = [x for x in links if isinstance(x, str) and orgeo_ref(x)]
-    if not orgeo_links:
-        return
-    reg_keys = {url_key(x) for x in aslist(record.get('reg')) if isinstance(x, str)}
-    to_add = [x for x in orgeo_links if url_key(x) not in reg_keys]
-    if to_add and not record.locked('reg'):
-        append_record_reg(record, to_add, why)
-    reg_keys = {url_key(x) for x in aslist(record.get('reg')) if isinstance(x, str)}
-    moved = [x for x in orgeo_links if url_key(x) in reg_keys]
-    if not moved or record.locked('link') or record.locked('*'):
-        return
-    moved_keys = {url_key(x) for x in moved}
-    remaining = [x for x in links if not (isinstance(x, str) and url_key(x) in moved_keys)]
-    if remaining == links:
-        return
-    record.set('link', compact_values(remaining), why)
+def move_orgeo_links_to_field(record, why='Orgeo: перенос ссылки в поле orgeo', fields=('reg', 'link', 'res')):
+    """Перенести ссылки на события Orgeo из reg, link и res в поле orgeo (номер или псевдоним);
+    остальные ссылки полей сохранить. Те же правила, что у tools/migrate_orgeo.py: поля с «// !»
+    не трогаются; если orgeo зафиксировано, ссылки остаются на месте."""
+    if record.locked('*') or record.locked('orgeo'):
+        return False
+    refs, plan = [], []
+    for k in fields:
+        if record.locked(k):
+            continue
+        vals = [x for x in aslist(record.get(k)) if x not in (None, '')]
+        found = [orgeo_ref(x) for x in vals if isinstance(x, str) and orgeo_ref(x)]
+        if found:
+            refs += found
+            plan.append((k, vals))
+    if not refs:
+        return False
+    append_record_orgeo(record, refs, why)
+    have = record_orgeo_keys(record, ())
+    for k, vals in plan:
+        rest = [x for x in vals if not (isinstance(x, str) and orgeo_ref(x)
+                                        and url_key(orgeo_url(orgeo_ref(x))) in have)]
+        if len(rest) != len(vals):
+            record.set(k, compact_values(rest), why)
+    return True
 
 
 def parse_orgeo_dates(s):
@@ -2264,9 +2382,7 @@ def near(cal, region, name, place, d0, d1):
             continue
         if not in_region(r, region) or not overlap(r.d0, r.d1, a, b):
             continue
-        if (r.get('o_site') or
-                any(orgeo_ref(u) for u in aslist(r.get('reg')) + aslist(r.get('link'))
-                    if isinstance(u, str))):
+        if r.get('o_site') or record_orgeo_refs(r):
             continue
         pool.append(r)
     return match_words(cal, pool, name, place, a, b)
@@ -2317,15 +2433,12 @@ def link_osite(cal, events, orgeo_events, rep, scope):
             by_osite[r.get('o_site')].append(r)
     by_orgeo = defaultdict(list)
     for r in cal.recs:
-        for u in aslist(r.get('reg')) + aslist(r.get('link')):
-            ref = orgeo_ref(u)
-            if ref:
-                by_orgeo[ref].append(r)
+        for ref in record_orgeo_refs(r):
+            by_orgeo[ref].append(r)
     missing = {x for x, e in events.items() if e.error == 'страницы нет'}
     pool = [r for r in word_pool(cal, 'SPB', scope)
             if (not r.get('o_site') or r.get('o_site') in missing)
-            and not any(orgeo_ref(u) for u in aslist(r.get('reg')) + aslist(r.get('link'))
-                        if isinstance(u, str))]
+            and not record_orgeo_refs(r)]
     claims = defaultdict(list)
     for ev in events.values():
         if ev.id in by_osite:
@@ -2419,11 +2532,9 @@ def link_osite(cal, events, orgeo_events, rep, scope):
 def link_orgeo(cal, events, rep, scope):
     by_ref = defaultdict(list)
     for r in cal.recs:
-        # Старые календари могут содержать Orgeo в reg или link; оба поля участвуют в поиске.
-        for u in aslist(r.get('reg')) + aslist(r.get('link')):
-            ref = orgeo_ref(u) if isinstance(u, str) else None
-            if ref:
-                by_ref[ref].append(r)
+        # Событие — в поле orgeo; ссылки в reg и link (ещё не перенесённые) тоже участвуют в поиске.
+        for ref in record_orgeo_refs(r):
+            by_ref[ref].append(r)
     by_osite = defaultdict(list)
     for r in cal.recs:
         if r.get('o_site'):
@@ -2441,9 +2552,9 @@ def link_orgeo(cal, events, rep, scope):
         if direct:
             for r in direct:
                 r.orgeo.append(ev)
-                r.how['orgeo ' + ev.id] = 'reg' if any(
-                    orgeo_ref(u) in ev.refs for u in aslist(r.get('reg')) if isinstance(u, str)
-                ) else 'link'
+                r.how['orgeo ' + ev.id] = 'orgeo' if set(map(str, orgeo_refs_value(r.get('orgeo')))) & ev.refs else (
+                    'reg' if any(orgeo_ref(u) in ev.refs for u in aslist(r.get('reg')) if isinstance(u, str))
+                    else 'link')
             ev.recs = direct
             continue
         if not (ev.d0 and scope.hits(ev.d0, ev.d1)):
@@ -2470,7 +2581,7 @@ def link_orgeo(cal, events, rep, scope):
         if area not in pools:
             continue
         # Полное совпадение дат, названия и места — однозначно тот же старт,
-        # даже если в reg уже записан другой ID Orgeo.
+        # даже если в orgeo уже записан другой ID Orgeo.
         exact = exact_orgeo_matches(ev, cal.recs, area)
         if len(exact) == 1:
             claims[exact[0]].append((ev, 'точное совпадение даты, названия и места'))
@@ -2481,9 +2592,7 @@ def link_orgeo(cal, events, rep, scope):
             ev.recs.append(None)      # не создавать ещё одну запись при нескольких старых дублях
             continue
         pool = [r for r in pools[area]
-                if (generic_reg(r.get('reg')) or
-                    not any(orgeo_ref(u) for u in aslist(r.get('reg')) if isinstance(u, str)))
-                and not any(orgeo_ref(u) for u in aslist(r.get('link')) if isinstance(u, str))]
+                if not record_orgeo_refs(r)]
         sure, maybe = match_words(cal, pool, ev.name, ev.place, ev.d0, ev.d1, ev.d1 > ev.d0,
                                   (ev.d1 - ev.d0).days >= SERIES_DAYS)
         for r in sure:
@@ -2580,9 +2689,9 @@ def merge(cal, osite_events, rep, scope):
     for ev in osite_events.values():        # записи серии, у которых reg — другое событие orgeo
         if ev.page and len(ev.recs) > 1 and ev.orgeo_refs:
             for r in list(ev.recs):
-                refs = {orgeo_ref(u) for u in aslist(r.get('reg')) + aslist(r.get('link'))} - {None}
+                refs = set(record_orgeo_refs(r))
                 if refs and not refs & set(ev.orgeo_refs):
-                    rep.manual('%s: o_site %s, но страница о-сайта ведёт на orgeo %s, а reg записи — %s; '
+                    rep.manual('%s: o_site %s, но страница о-сайта ведёт на orgeo %s, а orgeo записи — %s; '
                                'данные о-сайта в запись не переносятся' % (
                                    r.head(), ev.id, ', '.join(ev.orgeo_refs), ', '.join(sorted(refs))))
                     ev.recs.remove(r)
@@ -2597,15 +2706,20 @@ def merge(cal, osite_events, rep, scope):
         series = bool(ev and ev.series)
         tag_os = 'o-site'
         tag_og = 'orgeo' + (' ' + og.id if og else '')
-        # Ссылки на регистрацию O-Site дополняют reg по прежнему приоритету.
+        # Ссылки на регистрацию O-Site дополняют reg по прежнему приоритету;
+        # событие orgeo из них — в поле orgeo.
         if ev and ev.regs and not series:
-            r.set('reg', ev.regs[0] if len(ev.regs) == 1 else list(ev.regs), tag_os)
-        # Ссылка на событие Orgeo всегда хранится в reg, рядом с регистрацией
-        # другого сервиса. Существующие значения не теряются.
-        if ogs:
-            append_record_reg(r, [e.url() for e in ogs], tag_og)
-        # Старые записи, где Orgeo был записан в link, нормализуются отдельно.
-        move_orgeo_links_to_reg(r, tag_og + ', перенос из link')
+            other = [u for u in ev.regs if not orgeo_ref(u)]
+            if other:
+                r.set('reg', other[0] if len(other) == 1 else other, tag_os)
+            if not r.locked('orgeo'):
+                append_record_orgeo(r, [orgeo_ref(u) for u in ev.regs if orgeo_ref(u)], tag_os)
+        # Событие Orgeo хранится в поле orgeo (номер), рядом с регистрацией
+        # другого сервиса в reg. Существующие значения не теряются.
+        if ogs and not r.locked('orgeo'):
+            append_record_orgeo(r, [e.id for e in ogs], tag_og)
+        # Старые записи, где Orgeo был записан ссылкой в reg, link или res, нормализуются отдельно.
+        move_orgeo_links_to_field(r, tag_og + ', перенос ссылки в поле orgeo')
         if not ev and not ogs:
             continue
         # Срок заявки можно получить непосредственно со страницы Orgeo независимо
@@ -2948,8 +3062,7 @@ def reskeep_by_links(pool, children, links, day):
         if r.get('o_site') in osite or any(re.search(r'o-site\.spb\.ru/_races/%s/' % re.escape(d), u, re.I)
                                            for d in osite for u in ru):
             why.add('o-site')
-        if orgeo & {ORGEO_ALIAS.get(x, x) for x in (orgeo_ref(u) for u in aslist(r.get('reg'))
-                                                    if isinstance(u, str)) if x}:
+        if orgeo & {ORGEO_ALIAS.get(x, x) for x in record_orgeo_refs(r, ('reg',))}:
             why.add('orgeo')
         if urls & ru:
             why.add('ссылка')
@@ -3072,11 +3185,16 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
             continue
         links = []
         for u in aslist(r.get('reg')):
-            if not isinstance(u, str):
+            if not isinstance(u, str) or orgeo_ref(u):
                 continue
             site, _ = FE.classify(u)
             if site:
                 links.append((site, u.strip()))
+        for ref in record_orgeo_refs(r, ('reg',)):       # поле orgeo и ещё не перенесённые ссылки reg
+            u = orgeo_url(ref)
+            site, _ = FE.classify(u)
+            if site:
+                links.append((site, u))
         ogs = [e for e in r.orgeo if e and e.page]
         if links or ogs:
             tasks.append((r, links, ogs))
@@ -3353,7 +3471,7 @@ def otime_unlinked_match(cal, ev, records, rep, source='O-Time'):
             continue
         if not record.d0 or record.d0 != ev.d0:
             continue
-        if (source != 'O-Time' or any(orgeo_ref(u) for u in aslist(record.get('reg')) if isinstance(u, str))) and ski_technique_conflict(ev.name, ev.fmt, record.get('name'), record.get('fmt')):
+        if (source != 'O-Time' or record_orgeo_refs(record, ('reg',))) and ski_technique_conflict(ev.name, ev.fmt, record.get('name'), record.get('fmt')):
             continue
         old_name = otime_name_tokens(record.get('name') or '')
         old_place = OG.toks(record.get('place') or '')
@@ -3812,7 +3930,7 @@ def orgeo_ski_event_fields(ev, rep):
         'type': 'SK_RACE',
         'fmt': ev.fmt,
         'coord': ev.coord,
-        'reg': ev.url(),
+        'orgeo': orgeo_value([ev.id]),
         'owner': ev.owner,
         'start': ev.start,
         'price': ev.price,
@@ -3891,7 +4009,9 @@ def merge_orgeo_ski_fields(record, fields, tag, rep):
         if value != record.get(key):
             record.set(key, value, tag)
 
-    # Ссылки регистрации и обычные ссылки всегда объединяются без потерь.
+    # Событие orgeo, ссылки регистрации и обычные ссылки всегда объединяются без потерь.
+    if fields.get('orgeo') is not None and not record.locked('orgeo'):
+        append_record_orgeo(record, aslist(fields['orgeo']), tag)
     if fields.get('reg'):
         append_record_reg(record, aslist(fields['reg']), tag)
     links = list(aslist(record.get('link')))
@@ -3938,8 +4058,7 @@ def link_orgeo_ski(cal, events, rep, scope):
             continue
 
         def refs(record):
-            return {ORGEO_ALIAS.get(x, x) for u in aslist(record.get('reg')) + aslist(record.get('link'))
-                    if isinstance(u, str) for x in [orgeo_ref(u)] if x}
+            return {ORGEO_ALIAS.get(x, x) for x in record_orgeo_refs(record)}
 
         direct = [r for r in records if refs(r) & ev.refs]
         if len(direct) > 1:
@@ -4566,9 +4685,8 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
     if 'orgeo' in steps:
         orgeo_events, alias = orgeo_list(fetcher, scope, rep)
         for r in in_scope:
-            for u in aslist(r.get('reg')) + aslist(r.get('link')):
-                ref = orgeo_ref(u) if isinstance(u, str) else None
-                if ref and ref not in orgeo_events and ref not in alias:
+            for ref in record_orgeo_refs(r):
+                if ref not in orgeo_events and ref not in alias:
                     orgeo_events[ref] = OrgeoEvent(ref, ref)
 
     def load_osite(evs):

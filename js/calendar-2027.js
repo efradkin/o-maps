@@ -71,7 +71,7 @@ let events2027 = [
         place: 'Луга, б/о Штоль',
         type: 'ROGAINE',
         coord: [58.726257, 29.812109],
-        reg: 'https://orgeo.ru/event/57252'
+        orgeo: 57252
     },
     {
         id: 'SPB_20270207_1',
@@ -128,7 +128,7 @@ let events2027 = [
         type: 'ROGAINE',
         fmt: '5, 3',
         coord: [60.460461, 30.292744],
-        reg: 'https://orgeo.ru/event/56720',
+        orgeo: 56720,
         endReg: '2027-02-20 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/56720_24c5fae7c4.pdf'
     },
@@ -174,7 +174,7 @@ let events2027 = [
         place: 'Шалово, озеро Торошино',
         type: 'ROGAINE',
         coord: [58.771473, 29.924406],
-        reg: 'https://orgeo.ru/event/57253'
+        orgeo: 57253
     },
     {
         id: 'SPB_20270425_1',
@@ -193,7 +193,7 @@ let events2027 = [
         fmt: '5(4), 2',
         coord: [58.719448, 29.81505],
         start: 'GORNY_CROSS',
-        reg: 'https://orgeo.ru/event/56721'
+        orgeo: 56721
     },
     {
         id: 'SPB_20270508_1',
@@ -244,7 +244,7 @@ let events2027 = [
         place: 'озеро Пууканлампи',
         type: 'ROGAINE',
         coord: [60.798416, 29.8538],
-        reg: 'https://orgeo.ru/event/57128'
+        orgeo: 57128
     },
     {
         id: 'SPB_20270523_1',
@@ -263,7 +263,7 @@ let events2027 = [
         place: 'озеро Восход',
         type: 'ROGAINE',
         coord: [60.8531, 29.088594],
-        reg: 'https://orgeo.ru/event/57126'
+        orgeo: 57126
     },
     {
         id: 'SPB_20270530_1',
@@ -278,7 +278,7 @@ let events2027 = [
         date: '2027-06-05',
         endDate: '2027-06-06',
         place: 'Кузнечное',
-        reg: 'https://orgeo.ru/event/56719',
+        orgeo: 56719,
         name: 'Горный кросс',
         type: 'ROGAINE',
         fmt: '24, 8(7), 3',
@@ -327,7 +327,7 @@ let events2027 = [
         place: 'Ламмин-Суо',
         type: 'ROGAINE',
         coord: [60.248142, 29.806665],
-        reg: 'https://orgeo.ru/event/57254'
+        orgeo: 57254
     },
     {
         id: 'SPB_20270703_1',
@@ -346,7 +346,7 @@ let events2027 = [
         place: 'озеро Малые Толони',
         type: 'ROGAINE',
         coord: [58.695415, 29.846569],
-        reg: 'https://orgeo.ru/event/57260',
+        orgeo: 57260,
         owner: 'SHBN'
     },
     {
@@ -367,7 +367,7 @@ let events2027 = [
         place: 'Яппиля, Озеро Смолянское',
         type: 'ROGAINE',
         coord: [60.250626, 29.118456],
-        reg: 'https://orgeo.ru/event/57255'
+        orgeo: 57255
     },
     {
         id: 'SPB_20270808_1',
@@ -484,7 +484,7 @@ let events2027 = [
         start: 'BA',
         place: 'Приозерский',
         type: 'ROGAINE',
-        reg: 'https://orgeo.ru/event/57259'
+        orgeo: 57259
     },
     {
         id: 'SPB_20271010_2',
@@ -519,7 +519,7 @@ let events2027 = [
         start: 'MB',
         place: 'Приозерский',
         type: 'ROGAINE',
-        reg: 'https://orgeo.ru/event/57257'
+        orgeo: 57257
     },
     {
         id: 'SPB_20271017_1',
@@ -577,7 +577,7 @@ let events2027 = [
         place: 'Луга, б/о Штоль',
         type: 'ROGAINE',
         coord: [58.726257, 29.812109],
-        reg: 'https://orgeo.ru/event/57256',
+        orgeo: 57256,
         owner: 'SHBN'
     },
     {

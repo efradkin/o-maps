@@ -124,7 +124,7 @@ let mskEvents2025 = [
         place: "оз.Ласково, СЗ пляж",
         type: "ORIENT",
         coord: [54.83012, 39.951775],
-        reg: "https://orgeo.ru/event/606",
+        orgeo: 606,
         endReg: "2013-09-13 04:00"
     },
     {
@@ -149,7 +149,7 @@ let mskEvents2025 = [
         place: "Пересечение Соловьиного пр и ул Рокотова",
         type: "ORIENT",
         coord: [55.611595, 37.556763],
-        reg: "https://orgeo.ru/event/1184"
+        orgeo: 1184
     },
     {
         id: 'MSK_20141122_1',
@@ -176,7 +176,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "дистанция спринт, дистанция классика",
         coord: [57.61343, 40.146286],
-        reg: "https://orgeo.ru/event/1989",
+        orgeo: 1989,
         endReg: "2015-09-02 23:00"
     },
     {
@@ -187,7 +187,7 @@ let mskEvents2025 = [
         place: "пл. Раздоры",
         type: "ORIENT",
         coord: [55.781979, 37.791595],
-        reg: "https://orgeo.ru/event/2302",
+        orgeo: 2302,
         bulletin: "https://tkmgtu.ru/articles/11-news-and-announcements/general/2097-bno2015",
         o_gps: 776,
         map: '20210606_368',
@@ -205,7 +205,7 @@ let mskEvents2025 = [
         place: "Стадион \"Октябрь\"",
         type: "ORIENT",
         coord: [55.792652, 37.450054],
-        reg: "https://orgeo.ru/event/2500",
+        orgeo: 2500,
         endReg: "2016-01-21 23:30"
     },
     {
@@ -215,7 +215,7 @@ let mskEvents2025 = [
         place: "Строгинский полуостров",
         type: "VELO",
         coord: [55.805588, 37.442265],
-        reg: "https://orgeo.ru/event/2893",
+        orgeo: 2893,
         endReg: "2016-05-18 23:55"
     },
     {
@@ -225,7 +225,7 @@ let mskEvents2025 = [
         place: "\"Серебряный Бор\"",
         type: "ORIENT",
         coord: [55.779716, 37.444496],
-        reg: "https://orgeo.ru/event/3474",
+        orgeo: 3474,
         endReg: "2016-10-05 23:55"
     },
     {
@@ -235,7 +235,7 @@ let mskEvents2025 = [
         place: "Щукинский Треугольник",
         type: "ORIENT",
         coord: [55.807896, 37.466362],
-        reg: "https://orgeo.ru/event/3551",
+        orgeo: 3551,
         endReg: "2016-10-20 23:55"
     },
     {
@@ -261,7 +261,7 @@ let mskEvents2025 = [
         place: "Барышиха вл.33, Красногорский лес",
         type: "ORIENT",
         coord: [55.846195, 37.339375],
-        reg: "https://orgeo.ru/event/3910",
+        orgeo: 3910,
         endReg: "2017-01-26 23:55"
     },
     {
@@ -272,7 +272,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [56.864571, 41.430931],
-        reg: "https://orgeo.ru/event/4486",
+        orgeo: 4486,
         endReg: "2017-05-04 19:00"
     },
     {
@@ -282,7 +282,7 @@ let mskEvents2025 = [
         place: "Шуя, Осиновая гора",
         type: "ORIENT",
         coord: [56.864571, 41.430931],
-        reg: "https://orgeo.ru/event/4487",
+        orgeo: 4487,
         endReg: "2017-05-05 18:00"
     },
     {
@@ -292,7 +292,7 @@ let mskEvents2025 = [
         place: "Москва ЮЗАО",
         type: "ORIENT",
         coord: [55.598289, 37.525734],
-        reg: "https://orgeo.ru/event/4472",
+        orgeo: 4472,
         endReg: "2017-05-18 16:00"
     },
     {
@@ -303,7 +303,7 @@ let mskEvents2025 = [
         place: "Щукинский полуостров",
         type: "ORIENT",
         coord: [55.805428, 37.442181],
-        reg: "https://orgeo.ru/event/5346",
+        orgeo: 5346,
         endReg: "2017-10-13 11:00"
     },
     {
@@ -313,7 +313,7 @@ let mskEvents2025 = [
         place: "\"Серебряный Бор\"",
         type: "ORIENT",
         coord: [55.779716, 37.444496],
-        reg: "https://orgeo.ru/event/5347",
+        orgeo: 5347,
         endReg: "2017-10-18 23:55"
     },
     {
@@ -340,7 +340,7 @@ let mskEvents2025 = [
         place: "Стадион МФТИ",
         type: "ORIENT",
         coord: [55.928104, 37.524548],
-        reg: "https://orgeo.ru/event/5524",
+        orgeo: 5524,
         endReg: "2017-11-23 23:55"
     },
     {
@@ -350,7 +350,7 @@ let mskEvents2025 = [
         place: "Медик, Ромашково-Медик",
         type: "ORIENT",
         coord: [55.74157, 37.392323],
-        reg: "https://orgeo.ru/event/5644",
+        orgeo: 5644,
         endReg: "2017-12-15 00:00"
     },
     {
@@ -361,7 +361,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "маркированная трасса с проколами",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/5628",
+        orgeo: 5628,
         endReg: "2017-12-14 23:55"
     },
     {
@@ -371,7 +371,7 @@ let mskEvents2025 = [
         place: "Раздоры",
         type: "ROGAINE",
         coord: [55.738777, 37.297848],
-        reg: "https://orgeo.ru/event/5664",
+        orgeo: 5664,
         endReg: "2018-01-31 00:00"
     },
     {
@@ -382,7 +382,7 @@ let mskEvents2025 = [
         place: "Медик, Ромашково-Медик",
         type: "SKI",
         coord: [55.74157, 37.392323],
-        reg: "https://orgeo.ru/event/5695",
+        orgeo: 5695,
         endReg: "2018-02-08 23:55"
     },
     {
@@ -392,7 +392,7 @@ let mskEvents2025 = [
         place: "Медик, Ромашково-Медик",
         type: "ORIENT",
         coord: [55.74157, 37.392323],
-        reg: "https://orgeo.ru/event/5786",
+        orgeo: 5786,
         endReg: "2018-02-08 23:55"
     },
     {
@@ -404,7 +404,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт",
         coord: [55.846195, 37.339375],
-        reg: "https://orgeo.ru/event/6017",
+        orgeo: 6017,
         endReg: "2018-02-15 23:55"
     },
     {
@@ -414,7 +414,7 @@ let mskEvents2025 = [
         place: "Лесничество",
         type: "ORIENT",
         coord: [55.578854, 38.230953],
-        reg: "https://orgeo.ru/event/6063",
+        orgeo: 6063,
         endReg: "2018-02-21 23:55"
     },
     {
@@ -424,7 +424,7 @@ let mskEvents2025 = [
         place: "Медик, Ромашково-Медик",
         type: "ORIENT",
         coord: [55.74157, 37.392323],
-        reg: "https://orgeo.ru/event/6038",
+        orgeo: 6038,
         endReg: "2018-02-21 00:00"
     },
     {
@@ -434,7 +434,7 @@ let mskEvents2025 = [
         place: "Медик, Ромашково-Медик",
         type: "ORIENT",
         coord: [55.74157, 37.392323],
-        reg: "https://orgeo.ru/event/6039",
+        orgeo: 6039,
         endReg: "2018-02-21 00:00"
     },
     {
@@ -445,7 +445,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн ранняя весна",
         coord: [55.598343, 37.920422],
-        reg: "https://orgeo.ru/event/5665",
+        orgeo: 5665,
         endReg: "2018-03-21 00:00"
     },
     {
@@ -455,7 +455,7 @@ let mskEvents2025 = [
         place: "Лесопарк \"Терлецкий\"",
         type: "ORIENT",
         coord: [55.765892, 37.803577],
-        reg: "https://orgeo.ru/event/6350",
+        orgeo: 6350,
         endReg: "2018-04-05 00:00"
     },
     {
@@ -465,7 +465,7 @@ let mskEvents2025 = [
         place: "Лесопарк \"Терлецкий\"",
         type: "ORIENT",
         coord: [55.765892, 37.803577],
-        reg: "https://orgeo.ru/event/6352",
+        orgeo: 6352,
         endReg: "2018-04-05 00:00"
     },
     {
@@ -475,7 +475,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/6214",
+        orgeo: 6214,
         endReg: "2018-04-12 23:55"
     },
     {
@@ -485,7 +485,7 @@ let mskEvents2025 = [
         place: "Парк \"Имени 50 лет октября\"",
         type: "ROGAINE",
         coord: [55.68314, 37.502808],
-        reg: "https://orgeo.ru/event/5666",
+        orgeo: 5666,
         endReg: "2018-04-11 00:00"
     },
     {
@@ -496,7 +496,7 @@ let mskEvents2025 = [
         place: "Зона отдыха Битца, 36й км МКАД",
         type: "ORIENT",
         coord: [55.583942, 37.560196],
-        reg: "https://orgeo.ru/event/6412",
+        orgeo: 6412,
         endReg: "2018-04-27 19:05"
     },
     {
@@ -506,7 +506,7 @@ let mskEvents2025 = [
         place: "Стадион МФТИ",
         type: "ORIENT",
         coord: [55.928104, 37.524548],
-        reg: "https://orgeo.ru/event/6491",
+        orgeo: 6491,
         endReg: "2018-04-29 23:55"
     },
     {
@@ -516,7 +516,7 @@ let mskEvents2025 = [
         place: "Ю-Запад-300м от Лысой горы",
         type: "VELO",
         coord: [54.782539, 39.820091],
-        reg: "https://orgeo.ru/event/6485",
+        orgeo: 6485,
         endReg: "2018-05-10 23:00",
         bulletin: "https://yadi.sk/i/YMGYQIJo3Uh758"
     },
@@ -527,7 +527,7 @@ let mskEvents2025 = [
         place: "Химки",
         type: "ORIENT",
         fmt: "спринт",
-        reg: "https://orgeo.ru/event/6807"
+        orgeo: 6807
     },
 /*
     {
@@ -549,7 +549,7 @@ let mskEvents2025 = [
         place: "Берег \"Московского моря\" (река Волга)",
         type: "ROGAINE",
         coord: [56.793205, 36.920605],
-        reg: "https://orgeo.ru/event/6601",
+        orgeo: 6601,
         endReg: "2018-05-25 00:00"
     },
     {
@@ -561,7 +561,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, классика",
         coord: [52.822498, 34.55563],
-        reg: "https://orgeo.ru/event/6914",
+        orgeo: 6914,
         endReg: "2018-06-19 23:55"
     },
     {
@@ -573,7 +573,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "эстафета 2х, классика, спринт",
         coord: [57.501656, 42.330311],
-        reg: "https://orgeo.ru/event/7026",
+        orgeo: 7026,
         endReg: "2018-08-13 00:00"
     },
     {
@@ -585,7 +585,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, классика, спринт - общий старт, классика - гандикап",
         coord: [55.430557, 40.764378],
-        reg: "https://orgeo.ru/event/7191",
+        orgeo: 7191,
         endReg: "2018-08-14 23:55"
     },
     {
@@ -595,7 +595,7 @@ let mskEvents2025 = [
         place: "Звенигородский лес у ст. Хлюпино",
         type: "ROGAINE",
         coord: [55.677841, 36.962624],
-        reg: "https://orgeo.ru/event/5670",
+        orgeo: 5670,
         endReg: "2018-09-12 00:00"
     },
     {
@@ -606,7 +606,7 @@ let mskEvents2025 = [
         place: "Боева дача, Клуб любителей бега Меркурий",
         type: "ORIENT",
         coord: [51.740635, 36.216553],
-        reg: "https://orgeo.ru/event/7586",
+        orgeo: 7586,
         endReg: "2018-09-28 23:55"
     },
     {
@@ -618,7 +618,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, лонг, классика",
         coord: [51.735092, 36.146919],
-        reg: "https://orgeo.ru/event/7591",
+        orgeo: 7591,
         endReg: "2018-10-03 23:55"
     },
     {
@@ -628,7 +628,7 @@ let mskEvents2025 = [
         place: "Парк Мира, Восточный угол",
         type: "ORIENT",
         coord: [55.085503, 38.785809],
-        reg: "https://orgeo.ru/event/7643",
+        orgeo: 7643,
         endReg: "2018-10-13"
     },
     {
@@ -638,7 +638,7 @@ let mskEvents2025 = [
         place: "Горнолыжный центр Икша",
         type: "ROGAINE",
         coord: [56.167858, 37.49036],
-        reg: "https://orgeo.ru/event/5671",
+        orgeo: 5671,
         endReg: "2018-10-17 00:00"
     },
     {
@@ -649,7 +649,7 @@ let mskEvents2025 = [
         place: "2-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.744827, 37.400959],
-        reg: "https://orgeo.ru/event/7948",
+        orgeo: 7948,
         endReg: "2018-11-08 23:55"
     },
     {
@@ -676,7 +676,7 @@ let mskEvents2025 = [
         place: "Посёлок Северный",
         type: "ROGAINE",
         coord: [55.948006, 37.563465],
-        reg: "https://orgeo.ru/event/5672",
+        orgeo: 5672,
         endReg: "2018-11-15 00:00"
     },
     {
@@ -686,7 +686,7 @@ let mskEvents2025 = [
         place: "ж/д станция \"Миитовская\"",
         type: "ORIENT",
         coord: [55.874409, 37.103493],
-        reg: "https://orgeo.ru/event/8151",
+        orgeo: 8151,
         endReg: "2018-12-20 23:55"
     },
     {
@@ -697,7 +697,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "старт лг - классика",
         coord: [56.130222, 38.123508],
-        reg: "https://orgeo.ru/event/8252",
+        orgeo: 8252,
         endReg: "2018-12-21 23:55"
     },
     {
@@ -709,7 +709,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, классика",
         coord: [55.764282, 37.773182],
-        reg: "https://orgeo.ru/event/8186",
+        orgeo: 8186,
         endReg: "2018-12-25 23:55"
     },
     {
@@ -719,7 +719,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/8196",
+        orgeo: 8196,
         endReg: "2019-01-03 23:55"
     },
     {
@@ -731,7 +731,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "салтыковский нанорогейн",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/8204",
+        orgeo: 8204,
         endReg: "2019-01-07",
         o_gps: 4864
     },
@@ -742,7 +742,7 @@ let mskEvents2025 = [
         place: "Истра Соколиная гора",
         type: "ORIENT",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/8244",
+        orgeo: 8244,
         endReg: "2019-01-10 23:55"
     },
     {
@@ -752,7 +752,7 @@ let mskEvents2025 = [
         place: "ж/д станция \"Миитовская\"",
         type: "SKI",
         coord: [55.874409, 37.103493],
-        reg: "https://orgeo.ru/event/8440",
+        orgeo: 8440,
         endReg: "2019-01-15 23:55"
     },
     {
@@ -762,7 +762,7 @@ let mskEvents2025 = [
         place: "ж/д станция \"Миитовская\"",
         type: "ROGAINE",
         coord: [55.874409, 37.103493],
-        reg: "https://orgeo.ru/event/8119",
+        orgeo: 8119,
         endReg: "2019-01-16 00:00"
     },
     {
@@ -772,7 +772,7 @@ let mskEvents2025 = [
         place: "Красная Пойма",
         type: "ORIENT",
         coord: [55.00272, 39.073738],
-        reg: "https://orgeo.ru/event/8383",
+        orgeo: 8383,
         endReg: "2019-01-18 09:00"
     },
     {
@@ -782,7 +782,7 @@ let mskEvents2025 = [
         place: "МГОМЗ \"Коломенское\"",
         type: "ORIENT",
         coord: [55.644276, 37.648773],
-        reg: "https://orgeo.ru/event/8553",
+        orgeo: 8553,
         endReg: "2019-01-25 23:55"
     },
     {
@@ -793,7 +793,7 @@ let mskEvents2025 = [
         place: "Раздоры",
         type: "SKI",
         coord: [55.738777, 37.297848],
-        reg: "https://orgeo.ru/event/8502",
+        orgeo: 8502,
         endReg: "2019-01-24 23:55"
     },
     {
@@ -804,7 +804,7 @@ let mskEvents2025 = [
         place: "Раздоры",
         type: "SKI",
         coord: [55.738777, 37.297848],
-        reg: "https://orgeo.ru/event/8503",
+        orgeo: 8503,
         endReg: "2019-01-30 23:55"
     },
     {
@@ -814,7 +814,7 @@ let mskEvents2025 = [
         place: "Лесничество",
         type: "SKI",
         coord: [55.578854, 38.230953],
-        reg: "https://orgeo.ru/event/8781"
+        orgeo: 8781
     },
     {
         id: 'MSK_20190216_2',
@@ -823,7 +823,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор",
         type: "ORIENT",
         coord: [55.781124, 37.441967],
-        reg: "https://orgeo.ru/event/8650",
+        orgeo: 8650,
         endReg: "2019-02-16 23:55"
     },
     {
@@ -834,7 +834,7 @@ let mskEvents2025 = [
         place: "Борисовские Пруды",
         type: "ORIENT",
         coord: [55.622593, 37.694901],
-        reg: "https://orgeo.ru/event/8651",
+        orgeo: 8651,
         endReg: "2019-02-17 23:55"
     },
     {
@@ -844,7 +844,7 @@ let mskEvents2025 = [
         place: "пл. 50 км",
         type: "ORIENT",
         coord: [55.939411, 36.719227],
-        reg: "https://orgeo.ru/event/8761",
+        orgeo: 8761,
         endReg: "2019-02-21 00:00"
     },
     {
@@ -854,7 +854,7 @@ let mskEvents2025 = [
         place: "ж/д станция \"Миитовская\"",
         type: "ORIENT",
         coord: [55.874409, 37.103493],
-        reg: "https://orgeo.ru/event/8745",
+        orgeo: 8745,
         endReg: "2019-02-21 00:00"
     },
     {
@@ -865,7 +865,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/8652",
+        orgeo: 8652,
         endReg: "2019-02-24 23:55"
     },
     {
@@ -875,7 +875,7 @@ let mskEvents2025 = [
         place: "Тимирязевский р-н",
         type: "ORIENT",
         coord: [55.815914, 37.566658],
-        reg: "https://orgeo.ru/event/8857",
+        orgeo: 8857,
         endReg: "2019-03-02 23:55"
     },
     {
@@ -885,7 +885,7 @@ let mskEvents2025 = [
         place: "Десятка",
         type: "ORIENT",
         coord: [55.936447, 38.064049],
-        reg: "https://orgeo.ru/event/8860",
+        orgeo: 8860,
         endReg: "2019-03-02 00:00"
     },
     {
@@ -896,7 +896,7 @@ let mskEvents2025 = [
         place: "Большой Газон МГУ",
         type: "ORIENT",
         coord: [55.710583, 37.534885],
-        reg: "https://orgeo.ru/event/8805",
+        orgeo: 8805,
         endReg: "2019-03-03 23:55"
     },
     {
@@ -906,7 +906,7 @@ let mskEvents2025 = [
         place: "Лесопарк Лосиный Остров",
         type: "ROGAINE",
         coord: [55.851799, 37.758026],
-        reg: "https://orgeo.ru/event/8121",
+        orgeo: 8121,
         endReg: "2019-02-28 00:00"
     },
     {
@@ -916,7 +916,7 @@ let mskEvents2025 = [
         place: "БК \"Алмаз\"",
         type: "SKI",
         coord: [54.731445, 39.852554],
-        reg: "https://orgeo.ru/event/8631",
+        orgeo: 8631,
         endReg: "2019-03-05 23:55"
     },
     {
@@ -926,7 +926,7 @@ let mskEvents2025 = [
         place: "Нагатинский Затон (к/т) \"Орбита\"",
         type: "ORIENT",
         coord: [55.673382, 37.665379],
-        reg: "https://orgeo.ru/event/8910",
+        orgeo: 8910,
         endReg: "2019-03-08 23:55"
     },
     {
@@ -936,7 +936,7 @@ let mskEvents2025 = [
         place: "Чертаново Центральное",
         type: "ORIENT",
         coord: [55.612011, 37.585148],
-        reg: "https://orgeo.ru/event/8895",
+        orgeo: 8895,
         endReg: "2019-03-16 23:55"
     },
     {
@@ -947,7 +947,7 @@ let mskEvents2025 = [
         place: "Тёплый Стан",
         type: "ORIENT",
         coord: [55.63517, 37.488663],
-        reg: "https://orgeo.ru/event/8896",
+        orgeo: 8896,
         endReg: "2019-03-17 23:55"
     },
     {
@@ -958,7 +958,7 @@ let mskEvents2025 = [
         place: "Зюзино",
         type: "ORIENT",
         coord: [55.652508, 37.56937],
-        reg: "https://orgeo.ru/event/8897",
+        orgeo: 8897,
         endReg: "2019-03-23 23:55"
     },
     {
@@ -968,7 +968,7 @@ let mskEvents2025 = [
         place: "Ясенево",
         type: "ORIENT",
         coord: [55.598598, 37.546036],
-        reg: "https://orgeo.ru/event/8898",
+        orgeo: 8898,
         endReg: "2019-03-24 23:55"
     },
     {
@@ -978,7 +978,7 @@ let mskEvents2025 = [
         place: "Пеш. мост ст. Истра",
         type: "ORIENT",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/8661",
+        orgeo: 8661,
         endReg: "2019-03-25 16:00",
         o_gps: 5118
     },
@@ -989,7 +989,7 @@ let mskEvents2025 = [
         place: "Сычевский утес левый берег",
         type: "ORIENT",
         coord: [55.913395, 36.850922],
-        reg: "https://orgeo.ru/event/8667",
+        orgeo: 8667,
         endReg: "2019-03-28 16:00",
         o_gps: 5189
     },
@@ -1001,7 +1001,7 @@ let mskEvents2025 = [
         place: "Чертаново Южное",
         type: "ORIENT",
         coord: [55.598724, 37.57674],
-        reg: "https://orgeo.ru/event/8899",
+        orgeo: 8899,
         endReg: "2019-03-30 23:55"
     },
     {
@@ -1011,7 +1011,7 @@ let mskEvents2025 = [
         place: "Сычевский мост",
         type: "ORIENT",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/8668",
+        orgeo: 8668,
         endReg: "2019-04-01 16:00",
         o_gps: 5238
     },
@@ -1022,7 +1022,7 @@ let mskEvents2025 = [
         place: "Сычёвский утес правый берег",
         type: "ORIENT",
         coord: [55.913479, 36.850384],
-        reg: "https://orgeo.ru/event/8669",
+        orgeo: 8669,
         endReg: "2019-04-04 15:30",
         o_gps: 5303
     },
@@ -1033,7 +1033,7 @@ let mskEvents2025 = [
         place: "Ростокино, Сад Будущего",
         type: "ORIENT",
         coord: [55.841404, 37.642399],
-        reg: "https://orgeo.ru/event/8900",
+        orgeo: 8900,
         endReg: "2019-04-06 23:55"
     },
     {
@@ -1044,7 +1044,7 @@ let mskEvents2025 = [
         place: "Ивановское",
         type: "ORIENT",
         coord: [55.759167, 37.822655],
-        reg: "https://orgeo.ru/event/8901",
+        orgeo: 8901,
         endReg: "2019-04-07 23:55"
     },
     {
@@ -1054,7 +1054,7 @@ let mskEvents2025 = [
         place: "Мемориальный парк",
         type: "ORIENT",
         coord: [54.980286, 39.035362],
-        reg: "https://orgeo.ru/event/8983",
+        orgeo: 8983,
         endReg: "2019-04-11 00:00"
     },
     {
@@ -1064,7 +1064,7 @@ let mskEvents2025 = [
         place: "СНТ \"Заречье\"",
         type: "ORIENT",
         coord: [56.136993, 38.113102],
-        reg: "https://orgeo.ru/event/9110",
+        orgeo: 9110,
         endReg: "2019-04-11 23:00"
     },
     {
@@ -1074,7 +1074,7 @@ let mskEvents2025 = [
         place: "МГОМЗ \"Коломенское\"",
         type: "ORIENT",
         coord: [55.644276, 37.648773],
-        reg: "https://orgeo.ru/event/8912",
+        orgeo: 8912,
         endReg: "2019-04-13 23:55"
     },
     {
@@ -1084,7 +1084,7 @@ let mskEvents2025 = [
         place: "Колычево-Петрово",
         type: "ORIENT",
         coord: [54.995522, 38.100498],
-        reg: "https://orgeo.ru/event/8982",
+        orgeo: 8982,
         endReg: "2019-04-11 00:00"
     },
     {
@@ -1094,7 +1094,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/9038",
+        orgeo: 9038,
         endReg: "2019-04-09 23:55"
     },
     {
@@ -1104,7 +1104,7 @@ let mskEvents2025 = [
         place: "Город Москва",
         type: "ROGAINE",
         coord: [55.751095, 37.616844],
-        reg: "https://orgeo.ru/event/8123",
+        orgeo: 8123,
         endReg: "2019-04-10 00:00"
     },
     {
@@ -1114,7 +1114,7 @@ let mskEvents2025 = [
         place: "Молодежный центр",
         type: "ORIENT",
         coord: [55.908398, 36.862171],
-        reg: "https://orgeo.ru/event/8670",
+        orgeo: 8670,
         endReg: "2019-04-15 16:00"
     },
     {
@@ -1124,7 +1124,7 @@ let mskEvents2025 = [
         place: "Пеш. мост ст. Истра",
         type: "ORIENT",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/8671",
+        orgeo: 8671,
         endReg: "2019-04-18 16:00",
         o_gps: 5409
     },
@@ -1135,7 +1135,7 @@ let mskEvents2025 = [
         place: "Пеш. мост ст. Истра",
         type: "ORIENT",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/8672",
+        orgeo: 8672,
         endReg: "2019-04-22 16:00",
         o_gps: 5525
     },
@@ -1146,7 +1146,7 @@ let mskEvents2025 = [
         place: "Склон за магазином МИР",
         type: "ORIENT",
         coord: [55.907631, 36.855789],
-        reg: "https://orgeo.ru/event/8673",
+        orgeo: 8673,
         endReg: "2019-04-25 16:00",
         o_gps: 5541
     },
@@ -1158,7 +1158,7 @@ let mskEvents2025 = [
         place: "Метро Лес-О-парковая",
         type: "ORIENT",
         coord: [55.58688, 37.576801],
-        reg: "https://orgeo.ru/event/9318",
+        orgeo: 9318,
         endReg: "2019-04-26 23:55"
     },
     {
@@ -1168,7 +1168,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор",
         type: "ORIENT",
         coord: [55.781124, 37.441967],
-        reg: "https://orgeo.ru/event/8902",
+        orgeo: 8902,
         endReg: "2019-05-04 23:55"
     },
     {
@@ -1179,7 +1179,7 @@ let mskEvents2025 = [
         place: "Восточное Измайлово (север)",
         type: "ORIENT",
         coord: [55.796928, 37.828354],
-        reg: "https://orgeo.ru/event/8903",
+        orgeo: 8903,
         endReg: "2019-05-05 23:55"
     },
     {
@@ -1189,7 +1189,7 @@ let mskEvents2025 = [
         place: "Новогорский лесопарк",
         type: "VELO",
         coord: [55.8573, 37.362305],
-        reg: "https://orgeo.ru/event/8904",
+        orgeo: 8904,
         endReg: "2019-05-10 23:55"
     },
     {
@@ -1200,7 +1200,7 @@ let mskEvents2025 = [
         place: "Северное Тушино",
         type: "ORIENT",
         coord: [55.864067, 37.449577],
-        reg: "https://orgeo.ru/event/8905",
+        orgeo: 8905,
         endReg: "2019-05-11 23:55"
     },
     {
@@ -1211,7 +1211,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2019. 1 этап",
         coord: [55.689434, 37.775673],
-        reg: "https://orgeo.ru/event/9060",
+        orgeo: 9060,
         endReg: "2019-05-12 23:55"
     },
     {
@@ -1222,7 +1222,7 @@ let mskEvents2025 = [
         place: "Щукинский парк",
         type: "ORIENT",
         coord: [55.807827, 37.467091],
-        reg: "https://orgeo.ru/event/9600",
+        orgeo: 9600,
         endReg: "2019-05-15 00:00"
     },
     {
@@ -1232,7 +1232,7 @@ let mskEvents2025 = [
         place: "ПКиО \"ФИЛИ\"",
         type: "ORIENT",
         coord: [55.845253, 37.42218],
-        reg: "https://orgeo.ru/event/9697"
+        orgeo: 9697
     },
     {
         id: 'MSK_20190526_1',
@@ -1242,7 +1242,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/9725",
+        orgeo: 9725,
         endReg: "2019-05-23 00:00"
     },
     {
@@ -1252,7 +1252,7 @@ let mskEvents2025 = [
         place: "Набережная Дм. Донского",
         type: "VELO",
         coord: [55.051567, 38.753735],
-        reg: "https://orgeo.ru/event/9656",
+        orgeo: 9656,
         endReg: "2019-05-25 22:00"
     },
     {
@@ -1262,7 +1262,7 @@ let mskEvents2025 = [
         place: "Скнятино",
         type: "ROGAINE",
         coord: [57.097698, 37.686066],
-        reg: "https://orgeo.ru/event/9651",
+        orgeo: 9651,
         endReg: "2019-05-23 00:00"
     },
     {
@@ -1273,7 +1273,7 @@ let mskEvents2025 = [
         place: "Салтыковский л/п",
         type: "ORIENT",
         coord: [55.73772, 37.87384],
-        reg: "https://orgeo.ru/event/8906",
+        orgeo: 8906,
         endReg: "2019-06-02 23:55"
     },
     {
@@ -1283,7 +1283,7 @@ let mskEvents2025 = [
         place: "Коломна",
         type: "ORIENT",
         coord: [55.082214, 38.806835],
-        reg: "https://orgeo.ru/event/9506",
+        orgeo: 9506,
         endReg: "2019-06-06 22:55"
     },
     {
@@ -1294,7 +1294,7 @@ let mskEvents2025 = [
         place: "Красногорск-Митино",
         type: "ORIENT",
         coord: [55.843067, 37.343666],
-        reg: "https://orgeo.ru/event/8907",
+        orgeo: 8907,
         endReg: "2019-06-08 23:55"
     },
     {
@@ -1305,7 +1305,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2019. 2 этап",
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/9061",
+        orgeo: 9061,
         endReg: "2019-06-09 23:55"
     },
     {
@@ -1316,7 +1316,7 @@ let mskEvents2025 = [
         place: "Парк Олимпийской Деревни",
         type: "ORIENT",
         coord: [55.676285, 37.480717],
-        reg: "https://orgeo.ru/event/9765",
+        orgeo: 9765,
         endReg: "2019-06-13 22:55"
     },
     {
@@ -1327,7 +1327,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево",
         type: "ORIENT",
         coord: [55.82132, 37.470642],
-        reg: "https://orgeo.ru/event/9766",
+        orgeo: 9766,
         endReg: "2019-06-18 22:55"
     },
     {
@@ -1338,7 +1338,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк",
         type: "ORIENT",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/9767",
+        orgeo: 9767,
         endReg: "2019-06-20 22:55"
     },
     {
@@ -1349,7 +1349,7 @@ let mskEvents2025 = [
         place: "Нескучный Сад",
         type: "ORIENT",
         coord: [55.713074, 37.582798],
-        reg: "https://orgeo.ru/event/9768",
+        orgeo: 9768,
         endReg: "2019-06-25 22:55",
         o_gps: 6041
     },
@@ -1361,7 +1361,7 @@ let mskEvents2025 = [
         place: "Восточное Измайлово (север)",
         type: "ORIENT",
         coord: [55.796928, 37.828354],
-        reg: "https://orgeo.ru/event/9769",
+        orgeo: 9769,
         endReg: "2019-06-27 22:55"
     },
     {
@@ -1372,7 +1372,7 @@ let mskEvents2025 = [
         place: "Т/Б Росинка",
         type: "ORIENT",
         coord: [54.919968, 38.791416],
-        reg: "https://orgeo.ru/event/9964",
+        orgeo: 9964,
         endReg: "2019-06-27 22:00"
     },
     {
@@ -1382,7 +1382,7 @@ let mskEvents2025 = [
         place: "Молодежный центр",
         type: "ORIENT",
         coord: [55.908398, 36.862171],
-        reg: "https://orgeo.ru/event/10001",
+        orgeo: 10001,
         endReg: "2019-06-30 18:00"
     },
     {
@@ -1393,7 +1393,7 @@ let mskEvents2025 = [
         place: "Новогорский лесопарк",
         type: "ORIENT",
         coord: [55.857292, 37.362637],
-        reg: "https://orgeo.ru/event/9770",
+        orgeo: 9770,
         endReg: "2019-07-02 22:55"
     },
     {
@@ -1404,7 +1404,7 @@ let mskEvents2025 = [
         place: "Музей-Заповедник Царицыно",
         type: "ORIENT",
         coord: [55.609383, 37.694893],
-        reg: "https://orgeo.ru/event/9771",
+        orgeo: 9771,
         endReg: "2019-07-04 22:55"
     },
     {
@@ -1430,7 +1430,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/9772",
+        orgeo: 9772,
         endReg: "2019-07-09 22:55"
     },
     {
@@ -1441,7 +1441,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес (КСК)",
         type: "ORIENT",
         coord: [55.642876, 37.578754],
-        reg: "https://orgeo.ru/event/9773",
+        orgeo: 9773,
         endReg: "2019-07-11 22:55"
     },
     {
@@ -1451,7 +1451,7 @@ let mskEvents2025 = [
         place: "озеро Сказка",
         type: "ORIENT",
         coord: [55.627876, 40.702122],
-        reg: "https://orgeo.ru/event/10021",
+        orgeo: 10021,
         endReg: "2019-07-11 22:55"
     },
     {
@@ -1462,7 +1462,7 @@ let mskEvents2025 = [
         place: "озеро Сказка",
         type: "ORIENT",
         coord: [55.627876, 40.702122],
-        reg: "https://orgeo.ru/event/10022",
+        orgeo: 10022,
         endReg: "2019-07-11 22:55"
     },
     {
@@ -1472,7 +1472,7 @@ let mskEvents2025 = [
         place: "Пляж на слиянии рек Ока и Киреевка",
         type: "ROGAINE",
         coord: [54.841583, 37.964439],
-        reg: "https://orgeo.ru/event/8135",
+        orgeo: 8135,
         endReg: "2019-07-10 00:00",
         start: 'ZM'
     },
@@ -1483,7 +1483,7 @@ let mskEvents2025 = [
         place: "Пляж на слиянии рек Ока и Киреевка",
         type: "VELO",
         coord: [54.841583, 37.964439],
-        reg: "https://orgeo.ru/event/8136",
+        orgeo: 8136,
         endReg: "2019-07-11 00:00"
     },
     {
@@ -1494,7 +1494,7 @@ let mskEvents2025 = [
         place: "Медведково",
         type: "ORIENT",
         coord: [55.880688, 37.661163],
-        reg: "https://orgeo.ru/event/9774",
+        orgeo: 9774,
         endReg: "2019-07-16 22:55"
     },
     {
@@ -1505,7 +1505,7 @@ let mskEvents2025 = [
         place: "Ясенево",
         type: "ORIENT",
         coord: [55.598598, 37.546036],
-        reg: "https://orgeo.ru/event/9775",
+        orgeo: 9775,
         endReg: "2019-07-18 22:55"
     },
     {
@@ -1516,7 +1516,7 @@ let mskEvents2025 = [
         place: "Ландшафтный Парк Митино",
         type: "ORIENT",
         coord: [55.833603, 37.381981],
-        reg: "https://orgeo.ru/event/9776",
+        orgeo: 9776,
         endReg: "2019-07-23 22:55"
     },
     {
@@ -1527,7 +1527,7 @@ let mskEvents2025 = [
         place: "Воронцовский Парк",
         type: "ORIENT",
         coord: [55.667969, 37.539013],
-        reg: "https://orgeo.ru/event/9777",
+        orgeo: 9777,
         endReg: "2019-07-25 22:55"
     },
     {
@@ -1537,7 +1537,7 @@ let mskEvents2025 = [
         place: "Клуб путешествий \"Спорт-Марафон\"",
         type: "ROGAINE",
         coord: [55.705212, 37.666275],
-        reg: "https://orgeo.ru/event/8133",
+        orgeo: 8133,
         endReg: "2019-07-24 00:00"
     },
     {
@@ -1547,7 +1547,7 @@ let mskEvents2025 = [
         place: "Коломна",
         type: "ORIENT",
         coord: [55.063019, 38.747864],
-        reg: "https://orgeo.ru/event/10102",
+        orgeo: 10102,
         endReg: "2019-07-26 22:00"
     },
     {
@@ -1558,7 +1558,7 @@ let mskEvents2025 = [
         place: "ПП Битцевский Лес (юг)",
         type: "ORIENT",
         coord: [55.604935, 37.559685],
-        reg: "https://orgeo.ru/event/9778",
+        orgeo: 9778,
         endReg: "2019-07-30 22:55"
     },
     {
@@ -1569,7 +1569,7 @@ let mskEvents2025 = [
         place: "Ландшафтный Заказник Тропаревский",
         type: "ORIENT",
         coord: [55.645226, 37.462608],
-        reg: "https://orgeo.ru/event/9779",
+        orgeo: 9779,
         endReg: "2019-08-01 22:55"
     },
     {
@@ -1580,7 +1580,7 @@ let mskEvents2025 = [
         place: "Терлецкие Пруды",
         type: "ORIENT",
         coord: [55.759789, 37.817429],
-        reg: "https://orgeo.ru/event/9780",
+        orgeo: 9780,
         endReg: "2019-08-06 22:55"
     },
     {
@@ -1591,7 +1591,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (восток)",
         type: "ORIENT",
         coord: [55.845253, 37.42218],
-        reg: "https://orgeo.ru/event/9781",
+        orgeo: 9781,
         endReg: "2019-08-08 22:55"
     },
     {
@@ -1601,7 +1601,7 @@ let mskEvents2025 = [
         place: "Базовый лагерь",
         type: "ORIENT",
         coord: [55.104393, 38.75156],
-        reg: "https://orgeo.ru/event/10101",
+        orgeo: 10101,
         endReg: "2019-08-09 22:00"
     },
     {
@@ -1613,7 +1613,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.643242, 37.578712],
-        reg: "https://orgeo.ru/event/9063",
+        orgeo: 9063,
         endReg: "2019-08-11 23:55"
     },
     {
@@ -1625,7 +1625,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, лонг, классика",
         coord: [52.822498, 34.55563],
-        reg: "https://orgeo.ru/event/10139",
+        orgeo: 10139,
         endReg: "2019-08-14 12:00"
     },
     {
@@ -1637,7 +1637,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор ночное. общий старт, спринт. старт свободный до 12:00, классика, выбор. общий старт",
         coord: [55.430557, 40.764378],
-        reg: "https://orgeo.ru/event/10210",
+        orgeo: 10210,
         endReg: "2019-08-19 21:00"
     },
     {
@@ -1648,7 +1648,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "маркированная трасса бегом",
         coord: [55.598343, 37.920422],
-        reg: "https://orgeo.ru/event/10455"
+        orgeo: 10455
     },
     {
         id: 'MSK_20190831_2',
@@ -1658,7 +1658,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/10248",
+        orgeo: 10248,
         endReg: "2019-08-31 23:55"
     },
     {
@@ -1669,7 +1669,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2019. 5 этап",
         coord: [55.773926, 37.782604],
-        reg: "https://orgeo.ru/event/9064",
+        orgeo: 9064,
         endReg: "2019-09-01 23:55"
     },
     {
@@ -1679,7 +1679,7 @@ let mskEvents2025 = [
         place: "Сквер Вдохновение",
         type: "ORIENT",
         coord: [55.909054, 36.860073],
-        reg: "https://orgeo.ru/event/10610",
+        orgeo: 10610,
         endReg: "2019-09-13 00:00"
     },
     {
@@ -1689,7 +1689,7 @@ let mskEvents2025 = [
         place: "Икша, восток",
         type: "ROGAINE",
         coord: [56.169567, 37.56374],
-        reg: "https://orgeo.ru/event/8125",
+        orgeo: 8125,
         endReg: "2019-09-11 00:00"
     },
     {
@@ -1700,7 +1700,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00 финиш до 18:30",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/10473",
+        orgeo: 10473,
         endReg: "2019-09-16 16:00"
     },
     {
@@ -1711,7 +1711,7 @@ let mskEvents2025 = [
         place: "Суворовский Парк",
         type: "ORIENT",
         coord: [55.736614, 37.44585],
-        reg: "https://orgeo.ru/event/10250",
+        orgeo: 10250,
         endReg: "2019-09-21 23:55"
     },
     {
@@ -1722,7 +1722,7 @@ let mskEvents2025 = [
         place: "Братиславский парк, Марьино",
         type: "ORIENT",
         coord: [55.653839, 37.751385],
-        reg: ["https://orgeo.ru/event/10352","https://orgeo.ru/event/10670"],
+        orgeo: [10352, 10670],
         endReg: "2019-09-19 08:55"
     },
     {
@@ -1733,7 +1733,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00 финиш до 18:30",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/10474",
+        orgeo: 10474,
         endReg: "2019-09-23 16:00"
     },
     {
@@ -1745,7 +1745,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика, классика общий старт",
         coord: [56.7034, 36.382614],
-        reg: "https://orgeo.ru/event/10553",
+        orgeo: 10553,
         endReg: "2019-09-26 12:00"
     },
     {
@@ -1757,7 +1757,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт",
         coord: [55.816086, 37.406708],
-        reg: "https://orgeo.ru/event/10611",
+        orgeo: 10611,
         endReg: "2019-09-25 23:55"
     },
     {
@@ -1769,7 +1769,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство москвы, кросс - выбор",
         coord: [55.59885, 37.743832],
-        reg: "https://orgeo.ru/event/10353",
+        orgeo: 10353,
         endReg: "2019-09-26 08:00",
         o_gps: 6521
     },
@@ -1780,7 +1780,7 @@ let mskEvents2025 = [
         place: "Пеш. мост ст. Истра",
         type: "ORIENT",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/10475",
+        orgeo: 10475,
         endReg: "2019-09-30 16:00"
     },
     {
@@ -1790,7 +1790,7 @@ let mskEvents2025 = [
         place: "ЮВАО",
         type: "ORIENT",
         fmt: "спринт",
-        reg: "https://orgeo.ru/event/10783"
+        orgeo: 10783
     },
     {
         id: 'MSK_20191005_1',
@@ -1799,7 +1799,7 @@ let mskEvents2025 = [
         place: "Лицей г.Дедовск",
         type: "ORIENT",
         coord: [55.868584, 37.099445],
-        reg: "https://orgeo.ru/event/10842",
+        orgeo: 10842,
         endReg: "2019-10-04 23:55"
     },
     {
@@ -1809,7 +1809,7 @@ let mskEvents2025 = [
         place: "парк 50-ти летия Октября",
         type: "ORIENT",
         coord: [55.061741, 38.76712],
-        reg: "https://orgeo.ru/event/10527",
+        orgeo: 10527,
         endReg: "2019-10-03 22:00"
     },
     {
@@ -1819,7 +1819,7 @@ let mskEvents2025 = [
         place: "Сосновка \"Областной детский санаторий\"",
         type: "ORIENT",
         coord: [50.565552, 36.628689],
-        reg: "https://orgeo.ru/event/10890",
+        orgeo: 10890,
         endReg: "2019-10-10 23:50"
     },
     {
@@ -1830,7 +1830,7 @@ let mskEvents2025 = [
         place: "ж/д станция \"Миитовская\"",
         type: "VELO",
         coord: [55.874409, 37.103493],
-        reg: "https://orgeo.ru/event/10676",
+        orgeo: 10676,
         endReg: "2019-10-09 23:55"
     },
     {
@@ -1841,7 +1841,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/10251",
+        orgeo: 10251,
         endReg: "2019-10-12 23:55"
     },
     {
@@ -1852,7 +1852,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2019. 6 этап",
         coord: [55.569206, 37.559811],
-        reg: "https://orgeo.ru/event/9065",
+        orgeo: 9065,
         endReg: "2019-10-13 23:55"
     },
     {
@@ -1862,7 +1862,7 @@ let mskEvents2025 = [
         place: "Сычевский утес левый берег",
         type: "ORIENT",
         coord: [55.913395, 36.850922],
-        reg: "https://orgeo.ru/event/10476",
+        orgeo: 10476,
         endReg: "2019-10-14 16:00"
     },
     {
@@ -1873,7 +1873,7 @@ let mskEvents2025 = [
         place: "Садовники-Коломенское",
         type: "ORIENT",
         coord: [55.664097, 37.652107],
-        reg: "https://orgeo.ru/event/10350",
+        orgeo: 10350,
         endReg: "2019-10-19 23:55"
     },
 /*
@@ -1895,7 +1895,7 @@ let mskEvents2025 = [
         place: "\"Серебряный Бор\"",
         type: "ORIENT",
         coord: [55.779716, 37.444496],
-        reg: "https://orgeo.ru/event/10915",
+        orgeo: 10915,
         endReg: "2019-10-17 22:35"
     },
     {
@@ -1905,7 +1905,7 @@ let mskEvents2025 = [
         place: "Фосфоритный",
         type: "ROGAINE",
         coord: [55.262741, 39.296486],
-        reg: "https://orgeo.ru/event/8127",
+        orgeo: 8127,
         endReg: "2019-10-15 23:55"
     },
     {
@@ -1915,7 +1915,7 @@ let mskEvents2025 = [
         place: "Садовники-Коломенское",
         type: "ORIENT",
         coord: [55.664097, 37.652107],
-        reg: "https://orgeo.ru/event/10375",
+        orgeo: 10375,
         endReg: "2019-10-20 23:55"
     },
     {
@@ -1926,7 +1926,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "1",
         coord: [55.907631, 36.855789],
-        reg: "https://orgeo.ru/event/10477",
+        orgeo: 10477,
         endReg: "2019-10-21 16:00"
     },
     {
@@ -1938,7 +1938,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/11021",
+        orgeo: 11021,
         endReg: "2019-10-23 23:55"
     },
     {
@@ -1949,7 +1949,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево",
         type: "ORIENT",
         coord: [55.82132, 37.470642],
-        reg: "https://orgeo.ru/event/10252",
+        orgeo: 10252,
         endReg: "2019-10-26 23:55"
     },
     {
@@ -1961,7 +1961,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.604935, 37.559685],
-        reg: "https://orgeo.ru/event/10308",
+        orgeo: 10308,
         endReg: "2019-11-02 23:55"
     },
     {
@@ -1971,7 +1971,7 @@ let mskEvents2025 = [
         place: "Беспятовская роща",
         type: "ORIENT",
         coord: [54.748257, 38.899532],
-        reg: "https://orgeo.ru/event/10625",
+        orgeo: 10625,
         endReg: "2019-11-01 21:00"
     },
     {
@@ -1981,7 +1981,7 @@ let mskEvents2025 = [
         place: "Новогорский лесопарк",
         type: "ORIENT",
         coord: [55.8573, 37.362305],
-        reg: "https://orgeo.ru/event/10319",
+        orgeo: 10319,
         endReg: "2019-11-03 23:55"
     },
     {
@@ -1992,7 +1992,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/10335",
+        orgeo: 10335,
         endReg: "2019-11-04 23:55"
     },
     {
@@ -2002,7 +2002,7 @@ let mskEvents2025 = [
         place: "Терлецкие Пруды",
         type: "ORIENT",
         coord: [55.759789, 37.817429],
-        reg: "https://orgeo.ru/event/10336",
+        orgeo: 10336,
         endReg: "2019-11-09 23:55"
     },
     {
@@ -2013,7 +2013,7 @@ let mskEvents2025 = [
         place: "Восточное Измайлово (юг)",
         type: "ORIENT",
         coord: [55.789635, 37.824898],
-        reg: "https://orgeo.ru/event/10337",
+        orgeo: 10337,
         endReg: "2019-11-10 23:55"
     },
     {
@@ -2024,7 +2024,7 @@ let mskEvents2025 = [
         place: "2-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.744827, 37.400959],
-        reg: "https://orgeo.ru/event/10963",
+        orgeo: 10963,
         endReg: "2019-11-07 23:55"
     },
     {
@@ -2034,7 +2034,7 @@ let mskEvents2025 = [
         place: "Музей-Заповедник Царицыно",
         type: "ORIENT",
         coord: [55.609383, 37.694893],
-        reg: "https://orgeo.ru/event/10338",
+        orgeo: 10338,
         endReg: "2019-11-16 23:55"
     },
     {
@@ -2044,7 +2044,7 @@ let mskEvents2025 = [
         place: "Сад - огород Дружба",
         type: "ORIENT",
         coord: [55.643948, 40.662239],
-        reg: "https://orgeo.ru/event/11087",
+        orgeo: 11087,
         endReg: "2019-11-15 22:55"
     },
     {
@@ -2055,7 +2055,7 @@ let mskEvents2025 = [
         place: "Ясеневский л/п (Аквапарк \"Мореон\")",
         type: "ORIENT",
         coord: [55.598663, 37.525135],
-        reg: "https://orgeo.ru/event/10339",
+        orgeo: 10339,
         endReg: "2019-11-17 23:55"
     },
     {
@@ -2065,7 +2065,7 @@ let mskEvents2025 = [
         place: "Химки",
         type: "ROGAINE",
         coord: [55.912514, 37.456947],
-        reg: "https://orgeo.ru/event/11328"
+        orgeo: 11328
     },
 /*
     {
@@ -2087,7 +2087,7 @@ let mskEvents2025 = [
         place: "Белопесоцкий",
         type: "ORIENT",
         coord: [54.85873, 38.123894],
-        reg: "https://orgeo.ru/event/11138",
+        orgeo: 11138,
         endReg: "2019-11-21 02:00",
         o_gps: 6759,
         bulletin: "https://tkmgtu.ru/articles/2340-bolshoe-nochnoe-orientirovanie-2019-polozhenie-i-registratsiya",
@@ -2108,7 +2108,7 @@ let mskEvents2025 = [
         place: "Медведково",
         type: "ORIENT",
         coord: [55.880688, 37.661163],
-        reg: "https://orgeo.ru/event/10340",
+        orgeo: 10340,
         endReg: "2019-11-23 23:55"
     },
     {
@@ -2118,7 +2118,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (север)",
         type: "ORIENT",
         coord: [55.825348, 37.481171],
-        reg: "https://orgeo.ru/event/10348",
+        orgeo: 10348,
         endReg: "2019-11-24 23:55"
     },
     {
@@ -2130,7 +2130,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.846157, 37.3396],
-        reg: "https://orgeo.ru/event/10309",
+        orgeo: 10309,
         endReg: "2019-11-30 23:55"
     },
     {
@@ -2140,7 +2140,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/11281",
+        orgeo: 11281,
         endReg: "2019-12-03 21:00",
         o_gps: 6822
     },
@@ -2151,7 +2151,7 @@ let mskEvents2025 = [
         place: "Перевицы",
         type: "ORIENT",
         coord: [54.929314, 39.25539],
-        reg: "https://orgeo.ru/event/11321",
+        orgeo: 11321,
         endReg: "2019-12-05 18:00"
     },
     {
@@ -2161,7 +2161,7 @@ let mskEvents2025 = [
         place: "Ядрошино",
         type: "ROGAINE",
         coord: [55.948341, 36.614117],
-        reg: "https://orgeo.ru/event/11293",
+        orgeo: 11293,
         endReg: "2019-12-05 23:55"
     },
     {
@@ -2171,7 +2171,7 @@ let mskEvents2025 = [
         place: "Красногорск с/ш 102",
         type: "ORIENT",
         coord: [55.846157, 37.339558],
-        reg: "https://orgeo.ru/event/10341",
+        orgeo: 10341,
         endReg: "2019-12-07 23:55"
     },
     {
@@ -2182,7 +2182,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор",
         type: "ORIENT",
         coord: [55.781124, 37.441967],
-        reg: "https://orgeo.ru/event/10342",
+        orgeo: 10342,
         endReg: "2019-12-08 23:55"
     },
     {
@@ -2193,7 +2193,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн - вопрос",
         coord: [56.012371, 36.626873],
-        reg: "https://orgeo.ru/event/11461"
+        orgeo: 11461
     },
     {
         id: 'MSK_20191214_2',
@@ -2203,7 +2203,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "общий старт",
         coord: [55.392132, 37.74889],
-        reg: "https://orgeo.ru/event/11229",
+        orgeo: 11229,
         endReg: "2019-12-13 00:00"
     },
     {
@@ -2213,7 +2213,7 @@ let mskEvents2025 = [
         place: "Борисовские Пруды",
         type: "ORIENT",
         coord: [55.622593, 37.694901],
-        reg: "https://orgeo.ru/event/10343",
+        orgeo: 10343,
         endReg: "2019-12-14 23:55"
     },
     {
@@ -2224,7 +2224,7 @@ let mskEvents2025 = [
         place: "Строгино, ПИП Москворецкий",
         type: "ORIENT",
         coord: [55.816074, 37.406719],
-        reg: "https://orgeo.ru/event/10344",
+        orgeo: 10344,
         endReg: "2019-12-15 23:55"
     },
     {
@@ -2234,7 +2234,7 @@ let mskEvents2025 = [
         place: "Коломенское-Садовники (Модуль ЦФКиС ЮАО)",
         type: "ORIENT",
         coord: [55.664101, 37.652145],
-        reg: "https://orgeo.ru/event/10345",
+        orgeo: 10345,
         endReg: "2019-12-21 23:55"
     },
     {
@@ -2244,7 +2244,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/11389",
+        orgeo: 11389,
         endReg: "2019-12-19 23:55"
     },
     {
@@ -2255,7 +2255,7 @@ let mskEvents2025 = [
         place: "Коломенское-Садовники (Модуль ЦФКиС ЮАО)",
         type: "ORIENT",
         coord: [55.664101, 37.652145],
-        reg: "https://orgeo.ru/event/10346",
+        orgeo: 10346,
         endReg: "2019-12-22 23:55"
     },
     {
@@ -2265,7 +2265,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/11171",
+        orgeo: 11171,
         endReg: "2020-01-02 23:55"
     },
     {
@@ -2277,7 +2277,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "салтыковский нанорогейн 2019",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/11172",
+        orgeo: 11172,
         endReg: "2020-01-07 23:55"
     },
     {
@@ -2288,7 +2288,7 @@ let mskEvents2025 = [
         place: "Салтыковский л/п",
         type: "ORIENT",
         coord: [55.73772, 37.87384],
-        reg: "https://orgeo.ru/event/11648",
+        orgeo: 11648,
         endReg: "2020-01-12 23:55"
     },
     {
@@ -2298,7 +2298,7 @@ let mskEvents2025 = [
         place: "Посёлок Автополигон, гостиница",
         type: "ROGAINE",
         coord: [56.34753, 37.324478],
-        reg: "https://orgeo.ru/event/11336",
+        orgeo: 11336,
         endReg: "2020-01-10 23:55"
     },
     {
@@ -2309,7 +2309,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор супер спринт",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/11683",
+        orgeo: 11683,
         endReg: "2020-01-13 16:00"
     },
     {
@@ -2319,7 +2319,7 @@ let mskEvents2025 = [
         place: "Белопесоцкий",
         type: "ORIENT",
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/11695",
+        orgeo: 11695,
         endReg: "2020-01-18 23:55"
     },
     {
@@ -2329,7 +2329,7 @@ let mskEvents2025 = [
         place: "Парк 50-летия Октября",
         type: "ORIENT",
         coord: [55.67934, 37.506573],
-        reg: "https://orgeo.ru/event/11628",
+        orgeo: 11628,
         endReg: "2020-01-17 23:00"
     },
     {
@@ -2339,7 +2339,7 @@ let mskEvents2025 = [
         place: "Белопесоцкий",
         type: "ORIENT",
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/11694",
+        orgeo: 11694,
         endReg: "2020-01-18 23:55"
     },
     {
@@ -2349,7 +2349,7 @@ let mskEvents2025 = [
         place: "Рождественка",
         type: "ORIENT",
         coord: [55.166752, 38.811684],
-        reg: "https://orgeo.ru/event/11666",
+        orgeo: 11666,
         endReg: "2020-01-17 23:00"
     },
     {
@@ -2360,7 +2360,7 @@ let mskEvents2025 = [
         place: "Ландшафтный Заказник Тропаревский",
         type: "ORIENT",
         coord: [55.645226, 37.462608],
-        reg: "https://orgeo.ru/event/11713",
+        orgeo: 11713,
         endReg: "2020-01-19 22:50"
     },
     {
@@ -2371,7 +2371,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор супер спринт",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/11764",
+        orgeo: 11764,
         endReg: "2020-01-20 16:00"
     },
     {
@@ -2381,7 +2381,7 @@ let mskEvents2025 = [
         place: "Истра Соколиная гора",
         type: "SKI",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/11801",
+        orgeo: 11801,
         endReg: "2020-01-22 23:55",
         o_gps: 7043
     },
@@ -2392,7 +2392,7 @@ let mskEvents2025 = [
         place: "МГОМЗ \"Коломенское\"",
         type: "ORIENT",
         coord: [55.644276, 37.648773],
-        reg: "https://orgeo.ru/event/11723",
+        orgeo: 11723,
         endReg: "2020-01-24 16:00"
     },
     {
@@ -2403,7 +2403,7 @@ let mskEvents2025 = [
         place: "Стадион \"Медик\"",
         type: "ORIENT",
         coord: [55.739914, 37.393318],
-        reg: "https://orgeo.ru/event/11782",
+        orgeo: 11782,
         endReg: "2020-01-26 23:55"
     },
     {
@@ -2414,7 +2414,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/11857",
+        orgeo: 11857,
         endReg: "2020-01-27 17:00"
     },
     {
@@ -2424,7 +2424,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/11783",
+        orgeo: 11783,
         endReg: "2020-02-01 23:55"
     },
     {
@@ -2435,7 +2435,7 @@ let mskEvents2025 = [
         place: "Борисовские Пруды",
         type: "ORIENT",
         coord: [55.622593, 37.694901],
-        reg: "https://orgeo.ru/event/11784",
+        orgeo: 11784,
         endReg: "2020-02-02 23:55"
     },
     {
@@ -2445,7 +2445,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/11889",
+        orgeo: 11889,
         endReg: "2020-02-03 17:00"
     },
     {
@@ -2456,7 +2456,7 @@ let mskEvents2025 = [
         place: "Барышиха вл.33, Красногорский лес",
         type: "ORIENT",
         coord: [55.846195, 37.339375],
-        reg: "https://orgeo.ru/event/11911",
+        orgeo: 11911,
         endReg: "2020-02-06 23:55"
     },
     {
@@ -2466,7 +2466,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/11988",
+        orgeo: 11988,
         endReg: "2020-02-10 17:00"
     },
     {
@@ -2476,7 +2476,7 @@ let mskEvents2025 = [
         place: "Лианозовский Питомник",
         type: "ORIENT",
         coord: [55.900871, 37.598862],
-        reg: "https://orgeo.ru/event/11936",
+        orgeo: 11936,
         endReg: "2020-02-15 23:55"
     },
     {
@@ -2487,7 +2487,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/11937",
+        orgeo: 11937,
         endReg: "2020-02-16 23:55"
     },
     {
@@ -2497,7 +2497,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/12111",
+        orgeo: 12111,
         endReg: "2020-02-17 17:00"
     },
     {
@@ -2509,7 +2509,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "московская зима 2020, кросс - выбор",
         coord: [55.772381, 37.93618],
-        reg: "https://orgeo.ru/event/12177",
+        orgeo: 12177,
         endReg: "2020-02-22 23:55"
     },
     {
@@ -2520,7 +2520,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн вопрос на бегу",
         coord: [56.012371, 36.626873],
-        reg: "https://orgeo.ru/event/12223",
+        orgeo: 12223,
         endReg: "2020-02-22 18:00"
     },
     {
@@ -2532,7 +2532,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, классика",
         coord: [55.599274, 37.585777],
-        reg: "https://orgeo.ru/event/11759"
+        orgeo: 11759
     },
     {
         id: 'MSK_20200223_1',
@@ -2542,7 +2542,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/11593",
+        orgeo: 11593,
         endReg: "2020-02-21 15:00"
     },
     {
@@ -2553,7 +2553,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "минирогейн 30",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/12202",
+        orgeo: 12202,
         endReg: "2020-02-24 17:00"
     },
     {
@@ -2563,7 +2563,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/12058",
+        orgeo: 12058,
         endReg: "2020-02-21 23:55"
     },
     {
@@ -2574,7 +2574,7 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "ORIENT",
         coord: [55.759418, 37.399029],
-        reg: "https://orgeo.ru/event/12146",
+        orgeo: 12146,
         endReg: "2020-02-24 23:55"
     },
     {
@@ -2584,7 +2584,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/12179",
+        orgeo: 12179,
         endReg: "2020-02-22 12:00"
     },
     {
@@ -2596,7 +2596,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство москвы, кросс - спринт - общий старт",
         coord: [55.69059, 37.827595],
-        reg: "https://orgeo.ru/event/12217",
+        orgeo: 12217,
         endReg: "2020-02-27 23:55"
     },
     {
@@ -2622,7 +2622,7 @@ let mskEvents2025 = [
         place: "Район Хорошево-Мнёвники",
         type: "ORIENT",
         coord: [55.783447, 37.447166],
-        reg: "https://orgeo.ru/event/12080",
+        orgeo: 12080,
         endReg: "2020-03-07 23:55"
     },
     {
@@ -2632,7 +2632,7 @@ let mskEvents2025 = [
         place: "Братиславский парк, Марьино",
         type: "ORIENT",
         coord: [55.653839, 37.751385],
-        reg: "https://orgeo.ru/event/12094",
+        orgeo: 12094,
         endReg: "2020-03-08 23:55"
     },
     {
@@ -2643,7 +2643,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00 финиш до 18:55",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/12274",
+        orgeo: 12274,
         endReg: "2020-03-09 18:00"
     },
     {
@@ -2655,7 +2655,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.779961, 37.361801],
-        reg: "https://orgeo.ru/event/12096",
+        orgeo: 12096,
         endReg: "2020-03-09 23:55"
     },
     {
@@ -2666,7 +2666,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00 финиш до 18:55",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/12321",
+        orgeo: 12321,
         endReg: "2020-03-12 17:00"
     },
     {
@@ -2677,7 +2677,7 @@ let mskEvents2025 = [
         place: "Чертаново Центральное",
         type: "ORIENT",
         coord: [55.612011, 37.585148],
-        reg: "https://orgeo.ru/event/12083",
+        orgeo: 12083,
         endReg: "2020-03-14 23:55"
     },
     {
@@ -2687,7 +2687,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес (КСК)",
         type: "ROGAINE",
         coord: [55.642876, 37.578754],
-        reg: "https://orgeo.ru/event/11335",
+        orgeo: 11335,
         endReg: "2020-03-10 23:55"
     },
     {
@@ -2697,7 +2697,7 @@ let mskEvents2025 = [
         place: "Тёплый Стан",
         type: "ORIENT",
         coord: [55.63517, 37.488663],
-        reg: "https://orgeo.ru/event/12084",
+        orgeo: 12084,
         endReg: "2020-03-15 23:55"
     },
     {
@@ -2707,7 +2707,7 @@ let mskEvents2025 = [
         place: "Пеш. мост ст. Истра",
         type: "ORIENT",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/12322",
+        orgeo: 12322,
         endReg: "2020-03-16 17:00"
     },
     {
@@ -2717,7 +2717,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/12323",
+        orgeo: 12323,
         endReg: "2020-03-19 17:00"
     },
     {
@@ -2727,7 +2727,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Заречье",
         type: "ORIENT",
         coord: [55.689674, 37.77504],
-        reg: "https://orgeo.ru/event/12515",
+        orgeo: 12515,
         endReg: "2020-03-21 23:55"
     },
     {
@@ -2737,7 +2737,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Тёплый Стан\" (м. Коньково)",
         type: "ORIENT",
         coord: [55.637604, 37.508904],
-        reg: "https://orgeo.ru/event/12516",
+        orgeo: 12516,
         endReg: "2020-03-22 23:55"
     },
     {
@@ -2748,7 +2748,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "1",
         coord: [55.913395, 36.850922],
-        reg: "https://orgeo.ru/event/12413",
+        orgeo: 12413,
         endReg: "2020-03-23 17:00"
     },
     {
@@ -2759,7 +2759,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00 финиш до 19:00",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/12460",
+        orgeo: 12460,
         endReg: "2020-03-26 18:00"
     },
     {
@@ -2769,7 +2769,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (север)",
         type: "ORIENT",
         coord: [55.825348, 37.481171],
-        reg: "https://orgeo.ru/event/12538",
+        orgeo: 12538,
         endReg: "2020-03-28 23:55"
     },
     {
@@ -2779,7 +2779,7 @@ let mskEvents2025 = [
         place: "Тёплый Стан (запад)",
         type: "ORIENT",
         coord: [55.639637, 37.474957],
-        reg: "https://orgeo.ru/event/12539",
+        orgeo: 12539,
         endReg: "2020-03-29 23:55"
     },
     {
@@ -2790,7 +2790,7 @@ let mskEvents2025 = [
         place: "Истра",
         type: "ORIENT",
         coord: [55.90123, 36.851662],
-        reg: "https://orgeo.ru/event/12565",
+        orgeo: 12565,
         endReg: "2020-04-03 07:00"
     },
     {
@@ -2801,7 +2801,7 @@ let mskEvents2025 = [
         place: "Истра",
         type: "ORIENT",
         coord: [55.90123, 36.851662],
-        reg: "https://orgeo.ru/event/12571",
+        orgeo: 12571,
         endReg: "2020-04-07 07:00"
     },
     {
@@ -2812,7 +2812,7 @@ let mskEvents2025 = [
         place: "Истра",
         type: "ORIENT",
         coord: [55.90123, 36.851662],
-        reg: "https://orgeo.ru/event/12590",
+        orgeo: 12590,
         endReg: "2020-04-10 07:00"
     },
     {
@@ -2822,7 +2822,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/12343",
+        orgeo: 12343,
         endReg: "2020-04-07 23:50"
     },
     {
@@ -2832,7 +2832,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12592",
+        orgeo: 12592,
         endReg: "2020-04-15 20:00"
     },
     {
@@ -2842,7 +2842,7 @@ let mskEvents2025 = [
         place: "Где-то не сильно далеко",
         type: "ROGAINE",
         coord: [56.205914, 37.523392],
-        reg: "https://orgeo.ru/event/12581",
+        orgeo: 12581,
         endReg: "2020-04-17 19:00"
     },
     {
@@ -2852,7 +2852,7 @@ let mskEvents2025 = [
         place: "Истра Соколиная гора",
         type: "ORIENT",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/12598",
+        orgeo: 12598,
         endReg: "2020-04-19 20:00"
     },
     {
@@ -2862,7 +2862,7 @@ let mskEvents2025 = [
         place: "Истра",
         type: "ORIENT",
         coord: [55.90123, 36.851662],
-        reg: "https://orgeo.ru/event/12601",
+        orgeo: 12601,
         endReg: "2020-04-22 20:00"
     },
     {
@@ -2872,7 +2872,7 @@ let mskEvents2025 = [
         place: "Где-то на юго-востоке",
         type: "ORIENT",
         coord: [55.605457, 37.899368],
-        reg: "https://orgeo.ru/event/12602",
+        orgeo: 12602,
         endReg: "2020-04-24 18:00"
     },
     {
@@ -2882,7 +2882,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12603",
+        orgeo: 12603,
         endReg: "2020-04-26 20:00"
     },
     {
@@ -2892,7 +2892,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12611",
+        orgeo: 12611,
         endReg: "2020-04-29 20:00"
     },
     {
@@ -2902,7 +2902,7 @@ let mskEvents2025 = [
         place: "Где-то в Лосином острове",
         type: "ROGAINE",
         coord: [55.841415, 37.740585],
-        reg: "https://orgeo.ru/event/12608",
+        orgeo: 12608,
         endReg: "2020-04-30 18:00"
     },
     {
@@ -2912,7 +2912,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12619",
+        orgeo: 12619,
         endReg: "2020-05-03 18:00"
     },
     {
@@ -2922,7 +2922,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12627",
+        orgeo: 12627,
         endReg: "2020-05-06 18:00"
     },
     {
@@ -2933,7 +2933,7 @@ let mskEvents2025 = [
         place: "Ожигово",
         type: "ORIENT",
         coord: [55.62904, 36.391552],
-        reg: "https://orgeo.ru/event/12622",
+        orgeo: 12622,
         endReg: "2020-05-09"
     },
     {
@@ -2943,7 +2943,7 @@ let mskEvents2025 = [
         place: "Где-то не сильно далеко",
         type: "ROGAINE",
         coord: [56.205914, 37.523392],
-        reg: "https://orgeo.ru/event/12628",
+        orgeo: 12628,
         endReg: "2020-05-08 18:00"
     },
     {
@@ -2954,7 +2954,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн online - финиш",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12634",
+        orgeo: 12634,
         endReg: "2020-05-13 16:00"
     },
     {
@@ -2964,7 +2964,7 @@ let mskEvents2025 = [
         place: "Посёлок Северный",
         type: "ORIENT",
         coord: [55.948006, 37.563465],
-        reg: "https://orgeo.ru/event/12644",
+        orgeo: 12644,
         endReg: "2020-05-15 18:00"
     },
     {
@@ -2974,7 +2974,7 @@ let mskEvents2025 = [
         place: "Посёлок Северный",
         type: "ROGAINE",
         coord: [55.948006, 37.563465],
-        reg: "https://orgeo.ru/event/12643",
+        orgeo: 12643,
         endReg: "2020-05-15 20:00"
     },
     {
@@ -2985,7 +2985,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор online - финиш",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12654",
+        orgeo: 12654,
         endReg: "2020-05-20 16:00"
     },
     {
@@ -2995,7 +2995,7 @@ let mskEvents2025 = [
         place: "деревня Токарево (дом лесника)",
         type: "ORIENT",
         coord: [55.631657, 37.905079],
-        reg: "https://orgeo.ru/event/11816",
+        orgeo: 11816,
         endReg: "2020-05-20 23:55"
     },
     {
@@ -3006,7 +3006,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор и заданка online - финиш",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12674",
+        orgeo: 12674,
         endReg: "2020-05-27 16:00"
     },
     {
@@ -3016,7 +3016,7 @@ let mskEvents2025 = [
         place: "Истринское водохранилище",
         type: "ROGAINE",
         coord: [56.059582, 36.810665],
-        reg: "https://orgeo.ru/event/11330",
+        orgeo: 11330,
         endReg: "2020-05-28 22:00"
     },
     {
@@ -3026,7 +3026,7 @@ let mskEvents2025 = [
         place: "Истринское водохранилище",
         type: "ROGAINE",
         coord: [56.059582, 36.810665],
-        reg: "https://orgeo.ru/event/12647",
+        orgeo: 12647,
         endReg: "2020-05-29 00:00"
     },
     {
@@ -3036,7 +3036,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/12693",
+        orgeo: 12693,
         endReg: "2020-06-03 16:00"
     },
     {
@@ -3046,7 +3046,7 @@ let mskEvents2025 = [
         place: "Где-то под Троицком",
         type: "ORIENT",
         coord: [55.473682, 37.313065],
-        reg: "https://orgeo.ru/event/12679",
+        orgeo: 12679,
         endReg: "2020-06-05 18:00"
     },
     {
@@ -3056,7 +3056,7 @@ let mskEvents2025 = [
         place: "Где-то под Троицком",
         type: "ROGAINE",
         coord: [55.473682, 37.313065],
-        reg: "https://orgeo.ru/event/12680",
+        orgeo: 12680,
         endReg: "2020-06-05 18:00"
     },
     {
@@ -3066,7 +3066,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк северо-запад",
         type: "ORIENT",
         coord: [55.780998, 37.929897],
-        reg: "https://orgeo.ru/event/12755",
+        orgeo: 12755,
         endReg: "2020-06-13 23:55"
     },
     {
@@ -3076,7 +3076,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/12756",
+        orgeo: 12756,
         endReg: "2020-06-14 23:55"
     },
     {
@@ -3087,7 +3087,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк",
         type: "ORIENT",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/12763",
+        orgeo: 12763,
         endReg: "2020-06-16 23:55"
     },
     {
@@ -3098,7 +3098,7 @@ let mskEvents2025 = [
         place: "Салтыковский л/п",
         type: "ORIENT",
         coord: [55.73772, 37.87384],
-        reg: "https://orgeo.ru/event/12764",
+        orgeo: 12764,
         endReg: "2020-06-18 23:55"
     },
     {
@@ -3108,7 +3108,7 @@ let mskEvents2025 = [
         place: "Где-то на юго-востоке",
         type: "ORIENT",
         coord: [55.605457, 37.899368],
-        reg: "https://orgeo.ru/event/12795",
+        orgeo: 12795,
         endReg: "2020-06-19 18:00"
     },
     {
@@ -3118,7 +3118,7 @@ let mskEvents2025 = [
         place: "Терлецкие Пруды",
         type: "ORIENT",
         coord: [55.759789, 37.817429],
-        reg: "https://orgeo.ru/event/12816",
+        orgeo: 12816,
         endReg: "2020-06-21 23:55"
     },
     {
@@ -3129,7 +3129,7 @@ let mskEvents2025 = [
         place: "Стадион \"Медик\" (лес - юг)",
         type: "ORIENT",
         coord: [55.73811, 37.386742],
-        reg: "https://orgeo.ru/event/12765",
+        orgeo: 12765,
         endReg: "2020-06-23 23:55"
     },
     {
@@ -3139,7 +3139,7 @@ let mskEvents2025 = [
         place: "Корея1",
         type: "ORIENT",
         coord: [55.958073, 38.014221],
-        reg: "https://orgeo.ru/event/12799",
+        orgeo: 12799,
         endReg: "2020-06-21 23:50"
     },
     {
@@ -3150,7 +3150,7 @@ let mskEvents2025 = [
         place: "Восточное Измайлово (север)",
         type: "ORIENT",
         coord: [55.796928, 37.828354],
-        reg: "https://orgeo.ru/event/12766",
+        orgeo: 12766,
         endReg: "2020-06-25 23:55",
         o_gps: 7779
     },
@@ -3161,7 +3161,7 @@ let mskEvents2025 = [
         place: "Мелькисарово, берег реки Клязьмы",
         type: "ROGAINE",
         coord: [55.948589, 37.412228],
-        reg: "https://orgeo.ru/event/12796",
+        orgeo: 12796,
         endReg: "2020-06-26 19:00"
     },
     {
@@ -3171,7 +3171,7 @@ let mskEvents2025 = [
         place: "Зеленоград",
         type: "ROGAINE",
         coord: [55.988857, 37.181683],
-        reg: "https://orgeo.ru/event/11718"
+        orgeo: 11718
     },
     {
         id: 'MSK_20200627_3',
@@ -3180,7 +3180,7 @@ let mskEvents2025 = [
         place: "Долина р. Сетунь",
         type: "ORIENT",
         coord: [55.721115, 37.473259],
-        reg: "https://orgeo.ru/event/12843",
+        orgeo: 12843,
         endReg: "2020-06-27 23:55"
     },
     {
@@ -3190,7 +3190,7 @@ let mskEvents2025 = [
         place: "Корея2",
         type: "ORIENT",
         coord: [55.947334, 38.026539],
-        reg: "https://orgeo.ru/event/12802",
+        orgeo: 12802,
         endReg: "2020-06-26"
     },
     {
@@ -3202,7 +3202,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.689674, 37.77504],
-        reg: "https://orgeo.ru/event/12098",
+        orgeo: 12098,
         endReg: "2020-06-28 23:55"
     },
     {
@@ -3213,7 +3213,7 @@ let mskEvents2025 = [
         place: "Новогорский лесопарк",
         type: "ORIENT",
         coord: [55.857292, 37.362637],
-        reg: "https://orgeo.ru/event/12767",
+        orgeo: 12767,
         endReg: "2020-06-30 23:55"
     },
     {
@@ -3223,7 +3223,7 @@ let mskEvents2025 = [
         place: "Пересечение ручья",
         type: "VELO",
         coord: [55.034119, 38.74659],
-        reg: "https://orgeo.ru/event/12691",
+        orgeo: 12691,
         endReg: "2020-06-29 10:00"
     },
     {
@@ -3234,7 +3234,7 @@ let mskEvents2025 = [
         place: "Южное Бутово",
         type: "ORIENT",
         coord: [55.555943, 37.550476],
-        reg: "https://orgeo.ru/event/12768",
+        orgeo: 12768,
         endReg: "2020-07-02 23:55"
     },
     {
@@ -3244,7 +3244,7 @@ let mskEvents2025 = [
         place: "Измайлово (3-я Владимирская ул.)",
         type: "ORIENT",
         coord: [55.769291, 37.784451],
-        reg: "https://orgeo.ru/event/12906",
+        orgeo: 12906,
         endReg: "2020-07-04 23:55"
     },
     {
@@ -3255,7 +3255,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.94035, 38.060184],
-        reg: "https://orgeo.ru/event/12803",
+        orgeo: 12803,
         endReg: "2020-07-02 23:50"
     },
     {
@@ -3267,7 +3267,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/12100",
+        orgeo: 12100,
         endReg: "2020-07-05 23:55"
     },
     {
@@ -3278,7 +3278,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/12769",
+        orgeo: 12769,
         endReg: "2020-07-07 23:55"
     },
     {
@@ -3289,7 +3289,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (к западу от метро)",
         type: "ORIENT",
         coord: [55.708427, 37.550716],
-        reg: "https://orgeo.ru/event/12770",
+        orgeo: 12770,
         endReg: "2020-07-09 23:55"
     },
     {
@@ -3299,7 +3299,7 @@ let mskEvents2025 = [
         place: "Измайловский Лесопарк",
         type: "ORIENT",
         coord: [55.784893, 37.781425],
-        reg: "https://orgeo.ru/event/12936",
+        orgeo: 12936,
         endReg: "2020-07-11 23:55"
     },
     {
@@ -3310,7 +3310,7 @@ let mskEvents2025 = [
         place: "Битца",
         type: "ORIENT",
         coord: [55.61911, 37.565002],
-        reg: "https://orgeo.ru/event/12957"
+        orgeo: 12957
     },
     {
         id: 'MSK_20200712_1',
@@ -3321,7 +3321,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.337357, 38.903812],
-        reg: "https://orgeo.ru/event/12099",
+        orgeo: 12099,
         endReg: "2020-07-12 23:55"
     },
     {
@@ -3332,7 +3332,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/12771",
+        orgeo: 12771,
         endReg: "2020-07-14 23:55"
     },
     {
@@ -3343,7 +3343,7 @@ let mskEvents2025 = [
         place: "Ясеневский л/п (Аквапарк \"Мореон\")",
         type: "ORIENT",
         coord: [55.598663, 37.525135],
-        reg: "https://orgeo.ru/event/12772",
+        orgeo: 12772,
         endReg: "2020-07-16 23:55"
     },
     {
@@ -3353,7 +3353,7 @@ let mskEvents2025 = [
         place: "Измайловский Лесопарк",
         type: "ORIENT",
         coord: [55.784893, 37.781425],
-        reg: "https://orgeo.ru/event/12983",
+        orgeo: 12983,
         endReg: "2020-07-18 23:55"
     },
     {
@@ -3364,7 +3364,7 @@ let mskEvents2025 = [
         place: "пос. им. Цюрупы",
         type: "ROGAINE",
         coord: [55.506771, 38.693058],
-        reg: "https://orgeo.ru/event/11337",
+        orgeo: 11337,
         endReg: "2020-07-15 22:00"
     },
     {
@@ -3375,7 +3375,7 @@ let mskEvents2025 = [
         place: "Бутово",
         type: "ORIENT",
         coord: [55.560551, 37.551311],
-        reg: "https://orgeo.ru/event/12962",
+        orgeo: 12962,
         endReg: "2020-07-19 23:55"
     },
     {
@@ -3386,7 +3386,7 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "ORIENT",
         coord: [55.759418, 37.399029],
-        reg: "https://orgeo.ru/event/12773",
+        orgeo: 12773,
         endReg: "2020-07-21 23:55"
     },
     {
@@ -3397,7 +3397,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (юг)",
         type: "ORIENT",
         coord: [55.76173, 37.764236],
-        reg: "https://orgeo.ru/event/12774",
+        orgeo: 12774,
         endReg: "2020-07-23 23:55"
     },
     {
@@ -3409,7 +3409,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '2',
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/12097",
+        orgeo: 12097,
         endReg: "2020-07-26 23:55"
     },
     {
@@ -3419,7 +3419,7 @@ let mskEvents2025 = [
         place: "Битца",
         type: "ORIENT",
         coord: [55.61911, 37.565002],
-        reg: "https://orgeo.ru/event/12963"
+        orgeo: 12963
     },
     {
         id: 'MSK_20200728_2',
@@ -3429,7 +3429,7 @@ let mskEvents2025 = [
         place: "Красногорск-Митино",
         type: "ORIENT",
         coord: [55.843067, 37.343666],
-        reg: "https://orgeo.ru/event/12775",
+        orgeo: 12775,
         endReg: "2020-07-28 23:55"
     },
     {
@@ -3440,7 +3440,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (к западу от метро)",
         type: "ORIENT",
         coord: [55.708427, 37.550716],
-        reg: "https://orgeo.ru/event/12776",
+        orgeo: 12776,
         endReg: "2020-07-30 23:55"
     },
     {
@@ -3450,7 +3450,7 @@ let mskEvents2025 = [
         place: "Город Москва",
         type: "ROGAINE",
         coord: [55.751095, 37.616844],
-        reg: "https://orgeo.ru/event/11331",
+        orgeo: 11331,
         endReg: "2020-07-30 22:00"
     },
     {
@@ -3461,7 +3461,7 @@ let mskEvents2025 = [
         place: "Лыткарино (яма)",
         type: "ORIENT",
         coord: [55.596268, 37.919655],
-        reg: "https://orgeo.ru/event/13080",
+        orgeo: 13080,
         endReg: "2020-08-02 23:55"
     },
     {
@@ -3472,7 +3472,7 @@ let mskEvents2025 = [
         place: "Зябликово",
         type: "ORIENT",
         coord: [55.59885, 37.743832],
-        reg: "https://orgeo.ru/event/12777",
+        orgeo: 12777,
         endReg: "2020-08-04 23:55"
     },
     {
@@ -3482,7 +3482,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/13077",
+        orgeo: 13077,
         endReg: "2020-08-04 23:55"
     },
     {
@@ -3493,7 +3493,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (север)",
         type: "ORIENT",
         coord: [55.825348, 37.481171],
-        reg: "https://orgeo.ru/event/12778",
+        orgeo: 12778,
         endReg: "2020-08-06 23:55"
     },
     {
@@ -3503,7 +3503,7 @@ let mskEvents2025 = [
         place: "Сад Будущего (беседка)",
         type: "ORIENT",
         coord: [55.843685, 37.642361],
-        reg: "https://orgeo.ru/event/13130",
+        orgeo: 13130,
         endReg: "2020-08-08 23:55"
     },
     {
@@ -3515,7 +3515,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.73811, 37.386742],
-        reg: "https://orgeo.ru/event/12101",
+        orgeo: 12101,
         endReg: "2020-08-09 23:55"
     },
     {
@@ -3526,7 +3526,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Тёплый Стан\" (м. Коньково)",
         type: "ORIENT",
         coord: [55.637604, 37.508904],
-        reg: "https://orgeo.ru/event/12779",
+        orgeo: 12779,
         endReg: "2020-08-11 23:55"
     },
     {
@@ -3538,7 +3538,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор",
         type: "ORIENT",
         coord: [55.781124, 37.441967],
-        reg: "https://orgeo.ru/event/12780",
+        orgeo: 12780,
         endReg: "2020-08-13 23:55"
     },
     {
@@ -3548,7 +3548,7 @@ let mskEvents2025 = [
         place: "Парк 850летия Москвы",
         type: "ORIENT",
         coord: [55.641983, 37.742996],
-        reg: "https://orgeo.ru/event/13197",
+        orgeo: 13197,
         endReg: "2020-08-16 23:55"
     },
     {
@@ -3559,7 +3559,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/13243",
+        orgeo: 13243,
         endReg: "2020-08-29 23:55"
     },
     {
@@ -3569,7 +3569,7 @@ let mskEvents2025 = [
         place: "Заполицы",
         type: "ROGAINE",
         coord: [55.569485, 39.221718],
-        reg: "https://orgeo.ru/event/11717",
+        orgeo: 11717,
         endReg: "2020-08-28 21:00"
     },
     {
@@ -3579,7 +3579,7 @@ let mskEvents2025 = [
         place: "Заполицы",
         type: "ROGAINE",
         coord: [55.569485, 39.221718],
-        reg: "https://orgeo.ru/event/13033",
+        orgeo: 13033,
         endReg: "2020-08-28 21:00"
     },
     {
@@ -3590,7 +3590,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2020. 7 этап",
         coord: [55.598724, 37.57674],
-        reg: "https://orgeo.ru/event/12103",
+        orgeo: 12103,
         endReg: "2020-08-30 23:50"
     },
     {
@@ -3601,7 +3601,7 @@ let mskEvents2025 = [
         place: "Кабак",
         type: "ORIENT",
         coord: [54.908375, 38.801662],
-        reg: "https://orgeo.ru/event/13065",
+        orgeo: 13065,
         endReg: "2020-09-03 20:00"
     },
     {
@@ -3611,7 +3611,7 @@ let mskEvents2025 = [
         place: "Кабак",
         type: "ORIENT",
         coord: [54.908375, 38.801662],
-        reg: "https://orgeo.ru/event/13166",
+        orgeo: 13166,
         endReg: "2020-09-03 20:00"
     },
     {
@@ -3636,7 +3636,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк северо-запад",
         type: "ORIENT",
         coord: [55.780998, 37.929897],
-        reg: "https://orgeo.ru/event/13287",
+        orgeo: 13287,
         endReg: "2020-09-05 23:55"
     },
     {
@@ -3647,7 +3647,7 @@ let mskEvents2025 = [
         type: "VELO",
         fmt: "чемпионат и первенство москвы, велокрсс - спринт",
         coord: [55.780998, 37.929897],
-        reg: "https://orgeo.ru/event/13400",
+        orgeo: 13400,
         endReg: "2020-09-03 13:55"
     },
     {
@@ -3658,7 +3658,7 @@ let mskEvents2025 = [
         place: "мкр. Северное Чeртаново",
         type: "ORIENT",
         coord: [55.632671, 37.578865],
-        reg: "https://orgeo.ru/event/13288",
+        orgeo: 13288,
         endReg: "2020-09-06 23:55"
     },
     {
@@ -3670,7 +3670,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство москвы, кросс - спринт",
         coord: [55.632671, 37.578865],
-        reg: "https://orgeo.ru/event/13399",
+        orgeo: 13399,
         endReg: "2020-09-03 10:00"
     },
     {
@@ -3681,7 +3681,7 @@ let mskEvents2025 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/13527",
+        orgeo: 13527,
         endReg: "2020-09-12 00:00"
     },
     {
@@ -3692,7 +3692,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 15:00. финиш до 18:00",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/13388",
+        orgeo: 13388,
         endReg: "2020-09-12 15:00"
     },
     {
@@ -3702,7 +3702,7 @@ let mskEvents2025 = [
         place: "Салтыковский л/п",
         type: "ORIENT",
         coord: [55.73772, 37.87384],
-        reg: "https://orgeo.ru/event/13289",
+        orgeo: 13289,
         endReg: "2020-09-12 23:55"
     },
     {
@@ -3713,7 +3713,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00. финиш до 18:30",
         coord: [55.90588, 36.852394],
-        reg: "https://orgeo.ru/event/13441",
+        orgeo: 13441,
         endReg: "2020-09-17 16:00"
     },
     {
@@ -3723,7 +3723,7 @@ let mskEvents2025 = [
         place: "Истра Соколиная гора",
         type: "ORIENT",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/13555",
+        orgeo: 13555,
         endReg: "2020-09-16 23:55",
         o_gps: 8168
     },
@@ -3734,7 +3734,7 @@ let mskEvents2025 = [
         place: "Аксаково. База отдыха",
         type: "ROGAINE",
         coord: [56.042152, 37.617817],
-        reg: "https://orgeo.ru/event/11333",
+        orgeo: 11333,
         endReg: "2020-09-16 23:00"
     },
     {
@@ -3746,7 +3746,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство москвы, кросс - эстафета 4 этапа",
         coord: [55.649681, 37.58662],
-        reg: "https://orgeo.ru/event/13585",
+        orgeo: 13585,
         endReg: "2020-09-17 08:00"
     },
     {
@@ -3756,7 +3756,7 @@ let mskEvents2025 = [
         place: "Парк Зюзино",
         type: "ORIENT",
         coord: [55.649681, 37.58662],
-        reg: "https://orgeo.ru/event/13290",
+        orgeo: 13290,
         endReg: "2020-09-20 23:55"
     },
     {
@@ -3766,7 +3766,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/13484",
+        orgeo: 13484,
         endReg: "2020-09-21 16:00"
     },
     {
@@ -3778,7 +3778,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "старт ночного ориентирования. кросс - выбор, старт на дистанции спортивное ориентирование. кросс - классика",
         coord: [56.136993, 38.113102],
-        reg: "https://orgeo.ru/event/13443",
+        orgeo: 13443,
         endReg: "2020-09-24 19:00"
     },
     {
@@ -3789,7 +3789,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 15:00. финиш до 18:00",
         coord: [55.918251, 36.889278],
-        reg: "https://orgeo.ru/event/13485",
+        orgeo: 13485,
         endReg: "2020-09-26 15:00"
     },
     {
@@ -3801,7 +3801,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "старт, кросс - выбор, код дисциплины 0830121811я",
         coord: [55.583942, 37.560196],
-        reg: "https://orgeo.ru/event/13681",
+        orgeo: 13681,
         endReg: "2020-09-24 19:45"
     },
     {
@@ -3811,7 +3811,7 @@ let mskEvents2025 = [
         place: "Берег озера у станции Берендино",
         type: "VELO",
         coord: [55.409958, 38.800461],
-        reg: "https://orgeo.ru/event/13538",
+        orgeo: 13538,
         endReg: "2020-09-24 22:00"
     },
     {
@@ -3821,7 +3821,7 @@ let mskEvents2025 = [
         place: "Сычевский утес левый берег",
         type: "ORIENT",
         coord: [55.913395, 36.850922],
-        reg: "https://orgeo.ru/event/13601",
+        orgeo: 13601,
         endReg: "2020-10-01 16:00"
     },
     {
@@ -3832,7 +3832,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "старт эстафеты",
         coord: [55.596893, 38.215347],
-        reg: "https://orgeo.ru/event/13812",
+        orgeo: 13812,
         endReg: "2020-10-01 23:55"
     },
     {
@@ -3842,7 +3842,7 @@ let mskEvents2025 = [
         place: "Тур-Клуб",
         type: "ORIENT",
         coord: [55.079048, 38.756603],
-        reg: "https://orgeo.ru/event/13813",
+        orgeo: 13813,
         endReg: "2020-10-01 13:00"
     },
     {
@@ -3853,7 +3853,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство москвы, кросс - классика",
         coord: [55.55341, 37.397484],
-        reg: "https://orgeo.ru/event/13475",
+        orgeo: 13475,
         endReg: "2020-10-01 08:00"
     },
     {
@@ -3865,7 +3865,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "one man relay 2020, чип москвы, кросс - лонг - общий старт",
         coord: [54.858421, 37.861839],
-        reg: "https://orgeo.ru/event/13806",
+        orgeo: 13806,
         endReg: "2020-09-30 08:00",
         o_gps: {
             'М': 8258,
@@ -3880,7 +3880,7 @@ let mskEvents2025 = [
         place: "Кофейня \"Дача\"",
         type: "ORIENT",
         coord: [55.914223, 36.86594],
-        reg: "https://orgeo.ru/event/13824",
+        orgeo: 13824,
         endReg: "2020-10-06 07:00"
     },
     {
@@ -3891,7 +3891,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "VELO",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/13592",
+        orgeo: 13592,
         endReg: "2020-10-08 23:55",
         o_gps: {
             'М': 8303,
@@ -3906,7 +3906,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 15:00. финиш до 18:00",
         coord: [55.914619, 36.886726],
-        reg: "https://orgeo.ru/event/13864",
+        orgeo: 13864,
         endReg: "2020-10-10 15:00"
     },
     {
@@ -3917,7 +3917,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2020. 8 этап",
         coord: [55.600044, 37.90942],
-        reg: "https://orgeo.ru/event/12104",
+        orgeo: 12104,
         endReg: "2020-10-10 23:55"
     },
     {
@@ -3928,7 +3928,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/13294",
+        orgeo: 13294,
         endReg: "2020-10-11 23:55"
     },
     {
@@ -3938,7 +3938,7 @@ let mskEvents2025 = [
         place: "Пеш. мост ст. Истра",
         type: "ORIENT",
         coord: [55.905884, 36.852505],
-        reg: "https://orgeo.ru/event/13840",
+        orgeo: 13840,
         endReg: "2020-10-15 16:00"
     },
     {
@@ -3948,7 +3948,7 @@ let mskEvents2025 = [
         place: "Ржавец",
         type: "ORIENT",
         coord: [50.452606, 36.776485],
-        reg: "https://orgeo.ru/event/13988",
+        orgeo: 13988,
         endReg: "2020-10-15 01:00"
     },
     {
@@ -3958,7 +3958,7 @@ let mskEvents2025 = [
         place: "Река Вобля",
         type: "ORIENT",
         coord: [54.983479, 39.094601],
-        reg: "https://orgeo.ru/event/13989",
+        orgeo: 13989,
         endReg: "2020-10-15 12:00",
         o_gps: 8358
     },
@@ -3970,7 +3970,7 @@ let mskEvents2025 = [
         place: "Алёшкино-запад (Лыжная Трасса)",
         type: "ORIENT",
         coord: [55.863293, 37.408146],
-        reg: "https://orgeo.ru/event/14015",
+        orgeo: 14015,
         endReg: "2020-10-17 23:55"
     },
     {
@@ -3994,7 +3994,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/14014",
+        orgeo: 14014,
         endReg: "2020-10-18 23:55"
     },
     {
@@ -4004,7 +4004,7 @@ let mskEvents2025 = [
         place: "Вход от мкр. Восточный",
         type: "ORIENT",
         coord: [55.912708, 36.892788],
-        reg: "https://orgeo.ru/event/14083",
+        orgeo: 14083,
         endReg: "2020-10-19 15:00"
     },
     {
@@ -4016,7 +4016,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/14130",
+        orgeo: 14130,
         endReg: "2020-10-21 23:55"
     },
     {
@@ -4027,7 +4027,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "1.5",
         coord: [55.918251, 36.889278],
-        reg: "https://orgeo.ru/event/14084",
+        orgeo: 14084,
         endReg: "2020-10-24 14:00"
     },
     {
@@ -4037,7 +4037,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (к западу от метро)",
         type: "ORIENT",
         coord: [55.708427, 37.550716],
-        reg: "https://orgeo.ru/event/13295",
+        orgeo: 13295,
         endReg: "2020-10-24 23:55"
     },
     {
@@ -4047,7 +4047,7 @@ let mskEvents2025 = [
         place: "Фосфоритный",
         type: "ROGAINE",
         coord: [55.262741, 39.296486],
-        reg: "https://orgeo.ru/event/11332",
+        orgeo: 11332,
         endReg: "2020-10-21 23:00"
     },
     {
@@ -4058,7 +4058,7 @@ let mskEvents2025 = [
         place: "Белопесоцкий",
         type: "ORIENT",
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/14114",
+        orgeo: 14114,
         endReg: "2020-10-25 23:55"
     },
     {
@@ -4068,7 +4068,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (север)",
         type: "ORIENT",
         coord: [55.825348, 37.481171],
-        reg: "https://orgeo.ru/event/13296",
+        orgeo: 13296,
         endReg: "2020-10-31 23:55"
     },
     {
@@ -4079,7 +4079,7 @@ let mskEvents2025 = [
         place: "Дендропарк",
         type: "ORIENT",
         coord: [55.60078, 37.672009],
-        reg: "https://orgeo.ru/event/14167",
+        orgeo: 14167,
         endReg: "2020-11-01 23:55"
     },
     {
@@ -4089,7 +4089,7 @@ let mskEvents2025 = [
         place: "Где-то на юго-востоке",
         type: "ORIENT",
         coord: [55.605457, 37.899368],
-        reg: "https://orgeo.ru/event/14200",
+        orgeo: 14200,
         endReg: "2020-11-03 19:00"
     },
     {
@@ -4101,7 +4101,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.560551, 37.551311],
-        reg: "https://orgeo.ru/event/12105",
+        orgeo: 12105,
         endReg: "2020-11-04 23:55"
     },
     {
@@ -4112,7 +4112,7 @@ let mskEvents2025 = [
         place: "Красногорский лес",
         type: "ROGAINE",
         coord: [55.844589, 37.307007],
-        reg: "https://orgeo.ru/event/14201",
+        orgeo: 14201,
         endReg: "2020-11-06 23:00"
     },
     {
@@ -4122,7 +4122,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Тропаревский\" (север)",
         type: "ORIENT",
         coord: [55.666016, 37.458256],
-        reg: "https://orgeo.ru/event/13297",
+        orgeo: 13297,
         endReg: "2020-11-07 23:55"
     },
     {
@@ -4133,7 +4133,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/13298"
+        orgeo: 13298
     },
     {
         id: 'MSK_20201114_1',
@@ -4142,7 +4142,7 @@ let mskEvents2025 = [
         place: "Воронино",
         type: "ORIENT",
         coord: [54.740765, 38.908516],
-        reg: "https://orgeo.ru/event/14242",
+        orgeo: 14242,
         endReg: "2020-11-12 00:00"
     },
     {
@@ -4153,7 +4153,7 @@ let mskEvents2025 = [
         place: "Красногорский лес",
         type: "ORIENT",
         coord: [55.85651, 37.29906],
-        reg: "https://orgeo.ru/event/12984",
+        orgeo: 12984,
         endReg: "2020-11-13 21:00",
         o_gps: 8521,
         bulletin: "https://forestadventure.ru/2020/11/02/bno2020-maininfo.html",
@@ -4174,7 +4174,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Тёплый Стан\" (м. Коньково)",
         type: "ORIENT",
         coord: [55.637604, 37.508904],
-        reg: "https://orgeo.ru/event/13299",
+        orgeo: 13299,
         endReg: "2020-11-14 23:55"
     },
     {
@@ -4184,7 +4184,7 @@ let mskEvents2025 = [
         place: "Лыткарино (Волкуша-запад)",
         type: "ORIENT",
         coord: [55.60075, 37.8787],
-        reg: "https://orgeo.ru/event/14277",
+        orgeo: 14277,
         endReg: "2020-11-12 23:55"
     },
     {
@@ -4195,7 +4195,7 @@ let mskEvents2025 = [
         place: "Ясеневский л/п (Аквапарк \"Мореон\")",
         type: "ORIENT",
         coord: [55.598663, 37.525135],
-        reg: "https://orgeo.ru/event/13300",
+        orgeo: 13300,
         endReg: "2020-11-15 23:55"
     },
     {
@@ -4206,7 +4206,7 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
-        reg: "https://orgeo.ru/event/14147",
+        orgeo: 14147,
         endReg: "2020-11-12 23:55"
     },
     {
@@ -4216,7 +4216,7 @@ let mskEvents2025 = [
         place: "Ясенево (север)",
         type: "ORIENT",
         coord: [55.630638, 37.535862],
-        reg: "https://orgeo.ru/event/13291",
+        orgeo: 13291,
         endReg: "2020-11-21 23:55"
     },
     {
@@ -4227,7 +4227,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Заречье",
         type: "ORIENT",
         coord: [55.689674, 37.77504],
-        reg: "https://orgeo.ru/event/13301",
+        orgeo: 13301,
         endReg: "2020-11-22 23:55"
     },
     {
@@ -4237,7 +4237,7 @@ let mskEvents2025 = [
         place: "Московская обл., ст. Купавна",
         type: "ROGAINE",
         coord: [55.753174, 38.116959],
-        reg: "https://orgeo.ru/event/14350",
+        orgeo: 14350,
         endReg: "2020-11-21 23:55"
     },
     {
@@ -4247,7 +4247,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/14343",
+        orgeo: 14343,
         endReg: "2020-11-26 18:00",
         o_gps: 8577
     },
@@ -4258,7 +4258,7 @@ let mskEvents2025 = [
         place: "Где-то на юго-востоке",
         type: "ORIENT",
         coord: [55.605457, 37.899368],
-        reg: "https://orgeo.ru/event/14388",
+        orgeo: 14388,
         endReg: "2020-11-27 19:00"
     },
     {
@@ -4269,7 +4269,7 @@ let mskEvents2025 = [
         place: "Голубинский Лесопарк",
         type: "ORIENT",
         coord: [55.607765, 37.51078],
-        reg: "https://orgeo.ru/event/13292",
+        orgeo: 13292,
         endReg: "2020-11-28 23:55"
     },
     {
@@ -4280,7 +4280,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2020. внеочередной ночной этап!!!",
         coord: [54.858421, 37.861839],
-        reg: "https://orgeo.ru/event/14267",
+        orgeo: 14267,
         endReg: "2020-11-28 23:55"
     },
     {
@@ -4290,7 +4290,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (беседки)",
         type: "ORIENT",
         coord: [55.815342, 37.478462],
-        reg: "https://orgeo.ru/event/14286",
+        orgeo: 14286,
         endReg: "2020-11-27 12:00",
         o_gps: 8587
     },
@@ -4303,7 +4303,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.843067, 37.343666],
-        reg: "https://orgeo.ru/event/12106",
+        orgeo: 12106,
         endReg: "2020-12-05 23:55"
     },
     {
@@ -4313,7 +4313,7 @@ let mskEvents2025 = [
         place: "Спортивная база \"Вороново\"",
         type: "ROGAINE",
         coord: [55.310143, 37.174061],
-        reg: "https://orgeo.ru/event/14395",
+        orgeo: 14395,
         endReg: "2020-12-09 23:55"
     },
     {
@@ -4323,7 +4323,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/14296",
+        orgeo: 14296,
         endReg: "2020-12-12 23:55"
     },
     {
@@ -4334,7 +4334,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор",
         type: "ORIENT",
         coord: [55.781124, 37.441967],
-        reg: "https://orgeo.ru/event/14287"
+        orgeo: 14287
     },
     {
         id: 'MSK_20201216_1',
@@ -4344,7 +4344,7 @@ let mskEvents2025 = [
         place: "Спортивная школа N54 \"Ориента\"",
         type: "SKI",
         coord: [55.75499, 37.826721],
-        reg: "https://orgeo.ru/event/14647"
+        orgeo: 14647
     },
     {
         id: 'MSK_20201219_1',
@@ -4353,7 +4353,7 @@ let mskEvents2025 = [
         place: "Восточное Измайлово (север)",
         type: "ORIENT",
         coord: [55.796928, 37.828354],
-        reg: "https://orgeo.ru/event/14297",
+        orgeo: 14297,
         endReg: "2020-12-19 23:55"
     },
     {
@@ -4363,7 +4363,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.736843, 37.346714],
-        reg: "https://orgeo.ru/event/14663",
+        orgeo: 14663,
         endReg: "2020-12-19 00:05"
     },
     {
@@ -4374,7 +4374,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/14298",
+        orgeo: 14298,
         endReg: "2020-12-20 23:55"
     },
     {
@@ -4384,7 +4384,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/14742",
+        orgeo: 14742,
         endReg: "2021-01-02 23:55"
     },
     {
@@ -4396,7 +4396,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "салтыковский нанорогейн 2021",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/14740",
+        orgeo: 14740,
         endReg: "2021-01-07 23:55"
     },
     {
@@ -4406,7 +4406,7 @@ let mskEvents2025 = [
         place: "Салтыковский л/п",
         type: "ORIENT",
         coord: [55.73772, 37.87384],
-        reg: "https://orgeo.ru/event/14777",
+        orgeo: 14777,
         endReg: "2021-01-09 23:55"
     },
     {
@@ -4417,7 +4417,7 @@ let mskEvents2025 = [
         place: "Стадион \"Медик\" (лес - юг)",
         type: "ORIENT",
         coord: [55.73811, 37.386742],
-        reg: "https://orgeo.ru/event/14778",
+        orgeo: 14778,
         endReg: "2021-01-10 23:55"
     },
     {
@@ -4427,7 +4427,7 @@ let mskEvents2025 = [
         place: "Красногорский лес",
         type: "ROGAINE",
         coord: [55.844589, 37.307007],
-        reg: "https://orgeo.ru/event/14496",
+        orgeo: 14496,
         endReg: "2021-01-13 23:55"
     },
     {
@@ -4438,7 +4438,7 @@ let mskEvents2025 = [
         place: "Стадион \"Медик\"",
         type: "ORIENT",
         coord: [55.739914, 37.393318],
-        reg: "https://orgeo.ru/event/14933",
+        orgeo: 14933,
         endReg: "2021-01-15 23:50"
     },
     {
@@ -4448,7 +4448,7 @@ let mskEvents2025 = [
         place: "Соколка Просека(блок)",
         type: "ORIENT",
         coord: [55.913998, 36.899902],
-        reg: "https://orgeo.ru/event/14958",
+        orgeo: 14958,
         endReg: "2021-01-21 23:55",
         o_gps: 8891
     },
@@ -4461,7 +4461,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "ii традиционные соревнования зимний нанорогейн 2021",
         coord: [55.621376, 37.544853],
-        reg: "https://orgeo.ru/event/14871",
+        orgeo: 14871,
         endReg: "2021-01-23 23:55"
     },
     {
@@ -4472,7 +4472,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/14941",
+        orgeo: 14941,
         endReg: "2021-01-20 00:00"
     },
     {
@@ -4482,7 +4482,7 @@ let mskEvents2025 = [
         place: "парк 50-ти летия Октября",
         type: "ORIENT",
         coord: [55.061741, 38.76712],
-        reg: "https://orgeo.ru/event/14820",
+        orgeo: 14820,
         endReg: "2021-01-22 22:00"
     },
     {
@@ -4493,7 +4493,7 @@ let mskEvents2025 = [
         place: "Битцевский лес",
         type: "ROGAINE",
         coord: [55.599274, 37.585777],
-        reg: "https://orgeo.ru/event/14954",
+        orgeo: 14954,
         endReg: "2021-02-21 21:00"
     },
     {
@@ -4506,7 +4506,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, код 0830133811я, классика, код 0830143811я",
         coord: [55.599274, 37.585777],
-        reg: "https://orgeo.ru/event/15047",
+        orgeo: 15047,
         endReg: "2021-01-27 22:00"
     },
     {
@@ -4516,7 +4516,7 @@ let mskEvents2025 = [
         place: "База \"Икша\"",
         type: "SKI",
         coord: [56.168083, 37.490456],
-        reg: "https://orgeo.ru/event/15101",
+        orgeo: 15101,
         endReg: "2021-02-04 10:00"
     },
     {
@@ -4526,7 +4526,7 @@ let mskEvents2025 = [
         place: "База \"Икша\"",
         type: "ORIENT",
         coord: [56.168083, 37.490456],
-        reg: "https://orgeo.ru/event/15102",
+        orgeo: 15102,
         endReg: "2021-02-03 23:55"
     },
     {
@@ -4538,7 +4538,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "чип москвы, лыжная гонка - лонг - общий старт",
         coord: [55.552696, 37.536137],
-        reg: "https://orgeo.ru/event/15240",
+        orgeo: 15240,
         endReg: "2021-02-04 23:00"
     },
     {
@@ -4549,7 +4549,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/15128",
+        orgeo: 15128,
         endReg: "2021-02-14 23:55"
     },
     {
@@ -4560,7 +4560,7 @@ let mskEvents2025 = [
         place: "Красногорский лес",
         type: "ORIENT",
         coord: [55.843334, 37.342918],
-        reg: "https://orgeo.ru/event/15514",
+        orgeo: 15514,
         endReg: "2021-02-20 11:00"
     },
     {
@@ -4570,7 +4570,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/15129",
+        orgeo: 15129,
         endReg: "2021-02-22 23:55"
     },
     {
@@ -4580,7 +4580,7 @@ let mskEvents2025 = [
         place: "Ромашково, \"Тусовочный перекрёсток\"",
         type: "ORIENT",
         coord: [55.744583, 37.367744],
-        reg: "https://orgeo.ru/event/15501",
+        orgeo: 15501,
         endReg: "2021-02-20 23:00"
     },
     {
@@ -4590,7 +4590,7 @@ let mskEvents2025 = [
         place: "Ромашково, \"Тусовочный перекрёсток\"",
         type: "ORIENT",
         coord: [55.744583, 37.367744],
-        reg: "https://orgeo.ru/event/15590",
+        orgeo: 15590,
         endReg: "2021-02-22 19:00"
     },
     {
@@ -4601,7 +4601,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "лыжная гонка, свободный стиль",
         coord: [55.82132, 37.470642],
-        reg: "https://orgeo.ru/event/15666",
+        orgeo: 15666,
         endReg: "2021-02-27 00:05"
     },
     {
@@ -4626,7 +4626,7 @@ let mskEvents2025 = [
         place: "Зюзино",
         type: "ORIENT",
         coord: [55.652508, 37.56937],
-        reg: "https://orgeo.ru/event/15319",
+        orgeo: 15319,
         endReg: "2021-02-26 23:55"
     },
     {
@@ -4637,7 +4637,7 @@ let mskEvents2025 = [
         place: "Ландшафтный Заказник \"Выхинский\"",
         type: "ORIENT",
         coord: [55.69059, 37.827595],
-        reg: "https://orgeo.ru/event/15445",
+        orgeo: 15445,
         endReg: "2021-02-27 23:55"
     },
     {
@@ -4647,7 +4647,7 @@ let mskEvents2025 = [
         place: "\"Серебряный Бор\"",
         type: "ROGAINE",
         coord: [55.779716, 37.444496],
-        reg: "https://orgeo.ru/event/15534",
+        orgeo: 15534,
         endReg: "2021-02-27 20:00"
     },
     {
@@ -4658,7 +4658,7 @@ let mskEvents2025 = [
         place: "\"Серебряный Бор\"",
         type: "ROGAINE",
         coord: [55.779716, 37.444496],
-        reg: "https://orgeo.ru/event/15694",
+        orgeo: 15694,
         endReg: "2021-03-07 21:00"
     },
     {
@@ -4669,7 +4669,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 16:00. финиш до 19:00",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/15662",
+        orgeo: 15662,
         endReg: "2021-03-06 11:00",
         o_gps: 9089
     },
@@ -4680,7 +4680,7 @@ let mskEvents2025 = [
         place: "Чертаново Центральное",
         type: "ORIENT",
         coord: [55.612011, 37.585148],
-        reg: "https://orgeo.ru/event/15447",
+        orgeo: 15447,
         endReg: "2021-03-06 23:55"
     },
     {
@@ -4690,7 +4690,7 @@ let mskEvents2025 = [
         place: "Истра Пруд",
         type: "ORIENT",
         coord: [55.921177, 36.871639],
-        reg: "https://orgeo.ru/event/15663",
+        orgeo: 15663,
         endReg: "2021-03-08 11:00",
         o_gps: 9101
     },
@@ -4701,7 +4701,7 @@ let mskEvents2025 = [
         place: "Братиславский парк, Марьино",
         type: "ORIENT",
         coord: [55.653839, 37.751385],
-        reg: "https://orgeo.ru/event/15603",
+        orgeo: 15603,
         endReg: "2021-03-08 01:00"
     },
     {
@@ -4711,7 +4711,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/15739",
+        orgeo: 15739,
         endReg: "2021-03-13 12:00",
         o_gps: 9118
     },
@@ -4722,7 +4722,7 @@ let mskEvents2025 = [
         place: "Рядом с пл. Малино",
         type: "ROGAINE",
         coord: [55.969025, 37.211929],
-        reg: "https://orgeo.ru/event/14497",
+        orgeo: 14497,
         endReg: "2021-03-10 23:55"
     },
     {
@@ -4732,7 +4732,7 @@ let mskEvents2025 = [
         place: "Тёплый Стан",
         type: "ORIENT",
         coord: [55.63517, 37.488663],
-        reg: "https://orgeo.ru/event/15596",
+        orgeo: 15596,
         endReg: "2021-03-13 23:55"
     },
     {
@@ -4742,7 +4742,7 @@ let mskEvents2025 = [
         place: "Истринский городской парк",
         type: "ORIENT",
         coord: [55.918743, 36.857555],
-        reg: "https://orgeo.ru/event/15740",
+        orgeo: 15740,
         endReg: "2021-03-15 11:00",
         o_gps: 9133
     },
@@ -4753,7 +4753,7 @@ let mskEvents2025 = [
         place: "Истринский городской парк",
         type: "ORIENT",
         coord: [55.918743, 36.857555],
-        reg: "https://orgeo.ru/event/15741",
+        orgeo: 15741,
         endReg: "2021-03-20 11:00",
         o_gps: 9151
     },
@@ -4764,7 +4764,7 @@ let mskEvents2025 = [
         place: "Чертаново Южное (город)",
         type: "ORIENT",
         coord: [55.60112, 37.585266],
-        reg: "https://orgeo.ru/event/15598",
+        orgeo: 15598,
         endReg: "2021-03-20 23:55"
     },
     {
@@ -4774,7 +4774,7 @@ let mskEvents2025 = [
         place: "Молодежный центр",
         type: "ORIENT",
         coord: [55.908398, 36.862171],
-        reg: "https://orgeo.ru/event/15742",
+        orgeo: 15742,
         endReg: "2021-03-22 12:00"
     },
     {
@@ -4784,7 +4784,7 @@ let mskEvents2025 = [
         place: "Сычевский мост",
         type: "ORIENT",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/15836",
+        orgeo: 15836,
         endReg: "2021-03-27 11:00",
         o_gps: 9222
     },
@@ -4795,7 +4795,7 @@ let mskEvents2025 = [
         place: "Район Ясенево у аквапарка \"Мореон\"",
         type: "ORIENT",
         coord: [55.597408, 37.514782],
-        reg: "https://orgeo.ru/event/16047",
+        orgeo: 16047,
         endReg: "2021-03-28 00:10"
     },
     {
@@ -4805,7 +4805,7 @@ let mskEvents2025 = [
         place: "МКР Восточный",
         type: "ORIENT",
         coord: [55.911098, 36.879791],
-        reg: "https://orgeo.ru/event/15837",
+        orgeo: 15837,
         endReg: "2021-03-29 11:00"
     },
     {
@@ -4816,7 +4816,7 @@ let mskEvents2025 = [
         place: "Ивановское Спортплощадка (восток)",
         type: "ORIENT",
         coord: [55.762554, 37.829617],
-        reg: "https://orgeo.ru/event/15600",
+        orgeo: 15600,
         endReg: "2021-04-02 23:55"
     },
     {
@@ -4827,7 +4827,7 @@ let mskEvents2025 = [
         place: "2-й квартал р-на Кунцево, спортплощадка",
         type: "ORIENT",
         coord: [55.748486, 37.40514],
-        reg: "https://orgeo.ru/event/15960",
+        orgeo: 15960,
         endReg: "2021-04-01 23:55"
     },
     {
@@ -4837,7 +4837,7 @@ let mskEvents2025 = [
         place: "Олений пруд, пикниковая зона",
         type: "ROGAINE",
         coord: [55.782951, 37.767857],
-        reg: "https://orgeo.ru/event/16026",
+        orgeo: 16026,
         endReg: "2021-04-03 20:00"
     },
     {
@@ -4847,7 +4847,7 @@ let mskEvents2025 = [
         place: "Ясенево (город у пруда)",
         type: "ORIENT",
         coord: [55.598717, 37.545326],
-        reg: "https://orgeo.ru/event/15601",
+        orgeo: 15601,
         endReg: "2021-04-03 23:55"
     },
     {
@@ -4857,7 +4857,7 @@ let mskEvents2025 = [
         place: "Сквер ул. Совесткая (напротив налоговой)",
         type: "ORIENT",
         coord: [55.919888, 36.860035],
-        reg: "https://orgeo.ru/event/15998",
+        orgeo: 15998,
         endReg: "2021-04-05 11:00"
     },
     {
@@ -4868,7 +4868,7 @@ let mskEvents2025 = [
         place: "Измайловский Лесопарк",
         type: "ROGAINE",
         coord: [55.784893, 37.781425],
-        reg: "https://orgeo.ru/event/16280",
+        orgeo: 16280,
         endReg: "2021-04-11 21:00"
     },
     {
@@ -4878,7 +4878,7 @@ let mskEvents2025 = [
         place: "Мост Большевик-Восточный",
         type: "ORIENT",
         coord: [55.914177, 36.880562],
-        reg: "https://orgeo.ru/event/15999",
+        orgeo: 15999,
         endReg: "2021-04-10 11:00",
         o_gps: 9324
     },
@@ -4889,7 +4889,7 @@ let mskEvents2025 = [
         place: "Яхт-клуб \"Алые паруса\"",
         type: "ROGAINE",
         coord: [55.804966, 37.448486],
-        reg: "https://orgeo.ru/event/14498",
+        orgeo: 14498,
         endReg: "2021-04-07 23:55"
     },
     {
@@ -4899,7 +4899,7 @@ let mskEvents2025 = [
         place: "Сад Будущего (баллюстрада)",
         type: "ORIENT",
         coord: [55.841354, 37.642403],
-        reg: "https://orgeo.ru/event/15901",
+        orgeo: 15901,
         endReg: "2021-04-09 23:55"
     },
     {
@@ -4909,7 +4909,7 @@ let mskEvents2025 = [
         place: "Коломенское-Садовники (Модуль ЦФКиС ЮАО)",
         type: "ORIENT",
         coord: [55.664101, 37.652145],
-        reg: "https://orgeo.ru/event/15902",
+        orgeo: 15902,
         endReg: "2021-04-10 23:55",
         o_gps: {
             '1': 9370,
@@ -4928,7 +4928,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.807827, 37.467091],
-        reg: "https://orgeo.ru/event/16344",
+        orgeo: 16344,
         endReg: "2021-04-10 19:00"
     },
     {
@@ -4939,7 +4939,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "1",
         coord: [55.918743, 36.857555],
-        reg: "https://orgeo.ru/event/16000",
+        orgeo: 16000,
         endReg: "2021-04-17 11:00",
         o_gps: 9412
     },
@@ -4950,7 +4950,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/15970",
+        orgeo: 15970,
         endReg: "2021-04-13 23:55",
         o_gps: {
             '1': 9397,
@@ -4975,7 +4975,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2020. 1 этап",
         coord: [55.779961, 37.361801],
-        reg: "https://orgeo.ru/event/16130",
+        orgeo: 16130,
         endReg: "2021-04-16 23:55"
     },
     {
@@ -4985,7 +4985,7 @@ let mskEvents2025 = [
         place: "Ромашково, поляна цветов",
         type: "ORIENT",
         coord: [55.745693, 37.359482],
-        reg: "https://orgeo.ru/event/16454",
+        orgeo: 16454,
         endReg: "2021-04-17 22:00"
     },
     {
@@ -4996,7 +4996,7 @@ let mskEvents2025 = [
         place: "ул. Бобруйская 23",
         type: "ORIENT",
         coord: [55.738716, 37.393753],
-        reg: "https://orgeo.ru/event/16065",
+        orgeo: 16065,
         endReg: "2021-04-15 23:55"
     },
     {
@@ -5006,7 +5006,7 @@ let mskEvents2025 = [
         name: "Тетрагон",
         place: "ВАО",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/15153"
+        orgeo: 15153
     },
     {
         id: 'MSK_20210501_1',
@@ -5015,7 +5015,7 @@ let mskEvents2025 = [
         place: "Берег реки Нерской близ Соболево",
         type: "ORIENT",
         coord: [55.50647, 38.670078],
-        reg: "https://orgeo.ru/event/16659",
+        orgeo: 16659,
         endReg: "2021-04-30 20:00"
     },
     {
@@ -5026,7 +5026,7 @@ let mskEvents2025 = [
         place: "Северное Чертаново",
         type: "ORIENT",
         coord: [55.63464, 37.591171],
-        reg: "https://orgeo.ru/event/16604",
+        orgeo: 16604,
         endReg: "2021-04-28 22:30"
     },
     {
@@ -5036,7 +5036,7 @@ let mskEvents2025 = [
         place: "Берег реки Нерской близ Соболево",
         type: "ROGAINE",
         coord: [55.50647, 38.670078],
-        reg: "https://orgeo.ru/event/16663",
+        orgeo: 16663,
         endReg: "2021-05-01 20:00"
     },
     {
@@ -5046,7 +5046,7 @@ let mskEvents2025 = [
         place: "Лесной массив Акри-Белопесоцкий",
         type: "ORIENT",
         coord: [54.862385, 38.094238],
-        reg: "https://orgeo.ru/event/16721",
+        orgeo: 16721,
         endReg: "2021-05-07 20:00"
     },
     {
@@ -5056,7 +5056,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (север с южной стороны)",
         type: "ORIENT",
         coord: [55.777153, 37.748207],
-        reg: "https://orgeo.ru/event/16563",
+        orgeo: 16563,
         endReg: "2021-05-07 23:00"
     },
     {
@@ -5066,7 +5066,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/16237",
+        orgeo: 16237,
         endReg: "2021-05-08 23:55"
     },
     {
@@ -5076,7 +5076,7 @@ let mskEvents2025 = [
         place: "Лесной массив Акри-Белопесоцкий",
         type: "ROGAINE",
         coord: [54.862385, 38.094238],
-        reg: "https://orgeo.ru/event/16720",
+        orgeo: 16720,
         endReg: "2021-05-08 20:00"
     },
     {
@@ -5086,7 +5086,7 @@ let mskEvents2025 = [
         place: "парк 50-ти летия Октября",
         type: "ORIENT",
         coord: [55.061741, 38.76712],
-        reg: "https://orgeo.ru/event/16636",
+        orgeo: 16636,
         endReg: "2021-05-07 00:00"
     },
     {
@@ -5097,7 +5097,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/16238",
+        orgeo: 16238,
         endReg: "2021-05-09 23:55"
     },
     {
@@ -5109,7 +5109,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.81739, 37.47353],
-        reg: "https://orgeo.ru/event/16943",
+        orgeo: 16943,
         endReg: "2021-05-14 22:00"
     },
     {
@@ -5119,7 +5119,7 @@ let mskEvents2025 = [
         place: "Лес между Летово и Пенино. Поворот на Го",
         type: "ORIENT",
         coord: [55.544178, 37.41],
-        reg: "https://orgeo.ru/event/16899",
+        orgeo: 16899,
         endReg: "2021-05-14 20:00"
     },
     {
@@ -5131,7 +5131,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2020. 2 этап",
         coord: [55.798397, 37.845753],
-        reg: "https://orgeo.ru/event/16255",
+        orgeo: 16255,
         endReg: "2021-05-14 23:55"
     },
     {
@@ -5141,7 +5141,7 @@ let mskEvents2025 = [
         place: "Стадион Медик",
         type: "VELO",
         coord: [55.741154, 37.393559],
-        reg: "https://orgeo.ru/event/16802"
+        orgeo: 16802
     },
     {
         id: 'MSK_20210516_1',
@@ -5152,7 +5152,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чип москвы, кросс - классика",
         coord: [56.138397, 38.112118],
-        reg: "https://orgeo.ru/event/16712",
+        orgeo: 16712,
         endReg: "2021-05-12 23:55"
     },
     {
@@ -5163,7 +5163,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/16239",
+        orgeo: 16239,
         endReg: "2021-05-21 23:55"
     },
     {
@@ -5175,7 +5175,7 @@ let mskEvents2025 = [
         type: "VELO",
         fmt: "чемпионат и первенство москвы, велокрсс - классика",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/16846",
+        orgeo: 16846,
         endReg: "2021-05-21 15:00"
     },
     {
@@ -5185,7 +5185,7 @@ let mskEvents2025 = [
         place: "Поляна на краю д. Хорошово",
         type: "VELO",
         coord: [55.148617, 38.813919],
-        reg: "https://orgeo.ru/event/17016",
+        orgeo: 17016,
         endReg: "2021-05-21 23:55"
     },
     {
@@ -5196,7 +5196,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/16240",
+        orgeo: 16240,
         endReg: "2021-05-28 23:55"
     },
     {
@@ -5206,7 +5206,7 @@ let mskEvents2025 = [
         place: "Истра Соколиная гора",
         type: "ORIENT",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/17153",
+        orgeo: 17153,
         endReg: "2021-05-26 23:55"
     },
     {
@@ -5216,7 +5216,7 @@ let mskEvents2025 = [
         place: "Берег южнее Барского-Мелечкина",
         type: "ROGAINE",
         coord: [56.116741, 36.764362],
-        reg: "https://orgeo.ru/event/16486",
+        orgeo: 16486,
         endReg: "2021-05-26 00:00"
     },
     {
@@ -5226,7 +5226,7 @@ let mskEvents2025 = [
         place: "Берег южнее деревни Барское-Мелечкино",
         type: "ROGAINE",
         coord: [56.116913, 36.764736],
-        reg: "https://orgeo.ru/event/14499",
+        orgeo: 14499,
         endReg: "2021-05-27 23:55"
     },
     {
@@ -5237,7 +5237,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/16241",
+        orgeo: 16241,
         endReg: "2021-06-04 23:55"
     },
     {
@@ -5248,7 +5248,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2021. 3 этап",
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/16256",
+        orgeo: 16256,
         endReg: "2021-06-05 23:55"
     },
     {
@@ -5258,7 +5258,7 @@ let mskEvents2025 = [
         place: "Новогорский лесопарк",
         type: "ORIENT",
         coord: [55.857292, 37.362637],
-        reg: "https://orgeo.ru/event/16242",
+        orgeo: 16242,
         endReg: "2021-06-11 23:55"
     },
     {
@@ -5269,7 +5269,7 @@ let mskEvents2025 = [
         place: "Дендропарк",
         type: "ORIENT",
         coord: [55.60078, 37.672009],
-        reg: "https://orgeo.ru/event/16243",
+        orgeo: 16243,
         endReg: "2021-06-12 23:55"
     },
     {
@@ -5279,7 +5279,7 @@ let mskEvents2025 = [
         place: "Красногорск-Митино",
         type: "ORIENT",
         coord: [55.843067, 37.343666],
-        reg: "https://orgeo.ru/event/16244",
+        orgeo: 16244,
         endReg: "2021-06-13 23:55"
     },
     {
@@ -5290,7 +5290,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (юг)",
         type: "ORIENT",
         coord: [55.76173, 37.764236],
-        reg: "https://orgeo.ru/event/17225",
+        orgeo: 17225,
         endReg: "2021-06-15 23:55"
     },
     {
@@ -5301,7 +5301,7 @@ let mskEvents2025 = [
         place: "Ясенево (север)",
         type: "ORIENT",
         coord: [55.630638, 37.535862],
-        reg: "https://orgeo.ru/event/17231",
+        orgeo: 17231,
         endReg: "2021-06-17 23:55"
     },
     {
@@ -5313,7 +5313,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.337357, 38.903812],
-        reg: "https://orgeo.ru/event/16257",
+        orgeo: 16257,
         endReg: "2021-06-19 23:55"
     },
     {
@@ -5324,7 +5324,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк",
         type: "ORIENT",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/17234",
+        orgeo: 17234,
         endReg: "2021-06-22 23:55"
     },
     {
@@ -5335,7 +5335,7 @@ let mskEvents2025 = [
         place: "Зябликово",
         type: "ORIENT",
         coord: [55.59885, 37.743832],
-        reg: "https://orgeo.ru/event/17235",
+        orgeo: 17235,
         endReg: "2021-06-24 23:55"
     },
     {
@@ -5347,7 +5347,7 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "VELO",
         coord: [55.759418, 37.399029],
-        reg: "https://orgeo.ru/event/17268",
+        orgeo: 17268,
         endReg: "2021-06-23 23:55"
     },
     {
@@ -5357,7 +5357,7 @@ let mskEvents2025 = [
         place: "Прилуки, бугор турслётов",
         type: "ORIENT",
         coord: [54.85302, 37.899292],
-        reg: "https://orgeo.ru/event/17462",
+        orgeo: 17462,
         endReg: "2021-06-25 20:00"
     },
     {
@@ -5367,7 +5367,7 @@ let mskEvents2025 = [
         place: "Колычёво микрорайон",
         type: "ORIENT",
         coord: [55.061043, 38.750797],
-        reg: "https://orgeo.ru/event/17444",
+        orgeo: 17444,
         endReg: "2021-06-24 10:00"
     },
     {
@@ -5377,7 +5377,7 @@ let mskEvents2025 = [
         place: "Прилуки, бугор турслётов",
         type: "ROGAINE",
         coord: [54.85302, 37.899292],
-        reg: "https://orgeo.ru/event/17461",
+        orgeo: 17461,
         endReg: "2021-06-25 20:00"
     },
     {
@@ -5388,7 +5388,7 @@ let mskEvents2025 = [
         place: "Ясеневский л/п (Аквапарк \"Мореон\")",
         type: "ORIENT",
         coord: [55.598663, 37.525135],
-        reg: "https://orgeo.ru/event/17236",
+        orgeo: 17236,
         endReg: "2021-06-29 23:55"
     },
     {
@@ -5399,7 +5399,7 @@ let mskEvents2025 = [
         place: "платформа \"Ромашково\"",
         type: "ORIENT",
         coord: [55.738998, 37.346867],
-        reg: "https://orgeo.ru/event/17239",
+        orgeo: 17239,
         endReg: "2021-07-01 23:55"
     },
     {
@@ -5409,7 +5409,7 @@ let mskEvents2025 = [
         place: "Тур-Клуб",
         type: "ORIENT",
         coord: [55.079048, 38.756603],
-        reg: "https://orgeo.ru/event/17562",
+        orgeo: 17562,
         endReg: "2021-07-01 20:00"
     },
     {
@@ -5435,7 +5435,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "старт рогейна",
         coord: [56.857269, 35.668869],
-        reg: "https://orgeo.ru/event/17351",
+        orgeo: 17351,
         endReg: "2021-07-01 12:00"
     },
     {
@@ -5447,7 +5447,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.63271, 37.581577],
-        reg: "https://orgeo.ru/event/16258",
+        orgeo: 16258,
         endReg: "2021-07-03 23:55"
     },
     {
@@ -5458,7 +5458,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/17240",
+        orgeo: 17240,
         endReg: "2021-07-06 23:55"
     },
     {
@@ -5469,7 +5469,7 @@ let mskEvents2025 = [
         place: "Бутово",
         type: "ORIENT",
         coord: [55.560551, 37.551311],
-        reg: "https://orgeo.ru/event/17241",
+        orgeo: 17241,
         endReg: "2021-07-08 23:55"
     },
     {
@@ -5479,7 +5479,7 @@ let mskEvents2025 = [
         place: "Ёлкино, N 55.31449° E 38.81744°",
         type: "ROGAINE",
         coord: [55.313709, 38.817101],
-        reg: "https://orgeo.ru/event/15700",
+        orgeo: 15700,
         endReg: "2021-07-07 23:55"
     },
     {
@@ -5490,7 +5490,7 @@ let mskEvents2025 = [
         place: "Ромашково (ВКНЦ)",
         type: "ORIENT",
         coord: [55.754448, 37.366577],
-        reg: "https://orgeo.ru/event/17242",
+        orgeo: 17242,
         endReg: "2021-07-13 23:55"
     },
     {
@@ -5501,7 +5501,7 @@ let mskEvents2025 = [
         place: "Южное Бутово",
         type: "ORIENT",
         coord: [55.555943, 37.550476],
-        reg: "https://orgeo.ru/event/17243",
+        orgeo: 17243,
         endReg: "2021-07-15 23:55"
     },
     {
@@ -5513,7 +5513,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [54.858421, 37.861839],
-        reg: "https://orgeo.ru/event/16259",
+        orgeo: 16259,
         endReg: "2021-07-17 23:55"
     },
     {
@@ -5524,7 +5524,7 @@ let mskEvents2025 = [
         place: "Голубинский Лесопарк",
         type: "ORIENT",
         coord: [55.607765, 37.51078],
-        reg: "https://orgeo.ru/event/17244",
+        orgeo: 17244,
         endReg: "2021-07-20 23:55"
     },
     {
@@ -5535,7 +5535,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/17245",
+        orgeo: 17245,
         endReg: "2021-07-22 23:55"
     },
     {
@@ -5545,7 +5545,7 @@ let mskEvents2025 = [
         place: "Поляна турслётов вблизи пл. Нерская",
         type: "ROGAINE",
         coord: [55.551685, 38.857773],
-        reg: "https://orgeo.ru/event/17696",
+        orgeo: 17696,
         endReg: "2021-07-23 00:00"
     },
     {
@@ -5555,7 +5555,7 @@ let mskEvents2025 = [
         place: "Поляна турслётов вблизи пл. Нерская",
         type: "VELO",
         coord: [55.551685, 38.857773],
-        reg: "https://orgeo.ru/event/17622",
+        orgeo: 17622,
         endReg: "2021-07-23 00:00"
     },
     {
@@ -5565,7 +5565,7 @@ let mskEvents2025 = [
         place: "Поляна турслётов вблизи пл. Нерская",
         type: "ROGAINE",
         coord: [55.551685, 38.857773],
-        reg: "https://orgeo.ru/event/17623",
+        orgeo: 17623,
         endReg: "2021-07-23 00:00"
     },
     {
@@ -5576,7 +5576,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/17246",
+        orgeo: 17246,
         endReg: "2021-07-27 23:55"
     },
     {
@@ -5587,7 +5587,7 @@ let mskEvents2025 = [
         place: "Ясенево(юг)",
         type: "ORIENT",
         coord: [55.611439, 37.523407],
-        reg: "https://orgeo.ru/event/17247",
+        orgeo: 17247,
         endReg: "2021-07-29 23:55"
     },
     {
@@ -5598,7 +5598,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (беседки)",
         type: "ORIENT",
         coord: [55.815342, 37.478462],
-        reg: "https://orgeo.ru/event/17248",
+        orgeo: 17248,
         endReg: "2021-08-03 23:55"
     },
     {
@@ -5609,7 +5609,7 @@ let mskEvents2025 = [
         place: "Ландшафтный Заказник Тропаревский",
         type: "ORIENT",
         coord: [55.645226, 37.462608],
-        reg: "https://orgeo.ru/event/17249",
+        orgeo: 17249,
         endReg: "2021-08-05 23:55"
     },
     {
@@ -5619,7 +5619,7 @@ let mskEvents2025 = [
         place: "Парк им. Ленина (Сквер Окский)",
         type: "ORIENT",
         coord: [55.077316, 38.803894],
-        reg: "https://orgeo.ru/event/17692",
+        orgeo: 17692,
         endReg: "2021-08-06 12:00"
     },
     {
@@ -5629,7 +5629,7 @@ let mskEvents2025 = [
         place: "Сад Будущего (баллюстрада)",
         type: "ORIENT",
         coord: [55.841354, 37.642403],
-        reg: "https://orgeo.ru/event/17734",
+        orgeo: 17734,
         endReg: "2021-08-06 23:55"
     },
     {
@@ -5641,7 +5641,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.73811, 37.386742],
-        reg: "https://orgeo.ru/event/16260",
+        orgeo: 16260,
         endReg: "2021-08-07 23:55"
     },
     {
@@ -5652,7 +5652,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Тёпляй Стан\" (юг)",
         type: "ORIENT",
         coord: [55.625751, 37.499416],
-        reg: "https://orgeo.ru/event/17250",
+        orgeo: 17250,
         endReg: "2021-08-10 23:55"
     },
     {
@@ -5664,7 +5664,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, классика 1, классика 2, выбор",
         coord: [55.430557, 40.764378],
-        reg: "https://orgeo.ru/event/17662",
+        orgeo: 17662,
         endReg: "2021-08-06 23:55"
     },
     {
@@ -5675,7 +5675,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/17251",
+        orgeo: 17251,
         endReg: "2021-08-12 23:55"
     },
     {
@@ -5687,7 +5687,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт 25 мин, классика 45 мин",
         coord: [52.824394, 41.504913],
-        reg: "https://orgeo.ru/event/17341"
+        orgeo: 17341
     },
     {
         id: 'MSK_20210828_1',
@@ -5697,7 +5697,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк северо-запад",
         type: "ORIENT",
         coord: [55.780998, 37.929897],
-        reg: "https://orgeo.ru/event/17845",
+        orgeo: 17845,
         endReg: "2021-08-27 23:55"
     },
     {
@@ -5707,7 +5707,7 @@ let mskEvents2025 = [
         place: "Берег реки Нерской близ Анциферово",
         type: "ROGAINE",
         coord: [55.552437, 38.855824],
-        reg: "https://orgeo.ru/event/15701",
+        orgeo: 15701,
         endReg: "2021-08-25 23:55"
     },
     {
@@ -5718,7 +5718,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2021. 8 этап",
         coord: [55.596268, 37.919655],
-        reg: "https://orgeo.ru/event/16261",
+        orgeo: 16261,
         endReg: "2021-08-28 23:55"
     },
     {
@@ -5728,7 +5728,7 @@ let mskEvents2025 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/18195"
+        orgeo: 18195
     },
     {
         id: 'MSK_20210904_1',
@@ -5738,7 +5738,7 @@ let mskEvents2025 = [
         place: "Лагерь",
         type: "ORIENT",
         coord: [54.92107, 38.793484],
-        reg: "https://orgeo.ru/event/17788",
+        orgeo: 17788,
         endReg: "2021-09-01 13:00"
     },
     {
@@ -5749,7 +5749,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Заречье",
         type: "ORIENT",
         coord: [55.689674, 37.77504],
-        reg: "https://orgeo.ru/event/17863",
+        orgeo: 17863,
         endReg: "2021-09-03 23:55"
     },
     {
@@ -5760,7 +5760,7 @@ let mskEvents2025 = [
         place: "л/п Сосновка",
         type: "VELO",
         coord: [55.763004, 37.39669],
-        reg: "https://orgeo.ru/event/17849",
+        orgeo: 17849,
         endReg: "2021-09-02 01:00"
     },
     {
@@ -5769,7 +5769,7 @@ let mskEvents2025 = [
         name: 'Осенний Компот-рогейн',
         place: 'Павловский Посад',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/17826",
+        orgeo: 17826,
         o_gps: 10848,
         link: 'https://x-lite.run/bikekompot2021',
         res: ['https://rogaine.ru/results/bkr2021/results3.htm', 'https://rogaine.ru/results/bkr2021/results6.htm', 'https://rogaine.ru/results/bkr2021/results12.htm', 'https://rogaine.ru/results/bkr2021/results5v.htm', 'https://rogaine.ru/results/bkr2021/results10v.htm'],
@@ -5785,7 +5785,7 @@ let mskEvents2025 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/18302",
+        orgeo: 18302,
         endReg: "2021-09-10 21:00"
     },
     {
@@ -5796,7 +5796,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/18121",
+        orgeo: 18121,
         endReg: "2021-09-11 13:00"
     },
     {
@@ -5806,7 +5806,7 @@ let mskEvents2025 = [
         place: "Парк Мира, Восточный угол",
         type: "ORIENT",
         coord: [55.085503, 38.785809],
-        reg: "https://orgeo.ru/event/18067",
+        orgeo: 18067,
         endReg: "2021-09-09 10:00"
     },
     {
@@ -5817,7 +5817,7 @@ let mskEvents2025 = [
         place: "Бутовский л/п",
         type: "VELO",
         coord: [55.563934, 37.535591],
-        reg: "https://orgeo.ru/event/17850",
+        orgeo: 17850,
         endReg: "2021-09-08 23:55"
     },
     {
@@ -5829,7 +5829,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.773926, 37.782604],
-        reg: "https://orgeo.ru/event/16262",
+        orgeo: 16262,
         endReg: "2021-09-10 23:55"
     },
     {
@@ -5839,7 +5839,7 @@ let mskEvents2025 = [
         place: "Акватория",
         type: "ROGAINE",
         coord: [55.797256, 37.427162],
-        reg: "https://orgeo.ru/event/17938",
+        orgeo: 17938,
         endReg: "2021-09-07 23:55"
     },
     {
@@ -5851,7 +5851,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, классика",
         coord: [53.427818, 34.337814],
-        reg: "https://orgeo.ru/event/17841",
+        orgeo: 17841,
         endReg: "2021-09-15 23:55"
     },
     {
@@ -5862,7 +5862,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.914619, 36.886726],
-        reg: "https://orgeo.ru/event/18412",
+        orgeo: 18412,
         endReg: "2021-09-17 19:00"
     },
     {
@@ -5873,7 +5873,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Химкинский\"",
         type: "ORIENT",
         coord: [55.88076, 37.481022],
-        reg: "https://orgeo.ru/event/17864",
+        orgeo: 17864,
         endReg: "2021-09-17 23:55"
     },
     {
@@ -5883,7 +5883,7 @@ let mskEvents2025 = [
         place: "Окрестности Мачихино",
         type: "ROGAINE",
         coord: [55.37653, 36.983871],
-        reg: "https://orgeo.ru/event/14512",
+        orgeo: 14512,
         endReg: "2021-09-15 23:55"
     },
     {
@@ -5894,7 +5894,7 @@ let mskEvents2025 = [
         place: "Ромашковский л/п",
         type: "ORIENT",
         coord: [55.746021, 37.353336],
-        reg: "https://orgeo.ru/event/18031",
+        orgeo: 18031,
         endReg: "2021-09-15 23:55"
     },
     {
@@ -5904,7 +5904,7 @@ let mskEvents2025 = [
         place: "Ромашковский л/п",
         type: "ORIENT",
         coord: [55.746021, 37.353336],
-        reg: "https://orgeo.ru/event/18033",
+        orgeo: 18033,
         endReg: "2021-09-15 23:55"
     },
     {
@@ -5915,7 +5915,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "заданка - спринт",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/18170",
+        orgeo: 18170,
         endReg: "2021-09-19 11:00"
     },
     {
@@ -5925,7 +5925,7 @@ let mskEvents2025 = [
         place: "б/о Юный строитель",
         type: "ORIENT",
         coord: [55.926498, 36.617538],
-        reg: "https://orgeo.ru/event/18485",
+        orgeo: 18485,
         endReg: "2021-09-24 13:00"
     },
     {
@@ -5936,7 +5936,7 @@ let mskEvents2025 = [
         place: "мкр. Левобережный (лесопарк)",
         type: "ORIENT",
         coord: [55.88723, 37.467289],
-        reg: "https://orgeo.ru/event/18463",
+        orgeo: 18463,
         endReg: "2021-09-21 23:55"
     },
     {
@@ -5946,7 +5946,7 @@ let mskEvents2025 = [
         place: "парк Дубовая Роща (Щурово)",
         type: "ORIENT",
         coord: [55.068726, 38.860435],
-        reg: "https://orgeo.ru/event/18046",
+        orgeo: 18046,
         endReg: "2021-09-23 00:00"
     },
     {
@@ -5957,7 +5957,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/18426",
+        orgeo: 18426,
         endReg: "2021-09-24 23:55"
     },
     {
@@ -5968,7 +5968,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/18396",
+        orgeo: 18396,
         endReg: "2021-09-23 00:00"
     },
     {
@@ -5978,7 +5978,7 @@ let mskEvents2025 = [
         place: 'Невзорово',
         type: "ROGAINE",
         coord: [55.99017, 37.932125],
-        reg: "https://orgeo.ru/event/17829",
+        orgeo: 17829,
         o_gps: 10989,
         link: 'https://x-lite.run/kompotfinal2021',
         bulletin: 'https://docs.google.com/document/d/1q28UrxlquUbIkvs3-KkudT82kchitZAtttac7aHu_k8/edit',
@@ -5996,7 +5996,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/18502",
+        orgeo: 18502,
         endReg: "2021-09-22 23:55",
         o_gps: 11102
     },
@@ -6009,7 +6009,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, код 0830121811я",
         coord: [55.599274, 37.585777],
-        reg: "https://orgeo.ru/event/18511",
+        orgeo: 18511,
         endReg: "2021-09-23 23:55"
     },
     {
@@ -6020,7 +6020,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "старт эстафеты",
         coord: [55.596893, 38.215347],
-        reg: "https://orgeo.ru/event/18462",
+        orgeo: 18462,
         endReg: "2021-09-30 23:30"
     },
     {
@@ -6031,7 +6031,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (юг)",
         type: "ORIENT",
         coord: [55.76173, 37.764236],
-        reg: "https://orgeo.ru/event/17865",
+        orgeo: 17865,
         endReg: "2021-10-01 23:55"
     },
     {
@@ -6041,7 +6041,7 @@ let mskEvents2025 = [
         place: "Лесная Карусель",
         type: "ORIENT",
         coord: [55.596893, 38.215347],
-        reg: "https://orgeo.ru/event/18576",
+        orgeo: 18576,
         endReg: "2021-09-30 23:00"
     },
     {
@@ -6053,7 +6053,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "one man relay 2021, чип москвы, кросс - лонг - общий старт",
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/18280",
+        orgeo: 18280,
         endReg: "2021-09-29 08:00",
         o_gps: {
             'М20/35': 11194,
@@ -6077,7 +6077,7 @@ let mskEvents2025 = [
         place: "Горенский л/п (пл. \"Горенки\" - восток)",
         type: "ORIENT",
         coord: [55.806904, 37.930714],
-        reg: "https://orgeo.ru/event/17866",
+        orgeo: 17866,
         endReg: "2021-10-08 23:55"
     },
     {
@@ -6088,7 +6088,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2021. 10 этап",
         coord: [55.597256, 37.553886],
-        reg: "https://orgeo.ru/event/16263",
+        orgeo: 16263,
         endReg: "2021-10-09 23:55"
     },
     {
@@ -6099,7 +6099,7 @@ let mskEvents2025 = [
         place: "Химки",
         type: "ORIENT",
         coord: [55.912514, 37.456947],
-        reg: "https://orgeo.ru/event/18835",
+        orgeo: 18835,
         endReg: "2021-10-12 23:55"
     },
     {
@@ -6109,7 +6109,7 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
-        reg: "https://orgeo.ru/event/18707",
+        orgeo: 18707,
         endReg: "2021-10-14 18:00"
     },
     {
@@ -6120,7 +6120,7 @@ let mskEvents2025 = [
         place: "Модуль \"СШОР №102\"",
         type: "ORIENT",
         coord: [55.816086, 37.406708],
-        reg: "https://orgeo.ru/event/18397",
+        orgeo: 18397,
         endReg: "2021-10-15 04:00"
     },
     {
@@ -6132,7 +6132,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.600044, 37.90942],
-        reg: "https://orgeo.ru/event/16264",
+        orgeo: 16264,
         endReg: "2021-10-15 23:55"
     },
     {
@@ -6142,7 +6142,7 @@ let mskEvents2025 = [
         place: "Кусково (у пл. \"Кусково\")",
         type: "ORIENT",
         coord: [55.738113, 37.794353],
-        reg: "https://orgeo.ru/event/18548",
+        orgeo: 18548,
         endReg: "2021-10-16 20:55",
         o_gps: {
             'М21/20': 11300,
@@ -6157,7 +6157,7 @@ let mskEvents2025 = [
         place: "Медик",
         type: "ROGAINE",
         coord: [55.741005, 37.393696],
-        reg: "https://orgeo.ru/event/18699",
+        orgeo: 18699,
         endReg: "2021-10-14 23:55"
     },
     {
@@ -6167,7 +6167,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/18202",
+        orgeo: 18202,
         endReg: "2021-10-20 11:00"
     },
     {
@@ -6178,7 +6178,7 @@ let mskEvents2025 = [
         place: "Долина р. Котловки",
         type: "ORIENT",
         coord: [55.666435, 37.591293],
-        reg: "https://orgeo.ru/event/18619",
+        orgeo: 18619,
         endReg: "2021-10-22 23:55"
     },
     {
@@ -6188,7 +6188,7 @@ let mskEvents2025 = [
         place: "Новочеркасское",
         type: "ROGAINE",
         coord: [55.294113, 38.866665],
-        reg: "https://orgeo.ru/event/14513",
+        orgeo: 14513,
         endReg: "2021-10-21 00:00"
     },
     {
@@ -6198,7 +6198,7 @@ let mskEvents2025 = [
         place: "платформа \"Ромашково\"",
         type: "ORIENT",
         coord: [55.738998, 37.346867],
-        reg: "https://orgeo.ru/event/18620",
+        orgeo: 18620,
         endReg: "2021-10-23 23:55"
     },
     {
@@ -6208,7 +6208,7 @@ let mskEvents2025 = [
         place: "Молодежный центр",
         type: "ORIENT",
         coord: [55.908398, 36.862171],
-        reg: "https://orgeo.ru/event/18171",
+        orgeo: 18171,
         endReg: "2021-10-24 20:00"
     },
     {
@@ -6218,7 +6218,7 @@ let mskEvents2025 = [
         place: "Сквер ул. Совесткая (напротив налоговой)",
         type: "ORIENT",
         coord: [55.919888, 36.860035],
-        reg: "https://orgeo.ru/event/18204"
+        orgeo: 18204
     },
     {
         id: 'MSK_20211030_1',
@@ -6227,7 +6227,7 @@ let mskEvents2025 = [
         place: "Лыткарино (яма)",
         type: "ORIENT",
         coord: [55.596268, 37.919655],
-        reg: "https://orgeo.ru/event/18887",
+        orgeo: 18887,
         endReg: "2021-10-27 23:55"
     },
     {
@@ -6237,7 +6237,7 @@ let mskEvents2025 = [
         place: "Истра Пруд",
         type: "ORIENT",
         coord: [55.921177, 36.871639],
-        reg: "https://orgeo.ru/event/18205"
+        orgeo: 18205
     },
     {
         id: 'MSK_20211030_3',
@@ -6246,7 +6246,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/17867",
+        orgeo: 17867,
         endReg: "2021-10-29 23:55"
     },
     {
@@ -6257,7 +6257,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (футбольное поле)",
         type: "ORIENT",
         coord: [55.817425, 37.473591],
-        reg: "https://orgeo.ru/event/17868",
+        orgeo: 17868,
         endReg: "2021-10-30 23:55"
     },
     {
@@ -6268,7 +6268,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2021. 12 этап",
         coord: [55.560551, 37.551311],
-        reg: "https://orgeo.ru/event/16265",
+        orgeo: 16265,
         endReg: "2021-11-03 23:55"
     },
     {
@@ -6279,7 +6279,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк",
         type: "ORIENT",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/17869",
+        orgeo: 17869,
         endReg: "2021-11-04 23:55",
         o_gps: 11470
     },
@@ -6290,7 +6290,7 @@ let mskEvents2025 = [
         place: "Видновский лесопарк",
         type: "ORIENT",
         coord: [55.561497, 37.715969],
-        reg: "https://orgeo.ru/event/17870",
+        orgeo: 17870,
         endReg: "2021-11-05 23:55"
     },
     {
@@ -6301,7 +6301,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/17871",
+        orgeo: 17871,
         endReg: "2021-11-06 23:55"
     },
     {
@@ -6313,7 +6313,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, классика",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/18996",
+        orgeo: 18996,
         endReg: "2021-11-09 23:55"
     },
     {
@@ -6324,7 +6324,7 @@ let mskEvents2025 = [
         place: "Подушкинский лес",
         type: "ORIENT",
         coord: [55.7058, 37.22882],
-        reg: "https://orgeo.ru/event/15705",
+        orgeo: 15705,
         endReg: "2021-11-12 23:55",
         bulletin: "https://forestadventure.ru/bno2021-maininfo/",
         map: 'odintsovo_2023',
@@ -6344,7 +6344,7 @@ let mskEvents2025 = [
         place: "ДЮЦ \"Горизонт\"",
         type: "ORIENT",
         coord: [54.86594, 37.216572],
-        reg: "https://orgeo.ru/event/19092",
+        orgeo: 19092,
         endReg: "2021-11-10 23:55"
     },
     {
@@ -6354,7 +6354,7 @@ let mskEvents2025 = [
         place: "Алёшкино-запад (Лыжная Трасса)",
         type: "ORIENT",
         coord: [55.863293, 37.408146],
-        reg: "https://orgeo.ru/event/17872",
+        orgeo: 17872,
         endReg: "2021-11-12 23:55"
     },
     {
@@ -6364,7 +6364,7 @@ let mskEvents2025 = [
         place: "Курганы Вятичей",
         type: "ROGAINE",
         coord: [55.63525, 37.563175],
-        reg: "https://orgeo.ru/event/18788",
+        orgeo: 18788,
         endReg: "2021-11-12 19:00"
     },
     {
@@ -6375,7 +6375,7 @@ let mskEvents2025 = [
         place: "Восточное Измайлово (с/х , поляна)",
         type: "ORIENT",
         coord: [55.798397, 37.845753],
-        reg: "https://orgeo.ru/event/17873",
+        orgeo: 17873,
         endReg: "2021-11-13 23:55"
     },
     {
@@ -6386,7 +6386,7 @@ let mskEvents2025 = [
         place: "Курганы Вятичей",
         type: "ROGAINE",
         coord: [55.63525, 37.563175],
-        reg: "https://orgeo.ru/event/19169",
+        orgeo: 19169,
         endReg: "2021-11-21 16:00"
     },
     {
@@ -6396,7 +6396,7 @@ let mskEvents2025 = [
         place: "Городской пруд",
         type: "ORIENT",
         coord: [54.873516, 38.06414],
-        reg: "https://orgeo.ru/event/19150",
+        orgeo: 19150,
         endReg: "2021-11-19 00:00"
     },
     {
@@ -6406,7 +6406,7 @@ let mskEvents2025 = [
         place: "\"Серебряный Бор\"",
         type: "ORIENT",
         coord: [55.779716, 37.444496],
-        reg: "https://orgeo.ru/event/19141",
+        orgeo: 19141,
         endReg: "2021-11-19 15:00"
     },
     {
@@ -6416,7 +6416,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/17874",
+        orgeo: 17874,
         endReg: "2021-11-19 23:55"
     },
     {
@@ -6427,7 +6427,7 @@ let mskEvents2025 = [
         place: "Стадион \"Медик\" (лес - юг)",
         type: "ORIENT",
         coord: [55.73811, 37.386742],
-        reg: "https://orgeo.ru/event/17875",
+        orgeo: 17875,
         endReg: "2021-11-20 23:55"
     },
     {
@@ -6437,7 +6437,7 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
-        reg: "https://orgeo.ru/event/19095",
+        orgeo: 19095,
         endReg: "2021-11-18 23:55"
     },
     {
@@ -6447,7 +6447,7 @@ let mskEvents2025 = [
         place: "Край леса у ост. \"26й километр\"",
         type: "ROGAINE",
         coord: [55.934708, 37.407436],
-        reg: "https://orgeo.ru/event/14514",
+        orgeo: 14514,
         endReg: "2021-11-19 00:00"
     },
     {
@@ -6457,7 +6457,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/19203",
+        orgeo: 19203,
         endReg: "2021-11-25 18:00",
         o_gps: 11601
     },
@@ -6469,7 +6469,7 @@ let mskEvents2025 = [
         place: "Кусково (сухой пруд)",
         type: "ORIENT",
         coord: [55.728035, 37.799416],
-        reg: "https://orgeo.ru/event/17876",
+        orgeo: 17876,
         endReg: "2021-11-26 23:55"
     },
     {
@@ -6479,7 +6479,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (лесничество)",
         type: "ORIENT",
         coord: [55.818768, 37.482391],
-        reg: "https://orgeo.ru/event/19167",
+        orgeo: 19167,
         endReg: "2021-11-27 15:00",
         o_gps: 11616
     },
@@ -6492,7 +6492,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.843067, 37.343666],
-        reg: "https://orgeo.ru/event/16266",
+        orgeo: 16266,
         endReg: "2021-12-03 23:55"
     },
     {
@@ -6502,7 +6502,7 @@ let mskEvents2025 = [
         place: "Серебряный бор, входная группа у круга",
         type: "ROGAINE",
         coord: [55.780552, 37.435966],
-        reg: "https://orgeo.ru/event/19291"
+        orgeo: 19291
     },
     {
         id: 'MSK_20211211_1',
@@ -6511,7 +6511,7 @@ let mskEvents2025 = [
         place: "Пешая доступность от остановки Волкуша",
         type: "ORIENT",
         coord: [55.602867, 37.915398],
-        reg: "https://orgeo.ru/event/19293",
+        orgeo: 19293,
         endReg: "2021-12-11 08:00",
         o_gps: 11699
     },
@@ -6522,7 +6522,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Химкинский\"",
         type: "ORIENT",
         coord: [55.88076, 37.481022],
-        reg: "https://orgeo.ru/event/19282",
+        orgeo: 19282,
         endReg: "2021-12-10 23:55"
     },
     {
@@ -6533,7 +6533,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/19283",
+        orgeo: 19283,
         endReg: "2021-12-11 23:55"
     },
     {
@@ -6544,7 +6544,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2021. 14 этап",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/19281",
+        orgeo: 19281,
         endReg: "2021-12-11 23:55"
     },
     {
@@ -6554,7 +6554,7 @@ let mskEvents2025 = [
         place: "Нескучный Сад",
         type: "ORIENT",
         coord: [55.713074, 37.582798],
-        reg: "https://orgeo.ru/event/19294",
+        orgeo: 19294,
         endReg: "2021-12-17 19:00",
         o_gps: 11725
     },
@@ -6565,7 +6565,7 @@ let mskEvents2025 = [
         place: "Горенский л/п (пл. \"Горенки\" - восток)",
         type: "ORIENT",
         coord: [55.806904, 37.930714],
-        reg: "https://orgeo.ru/event/19285",
+        orgeo: 19285,
         endReg: "2021-12-17 23:55"
     },
     {
@@ -6575,7 +6575,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/19318",
+        orgeo: 19318,
         endReg: "2021-12-16 23:55"
     },
     {
@@ -6586,7 +6586,7 @@ let mskEvents2025 = [
         place: "Ясенево(юг)",
         type: "ORIENT",
         coord: [55.611439, 37.523407],
-        reg: "https://orgeo.ru/event/19286",
+        orgeo: 19286,
         endReg: "2021-12-18 23:55"
     },
     {
@@ -6597,7 +6597,7 @@ let mskEvents2025 = [
         place: "Берег озера Святое",
         type: "ROGAINE",
         coord: [55.594975, 39.529171],
-        reg: "https://orgeo.ru/event/18728",
+        orgeo: 18728,
         endReg: "2021-12-17 00:00"
     },
     {
@@ -6607,7 +6607,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/19680",
+        orgeo: 19680,
         endReg: "2022-01-01 21:00"
     },
     {
@@ -6618,7 +6618,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "маркировка",
         coord: [55.936447, 38.064049],
-        reg: "https://orgeo.ru/event/19389",
+        orgeo: 19389,
         endReg: "2021-12-31 23:55"
     },
     {
@@ -6629,7 +6629,7 @@ let mskEvents2025 = [
         place: "Ильинское",
         type: "SKI",
         coord: [56.275711, 37.59034],
-        reg: "https://orgeo.ru/event/19402",
+        orgeo: 19402,
         endReg: "2022-01-05 18:00"
     },
     {
@@ -6641,7 +6641,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "салтыковский нанорогейн 2022",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/19681",
+        orgeo: 19681,
         endReg: "2022-01-06 21:00"
     },
     {
@@ -6651,7 +6651,7 @@ let mskEvents2025 = [
         place: "Исторический центр города",
         type: "ORIENT",
         coord: [56.302166, 38.13649],
-        reg: "https://orgeo.ru/event/19718",
+        orgeo: 19718,
         endReg: "2022-01-08 19:00",
         o_gps: 11836
     },
@@ -6662,7 +6662,7 @@ let mskEvents2025 = [
         place: "Десятка",
         type: "ORIENT",
         coord: [55.936447, 38.064049],
-        reg: "https://orgeo.ru/event/19390",
+        orgeo: 19390,
         endReg: "2022-01-07 23:50"
     },
     {
@@ -6673,7 +6673,7 @@ let mskEvents2025 = [
         place: "Салтыковский л/п",
         type: "ORIENT",
         coord: [55.73772, 37.87384],
-        reg: "https://orgeo.ru/event/19287",
+        orgeo: 19287,
         endReg: "2022-01-08 21:00"
     },
     {
@@ -6683,7 +6683,7 @@ let mskEvents2025 = [
         place: "Исторический центр города",
         type: "ORIENT",
         coord: [55.099442, 38.780357],
-        reg: "https://orgeo.ru/event/19719",
+        orgeo: 19719,
         endReg: "2022-01-14 19:00",
         o_gps: 11865
     },
@@ -6695,7 +6695,7 @@ let mskEvents2025 = [
         place: "Образовательный комплекс \"Запад\"",
         type: "SKI",
         coord: [55.738667, 37.394268],
-        reg: "https://orgeo.ru/event/19786",
+        orgeo: 19786,
         endReg: "2022-01-13 23:55"
     },
     {
@@ -6708,7 +6708,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "лыжная - гонка спринт 0830133811я, классика 0830143811я",
         coord: [55.775787, 37.807129],
-        reg: "https://orgeo.ru/event/20068",
+        orgeo: 20068,
         endReg: "2022-01-20 22:00"
     },
     {
@@ -6718,7 +6718,7 @@ let mskEvents2025 = [
         place: "Беспятовская роща",
         type: "ORIENT",
         coord: [54.748257, 38.899532],
-        reg: "https://orgeo.ru/event/19874",
+        orgeo: 19874,
         endReg: "2022-01-20 08:00"
     },
     {
@@ -6728,7 +6728,7 @@ let mskEvents2025 = [
         place: "Исторический центр города",
         type: "ORIENT",
         coord: [54.93462, 37.451412],
-        reg: "https://orgeo.ru/event/20038",
+        orgeo: 20038,
         endReg: "2022-01-28 19:00",
         o_gps: 11928
     },
@@ -6741,7 +6741,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "зимний нанорогейн 2022",
         coord: [55.612499, 37.562122],
-        reg: "https://orgeo.ru/event/19879",
+        orgeo: 19879,
         endReg: "2022-01-29 21:00"
     },
     {
@@ -6752,7 +6752,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/20286",
+        orgeo: 20286,
         endReg: "2022-02-02 23:55"
     },
     {
@@ -6765,7 +6765,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "московская зима 2022, спринт",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/20173",
+        orgeo: 20173,
         endReg: "2022-02-11 21:00"
     },
     {
@@ -6776,7 +6776,7 @@ let mskEvents2025 = [
         place: "МБОУ СОШ № 20",
         type: "ORIENT",
         coord: [55.941807, 37.344135],
-        reg: "https://orgeo.ru/event/20484",
+        orgeo: 20484,
         endReg: "2022-02-15 23:55"
     },
     {
@@ -6786,7 +6786,7 @@ let mskEvents2025 = [
         place: "Кусково, Метро Рязанский Проспект",
         type: "ORIENT",
         coord: [55.7178, 37.791649],
-        reg: "https://orgeo.ru/event/20528",
+        orgeo: 20528,
         endReg: "2022-02-19 18:00"
     },
     {
@@ -6798,7 +6798,7 @@ let mskEvents2025 = [
         fmt: "московская зима 2022, средняя дистанция",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/20174",
+        orgeo: 20174,
         endReg: "2022-02-19 21:00"
     },
     {
@@ -6809,7 +6809,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "микроспринт",
         coord: [55.815613, 37.091553],
-        reg: "https://orgeo.ru/event/20671",
+        orgeo: 20671,
         endReg: "2022-02-21 23:55"
     },
     {
@@ -6819,7 +6819,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/20242",
+        orgeo: 20242,
         endReg: "2022-02-20 23:55"
     },
     {
@@ -6831,7 +6831,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "московская зима 2022, спринт - эстафета",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/20175",
+        orgeo: 20175,
         endReg: "2022-02-25 21:00"
     },
     {
@@ -6855,7 +6855,7 @@ let mskEvents2025 = [
         place: "метро Кузьминки, Высота",
         type: "ORIENT",
         coord: [55.699837, 37.76532],
-        reg: "https://orgeo.ru/event/20684",
+        orgeo: 20684,
         endReg: "2022-02-26 18:00"
     },
     {
@@ -6865,7 +6865,7 @@ let mskEvents2025 = [
         place: "Чертаново Южное (город)",
         type: "ORIENT",
         coord: [55.60112, 37.585266],
-        reg: "https://orgeo.ru/event/20626",
+        orgeo: 20626,
         endReg: "2022-03-05 21:00"
     },
     {
@@ -6875,7 +6875,7 @@ let mskEvents2025 = [
         place: "парк 50-ти летия Октября",
         type: "ORIENT",
         coord: [55.061741, 38.76712],
-        reg: "https://orgeo.ru/event/20590",
+        orgeo: 20590,
         endReg: "2022-03-04 23:50"
     },
     {
@@ -6886,7 +6886,7 @@ let mskEvents2025 = [
         place: "Нагатинский Затон (к/т) \"Орбита\"",
         type: "ORIENT",
         coord: [55.673382, 37.665379],
-        reg: "https://orgeo.ru/event/20608",
+        orgeo: 20608,
         endReg: "2022-03-06 21:00"
     },
     {
@@ -6896,7 +6896,7 @@ let mskEvents2025 = [
         place: "Братиславский парк, Марьино",
         type: "ORIENT",
         coord: [55.653839, 37.751385],
-        reg: "https://orgeo.ru/event/20582",
+        orgeo: 20582,
         endReg: "2022-03-07 21:00"
     },
     {
@@ -6906,7 +6906,7 @@ let mskEvents2025 = [
         place: "Северное Чертаново",
         type: "ORIENT",
         coord: [55.63464, 37.591171],
-        reg: "https://orgeo.ru/event/20630",
+        orgeo: 20630,
         endReg: "2022-03-11 21:00"
     },
     {
@@ -6917,7 +6917,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/20631",
+        orgeo: 20631,
         endReg: "2022-03-12 21:00"
     },
     {
@@ -6928,7 +6928,7 @@ let mskEvents2025 = [
         place: "Химкинский лицей",
         type: "ORIENT",
         coord: [55.89003, 37.40834],
-        reg: "https://orgeo.ru/event/20939",
+        orgeo: 20939,
         endReg: "2022-03-15 23:55"
     },
     {
@@ -6938,7 +6938,7 @@ let mskEvents2025 = [
         place: "район Вешняки",
         type: "ORIENT",
         coord: [55.733768, 37.822792],
-        reg: "https://orgeo.ru/event/20746",
+        orgeo: 20746,
         endReg: "2022-03-18 21:00"
     },
     {
@@ -6948,7 +6948,7 @@ let mskEvents2025 = [
         place: "Белопесоцкий",
         type: "ROGAINE",
         coord: [54.85873, 38.123894],
-        reg: "https://orgeo.ru/event/19352",
+        orgeo: 19352,
         endReg: "2022-03-11 23:50"
     },
     {
@@ -6959,7 +6959,7 @@ let mskEvents2025 = [
         place: "Чертаново Центральное",
         type: "ORIENT",
         coord: [55.612011, 37.585148],
-        reg: "https://orgeo.ru/event/20747",
+        orgeo: 20747,
         endReg: "2022-03-19 21:00"
     },
     {
@@ -6969,7 +6969,7 @@ let mskEvents2025 = [
         place: "Детский парк Фили",
         type: "ROGAINE",
         coord: [55.748104, 37.504177],
-        reg: "https://orgeo.ru/event/20857",
+        orgeo: 20857,
         endReg: "2022-03-18 02:00"
     },
     {
@@ -6979,7 +6979,7 @@ let mskEvents2025 = [
         place: "платформа \"Ромашково\"",
         type: "ROGAINE",
         coord: [55.738998, 37.346867],
-        reg: "https://orgeo.ru/event/19751",
+        orgeo: 19751,
         endReg: "2022-02-01 23:55"
     },
     {
@@ -6989,7 +6989,7 @@ let mskEvents2025 = [
         place: "Парк Зюзино",
         type: "ORIENT",
         coord: [55.649681, 37.58662],
-        reg: "https://orgeo.ru/event/20748",
+        orgeo: 20748,
         endReg: "2022-03-25 21:00"
     },
     {
@@ -7000,7 +7000,7 @@ let mskEvents2025 = [
         place: "Район Ясенево у аквапарка \"Мореон\"",
         type: "ORIENT",
         coord: [55.597408, 37.514782],
-        reg: "https://orgeo.ru/event/20750",
+        orgeo: 20750,
         endReg: "2022-03-26 21:00"
     },
     {
@@ -7010,7 +7010,7 @@ let mskEvents2025 = [
         place: "Ивановское Спортплощадка (восток)",
         type: "ORIENT",
         coord: [55.762554, 37.829617],
-        reg: "https://orgeo.ru/event/20751",
+        orgeo: 20751,
         endReg: "2022-04-01 21:00"
     },
     {
@@ -7021,7 +7021,7 @@ let mskEvents2025 = [
         place: "Долина р. Котловки",
         type: "ORIENT",
         coord: [55.666435, 37.591293],
-        reg: "https://orgeo.ru/event/20752",
+        orgeo: 20752,
         endReg: "2022-04-02 21:00"
     },
     {
@@ -7032,7 +7032,7 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
-        reg: "https://orgeo.ru/event/21068",
+        orgeo: 21068,
         endReg: "2022-03-31 23:55"
     },
     {
@@ -7043,7 +7043,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "микроспринт",
         coord: [55.906605, 36.865826],
-        reg: "https://orgeo.ru/event/21491",
+        orgeo: 21491,
         endReg: "2022-04-07 23:55"
     },
     {
@@ -7054,7 +7054,7 @@ let mskEvents2025 = [
         place: "Сад Будущего (баллюстрада)",
         type: "ORIENT",
         coord: [55.841354, 37.642403],
-        reg: "https://orgeo.ru/event/21168",
+        orgeo: 21168,
         endReg: "2022-04-08 21:00"
     },
     {
@@ -7064,7 +7064,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк",
         type: "ROGAINE",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/19364",
+        orgeo: 19364,
         endReg: "2022-04-06 23:50"
     },
     {
@@ -7074,7 +7074,7 @@ let mskEvents2025 = [
         place: "Садовники-Коломенское",
         type: "ORIENT",
         coord: [55.664097, 37.652107],
-        reg: "https://orgeo.ru/event/21167",
+        orgeo: 21167,
         endReg: "2022-04-09 21:00"
     },
     {
@@ -7085,7 +7085,7 @@ let mskEvents2025 = [
         place: "парк им.Л.Н. Толстого",
         type: "ORIENT",
         coord: [55.893566, 37.460403],
-        reg: "https://orgeo.ru/event/21424",
+        orgeo: 21424,
         endReg: "2022-04-11 23:55"
     },
     {
@@ -7095,7 +7095,7 @@ let mskEvents2025 = [
         place: "пл.Михнево",
         type: "ORIENT",
         coord: [55.121365, 37.960484],
-        reg: "https://orgeo.ru/event/21122",
+        orgeo: 21122,
         endReg: "2022-04-14 00:00"
     },
     {
@@ -7105,7 +7105,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/21105",
+        orgeo: 21105,
         endReg: "2022-04-12 23:55"
     },
     {
@@ -7117,7 +7117,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.664692, 37.847237],
-        reg: "https://orgeo.ru/event/21195",
+        orgeo: 21195,
         endReg: "2022-04-15 21:00"
     },
     {
@@ -7128,7 +7128,7 @@ let mskEvents2025 = [
         place: "Химки",
         type: "ORIENT",
         coord: [55.912514, 37.456947],
-        reg: "https://orgeo.ru/event/21425"
+        orgeo: 21425
     },
     {
         id: 'MSK_20220430_1',
@@ -7137,7 +7137,7 @@ let mskEvents2025 = [
         place: "Каменское",
         type: "ORIENT",
         coord: [55.396988, 36.610504],
-        reg: "https://orgeo.ru/event/21387"
+        orgeo: 21387
     },
     {
         id: 'MSK_20220430_2',
@@ -7148,7 +7148,7 @@ let mskEvents2025 = [
         place: "Измайловский Лесопарк",
         type: "ORIENT",
         coord: [55.784893, 37.781425],
-        reg: "https://orgeo.ru/event/21524",
+        orgeo: 21524,
         endReg: "2022-04-27 23:55"
     },
     {
@@ -7158,7 +7158,7 @@ let mskEvents2025 = [
         place: "л/п Сосновка",
         type: "VELO",
         coord: [55.763004, 37.39669],
-        reg: "https://orgeo.ru/event/22039",
+        orgeo: 22039,
         endReg: "2022-05-04 23:55"
     },
     {
@@ -7170,7 +7170,7 @@ let mskEvents2025 = [
         type: "VELO",
         fmt: "спринт, строгино, классика, битца, общий старт, кузьминки",
         coord: [55.816067, 37.406681],
-        reg: "https://orgeo.ru/event/21890",
+        orgeo: 21890,
         endReg: "2022-05-05 23:55"
     },
     {
@@ -7181,7 +7181,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2022. 2 этап",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/21353",
+        orgeo: 21353,
         endReg: "2022-05-06 21:00"
     },
     {
@@ -7192,7 +7192,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес (Красный маяк у стадиона)",
         type: "ORIENT",
         coord: [55.606178, 37.572384],
-        reg: "https://orgeo.ru/event/21238",
+        orgeo: 21238,
         endReg: "2022-05-07 21:00"
     },
     {
@@ -7201,7 +7201,7 @@ let mskEvents2025 = [
         name: "Королёвский рогейн 2022",
         place: "Ивантеевка",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/22038"
+        orgeo: 22038
     },
     {
         id: 'MSK_20220509_1',
@@ -7210,7 +7210,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (Площадь Мужества)",
         type: "ORIENT",
         coord: [55.772484, 37.753078],
-        reg: "https://orgeo.ru/event/21174",
+        orgeo: 21174,
         endReg: "2022-05-08 21:00"
     },
     {
@@ -7221,7 +7221,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/21169",
+        orgeo: 21169,
         endReg: "2022-05-09 21:00"
     },
     {
@@ -7231,7 +7231,7 @@ let mskEvents2025 = [
         place: "Леоново МИНИ поляна",
         type: "ORIENT",
         coord: [55.890736, 36.743176],
-        reg: "https://orgeo.ru/event/22128",
+        orgeo: 22128,
         endReg: "2022-05-09 23:55"
     },
     {
@@ -7242,7 +7242,7 @@ let mskEvents2025 = [
         place: "Митино, Ландшафтный парк",
         type: "ORIENT",
         coord: [55.834728, 37.383579],
-        reg: "https://orgeo.ru/event/22085",
+        orgeo: 22085,
         endReg: "2022-05-10 23:45"
     },
     {
@@ -7252,7 +7252,7 @@ let mskEvents2025 = [
         place: "ул. Крылатские холмы, 51",
         type: "ORIENT",
         coord: [55.764214, 37.411617],
-        reg: "https://orgeo.ru/event/21968",
+        orgeo: 21968,
         endReg: "2022-05-12 18:00"
     },
     {
@@ -7264,7 +7264,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чип москвы, кросс - классика",
         coord: [55.738998, 37.346867],
-        reg: "https://orgeo.ru/event/21914",
+        orgeo: 21914,
         endReg: "2022-05-12 21:00"
     },
     {
@@ -7274,7 +7274,7 @@ let mskEvents2025 = [
         place: "Лесопарк рядом со стадионом Зоркий",
         type: "ROGAINE",
         coord: [55.844257, 37.315758],
-        reg: "https://orgeo.ru/event/21786",
+        orgeo: 21786,
         endReg: "2022-05-12 23:50"
     },
     {
@@ -7285,7 +7285,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "открытое первенство городского округа протвино по спортивному ориентированию в дисциплине кросс - спри",
         coord: [54.868126, 37.218811],
-        reg: "https://orgeo.ru/event/21986",
+        orgeo: 21986,
         endReg: "2022-05-18 23:55"
     },
     {
@@ -7295,7 +7295,7 @@ let mskEvents2025 = [
         place: "Велослёт",
         type: "VELO",
         coord: [55.05022, 38.544624],
-        reg: "https://orgeo.ru/event/21803",
+        orgeo: 21803,
         endReg: "2022-05-21 15:00"
     },
     {
@@ -7305,7 +7305,7 @@ let mskEvents2025 = [
         place: "Митино, Ландшафтный парк",
         type: "ORIENT",
         coord: [55.834728, 37.383579],
-        reg: "https://orgeo.ru/event/22156",
+        orgeo: 22156,
         endReg: "2022-05-19 23:55"
     },
     {
@@ -7315,7 +7315,7 @@ let mskEvents2025 = [
         place: "Берег Б/О \"Юкос\"",
         type: "ROGAINE",
         coord: [56.086155, 36.753708],
-        reg: "https://orgeo.ru/event/19366",
+        orgeo: 19366,
         endReg: "2022-05-19 23:50"
     },
     {
@@ -7325,7 +7325,7 @@ let mskEvents2025 = [
         place: "Красногорск-Митино",
         type: "ORIENT",
         coord: [55.843067, 37.343666],
-        reg: "https://orgeo.ru/event/21170",
+        orgeo: 21170,
         endReg: "2022-05-21 21:00"
     },
     {
@@ -7335,7 +7335,7 @@ let mskEvents2025 = [
         place: "Берег Б/О \"Юкос\"",
         type: "ROGAINE",
         coord: [56.086155, 36.753708],
-        reg: "https://orgeo.ru/event/21829",
+        orgeo: 21829,
         endReg: "2022-05-19 00:00"
     },
     {
@@ -7346,7 +7346,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/22380",
+        orgeo: 22380,
         endReg: "2022-05-25 23:55"
     },
     {
@@ -7357,7 +7357,7 @@ let mskEvents2025 = [
         place: "Протва",
         type: "ORIENT",
         coord: [54.86594, 37.216572],
-        reg: "https://orgeo.ru/event/21028"
+        orgeo: 21028
     },
     {
         id: 'MSK_20220604_1',
@@ -7366,7 +7366,7 @@ let mskEvents2025 = [
         place: "Марьино-запад",
         type: "ORIENT",
         coord: [55.650375, 37.739555],
-        reg: "https://orgeo.ru/event/22027",
+        orgeo: 22027,
         endReg: "2022-06-03 21:00"
     },
     {
@@ -7376,7 +7376,7 @@ let mskEvents2025 = [
         place: "Марьино-запад",
         type: "ORIENT",
         coord: [55.650375, 37.739555],
-        reg: "https://orgeo.ru/event/22064",
+        orgeo: 22064,
         endReg: "2022-06-03 21:00"
     },
     {
@@ -7387,7 +7387,7 @@ let mskEvents2025 = [
         place: "Парк \"Пехорка\"",
         type: "ORIENT",
         coord: [55.80048, 37.945499],
-        reg: "https://orgeo.ru/event/22063",
+        orgeo: 22063,
         endReg: "2022-06-05 21:00"
     },
     {
@@ -7398,7 +7398,7 @@ let mskEvents2025 = [
         place: "Парк \"Пехорка\"",
         type: "ORIENT",
         coord: [55.80048, 37.945499],
-        reg: "https://orgeo.ru/event/22028",
+        orgeo: 22028,
         endReg: "2022-06-05 21:00"
     },
     {
@@ -7408,7 +7408,7 @@ let mskEvents2025 = [
         place: "Дмитровский район, вблизи пос. Ильинское",
         type: "ROGAINE",
         coord: [56.273178, 37.60622],
-        reg: "https://orgeo.ru/event/22407",
+        orgeo: 22407,
         endReg: "2022-06-09 23:55"
     },
     {
@@ -7418,7 +7418,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/21172",
+        orgeo: 21172,
         endReg: "2022-06-10 21:00"
     },
     {
@@ -7429,7 +7429,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/21173",
+        orgeo: 21173,
         endReg: "2022-06-11 21:00"
     },
     {
@@ -7440,7 +7440,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (север от м.Партизанская)",
         type: "ORIENT",
         coord: [55.785511, 37.753075],
-        reg: "https://orgeo.ru/event/22643",
+        orgeo: 22643,
         endReg: "2022-06-14 23:55"
     },
     {
@@ -7450,7 +7450,7 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "VELO",
         coord: [55.759418, 37.399029],
-        reg: "https://orgeo.ru/event/22751",
+        orgeo: 22751,
         endReg: "2022-06-15 06:00"
     },
     {
@@ -7461,7 +7461,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы (у футбольного поля)",
         type: "ORIENT",
         coord: [55.854919, 37.481255],
-        reg: "https://orgeo.ru/event/22645",
+        orgeo: 22645,
         endReg: "2022-06-16 23:55"
     },
     {
@@ -7472,7 +7472,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн большая битца",
         coord: [55.604767, 37.559036],
-        reg: "https://orgeo.ru/event/22502",
+        orgeo: 22502,
         endReg: "2022-06-17 21:00"
     },
     {
@@ -7482,7 +7482,7 @@ let mskEvents2025 = [
         place: "Черневская горка",
         type: "ROGAINE",
         coord: [55.839241, 37.292336],
-        reg: "https://orgeo.ru/event/22359",
+        orgeo: 22359,
         endReg: "2022-06-16 23:55"
     },
     {
@@ -7493,7 +7493,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк",
         type: "ORIENT",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/22646",
+        orgeo: 22646,
         endReg: "2022-06-21 23:55"
     },
     {
@@ -7504,7 +7504,7 @@ let mskEvents2025 = [
         place: "Воронцовский Парк",
         type: "ORIENT",
         coord: [55.667969, 37.539013],
-        reg: "https://orgeo.ru/event/22647",
+        orgeo: 22647,
         endReg: "2022-06-23 23:55"
     },
     {
@@ -7516,7 +7516,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [54.858421, 37.861839],
-        reg: "https://orgeo.ru/event/22503",
+        orgeo: 22503,
         endReg: "2022-06-25 21:00"
     },
     {
@@ -7527,7 +7527,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (юг, поляна у пруда)",
         type: "ORIENT",
         coord: [55.769775, 37.756298],
-        reg: "https://orgeo.ru/event/22648",
+        orgeo: 22648,
         endReg: "2022-06-28 23:55"
     },
     {
@@ -7538,7 +7538,7 @@ let mskEvents2025 = [
         place: "Измайлово (м. Измайловская - запад)",
         type: "ORIENT",
         coord: [55.785919, 37.777798],
-        reg: "https://orgeo.ru/event/22649",
+        orgeo: 22649,
         endReg: "2022-06-30 23:55"
     },
     {
@@ -7547,7 +7547,7 @@ let mskEvents2025 = [
         name: 'Летний Компот-рогейн',
         place: 'Дмитров',
         type: 'ROGAINE',
-        reg: "https://orgeo.ru/event/22694",
+        orgeo: 22694,
         o_gps: 13489,
         link: 'https://x-lite.run/skr2022',
         res: ['https://rogaine.ru/results/skr2022/results4.htm', 'https://rogaine.ru/results/skr2022/results6v.htm', 'https://rogaine.ru/results/skr2022/results8.htm'],
@@ -7564,7 +7564,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/22650",
+        orgeo: 22650,
         endReg: "2022-07-05 23:55"
     },
     {
@@ -7575,7 +7575,7 @@ let mskEvents2025 = [
         place: "Нескучный Сад",
         type: "ORIENT",
         coord: [55.713074, 37.582798],
-        reg: "https://orgeo.ru/event/22651",
+        orgeo: 22651,
         endReg: "2022-07-07 23:55"
     },
     {
@@ -7587,7 +7587,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [54.861061, 38.13081],
-        reg: "https://orgeo.ru/event/22504",
+        orgeo: 22504,
         endReg: "2022-07-09 21:00"
     },
     {
@@ -7598,7 +7598,7 @@ let mskEvents2025 = [
         place: "Дендропарк",
         type: "ORIENT",
         coord: [55.60078, 37.672009],
-        reg: "https://orgeo.ru/event/22846",
+        orgeo: 22846,
         endReg: "2022-07-12 23:55"
     },
     {
@@ -7609,7 +7609,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/22847",
+        orgeo: 22847,
         endReg: "2022-07-14 23:55"
     },
     {
@@ -7620,7 +7620,7 @@ let mskEvents2025 = [
         place: "Косино, берег озера Чёрное",
         type: "ROGAINE",
         coord: [55.72234, 37.845409],
-        reg: "https://orgeo.ru/event/19371",
+        orgeo: 19371,
         endReg: "2022-07-13 23:50"
     },
     {
@@ -7631,7 +7631,7 @@ let mskEvents2025 = [
         place: "Измайлово (3-я Владимирская ул.)",
         type: "VELO",
         coord: [55.769291, 37.784451],
-        reg: "https://orgeo.ru/event/23076",
+        orgeo: 23076,
         endReg: "2022-07-16 21:00"
     },
     {
@@ -7641,7 +7641,7 @@ let mskEvents2025 = [
         place: "Измайлово (3-я Владимирская ул.)",
         type: "ORIENT",
         coord: [55.769291, 37.784451],
-        reg: "https://orgeo.ru/event/23074",
+        orgeo: 23074,
         endReg: "2022-07-16 21:00"
     },
     {
@@ -7652,7 +7652,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (к западу от метро)",
         type: "ORIENT",
         coord: [55.708427, 37.550716],
-        reg: "https://orgeo.ru/event/22854",
+        orgeo: 22854,
         endReg: "2022-07-19 23:55"
     },
     {
@@ -7663,7 +7663,7 @@ let mskEvents2025 = [
         place: "Северное Тушино",
         type: "ORIENT",
         coord: [55.864067, 37.449577],
-        reg: "https://orgeo.ru/event/22855",
+        orgeo: 22855,
         endReg: "2022-07-21 23:55"
     },
     {
@@ -7675,7 +7675,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спортивное ориентирование. спринт",
         coord: [55.697739, 36.211437],
-        reg: "https://orgeo.ru/event/23192",
+        orgeo: 23192,
         endReg: "2022-07-25 00:00"
     },
     {
@@ -7686,7 +7686,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/22856",
+        orgeo: 22856,
         endReg: "2022-07-26 23:55"
     },
     {
@@ -7697,7 +7697,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Химкинский\"",
         type: "ORIENT",
         coord: [55.88076, 37.481022],
-        reg: "https://orgeo.ru/event/22857",
+        orgeo: 22857,
         endReg: "2022-07-28 23:55"
     },
     {
@@ -7708,7 +7708,7 @@ let mskEvents2025 = [
         place: "Красноармейск",
         type: "ORIENT",
         coord: [56.114521, 38.13765],
-        reg: "https://orgeo.ru/event/23085"
+        orgeo: 23085
     },
     {
         id: 'MSK_20220731_1',
@@ -7717,7 +7717,7 @@ let mskEvents2025 = [
         place: "Колычёво \"Русь\"",
         type: "ORIENT",
         coord: [55.062695, 38.747997],
-        reg: "https://orgeo.ru/event/23031",
+        orgeo: 23031,
         endReg: "2022-07-29 10:00"
     },
     {
@@ -7728,7 +7728,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ROGAINE",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/22853",
+        orgeo: 22853,
         endReg: "2022-07-30 21:00"
     },
     {
@@ -7739,7 +7739,7 @@ let mskEvents2025 = [
         place: "Ландшафтный парк Митино",
         type: "ORIENT",
         coord: [55.834137, 37.381603],
-        reg: "https://orgeo.ru/event/22858",
+        orgeo: 22858,
         endReg: "2022-08-02 23:55"
     },
     {
@@ -7750,7 +7750,7 @@ let mskEvents2025 = [
         place: "Медведково",
         type: "ORIENT",
         coord: [55.880688, 37.661163],
-        reg: "https://orgeo.ru/event/22859",
+        orgeo: 22859,
         endReg: "2022-08-04 23:55"
     },
     {
@@ -7760,7 +7760,7 @@ let mskEvents2025 = [
         place: "Сад Будущего (баллюстрада)",
         type: "ORIENT",
         coord: [55.841354, 37.642403],
-        reg: "https://orgeo.ru/event/23175",
+        orgeo: 23175,
         endReg: "2022-08-05 21:00"
     },
     {
@@ -7771,7 +7771,7 @@ let mskEvents2025 = [
         place: "ЛЗ Тёплый Стан (м. Тёплый Стан)",
         type: "ORIENT",
         coord: [55.605507, 37.54715],
-        reg: "https://orgeo.ru/event/22860",
+        orgeo: 22860,
         endReg: "2022-08-09 23:55"
     },
     {
@@ -7782,7 +7782,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/22861",
+        orgeo: 22861,
         endReg: "2022-08-11 23:55"
     },
     {
@@ -7794,7 +7794,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор общий старт, многодневный",
         coord: [55.430557, 40.764378],
-        reg: "https://orgeo.ru/event/22826",
+        orgeo: 22826,
         endReg: "2022-08-10 20:00"
     },
     {
@@ -7805,7 +7805,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн на дне лыткаринской ямы",
         coord: [55.596268, 37.919655],
-        reg: "https://orgeo.ru/event/23153",
+        orgeo: 23153,
         endReg: "2022-08-13 21:00"
     },
     {
@@ -7816,7 +7816,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.622189, 37.52354],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/23485"
+        orgeo: 23485
     },
     {
         id: 'MSK_20220818_1',
@@ -7826,7 +7826,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.641144, 37.555973],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/23486"
+        orgeo: 23486
     },
     {
         id: 'MSK_20220823_1',
@@ -7836,7 +7836,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.64444, 37.463436],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/23521"
+        orgeo: 23521
     },
     {
         id: 'MSK_20220827_1',
@@ -7846,7 +7846,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк северо-запад",
         type: "ORIENT",
         coord: [55.780998, 37.929897],
-        reg: "https://orgeo.ru/event/23460",
+        orgeo: 23460,
         endReg: "2022-08-26 21:00"
     },
     {
@@ -7857,7 +7857,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2022. 5 этап",
         coord: [55.337357, 38.903812],
-        reg: "https://orgeo.ru/event/22505",
+        orgeo: 22505,
         endReg: "2022-08-27 21:00"
     },
     {
@@ -7867,7 +7867,7 @@ let mskEvents2025 = [
         place: "Химки",
         type: "ORIENT",
         coord: [55.912514, 37.456947],
-        reg: "https://orgeo.ru/event/23734",
+        orgeo: 23734,
         endReg: "2022-08-31 23:55"
     },
     {
@@ -7876,7 +7876,7 @@ let mskEvents2025 = [
         name: 'Осенний Компот-рогейн',
         place: 'Балашиха',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/23580",
+        orgeo: 23580,
         o_gps: 13970,
         link: 'https://x-lite.run/akr2022',
         res: ['https://rogaine.ru/results/bkr2022/results4.htm', 'https://rogaine.ru/results/bkr2022/results6v.htm', 'https://rogaine.ru/results/bkr2022/results8.htm'],
@@ -7892,7 +7892,7 @@ let mskEvents2025 = [
         place: "Орехово-Борисово (пруды)",
         type: "ORIENT",
         coord: [55.628941, 37.723629],
-        reg: "https://orgeo.ru/event/23498",
+        orgeo: 23498,
         endReg: "2022-09-02 21:00"
     },
     {
@@ -7902,7 +7902,7 @@ let mskEvents2025 = [
         place: "Орехово-Борисово (пруды)",
         type: "ORIENT",
         coord: [55.628941, 37.723629],
-        reg: "https://orgeo.ru/event/23500",
+        orgeo: 23500,
         endReg: "2022-09-02 21:00"
     },
     {
@@ -7913,7 +7913,7 @@ let mskEvents2025 = [
         place: "Филёвская Пойма",
         type: "ORIENT",
         coord: [55.765598, 37.47916],
-        reg: "https://orgeo.ru/event/23499",
+        orgeo: 23499,
         endReg: "2022-09-03 21:00"
     },
     {
@@ -7924,7 +7924,7 @@ let mskEvents2025 = [
         place: "Филёвская Пойма",
         type: "ORIENT",
         coord: [55.765598, 37.47916],
-        reg: "https://orgeo.ru/event/23501",
+        orgeo: 23501,
         endReg: "2022-09-03 21:00"
     },
     {
@@ -7936,7 +7936,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, удлиненная классика, классика",
         coord: [53.427818, 34.337814],
-        reg: "https://orgeo.ru/event/23595",
+        orgeo: 23595,
         endReg: "2022-09-07 23:55"
     },
     {
@@ -7946,7 +7946,7 @@ let mskEvents2025 = [
         place: "Акватория",
         type: "ROGAINE",
         coord: [55.797256, 37.427162],
-        reg: "https://orgeo.ru/event/19749",
+        orgeo: 19749,
         endReg: "2022-09-06 23:50"
     },
     {
@@ -7957,7 +7957,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн большое измайлово",
         coord: [55.798397, 37.845753],
-        reg: "https://orgeo.ru/event/23276",
+        orgeo: 23276,
         endReg: "2022-09-09 21:00"
     },
     {
@@ -7967,7 +7967,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/24031"
+        orgeo: 24031
     },
     {
         id: 'MSK_20220911_2',
@@ -7976,7 +7976,7 @@ let mskEvents2025 = [
         place: "Дер.Новоалександрово, берег водохранилищ",
         type: "VELO",
         coord: [55.981396, 37.548836],
-        reg: "https://orgeo.ru/event/23355",
+        orgeo: 23355,
         endReg: "2022-09-08 23:55"
     },
     {
@@ -7986,7 +7986,7 @@ let mskEvents2025 = [
         place: "Фосфоритный, оз. Большой дельфин",
         type: "ROGAINE",
         coord: [55.342579, 38.883793],
-        reg: "https://orgeo.ru/event/19588",
+        orgeo: 19588,
         endReg: "2022-09-16 23:55"
     },
     {
@@ -7996,7 +7996,7 @@ let mskEvents2025 = [
         place: "Сычёвский утес правый берег",
         type: "ORIENT",
         coord: [55.913479, 36.850384],
-        reg: "https://orgeo.ru/event/24040",
+        orgeo: 24040,
         endReg: "2022-09-14 23:55"
     },
     {
@@ -8006,7 +8006,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/24247",
+        orgeo: 24247,
         endReg: "2022-09-23 12:00"
     },
     {
@@ -8017,7 +8017,7 @@ let mskEvents2025 = [
         place: "Парк Искусств \"Музеон\"",
         type: "ORIENT",
         coord: [55.73325, 37.606968],
-        reg: "https://orgeo.ru/event/23940",
+        orgeo: 23940,
         endReg: "2022-09-23 21:00",
         o_gps: {
             '1': 14180,
@@ -8031,7 +8031,7 @@ let mskEvents2025 = [
         name: 'Финал Компот-Кубка',
         place: 'Борносово',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/23581",
+        orgeo: 23581,
         o_gps: 14097,
         link: 'https://x-lite.run/final2022',
         bulletin: 'https://docs.google.com/document/d/12NHZziWxtub7V-tNOzxZ_AnfesEQh9DZWyhJjXOXL8Y/edit',
@@ -8050,7 +8050,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, код 0830121811я",
         coord: [55.599274, 37.585777],
-        reg: "https://orgeo.ru/event/24249",
+        orgeo: 24249,
         endReg: "2022-09-22 23:55"
     },
     {
@@ -8061,7 +8061,7 @@ let mskEvents2025 = [
         place: "Измайлово-восток(площадки у Лебедянского)",
         type: "ORIENT",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/24127",
+        orgeo: 24127,
         endReg: "2022-09-30 21:00"
     },
     {
@@ -8073,7 +8073,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "one man relay 2022, чип москвы, кросс - лонг - общий старт",
         coord: [55.292053, 38.863407],
-        reg: "https://orgeo.ru/event/23655",
+        orgeo: 23655,
         endReg: "2022-09-28 00:55"
     },
     {
@@ -8083,7 +8083,7 @@ let mskEvents2025 = [
         place: "Лесная Карусель",
         type: "ORIENT",
         coord: [55.598637, 37.907314],
-        reg: "https://orgeo.ru/event/24460",
+        orgeo: 24460,
         endReg: "2022-10-06 23:55"
     },
     {
@@ -8094,7 +8094,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (к западу от метро)",
         type: "ORIENT",
         coord: [55.708427, 37.550716],
-        reg: "https://orgeo.ru/event/24128",
+        orgeo: 24128,
         endReg: "2022-10-07 21:00"
     },
     {
@@ -8104,7 +8104,7 @@ let mskEvents2025 = [
         place: "Лысые горы",
         type: "ORIENT",
         coord: [52.881531, 41.253326],
-        reg: "https://orgeo.ru/event/24066",
+        orgeo: 24066,
         endReg: "2022-10-07 15:00"
     },
     {
@@ -8114,7 +8114,7 @@ let mskEvents2025 = [
         place: "Лысые горы",
         type: "ORIENT",
         coord: [52.881531, 41.253326],
-        reg: "https://orgeo.ru/event/24067",
+        orgeo: 24067,
         endReg: "2022-10-08 15:00"
     },
     {
@@ -8125,7 +8125,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2022. 6 этап",
         coord: [55.863293, 37.408146],
-        reg: "https://orgeo.ru/event/24139",
+        orgeo: 24139,
         endReg: "2022-10-08 21:00"
     },
     {
@@ -8137,7 +8137,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1, 2',
         coord: [55.624565, 37.89101],
-        reg: "https://orgeo.ru/event/24140",
+        orgeo: 24140,
         endReg: "2022-10-14 21:00"
     },
     {
@@ -8147,7 +8147,7 @@ let mskEvents2025 = [
         place: "Строгино, Исаковского 8А",
         type: "ORIENT",
         coord: [55.816483, 37.406986],
-        reg: "https://orgeo.ru/event/24596",
+        orgeo: 24596,
         endReg: "2022-10-13 23:55"
     },
     {
@@ -8157,7 +8157,7 @@ let mskEvents2025 = [
         place: "Водокачка, озеро №2",
         type: "ORIENT",
         coord: [55.000717, 39.025074],
-        reg: "https://orgeo.ru/event/24435",
+        orgeo: 24435,
         endReg: "2022-10-13 08:00"
     },
     {
@@ -8167,7 +8167,7 @@ let mskEvents2025 = [
         place: "Коломенское-Садовники (Модуль ЦФКиС ЮАО)",
         type: "ORIENT",
         coord: [55.664101, 37.652145],
-        reg: "https://orgeo.ru/event/24143",
+        orgeo: 24143,
         endReg: "2022-10-15 21:00"
     },
     {
@@ -8177,7 +8177,7 @@ let mskEvents2025 = [
         place: "Парк Дубки",
         type: "ORIENT",
         coord: [55.821732, 37.565018],
-        reg: "https://orgeo.ru/event/24144",
+        orgeo: 24144,
         endReg: "2022-10-21 21:00"
     },
     {
@@ -8187,7 +8187,7 @@ let mskEvents2025 = [
         place: "Кратовское поселение",
         type: "ROGAINE",
         coord: [55.631012, 38.274822],
-        reg: "https://orgeo.ru/event/19369",
+        orgeo: 19369,
         endReg: "2022-10-19 23:50"
     },
     {
@@ -8197,7 +8197,7 @@ let mskEvents2025 = [
         place: "парк Дубовая Роща (Щурово)",
         type: "ORIENT",
         coord: [55.068726, 38.860435],
-        reg: "https://orgeo.ru/event/24090",
+        orgeo: 24090,
         endReg: "2022-10-20 23:55"
     },
     {
@@ -8207,7 +8207,7 @@ let mskEvents2025 = [
         place: "Лыткарино у завода",
         type: "ORIENT",
         coord: [55.586353, 37.924938],
-        reg: "https://orgeo.ru/event/24711",
+        orgeo: 24711,
         endReg: "2022-10-20 21:00"
     },
     {
@@ -8218,7 +8218,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт - общий старт, спринт",
         coord: [55.77132, 37.413094],
-        reg: "https://orgeo.ru/event/24632",
+        orgeo: 24632,
         endReg: "2022-10-20 23:55"
     },
     {
@@ -8228,7 +8228,7 @@ let mskEvents2025 = [
         place: "Ясеневский л/п (Аквапарк \"Мореон\")",
         type: "ORIENT",
         coord: [55.598663, 37.525135],
-        reg: "https://orgeo.ru/event/24188",
+        orgeo: 24188,
         endReg: "2022-10-22 21:00"
     },
     {
@@ -8240,7 +8240,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/24778",
+        orgeo: 24778,
         endReg: "2022-10-26 23:55"
     },
     {
@@ -8250,7 +8250,7 @@ let mskEvents2025 = [
         place: "Измайлово-запад (к северу от Авангарда)",
         type: "ORIENT",
         coord: [55.767185, 37.769794],
-        reg: "https://orgeo.ru/event/24130",
+        orgeo: 24130,
         endReg: "2022-10-28 21:00"
     },
     {
@@ -8260,7 +8260,7 @@ let mskEvents2025 = [
         place: "Парк СО",
         type: "ORIENT",
         coord: [56.736328, 37.155041],
-        reg: "https://orgeo.ru/event/24810",
+        orgeo: 24810,
         endReg: "2022-10-27 23:50"
     },
     {
@@ -8271,7 +8271,7 @@ let mskEvents2025 = [
         place: "Воронцовский Парк",
         type: "ORIENT",
         coord: [55.667969, 37.539013],
-        reg: "https://orgeo.ru/event/24129",
+        orgeo: 24129,
         endReg: "2022-10-29 21:00"
     },
     {
@@ -8282,7 +8282,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "традиционная эстафета золотая осень",
         coord: [55.560551, 37.551311],
-        reg: "https://orgeo.ru/event/24159",
+        orgeo: 24159,
         endReg: "2022-11-03 18:00"
     },
     {
@@ -8293,7 +8293,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2022. 8 этап",
         coord: [55.560551, 37.551311],
-        reg: "https://orgeo.ru/event/24141",
+        orgeo: 24141,
         endReg: "2022-11-03 21:00"
     },
     {
@@ -8303,7 +8303,7 @@ let mskEvents2025 = [
         place: "Солнечная батарея в парке Звёзд",
         type: "ORIENT",
         coord: [55.772697, 37.408875],
-        reg: "https://orgeo.ru/event/24991",
+        orgeo: 24991,
         endReg: "2022-11-03 12:00"
     },
     {
@@ -8313,7 +8313,7 @@ let mskEvents2025 = [
         place: "Дендропарк",
         type: "ORIENT",
         coord: [55.60078, 37.672009],
-        reg: "https://orgeo.ru/event/24132",
+        orgeo: 24132,
         endReg: "2022-11-04 21:00"
     },
     {
@@ -8323,7 +8323,7 @@ let mskEvents2025 = [
         start: 'KMPT_ROGAINE',
         place: "Фрязино",
         type: "ORIENT",
-        reg: "https://orgeo.ru/event/24962"
+        orgeo: 24962
     },
     {
         id: 'MSK_20221106_2',
@@ -8333,7 +8333,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/24133",
+        orgeo: 24133,
         endReg: "2022-11-05 21:00"
     },
     {
@@ -8344,7 +8344,7 @@ let mskEvents2025 = [
         place: "Коломенское (Динамо-2)",
         type: "ORIENT",
         coord: [55.646507, 37.676701],
-        reg: "https://orgeo.ru/event/24986",
+        orgeo: 24986,
         endReg: "2022-11-10 23:55"
     },
     {
@@ -8355,7 +8355,7 @@ let mskEvents2025 = [
         place: "пос. им. Цюрупы",
         type: "ORIENT",
         coord: [55.50629, 38.69319],
-        reg: "https://orgeo.ru/event/19590",
+        orgeo: 19590,
         endReg: "2022-11-10 23:55",
         o_gps: 14604,
         bulletin: "https://forestadventure.ru/bno2022-info/",
@@ -8376,7 +8376,7 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "ORIENT",
         coord: [55.759418, 37.399029],
-        reg: "https://orgeo.ru/event/24134",
+        orgeo: 24134,
         endReg: "2022-11-11 21:00"
     },
     {
@@ -8387,7 +8387,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/24135",
+        orgeo: 24135,
         endReg: "2022-11-12 23:55"
     },
     {
@@ -8397,7 +8397,7 @@ let mskEvents2025 = [
         start: 'KMPT_ROGAINE',
         place: "Ивантеевка",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/25068"
+        orgeo: 25068
     },
     {
         id: 'MSK_20221117_1',
@@ -8407,7 +8407,7 @@ let mskEvents2025 = [
         place: "Коломенское (городошная площадка)",
         type: "ORIENT",
         coord: [55.651859, 37.660843],
-        reg: "https://orgeo.ru/event/25026",
+        orgeo: 25026,
         endReg: "2022-11-17 23:55"
     },
     {
@@ -8418,7 +8418,7 @@ let mskEvents2025 = [
         place: "Гимназия № 16",
         type: "ORIENT",
         coord: [55.88781, 37.44418],
-        reg: "https://orgeo.ru/event/25075",
+        orgeo: 25075,
         endReg: "2022-11-15 23:55"
     },
     {
@@ -8428,7 +8428,7 @@ let mskEvents2025 = [
         place: "Медведково",
         type: "ORIENT",
         coord: [55.880688, 37.661163],
-        reg: "https://orgeo.ru/event/24136",
+        orgeo: 24136,
         endReg: "2022-11-18 21:00"
     },
     {
@@ -8438,7 +8438,7 @@ let mskEvents2025 = [
         place: "Серпухов,д.Лужки, сан. Лесная опушка",
         type: "ORIENT",
         coord: [54.873566, 37.517914],
-        reg: "https://orgeo.ru/event/25041",
+        orgeo: 25041,
         endReg: "2022-11-15 23:55",
         bulletin: "https://disk.yandex.ru/i/WSIjCHvbPYsk5A"
     },
@@ -8450,7 +8450,7 @@ let mskEvents2025 = [
         place: "Бобруйская улица, д.20",
         type: "ORIENT",
         coord: [55.738014, 37.39967],
-        reg: "https://orgeo.ru/event/24959",
+        orgeo: 24959,
         endReg: "2022-11-17 23:55"
     },
     {
@@ -8461,7 +8461,7 @@ let mskEvents2025 = [
         place: "Нескучный Сад",
         type: "ORIENT",
         coord: [55.713074, 37.582798],
-        reg: "https://orgeo.ru/event/24137",
+        orgeo: 24137,
         endReg: "2022-11-19 21:00"
     },
     {
@@ -8471,7 +8471,7 @@ let mskEvents2025 = [
         place: "Поляна у ж/д (350м от ост. Волкуша)",
         type: "ROGAINE",
         coord: [55.603794, 37.91259],
-        reg: "https://orgeo.ru/event/19368",
+        orgeo: 19368,
         endReg: "2022-11-17 23:55"
     },
     {
@@ -8482,7 +8482,7 @@ let mskEvents2025 = [
         place: "Коломенское (городошная площадка)",
         type: "ORIENT",
         coord: [55.651859, 37.660843],
-        reg: "https://orgeo.ru/event/25027",
+        orgeo: 25027,
         endReg: "2022-11-24 23:55"
     },
     {
@@ -8493,7 +8493,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (север от м.Партизанская)",
         type: "ORIENT",
         coord: [55.785511, 37.753075],
-        reg: "https://orgeo.ru/event/24138",
+        orgeo: 24138,
         endReg: "2022-11-25 21:00"
     },
     {
@@ -8503,7 +8503,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/25168",
+        orgeo: 25168,
         endReg: "2022-11-26 18:00"
     },
     {
@@ -8513,7 +8513,7 @@ let mskEvents2025 = [
         start: 'KMPT_ROGAINE',
         place: "Ивантеевка",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/25275"
+        orgeo: 25275
     },
     {
         id: 'MSK_20221201_1',
@@ -8523,7 +8523,7 @@ let mskEvents2025 = [
         place: "Парк \"Садовники\" (у перехода)",
         type: "ORIENT",
         coord: [55.66264, 37.654846],
-        reg: "https://orgeo.ru/event/25251",
+        orgeo: 25251,
         endReg: "2022-12-01 23:00"
     },
     {
@@ -8535,7 +8535,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2022. 9 этап",
         coord: [55.738644, 37.346798],
-        reg: "https://orgeo.ru/event/24142",
+        orgeo: 24142,
         endReg: "2022-12-02 21:00"
     },
     {
@@ -8546,7 +8546,7 @@ let mskEvents2025 = [
         place: "Коломенское (городошная площадка)",
         type: "ORIENT",
         coord: [55.651859, 37.660843],
-        reg: "https://orgeo.ru/event/25252",
+        orgeo: 25252,
         endReg: "2022-12-08 23:55"
     },
     {
@@ -8556,7 +8556,7 @@ let mskEvents2025 = [
         place: "Лужники",
         type: "ROGAINE",
         coord: [55.713936, 37.550739],
-        reg: "https://orgeo.ru/event/25143",
+        orgeo: 25143,
         endReg: "2022-12-07 00:10"
     },
     {
@@ -8566,7 +8566,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Химкинский\"",
         type: "ORIENT",
         coord: [55.88076, 37.481022],
-        reg: "https://orgeo.ru/event/25246",
+        orgeo: 25246,
         endReg: "2022-12-09 21:00"
     },
     {
@@ -8576,7 +8576,7 @@ let mskEvents2025 = [
         place: "Лужники",
         type: "ROGAINE",
         coord: [55.713936, 37.550739],
-        reg: "https://orgeo.ru/event/25278",
+        orgeo: 25278,
         endReg: "2022-12-05 16:00"
     },
     {
@@ -8586,7 +8586,7 @@ let mskEvents2025 = [
         start: 'KMPT_ROGAINE',
         place: "Фрязино",
         type: "ORIENT",
-        reg: "https://orgeo.ru/event/25511"
+        orgeo: 25511
     },
     {
         id: 'MSK_20221211_2',
@@ -8596,7 +8596,7 @@ let mskEvents2025 = [
         place: "Парк \"Ветеран\"",
         type: "ORIENT",
         coord: [55.787228, 37.413258],
-        reg: "https://orgeo.ru/event/25247",
+        orgeo: 25247,
         endReg: "2022-12-10 21:00"
     },
     {
@@ -8607,7 +8607,7 @@ let mskEvents2025 = [
         place: "Нагатинский Затон (к/т) \"Орбита\"",
         type: "ORIENT",
         coord: [55.673382, 37.665379],
-        reg: "https://orgeo.ru/event/25253",
+        orgeo: 25253,
         endReg: "2022-12-15 23:55"
     },
     {
@@ -8618,7 +8618,7 @@ let mskEvents2025 = [
         place: "Лицей № 21",
         type: "ORIENT",
         coord: [55.88781, 37.44418],
-        reg: "https://orgeo.ru/event/25576",
+        orgeo: 25576,
         endReg: "2022-12-13 23:55"
     },
     {
@@ -8628,7 +8628,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы (запад)",
         type: "ORIENT",
         coord: [55.852657, 37.474792],
-        reg: "https://orgeo.ru/event/25249",
+        orgeo: 25249,
         endReg: "2022-12-16 23:00"
     },
     {
@@ -8638,7 +8638,7 @@ let mskEvents2025 = [
         place: "парк Рассказовка",
         type: "ROGAINE",
         coord: [55.63237, 37.321648],
-        reg: "https://orgeo.ru/event/25238",
+        orgeo: 25238,
         endReg: "2022-12-15 23:55"
     },
     {
@@ -8648,7 +8648,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/25510",
+        orgeo: 25510,
         endReg: "2022-12-15 23:55"
     },
     {
@@ -8659,7 +8659,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (север за забором)",
         type: "ORIENT",
         coord: [55.827679, 37.476105],
-        reg: "https://orgeo.ru/event/25248",
+        orgeo: 25248,
         endReg: "2022-12-17 23:00"
     },
     {
@@ -8670,7 +8670,7 @@ let mskEvents2025 = [
         place: "Нагатинский Затон (к/т) \"Орбита\"",
         type: "ORIENT",
         coord: [55.673382, 37.665379],
-        reg: "https://orgeo.ru/event/25254",
+        orgeo: 25254,
         endReg: "2022-12-22 23:55"
     },
     {
@@ -8680,7 +8680,7 @@ let mskEvents2025 = [
         place: "Университет Дубна",
         type: "SKI",
         coord: [56.740879, 37.222977],
-        reg: "https://orgeo.ru/event/25412",
+        orgeo: 25412,
         endReg: "2022-12-21 20:00"
     },
     {
@@ -8691,7 +8691,7 @@ let mskEvents2025 = [
         place: "Садовники-Коломенское",
         type: "ORIENT",
         coord: [55.664097, 37.652107],
-        reg: "https://orgeo.ru/event/25255",
+        orgeo: 25255,
         endReg: "2022-12-29 23:55"
     },
     {
@@ -8701,7 +8701,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ROGAINE",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/25710",
+        orgeo: 25710,
         endReg: "2023-01-01 22:00",
         bulletin: "https://orgeo.ru/files/event/file/25710_91672e83f3.pdf"
     },
@@ -8713,7 +8713,7 @@ let mskEvents2025 = [
         place: "Ивантеевка",
         type: "SKI",
         coord: [55.99017, 37.932125],
-        reg: "https://orgeo.ru/event/25994"
+        orgeo: 25994
     },
     {
         id: 'MSK_20230114_2',
@@ -8723,7 +8723,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "юбилейный нанорогейн на лыжах",
         coord: [55.842342, 37.31469],
-        reg: "https://orgeo.ru/event/25918",
+        orgeo: 25918,
         endReg: "2023-01-13 21:00",
         bulletin: "https://orgeo.ru/files/event/file/25918_425d9c0b97.pdf"
     },
@@ -8735,7 +8735,7 @@ let mskEvents2025 = [
         place: "платформа \"Ромашково\"",
         type: "SKI",
         coord: [55.738998, 37.346867],
-        reg: "https://orgeo.ru/event/26158"
+        orgeo: 26158
     },
     {
         id: 'MSK_20230121_1',
@@ -8747,7 +8747,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, классика",
         coord: [55.598724, 37.57674],
-        reg: "https://orgeo.ru/event/26106",
+        orgeo: 26106,
         endReg: "2023-01-18 00:40"
     },
     {
@@ -8757,7 +8757,7 @@ let mskEvents2025 = [
         place: "Рождественка",
         type: "ORIENT",
         coord: [55.166752, 38.811684],
-        reg: "https://orgeo.ru/event/26071",
+        orgeo: 26071,
         endReg: "2023-01-20 23:55"
     },
     {
@@ -8767,7 +8767,7 @@ let mskEvents2025 = [
         place: "Ивантеевка",
         type: "ROGAINE",
         coord: [55.99017, 37.932125],
-        reg: "https://orgeo.ru/event/26295"
+        orgeo: 26295
     },
     {
         id: 'MSK_20230205_1',
@@ -8778,7 +8778,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1.5, 3',
         coord: [55.612499, 37.562122],
-        reg: "https://orgeo.ru/event/26340",
+        orgeo: 26340,
         endReg: "2023-02-04 21:00"
     },
     {
@@ -8788,7 +8788,7 @@ let mskEvents2025 = [
         place: "Голицынский парк (у горнолыжки)",
         type: "ORIENT",
         coord: [55.786667, 37.946087],
-        reg: "https://orgeo.ru/event/25928",
+        orgeo: 25928,
         endReg: "2023-02-10 21:00",
         bulletin: "https://orgeo.ru/files/event/file/25928_2ee06ff14c.pdf"
     },
@@ -8800,7 +8800,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/25930",
+        orgeo: 25930,
         endReg: "2023-02-11 21:00",
         bulletin: "https://orgeo.ru/files/event/file/25930_7958a713f8.pdf"
     },
@@ -8810,7 +8810,7 @@ let mskEvents2025 = [
         name: "Лыжный рогейн «Скалба 2023»",
         place: "Пушкинский",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/26567"
+        orgeo: 26567
     },
     {
         id: 'MSK_20230218_1',
@@ -8820,7 +8820,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/26796",
+        orgeo: 26796,
         endReg: "2023-02-15 23:55"
     },
     {
@@ -8831,7 +8831,7 @@ let mskEvents2025 = [
         place: "Лицей № 13 (бывш.СОШ № 2)",
         type: "ORIENT",
         coord: [55.88781, 37.44418],
-        reg: "https://orgeo.ru/event/26759",
+        orgeo: 26759,
         endReg: "2023-02-14 23:55"
     },
     {
@@ -8842,7 +8842,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/26829",
+        orgeo: 26829,
         endReg: "2023-02-17 21:00",
         bulletin: "https://orgeo.ru/files/event/file/26829_15bca745bf.pdf"
     },
@@ -8853,7 +8853,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/26496",
+        orgeo: 26496,
         endReg: "2023-02-17 20:00"
     },
     {
@@ -8863,7 +8863,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/26577",
+        orgeo: 26577,
         endReg: "2023-02-17 20:00"
     },
     {
@@ -8873,7 +8873,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ROGAINE",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/26574",
+        orgeo: 26574,
         endReg: "2023-02-16 23:55"
     },
     {
@@ -8883,7 +8883,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/26701",
+        orgeo: 26701,
         endReg: "2023-02-22 21:00",
         bulletin: "https://orgeo.ru/files/event/file/26701_eb77fd7d20.pdf"
     },
@@ -8895,7 +8895,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/26702",
+        orgeo: 26702,
         endReg: "2023-02-23 21:00",
         bulletin: "https://orgeo.ru/files/event/file/26702_77a794165a.pdf"
     },
@@ -8906,7 +8906,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/26703",
+        orgeo: 26703,
         endReg: "2023-02-24 21:00",
         bulletin: "https://orgeo.ru/files/event/file/26703_8ff0d57b69.pdf"
     },
@@ -8918,7 +8918,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/26704",
+        orgeo: 26704,
         endReg: "2023-02-25 21:00",
         bulletin: "https://orgeo.ru/files/event/file/26704_a622ef06d8.pdf"
     },
@@ -8928,7 +8928,7 @@ let mskEvents2025 = [
         name: "Лыжный Компот-рогейн 2023",
         place: 'Калистово',
         type: ['ROGAINE','SKI'],
-        reg: "https://orgeo.ru/event/26937",
+        orgeo: 26937,
         link: 'https://x-lite.run/ski2023',
         res: ['https://rogaine.ru/results/ski2023/results8.htm', 'https://rogaine.ru/results/ski2023/results4.htm'],
         maps: ['https://rogaine.ru/results/ski2023/ski_2023_map.jpg'],
@@ -8942,7 +8942,7 @@ let mskEvents2025 = [
         place: "Ясенево(город) Спортплощадка к югу от м",
         type: "ORIENT",
         coord: [55.599743, 37.545246],
-        reg: "https://orgeo.ru/event/26943",
+        orgeo: 26943,
         endReg: "2023-03-03 21:00"
     },
     {
@@ -8953,7 +8953,7 @@ let mskEvents2025 = [
         place: "Чертаново Южное (южная площадка)",
         type: "ORIENT",
         coord: [55.59763, 37.581902],
-        reg: "https://orgeo.ru/event/26970",
+        orgeo: 26970,
         endReg: "2023-03-04 21:00",
         o_gps: 15195
     },
@@ -8964,7 +8964,7 @@ let mskEvents2025 = [
         place: "Братиславский парк, Марьино",
         type: "ORIENT",
         coord: [55.653839, 37.751385],
-        reg: "https://orgeo.ru/event/26942",
+        orgeo: 26942,
         endReg: "2023-03-07 21:30",
         o_gps: 15202
     },
@@ -8976,7 +8976,7 @@ let mskEvents2025 = [
         place: "Химкинский лицей",
         type: "ORIENT",
         coord: [55.89003, 37.40834],
-        reg: "https://orgeo.ru/event/27208",
+        orgeo: 27208,
         endReg: "2023-03-07 23:55"
     },
     {
@@ -8986,7 +8986,7 @@ let mskEvents2025 = [
         place: "Северное Чертаново",
         type: "ORIENT",
         coord: [55.63464, 37.591171],
-        reg: "https://orgeo.ru/event/26971",
+        orgeo: 26971,
         endReg: "2023-03-10 21:00"
     },
     {
@@ -8997,7 +8997,7 @@ let mskEvents2025 = [
         place: "Марьино-запад",
         type: "ORIENT",
         coord: [55.650375, 37.739555],
-        reg: "https://orgeo.ru/event/26972",
+        orgeo: 26972,
         endReg: "2023-03-11 21:00",
         o_gps: 15247
     },
@@ -9009,7 +9009,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 12:00. финиш до 15:00",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/27156",
+        orgeo: 27156,
         endReg: "2023-03-17 23:55",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -9020,7 +9020,7 @@ let mskEvents2025 = [
         place: "район Вешняки",
         type: "ORIENT",
         coord: [55.733768, 37.822792],
-        reg: "https://orgeo.ru/event/26973",
+        orgeo: 26973,
         endReg: "2023-03-17 21:00"
     },
     {
@@ -9031,7 +9031,7 @@ let mskEvents2025 = [
         place: "Чертаново Центральное",
         type: "ORIENT",
         coord: [55.612011, 37.585148],
-        reg: "https://orgeo.ru/event/26974",
+        orgeo: 26974,
         endReg: "2023-03-18 21:00"
     },
     {
@@ -9041,7 +9041,7 @@ let mskEvents2025 = [
         place: "Зеленоград, точное место будет уточнено",
         type: "ROGAINE",
         coord: [55.988857, 37.181683],
-        reg: "https://orgeo.ru/event/27057",
+        orgeo: 27057,
         endReg: "2023-03-16 20:00"
     },
     {
@@ -9052,7 +9052,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 12:00. финиш до 15:00",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/27158",
+        orgeo: 27158,
         endReg: "2023-03-24 15:00",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -9063,7 +9063,7 @@ let mskEvents2025 = [
         place: "Парк Зюзино",
         type: "ORIENT",
         coord: [55.649681, 37.58662],
-        reg: "https://orgeo.ru/event/26975",
+        orgeo: 26975,
         endReg: "2023-03-24 21:00"
     },
     {
@@ -9074,7 +9074,7 @@ let mskEvents2025 = [
         place: "Филёвская Пойма",
         type: "ORIENT",
         coord: [55.765598, 37.47916],
-        reg: "https://orgeo.ru/event/26976",
+        orgeo: 26976,
         endReg: "2023-03-25 21:00"
     },
     {
@@ -9085,7 +9085,7 @@ let mskEvents2025 = [
         place: "Тёплый Стан (спортплощадка в городе)",
         type: "ORIENT",
         coord: [55.628056, 37.488213],
-        reg: "https://orgeo.ru/event/26977",
+        orgeo: 26977,
         endReg: "2023-03-31 21:00",
         o_gps: {
             '1': 15485,
@@ -9102,7 +9102,7 @@ let mskEvents2025 = [
         place: "Бобруйская улица, д.20",
         type: "ORIENT",
         coord: [55.738014, 37.39967],
-        reg: "https://orgeo.ru/event/26835",
+        orgeo: 26835,
         endReg: "2023-03-30 23:55",
         bulletin: "https://orgeo.ru/files/event/file/26835_e9f193d928.pdf"
     },
@@ -9113,7 +9113,7 @@ let mskEvents2025 = [
         place: "Долина р. Котловки (юг)",
         type: "ORIENT",
         coord: [55.663952, 37.589336],
-        reg: "https://orgeo.ru/event/26978",
+        orgeo: 26978,
         endReg: "2023-04-01 21:00"
     },
     {
@@ -9123,7 +9123,7 @@ let mskEvents2025 = [
         place: "Пеш. мост Соколка",
         type: "ORIENT",
         coord: [55.914619, 36.886726],
-        reg: "https://orgeo.ru/event/27185",
+        orgeo: 27185,
         endReg: "2023-04-02 14:55",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
         o_gps: {
@@ -9138,7 +9138,7 @@ let mskEvents2025 = [
         place: "Сычевский мост",
         type: "ORIENT",
         coord: [55.91217, 36.850803],
-        reg: "https://orgeo.ru/event/27187",
+        orgeo: 27187,
         endReg: "2023-04-05 16:00",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -9150,7 +9150,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн. старт с 12:30. финиш до 13:30",
         coord: [55.914619, 36.886726],
-        reg: "https://orgeo.ru/event/27186",
+        orgeo: 27186,
         endReg: "2023-04-07 23:55",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
         o_gps: 15504
@@ -9162,7 +9162,7 @@ let mskEvents2025 = [
         place: "Ивановское (центр)",
         type: "ORIENT",
         coord: [55.761864, 37.824715],
-        reg: "https://orgeo.ru/event/26979",
+        orgeo: 26979,
         endReg: "2023-04-07 21:00",
         bulletin: "https://orgeo.ru/files/event/file/26979_6182fde26d.pdf"
     },
@@ -9173,7 +9173,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы (у футбольного поля)",
         type: "ORIENT",
         coord: [55.854919, 37.481255],
-        reg: "https://orgeo.ru/event/27525",
+        orgeo: 27525,
         endReg: "2023-04-08 21:30",
         bulletin: "https://orgeo.ru/files/event/file/27525_47ecda7f63.pdf",
         o_gps: {
@@ -9193,7 +9193,7 @@ let mskEvents2025 = [
         place: "Екатерининский парк",
         type: "ROGAINE",
         coord: [55.783054, 37.618393],
-        reg: "https://orgeo.ru/event/25480",
+        orgeo: 25480,
         endReg: "2023-04-06 23:50"
     },
     {
@@ -9203,7 +9203,7 @@ let mskEvents2025 = [
         name: "Весенний Азимут",
         place: "Наро-Фоминский",
         type: "ORIENT",
-        reg: "https://orgeo.ru/event/26849",
+        orgeo: 26849,
         o_gps: 15757
     },
     {
@@ -9214,7 +9214,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/26646",
+        orgeo: 26646,
         endReg: "2023-04-11 23:55",
         o_gps: 15654
     },
@@ -9226,7 +9226,7 @@ let mskEvents2025 = [
         place: "МБОУ СОШ № 20",
         type: "ORIENT",
         coord: [55.941807, 37.344135],
-        reg: "https://orgeo.ru/event/27775",
+        orgeo: 27775,
         endReg: "2023-04-11 23:55",
         bulletin: "http://shgorelova.ru/3688-2/"
     },
@@ -9237,7 +9237,7 @@ let mskEvents2025 = [
         place: "Белая Дача (ст. \"Здоровье\")",
         type: "ORIENT",
         coord: [55.664692, 37.847237],
-        reg: "https://orgeo.ru/event/27631",
+        orgeo: 27631,
         endReg: "2023-04-14 21:00",
         bulletin: "https://orgeo.ru/files/event/file/27631_b55fc2280c.pdf"
     },
@@ -9248,7 +9248,7 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/27659",
+        orgeo: 27659,
         endReg: "2023-04-13 23:55",
         bulletin: "https://orgeo.ru/files/event/file/27659_5fa8618567.pdf"
     },
@@ -9259,7 +9259,7 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/27658",
+        orgeo: 27658,
         endReg: "2023-04-12 23:50"
     },
     {
@@ -9270,7 +9270,7 @@ let mskEvents2025 = [
         place: "парк Подрезково",
         type: "ORIENT",
         coord: [55.94606, 37.328362],
-        reg: "https://orgeo.ru/event/28242",
+        orgeo: 28242,
         endReg: "2023-04-24 23:55",
         bulletin: "http://shgorelova.ru/3688-2/"
     },
@@ -9283,7 +9283,7 @@ let mskEvents2025 = [
         place: "Северное Бутово",
         type: "ORIENT",
         coord: [55.570873, 37.553493],
-        reg: "https://orgeo.ru/event/28120",
+        orgeo: 28120,
         endReg: "2023-04-25 23:55",
         o_gps: {
             '29-М18/35': 15857,
@@ -9297,7 +9297,7 @@ let mskEvents2025 = [
         name: "Городской рогейн и квест в Долгопрудном",
         place: "Долгопрудный",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/27715"
+        orgeo: 27715
     },
     {
         id: 'MSK_20230506_1',
@@ -9308,7 +9308,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2023",
         coord: [55.813316, 37.54213],
-        reg: "https://orgeo.ru/event/28185",
+        orgeo: 28185,
         endReg: "2023-05-05 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28185_c7413a8f62.pdf"
     },
@@ -9318,7 +9318,7 @@ let mskEvents2025 = [
         name: 'Весенний Компот-рогейн',
         place: 'Осеевская',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/27769",
+        orgeo: 27769,
         o_gps: 15921,
         link: 'https://x-lite.run/lp2023',
         bulletin: ['https://docs.google.com/document/d/1bzZA7tbpTkrl09p2nS2iGnNFAD04fnwgHylVpIgufmI/edit', 'https://docs.google.com/document/d/1u49uiZzZxDiCSIRnnf-mApFHQKQcudrvE5k1IoHd9ns/edit'],
@@ -9335,7 +9335,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/27685",
+        orgeo: 27685,
         endReg: "2023-05-06 21:35",
         bulletin: "https://orgeo.ru/files/event/file/27685_f6e7292ed7.pdf"
     },
@@ -9347,7 +9347,7 @@ let mskEvents2025 = [
         place: "Лианозовский Питомник",
         type: "ORIENT",
         coord: [55.900871, 37.598862],
-        reg: "https://orgeo.ru/event/27686",
+        orgeo: 27686,
         endReg: "2023-05-07 21:00",
         bulletin: "https://orgeo.ru/files/event/file/27686_2c87e9d504.pdf"
     },
@@ -9358,7 +9358,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (юг, поляна у пруда)",
         type: "ORIENT",
         coord: [55.769775, 37.756298],
-        reg: "https://orgeo.ru/event/28183",
+        orgeo: 28183,
         endReg: "2023-05-08 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28183_33198e21cb.pdf"
     },
@@ -9369,7 +9369,7 @@ let mskEvents2025 = [
         place: "Андреевское",
         type: "ORIENT",
         coord: [55.11422, 38.619125],
-        reg: "https://orgeo.ru/event/26044",
+        orgeo: 26044,
         endReg: "2023-05-11 20:15",
         bulletin: "https://orgeo.ru/files/event/file/26044_36c41b6341.pdf"
     },
@@ -9380,7 +9380,7 @@ let mskEvents2025 = [
         place: "Берёзовая роща",
         type: "ORIENT",
         coord: [55.928017, 37.532036],
-        reg: "https://orgeo.ru/event/28139"
+        orgeo: 28139
     },
     {
         id: 'MSK_20230514_3',
@@ -9391,7 +9391,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство москвы, кросс - классика",
         coord: [55.292053, 38.863407],
-        reg: "https://orgeo.ru/event/28241",
+        orgeo: 28241,
         endReg: "2023-05-11 23:00"
     },
     {
@@ -9401,7 +9401,7 @@ let mskEvents2025 = [
         place: "Щукинский полуостров",
         type: "ORIENT",
         coord: [55.805428, 37.442181],
-        reg: "https://orgeo.ru/event/28632",
+        orgeo: 28632,
         endReg: "2023-05-16 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28632_0b4ac48fd0.pdf"
     },
@@ -9412,7 +9412,7 @@ let mskEvents2025 = [
         place: "Спорткомплекс Москвич",
         type: "ORIENT",
         coord: [55.706985, 37.734226],
-        reg: "https://orgeo.ru/event/28455",
+        orgeo: 28455,
         endReg: "2023-05-17 23:55"
     },
     {
@@ -9422,7 +9422,7 @@ let mskEvents2025 = [
         place: "Митино, Ландшафтный парк",
         type: "ORIENT",
         coord: [55.834728, 37.383579],
-        reg: "https://orgeo.ru/event/28914"
+        orgeo: 28914
     },
     {
         id: 'MSK_20230521_1',
@@ -9432,7 +9432,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "городской спринт",
         coord: [54.874157, 37.215912],
-        reg: "https://orgeo.ru/event/28620",
+        orgeo: 28620,
         endReg: "2023-05-16"
     },
     {
@@ -9442,7 +9442,7 @@ let mskEvents2025 = [
         place: "Б/О \"Здешево\", берег Вышневолоцкого моря",
         type: "ROGAINE",
         coord: [57.577301, 34.499428],
-        reg: "https://orgeo.ru/event/28384",
+        orgeo: 28384,
         endReg: "2023-05-25 00:00"
     },
     {
@@ -9452,7 +9452,7 @@ let mskEvents2025 = [
         place: "Матвеевское-восток",
         type: "ORIENT",
         coord: [55.708786, 37.487411],
-        reg: "https://orgeo.ru/event/28034",
+        orgeo: 28034,
         endReg: "2023-06-02 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28034_2b3d6608c0.pdf"
     },
@@ -9464,7 +9464,7 @@ let mskEvents2025 = [
         place: "Матвеевское-запад",
         type: "ORIENT",
         coord: [55.708584, 37.462791],
-        reg: "https://orgeo.ru/event/28035",
+        orgeo: 28035,
         endReg: "2023-06-03 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28035_8be86b4b47.pdf",
         o_gps: 18448
@@ -9478,7 +9478,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "- классика 30 минут, - классика 35 минут, - лонг 75/65 минут, - классика - общий старт 60 минут",
         coord: [53.430313, 35.267338],
-        reg: "https://orgeo.ru/event/29254"
+        orgeo: 29254
     },
     {
         id: 'MSK_20230610_1',
@@ -9487,7 +9487,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/28036",
+        orgeo: 28036,
         endReg: "2023-06-09 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28036_1e777a4fcc.pdf"
     },
@@ -9499,7 +9499,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/28037",
+        orgeo: 28037,
         endReg: "2023-06-10 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28037_c061ab9da4.pdf"
     },
@@ -9511,7 +9511,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн большая битца",
         coord: [55.612499, 37.562122],
-        reg: "https://orgeo.ru/event/28372",
+        orgeo: 28372,
         endReg: "2023-06-11 21:30"
     },
     {
@@ -9522,7 +9522,7 @@ let mskEvents2025 = [
         place: "Рублёво",
         type: "ORIENT",
         coord: [55.779961, 37.361801],
-        reg: "https://orgeo.ru/event/28583",
+        orgeo: 28583,
         endReg: "2023-06-13 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28583_c0156d51d2.pdf"
     },
@@ -9534,7 +9534,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево(центральная поляна)",
         type: "ORIENT",
         coord: [55.821838, 37.479107],
-        reg: "https://orgeo.ru/event/28585",
+        orgeo: 28585,
         endReg: "2023-06-15 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28585_53aa5e2ac4.pdf"
     },
@@ -9545,7 +9545,7 @@ let mskEvents2025 = [
         place: "ж/д станция Мичуринец",
         type: "ROGAINE",
         coord: [55.646385, 37.3162],
-        reg: "https://orgeo.ru/event/29009",
+        orgeo: 29009,
         endReg: "2023-06-15 20:00"
     },
     {
@@ -9556,7 +9556,7 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
-        reg: "https://orgeo.ru/event/26860",
+        orgeo: 26860,
         endReg: "2023-06-15 23:55",
         bulletin: "https://orgeo.ru/files/event/file/26860_d81ee82774.pdf"
     },
@@ -9568,7 +9568,7 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "ORIENT",
         coord: [55.759418, 37.399029],
-        reg: "https://orgeo.ru/event/28887",
+        orgeo: 28887,
         endReg: "2023-06-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28887_b4268388fb.pdf"
     },
@@ -9580,7 +9580,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы (у футбольного поля)",
         type: "ORIENT",
         coord: [55.854919, 37.481255],
-        reg: "https://orgeo.ru/event/28888",
+        orgeo: 28888,
         endReg: "2023-06-22 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28888_16af8cb7aa.pdf"
     },
@@ -9591,7 +9591,7 @@ let mskEvents2025 = [
         name: "Летний Азимут",
         place: "ЗАО",
         type: "ORIENT",
-        reg: "https://orgeo.ru/event/28495"
+        orgeo: 28495
     },
     {
         id: 'MSK_20230627_1',
@@ -9600,7 +9600,7 @@ let mskEvents2025 = [
         place: "Нескучный Сад",
         type: "ORIENT",
         coord: [55.713074, 37.582798],
-        reg: "https://orgeo.ru/event/28889",
+        orgeo: 28889,
         endReg: "2023-06-27 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28889_08d6faf9df.pdf"
     },
@@ -9611,7 +9611,7 @@ let mskEvents2025 = [
         place: "Парк Искусств \"Музеон\"",
         type: "ORIENT",
         coord: [55.73325, 37.606968],
-        reg: "https://orgeo.ru/event/28890",
+        orgeo: 28890,
         endReg: "2023-06-28 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28890_fd06ea4472.pdf"
     },
@@ -9624,7 +9624,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "1 день, средняя дистанция, 2 день, нокаут - спринт",
         coord: [55.337357, 38.903812],
-        reg: "https://orgeo.ru/event/25741",
+        orgeo: 25741,
         endReg: "2023-06-29 23:55",
         bulletin: "https://orgeo.ru/files/event/file/25741_8e32aed5b8.pdf",
         o_gps: {
@@ -9640,7 +9640,7 @@ let mskEvents2025 = [
         place: "Великодворье",
         type: "ROGAINE",
         coord: [55.213604, 39.972248],
-        reg: "https://orgeo.ru/event/26086",
+        orgeo: 26086,
         endReg: "2023-06-28 23:00"
     },
     {
@@ -9650,7 +9650,7 @@ let mskEvents2025 = [
         place: "Ёлкино, N 55.29915° E 38.85375°",
         type: "ROGAINE",
         coord: [55.299088, 38.853951],
-        reg: "https://orgeo.ru/event/28039",
+        orgeo: 28039,
         endReg: "2023-06-29",
         bulletin: "https://forestadventure.ru/fa2023-info/"
     },
@@ -9662,7 +9662,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/28891",
+        orgeo: 28891,
         endReg: "2023-07-04 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28891_78c6ad8ed8.pdf"
     },
@@ -9674,7 +9674,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (Сытов на бугре)",
         type: "ORIENT",
         coord: [55.709198, 37.561909],
-        reg: "https://orgeo.ru/event/28892",
+        orgeo: 28892,
         endReg: "2023-07-06 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28892_8efc3713d0.pdf"
     },
@@ -9684,7 +9684,7 @@ let mskEvents2025 = [
         name: 'Летний Компот-рогейн',
         place: 'Красноармейск',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/29084",
+        orgeo: 29084,
         o_gps: 16726,
         link: 'https://x-lite.run/kr2023',
         bulletin: ['https://docs.google.com/document/d/1Uru_W-n25RUv_3n0ZkDt6lbHwjLvSUKPHxMngYgYee4/edit', 'https://docs.google.com/document/d/1UbOwqZ97_MSUo8nUeF0WOKcpDBALEf4SfXfvv1g0Kqk/edit'],
@@ -9702,7 +9702,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (юг, в лесу)",
         type: "ORIENT",
         coord: [55.762981, 37.763443],
-        reg: "https://orgeo.ru/event/28894",
+        orgeo: 28894,
         endReg: "2023-07-11 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28894_c8f1312e28.pdf"
     },
@@ -9714,7 +9714,7 @@ let mskEvents2025 = [
         place: "Воронцовский Парк",
         type: "ORIENT",
         coord: [55.667969, 37.539013],
-        reg: "https://orgeo.ru/event/28895",
+        orgeo: 28895,
         endReg: "2023-07-13 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28895_de49906e59.pdf"
     },
@@ -9727,7 +9727,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2023",
         coord: [55.337357, 38.903812],
-        reg: "https://orgeo.ru/event/28186",
+        orgeo: 28186,
         endReg: "2023-07-14 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28186_8a649100e4.pdf"
     },
@@ -9739,7 +9739,7 @@ let mskEvents2025 = [
         place: "Парк Искусств \"Музеон\"",
         type: "ORIENT",
         coord: [55.73325, 37.606968],
-        reg: "https://orgeo.ru/event/28896",
+        orgeo: 28896,
         endReg: "2023-07-18 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28896_f94af32dae.pdf"
     },
@@ -9751,7 +9751,7 @@ let mskEvents2025 = [
         place: "Измайлово (м. Измайловская - запад)",
         type: "ORIENT",
         coord: [55.785919, 37.777798],
-        reg: "https://orgeo.ru/event/28897",
+        orgeo: 28897,
         bulletin: "https://orgeo.ru/files/event/file/28897_5f0ee98040.pdf"
     },
     {
@@ -9762,7 +9762,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "ORIENT",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/29570",
+        orgeo: 29570,
         endReg: "2023-07-21 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29570_dded674d0f.pdf"
     },
@@ -9773,7 +9773,7 @@ let mskEvents2025 = [
         place: "Пансионат Солнечный, Звенигород",
         type: "ROGAINE",
         coord: [55.709312, 36.816055],
-        reg: "https://orgeo.ru/event/29314",
+        orgeo: 29314,
         endReg: "2023-07-19 01:00"
     },
     {
@@ -9784,7 +9784,7 @@ let mskEvents2025 = [
         place: "Северное Тушино",
         type: "ORIENT",
         coord: [55.864067, 37.449577],
-        reg: "https://orgeo.ru/event/28898",
+        orgeo: 28898,
         endReg: "2023-07-25 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28898_fa0d00cfd0.pdf"
     },
@@ -9796,7 +9796,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Химкинский\"",
         type: "ORIENT",
         coord: [55.88076, 37.481022],
-        reg: "https://orgeo.ru/event/28899",
+        orgeo: 28899,
         endReg: "2023-07-27 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28899_405721656f.pdf"
     },
@@ -9808,7 +9808,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево(центральная поляна)",
         type: "ORIENT",
         coord: [55.821838, 37.479107],
-        reg: "https://orgeo.ru/event/28900",
+        orgeo: 28900,
         endReg: "2023-08-01 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28900_38bd7da19d.pdf"
     },
@@ -9820,7 +9820,7 @@ let mskEvents2025 = [
         place: "Лианозовский Питомник",
         type: "ORIENT",
         coord: [55.900871, 37.598862],
-        reg: "https://orgeo.ru/event/28901",
+        orgeo: 28901,
         endReg: "2023-08-03 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28901_036eceb2fa.pdf"
     },
@@ -9831,7 +9831,7 @@ let mskEvents2025 = [
         place: "Люблинский парк (Усадьба)",
         type: "ORIENT",
         coord: [55.689041, 37.738365],
-        reg: "https://orgeo.ru/event/29640",
+        orgeo: 29640,
         endReg: "2023-08-04 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29640_a6aeed89f3.pdf"
     },
@@ -9842,7 +9842,7 @@ let mskEvents2025 = [
         place: "Треугольник",
         type: "ORIENT",
         coord: [55.943806, 38.068062],
-        reg: "https://orgeo.ru/event/29748",
+        orgeo: 29748,
         endReg: "2023-08-04 23:50"
     },
     {
@@ -9853,7 +9853,7 @@ let mskEvents2025 = [
         place: "(юго-восток)",
         type: "ORIENT",
         coord: [55.625961, 37.500137],
-        reg: "https://orgeo.ru/event/28902",
+        orgeo: 28902,
         endReg: "2023-08-08 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28902_3c25d554eb.pdf"
     },
@@ -9864,7 +9864,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
-        reg: "https://orgeo.ru/event/28903",
+        orgeo: 28903,
         endReg: "2023-08-10 23:55",
         bulletin: "https://orgeo.ru/files/event/file/28903_c6ddc92656.pdf"
     },
@@ -9877,7 +9877,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор общий старт, классика",
         coord: [55.630127, 40.664753],
-        reg: "https://orgeo.ru/event/29402",
+        orgeo: 29402,
         endReg: "2023-08-06 23:55"
     },
     {
@@ -9888,7 +9888,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2023",
         coord: [55.610622, 37.560593],
-        reg: "https://orgeo.ru/event/28187",
+        orgeo: 28187,
         endReg: "2023-08-12 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28187_93550c975c.pdf"
     },
@@ -9899,7 +9899,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/29880",
+        orgeo: 29880,
         endReg: "2023-08-25 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29880_9da50b2069.pdf"
     },
@@ -9910,7 +9910,7 @@ let mskEvents2025 = [
         place: "Лыткарино (Волкуша-север)",
         type: "ORIENT",
         coord: [55.624565, 37.89101],
-        reg: "https://orgeo.ru/event/27632",
+        orgeo: 27632,
         endReg: "2023-08-26 21:00",
         bulletin: "https://orgeo.ru/files/event/file/27632_db6071e887.pdf"
     },
@@ -9921,7 +9921,7 @@ let mskEvents2025 = [
         place: 'Электроугли',
         type: "ROGAINE",
         coord: [55.712353, 38.217876],
-        reg: "https://orgeo.ru/event/29729",
+        orgeo: 29729,
         o_gps: 17084,
         link: 'https://x-lite.run/ar2023',
         bulletin: ['https://docs.google.com/document/d/1j56-9RRNL1ag3zH2lqaPrdWY30TeyRnob2EaboAFSZg/edit', 'https://docs.google.com/document/d/1HqfF6XOHERCUuBz2hA2oUlVSiP-hlmsBqSeDhEGONkU/edit'],
@@ -9937,7 +9937,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/29871",
+        orgeo: 29871,
         endReg: "2023-09-01 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29871_5a815c4c11.pdf"
     },
@@ -9948,7 +9948,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/29881",
+        orgeo: 29881,
         endReg: "2023-09-01 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29881_32b7109932.pdf"
     },
@@ -9960,7 +9960,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы - район Левобережный",
         type: "ORIENT",
         coord: [55.855835, 37.480122],
-        reg: "https://orgeo.ru/event/29872",
+        orgeo: 29872,
         endReg: "2023-09-02 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29872_4d70ac8bcb.pdf"
     },
@@ -9972,7 +9972,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы - район Левобережный",
         type: "ORIENT",
         coord: [55.855835, 37.480122],
-        reg: "https://orgeo.ru/event/29882",
+        orgeo: 29882,
         endReg: "2023-09-02 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29882_dc657c6d52.pdf"
     },
@@ -9983,7 +9983,7 @@ let mskEvents2025 = [
         place: "МОУ Дашковская СОШ, п.Большевик",
         type: "ORIENT",
         coord: [54.904556, 37.360451],
-        reg: "https://orgeo.ru/event/30289",
+        orgeo: 30289,
         endReg: "2023-09-07 21:00"
     },
     {
@@ -9994,7 +9994,7 @@ let mskEvents2025 = [
         place: "Измайлово-восток(площадки у Лебедянского)",
         type: "ORIENT",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/29883",
+        orgeo: 29883,
         endReg: "2023-09-08 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29883_7a774c0fd6.pdf"
     },
@@ -10005,7 +10005,7 @@ let mskEvents2025 = [
         place: "ШВВС Гагарин",
         type: "ROGAINE",
         coord: [55.934067, 37.871544],
-        reg: "https://orgeo.ru/event/29445",
+        orgeo: 29445,
         endReg: "2023-09-06 23:55"
     },
     {
@@ -10017,7 +10017,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, код 0830121811я",
         coord: [55.605213, 37.558781],
-        reg: "https://orgeo.ru/event/30190",
+        orgeo: 30190,
         endReg: "2023-09-06 23:55"
     },
     {
@@ -10027,7 +10027,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (лесничество)",
         type: "ORIENT",
         coord: [55.818768, 37.482391],
-        reg: "https://orgeo.ru/event/29887",
+        orgeo: 29887,
         endReg: "2023-09-14 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29887_fe9a004acb.pdf"
     },
@@ -10038,7 +10038,7 @@ let mskEvents2025 = [
         place: "Сычёвский утес правый берег",
         type: "ORIENT",
         coord: [55.913479, 36.850384],
-        reg: "https://orgeo.ru/event/30479",
+        orgeo: 30479,
         endReg: "2023-09-18 23:55"
     },
     {
@@ -10048,7 +10048,7 @@ let mskEvents2025 = [
         place: "парк Лесная Опушка",
         type: "ORIENT",
         coord: [55.604759, 37.965668],
-        reg: "https://orgeo.ru/event/30510",
+        orgeo: 30510,
         endReg: "2023-09-21 21:05"
     },
     {
@@ -10059,7 +10059,7 @@ let mskEvents2025 = [
         place: "Братеевский Каскадный парк(бугор у пруда)",
         type: "ORIENT",
         coord: [55.638451, 37.735546],
-        reg: "https://orgeo.ru/event/30414",
+        orgeo: 30414,
         endReg: "2023-09-22 18:15"
     },
     {
@@ -10069,7 +10069,7 @@ let mskEvents2025 = [
         place: "Строгино, Исаковского 8А",
         type: "ORIENT",
         coord: [55.816483, 37.406986],
-        reg: "https://orgeo.ru/event/30589",
+        orgeo: 30589,
         endReg: "2023-09-21 23:55",
         bulletin: "https://orgeo.ru/files/event/file/30589_6a3fbc0702.pdf"
     },
@@ -10080,7 +10080,7 @@ let mskEvents2025 = [
         place: "ж/д станция \"Миитовская\"",
         type: "ORIENT",
         coord: [55.874409, 37.103493],
-        reg: "https://orgeo.ru/event/30762",
+        orgeo: 30762,
         endReg: "2023-09-25 10:25"
     },
     {
@@ -10091,7 +10091,7 @@ let mskEvents2025 = [
         place: "Парк Искусств \"Музеон\"",
         type: "ORIENT",
         coord: [55.73325, 37.606968],
-        reg: "https://orgeo.ru/event/29884",
+        orgeo: 29884,
         endReg: "2023-09-29 21:45",
         bulletin: "https://orgeo.ru/files/event/file/29884_abece4db7d.pdf"
     },
@@ -10104,7 +10104,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "one man relay 2023, чип москвы, кросс - лонг - общий старт",
         coord: [55.349464, 38.791351],
-        reg: "https://orgeo.ru/event/30350",
+        orgeo: 30350,
         endReg: "2023-09-26 23:55",
         bulletin: "http://www.moscompass.ru/news/2023/OMR2023-1.pdf"
     },
@@ -10115,7 +10115,7 @@ let mskEvents2025 = [
         place: "Лесная Карусель",
         type: "ORIENT",
         coord: [55.596893, 38.215347],
-        reg: "https://orgeo.ru/event/30509",
+        orgeo: 30509,
         endReg: "2023-10-05 23:55",
         bulletin: "https://orgeo.ru/files/event/file/30509_e161bb305a.pdf"
     },
@@ -10127,7 +10127,7 @@ let mskEvents2025 = [
         place: "Воробьевы Горы (к западу от метро)",
         type: "ORIENT",
         coord: [55.708427, 37.550716],
-        reg: "https://orgeo.ru/event/29885",
+        orgeo: 29885,
         endReg: "2023-10-06 22:15",
         bulletin: "https://orgeo.ru/files/event/file/29885_489f1efa80.pdf"
     },
@@ -10138,7 +10138,7 @@ let mskEvents2025 = [
         place: "Парк Авиастроителей",
         type: "ORIENT",
         coord: [56.752693, 37.127213],
-        reg: "https://orgeo.ru/event/30704",
+        orgeo: 30704,
         endReg: "2023-10-05 20:00"
     },
     {
@@ -10148,7 +10148,7 @@ let mskEvents2025 = [
         place: "Лыткарино (у прудов у въезда в город)",
         type: "ORIENT",
         coord: [55.589527, 37.916431],
-        reg: "https://orgeo.ru/event/27633",
+        orgeo: 27633,
         endReg: "2023-10-13 23:10",
         bulletin: "https://orgeo.ru/files/event/file/27633_e74bfaf025.pdf",
         o_gps: {
@@ -10164,7 +10164,7 @@ let mskEvents2025 = [
         place: "Пляж на берегу озера Нерское (Земснаряд)",
         type: "ROGAINE",
         coord: [55.567455, 38.875988],
-        reg: "https://orgeo.ru/event/25479",
+        orgeo: 25479,
         endReg: "2023-10-12 00:00"
     },
     {
@@ -10174,7 +10174,7 @@ let mskEvents2025 = [
         place: "Белая Дача (ст. \"Здоровье\")",
         type: "ORIENT",
         coord: [55.664692, 37.847237],
-        reg: "https://orgeo.ru/event/30883",
+        orgeo: 30883,
         endReg: "2023-10-14 23:10",
         bulletin: "https://orgeo.ru/files/event/file/30883_6924e403e2.pdf"
     },
@@ -10186,7 +10186,7 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
-        reg: "https://orgeo.ru/event/26861",
+        orgeo: 26861,
         endReg: "2023-10-19 23:55",
         bulletin: "https://orgeo.ru/files/event/file/26861_951d5abf61.pdf"
     },
@@ -10197,7 +10197,7 @@ let mskEvents2025 = [
         place: "парк Лесная Опушка",
         type: "ORIENT",
         coord: [55.604759, 37.965668],
-        reg: "https://orgeo.ru/event/31279",
+        orgeo: 31279,
         endReg: "2023-10-19"
     },
     {
@@ -10207,7 +10207,7 @@ let mskEvents2025 = [
         place: "Парк Дубки",
         type: "ORIENT",
         coord: [55.821732, 37.565018],
-        reg: "https://orgeo.ru/event/30884",
+        orgeo: 30884,
         endReg: "2023-10-20 22:30",
         bulletin: "https://orgeo.ru/files/event/file/30884_4c4d37cf82.pdf"
     },
@@ -10218,7 +10218,7 @@ let mskEvents2025 = [
         place: "Тимирязевский л/п (старт из Дубков)",
         type: "ORIENT",
         coord: [55.821739, 37.565842],
-        reg: "https://orgeo.ru/event/29886",
+        orgeo: 29886,
         endReg: "2023-10-20 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29886_fef25dce92.pdf"
     },
@@ -10229,7 +10229,7 @@ let mskEvents2025 = [
         place: "Десятка",
         type: "ORIENT",
         coord: [55.936447, 38.064049],
-        reg: "https://orgeo.ru/event/30348",
+        orgeo: 30348,
         endReg: "2023-09-28 23:55"
     },
     {
@@ -10239,7 +10239,7 @@ let mskEvents2025 = [
         place: "Колычёво микрорайон",
         type: "ORIENT",
         coord: [55.061043, 38.750797],
-        reg: "https://orgeo.ru/event/31018",
+        orgeo: 31018,
         endReg: "2023-10-19 23:55"
     },
     {
@@ -10250,7 +10250,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "традиционная эстафета золотая осень",
         coord: [55.63517, 37.488663],
-        reg: "https://orgeo.ru/event/31026",
+        orgeo: 31026,
         endReg: "2023-10-21 21:00"
     },
     {
@@ -10261,7 +10261,7 @@ let mskEvents2025 = [
         place: "Истра, Монастырь",
         type: "ORIENT",
         coord: [55.920135, 36.83733],
-        reg: "https://orgeo.ru/event/31349",
+        orgeo: 31349,
         endReg: "2023-10-24 23:55"
     },
     {
@@ -10271,7 +10271,7 @@ let mskEvents2025 = [
         place: "Измайлово-запад (к северу от Авангарда)",
         type: "ORIENT",
         coord: [55.767185, 37.769794],
-        reg: "https://orgeo.ru/event/29932",
+        orgeo: 29932,
         endReg: "2023-10-27 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29932_403858df27.pdf"
     },
@@ -10283,7 +10283,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево(центральная поляна)",
         type: "ORIENT",
         coord: [55.821838, 37.479107],
-        reg: "https://orgeo.ru/event/29933",
+        orgeo: 29933,
         endReg: "2023-10-28 21:00",
         bulletin: "https://orgeo.ru/files/event/file/29933_da38d28bd5.pdf"
     },
@@ -10296,7 +10296,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2023",
         coord: [55.63517, 37.488663],
-        reg: "https://orgeo.ru/event/28190",
+        orgeo: 28190,
         endReg: "2023-11-03 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28190_49c9491523.pdf"
     },
@@ -10307,7 +10307,7 @@ let mskEvents2025 = [
         place: 'Ивантеевка',
         type: "ROGAINE",
         coord: [55.99017, 37.932125],
-        reg: "https://orgeo.ru/event/31021",
+        orgeo: 31021,
         link: 'https://x-lite.run/fc2023',
         bulletin: ['https://docs.google.com/document/d/1p7I6fOjDZBO22H3fcZdzpA3twgMwZ1QId66Xq0EmMCI/edit', 'https://docs.google.com/document/d/1MCykeRHNHmneSK-lWAwybykQ2HxmONEpyPTR6JZE_Sw/edit'],
         res: ['https://rogaine.ru/results/fc2023/results3.htm', 'https://rogaine.ru/results/fc2023/results6.htm', 'https://rogaine.ru/results/fc2023/results4v.htm'],
@@ -10323,7 +10323,7 @@ let mskEvents2025 = [
         place: "Дендропарк",
         type: "ORIENT",
         coord: [55.60078, 37.672009],
-        reg: "https://orgeo.ru/event/30973",
+        orgeo: 30973,
         endReg: "2023-11-04 21:00",
         bulletin: "https://orgeo.ru/files/event/file/30973_072ec039bc.pdf"
     },
@@ -10335,7 +10335,7 @@ let mskEvents2025 = [
         place: "Рублево-восток",
         type: "ORIENT",
         coord: [55.771378, 37.370857],
-        reg: "https://orgeo.ru/event/31130",
+        orgeo: 31130,
         endReg: "2023-11-05 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31130_6afdf87ccd.pdf"
     },
@@ -10346,7 +10346,7 @@ let mskEvents2025 = [
         place: "парк Лесная Опушка",
         type: "ORIENT",
         coord: [55.604759, 37.965668],
-        reg: "https://orgeo.ru/event/31566",
+        orgeo: 31566,
         endReg: "2023-11-09 23:00"
     },
     {
@@ -10357,7 +10357,7 @@ let mskEvents2025 = [
         place: "Белопесоцкий",
         type: "ORIENT",
         coord: [54.86249, 38.12608],
-        reg: "https://orgeo.ru/event/29011",
+        orgeo: 29011,
         endReg: "2023-11-09 23:55",
         bulletin: "https://forestadventure.ru/bno2023-info/",
         o_gps: 17762,
@@ -10379,7 +10379,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/31131",
+        orgeo: 31131,
         endReg: "2023-11-10 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31131_2abf6d819a.pdf"
     },
@@ -10391,7 +10391,7 @@ let mskEvents2025 = [
         place: "Бобруйская улица, д.20",
         type: "ORIENT",
         coord: [55.738014, 37.39967],
-        reg: "https://orgeo.ru/event/26863",
+        orgeo: 26863,
         endReg: "2023-11-10 00:40",
         bulletin: "https://orgeo.ru/files/event/file/26863_4f027a3c98.pdf"
     },
@@ -10403,7 +10403,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/31132",
+        orgeo: 31132,
         endReg: "2023-11-11 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31132_40defc2860.pdf"
     },
@@ -10414,7 +10414,7 @@ let mskEvents2025 = [
         place: "Щапово",
         type: "ORIENT",
         coord: [55.417625, 37.419441],
-        reg: "https://orgeo.ru/event/31416",
+        orgeo: 31416,
         endReg: "2023-11-08 23:55"
     },
     {
@@ -10425,7 +10425,7 @@ let mskEvents2025 = [
         place: "МАОУ Лицей № 21",
         type: "ORIENT",
         coord: [55.947567, 37.292892],
-        reg: "https://orgeo.ru/event/31635",
+        orgeo: 31635,
         endReg: "2023-11-14 23:55"
     },
     {
@@ -10435,7 +10435,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/31695",
+        orgeo: 31695,
         endReg: "2023-11-15 23:55",
         bulletin: "https://orgeo.ru/files/event/file/31695_cd5bb977a5.doc"
     },
@@ -10446,7 +10446,7 @@ let mskEvents2025 = [
         place: "Нескучный Сад",
         type: "ORIENT",
         coord: [55.713074, 37.582798],
-        reg: "https://orgeo.ru/event/31134",
+        orgeo: 31134,
         endReg: "2023-11-18 19:30",
         bulletin: "https://orgeo.ru/files/event/file/31134_6a0743a379.pdf"
     },
@@ -10457,7 +10457,7 @@ let mskEvents2025 = [
         place: "Набережная Менделеева",
         type: "ORIENT",
         coord: [56.749069, 37.186905],
-        reg: "https://orgeo.ru/event/31592",
+        orgeo: 31592,
         endReg: "2023-11-16 20:00"
     },
     {
@@ -10467,7 +10467,7 @@ let mskEvents2025 = [
         place: "Серпухов,д.Лужки, сан. Лесная опушка",
         type: "ORIENT",
         coord: [54.873566, 37.517914],
-        reg: "https://orgeo.ru/event/31612",
+        orgeo: 31612,
         endReg: "2023-11-15 23:55",
         bulletin: "https://orgeo.ru/files/event/file/31612_616e6bbe05.pdf"
     },
@@ -10479,7 +10479,7 @@ let mskEvents2025 = [
         place: "Парк Искусств \"Музеон\"",
         type: "ORIENT",
         coord: [55.73325, 37.606968],
-        reg: "https://orgeo.ru/event/31135",
+        orgeo: 31135,
         endReg: "2023-11-18 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31135_604644800a.pdf"
     },
@@ -10490,7 +10490,7 @@ let mskEvents2025 = [
         place: "Стадион Ромашково, Лыжная база/кафе",
         type: "ROGAINE",
         coord: [55.734337, 37.355148],
-        reg: "https://orgeo.ru/event/31786",
+        orgeo: 31786,
         endReg: "2023-11-19 09:00"
     },
     {
@@ -10500,7 +10500,7 @@ let mskEvents2025 = [
         place: "Стадион Ромашково, Лыжная база/кафе",
         type: "ROGAINE",
         coord: [55.734337, 37.355148],
-        reg: "https://orgeo.ru/event/25478",
+        orgeo: 25478,
         endReg: "2023-11-17 00:00"
     },
     {
@@ -10511,7 +10511,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/31137",
+        orgeo: 31137,
         endReg: "2023-11-24 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31137_0771bcfe5a.pdf"
     },
@@ -10522,7 +10522,7 @@ let mskEvents2025 = [
         place: "Ивантеевка",
         type: "ROGAINE",
         coord: [55.99017, 37.932125],
-        reg: "https://orgeo.ru/event/31840"
+        orgeo: 31840
     },
     {
         id: 'MSK_20231126_1',
@@ -10531,7 +10531,7 @@ let mskEvents2025 = [
         place: "яма \"Черепахи\", Протвино",
         type: "ORIENT",
         coord: [54.864601, 37.237343],
-        reg: "https://orgeo.ru/event/31797",
+        orgeo: 31797,
         endReg: "2023-11-22 23:55"
     },
     {
@@ -10541,7 +10541,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/31652",
+        orgeo: 31652,
         endReg: "2023-11-25 17:55",
         bulletin: "https://orgeo.ru/files/event/file/31652_6764877aa1.pdf"
     },
@@ -10552,7 +10552,7 @@ let mskEvents2025 = [
         place: "Лагерь Дружба - г. Москва, поселение Фил",
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
-        reg: "https://orgeo.ru/event/31510",
+        orgeo: 31510,
         endReg: "2023-11-23 23:55"
     },
     {
@@ -10564,7 +10564,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2023",
         coord: [55.80764, 37.244766],
-        reg: "https://orgeo.ru/event/28191",
+        orgeo: 28191,
         endReg: "2023-12-01 21:00",
         bulletin: "https://orgeo.ru/files/event/file/28191_5fda07cbef.pdf"
     },
@@ -10575,7 +10575,7 @@ let mskEvents2025 = [
         place: "Ясеневский л/п (Аквапарк \"Мореон\")",
         type: "ORIENT",
         coord: [55.598694, 37.525108],
-        reg: "https://orgeo.ru/event/31700",
+        orgeo: 31700,
         endReg: "2023-12-08 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31700_f5c0384b4f.pdf"
     },
@@ -10587,7 +10587,7 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
-        reg: "https://orgeo.ru/event/31701",
+        orgeo: 31701,
         endReg: "2023-12-09 21:00"
     },
     {
@@ -10597,7 +10597,7 @@ let mskEvents2025 = [
         place: "парк Ходынское поле",
         type: "ORIENT",
         coord: [55.78677, 37.530262],
-        reg: "https://orgeo.ru/event/32132",
+        orgeo: 32132,
         endReg: "2023-12-15 15:00"
     },
     {
@@ -10607,7 +10607,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы - район Левобережный",
         type: "ORIENT",
         coord: [55.855835, 37.480122],
-        reg: "https://orgeo.ru/event/31703",
+        orgeo: 31703,
         endReg: "2023-12-15 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31703_40e93ea60d.pdf"
     },
@@ -10618,7 +10618,7 @@ let mskEvents2025 = [
         place: "Стадион Ромашково, Лыжная база/кафе",
         type: "ORIENT",
         coord: [55.734337, 37.355148],
-        reg: "https://orgeo.ru/event/32088",
+        orgeo: 32088,
         endReg: "2023-12-15 01:00",
         bulletin: "https://docs.google.com/document/d/15sklnDcezuuORipSypREoq0rJvyLiPtAL3mgh_YBzcE/edit"
     },
@@ -10630,7 +10630,7 @@ let mskEvents2025 = [
         place: "Парк \"Долгие Пруды\" - Физтех",
         type: "ORIENT",
         coord: [55.932327, 37.528557],
-        reg: "https://orgeo.ru/event/31705",
+        orgeo: 31705,
         endReg: "2023-12-16 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31705_ee1b7dd9ce.pdf"
     },
@@ -10641,7 +10641,7 @@ let mskEvents2025 = [
         place: "Гимназия №8",
         type: "SKI",
         coord: [56.75433, 37.196579],
-        reg: "https://orgeo.ru/event/32207",
+        orgeo: 32207,
         endReg: "2023-12-20 20:00"
     },
     {
@@ -10651,7 +10651,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/32367",
+        orgeo: 32367,
         endReg: "2024-01-02 00:00",
         bulletin: "https://orgeo.ru/files/event/file/32367_d74acc3aa8.pdf"
     },
@@ -10663,7 +10663,7 @@ let mskEvents2025 = [
         place: "Город Москва",
         type: "ROGAINE",
         coord: [55.751095, 37.616844],
-        reg: "https://orgeo.ru/event/32140",
+        orgeo: 32140,
         endReg: "2024-01-04 00:00"
     },
     {
@@ -10676,7 +10676,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "маркированная трасса, общий старт",
         coord: [55.746559, 37.31036],
-        reg: "https://orgeo.ru/event/32542",
+        orgeo: 32542,
         endReg: "2024-01-10 23:55",
         bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing"
     },
@@ -10689,7 +10689,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "маркированная трасса, общий старт",
         coord: [55.746559, 37.31036],
-        reg: "https://orgeo.ru/event/32552",
+        orgeo: 32552,
         endReg: "2024-01-10 23:55",
         bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing"
     },
@@ -10701,7 +10701,7 @@ let mskEvents2025 = [
         place: "Ивантеевка",
         type: "SKI",
         coord: [55.99017, 37.932125],
-        reg: "https://orgeo.ru/event/32406"
+        orgeo: 32406
     },
     {
         id: 'MSK_20240120_1',
@@ -10713,7 +10713,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, классика",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/32368",
+        orgeo: 32368,
         endReg: "2024-01-19 10:55",
         bulletin: "https://orgeo.ru/files/event/file/32368_ddb4e1a778.pdf"
     },
@@ -10724,7 +10724,7 @@ let mskEvents2025 = [
         place: "парк 50-ти летия Октября",
         type: "ORIENT",
         coord: [55.061741, 38.76712],
-        reg: "https://orgeo.ru/event/32687",
+        orgeo: 32687,
         endReg: "2024-01-18 23:00"
     },
     {
@@ -10733,7 +10733,7 @@ let mskEvents2025 = [
         name: "Лыжынг 100 км",
         place: "Воскресенский",
         type: "SKI",
-        reg: "https://orgeo.ru/event/32925"
+        orgeo: 32925
     },
     {
         id: 'MSK_20240128_1',
@@ -10744,7 +10744,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "эстафета 3х",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/32369",
+        orgeo: 32369,
         endReg: "2024-01-25 21:00",
         bulletin: "https://orgeo.ru/files/event/file/32369_9c9ed6d691.pdf"
     },
@@ -10756,7 +10756,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "классика",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/32370",
+        orgeo: 32370,
         endReg: "2024-01-25 21:00",
         bulletin: "https://orgeo.ru/files/event/file/32370_b96f4cae82.pdf"
     },
@@ -10766,7 +10766,7 @@ let mskEvents2025 = [
         name: 'Зимний Лыжный Компот-рогейн',
         place: 'Ивантеевка',
         type: ['ROGAINE','SKI'],
-        reg: "https://orgeo.ru/event/32407",
+        orgeo: 32407,
         o_gps: 18320,
         link: 'https://x-lite.run/wr2024',
         bulletin: 'https://docs.google.com/document/d/1HLc_ZUxeLrs2u6v9IFsD52xyiwhkUqQ6yTp-pqfuNW0/edit',
@@ -10784,7 +10784,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/32739",
+        orgeo: 32739,
         endReg: "2024-02-09 21:00",
         bulletin: "https://orgeo.ru/files/event/file/32739_81e50a7832.pdf"
     },
@@ -10796,7 +10796,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "зимний нанорогейн 2024",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/31895",
+        orgeo: 31895,
         endReg: "2024-02-10 21:00",
         bulletin: "https://orgeo.ru/files/event/file/31895_4702ced208.pdf"
     },
@@ -10807,7 +10807,7 @@ let mskEvents2025 = [
         place: "Парк Малевича, северная автостоянка",
         type: "SKI",
         coord: [55.742359, 37.309341],
-        reg: "https://orgeo.ru/event/33260",
+        orgeo: 33260,
         endReg: "2024-02-16 01:55",
         bulletin: "https://docs.google.com/document/d/1SOaSRrCPiqSwUwYulYnvYfb4VbzLG7ONHQqARjMoisk/edit?usp=sharing"
     },
@@ -10818,7 +10818,7 @@ let mskEvents2025 = [
         place: "Парк Малевича, северная автостоянка",
         type: "SKI",
         coord: [55.742359, 37.309341],
-        reg: "https://orgeo.ru/event/33295",
+        orgeo: 33295,
         endReg: "2024-02-15 23:55",
         bulletin: "https://docs.google.com/document/d/1SOaSRrCPiqSwUwYulYnvYfb4VbzLG7ONHQqARjMoisk/edit?usp=sharing"
     },
@@ -10829,7 +10829,7 @@ let mskEvents2025 = [
         place: "Парк Малевича, северная автостоянка",
         type: "ROGAINE",
         coord: [55.742359, 37.309341],
-        reg: "https://orgeo.ru/event/33297",
+        orgeo: 33297,
         endReg: "2024-02-15 23:55",
         bulletin: "https://docs.google.com/document/d/1InLSWetPjnOC8Ln0LM_w7DYBCqIaXKTLiuA9TEhjl3Y/edit?usp=sharing"
     },
@@ -10841,7 +10841,7 @@ let mskEvents2025 = [
         place: "ЛЗ Тёплый стан (спортплощадки у входа)",
         type: "ORIENT",
         coord: [55.635353, 37.490189],
-        reg: "https://orgeo.ru/event/33328",
+        orgeo: 33328,
         endReg: "2024-02-24 21:00",
         bulletin: "https://orgeo.ru/files/event/file/33328_4cbf91aee1.pdf"
     },
@@ -10851,7 +10851,7 @@ let mskEvents2025 = [
         name: 'Весенний Лыжный Компот-рогейн',
         place: 'Марьина гора',
         type: ['ROGAINE','SKI'],
-        reg: "https://orgeo.ru/event/32408",
+        orgeo: 32408,
         o_gps: 18492,
         link: 'https://x-lite.run/ski2024',
         bulletin: 'https://docs.google.com/document/d/1kVRZivL_fO1Bk4qbMzSzRDbx-i-MybTxdUwfmnxSERA/edit',
@@ -10868,7 +10868,7 @@ let mskEvents2025 = [
         place: "Матвеевское-восток",
         type: "ORIENT",
         coord: [55.708786, 37.487411],
-        reg: "https://orgeo.ru/event/32071",
+        orgeo: 32071,
         endReg: "2024-03-01 21:00",
         bulletin: "https://orgeo.ru/files/event/file/32071_8156edaa58.pdf"
     },
@@ -10879,7 +10879,7 @@ let mskEvents2025 = [
         place: "Пеш. мост Соколка",
         type: "SKI",
         coord: [55.914619, 36.886726],
-        reg: "https://orgeo.ru/event/32399",
+        orgeo: 32399,
         endReg: "2024-02-27 23:55"
     },
     {
@@ -10889,7 +10889,7 @@ let mskEvents2025 = [
         place: "Гимназия №8",
         type: "ORIENT",
         coord: [56.75433, 37.196579],
-        reg: "https://orgeo.ru/event/33757",
+        orgeo: 33757,
         endReg: "2024-03-01 20:00"
     },
     {
@@ -10900,7 +10900,7 @@ let mskEvents2025 = [
         place: "Матвеевское-запад",
         type: "ORIENT",
         coord: [55.708584, 37.462791],
-        reg: "https://orgeo.ru/event/33329",
+        orgeo: 33329,
         endReg: "2024-03-02 22:30",
         bulletin: "https://orgeo.ru/files/event/file/33329_96eda9549a.pdf",
         o_gps: 18505
@@ -10912,7 +10912,7 @@ let mskEvents2025 = [
         place: "Пеш. мост Соколка",
         type: "ORIENT",
         coord: [55.914619, 36.886726],
-        reg: "https://orgeo.ru/event/32400",
+        orgeo: 32400,
         endReg: "2024-02-27 23:55"
     },
     {
@@ -10922,7 +10922,7 @@ let mskEvents2025 = [
         place: "Орехово-Борисово (пруды)",
         type: "ORIENT",
         coord: [55.628941, 37.723629],
-        reg: "https://orgeo.ru/event/32130",
+        orgeo: 32130,
         endReg: "2024-03-07 21:00",
         bulletin: "https://orgeo.ru/files/event/file/32130_6e87c1df1c.pdf",
         o_gps: 18543
@@ -10935,7 +10935,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "12:00 - общий старт лыжных групп и группы семья",
         coord: [56.038929, 37.923306],
-        reg: "https://orgeo.ru/event/33773",
+        orgeo: 33773,
         endReg: "2024-03-06 23:55",
         bulletin: "https://docs.google.com/document/d/1mApCrn0HStskIcoP2bl1egOfXMLWSYF6hL5djn-VYp4/edit?usp=sharing"
     },
@@ -10946,7 +10946,7 @@ let mskEvents2025 = [
         place: "Братиславский парк, Марьино",
         type: "ORIENT",
         coord: [55.653839, 37.751385],
-        reg: "https://orgeo.ru/event/33831",
+        orgeo: 33831,
         endReg: "2024-03-08 21:00",
         bulletin: "https://orgeo.ru/files/event/file/33831_1f27df7986.pdf"
     },
@@ -10958,7 +10958,7 @@ let mskEvents2025 = [
         place: "Ивановское Спортплощадка (восток)",
         type: "ORIENT",
         coord: [55.762554, 37.829617],
-        reg: "https://orgeo.ru/event/33832",
+        orgeo: 33832,
         endReg: "2024-03-09 21:00",
         bulletin: "https://orgeo.ru/files/event/file/33832_5d78e60545.pdf",
         o_gps: 18569
@@ -10972,7 +10972,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "гл - эстафета 3х",
         coord: [55.784893, 37.781425],
-        reg: "https://orgeo.ru/event/34186"
+        orgeo: 34186
     },
     {
         id: 'MSK_20240316_1',
@@ -10981,7 +10981,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы - район Левобережный",
         type: "ORIENT",
         coord: [55.855835, 37.480122],
-        reg: "https://orgeo.ru/event/33833",
+        orgeo: 33833,
         endReg: "2024-03-15 21:30"
     },
     {
@@ -10992,7 +10992,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/33834",
+        orgeo: 33834,
         endReg: "2024-03-17 14:00",
         bulletin: "https://orgeo.ru/files/event/file/33834_8373d97303.pdf",
         o_gps: 18604
@@ -11004,7 +11004,7 @@ let mskEvents2025 = [
         place: "Филёвская Пойма",
         type: "ORIENT",
         coord: [55.765598, 37.47916],
-        reg: "https://orgeo.ru/event/33837",
+        orgeo: 33837,
         endReg: "2024-03-29 21:00",
         bulletin: "https://orgeo.ru/files/event/file/33837_29c68866b9.pdf"
     },
@@ -11016,7 +11016,7 @@ let mskEvents2025 = [
         place: "Чертаново Южное (город)",
         type: "ORIENT",
         coord: [55.60112, 37.585266],
-        reg: "https://orgeo.ru/event/33838",
+        orgeo: 33838,
         endReg: "2024-03-30 21:00",
         bulletin: "https://orgeo.ru/files/event/file/33838_01de3badac.pdf",
         o_gps: 18798
@@ -11029,7 +11029,7 @@ let mskEvents2025 = [
         place: "Международный Центр Обучения",
         type: "ORIENT",
         coord: [55.73679, 37.405785],
-        reg: "https://orgeo.ru/event/33976",
+        orgeo: 33976,
         endReg: "2024-03-29 12:00",
         bulletin: "https://orgeo.ru/files/event/file/33976_df7a79f963.pdf"
     },
@@ -11040,7 +11040,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/34208",
+        orgeo: 34208,
         endReg: "2024-04-04 23:55",
         bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -11051,7 +11051,7 @@ let mskEvents2025 = [
         place: "Братеевский Каскадный парк(бугор у пруда)",
         type: "ORIENT",
         coord: [55.638451, 37.735546],
-        reg: "https://orgeo.ru/event/33839",
+        orgeo: 33839,
         endReg: "2024-04-05 21:00",
         bulletin: "https://orgeo.ru/files/event/file/33839_cb9a428d25.pdf"
     },
@@ -11062,7 +11062,7 @@ let mskEvents2025 = [
         place: "Садовники-Коломенское",
         type: "ORIENT",
         coord: [55.664097, 37.652107],
-        reg: "https://orgeo.ru/event/33840",
+        orgeo: 33840,
         endReg: "2024-04-06 21:45",
         bulletin: "https://orgeo.ru/files/event/file/33840_9cbe1f6451.pdf",
         o_gps: 18858
@@ -11074,7 +11074,7 @@ let mskEvents2025 = [
         place: "Санаторий Переделкино",
         type: "ROGAINE",
         coord: [55.663837, 37.365524],
-        reg: "https://orgeo.ru/event/34397",
+        orgeo: 34397,
         endReg: "2024-04-04 23:55",
         bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing"
     },
@@ -11086,7 +11086,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 15:00. финиш до 17:30",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/34206",
+        orgeo: 34206,
         endReg: "2024-04-06 23:55",
         bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=drive_link&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -11097,7 +11097,7 @@ let mskEvents2025 = [
         place: "Детско-молодежный клуб \"Набат\"",
         type: "ORIENT",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/34209",
+        orgeo: 34209,
         endReg: "2024-04-11 23:55",
         bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -11109,7 +11109,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/34141",
+        orgeo: 34141,
         endReg: "2024-04-08 23:55",
         bulletin: "https://oprotvino.ru/ps-b1"
     },
@@ -11121,7 +11121,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2024",
         coord: [55.779961, 37.361801],
-        reg: "https://orgeo.ru/event/34347",
+        orgeo: 34347,
         endReg: "2024-04-12 21:00",
         bulletin: "https://orgeo.ru/files/event/file/34347_b520ba6581.pdf"
     },
@@ -11132,7 +11132,7 @@ let mskEvents2025 = [
         place: "Стадион \"Металлург\"",
         type: "ROGAINE",
         coord: [55.775154, 37.70237],
-        reg: "https://orgeo.ru/event/32476",
+        orgeo: 32476,
         endReg: "2024-04-11 00:00"
     },
     {
@@ -11142,7 +11142,7 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/34622",
+        orgeo: 34622,
         endReg: "2024-04-10 23:50"
     },
     {
@@ -11152,7 +11152,7 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/34624",
+        orgeo: 34624,
         endReg: "2024-04-10 23:50",
         bulletin: "https://orgeo.ru/files/event/file/34624_c8237406bb.docx",
         o_gps: 18919
@@ -11164,7 +11164,7 @@ let mskEvents2025 = [
         place: "Лужники",
         type: "ROGAINE",
         coord: [55.713936, 37.550739],
-        reg: "https://orgeo.ru/event/34986"
+        orgeo: 34986
     },
     {
         id: 'MSK_20240420_1',
@@ -11173,7 +11173,7 @@ let mskEvents2025 = [
         place: "парк Дубовая Роща (Щурово)",
         type: "ORIENT",
         coord: [55.068726, 38.860435],
-        reg: "https://orgeo.ru/event/35030",
+        orgeo: 35030,
         endReg: "2024-04-19 14:00"
     },
     {
@@ -11184,7 +11184,7 @@ let mskEvents2025 = [
         place: "парк Дубки",
         type: "ORIENT",
         coord: [55.894257, 37.417496],
-        reg: "https://orgeo.ru/event/34887",
+        orgeo: 34887,
         endReg: "2024-04-21 23:55",
         bulletin: "https://xn--80adci4aqcng4e.xn--p1ai/5585-2/"
     },
@@ -11195,7 +11195,7 @@ let mskEvents2025 = [
         place: "парк Лесная Опушка",
         type: "ORIENT",
         coord: [55.604759, 37.965668],
-        reg: "https://orgeo.ru/event/34897",
+        orgeo: 34897,
         endReg: "2024-04-26 20:25"
     },
     {
@@ -11205,7 +11205,7 @@ let mskEvents2025 = [
         place: "Лесопарк у Смоленского храма",
         type: "ORIENT",
         coord: [56.754951, 37.151287],
-        reg: "https://orgeo.ru/event/35008",
+        orgeo: 35008,
         endReg: "2024-04-24 20:00"
     },
     {
@@ -11216,7 +11216,7 @@ let mskEvents2025 = [
         place: "Белая Дача (Нефтьмагистраль)",
         type: "ORIENT",
         coord: [55.673153, 37.837482],
-        reg: "https://orgeo.ru/event/34505",
+        orgeo: 34505,
         endReg: "2024-04-27 21:00",
         bulletin: "https://orgeo.ru/files/event/file/34505_aeadd76257.pdf"
     },
@@ -11229,7 +11229,7 @@ let mskEvents2025 = [
         place: "Бутовский лес, Модуль Самбо 70 на Поляны",
         type: "ORIENT",
         coord: [55.569206, 37.559811],
-        reg: "https://orgeo.ru/event/35036",
+        orgeo: 35036,
         endReg: "2024-04-25 23:55"
     },
     {
@@ -11239,7 +11239,7 @@ let mskEvents2025 = [
         place: "Кузьминки (поляна у прудов)",
         type: "VELO",
         coord: [55.688148, 37.804665],
-        reg: "https://orgeo.ru/event/35246",
+        orgeo: 35246,
         endReg: "2024-05-02 22:50",
         bulletin: "https://orgeo.ru/files/event/file/35246_18c3a0f209.pdf"
     },
@@ -11250,7 +11250,7 @@ let mskEvents2025 = [
         place: "Северное Чертаново",
         type: "ORIENT",
         coord: [55.63464, 37.591171],
-        reg: "https://orgeo.ru/event/35217",
+        orgeo: 35217,
         endReg: "2024-05-03 21:00",
         bulletin: "https://orgeo.ru/files/event/file/35217_7072ca1584.pdf"
     },
@@ -11262,7 +11262,7 @@ let mskEvents2025 = [
         place: "Марьино-запад",
         type: "ORIENT",
         coord: [55.650375, 37.739555],
-        reg: "https://orgeo.ru/event/35216",
+        orgeo: 35216,
         endReg: "2024-05-04 21:00",
         bulletin: "https://orgeo.ru/files/event/file/35216_caef94bbe5.pdf"
     },
@@ -11274,7 +11274,7 @@ let mskEvents2025 = [
         place: "Кузьминки (поляна у прудов)",
         type: "VELO",
         coord: [55.688148, 37.804665],
-        reg: "https://orgeo.ru/event/35247",
+        orgeo: 35247,
         endReg: "2024-05-02 22:55",
         bulletin: "https://orgeo.ru/files/event/file/35247_705a747d49.pdf"
     },
@@ -11285,7 +11285,7 @@ let mskEvents2025 = [
         place: "ПКиО Кузьминки (склон Шибаевского пруда)",
         type: "ORIENT",
         coord: [55.691761, 37.774258],
-        reg: "https://orgeo.ru/event/34438",
+        orgeo: 34438,
         endReg: "2024-05-08 20:00",
         bulletin: "https://orgeo.ru/files/event/file/34438_7bb179f14c.pdf"
     },
@@ -11297,7 +11297,7 @@ let mskEvents2025 = [
         place: "Белая Дача (ст. \"Здоровье\")",
         type: "ORIENT",
         coord: [55.664692, 37.847237],
-        reg: "https://orgeo.ru/event/34507",
+        orgeo: 34507,
         endReg: "2024-05-09 21:00",
         bulletin: "https://orgeo.ru/files/event/file/34507_ed331d3618.pdf"
     },
@@ -11307,7 +11307,7 @@ let mskEvents2025 = [
         name: 'Весенний Компот-рогейн',
         place: 'Ратьково',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/32409",
+        orgeo: 32409,
         o_gps: 19325,
         link: 'https://x-lite.run/sr2024',
         bulletin: ['https://docs.google.com/document/d/19yKw8Mn-_IESkrdFKzpY5738t5aqdLoYuDCtEOERnQM/edit', 'https://docs.google.com/document/d/13VFrRwIEqxYq3RN5fgWUYRsueoiHTpoxqrUHO_FdzgA/edit'],
@@ -11324,7 +11324,7 @@ let mskEvents2025 = [
         place: "район Крылатское",
         type: "ORIENT",
         coord: [55.771378, 37.414501],
-        reg: "https://orgeo.ru/event/34934",
+        orgeo: 34934,
         endReg: "2024-05-09 22:00",
         bulletin: "https://docs.google.com/document/d/1CHRiXYfFX6Jbr6yCBC975qGX7Ytk7le0I5Ht53iS4vA/edit?usp=sharing"
     },
@@ -11337,7 +11337,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [55.341068, 38.809601],
-        reg: "https://orgeo.ru/event/35026",
+        orgeo: 35026,
         endReg: "2024-05-08 23:55",
         bulletin: "https://orgeo.ru/files/event/file/35026_ccb2112db3.pdf",
         o_gps: 19407
@@ -11350,7 +11350,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "дистанция кросс - выбор",
         coord: [55.890736, 36.743176],
-        reg: "https://orgeo.ru/event/35747",
+        orgeo: 35747,
         endReg: "2024-05-16 23:55"
     },
     {
@@ -11361,7 +11361,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "дистанция кросс - эстафета",
         coord: [55.890736, 36.743176],
-        reg: "https://orgeo.ru/event/35749",
+        orgeo: 35749,
         endReg: "2024-05-16 23:55"
     },
     {
@@ -11371,7 +11371,7 @@ let mskEvents2025 = [
         place: "парк Ходынское поле",
         type: "ORIENT",
         coord: [55.78677, 37.530262],
-        reg: "https://orgeo.ru/event/35108",
+        orgeo: 35108,
         endReg: "2024-05-16 23:55",
         bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing"
     },
@@ -11383,7 +11383,7 @@ let mskEvents2025 = [
         place: "Парк Малевича, северная автостоянка",
         type: "ORIENT",
         coord: [55.742359, 37.309341],
-        reg: "https://orgeo.ru/event/35136",
+        orgeo: 35136,
         endReg: "2024-05-16 22:00",
         bulletin: "https://docs.google.com/document/d/1wUmmoZ9FzyQK1hTpGzPUp7KtfxxfyRDXmKpRJlUxabU/edit?usp=sharing"
     },
@@ -11394,7 +11394,7 @@ let mskEvents2025 = [
         place: "Лесопарк Чёрная речка",
         type: "MULTI",
         coord: [56.738514, 37.176743],
-        reg: "https://orgeo.ru/event/35502",
+        orgeo: 35502,
         endReg: "2024-05-16 20:00"
     },
     {
@@ -11404,7 +11404,7 @@ let mskEvents2025 = [
         place: "Волен, Яхрома",
         type: "ROGAINE",
         coord: [56.276314, 37.480274],
-        reg: "https://orgeo.ru/event/35729"
+        orgeo: 35729
     },
     {
         id: 'MSK_20240601_1',
@@ -11414,7 +11414,7 @@ let mskEvents2025 = [
         place: "Фряново, Новопареево",
         type: "ORIENT",
         coord: [56.145752, 38.437626],
-        reg: "https://orgeo.ru/event/35834"
+        orgeo: 35834
     },
     {
         id: 'MSK_20240601_2',
@@ -11423,7 +11423,7 @@ let mskEvents2025 = [
         place: "р-н Ясенево (15 мкр.)",
         type: "ORIENT",
         coord: [55.618904, 37.530724],
-        reg: "https://orgeo.ru/event/34510",
+        orgeo: 34510,
         endReg: "2024-05-31 21:00",
         bulletin: "https://orgeo.ru/files/event/file/34510_c291fe74ed.pdf"
     },
@@ -11435,7 +11435,7 @@ let mskEvents2025 = [
         place: "Р-н Можайский (Беловежский пруд)",
         type: "ORIENT",
         coord: [55.70919, 37.404385],
-        reg: "https://orgeo.ru/event/34511",
+        orgeo: 34511,
         endReg: "2024-06-01 21:45",
         bulletin: "https://orgeo.ru/files/event/file/34511_05e33fadd7.pdf"
     },
@@ -11448,7 +11448,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "- классика 30 минут, - классика 35 минут, - лонг 75/65 минут, - классика - общий старт 60 минут",
         coord: [53.430313, 35.267338],
-        reg: "https://orgeo.ru/event/36285"
+        orgeo: 36285
     },
     {
         id: 'MSK_20240608_1',
@@ -11457,7 +11457,7 @@ let mskEvents2025 = [
         place: "Жулебино",
         type: "ORIENT",
         coord: [55.695, 37.84407],
-        reg: "https://orgeo.ru/event/34508",
+        orgeo: 34508,
         endReg: "2024-06-07 21:00",
         bulletin: "https://orgeo.ru/files/event/file/34508_653d748488.pdf"
     },
@@ -11469,7 +11469,7 @@ let mskEvents2025 = [
         place: "Алёшкино",
         type: "ORIENT",
         coord: [55.866982, 37.425423],
-        reg: "https://orgeo.ru/event/34509",
+        orgeo: 34509,
         endReg: "2024-06-08 21:00",
         bulletin: "https://orgeo.ru/files/event/file/34509_8363a7fb0e.pdf"
     },
@@ -11481,7 +11481,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн большое лыткарино",
         coord: [55.624565, 37.89101],
-        reg: "https://orgeo.ru/event/34459",
+        orgeo: 34459,
         endReg: "2024-06-11 23:20",
         bulletin: "https://orgeo.ru/files/event/file/34459_0aad840cfc.pdf"
     },
@@ -11493,7 +11493,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/36063",
+        orgeo: 36063,
         endReg: "2024-06-13 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36063_9c638bdab6.pdf"
     },
@@ -11505,7 +11505,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "общий старт велосипедного формата",
         coord: [55.567612, 38.876141],
-        reg: "https://orgeo.ru/event/36038",
+        orgeo: 36038,
         endReg: "2024-06-13 23:55",
         bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing"
     },
@@ -11517,7 +11517,7 @@ let mskEvents2025 = [
         place: "Сосновка - полянка",
         type: "ORIENT",
         coord: [55.760006, 37.398121],
-        reg: "https://orgeo.ru/event/36065",
+        orgeo: 36065,
         bulletin: "https://orgeo.ru/files/event/file/36065_b27d464fb4.pdf"
     },
     {
@@ -11528,7 +11528,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы - район Левобережный",
         type: "ORIENT",
         coord: [55.855835, 37.480122],
-        reg: "https://orgeo.ru/event/36066",
+        orgeo: 36066,
         endReg: "2024-06-19 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36066_98b57b0966.pdf"
     },
@@ -11540,7 +11540,7 @@ let mskEvents2025 = [
         place: "Парк Шкулёва",
         type: "ORIENT",
         coord: [55.69212, 37.746517],
-        reg: "https://orgeo.ru/event/36067",
+        orgeo: 36067,
         endReg: "2024-06-25 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36067_5657cfa358.pdf"
     },
@@ -11552,7 +11552,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/36068",
+        orgeo: 36068,
         endReg: "2024-06-27 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36068_b1cc948cd7.pdf"
     },
@@ -11563,7 +11563,7 @@ let mskEvents2025 = [
         place: "Парк Победы",
         type: "ORIENT",
         coord: [55.730843, 37.494404],
-        reg: "https://orgeo.ru/event/36507",
+        orgeo: 36507,
         endReg: "2024-06-27 20:00",
         bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit"
     },
@@ -11574,7 +11574,7 @@ let mskEvents2025 = [
         place: "Площадь Семьи. Парк 50-летия Октября",
         type: "ORIENT",
         coord: [55.681278, 37.503719],
-        reg: "https://orgeo.ru/event/36511",
+        orgeo: 36511,
         endReg: "2024-06-28 20:00",
         bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit"
     },
@@ -11585,7 +11585,7 @@ let mskEvents2025 = [
         place: "Бутовский лесопарк , улица Поляны 4",
         type: "ORIENT",
         coord: [55.569263, 37.559959],
-        reg: "https://orgeo.ru/event/36512",
+        orgeo: 36512,
         endReg: "2024-06-29 20:00",
         bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit"
     },
@@ -11597,7 +11597,7 @@ let mskEvents2025 = [
         place: "Измайлово-запад (к северу от Авангарда)",
         type: "ORIENT",
         coord: [55.767185, 37.769794],
-        reg: "https://orgeo.ru/event/36096",
+        orgeo: 36096,
         endReg: "2024-07-02 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36096_5d2c56e5a8.pdf"
     },
@@ -11609,7 +11609,7 @@ let mskEvents2025 = [
         place: "Кузьминки пруд у м. Волжская",
         type: "ORIENT",
         coord: [55.689232, 37.755932],
-        reg: "https://orgeo.ru/event/36097",
+        orgeo: 36097,
         endReg: "2024-07-04 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36097_2e09df48a9.pdf"
     },
@@ -11621,7 +11621,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: '1',
         coord: [55.607052, 36.547634],
-        reg: "https://orgeo.ru/event/36621",
+        orgeo: 36621,
         endReg: "2024-07-05 23:00",
         bulletin: "https://orgeo.ru/files/event/file/36621_06922672ca.pdf"
     },
@@ -11632,7 +11632,7 @@ let mskEvents2025 = [
         place: 'Ногинск',
         type: "ROGAINE",
         coord: [55.847958, 38.428574],
-        reg: "https://orgeo.ru/event/32410",
+        orgeo: 32410,
         o_gps: 19955,
         link: 'https://x-lite.run/nr2024',
         bulletin: ['https://docs.google.com/document/d/17ZsVbTa-yXyXBE2JohfukRrYTyErQuIFwjdUB50LWRw/edit', 'https://docs.google.com/document/d/1U8qvKC5IuplQhNpOOmyOtmbYgNsY9BtLf_vq1Qianoo/edit'],
@@ -11650,7 +11650,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "общий старт",
         coord: [54.85873, 38.123894],
-        reg: "https://orgeo.ru/event/36136",
+        orgeo: 36136,
         endReg: "2024-07-04 23:55",
         bulletin: "https://docs.google.com/document/d/1A_famVgclsHeOhzlDG65OOMCpgGgvnlNbuMB4ev_FOE/edit?usp=sharing"
     },
@@ -11662,7 +11662,7 @@ let mskEvents2025 = [
         place: "Братеевский Каскадный парк(бугор у пруда)",
         type: "ORIENT",
         coord: [55.638451, 37.735546],
-        reg: "https://orgeo.ru/event/36098",
+        orgeo: 36098,
         endReg: "2024-07-09 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36098_a0555dfb6a.pdf"
     },
@@ -11674,7 +11674,7 @@ let mskEvents2025 = [
         place: "Воронцовский Парк",
         type: "ORIENT",
         coord: [55.667969, 37.539013],
-        reg: "https://orgeo.ru/event/36099",
+        orgeo: 36099,
         endReg: "2024-07-11 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36099_5118dfb6af.pdf"
     },
@@ -11686,7 +11686,7 @@ let mskEvents2025 = [
         place: "лыжная база Наседкиных",
         type: "ROGAINE",
         coord: [55.49612, 38.680115],
-        reg: "https://orgeo.ru/event/32296",
+        orgeo: 32296,
         endReg: "2024-07-10 22:55"
     },
     {
@@ -11697,7 +11697,7 @@ let mskEvents2025 = [
         place: "Сад Будущего (баллюстрада)",
         type: "ORIENT",
         coord: [55.841354, 37.642403],
-        reg: "https://orgeo.ru/event/36100",
+        orgeo: 36100,
         endReg: "2024-07-16 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36100_b4c7c3cb80.pdf"
     },
@@ -11709,7 +11709,7 @@ let mskEvents2025 = [
         place: "Измайлово (м. Измайловская - запад)",
         type: "ORIENT",
         coord: [55.785919, 37.777798],
-        reg: "https://orgeo.ru/event/36101",
+        orgeo: 36101,
         endReg: "2024-07-18 23:55",
         bulletin: "https://orgeo.ru/files/event/file/36101_356861e55a.pdf"
     },
@@ -11722,7 +11722,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "многодневный",
         coord: [54.89748, 41.282253],
-        reg: "https://orgeo.ru/event/36729",
+        orgeo: 36729,
         endReg: "2024-07-17 23:55"
     },
     {
@@ -11733,7 +11733,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "старт формата рогейн",
         coord: [55.722618, 37.591976],
-        reg: "https://orgeo.ru/event/36641",
+        orgeo: 36641,
         endReg: "2024-07-19 16:00"
     },
     {
@@ -11743,7 +11743,7 @@ let mskEvents2025 = [
         place: "Вблизи г. Ступино, будет уточнено",
         type: "ROGAINE",
         coord: [54.856739, 38.070683],
-        reg: "https://orgeo.ru/event/36494"
+        orgeo: 36494
     },
     {
         id: 'MSK_20240723_1',
@@ -11753,7 +11753,7 @@ let mskEvents2025 = [
         place: "Измайлово-восток(площадки у Лебедянского)",
         type: "ORIENT",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/36102",
+        orgeo: 36102,
         bulletin: "https://orgeo.ru/files/event/file/36102_fed9f7319a.pdf"
     },
     {
@@ -11764,7 +11764,7 @@ let mskEvents2025 = [
         place: "ЛЗ \"Химкинский\"",
         type: "ORIENT",
         coord: [55.88076, 37.481022],
-        reg: "https://orgeo.ru/event/36104",
+        orgeo: 36104,
         bulletin: "https://orgeo.ru/files/event/file/36104_1713ff3bcb.pdf"
     },
     {
@@ -11775,7 +11775,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/36105",
+        orgeo: 36105,
         bulletin: "https://orgeo.ru/files/event/file/36105_5812aa2c16.pdf"
     },
     {
@@ -11786,7 +11786,7 @@ let mskEvents2025 = [
         place: "Лианозовский Питомник",
         type: "ORIENT",
         coord: [55.900871, 37.598862],
-        reg: "https://orgeo.ru/event/36106",
+        orgeo: 36106,
         bulletin: "https://orgeo.ru/files/event/file/36106_45e692e6dc.pdf"
     },
     {
@@ -11796,7 +11796,7 @@ let mskEvents2025 = [
         place: "Ромашково",
         type: "ORIENT",
         coord: [55.745945, 37.364174],
-        reg: "https://orgeo.ru/event/36872",
+        orgeo: 36872,
         endReg: "2024-08-01 23:55",
         bulletin: "https://docs.google.com/document/d/1G3UB66Q03u2QHOYvPz6NkcRCkmRzaQVQ-iORtvWDSpo/edit?usp=sharing"
     },
@@ -11807,7 +11807,7 @@ let mskEvents2025 = [
         place: "Горенский л/п (пл. \"Горенки\" - восток)",
         type: "ORIENT",
         coord: [55.806904, 37.930714],
-        reg: "https://orgeo.ru/event/36941",
+        orgeo: 36941,
         endReg: "2024-08-02 21:00",
         bulletin: "https://orgeo.ru/files/event/file/36941_fe14adf89a.pdf"
     },
@@ -11819,7 +11819,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк",
         type: "ORIENT",
         coord: [55.769451, 37.934933],
-        reg: "https://orgeo.ru/event/36942",
+        orgeo: 36942,
         endReg: "2024-08-03 21:00",
         bulletin: "https://orgeo.ru/files/event/file/36942_20f9d052f1.pdf"
     },
@@ -11831,7 +11831,7 @@ let mskEvents2025 = [
         place: "(юго-восток)",
         type: "ORIENT",
         coord: [55.625961, 37.500137],
-        reg: "https://orgeo.ru/event/36107",
+        orgeo: 36107,
         bulletin: "https://orgeo.ru/files/event/file/36107_d41ad2f842.pdf"
     },
     {
@@ -11841,7 +11841,7 @@ let mskEvents2025 = [
         place: "парк Ходынское поле",
         type: "ROGAINE",
         coord: [55.78677, 37.530262],
-        reg: "https://orgeo.ru/event/37063",
+        orgeo: 37063,
         endReg: "2024-08-06 12:00"
     },
     {
@@ -11852,7 +11852,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы - район Левобережный",
         type: "ORIENT",
         coord: [55.855835, 37.480122],
-        reg: "https://orgeo.ru/event/36108",
+        orgeo: 36108,
         bulletin: "https://orgeo.ru/files/event/file/36108_531af00449.pdf"
     },
     {
@@ -11863,7 +11863,7 @@ let mskEvents2025 = [
         place: "пл. Хорлово, Воскресенский р-н МО",
         type: "ORIENT",
         coord: [55.340324, 38.802586],
-        reg: "https://orgeo.ru/event/37014",
+        orgeo: 37014,
         endReg: "2024-08-09 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37014_c1196d8e60.pdf"
     },
@@ -11874,7 +11874,7 @@ let mskEvents2025 = [
         place: "Лужники, вблизи баскетбольных площадок",
         type: "ORIENT",
         coord: [55.714024, 37.562786],
-        reg: "https://orgeo.ru/event/36882",
+        orgeo: 36882,
         endReg: "2024-08-08 23:55"
     },
     {
@@ -11884,7 +11884,7 @@ let mskEvents2025 = [
         place: "район Крылатское",
         type: "ORIENT",
         coord: [55.771378, 37.414501],
-        reg: "https://orgeo.ru/event/36881",
+        orgeo: 36881,
         endReg: "2024-08-09 23:55",
         bulletin: "https://docs.google.com/document/d/1SRS_pi6Hl43ievqNUbzI3iyH1-F7ga8QOhdoJQ7tJQs/edit"
     },
@@ -11895,7 +11895,7 @@ let mskEvents2025 = [
         place: "Берег реки Нерской близ Анциферово",
         type: "ROGAINE",
         coord: [55.552437, 38.855824],
-        reg: "https://orgeo.ru/event/37117"
+        orgeo: 37117
     },
     {
         id: 'MSK_20240813_1',
@@ -11905,7 +11905,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.882488, 37.477322],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36690"
+        orgeo: 36690
     },
     {
         id: 'MSK_20240814_1',
@@ -11914,7 +11914,7 @@ let mskEvents2025 = [
         place: "Черкизовский парк, площадки у пруда",
         type: "ORIENT",
         coord: [55.803703, 37.732491],
-        reg: "https://orgeo.ru/event/36860",
+        orgeo: 36860,
         endReg: "2024-08-13 00:00",
         bulletin: "https://orgeo.ru/files/event/file/36860_672f0bb7bb.pdf"
     },
@@ -11926,7 +11926,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.689663, 37.819153],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36691"
+        orgeo: 36691
     },
     {
         id: 'MSK_20240820_1',
@@ -11936,7 +11936,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.585289, 37.570236],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36697"
+        orgeo: 36697
     },
     {
         id: 'MSK_20240822_1',
@@ -11946,7 +11946,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.642616, 37.578987],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36698"
+        orgeo: 36698
     },
     {
         id: 'MSK_20240827_1',
@@ -11956,7 +11956,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.777512, 37.360821],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36699"
+        orgeo: 36699
     },
     {
         id: 'MSK_20240829_1',
@@ -11966,7 +11966,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.641228, 37.556114],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36700"
+        orgeo: 36700
     },
     {
         id: 'MSK_20240829_2',
@@ -11977,7 +11977,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, спринт, спринт - общий старт",
         coord: [55.893566, 37.460403],
-        reg: "https://orgeo.ru/event/37183",
+        orgeo: 37183,
         endReg: "2024-08-26 23:55",
         bulletin: "https://xn--80adci4aqcng4e.xn--p1ai/%d0%ba%d1%83%d0%b1%d0%be%d0%ba-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b3-%d1%85%d0%b8%d0%bc%d0%ba%d0%b8/"
     },
@@ -11989,7 +11989,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "VELO",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/37450",
+        orgeo: 37450,
         endReg: "2024-08-30 21:00"
     },
     {
@@ -11999,7 +11999,7 @@ let mskEvents2025 = [
         place: "Осётр у Ильясово, N 54.92347° E 38.80783",
         type: "ROGAINE",
         coord: [54.923359, 38.807816],
-        reg: "https://orgeo.ru/event/32005",
+        orgeo: 32005,
         endReg: "2024-08-28 23:55",
         bulletin: "https://forestadventure.ru/fa2024-info/"
     },
@@ -12012,7 +12012,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "1 день, кросс - классика 35 мин, 2 день, кросс - классика 45 мин",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/37046",
+        orgeo: 37046,
         endReg: "2024-08-30 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37046_943057f010.pdf"
     },
@@ -12024,7 +12024,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.624519, 37.546818],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36701"
+        orgeo: 36701
     },
     {
         id: 'MSK_20240905_1',
@@ -12034,7 +12034,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.627819, 37.545307],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36702"
+        orgeo: 36702
     },
     {
         id: 'MSK_20240907_1',
@@ -12043,7 +12043,7 @@ let mskEvents2025 = [
         place: "МОУ Дашковская СОШ, п.Большевик",
         type: "ORIENT",
         coord: [54.904556, 37.360451],
-        reg: "https://orgeo.ru/event/37625",
+        orgeo: 37625,
         endReg: "2024-09-06 20:00"
     },
     {
@@ -12055,7 +12055,7 @@ let mskEvents2025 = [
         place: "Город Москва",
         type: "ORIENT",
         coord: [55.751095, 37.616844],
-        reg: "https://orgeo.ru/event/37047",
+        orgeo: 37047,
         endReg: "2024-09-07 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37047_97686c781c.pdf"
     },
@@ -12065,7 +12065,7 @@ let mskEvents2025 = [
         name: 'Осенний Компот-рогейн',
         place: 'Мураново',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/32411",
+        orgeo: 32411,
         o_gps: 20293,
         link: 'https://x-lite.run/ar2024',
         bulletin: ['https://docs.google.com/document/d/1lIi5NH9PXhglg3yMX7ccifeH3fpHHT76cLuk7nnCP_Y/edit', 'https://docs.google.com/document/d/1qFmE173uiWELNPYkJneE081HkTSNADTMl6HivGRwOeU/edit'],
@@ -12082,7 +12082,7 @@ let mskEvents2025 = [
         place: "Белый пруд",
         type: "ORIENT",
         coord: [56.294998, 38.04475],
-        reg: "https://orgeo.ru/event/37697",
+        orgeo: 37697,
         endReg: "2024-09-08 00:00"
     },
     {
@@ -12092,7 +12092,7 @@ let mskEvents2025 = [
         place: "парк им. Ю.М.Лужкова",
         type: "ROGAINE",
         coord: [55.661552, 37.65152],
-        reg: "https://orgeo.ru/event/37179"
+        orgeo: 37179
     },
     {
         id: 'MSK_20240910_1',
@@ -12102,7 +12102,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.632622, 37.58086],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36703"
+        orgeo: 36703
     },
     {
         id: 'MSK_20240912_1',
@@ -12112,7 +12112,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.610622, 37.560593],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36704"
+        orgeo: 36704
     },
     {
         id: 'MSK_20240914_1',
@@ -12121,7 +12121,7 @@ let mskEvents2025 = [
         place: "Парк",
         type: "ORIENT",
         coord: [55.946899, 38.046841],
-        reg: "https://orgeo.ru/event/37400",
+        orgeo: 37400,
         endReg: "2024-09-12 23:00"
     },
     {
@@ -12131,7 +12131,7 @@ let mskEvents2025 = [
         place: "Измайлово-восток(площадки у Лебедянского)",
         type: "ORIENT",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/37048",
+        orgeo: 37048,
         endReg: "2024-09-13 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37048_113764dda9.pdf"
     },
@@ -12142,7 +12142,7 @@ let mskEvents2025 = [
         place: "Истра, Монастырь",
         type: "ORIENT",
         coord: [55.920135, 36.83733],
-        reg: "https://orgeo.ru/event/37612",
+        orgeo: 37612,
         endReg: "2024-09-09 23:55",
         o_gps: 20496
     },
@@ -12154,7 +12154,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.62772, 37.538666],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36705"
+        orgeo: 36705
     },
     {
         id: 'MSK_20240919_1',
@@ -12164,7 +12164,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.641979, 37.461689],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36706"
+        orgeo: 36706
     },
     {
         id: 'MSK_20240921_1',
@@ -12175,7 +12175,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт рвп 20 мин, классика рвп 30 мин, классика рвп 45 мин",
         coord: [53.427818, 34.337814],
-        reg: "https://orgeo.ru/event/37477",
+        orgeo: 37477,
         endReg: "2024-09-18 23:55"
     },
     {
@@ -12185,7 +12185,7 @@ let mskEvents2025 = [
         place: "парк Лесная Опушка",
         type: "ORIENT",
         coord: [55.604759, 37.965668],
-        reg: "https://orgeo.ru/event/37602",
+        orgeo: 37602,
         endReg: "2024-09-19 23:45"
     },
     {
@@ -12195,7 +12195,7 @@ let mskEvents2025 = [
         place: "Комсомольская набережная",
         type: "ORIENT",
         coord: [56.746414, 37.178703],
-        reg: "https://orgeo.ru/event/37619",
+        orgeo: 37619,
         endReg: "2024-09-18 20:00"
     },
     {
@@ -12205,7 +12205,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/37058",
+        orgeo: 37058,
         endReg: "2024-09-20 14:00",
         bulletin: "https://orgeo.ru/files/event/file/37058_6493d262f6.pdf"
     },
@@ -12216,7 +12216,7 @@ let mskEvents2025 = [
         place: "Стадион Металлист",
         type: "ROGAINE",
         coord: [55.909229, 37.857094],
-        reg: "https://orgeo.ru/event/32283",
+        orgeo: 32283,
         endReg: "2024-09-18 23:55"
     },
     {
@@ -12226,7 +12226,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/37969",
+        orgeo: 37969,
         endReg: "2024-09-19 21:00"
     },
     {
@@ -12238,7 +12238,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, код 0830121811я",
         coord: [55.602161, 37.556332],
-        reg: "https://orgeo.ru/event/37875",
+        orgeo: 37875,
         endReg: "2024-09-18 23:55",
         bulletin: "https://orgeo.ru/files/event/file/37875_283a88c25c.docx"
     },
@@ -12250,7 +12250,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.867676, 37.425987],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36707"
+        orgeo: 36707
     },
     {
         id: 'MSK_20240926_1',
@@ -12260,7 +12260,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.826248, 37.488056],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36708"
+        orgeo: 36708
     },
     {
         id: 'MSK_20240928_1',
@@ -12270,7 +12270,7 @@ let mskEvents2025 = [
         place: "Музей-Заповедник Царицыно (лодочная ст.)",
         type: "ORIENT",
         coord: [55.613594, 37.675659],
-        reg: "https://orgeo.ru/event/37055",
+        orgeo: 37055,
         endReg: "2024-09-27 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37055_26ba4114bb.pdf"
     },
@@ -12281,7 +12281,7 @@ let mskEvents2025 = [
         place: "Колычево, Девичье Поле, 2Д",
         type: "ORIENT",
         coord: [55.059025, 38.73991],
-        reg: "https://orgeo.ru/event/37843",
+        orgeo: 37843,
         endReg: "2024-09-27 19:00"
     },
     {
@@ -12292,7 +12292,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.622139, 37.523602],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36709"
+        orgeo: 36709
     },
     {
         id: 'MSK_20241003_1',
@@ -12302,7 +12302,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.760006, 37.398121],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36710"
+        orgeo: 36710
     },
     {
         id: 'MSK_20241005_1',
@@ -12311,7 +12311,7 @@ let mskEvents2025 = [
         place: "Коломенский кремль",
         type: "ORIENT",
         coord: [55.104355, 38.75135],
-        reg: "https://orgeo.ru/event/37953",
+        orgeo: 37953,
         endReg: "2024-10-03 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37953_db5a076285.pdf"
     },
@@ -12324,7 +12324,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2024",
         coord: [55.734112, 37.355591],
-        reg: "https://orgeo.ru/event/37318",
+        orgeo: 37318,
         endReg: "2024-10-04 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37318_7a31456618.pdf"
     },
@@ -12335,7 +12335,7 @@ let mskEvents2025 = [
         place: "Лыжная база СК \"Ромашково\"",
         type: "VELO",
         coord: [55.734112, 37.355591],
-        reg: "https://orgeo.ru/event/38293",
+        orgeo: 38293,
         endReg: "2024-10-03 22:55",
         bulletin: "http://o-mephi.net/cup/teh/mtbo_2024_long_inf1.pdf"
     },
@@ -12347,7 +12347,7 @@ let mskEvents2025 = [
         place: "Кучинский лесопарк, северо-восток",
         type: "VELO",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/38294",
+        orgeo: 38294,
         endReg: "2024-10-03 23:00"
     },
     {
@@ -12357,7 +12357,7 @@ let mskEvents2025 = [
         place: "Битцевский лес (под мостом)",
         type: "ORIENT",
         coord: [55.628819, 37.541019],
-        reg: "https://orgeo.ru/event/38369",
+        orgeo: 38369,
         o_gps: 20764
     },
     {
@@ -12368,7 +12368,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.804066, 37.442451],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36711"
+        orgeo: 36711
     },
     {
         id: 'MSK_20241010_1',
@@ -12378,7 +12378,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.779385, 37.425369],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36712"
+        orgeo: 36712
     },
     {
         id: 'MSK_20241012_1',
@@ -12388,7 +12388,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "старт эстафеты",
         coord: [55.556423, 38.027016],
-        reg: "https://orgeo.ru/event/38065",
+        orgeo: 38065,
         endReg: "2024-10-10 23:55"
     },
     {
@@ -12399,7 +12399,7 @@ let mskEvents2025 = [
         place: "Братеевский Каскадный парк(бугор у пруда)",
         type: "ORIENT",
         coord: [55.638451, 37.735546],
-        reg: "https://orgeo.ru/event/37283",
+        orgeo: 37283,
         endReg: "2024-10-12 23:00",
         bulletin: "https://orgeo.ru/files/event/file/37283_8eb0e08dd8.pdf"
     },
@@ -12410,7 +12410,7 @@ let mskEvents2025 = [
         place: "Чулково (Горнолыжка)",
         type: "ORIENT",
         coord: [55.556423, 38.027016],
-        reg: "https://orgeo.ru/event/38066",
+        orgeo: 38066,
         endReg: "2024-10-10 23:55"
     },
     {
@@ -12420,7 +12420,7 @@ let mskEvents2025 = [
         place: "Дом культуры в Покровке",
         type: "ROGAINE",
         coord: [56.232014, 36.824394],
-        reg: "https://orgeo.ru/event/32561",
+        orgeo: 32561,
         endReg: "2024-10-10 00:00",
         bulletin: "https://telegra.ph/zm-10-12"
     },
@@ -12432,7 +12432,7 @@ let mskEvents2025 = [
         place: "Осташово, 55.371531, 38.812708",
         type: "ORIENT",
         coord: [55.371487, 38.812763],
-        reg: "https://orgeo.ru/event/38118",
+        orgeo: 38118,
         endReg: "2024-10-08",
         bulletin: "https://orgeo.ru/files/event/file/38118_5a80684452.pdf"
     },
@@ -12444,7 +12444,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.759285, 37.424133],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36713"
+        orgeo: 36713
     },
     {
         id: 'MSK_20241017_1',
@@ -12454,7 +12454,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.598495, 37.523548],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36714"
+        orgeo: 36714
     },
     {
         id: 'MSK_20241018_1',
@@ -12464,7 +12464,7 @@ let mskEvents2025 = [
         place: "Сосновка. Лыжная база",
         type: "ORIENT",
         coord: [55.762096, 37.402733],
-        reg: "https://orgeo.ru/event/38228",
+        orgeo: 38228,
         endReg: "2024-10-17 20:00",
         bulletin: "https://docs.google.com/document/d/1k0JuilyYKNByuW8RMO7cJSXadjifTYqBFTRlk8yRyTg/edit?usp=sharing"
     },
@@ -12474,7 +12474,7 @@ let mskEvents2025 = [
         name: 'Финал Компот-Кубка',
         place: 'Лосино-Петровский',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/32413",
+        orgeo: 32413,
         o_gps: 20839,
         link: 'https://x-lite.run/fc2024',
         bulletin: ['https://docs.google.com/document/d/1eF1Qi-jFJuHBkmknU3vpDIBtQq-An6rJeE7xA8xirV8/edit', 'https://docs.google.com/document/d/1j57IC3qXJT7JMXiT9X3ZZVN2XSr8sRPZmm5rHl2Qm9U/edit'],
@@ -12491,7 +12491,7 @@ let mskEvents2025 = [
         place: "Тимирязевский л/п (старт из Дубков)",
         type: "ORIENT",
         coord: [55.821739, 37.565842],
-        reg: "https://orgeo.ru/event/37284",
+        orgeo: 37284,
         endReg: "2024-10-18 23:00",
         bulletin: "https://orgeo.ru/files/event/file/37284_008f666df8.pdf"
     },
@@ -12502,7 +12502,7 @@ let mskEvents2025 = [
         place: "Парк Дубки",
         type: "ORIENT",
         coord: [55.821732, 37.565018],
-        reg: "https://orgeo.ru/event/37367",
+        orgeo: 37367,
         endReg: "2024-10-18 23:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -12513,7 +12513,7 @@ let mskEvents2025 = [
         place: "СНТ \"Заречье\"",
         type: "ORIENT",
         coord: [56.136993, 38.113102],
-        reg: "https://orgeo.ru/event/38114",
+        orgeo: 38114,
         endReg: "2024-10-16 23:50"
     },
     {
@@ -12523,7 +12523,7 @@ let mskEvents2025 = [
         place: "Кузьминки (Сцена в ПКиО)",
         type: "ORIENT",
         coord: [55.695099, 37.769421],
-        reg: "https://orgeo.ru/event/37368",
+        orgeo: 37368,
         endReg: "2024-10-19 23:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -12535,7 +12535,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.662609, 37.50079],
         start: 'MSK_MERIDIAN',
-        reg: "https://orgeo.ru/event/36715"
+        orgeo: 36715
     },
     {
         id: 'MSK_20241024_1',
@@ -12545,7 +12545,7 @@ let mskEvents2025 = [
         place: "Самородинка (восток)",
         type: "ORIENT",
         coord: [55.656593, 37.504681],
-        reg: "https://orgeo.ru/event/36716"
+        orgeo: 36716
     },
     {
         id: 'MSK_20241026_1',
@@ -12556,7 +12556,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/38753",
+        orgeo: 38753,
         endReg: "2024-10-22 23:55"
     },
     {
@@ -12567,7 +12567,7 @@ let mskEvents2025 = [
         place: "За заводом ДиПос",
         type: "ORIENT",
         coord: [55.587143, 37.922321],
-        reg: "https://orgeo.ru/event/38473",
+        orgeo: 38473,
         endReg: "2024-10-24 10:30",
         bulletin: "https://orgeo.ru/files/event/file/38473_69982f269a.pdf"
     },
@@ -12578,7 +12578,7 @@ let mskEvents2025 = [
         place: "КП Спас-Каменка",
         type: "ROGAINE",
         coord: [56.142078, 37.467937],
-        reg: "https://orgeo.ru/event/37976",
+        orgeo: 37976,
         endReg: "2024-10-24 21:00"
     },
     {
@@ -12588,7 +12588,7 @@ let mskEvents2025 = [
         place: "Измайлово-запад (к северу от Авангарда)",
         type: "ORIENT",
         coord: [55.767185, 37.769794],
-        reg: "https://orgeo.ru/event/37285",
+        orgeo: 37285,
         endReg: "2024-10-25 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37285_5eb93bba0f.pdf"
     },
@@ -12600,7 +12600,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "традиционная эстафета золотая осень",
         coord: [55.734364, 37.799568],
-        reg: "https://orgeo.ru/event/37369",
+        orgeo: 37369,
         endReg: "2024-10-26 20:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -12612,7 +12612,7 @@ let mskEvents2025 = [
         place: "Парк 850летия Москвы",
         type: "ORIENT",
         coord: [55.641983, 37.742996],
-        reg: "https://orgeo.ru/event/38918",
+        orgeo: 38918,
         endReg: "2024-10-31"
     },
     {
@@ -12623,7 +12623,7 @@ let mskEvents2025 = [
         place: "парк Дубки",
         type: "ORIENT",
         coord: [55.894257, 37.417496],
-        reg: "https://orgeo.ru/event/38681",
+        orgeo: 38681,
         endReg: "2024-10-28 23:55"
     },
     {
@@ -12633,7 +12633,7 @@ let mskEvents2025 = [
         place: "Подтрибунное помещение кампуса МГУ",
         type: "ORIENT",
         coord: [55.70129, 37.537113],
-        reg: "https://orgeo.ru/event/38870",
+        orgeo: 38870,
         endReg: "2024-10-31 23:55"
     },
     {
@@ -12643,7 +12643,7 @@ let mskEvents2025 = [
         place: "Лесопарк у Смоленского храма",
         type: "ORIENT",
         coord: [56.754951, 37.151287],
-        reg: "https://orgeo.ru/event/38961",
+        orgeo: 38961,
         endReg: "2024-11-02 16:00"
     },
     {
@@ -12654,7 +12654,7 @@ let mskEvents2025 = [
         place: "Дендропарк",
         type: "ORIENT",
         coord: [55.60078, 37.672009],
-        reg: "https://orgeo.ru/event/37355",
+        orgeo: 37355,
         endReg: "2024-11-02 21:40",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12666,7 +12666,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2024",
         coord: [55.664692, 37.847237],
-        reg: "https://orgeo.ru/event/37319",
+        orgeo: 37319,
         endReg: "2024-11-03 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37319_2b6fea89db.pdf"
     },
@@ -12678,7 +12678,7 @@ let mskEvents2025 = [
         place: "Коломенское (городошная площадка)",
         type: "ORIENT",
         coord: [55.651859, 37.660843],
-        reg: "https://orgeo.ru/event/38971",
+        orgeo: 38971,
         endReg: "2024-11-06 23:55"
     },
     {
@@ -12689,7 +12689,7 @@ let mskEvents2025 = [
         place: "Хорлово",
         type: "ORIENT",
         coord: [55.34055, 38.79249],
-        reg: "https://orgeo.ru/event/32006",
+        orgeo: 32006,
         endReg: "2024-11-07 23:55",
         bulletin: "https://forestadventure.ru/bno2024-info/",
         o_gps: 21055,
@@ -12713,7 +12713,7 @@ let mskEvents2025 = [
         place: "Исторический парк им. К.А. Тимирязева",
         type: "ORIENT",
         coord: [55.831882, 37.54422],
-        reg: "https://orgeo.ru/event/38872",
+        orgeo: 38872,
         endReg: "2024-11-06 23:55"
     },
     {
@@ -12723,7 +12723,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Заречье",
         type: "ORIENT",
         coord: [55.689674, 37.77504],
-        reg: "https://orgeo.ru/event/37356",
+        orgeo: 37356,
         endReg: "2024-11-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12734,7 +12734,7 @@ let mskEvents2025 = [
         place: "Сквер за Терминалом В",
         type: "ORIENT",
         coord: [56.735119, 37.160091],
-        reg: "https://orgeo.ru/event/38882",
+        orgeo: 38882,
         endReg: "2024-11-07 20:00"
     },
     {
@@ -12745,7 +12745,7 @@ let mskEvents2025 = [
         place: "Битцевский лес (угол Рокотова поле)",
         type: "ORIENT",
         coord: [55.610786, 37.557899],
-        reg: "https://orgeo.ru/event/37357",
+        orgeo: 37357,
         endReg: "2024-11-09 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12757,7 +12757,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн юбилейный",
         coord: [55.610786, 37.557899],
-        reg: "https://orgeo.ru/event/38640",
+        orgeo: 38640,
         endReg: "2024-11-09 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12769,7 +12769,7 @@ let mskEvents2025 = [
         place: "Терлецкий парк (южная парковка)",
         type: "ORIENT",
         coord: [55.760605, 37.807945],
-        reg: "https://orgeo.ru/event/39115",
+        orgeo: 39115,
         endReg: "2024-11-14 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?pli=1&gid=0#gid=0"
     },
@@ -12780,7 +12780,7 @@ let mskEvents2025 = [
         place: "Битцевский лес( Балаклавский)",
         type: "ORIENT",
         coord: [55.647636, 37.569336],
-        reg: "https://orgeo.ru/event/38562"
+        orgeo: 38562
     },
     {
         id: 'MSK_20241116_2',
@@ -12789,7 +12789,7 @@ let mskEvents2025 = [
         place: "Сосновка - полянка",
         type: "ORIENT",
         coord: [55.760006, 37.398121],
-        reg: "https://orgeo.ru/event/37358",
+        orgeo: 37358,
         endReg: "2024-11-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12800,7 +12800,7 @@ let mskEvents2025 = [
         place: "Лисьи горки, парк \"Сказка\"",
         type: "ORIENT",
         coord: [55.610119, 40.691532],
-        reg: "https://orgeo.ru/event/38354",
+        orgeo: 38354,
         endReg: "2024-11-11 21:00",
         bulletin: "https://orgeo.ru/files/event/file/38354_0c9d0e7d74.pdf"
     },
@@ -12811,7 +12811,7 @@ let mskEvents2025 = [
         place: "Серпухов,д.Лужки, сан. Лесная опушка",
         type: "ORIENT",
         coord: [54.873566, 37.517914],
-        reg: "https://orgeo.ru/event/39022",
+        orgeo: 39022,
         endReg: "2024-11-13 23:55",
         bulletin: "https://orgeo.ru/files/event/file/39022_838492e6dc.pdf"
     },
@@ -12823,7 +12823,7 @@ let mskEvents2025 = [
         place: "парк Ходынское поле",
         type: "ORIENT",
         coord: [55.78677, 37.530262],
-        reg: "https://orgeo.ru/event/37359",
+        orgeo: 37359,
         endReg: "2024-11-16 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12835,7 +12835,7 @@ let mskEvents2025 = [
         place: "Сосновка. Лыжная база",
         type: "ORIENT",
         coord: [55.762096, 37.402733],
-        reg: "https://orgeo.ru/event/38588",
+        orgeo: 38588,
         endReg: "2024-11-14 23:55",
         bulletin: "https://docs.google.com/document/d/1vzHKr4wAqKrsuzCEnfEc_cxfsF0zhPOa-Tjah-1j1us/edit?usp=sharing"
     },
@@ -12846,7 +12846,7 @@ let mskEvents2025 = [
         place: "Поляна у старого лесничества",
         type: "ROGAINE",
         coord: [55.634151, 37.90107],
-        reg: "https://orgeo.ru/event/32564",
+        orgeo: 32564,
         endReg: "2024-11-15 00:00"
     },
     {
@@ -12857,7 +12857,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайлово (северо-восток у гаражей)",
         type: "ORIENT",
         coord: [55.787674, 37.762939],
-        reg: "https://orgeo.ru/event/39254",
+        orgeo: 39254,
         endReg: "2024-11-21 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?pli=1&gid=0#gid=0"
     },
@@ -12868,7 +12868,7 @@ let mskEvents2025 = [
         place: "Белая Дача (м. Котельники)",
         type: "ORIENT",
         coord: [55.674133, 37.848701],
-        reg: "https://orgeo.ru/event/37360",
+        orgeo: 37360,
         endReg: "2024-11-22 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12879,7 +12879,7 @@ let mskEvents2025 = [
         place: "яма \"Черепахи\", Протвино",
         type: "ORIENT",
         coord: [54.864601, 37.237343],
-        reg: "https://orgeo.ru/event/39255",
+        orgeo: 39255,
         endReg: "2024-11-19 23:55"
     },
     {
@@ -12889,7 +12889,7 @@ let mskEvents2025 = [
         place: "ЧПНТ",
         type: "ORIENT",
         coord: [55.804382, 37.736427],
-        reg: "https://orgeo.ru/event/39249",
+        orgeo: 39249,
         endReg: "2024-11-23 21:00"
     },
     {
@@ -12900,7 +12900,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/37361",
+        orgeo: 37361,
         endReg: "2024-11-23 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12911,7 +12911,7 @@ let mskEvents2025 = [
         place: "Лагерь Дружба - г. Москва, поселение Фил",
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
-        reg: "https://orgeo.ru/event/38689",
+        orgeo: 38689,
         endReg: "2024-11-20 23:55"
     },
     {
@@ -12922,7 +12922,7 @@ let mskEvents2025 = [
         place: "Кусково (южная парковка)",
         type: "ORIENT",
         coord: [55.726025, 37.792412],
-        reg: "https://orgeo.ru/event/39361",
+        orgeo: 39361,
         endReg: "2024-11-28 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/"
     },
@@ -12934,7 +12934,7 @@ let mskEvents2025 = [
         place: "Подосинки",
         type: "ORIENT",
         coord: [55.572006, 38.823444],
-        reg: "https://orgeo.ru/event/39085"
+        orgeo: 39085
     },
     {
         id: 'MSK_20241130_2',
@@ -12944,7 +12944,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/37362",
+        orgeo: 37362,
         endReg: "2024-11-29 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
@@ -12957,7 +12957,7 @@ let mskEvents2025 = [
         fmt: "2",
         o_gps: 21199,
         coord: [55.418228, 37.41843],
-        reg: "https://orgeo.ru/event/39281",
+        orgeo: 39281,
         endReg: "2024-11-28 23:55",
         bulletin: "https://orgeo.ru/files/event/file/39281_cb9309fdc7.pdf",
         map: 'schapovo_rogaine_2024'
@@ -12969,7 +12969,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/37370",
+        orgeo: 37370,
         endReg: "2024-11-30 21:45",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         o_gps: 21220
@@ -12982,7 +12982,7 @@ let mskEvents2025 = [
         place: "Кусково (парковка у пл. Кусково)",
         type: "ORIENT",
         coord: [55.739456, 37.79575],
-        reg: "https://orgeo.ru/event/39511",
+        orgeo: 39511,
         endReg: "2024-12-05 23:55"
     },
     {
@@ -12992,7 +12992,7 @@ let mskEvents2025 = [
         place: "парк 50-ти летия Октября",
         type: "ORIENT",
         coord: [55.061741, 38.76712],
-        reg: "https://orgeo.ru/event/39569",
+        orgeo: 39569,
         endReg: "2024-12-06 23:00"
     },
     {
@@ -13004,7 +13004,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "московский нанорогейн 2024",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/37320",
+        orgeo: 37320,
         endReg: "2024-12-06 21:00",
         bulletin: "https://orgeo.ru/files/event/file/37320_fcab3b503c.pdf"
     },
@@ -13015,7 +13015,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайловский",
         type: "ORIENT",
         coord: [55.773506, 37.749226],
-        reg: "https://orgeo.ru/event/39506",
+        orgeo: 39506,
         endReg: "2024-12-05 23:55",
         bulletin: "https://orgeo.ru/files/event/file/39506_9012e3f299.pdf"
     },
@@ -13027,7 +13027,7 @@ let mskEvents2025 = [
         place: "Измайлово (парковка у Авангарда)",
         type: "ORIENT",
         coord: [55.76355, 37.770485],
-        reg: "https://orgeo.ru/event/39650",
+        orgeo: 39650,
         endReg: "2024-12-12 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         o_gps: 21256
@@ -13039,7 +13039,7 @@ let mskEvents2025 = [
         place: "Набережная Менделеева",
         type: "ORIENT",
         coord: [56.749069, 37.186905],
-        reg: "https://orgeo.ru/event/39672",
+        orgeo: 39672,
         endReg: "2024-12-13 16:00"
     },
     {
@@ -13049,7 +13049,7 @@ let mskEvents2025 = [
         place: "Орехово-Борисово (пруды)",
         type: "ORIENT",
         coord: [55.628941, 37.723629],
-        reg: "https://orgeo.ru/event/37371",
+        orgeo: 37371,
         endReg: "2024-12-13 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -13061,7 +13061,7 @@ let mskEvents2025 = [
         place: "Парк Шкулева (беседка у метро)",
         type: "ORIENT",
         coord: [55.690384, 37.750771],
-        reg: "https://orgeo.ru/event/37372",
+        orgeo: 37372,
         endReg: "2024-12-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -13073,7 +13073,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/39651",
+        orgeo: 39651,
         endReg: "2024-12-19 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -13084,7 +13084,7 @@ let mskEvents2025 = [
         place: "Парк Авиастроителей",
         type: "SKI",
         coord: [56.752693, 37.127213],
-        reg: "https://orgeo.ru/event/39717",
+        orgeo: 39717,
         endReg: "2024-12-18 20:00"
     },
     {
@@ -13094,7 +13094,7 @@ let mskEvents2025 = [
         place: "Парк Дружбы (на спортплощадках)",
         type: "ORIENT",
         coord: [55.855244, 37.485722],
-        reg: "https://orgeo.ru/event/37373",
+        orgeo: 37373,
         endReg: "2024-12-20 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -13105,7 +13105,7 @@ let mskEvents2025 = [
         place: "Стадион Ромашково, Лыжная база/кафе",
         type: "ORIENT",
         coord: [55.734337, 37.355148],
-        reg: "https://orgeo.ru/event/39728",
+        orgeo: 39728,
         endReg: "2024-12-19 23:55"
     },
     {
@@ -13116,7 +13116,7 @@ let mskEvents2025 = [
         place: "Парк Садовники (Ю. Лужкова, сцена)",
         type: "ORIENT",
         coord: [55.66045, 37.651718],
-        reg: "https://orgeo.ru/event/37374",
+        orgeo: 37374,
         endReg: "2024-12-21 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -13127,7 +13127,7 @@ let mskEvents2025 = [
         place: "Битцевский лес",
         type: "ORIENT",
         coord: [55.647491, 37.56897],
-        reg: "https://orgeo.ru/event/39971",
+        orgeo: 39971,
         endReg: "2024-12-25 12:00"
     },
     {
@@ -13138,7 +13138,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (на заправке)",
         type: "ORIENT",
         coord: [55.778614, 37.440727],
-        reg: "https://orgeo.ru/event/39652",
+        orgeo: 39652,
         endReg: "2024-12-26 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -13149,7 +13149,7 @@ let mskEvents2025 = [
         place: "ГБОУ Школа №1539",
         type: "ORIENT",
         coord: [55.80698, 37.6418],
-        reg: "https://orgeo.ru/event/39958",
+        orgeo: 39958,
         endReg: "2024-12-28 00:00"
     },
     {
@@ -13160,7 +13160,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "общий старт",
         coord: [55.055878, 38.740265],
-        reg: "https://orgeo.ru/event/40042",
+        orgeo: 40042,
         endReg: "2024-12-29 18:00"
     },
     {
@@ -13171,7 +13171,7 @@ let mskEvents2025 = [
         place: "Измайлово, Высохший Пруд",
         type: "ORIENT",
         coord: [55.782497, 37.767963],
-        reg: "https://orgeo.ru/event/40174",
+        orgeo: 40174,
         endReg: "2024-12-31 20:00",
         bulletin: "https://telegra.ph/Informacionnyj-Byulleten-Novogodnej-O-Nochi-12-30"
     },
@@ -13184,7 +13184,7 @@ let mskEvents2025 = [
         fmt: "кросс-комбинация",
         coord: [55.769528, 37.93502],
         link: "https://moscompass.ru/news/more.php?id=5992",
-        reg: "https://orgeo.ru/event/40006",
+        orgeo: 40006,
         endReg: "2025-01-02 21:00",
         res: "http://o-mephi.net/cup/prot/novnoch2025_.htm",
         owner: "CLEVER_MSK",
@@ -13201,7 +13201,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.650002, 37.73946],
         link: "http://moscompass.ru/news/more.php?id=5974",
-        reg: "https://orgeo.ru/event/40232",
+        orgeo: 40232,
         endReg: "2025-01-09 23:55",
         res: "http://o-mephi.net/cup/prot/NT2024_10_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -13216,7 +13216,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.723812, 37.800776],
         link: "http://moscompass.ru/news/more.php?id=5974",
-        reg: "https://orgeo.ru/event/40464",
+        orgeo: 40464,
         res: "http://o-mephi.net/cup/prot/NT2024_11_.htm",
         photo: "https://vk.com/albums-78257998"
     },
@@ -13230,7 +13230,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.763574, 37.770484],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/40507",
+        orgeo: 40507,
         endReg: "2025-01-17 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_1_.htm",
         owner: "CLEVER_MSK",
@@ -13245,7 +13245,7 @@ let mskEvents2025 = [
         place: "Тур-Клуб",
         type: "ORIENT",
         coord: [55.079048, 38.756603],
-        reg: "https://orgeo.ru/event/40377",
+        orgeo: 40377,
         endReg: "2025-01-17 21:00"
     },
     {
@@ -13258,7 +13258,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.736286, 37.818758],
         link: "http://moscompass.ru/news/more.php?id=5974",
-        reg: "https://orgeo.ru/event/40687",
+        orgeo: 40687,
         endReg: "2025-01-23 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://o-mephi.net/cup/prot/NT2024_12_.htm",
@@ -13274,7 +13274,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "маркированная трасса, лонг",
         coord: [55.734337, 37.355148],
-        reg: "https://orgeo.ru/event/40172",
+        orgeo: 40172,
         bulletin: "https://docs.google.com/document/d/1Ytfrr-tsJYjARt-XlhTJ7LpGzYooAJfa6zPvN_GRc7U"
     },
     {
@@ -13287,7 +13287,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.691116, 37.806925],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/40685",
+        orgeo: 40685,
         endReg: "2025-01-25 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_2_.htm",
@@ -13303,7 +13303,7 @@ let mskEvents2025 = [
         place: "Рождественка",
         type: "ORIENT",
         coord: [55.166752, 38.811684],
-        reg: "https://orgeo.ru/event/40376",
+        orgeo: 40376,
         endReg: "2025-01-24 22:00",
         o_gps: 21488
     },
@@ -13317,7 +13317,7 @@ let mskEvents2025 = [
         fmt: "ЛГ эст. 4 этапа",
         coord: [55.652843, 37.779896],
         link: "https://moscompass.ru/news/more.php?id=6004",
-        reg: "https://orgeo.ru/event/40257",
+        orgeo: 40257,
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Gorunov_2025W_.htm",
         owner: "CLEVER_MSK",
@@ -13332,7 +13332,7 @@ let mskEvents2025 = [
         fmt: "нелыжная многодневка",
         type: "ORIENT",
         coord: [55.649727, 37.586727],
-        reg: "https://orgeo.ru/event/40990",
+        orgeo: 40990,
         endReg: "2025-01-31 02:00"
     },
     {
@@ -13344,7 +13344,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "ЛГ общий старт",
         coord: [55.862553, 37.41289],
-        reg: "https://orgeo.ru/event/40340",
+        orgeo: 40340,
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://celestia.su/ol",
         owner: "CLEVER_MSK",
@@ -13361,7 +13361,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.776332, 37.355835],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/40906",
+        orgeo: 40906,
         endReg: "2025-02-01 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_3_.htm",
         owner: "CLEVER_MSK",
@@ -13378,7 +13378,7 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, гандикап, лг - классика",
         coord: [55.785049, 37.940483],
-        reg: "https://orgeo.ru/event/40341",
+        orgeo: 40341,
         res: "http://celestia.su/ol",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         photo: "https://vk.com/albums-78257998"
@@ -13393,7 +13393,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.615955, 37.532154],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/41059",
+        orgeo: 41059,
         endReg: "2025-02-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_4_.htm",
@@ -13411,7 +13411,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.77966, 37.445883],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/41058",
+        orgeo: 41058,
         endReg: "2025-02-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_5_.htm",
@@ -13427,7 +13427,7 @@ let mskEvents2025 = [
         place: "МОУ Рождественская СОШ",
         type: "ORIENT",
         coord: [55.939411, 36.719227],
-        reg: "https://orgeo.ru/event/41360",
+        orgeo: 41360,
         endReg: "2025-02-13 01:05"
     },
     {
@@ -13453,7 +13453,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.738749, 37.393412],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/41248",
+        orgeo: 41248,
         endReg: "2025-02-14 22:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_6_.htm",
         owner: "CLEVER_MSK",
@@ -13468,7 +13468,7 @@ let mskEvents2025 = [
         place: "ул.Маршала Тимошенко, д.1",
         type: "SKI",
         coord: [55.742252, 37.391785],
-        reg: "https://orgeo.ru/event/40142",
+        orgeo: 40142,
         endReg: "2025-02-13 23:55",
         bulletin: "https://docs.google.com/document/d/1eQjRWCQFOBSe66RDTNhYSFkYf2UlUVGvXezbocJgq8Q/edit?usp=sharing"
     },
@@ -13482,7 +13482,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.763574, 37.770484],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/41247",
+        orgeo: 41247,
         endReg: "2025-02-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_7_.htm",
@@ -13498,7 +13498,7 @@ let mskEvents2025 = [
         place: "мкр. Северное Чертаново",
         type: "ORIENT",
         coord: [55.638512, 37.596222],
-        reg: "https://orgeo.ru/event/41321",
+        orgeo: 41321,
         endReg: "2025-02-15 18:30"
     },
     {
@@ -13508,7 +13508,7 @@ let mskEvents2025 = [
         place: "Всехсвятская роща",
         type: "ORIENT",
         coord: [55.809696, 37.485008],
-        reg: "https://orgeo.ru/event/41445",
+        orgeo: 41445,
         endReg: "2025-02-19 15:00"
     },
     {
@@ -13521,7 +13521,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.618997, 37.580691],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/41384",
+        orgeo: 41384,
         endReg: "2025-02-21 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_8_.htm",
         owner: "CLEVER_MSK",
@@ -13537,7 +13537,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [55.800713, 37.072292],
-        reg: "https://orgeo.ru/event/41503",
+        orgeo: 41503,
         endReg: "2025-02-20 23:55"
     },
     {
@@ -13547,7 +13547,7 @@ let mskEvents2025 = [
         place: "Раменское, ул. Советская д.36",
         type: "ORIENT",
         coord: [55.569538, 38.228806],
-        reg: "https://orgeo.ru/event/41267",
+        orgeo: 41267,
         endReg: "2025-02-21 20:00"
     },
     {
@@ -13557,7 +13557,7 @@ let mskEvents2025 = [
         place: "Университет Дубна",
         type: "ORIENT",
         coord: [56.740879, 37.222977],
-        reg: "https://orgeo.ru/event/41322",
+        orgeo: 41322,
         endReg: "2025-02-21 18:00"
     },
     {
@@ -13567,7 +13567,7 @@ let mskEvents2025 = [
         place: "Университет Дубна",
         type: "ORIENT",
         coord: [56.740879, 37.222977],
-        reg: "https://orgeo.ru/event/40808",
+        orgeo: 40808,
         endReg: "2025-02-20 17:00"
     },
     {
@@ -13577,7 +13577,7 @@ let mskEvents2025 = [
         place: "Преображенское, Горка",
         type: "ORIENT",
         coord: [55.80217, 37.720074],
-        reg: "https://orgeo.ru/event/40842",
+        orgeo: 40842,
         endReg: "2025-02-22 22:00"
     },
     {
@@ -13587,7 +13587,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: ["https://orgeo.ru/event/41426","https://orgeo.ru/event/41427"],
+        orgeo: [41426, 41427],
         bulletin: "https://docs.google.com/document/d/1SOaSRrCPiqSwUwYulYnvYfb4VbzLG7ONHQqARjMoisk/edit?usp=sharing",
         endReg: "2025-02-20 23:55"
     },
@@ -13598,7 +13598,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/41429",
+        orgeo: 41429,
         endReg: "2025-02-21 23:55",
         bulletin: "https://docs.google.com/document/d/14uVuiidJqIbWrGPhTCXViYWog5DzJue3Hwu84zMgsL4/edit?usp=sharing"
     },
@@ -13610,7 +13610,7 @@ let mskEvents2025 = [
         place: "Щукинский парк",
         type: "ORIENT",
         coord: [55.807827, 37.467091],
-        reg: "https://orgeo.ru/event/41657",
+        orgeo: 41657,
         endReg: "2025-02-27 15:00",
         bulletin: "https://docs.google.com/document/d/1Vuggip3BTFlz9mjn4GsbqlZiIhYJ9_jwGDTC6JsydUE/edit?tab=t.0"
     },
@@ -13624,7 +13624,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.631605, 37.742981],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41558",
+        orgeo: 41558,
         endReg: "2025-02-28 22:15",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_1_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -13639,7 +13639,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.855258, 37.485581],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41559",
+        orgeo: 41559,
         endReg: "2025-03-01 21:50",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_2_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -13653,7 +13653,7 @@ let mskEvents2025 = [
         place: "Строгино, стадион Янтарь, спортплощадка",
         type: "ORIENT",
         coord: [55.799381, 37.411983],
-        reg: "https://orgeo.ru/event/41838",
+        orgeo: 41838,
         endReg: "2025-03-06 15:00",
         bulletin: "https://docs.google.com/document/d/1qWHZ6c5puiZ-OhVPWazyC27VdLnEvf23qTSwwO3pmhQ/edit?tab=t.0"
     },
@@ -13678,7 +13678,7 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
-        reg: "https://orgeo.ru/event/41561",
+        orgeo: 41561,
         endReg: "2025-03-07 19:15"
     },
     {
@@ -13691,7 +13691,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.654224, 37.749783],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41560",
+        orgeo: 41560,
         endReg: "2025-03-08 21:00",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_3_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -13705,7 +13705,7 @@ let mskEvents2025 = [
         place: "Строгино Исаковского 27 спортплощадка",
         type: "ORIENT",
         coord: [55.809738, 37.418972],
-        reg: "https://orgeo.ru/event/42037",
+        orgeo: 42037,
         endReg: "2025-03-13 15:00",
         bulletin: "https://docs.google.com/document/d/1hDd03In0W2WT0HdgZds0qmE7Hp6URDz1GMpcsv83_Ps/edit?tab=t.0"
     },
@@ -13716,7 +13716,7 @@ let mskEvents2025 = [
         place: "Вешняки (Лотос)",
         type: "ORIENT",
         coord: [55.726086, 37.814587],
-        reg: "https://orgeo.ru/event/42047",
+        orgeo: 42047,
         endReg: "2025-03-13 19:00",
         bulletin: "https://orgeo.ru/files/event/file/42047_6576f2c189.pdf"
     },
@@ -13730,7 +13730,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.706536, 37.464763],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41860",
+        orgeo: 41860,
         endReg: "2025-03-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_4_.htm",
@@ -13747,7 +13747,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.709654, 37.404053],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41861",
+        orgeo: 41861,
         endReg: "2025-03-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_5_.htm",
@@ -13760,7 +13760,7 @@ let mskEvents2025 = [
         place: "Десятка",
         type: "ORIENT",
         coord: [55.936447, 38.064049],
-        reg: "https://orgeo.ru/event/41782",
+        orgeo: 41782,
         endReg: "2025-03-14 23:50"
     },
     {
@@ -13770,7 +13770,7 @@ let mskEvents2025 = [
         place: "Колычёво микрорайон",
         type: "ORIENT",
         coord: [55.061043, 38.750797],
-        reg: "https://orgeo.ru/event/41993",
+        orgeo: 41993,
         endReg: "2025-03-15 10:00"
     },
     {
@@ -13781,7 +13781,7 @@ let mskEvents2025 = [
         place: "Строгино Исаковского 6 спортплощадка",
         type: "ORIENT",
         coord: [55.817726, 37.407211],
-        reg: "https://orgeo.ru/event/42230",
+        orgeo: 42230,
         endReg: "2025-03-20 15:00",
         bulletin: "https://docs.google.com/document/d/1EVglJgXex-nnluT4VaiEjjsgyAmXbkRpa0rn-QlzVmE/edit?usp=sharing"
     },
@@ -13795,7 +13795,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.650279, 37.739296],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41863",
+        orgeo: 41863,
         endReg: "2025-03-21 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_6_.htm",
@@ -13810,7 +13810,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт с 12:00. финиш до 14:30",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/42053",
+        orgeo: 42053,
         endReg: "2025-03-20 23:55",
         bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -13824,7 +13824,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.765845, 37.478984],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41862",
+        orgeo: 41862,
         endReg: "2025-03-22 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_7_.htm",
@@ -13838,7 +13838,7 @@ let mskEvents2025 = [
         place: "Лесопарк Чёрная речка",
         type: "ORIENT",
         coord: [56.738514, 37.176743],
-        reg: "https://orgeo.ru/event/42202",
+        orgeo: 42202,
         endReg: "2025-03-21 22:00"
     },
     {
@@ -13848,7 +13848,7 @@ let mskEvents2025 = [
         place: "Вешняки (юг, у пруда)",
         type: "ORIENT",
         coord: [55.723766, 37.804672],
-        reg: "https://orgeo.ru/event/42324",
+        orgeo: 42324,
         endReg: "2025-03-22 23:55"
     },
     {
@@ -13859,7 +13859,7 @@ let mskEvents2025 = [
         place: "Строгино, стадион Янтарь, спортплощадка",
         type: "ORIENT",
         coord: [55.799381, 37.411983],
-        reg: "https://orgeo.ru/event/42390",
+        orgeo: 42390,
         endReg: "2025-03-27 15:00",
         bulletin: "https://docs.google.com/document/d/170xsAqJwiW6JFUd6x__VttNaTEzg0yr-78BGdqxbsH0/edit?usp=sharing"
     },
@@ -13873,7 +13873,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.892351, 37.651682],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41864",
+        orgeo: 41864,
         endReg: "2025-03-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_8_.htm",
@@ -13887,7 +13887,7 @@ let mskEvents2025 = [
         place: "Южное Чертаново (поле)",
         type: "ORIENT",
         coord: [55.599239, 37.579716],
-        reg: "https://orgeo.ru/event/42517",
+        orgeo: 42517,
         endReg: "2025-03-28 23:55"
     },
     {
@@ -13900,7 +13900,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.634823, 37.591284],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41865",
+        orgeo: 41865,
         endReg: "2025-03-29 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_9_.htm",
@@ -13914,7 +13914,7 @@ let mskEvents2025 = [
         place: "Чернавка (центр)",
         type: "ORIENT",
         coord: [55.573555, 38.234238],
-        reg: "https://orgeo.ru/event/42421",
+        orgeo: 42421,
         endReg: "2025-03-28 23:55"
     },
     {
@@ -13925,7 +13925,7 @@ let mskEvents2025 = [
         place: "Крылатское",
         type: "ORIENT",
         coord: [55.77132, 37.413094],
-        reg: "https://orgeo.ru/event/39784",
+        orgeo: 39784,
         endReg: "2025-03-28 23:55",
         bulletin: "https://docs.google.com/document/d/1gy3KbP970r3DgZITs1lyFwppBA-OhgbyvolqegmZuMc/edit?usp=sharing"
     },
@@ -13937,7 +13937,7 @@ let mskEvents2025 = [
         place: "Жулебино - ММ-2",
         type: "ORIENT",
         coord: [55.695015, 37.842514],
-        reg: "https://orgeo.ru/event/39675"
+        orgeo: 39675
     },
     {
         id: 'MSK_20250403_1',
@@ -13947,7 +13947,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/39676"
+        orgeo: 39676
     },
     {
         id: 'MSK_20250405_1',
@@ -13959,7 +13959,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт (City Race)",
         coord: [55.618533, 37.530857],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41866",
+        orgeo: 41866,
         endReg: "2025-04-04 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_10_.htm",
@@ -13973,7 +13973,7 @@ let mskEvents2025 = [
         place: "Ёлкино, N 55.29915° E 38.85375°",
         type: "ROGAINE",
         coord: [55.299088, 38.853951],
-        reg: "https://orgeo.ru/event/41788",
+        orgeo: 41788,
         endReg: "2025-04-03 23:55",
         bulletin: "https://orgeo.ru/files/event/file/41788_01dc6792db.pdf"
     },
@@ -13984,7 +13984,7 @@ let mskEvents2025 = [
         place: "Истра Полево Юг",
         type: "ORIENT",
         coord: [55.902313, 36.877026],
-        reg: "https://orgeo.ru/event/42062",
+        orgeo: 42062,
         endReg: "2025-04-04 09:00",
         bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -14010,7 +14010,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/42549"
+        orgeo: 42549
     },
     {
         id: 'MSK_20250410_1',
@@ -14020,7 +14020,7 @@ let mskEvents2025 = [
         place: "Белая Дача (м. Котельники)",
         type: "ORIENT",
         coord: [55.674133, 37.848701],
-        reg: "https://orgeo.ru/event/42550"
+        orgeo: 42550
     },
     {
         id: 'MSK_20250412_1',
@@ -14032,7 +14032,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [54.86264, 38.124473],
         link: "https://moscompass.ru/news/more.php?id=6031",
-        reg: "https://orgeo.ru/event/42183",
+        orgeo: 42183,
         endReg: "2025-04-11 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_1_.htm",
@@ -14047,7 +14047,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "микророгейн 40 старт общий 13:00. финиш до 13:40",
         coord: [55.913654, 36.872025],
-        reg: "https://orgeo.ru/event/42063",
+        orgeo: 42063,
         endReg: "2025-04-11 08:00",
         bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -14058,7 +14058,7 @@ let mskEvents2025 = [
         place: "Тимирязевский лесопарк (ул. Пасечная)",
         type: "ORIENT",
         coord: [55.823952, 37.539909],
-        reg: "https://orgeo.ru/event/42732",
+        orgeo: 42732,
         endReg: "2025-04-09 23:55"
     },
     {
@@ -14068,7 +14068,7 @@ let mskEvents2025 = [
         place: "Сквер по адресу: Новинский бульвар, 18А",
         type: "ORIENT",
         coord: [55.754276, 37.585926],
-        reg: "https://orgeo.ru/event/40290",
+        orgeo: 40290,
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
     {
@@ -14078,7 +14078,7 @@ let mskEvents2025 = [
         place: "Холодово (Стрелка)",
         type: "ORIENT",
         coord: [55.59243, 38.214748],
-        reg: "https://orgeo.ru/event/42834",
+        orgeo: 42834,
         endReg: "2025-04-11 23:55"
     },
     {
@@ -14088,7 +14088,7 @@ let mskEvents2025 = [
         place: "Лес за администрацией Дубны",
         type: "ORIENT",
         coord: [56.750454, 37.205425],
-        reg: "https://orgeo.ru/event/42674",
+        orgeo: 42674,
         endReg: "2025-04-10 20:00"
     },
     {
@@ -14099,7 +14099,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "дистанция кросс - выбор",
         coord: [55.068726, 38.860435],
-        reg: "https://orgeo.ru/event/43033",
+        orgeo: 43033,
         endReg: "2025-04-13 12:00"
     },
     {
@@ -14109,7 +14109,7 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/42346",
+        orgeo: 42346,
         endReg: "2025-04-09 23:50",
         bulletin: "https://orgeo.ru/files/event/file/42346_88b4eb01a0.pdf"
     },
@@ -14120,7 +14120,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ROGAINE",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/42178",
+        orgeo: 42178,
         endReg: "2025-04-10 23:55",
         bulletin: "https://docs.google.com/document/d/1Ma0waohA7qol-80S3sBoKw9frfOBuyi1MyMOoyAr7JA/edit?usp=sharing"
     },
@@ -14131,7 +14131,7 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
-        reg: "https://orgeo.ru/event/42329",
+        orgeo: 42329,
         endReg: "2025-04-09 23:55"
     },
     {
@@ -14142,7 +14142,7 @@ let mskEvents2025 = [
         place: "Белая Дача (м. Котельники)",
         type: "ORIENT",
         coord: [55.674133, 37.848701],
-        reg: "https://orgeo.ru/event/42551"
+        orgeo: 42551
     },
     {
         id: 'MSK_20250417_1',
@@ -14152,7 +14152,7 @@ let mskEvents2025 = [
         place: "Кузьминки (склон Шибаевского пруда)",
         type: "ORIENT",
         coord: [55.691963, 37.772358],
-        reg: "https://orgeo.ru/event/42573"
+        orgeo: 42573
     },
     {
         id: 'MSK_20250418_1',
@@ -14162,7 +14162,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "эстафета 3х участников",
         coord: [55.068726, 38.860435],
-        reg: "https://orgeo.ru/event/42636",
+        orgeo: 42636,
         endReg: "2025-04-15 23:00"
     },
     {
@@ -14174,7 +14174,7 @@ let mskEvents2025 = [
         fmt: "City Race",
         coord: [55.769581, 37.651557],
         link: "https://moscompass.ru/news/more.php?id=6029",
-        reg: "https://orgeo.ru/event/41855",
+        orgeo: 41855,
         endReg: "2025-04-18 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MCR_2025_.htm",
@@ -14189,7 +14189,7 @@ let mskEvents2025 = [
         name: "Радиалка: Весенний Азимут",
         place: "Красноармейск",
         type: "ORIENT",
-        reg: "https://orgeo.ru/event/42154",
+        orgeo: 42154,
         o_gps: 21835
     },
     {
@@ -14199,7 +14199,7 @@ let mskEvents2025 = [
         place: "Протвино, лесной стадион",
         type: "ORIENT",
         coord: [54.87225, 37.244984],
-        reg: "https://orgeo.ru/event/41417",
+        orgeo: 41417,
         endReg: "2025-04-18 16:00",
         bulletin: "https://orgeo.ru/files/event/file/41417_3326b3b496.pdf"
     },
@@ -14212,7 +14212,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство г. москвы по спортивному ориентированию, кросс - спринт, первенство города москвы, кросс - спринт, спринт финал",
         coord: [55.764282, 37.773182],
-        reg: "https://orgeo.ru/event/42631",
+        orgeo: 42631,
         endReg: "2025-04-16 23:55",
         bulletin: "https://docs.google.com/document/d/1f2m6mJBvqlnD3zdjEixluNmBJqoyBr4qSSG0rrPBOYk/edit?tab=t.0"
     },
@@ -14225,7 +14225,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чемпионат и первенство г. москвы по спортивному ориентированию, кросс - спринт - общий старт, чемпионат и первенство москвы по спортивному ориентированию, кросс - спринт - общий старт",
         coord: [55.989952, 37.216896],
-        reg: "https://orgeo.ru/event/42291",
+        orgeo: 42291,
         endReg: "2025-04-17 23:55",
         bulletin: "https://docs.google.com/document/d/1agq2-Umw0QSpWBuJUu6l5cgqfnGrxSI6mHm-Kos7T9M/edit?usp=sharing"
     },
@@ -14236,7 +14236,7 @@ let mskEvents2025 = [
         place: "МГТУ им. Баумана, амфитеатр",
         type: "ROGAINE",
         coord: [55.76683, 37.681431],
-        reg: "https://orgeo.ru/event/41852",
+        orgeo: 41852,
         endReg: "2025-04-18 00:20"
     },
     {
@@ -14247,7 +14247,7 @@ let mskEvents2025 = [
         place: "Рублево-восток (белый лес)",
         type: "ORIENT",
         coord: [55.773251, 37.377041],
-        reg: "https://orgeo.ru/event/42574"
+        orgeo: 42574
     },
     {
         id: 'MSK_20250423_1',
@@ -14257,7 +14257,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "контрольный тест - кросс",
         coord: [55.764282, 37.773182],
-        reg: "https://orgeo.ru/event/43838"
+        orgeo: 43838
     },
     {
         id: 'MSK_20250424_1',
@@ -14267,7 +14267,7 @@ let mskEvents2025 = [
         place: "Рублёво-запад (маленькая полянка)",
         type: "ORIENT",
         coord: [55.777512, 37.360821],
-        reg: "https://orgeo.ru/event/42575"
+        orgeo: 42575
     },
     {
         id: 'MSK_20250425_1',
@@ -14277,7 +14277,7 @@ let mskEvents2025 = [
         place: "парк Дубки",
         type: "ORIENT",
         coord: [55.894257, 37.417496],
-        reg: "https://orgeo.ru/event/43211",
+        orgeo: 43211,
         endReg: "2025-04-22 23:55"
     },
     {
@@ -14287,7 +14287,7 @@ let mskEvents2025 = [
         place: "Ротонда в сквере им.Калинина",
         type: "ORIENT",
         coord: [55.917709, 37.81805],
-        reg: "https://orgeo.ru/event/43288",
+        orgeo: 43288,
         endReg: "2025-04-25 18:00"
     },
     {
@@ -14298,7 +14298,7 @@ let mskEvents2025 = [
         place: "Лыткарино (Волкуша, бугор)",
         type: "ORIENT",
         coord: [55.600044, 37.90942],
-        reg: "https://orgeo.ru/event/43840",
+        orgeo: 43840,
         o_gps: {
             '26-М21Э': 22335,
             '26-М20/30': 22336,
@@ -14330,7 +14330,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/42576"
+        orgeo: 42576
     },
     {
         id: 'MSK_20250501_1',
@@ -14340,7 +14340,7 @@ let mskEvents2025 = [
         place: "Битцевский лес (метро Лесопарковая)",
         type: "ORIENT",
         coord: [55.586899, 37.577858],
-        reg: "https://orgeo.ru/event/41885",
+        orgeo: 41885,
         endReg: "2025-04-28 23:55",
         bulletin: "https://docs.google.com/document/d/1g1XK48VYOqFCq7FaucUPWNvsatCj8Ihzmg6VZJRs8r0"
     },
@@ -14364,7 +14364,7 @@ let mskEvents2025 = [
         place: "Чернавка (центр)",
         type: "ORIENT",
         coord: [55.573555, 38.234238],
-        reg: "https://orgeo.ru/event/43489",
+        orgeo: 43489,
         endReg: "2025-05-03 21:00"
     },
     {
@@ -14375,7 +14375,7 @@ let mskEvents2025 = [
         place: "Лысая гора",
         type: "ORIENT",
         coord: [55.802639, 37.44939],
-        reg: "https://orgeo.ru/event/43464",
+        orgeo: 43464,
         endReg: "2025-05-03 23:30",
         bulletin: "https://docs.google.com/document/d/1H1gHUgEcI_xnwpUkguLoDTq5FBlI1M_c9zjmZnYLPI0/edit?tab=t.0"
     },
@@ -14387,7 +14387,7 @@ let mskEvents2025 = [
         place: "Сосновка - полянка",
         type: "ORIENT",
         coord: [55.760006, 37.398121],
-        reg: "https://orgeo.ru/event/42817"
+        orgeo: 42817
     },
     {
         id: 'MSK_20250508_1',
@@ -14399,7 +14399,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41867",
+        orgeo: 41867,
         endReg: "2025-05-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_11_.htm",
@@ -14416,7 +14416,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "пролог 1. кросс - классика, д. отводное, пролог 2. кросс - классика, д. передельцы, финал. кросс - лонг, д. кельцы",
         coord: [54.862652, 39.946362],
-        reg: "https://orgeo.ru/event/40682",
+        orgeo: 40682,
         endReg: "2025-05-06 16:00",
         bulletin: "https://docs.google.com/document/d/1EJZREz1DW3LVzZW4DF2qRG7ZCsiDZIgc/edit?usp=sharing&ouid=115084233779881590793&rtpof=true&sd=true"
     },
@@ -14429,7 +14429,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.855258, 37.485581],
         link: "https://moscompass.ru/news/more.php?id=6052",
-        reg: "https://orgeo.ru/event/42204",
+        orgeo: 42204,
         endReg: "2025-05-08 21:30",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Den_Pobedi_2025_.htm",
@@ -14447,7 +14447,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.692331, 37.772246],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41869",
+        orgeo: 41869,
         endReg: "2025-05-09 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_12_.htm",
@@ -14459,7 +14459,7 @@ let mskEvents2025 = [
         name: 'Весенний Компот-рогейн',
         place: 'Ляпино',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/39743",
+        orgeo: 39743,
         o_gps: 22250,
         link: 'https://x-lite.run/sr2025',
         bulletin: ['https://docs.google.com/document/d/1ARJTLmGqXgMQQw68I_k-dsLLbYNwG6-YgtZPkf2gJo0/edit', 'https://docs.google.com/document/d/1rWAOz15rKMtH_zZ_5yi8_zYlXr6oq4VieNH9XoYzNU4/edit'],
@@ -14477,7 +14477,7 @@ let mskEvents2025 = [
         place: "Стадион МИЭТ",
         type: "ORIENT",
         coord: [55.985748, 37.209106],
-        reg: "https://orgeo.ru/event/43295",
+        orgeo: 43295,
         endReg: "2025-05-09 15:00",
         bulletin: "https://docs.google.com/document/d/1XK39tm0RneaAP_OwYtMqlhcgYKxA7yIj-OAtWdDI6sI/edit?usp=sharing"
     },
@@ -14489,7 +14489,7 @@ let mskEvents2025 = [
         place: "Стадион МИЭТ",
         type: "VELO",
         coord: [55.985748, 37.209106],
-        reg: "https://orgeo.ru/event/43580",
+        orgeo: 43580,
         endReg: "2025-05-09 15:00",
         bulletin: "https://docs.google.com/document/d/1SYhD2rYRzQSiH1HXNYPnrgQ7AkjLiSWEM5Gn9RPb5b4/edit?usp=sharing"
     },
@@ -14501,7 +14501,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес у Борщевика",
         type: "ORIENT",
         coord: [55.585289, 37.570236],
-        reg: "https://orgeo.ru/event/42818"
+        orgeo: 42818
     },
     {
         id: 'MSK_20250515_1',
@@ -14511,7 +14511,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес Беляево",
         type: "ORIENT",
         coord: [55.641228, 37.556114],
-        reg: "https://orgeo.ru/event/42819"
+        orgeo: 42819
     },
     {
         id: 'MSK_20250517_1',
@@ -14520,7 +14520,7 @@ let mskEvents2025 = [
         place: "Измайловский парк, эстрада солнечная",
         type: "ORIENT",
         coord: [55.774952, 37.7528],
-        reg: "https://orgeo.ru/event/41244"
+        orgeo: 41244
     },
     {
         id: 'MSK_20250517_2',
@@ -14529,7 +14529,7 @@ let mskEvents2025 = [
         place: "Измайловский парк, эстрада солнечная",
         type: "ROGAINE",
         coord: [55.774952, 37.7528],
-        reg: "https://orgeo.ru/event/43097"
+        orgeo: 43097
     },
     {
         id: 'MSK_20250518_1',
@@ -14539,7 +14539,7 @@ let mskEvents2025 = [
         place: "Осташово-парковка",
         type: "ORIENT",
         coord: [55.371471, 38.812851],
-        reg: "https://orgeo.ru/event/43179",
+        orgeo: 43179,
         endReg: "2025-05-15 23:55",
         bulletin: "https://docs.google.com/document/d/1NKM8Tn7XjrMH8efTXi0d_qT6URNYQHhENQeMo9C8-KE/edit?tab=t.0",
         o_gps: {
@@ -14555,7 +14555,7 @@ let mskEvents2025 = [
         place: "Осташово-парковка",
         type: "ORIENT",
         coord: [55.371471, 38.812851],
-        reg: "https://orgeo.ru/event/43951",
+        orgeo: 43951,
         endReg: "2025-05-18 00:00"
     },
     {
@@ -14566,7 +14566,7 @@ let mskEvents2025 = [
         place: "Ясенево (у моста)",
         type: "ORIENT",
         coord: [55.62772, 37.538666],
-        reg: "https://orgeo.ru/event/42820"
+        orgeo: 42820
     },
     {
         id: 'MSK_20250522_1',
@@ -14576,7 +14576,7 @@ let mskEvents2025 = [
         place: "Ясенево - санаторная аллея",
         type: "ORIENT",
         coord: [55.622139, 37.523602],
-        reg: "https://orgeo.ru/event/42821"
+        orgeo: 42821
     },
     {
         id: 'MSK_20250525_1',
@@ -14585,7 +14585,7 @@ let mskEvents2025 = [
         place: "Лесопарк Чёрная речка",
         type: "MULTI",
         coord: [56.738514, 37.176743],
-        reg: "https://orgeo.ru/event/43893",
+        orgeo: 43893,
         endReg: "2025-05-22 19:00"
     },
     {
@@ -14595,7 +14595,7 @@ let mskEvents2025 = [
         place: "Долгие пруды",
         type: "ORIENT",
         coord: [55.941509, 37.540134],
-        reg: "https://orgeo.ru/event/44011",
+        orgeo: 44011,
         endReg: "2025-05-23 23:55"
     },
     {
@@ -14606,7 +14606,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес (с/б \"Маяк\")",
         type: "ORIENT",
         coord: [55.606792, 37.568504],
-        reg: "https://orgeo.ru/event/42822"
+        orgeo: 42822
     },
     {
         id: 'MSK_20250529_1',
@@ -14616,7 +14616,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес с/б Узкое -север",
         type: "ORIENT",
         coord: [55.626858, 37.544853],
-        reg: "https://orgeo.ru/event/42823"
+        orgeo: 42823
     },
     {
         id: 'MSK_20250531_1',
@@ -14628,7 +14628,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт",
         coord: [55.638671, 37.617155],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41871",
+        orgeo: 41871,
         endReg: "2025-05-30 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_13_.htm",
@@ -14644,7 +14644,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт",
         coord: [55.611174, 37.761518],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41872",
+        orgeo: 41872,
         endReg: "2025-05-31 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_14_.htm",
@@ -14658,7 +14658,7 @@ let mskEvents2025 = [
         place: "Раменское, ул. Советская д.36",
         type: "ORIENT",
         coord: [55.569538, 38.228806],
-        reg: "https://orgeo.ru/event/44177",
+        orgeo: 44177,
         endReg: "2025-05-31 15:00"
     },
     {
@@ -14668,7 +14668,7 @@ let mskEvents2025 = [
         place: "Берёзовая роща",
         type: "ORIENT",
         coord: [55.928017, 37.532036],
-        reg: "https://orgeo.ru/event/44027"
+        orgeo: 44027
     },
     {
         id: 'MSK_20250603_1',
@@ -14678,7 +14678,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес у КСК",
         type: "ORIENT",
         coord: [55.642616, 37.578987],
-        reg: "https://orgeo.ru/event/42824"
+        orgeo: 42824
     },
     {
         id: 'MSK_20250604_1',
@@ -14687,7 +14687,7 @@ let mskEvents2025 = [
         place: "оз. Гидра",
         type: "ORIENT",
         coord: [55.565109, 38.182732],
-        reg: "https://orgeo.ru/event/44335",
+        orgeo: 44335,
         endReg: "2025-06-03 21:00"
     },
     {
@@ -14699,7 +14699,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика 30 минут, классика 35 минут, лонг 75/65 минут, классика - общий старт 60 минут",
         coord: [53.430313, 35.267338],
-        reg: "https://orgeo.ru/event/44425"
+        orgeo: 44425
     },
     {
         id: 'MSK_20250605_2',
@@ -14709,7 +14709,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес у КСК поляна",
         type: "ORIENT",
         coord: [55.632622, 37.58086],
-        reg: "https://orgeo.ru/event/42825"
+        orgeo: 42825
     },
     {
         id: 'MSK_20250605_3',
@@ -14718,7 +14718,7 @@ let mskEvents2025 = [
         place: "Фрайст, д.9",
         type: "ROGAINE",
         coord: [56.103466, 37.02422],
-        reg: "https://orgeo.ru/event/39974",
+        orgeo: 39974,
         endReg: "2025-05-29 23:55"
     },
     {
@@ -14731,7 +14731,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.694963, 37.843986],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41873",
+        orgeo: 41873,
         endReg: "2025-06-06 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_15_.htm",
@@ -14747,7 +14747,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.867641, 37.426114],
         link: "https://moscompass.ru/news/more.php?id=6016",
-        reg: "https://orgeo.ru/event/41875",
+        orgeo: 41875,
         endReg: "2025-06-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_16_.htm",
@@ -14762,7 +14762,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес (угол Рокотова в лесу)",
         type: "ORIENT",
         coord: [55.610455, 37.561783],
-        reg: "https://orgeo.ru/event/42826"
+        orgeo: 42826
     },
     {
         id: 'MSK_20250612_1',
@@ -14773,7 +14773,7 @@ let mskEvents2025 = [
         fmt: "рогейн 8 часов",
         coord: [55.798418, 37.845899],
         link: "https://moscompass.ru/news/more.php?id=6043",
-        reg: "https://orgeo.ru/event/42515",
+        orgeo: 42515,
         endReg: "2025-06-11 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/bigizmailovo_2025_.htm",
@@ -14790,7 +14790,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, многодневный",
         coord: [54.760677, 38.895889],
-        reg: "https://orgeo.ru/event/44085",
+        orgeo: 44085,
         endReg: "2025-06-08 23:00",
         bulletin: "https://orgeo.ru/files/event/file/44085_fd3d31f805.pdf"
     },
@@ -14802,7 +14802,7 @@ let mskEvents2025 = [
         place: "Строгинский мост - спортплощадка",
         type: "ORIENT",
         coord: [55.804066, 37.442451],
-        reg: "https://orgeo.ru/event/44518",
+        orgeo: 44518,
         endReg: "2025-06-14 14:00",
         bulletin: "https://docs.google.com/document/d/1HfIvUsTeWv-VP9mU7z4PPNzWbzl8kTBQi3JM-Ed87wY/edit?usp=sharing"
     },
@@ -14814,7 +14814,7 @@ let mskEvents2025 = [
         place: "Международный Центр Обучения",
         type: "ORIENT",
         coord: [55.73679, 37.405785],
-        reg: "https://orgeo.ru/event/39786",
+        orgeo: 39786,
         endReg: "2025-06-15 23:55",
         bulletin: "https://docs.google.com/document/d/1B8TtigUQQ2ln6E-TwiNCuAo1cNJrxKlkalJwijRAuJ0/edit?usp=sharing"
     },
@@ -14828,7 +14828,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44393",
+        orgeo: 44393,
         endReg: "2025-06-17 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_1_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -14844,7 +14844,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.760614, 37.399821],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44394",
+        orgeo: 44394,
         endReg: "2025-06-19 23:00",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_2_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -14858,7 +14858,7 @@ let mskEvents2025 = [
         place: "Орехово-Зуевский р-н",
         type: "VELO",
         coord: [55.593994, 39.232082],
-        reg: "https://orgeo.ru/event/40039",
+        orgeo: 40039,
         endReg: "2025-06-19 23:55"
     },
     {
@@ -14869,7 +14869,7 @@ let mskEvents2025 = [
         place: "Тимирязевский парк, поляна у Гражданской",
         type: "ORIENT",
         coord: [55.807873, 37.550766],
-        reg: "https://orgeo.ru/event/44667",
+        orgeo: 44667,
         endReg: "2025-06-21 14:00",
         bulletin: "https://docs.google.com/document/d/1Cbh6wwkt9TZDOlsVQR9ulSVTH7XOTS3YIkHx0rUxmyw/edit?usp=sharing"
     },
@@ -14883,7 +14883,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.855258, 37.485581],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44395",
+        orgeo: 44395,
         endReg: "2025-06-24 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_3_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -14899,7 +14899,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.739014, 37.794541],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44396",
+        orgeo: 44396,
         endReg: "2025-06-26 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_4_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -14913,7 +14913,7 @@ let mskEvents2025 = [
         place: "Тимирязевский парк, поляна у детской пл",
         type: "ORIENT",
         coord: [55.824448, 37.535919],
-        reg: "https://orgeo.ru/event/44670",
+        orgeo: 44670,
         endReg: "2025-06-27 16:00",
         bulletin: "https://docs.google.com/document/d/1cCHu2L2atDFuSi5HbtM6EdgBDw-eFm5g5cVZ1VvXDDs/edit?usp=sharing"
     },
@@ -14927,7 +14927,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.769562, 37.9351],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/44663",
+        orgeo: 44663,
         endReg: "2025-06-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_9_.htm",
@@ -14944,7 +14944,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.77966, 37.445883],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44574",
+        orgeo: 44574,
         endReg: "2025-07-01 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_5_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -14960,7 +14960,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.711741, 37.5825],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44575",
+        orgeo: 44575,
         endReg: "2025-07-03 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_6_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -14976,7 +14976,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.628707, 37.541171],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/44783",
+        orgeo: 44783,
         endReg: "2025-07-05 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_10_.htm",
@@ -14995,7 +14995,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.691935, 37.772154],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44576",
+        orgeo: 44576,
         endReg: "2025-07-08 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_7_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -15011,7 +15011,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.638538, 37.735537],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44577",
+        orgeo: 44577,
         endReg: "2025-07-10 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_8_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -15024,7 +15024,7 @@ let mskEvents2025 = [
         place: "Ночная ПРАгулка",
         type: "ROGAINE",
         coord: [54.818451, 40.342609],
-        reg: "https://orgeo.ru/event/39620",
+        orgeo: 39620,
         endReg: "2025-07-09 23:00",
         bulletin: "https://docs.google.com/document/d/1uAKBggVZ65iNC7QczoNaL8IjMLhY1JvITU-vl-bX52I/edit?usp=sharing"
     },
@@ -15037,7 +15037,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор и реализация пути движения",
         coord: [56.942814, 39.277351],
-        reg: "https://orgeo.ru/event/44836",
+        orgeo: 44836,
         endReg: "2025-07-11 23:55"
     },
     {
@@ -15048,7 +15048,7 @@ let mskEvents2025 = [
         place: "Москва, Ландшафтный парк Митино",
         type: "ORIENT",
         coord: [55.835155, 37.382748],
-        reg: "https://orgeo.ru/event/44895",
+        orgeo: 44895,
         endReg: "2025-07-12 20:00",
         bulletin: "https://docs.google.com/document/d/1dzen8vV3nrUUCfcF3FKVyiZmQae0i_cbmZ_On0wrc5g/edit?usp=sharing"
     },
@@ -15062,7 +15062,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.668066, 37.538981],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44578",
+        orgeo: 44578,
         endReg: "2025-07-15 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_9_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -15075,7 +15075,7 @@ let mskEvents2025 = [
         place: "пос. Хмельники",
         type: "ORIENT",
         coord: [56.942814, 39.277351],
-        reg: "https://orgeo.ru/event/44873",
+        orgeo: 44873,
         endReg: "2025-07-14 23:55"
     },
     {
@@ -15088,7 +15088,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.690394, 37.750691],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44579",
+        orgeo: 44579,
         endReg: "2025-07-17 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_10_.htm",
@@ -15103,7 +15103,7 @@ let mskEvents2025 = [
         place: "Бабушкинский парк",
         type: "ORIENT",
         coord: [55.873123, 37.654099],
-        reg: "https://orgeo.ru/event/45113",
+        orgeo: 45113,
         endReg: "2025-07-19 22:00",
         bulletin: "https://docs.google.com/document/d/1CbYK1qK3uIRQJZvxLQA-LsZOv73INeR6YDdh4LjT9Tk/edit?usp=sharing"
     },
@@ -15117,7 +15117,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44580",
+        orgeo: 44580,
         endReg: "2025-07-22 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_11_.htm",
@@ -15134,7 +15134,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.642059, 37.743034],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44581",
+        orgeo: 44581,
         endReg: "2025-07-24 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_12_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -15146,7 +15146,7 @@ let mskEvents2025 = [
         place: "Северное чертаново 5кА",
         type: "ORIENT",
         coord: [55.638561, 37.5919],
-        reg: "https://orgeo.ru/event/44867",
+        orgeo: 44867,
         endReg: "2025-07-24 13:00",
         bulletin: "https://orgeo.ru/files/event/file/44867_45f53d1dbf.pdf"
     },
@@ -15156,7 +15156,7 @@ let mskEvents2025 = [
         name: 'Летний Компот-рогейн',
         place: 'Никольское',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/39744",
+        orgeo: 39744,
         o_gps: 23122,
         link: 'https://x-lite.run/kr2025',
         bulletin: ['https://docs.google.com/document/d/1ykg1HFroe_cwNlsKuagflCi5nlafyY1s7h_2ZgNfZA4/edit', 'https://docs.google.com/document/d/1H9YKNIUMwUzLENys1A7WPXkmeAkVPVL4mmBJR7DyuVs/edit'],
@@ -15174,7 +15174,7 @@ let mskEvents2025 = [
         place: "Строгинская коса",
         type: "ORIENT",
         coord: [55.796501, 37.443485],
-        reg: "https://orgeo.ru/event/45194",
+        orgeo: 45194,
         endReg: "2025-07-26 23:55",
         bulletin: "https://docs.google.com/document/d/1HU0fOEqbNvdPD9y-PS1h88W-SeMiaYImi9xY7FgtkrI/edit?usp=sharing"
     },
@@ -15188,7 +15188,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.787618, 37.531301],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44582",
+        orgeo: 44582,
         endReg: "2025-07-29 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_13_.htm",
@@ -15205,7 +15205,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44583",
+        orgeo: 44583,
         endReg: "2025-07-31 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_14_.htm",
@@ -15220,7 +15220,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт",
         coord: [55.709728, 37.403164],
-        reg: "https://orgeo.ru/event/44835",
+        orgeo: 44835,
         endReg: "2025-07-29 23:55",
         owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
@@ -15232,7 +15232,7 @@ let mskEvents2025 = [
         place: "Когда-нибудь мы побегаем и тут",
         type: "ORIENT",
         coord: [55.75206, 37.617775],
-        reg: "https://orgeo.ru/event/44866",
+        orgeo: 44866,
         owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
@@ -15243,7 +15243,7 @@ let mskEvents2025 = [
         place: "Мега Белая Дача",
         type: "INDOOR",
         coord: [55.656368, 37.84515],
-        reg: "https://orgeo.ru/event/44863",
+        orgeo: 44863,
         endReg: "2025-07-29 23:55",
         owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
@@ -15255,7 +15255,7 @@ let mskEvents2025 = [
         place: "Георгиевский сквер",
         type: "ORIENT",
         coord: [55.766331, 37.577911],
-        reg: "https://orgeo.ru/event/44864",
+        orgeo: 44864,
         owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
@@ -15267,7 +15267,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "нокаут - спринт",
         coord: [55.750095, 37.587597],
-        reg: "https://orgeo.ru/event/44865",
+        orgeo: 44865,
         owner: "OPEN_BAND",
         bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
@@ -15281,7 +15281,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.725956, 37.7919],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44584",
+        orgeo: 44584,
         endReg: "2025-08-05 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_15_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -15297,7 +15297,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.77966, 37.445883],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44585",
+        orgeo: 44585,
         endReg: "2025-08-07 23:55",
         res: "http://o-mephi.net/cup/prot/Mosleto2025_16_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -15310,7 +15310,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/45171",
+        orgeo: 45171,
         endReg: "2025-08-08 00:10",
         bulletin: "https://docs.google.com/document/d/1mJt7W-a7j4MH3pukcxbjg_gGFZjW8ZOPnhZSF7ln4AQ/edit?usp=sharing"
     },
@@ -15337,7 +15337,7 @@ let mskEvents2025 = [
         place: "Рублёво-запад (маленькая полянка)",
         type: "ORIENT",
         coord: [55.777512, 37.360821],
-        reg: "https://orgeo.ru/event/44538"
+        orgeo: 44538
     },
     {
         id: 'MSK_20250814_1',
@@ -15349,7 +15349,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
         link: "https://moscompass.ru/news/more.php?id=6080",
-        reg: "https://orgeo.ru/event/44539",
+        orgeo: 44539,
         res: "http://o-mephi.net/cup/prot/Mosleto2025_18_.htm",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
@@ -15361,7 +15361,7 @@ let mskEvents2025 = [
         place: "Строгино Исаковского 27 спортплощадка",
         type: "ROGAINE",
         coord: [55.809738, 37.418972],
-        reg: "https://orgeo.ru/event/45315",
+        orgeo: 45315,
         bulletin: "https://docs.google.com/document/d/1PacKY0IPuwA0IFSaF31Fa3mjX2ZRtHVMcPIwFTrkUGU/edit?usp=sharing"
     },
     {
@@ -15372,7 +15372,7 @@ let mskEvents2025 = [
         place: "Рублёво-запад",
         type: "ORIENT",
         coord: [55.783012, 37.362808],
-        reg: "https://orgeo.ru/event/44540"
+        orgeo: 44540
     },
     {
         id: 'MSK_20250821_1',
@@ -15382,7 +15382,7 @@ let mskEvents2025 = [
         place: "Кузьминки-Восток",
         type: "ORIENT",
         coord: [55.689663, 37.819153],
-        reg: "https://orgeo.ru/event/44763"
+        orgeo: 44763
     },
     {
         id: 'MSK_20250823_1',
@@ -15394,7 +15394,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт",
         coord: [55.728191, 37.807792],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45272",
+        orgeo: 45272,
         res: "http://o-mephi.net/cup/prot/mososen_2025_1_.htm",
         photo: "https://vk.com/albums-78257998"
     },
@@ -15406,7 +15406,7 @@ let mskEvents2025 = [
         place: "Лысая гора",
         type: "ORIENT",
         coord: [55.802639, 37.44939],
-        reg: "https://orgeo.ru/event/45650",
+        orgeo: 45650,
         bulletin: "https://docs.google.com/document/d/1_VZNWaGY-Wxt4zkK8NxI1A9v6OvQJDYXmjmeVGOIECk/edit?tab=t.0"
     },
     {
@@ -15432,7 +15432,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес у Борщевика",
         type: "ORIENT",
         coord: [55.585289, 37.570236],
-        reg: "https://orgeo.ru/event/44764"
+        orgeo: 44764
     },
     {
         id: 'MSK_20250828_1',
@@ -15442,7 +15442,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес у КСК поляна",
         type: "ORIENT",
         coord: [55.632622, 37.58086],
-        reg: "https://orgeo.ru/event/44765"
+        orgeo: 44765
     },
     {
         id: 'MSK_20250830_1',
@@ -15454,7 +15454,7 @@ let mskEvents2025 = [
         fmt: "кросс-многодневный",
         coord: [55.769498, 37.934995],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45293",
+        orgeo: 45293,
         endReg: "2025-08-29 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_3_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -15480,7 +15480,7 @@ let mskEvents2025 = [
         place: "Хорлово (за болотом)",
         type: "ORIENT",
         coord: [55.34148, 38.795151],
-        reg: "https://orgeo.ru/event/45682",
+        orgeo: 45682,
         endReg: "2025-08-29 18:30",
         bulletin: "https://telegra.ph/Informacionnyj-byulleten-KT-Open-1-08-22"
     },
@@ -15491,7 +15491,7 @@ let mskEvents2025 = [
         place: "Хорлово (за болотом)",
         type: "ORIENT",
         coord: [55.34148, 38.795151],
-        reg: "https://orgeo.ru/event/45649",
+        orgeo: 45649,
         endReg: "2025-08-29 18:30",
         bulletin: "https://telegra.ph/Informacionnyj-byulleten-KT-Open-1-08-22"
     },
@@ -15505,7 +15505,7 @@ let mskEvents2025 = [
         fmt: "кросс-многодневный",
         coord: [55.772479, 37.936232],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45294",
+        orgeo: 45294,
         endReg: "2025-08-30 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_4_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -15531,7 +15531,7 @@ let mskEvents2025 = [
         place: "Хорлово (за болотом)",
         type: "ORIENT",
         coord: [55.34148, 38.795151],
-        reg: "https://orgeo.ru/event/45683",
+        orgeo: 45683,
         endReg: "2025-08-29 18:30",
         bulletin: "https://telegra.ph/Informacionnyj-byulleten-KT-Open-1-08-22"
     },
@@ -15543,7 +15543,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес Беляево",
         type: "ORIENT",
         coord: [55.641228, 37.556114],
-        reg: "https://orgeo.ru/event/44766"
+        orgeo: 44766
     },
     {
         id: 'MSK_20250904_1',
@@ -15553,7 +15553,7 @@ let mskEvents2025 = [
         place: "https://yandex.ru/maps/?from=api-maps&ll",
         type: "ORIENT",
         coord: [55.855377, 37.045361],
-        reg: "https://orgeo.ru/event/45046",
+        orgeo: 45046,
         endReg: "2025-07-10 18:50"
     },
     {
@@ -15564,7 +15564,7 @@ let mskEvents2025 = [
         place: "Битцевский лес с/б Узкое - юг",
         type: "ORIENT",
         coord: [55.624519, 37.546818],
-        reg: "https://orgeo.ru/event/44767"
+        orgeo: 44767
     },
     {
         id: 'MSK_20250906_1',
@@ -15576,7 +15576,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.767518, 37.76987],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45295",
+        orgeo: 45295,
         endReg: "2025-09-05 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_5_.htm",
         photo: "https://vk.com/albums-78257998"
@@ -15588,7 +15588,7 @@ let mskEvents2025 = [
         place: "Ясенево (южнее катка)",
         type: "ORIENT",
         coord: [55.603527, 37.531918],
-        reg: "https://orgeo.ru/event/46032",
+        orgeo: 46032,
         endReg: "2025-09-06 10:00"
     },
     {
@@ -15597,7 +15597,7 @@ let mskEvents2025 = [
         name: 'Осенний Компот-рогейн',
         place: 'Фряново',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/39745",
+        orgeo: 39745,
         o_gps: 23337,
         link: 'https://x-lite.run/ar2025',
         bulletin: ['https://docs.google.com/document/d/1ewda09q4T03qxc-lOBgn5dL81USFMJlk_i_WvwKaaFc/edit?tab=t.0', 'https://docs.google.com/document/d/1eskAltYPet-k3Zuh7ZRhuXkrLzJ3y2MsANBLIwlppxQ/edit'],
@@ -15617,7 +15617,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.77275, 37.81539],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45296",
+        orgeo: 45296,
         endReg: "2025-09-06 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_6_.htm",
@@ -15630,7 +15630,7 @@ let mskEvents2025 = [
         place: "Чернавка (центр)",
         type: "ORIENT",
         coord: [55.573555, 38.234238],
-        reg: "https://orgeo.ru/event/46011",
+        orgeo: 46011,
         endReg: "2025-09-07 08:00"
     },
     {
@@ -15641,7 +15641,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес с/б Узкое -север",
         type: "ORIENT",
         coord: [55.626858, 37.544853],
-        reg: "https://orgeo.ru/event/44768"
+        orgeo: 44768
     },
     {
         id: 'MSK_20250911_1',
@@ -15651,7 +15651,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес у КСК",
         type: "ORIENT",
         coord: [55.642616, 37.578987],
-        reg: "https://orgeo.ru/event/44769"
+        orgeo: 44769
     },
     {
         id: 'MSK_20250913_1',
@@ -15662,7 +15662,7 @@ let mskEvents2025 = [
         fmt: "кросс-эстафета 2х",
         coord: [55.826338, 37.487866],
         link: "https://moscompass.ru/news/more.php?id=6112",
-        reg: "https://orgeo.ru/event/46000",
+        orgeo: 46000,
         endReg: "2025-09-12 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/PokrGoriz_2025_.htm",
@@ -15678,7 +15678,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.797916, 37.072891],
-        reg: "https://orgeo.ru/event/46079",
+        orgeo: 46079,
         endReg: "2025-09-10 23:55",
         o_gps: 23380
     },
@@ -15690,7 +15690,7 @@ let mskEvents2025 = [
         place: "куровское",
         type: "ORIENT",
         coord: [55.580669, 38.966114],
-        reg: "https://orgeo.ru/event/45395",
+        orgeo: 45395,
         o_gps: 23184
     },
     {
@@ -15700,7 +15700,7 @@ let mskEvents2025 = [
         place: "МОУ Дашковская СОШ, п.Большевик",
         type: "ORIENT",
         coord: [54.904556, 37.360451],
-        reg: "https://orgeo.ru/event/46131",
+        orgeo: 46131,
         endReg: "2025-09-12 23:55"
     },
     {
@@ -15710,7 +15710,7 @@ let mskEvents2025 = [
         place: "Стадион Металлист",
         type: "ROGAINE",
         coord: [55.909229, 37.857094],
-        reg: "https://orgeo.ru/event/39972",
+        orgeo: 39972,
         endReg: "2025-09-10 23:55"
     },
     {
@@ -15720,7 +15720,7 @@ let mskEvents2025 = [
         place: "Стадион МИЭТ",
         type: "ORIENT",
         coord: [55.985748, 37.209106],
-        reg: "https://orgeo.ru/event/46266"
+        orgeo: 46266
     },
     {
         id: 'MSK_20250916_1',
@@ -15730,7 +15730,7 @@ let mskEvents2025 = [
         place: "Битцевский Лес (угол Рокотова в лесу)",
         type: "ORIENT",
         coord: [55.610455, 37.561783],
-        reg: "https://orgeo.ru/event/44770"
+        orgeo: 44770
     },
     {
         id: 'MSK_20250918_1',
@@ -15740,7 +15740,7 @@ let mskEvents2025 = [
         place: "Ясенево (у моста)",
         type: "ORIENT",
         coord: [55.62772, 37.538666],
-        reg: "https://orgeo.ru/event/44771"
+        orgeo: 44771
     },
     {
         id: 'MSK_20250920_1',
@@ -15749,7 +15749,7 @@ let mskEvents2025 = [
         place: "Стадион Авангард, Измайловский парк",
         type: "ORIENT",
         coord: [55.764282, 37.773182],
-        reg: "https://orgeo.ru/event/46119",
+        orgeo: 46119,
         endReg: "2025-09-16 23:55"
     },
     {
@@ -15761,7 +15761,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: 'лонг',
         coord: [55.764282, 37.773182],
-        reg: "https://orgeo.ru/event/46520"
+        orgeo: 46520
     },
     {
         id: 'MSK_20250920_3',
@@ -15771,7 +15771,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "начало старта формата рогейн и семейный рогейн",
         coord: [55.764282, 37.773182],
-        reg: "https://orgeo.ru/event/46111",
+        orgeo: 46111,
         endReg: "2025-09-16 23:55"
     },
     {
@@ -15783,7 +15783,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, код 0830121811я",
         coord: [55.628788, 37.540672],
-        reg: "https://orgeo.ru/event/46225",
+        orgeo: 46225,
         endReg: "2025-09-17 23:55",
         bulletin: "https://docs.google.com/document/d/1KshFo0xJ6DT_oy-i7VPNUoIaKSL0mTczqMAdsNcNYmg/edit?tab=t.0"
     },
@@ -15796,7 +15796,7 @@ let mskEvents2025 = [
         type: "VELO",
         fmt: 'велокросс - общий старт',
         coord: [55.628819, 37.541019],
-        reg: "https://orgeo.ru/event/46313",
+        orgeo: 46313,
         endReg: "2025-09-18 23:55",
         bulletin: "https://docs.google.com/document/d/1Y1PgdGMj4ZbnN_BfKihH9xSTmC6Dh2tr8WPV3eY6zE4/edit?usp=sharing"
     },
@@ -15808,7 +15808,7 @@ let mskEvents2025 = [
         place: "Кузьминки (м. Волжская, у пруда)",
         type: "ORIENT",
         coord: [55.693329, 37.772224],
-        reg: "https://orgeo.ru/event/44772"
+        orgeo: 44772
     },
     {
         id: 'MSK_20250925_1',
@@ -15818,7 +15818,7 @@ let mskEvents2025 = [
         place: "Покровское-Стрешнево (Балтийская)",
         type: "ORIENT",
         coord: [55.826248, 37.488056],
-        reg: "https://orgeo.ru/event/44773"
+        orgeo: 44773
     },
     {
         id: 'MSK_20250927_1',
@@ -15829,7 +15829,7 @@ let mskEvents2025 = [
         fmt: "City Race",
         coord: [55.764417, 37.591288],
         link: "https://moscompass.ru/news/more.php?id=6029",
-        reg: "https://orgeo.ru/event/45966",
+        orgeo: 45966,
         endReg: "2025-09-26 20:50",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MCR_2025_2_.htm",
@@ -15847,7 +15847,7 @@ let mskEvents2025 = [
         fmt: "рогейн 90 мин + классика  в ЗН",
         coord: [55.708292, 37.55108],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/46181",
+        orgeo: 46181,
         endReg: "2025-09-27 12:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_11_.htm",
@@ -15865,7 +15865,7 @@ let mskEvents2025 = [
         fmt: "рогейн 3 часа + лонг  в ЗН",
         coord: [55.337965, 38.903316],
         link: "https://moscompass.ru/news/more.php?id=6007",
-        reg: "https://orgeo.ru/event/45969",
+        orgeo: 45969,
         endReg: "2025-09-27 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_12_.htm",
@@ -15898,7 +15898,7 @@ let mskEvents2025 = [
         place: "Лес за администрацией Дубны",
         type: "ORIENT",
         coord: [56.750454, 37.205425],
-        reg: "https://orgeo.ru/event/46033",
+        orgeo: 46033,
         endReg: "2025-09-26 22:00",
         bulletin: "https://orgeo.ru/files/event/file/46033_76e7479c64.pdf"
     },
@@ -15911,7 +15911,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: 'эстафета 4х',
         coord: [55.611839, 37.672798],
-        reg: "https://orgeo.ru/event/46349",
+        orgeo: 46349,
         endReg: "2025-09-25 23:55"
     },
     {
@@ -15922,7 +15922,7 @@ let mskEvents2025 = [
         place: "Ясенево - санаторная аллея",
         type: "ORIENT",
         coord: [55.622139, 37.523602],
-        reg: "https://orgeo.ru/event/44774"
+        orgeo: 44774
     },
     {
         id: 'MSK_20251002_1',
@@ -15932,7 +15932,7 @@ let mskEvents2025 = [
         place: "Сосновка - полянка",
         type: "ORIENT",
         coord: [55.760006, 37.398121],
-        reg: "https://orgeo.ru/event/44775"
+        orgeo: 44775
     },
     {
         id: 'MSK_20251004_1',
@@ -15944,7 +15944,7 @@ let mskEvents2025 = [
         fmt: "кросс-эстафета 2х",
         coord: [55.717131, 37.588905],
         link: "https://moscompass.ru/news/more.php?id=6129",
-        reg: "https://orgeo.ru/event/46500",
+        orgeo: 46500,
         endReg: "2025-10-03 18:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Gorunov_2025_.htm",
@@ -15960,7 +15960,7 @@ let mskEvents2025 = [
         place: "Томилинский лесопарк, д.Токарево",
         type: "VELO",
         coord: [55.625355, 37.899097],
-        reg: "https://orgeo.ru/event/46619",
+        orgeo: 46619,
         endReg: "2025-10-02 23:55",
         bulletin: "https://docs.google.com/document/d/1Q9Zulzo94sUhNz3tc49jDHwKg-5Bpa_V67JfGpRncZM/edit?usp=sharing"
     },
@@ -15971,7 +15971,7 @@ let mskEvents2025 = [
         place: "оз. Гидра",
         type: "ORIENT",
         coord: [55.565109, 38.182732],
-        reg: "https://orgeo.ru/event/46749",
+        orgeo: 46749,
         endReg: "2025-10-03 21:00"
     },
     {
@@ -15982,7 +15982,7 @@ let mskEvents2025 = [
         place: "Крылатские холмы, тропа от д.23",
         type: "ORIENT",
         coord: [55.754791, 37.416134],
-        reg: "https://orgeo.ru/event/46531",
+        orgeo: 46531,
         bulletin: "https://docs.google.com/document/d/146meMc1e-jkQLvNiR43l-wP3x6hNb_eKP1SMUk8ujuo/edit?usp=sharing"
     },
     {
@@ -15992,7 +15992,7 @@ let mskEvents2025 = [
         place: "Озеро Белый Мох",
         type: "ROGAINE",
         coord: [55.890404, 38.818367],
-        reg: "https://orgeo.ru/event/45947",
+        orgeo: 45947,
         endReg: "2025-09-30 00:00",
         o_gps: 23573
     },
@@ -16004,7 +16004,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/44776"
+        orgeo: 44776
     },
     {
         id: 'MSK_20251009_1',
@@ -16014,7 +16014,7 @@ let mskEvents2025 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/44777"
+        orgeo: 44777
     },
     {
         id: 'MSK_20251010_1',
@@ -16024,7 +16024,7 @@ let mskEvents2025 = [
         place: "Сосновка. Лыжная база",
         type: "ORIENT",
         coord: [55.762096, 37.402733],
-        reg: "https://orgeo.ru/event/39787",
+        orgeo: 39787,
         endReg: "2025-10-09 23:55",
         bulletin: "https://docs.google.com/document/d/1U1V6yYfnvtPjtGDTyd6YQ7IBayg1VWJbEd8LLndZnz8/edit?usp=sharing"
     },
@@ -16051,7 +16051,7 @@ let mskEvents2025 = [
         fmt: "кросс-спринт",
         coord: [55.598837, 37.744504],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45273",
+        orgeo: 45273,
         endReg: "2025-10-10 21:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_2_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16064,7 +16064,7 @@ let mskEvents2025 = [
         name: "Радиалка",
         place: "Сергиево-Посадский",
         type: "ORIENT",
-        reg: "https://orgeo.ru/event/46512"
+        orgeo: 46512
     },
     {
         id: 'MSK_20251011_4',
@@ -16073,7 +16073,7 @@ let mskEvents2025 = [
         place: "Измайловский парк (у сквера Молодоженов)",
         type: "ORIENT",
         coord: [55.788242, 37.799885],
-        reg: "https://orgeo.ru/event/46696"
+        orgeo: 46696
     },
     {
         id: 'MSK_20251011_5',
@@ -16082,7 +16082,7 @@ let mskEvents2025 = [
         place: "Андреевское",
         type: "ORIENT",
         coord: [55.11422, 38.619125],
-        reg: "https://orgeo.ru/event/46360",
+        orgeo: 46360,
         endReg: "2025-10-09 15:00"
     },
     {
@@ -16092,7 +16092,7 @@ let mskEvents2025 = [
         place: "Орион - стадион",
         type: "VELO",
         coord: [55.745865, 38.019817],
-        reg: "https://orgeo.ru/event/39978",
+        orgeo: 39978,
         endReg: "2025-10-09 23:55",
         o_gps: 23635
     },
@@ -16105,7 +16105,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: 'лонг-масстарт',
         coord: [54.872601, 37.528938],
-        reg: ["https://orgeo.ru/event/45954","https://orgeo.ru/event/47163"],
+        orgeo: [45954, 47163],
         endReg: "2025-10-08 23:55",
         bulletin: "https://docs.google.com/document/d/1w18qTB8Z0m2gwjXPnRQZ2GU2YcKqRjSJRt0Yq6sZM4c/edit?usp=sharing"
     },
@@ -16117,7 +16117,7 @@ let mskEvents2025 = [
         place: "Тропарёво (центр)",
         type: "ORIENT",
         coord: [55.648254, 37.466061],
-        reg: "https://orgeo.ru/event/44778"
+        orgeo: 44778
     },
     {
         id: 'MSK_20251016_1',
@@ -16127,7 +16127,7 @@ let mskEvents2025 = [
         place: "а/п Мореон (в яме)",
         type: "ORIENT",
         coord: [55.598495, 37.523548],
-        reg: "https://orgeo.ru/event/44779"
+        orgeo: 44779
     },
     {
         id: 'MSK_20251017_1',
@@ -16136,7 +16136,7 @@ let mskEvents2025 = [
         place: "Терлецкий лесопарк( восточный пруд)",
         type: "ORIENT",
         coord: [55.766567, 37.818607],
-        reg: "https://orgeo.ru/event/46914",
+        orgeo: 46914,
         endReg: "2025-10-15 23:55"
     },
     {
@@ -16148,7 +16148,7 @@ let mskEvents2025 = [
         fmt: "кросс-выбор 100КП",
         coord: [55.821803, 37.565762],
         link: "https://moscompass.ru/news/more.php?id=6138",
-        reg: "https://orgeo.ru/event/47008",
+        orgeo: 47008,
         endReg: "2025-10-17 23:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Dubki_2025_.htm",
@@ -16166,7 +16166,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.821803, 37.565762],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/45449",
+        orgeo: 45449,
         endReg: "2025-10-17 23:00",
         res: "http://o-mephi.net/cup/prot/mososen_2025_7_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16178,7 +16178,7 @@ let mskEvents2025 = [
         name: 'Финал Компот-Кубка',
         place: 'Пушкино',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/39747",
+        orgeo: 39747,
         o_gps: 23622,
         link: 'https://x-lite.run/fc2025',
         bulletin: ['https://docs.google.com/document/d/1mlRDNf6gdk0d3YSI35WWJkVGmfnkSNjJmeJnjivm8vA/edit', 'https://docs.google.com/document/d/1W6yZPvFc_24vuGapT15CBV0kMeuW50mcwTmiIO4C98Q/edit'],
@@ -16195,7 +16195,7 @@ let mskEvents2025 = [
         place: "Улица Триумфальная, парковка",
         type: "ORIENT",
         coord: [55.415539, 37.755684],
-        reg: "https://orgeo.ru/event/47126",
+        orgeo: 47126,
         endReg: "2025-10-17 00:00"
     },
     {
@@ -16220,7 +16220,7 @@ let mskEvents2025 = [
         place: "Тур-Клуб",
         type: "ORIENT",
         coord: [55.079048, 38.756603],
-        reg: "https://orgeo.ru/event/46404",
+        orgeo: 46404,
         endReg: "2025-10-17 23:55",
         bulletin: "https://orgeo.ru/files/event/file/46404_d8be01ee9e.pdf"
     },
@@ -16232,7 +16232,7 @@ let mskEvents2025 = [
         place: "Самородинка (запад)",
         type: "ORIENT",
         coord: [55.662609, 37.50079],
-        reg: "https://orgeo.ru/event/44780"
+        orgeo: 44780
     },
     {
         id: 'MSK_20251023_1',
@@ -16242,7 +16242,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор. старт свободный 17:30 - 18:30",
         coord: [55.913559, 36.895611],
-        reg: "https://orgeo.ru/event/47286",
+        orgeo: 47286,
         endReg: "2025-10-22 08:00"
     },
     {
@@ -16253,7 +16253,7 @@ let mskEvents2025 = [
         place: "Самородинка (восток)",
         type: "ORIENT",
         coord: [55.656593, 37.504681],
-        reg: "https://orgeo.ru/event/44781"
+        orgeo: 44781
     },
     {
         id: 'MSK_20251024_1',
@@ -16262,7 +16262,7 @@ let mskEvents2025 = [
         place: "ПКиО им Н. Островского",
         type: "ORIENT",
         coord: [54.898361, 38.08672],
-        reg: "https://orgeo.ru/event/47137",
+        orgeo: 47137,
         endReg: "2025-10-23 00:00"
     },
     {
@@ -16290,7 +16290,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.741035, 37.391084],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: ["https://orgeo.ru/event/47095","https://orgeo.ru/event/47097"],
+        orgeo: [47095, 47097],
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16306,7 +16306,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "выбор, классика",
         coord: [55.914787, 36.897671],
-        reg: "https://orgeo.ru/event/47184",
+        orgeo: 47184,
         endReg: "2025-10-21 23:55"
     },
     {
@@ -16318,7 +16318,7 @@ let mskEvents2025 = [
         fmt: "кросс-эстафета 3х",
         coord: [55.734029, 37.799517],
         link: "https://moscompass.ru/news/more.php?id=6142",
-        reg: "https://orgeo.ru/event/47017",
+        orgeo: 47017,
         endReg: "2025-10-24 18:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/ZolOsen_2025_.htm",
@@ -16333,7 +16333,7 @@ let mskEvents2025 = [
         place: "Чернореченский лес",
         type: "ORIENT",
         coord: [56.737408, 37.175098],
-        reg: "https://orgeo.ru/event/47292",
+        orgeo: 47292,
         endReg: "2025-10-25 15:00",
         bulletin: "https://orgeo.ru/files/event/file/47292_1697ad96e8.pdf"
     },
@@ -16344,7 +16344,7 @@ let mskEvents2025 = [
         place: "КП Спас-Каменка",
         type: "ROGAINE",
         coord: [56.142078, 37.467937],
-        reg: "https://orgeo.ru/event/44948",
+        orgeo: 44948,
         endReg: "2025-10-23 23:55"
     },
     {
@@ -16355,7 +16355,7 @@ let mskEvents2025 = [
         place: "Строгино, стадион Янтарь, спортплощадка",
         type: "ORIENT",
         coord: [55.799381, 37.411983],
-        reg: "https://orgeo.ru/event/47331",
+        orgeo: 47331,
         bulletin: "https://docs.google.com/document/d/1dtfno3-HZIqW-MuYOGCm-6VcslBVlU2s2J7dtRQupS8/edit?tab=t.0"
     },
     {
@@ -16365,7 +16365,7 @@ let mskEvents2025 = [
         place: "Парк Константиново",
         type: "ORIENT",
         coord: [55.43549, 37.714451],
-        reg: "https://orgeo.ru/event/47439",
+        orgeo: 47439,
         endReg: "2025-10-30 23:55"
     },
     {
@@ -16378,7 +16378,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.760614, 37.399821],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47403",
+        orgeo: 47403,
         endReg: "2025-11-01 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_9_.htm",
@@ -16392,7 +16392,7 @@ let mskEvents2025 = [
         place: "Лыжная база \"Волкуша\"",
         type: "ORIENT",
         coord: [55.602821, 37.909904],
-        reg: "https://orgeo.ru/event/47449",
+        orgeo: 47449,
         endReg: "2025-11-01 00:00",
         bulletin: "https://orgeo.ru/files/event/file/47449_d191d0e667.jpg"
     },
@@ -16406,7 +16406,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.628707, 37.541171],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47404",
+        orgeo: 47404,
         endReg: "2025-11-02 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_10_.htm",
@@ -16423,7 +16423,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.602152, 37.919997],
         link: "https://moscompass.ru/news/more.php?id=6031",
-        reg: "https://orgeo.ru/event/42187",
+        orgeo: 42187,
         endReg: "2025-11-03 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_4_.htm",
@@ -16441,7 +16441,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.711741, 37.5825],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47405",
+        orgeo: 47405,
         endReg: "2025-11-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_11_.htm",
@@ -16455,7 +16455,7 @@ let mskEvents2025 = [
         place: "метро Марьина Роща",
         type: "ORIENT",
         coord: [55.798752, 37.614902],
-        reg: "https://orgeo.ru/event/47061"
+        orgeo: 47061
     },
     {
         id: 'MSK_20251108_4',
@@ -16464,7 +16464,7 @@ let mskEvents2025 = [
         place: "метро Марьина Роща",
         type: "ROGAINE",
         coord: [55.798752, 37.614902],
-        reg: "https://orgeo.ru/event/47060"
+        orgeo: 47060
     },
     {
         id: 'MSK_20251108_3',
@@ -16474,7 +16474,7 @@ let mskEvents2025 = [
         place: "Московский",
         type: "ORIENT",
         coord: [55.593719, 37.339329],
-        reg: "https://orgeo.ru/event/47287",
+        orgeo: 47287,
         endReg: "2025-11-05 23:55",
         bulletin: "https://orgeo.ru/files/event/file/47287_f9dea283c4.pdf"
     },
@@ -16488,7 +16488,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47406",
+        orgeo: 47406,
         endReg: "2025-11-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_12_.htm",
@@ -16502,7 +16502,7 @@ let mskEvents2025 = [
         place: "Деревня Аксаково",
         type: "ROGAINE",
         coord: [56.038334, 37.612282],
-        reg: "https://orgeo.ru/event/47096",
+        orgeo: 47096,
         endReg: "2025-11-06 23:55",
         o_gps: 23813
     },
@@ -16514,7 +16514,7 @@ let mskEvents2025 = [
         place: "Строгино, стадион Янтарь, спортплощадка",
         type: "ORIENT",
         coord: [55.799381, 37.411983],
-        reg: "https://orgeo.ru/event/47697",
+        orgeo: 47697,
         bulletin: "https://docs.google.com/document/d/1pzokFGl7EKnoAskFhRMuyxpemlPF6XNqra_FNn9I5ow/edit?usp=sharing"
     },
     {
@@ -16527,7 +16527,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.77261, 37.377436],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47409",
+        orgeo: 47409,
         endReg: "2025-11-14 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_13_.htm",
@@ -16542,7 +16542,7 @@ let mskEvents2025 = [
         place: "Фосфоритный",
         type: "ORIENT",
         coord: [55.334507, 38.887825],
-        reg: "https://orgeo.ru/event/46236",
+        orgeo: 46236,
         endReg: "2025-11-13 23:55",
         bulletin: "https://forestadventure.ru/bno2025-info/",
         o_gps: 23862,
@@ -16569,7 +16569,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.628707, 37.541171],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47410",
+        orgeo: 47410,
         endReg: "2025-11-15 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_14_.htm",
@@ -16584,7 +16584,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "начало старта эстафеты",
         coord: [55.762096, 37.402733],
-        reg: "https://orgeo.ru/event/39788",
+        orgeo: 39788,
         endReg: "2025-11-13 23:55",
         bulletin: "https://docs.google.com/document/d/1jfSGKDuDoIH3TVPq09jDhgQsbzRVxOBoPMJLX9TmevU/edit?usp=sharing"
     },
@@ -16596,7 +16596,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт",
         coord: [55.823952, 37.539909],
-        reg: "https://orgeo.ru/event/47498",
+        orgeo: 47498,
         endReg: "2025-11-17 23:50"
     },
     {
@@ -16607,7 +16607,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "эстафета",
         coord: [55.823952, 37.539909],
-        reg: "https://orgeo.ru/event/47849",
+        orgeo: 47849,
         endReg: "2025-11-19 23:00"
     },
     {
@@ -16618,7 +16618,7 @@ let mskEvents2025 = [
         place: "Большая Всехсвятская роща",
         type: "ORIENT",
         coord: [55.810551, 37.484035],
-        reg: "https://orgeo.ru/event/47885",
+        orgeo: 47885,
         bulletin: "https://docs.google.com/document/d/15cv8tuT5wj3lkaFntUHZhj1p_ZYfHk7BSCI9uvDZrAk/edit?usp=sharing"
     },
     {
@@ -16631,7 +16631,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47411",
+        orgeo: 47411,
         endReg: "2025-11-21 22:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_15_.htm",
@@ -16645,7 +16645,7 @@ let mskEvents2025 = [
         place: "парк Лесная Опушка",
         type: "ORIENT",
         coord: [55.604759, 37.965668],
-        reg: "https://orgeo.ru/event/47850",
+        orgeo: 47850,
         endReg: "2025-11-21 08:55"
     },
     {
@@ -16655,7 +16655,7 @@ let mskEvents2025 = [
         place: "Лужки, ост. д/сад - Просека",
         type: "ROGAINE",
         coord: [54.880962, 37.522583],
-        reg: "https://orgeo.ru/event/47419",
+        orgeo: 47419,
         endReg: "2025-11-20 10:30",
         bulletin: "https://orgeo.ru/files/event/file/47419_5dd0e7131a.pdf",
         o_gps: 23895
@@ -16667,7 +16667,7 @@ let mskEvents2025 = [
         place: "Геофизика малая",
         type: "ORIENT",
         coord: [55.597385, 38.215118],
-        reg: "https://orgeo.ru/event/47946",
+        orgeo: 47946,
         endReg: "2025-11-22 09:00"
     },
     {
@@ -16677,7 +16677,7 @@ let mskEvents2025 = [
         place: "Пространство \"Весна\"",
         type: "ORIENT",
         coord: [55.778675, 37.673203],
-        reg: "https://orgeo.ru/event/47197",
+        orgeo: 47197,
         endReg: "2025-11-19 23:55",
         owner: "OPEN_BAND"
     },
@@ -16691,7 +16691,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.867641, 37.426114],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47412",
+        orgeo: 47412,
         endReg: "2025-11-22 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_16_.htm",
@@ -16705,7 +16705,7 @@ let mskEvents2025 = [
         place: "Остров",
         type: "ORIENT",
         coord: [55.945576, 38.081085],
-        reg: "https://orgeo.ru/event/47903",
+        orgeo: 47903,
         endReg: "2025-11-21 22:00"
     },
     {
@@ -16715,7 +16715,7 @@ let mskEvents2025 = [
         place: "Парк им. Ленина (Сквер Окский)",
         type: "ORIENT",
         coord: [55.077316, 38.803894],
-        reg: "https://orgeo.ru/event/46405",
+        orgeo: 46405,
         endReg: "2025-11-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/46405_18e596ef0f.pdf"
     },
@@ -16726,7 +16726,7 @@ let mskEvents2025 = [
         place: "Преображенское, Горка",
         type: "ORIENT",
         coord: [55.80217, 37.720074],
-        reg: "https://orgeo.ru/event/47766",
+        orgeo: 47766,
         endReg: "2025-11-22 10:00",
         bulletin: "https://telegra.ph/KT-Sprint-7-EotRS-fun-run-11-11"
     },
@@ -16737,7 +16737,7 @@ let mskEvents2025 = [
         place: "Лагерь Дружба - г. Москва, поселение Фил",
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
-        reg: "https://orgeo.ru/event/47387",
+        orgeo: 47387,
         endReg: "2025-11-20 23:55"
     },
     {
@@ -16748,7 +16748,7 @@ let mskEvents2025 = [
         place: "Мкр. Планерная вл.1",
         type: "ORIENT",
         coord: [55.922916, 37.365219],
-        reg: "https://orgeo.ru/event/47177",
+        orgeo: 47177,
         endReg: "2025-11-20 23:55"
     },
     {
@@ -16758,7 +16758,7 @@ let mskEvents2025 = [
         place: "парк Ходынское поле",
         type: "ORIENT",
         coord: [55.78677, 37.530262],
-        reg: "https://orgeo.ru/event/47765",
+        orgeo: 47765,
         endReg: "2025-11-26 23:55"
     },
     {
@@ -16769,7 +16769,7 @@ let mskEvents2025 = [
         place: "Щукинский парк",
         type: "ORIENT",
         coord: [55.807827, 37.467091],
-        reg: "https://orgeo.ru/event/48000",
+        orgeo: 48000,
         bulletin: "https://docs.google.com/document/d/1JLJqr0nlqzyp0N1QrvT4HhB2llswizMVJi3zbUIFx5w/edit?usp=sharing"
     },
     {
@@ -16782,7 +16782,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.67416, 37.849253],
         link: "https://moscompass.ru/news/more.php?id=6101",
-        reg: "https://orgeo.ru/event/47413",
+        orgeo: 47413,
         endReg: "2025-11-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_17_.htm",
@@ -16796,7 +16796,7 @@ let mskEvents2025 = [
         place: "Алёшкино, беседки",
         type: "ROGAINE",
         coord: [55.863789, 37.414803],
-        reg: "https://orgeo.ru/event/47262",
+        orgeo: 47262,
         endReg: "2025-11-27 23:55",
         bulletin: "https://forestadventure.ru/tu-info/",
         o_gps: 23916
@@ -16810,7 +16810,7 @@ let mskEvents2025 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: "https://moscompass.ru/news/more.php?id=6159",
-        reg: "https://orgeo.ru/event/47014",
+        orgeo: 47014,
         endReg: "2025-11-29 15:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/pokr_2025_.htm",
@@ -16825,7 +16825,7 @@ let mskEvents2025 = [
         place: "Коломенский кремль",
         type: "ORIENT",
         coord: [55.104355, 38.75135],
-        reg: "https://orgeo.ru/event/46406",
+        orgeo: 46406,
         endReg: "2025-11-28 23:55",
         bulletin: "https://orgeo.ru/files/event/file/46406_5be2011f4b.pdf"
     },
@@ -16836,7 +16836,7 @@ let mskEvents2025 = [
         place: "МФТИ",
         type: "ORIENT",
         coord: [55.929585, 37.521267],
-        reg: "https://orgeo.ru/event/47956"
+        orgeo: 47956
     },
     {
         id: 'MSK_20251204_1',
@@ -16846,7 +16846,7 @@ let mskEvents2025 = [
         place: "Набережная Новикова-Прибоя",
         type: "ORIENT",
         coord: [55.78175, 37.447426],
-        reg: "https://orgeo.ru/event/48135",
+        orgeo: 48135,
         bulletin: "https://docs.google.com/document/d/15QB9K6cK-_JuRH2ENyCR0Gul8n-Rvr44kwj3CJLzTtk/edit?usp=sharing"
     },
     {
@@ -16859,7 +16859,7 @@ let mskEvents2025 = [
         fmt: "рогейн 2 часа",
         coord: [55.764417, 37.591288],
         link: "https://moscompass.ru/news/more.php?id=6031",
-        reg: "https://orgeo.ru/event/42188",
+        orgeo: 42188,
         endReg: "2025-12-05 21:00",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_5_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16872,7 +16872,7 @@ let mskEvents2025 = [
         place: "ПКиО Измайловский",
         type: "ORIENT",
         coord: [55.773506, 37.749226],
-        reg: "https://orgeo.ru/event/47961",
+        orgeo: 47961,
         endReg: "2025-12-03 23:55",
         bulletin: "https://docs.google.com/document/d/1oFkA8BmL6_x5As83JYIjbC0ppWTwSq07ph8eVXU1hZ0/edit?usp=sharing",
         o_gps: {
@@ -16888,7 +16888,7 @@ let mskEvents2025 = [
         place: "Тимирязевский парк, поляна у Гражданской",
         type: "ORIENT",
         coord: [55.807873, 37.550766],
-        reg: "https://orgeo.ru/event/48373"
+        orgeo: 48373
     },
     {
         id: 'MSK_20251213_1',
@@ -16900,7 +16900,7 @@ let mskEvents2025 = [
         fmt: "кросс-выбор",
         coord: [55.88257, 37.477713],
         link: "https://moscompass.ru/news/more.php?id=6168",
-        reg: "https://orgeo.ru/event/47840",
+        orgeo: 47840,
         endReg: "2025-12-12 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_1_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16916,7 +16916,7 @@ let mskEvents2025 = [
         fmt: "кросс-выбор",
         coord: [55.618874, 37.531153],
         link: "https://moscompass.ru/news/more.php?id=6168",
-        reg: "https://orgeo.ru/event/47841",
+        orgeo: 47841,
         endReg: "2025-12-13 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_2_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16929,7 +16929,7 @@ let mskEvents2025 = [
         place: "Геофизика",
         type: "ORIENT",
         coord: [55.595966, 38.211346],
-        reg: "https://orgeo.ru/event/48447",
+        orgeo: 48447,
         endReg: "2025-12-14 08:00"
     },
     {
@@ -16940,7 +16940,7 @@ let mskEvents2025 = [
         place: "Сходненский ковш",
         type: "ORIENT",
         coord: [55.848934, 37.413132],
-        reg: "https://orgeo.ru/event/48416",
+        orgeo: 48416,
         bulletin: "https://docs.google.com/document/d/1Zrxv0WaHUcZvl9TbJmcmsPyt0bmGU0g0-R3jLxaaReE/edit?usp=sharing"
     },
     {
@@ -16951,7 +16951,7 @@ let mskEvents2025 = [
         place: "Вишневый Сад возле Тимирязевского парка",
         type: "ORIENT",
         coord: [55.825546, 37.531643],
-        reg: "https://orgeo.ru/event/48564",
+        orgeo: 48564,
         bulletin: "https://docs.google.com/document/d/1iF_nXbaxpI-6WL6VaWZOO4SAKDsSWl5Iq5UG2fDegJk/edit?usp=sharing"
     },
     {
@@ -16964,7 +16964,7 @@ let mskEvents2025 = [
         fmt: "кросс-выбор",
         coord: [55.855258, 37.485581],
         link: "https://moscompass.ru/news/more.php?id=6168",
-        reg: "https://orgeo.ru/event/47843",
+        orgeo: 47843,
         endReg: "2025-12-19 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_3_.htm",
         photo: "https://vk.com/albums-78257998",
@@ -16978,7 +16978,7 @@ let mskEvents2025 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.694393, 37.768303],
-        reg: "https://orgeo.ru/event/48514",
+        orgeo: 48514,
         endReg: "2025-12-18 23:55"
     },
     {
@@ -16991,7 +16991,7 @@ let mskEvents2025 = [
         fmt: "кросс-выбор",
         coord: [55.603071, 37.671956],
         link: "https://moscompass.ru/news/more.php?id=6168",
-        reg: "https://orgeo.ru/event/47844",
+        orgeo: 47844,
         endReg: "2025-12-20 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/snej_2025_4_.htm",
@@ -17006,7 +17006,7 @@ let mskEvents2025 = [
         place: "Усадьба Трубецких",
         type: "ORIENT",
         coord: [55.728355, 37.576244],
-        reg: "https://orgeo.ru/event/48704",
+        orgeo: 48704,
         bulletin: "https://docs.google.com/document/d/1owZJ53lIULn-ti18NhPNsgOr9t1cN43ECFDnVLnaNv4/edit?usp=sharing"
     },
     {
@@ -17016,7 +17016,7 @@ let mskEvents2025 = [
         place: "Институтская часть",
         type: "SKI",
         coord: [56.751236, 37.198387],
-        reg: "https://orgeo.ru/event/48545",
+        orgeo: 48545,
         endReg: "2025-12-25 20:00"
     },
     {
@@ -17026,7 +17026,7 @@ let mskEvents2025 = [
         place: "оз. Гидра",
         type: "ORIENT",
         coord: [55.565109, 38.182732],
-        reg: "https://orgeo.ru/event/48703",
+        orgeo: 48703,
         endReg: "2025-12-26 21:00"
     },
     {
@@ -17037,7 +17037,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "общий старт",
         coord: [55.055878, 38.740265],
-        reg: "https://orgeo.ru/event/48367",
+        orgeo: 48367,
         endReg: "2025-12-28 18:00",
         bulletin: "https://orgeo.ru/files/event/file/48367_e2ade129cf.pdf"
     },

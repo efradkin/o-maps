@@ -5,7 +5,7 @@ let samaraEvents2026 = [
         name: 'XXV мемориал А.Н.Балахонкина',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/933',
+        orgeo: 933,
         endReg: '2014-04-18 17:00'
     },
     {
@@ -14,7 +14,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти 2014',
         place: 'Тольятти',
         coord: [53.570801, 49.028954],
-        reg: 'https://orgeo.ru/event/946',
+        orgeo: 946,
         endReg: '2014-04-25 16:55'
     },
     {
@@ -23,7 +23,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской области. Спринт',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/925',
+        orgeo: 925,
         endReg: '2014-04-25 17:00'
     },
     {
@@ -32,7 +32,7 @@ let samaraEvents2026 = [
         name: 'к Дню Победы',
         place: 'Тольятти',
         coord: [53.472546, 49.477119],
-        reg: 'https://orgeo.ru/event/989',
+        orgeo: 989,
         endReg: '2014-05-07 17:00'
     },
     {
@@ -42,7 +42,7 @@ let samaraEvents2026 = [
         name: 'Приз Победы',
         place: 'Мастрюково',
         coord: [53.47662, 49.968967],
-        reg: 'https://orgeo.ru/event/986',
+        orgeo: 986,
         endReg: '2014-05-07 23:00'
     },
     {
@@ -51,7 +51,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Андрея Рожнова',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/974',
+        orgeo: 974,
         endReg: '2014-05-08 23:55'
     },
     {
@@ -60,7 +60,7 @@ let samaraEvents2026 = [
         name: 'Кубок классика 3-й этап - Тольятти',
         place: 'Тольятти',
         coord: [53.475552, 49.379978],
-        reg: 'https://orgeo.ru/event/992',
+        orgeo: 992,
         endReg: '2014-05-23 23:55'
     },
     {
@@ -69,7 +69,7 @@ let samaraEvents2026 = [
         name: 'Кубок классика 4-й этап - Тольятти',
         place: 'Тольятти',
         coord: [53.502823, 49.601486],
-        reg: 'https://orgeo.ru/event/993',
+        orgeo: 993,
         endReg: '2014-05-24 23:55'
     },
     {
@@ -78,7 +78,7 @@ let samaraEvents2026 = [
         name: 'Фан-старт',
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
-        reg: 'https://orgeo.ru/event/1048',
+        orgeo: 1048,
         endReg: '2014-05-30 23:55'
     },
     {
@@ -87,7 +87,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков 2-й этап - Тольятти',
         place: 'Тольятти',
         coord: [53.474209, 49.349529],
-        reg: 'https://orgeo.ru/event/1060',
+        orgeo: 1060,
         endReg: '2014-06-06 23:55'
     },
     {
@@ -96,7 +96,7 @@ let samaraEvents2026 = [
         name: 'Кубок классика 5-й этап - Тольятти',
         place: 'Тольятти',
         coord: [53.468689, 49.383175],
-        reg: 'https://orgeo.ru/event/1059',
+        orgeo: 1059,
         endReg: '2014-06-07 21:55'
     },
     {
@@ -106,7 +106,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской области',
         place: 'Прибрежный',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/1049',
+        orgeo: 1049,
         endReg: '2014-06-12 23:55'
     },
     {
@@ -116,7 +116,7 @@ let samaraEvents2026 = [
         name: 'Открытый летний Чемпионат и первенство Самара',
         place: 'Приз Победы Мастрюково',
         coord: [53.47662, 49.968967],
-        reg: 'https://orgeo.ru/event/1050',
+        orgeo: 1050,
         endReg: '2014-06-19 23:55'
     },
     {
@@ -125,7 +125,7 @@ let samaraEvents2026 = [
         name: 'Кубок Самарской области. Кросс',
         place: 'полянка Шура',
         coord: [53.452141, 50.159985],
-        reg: 'https://orgeo.ru/event/1132',
+        orgeo: 1132,
         endReg: '2014-08-28 23:55'
     },
     {
@@ -134,7 +134,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти - парковое 3-й этап',
         place: 'Тольятти',
         coord: [53.518391, 49.267735],
-        reg: 'https://orgeo.ru/event/1152',
+        orgeo: 1152,
         endReg: '2014-09-05 13:00'
     },
     {
@@ -143,7 +143,7 @@ let samaraEvents2026 = [
         name: 'Кубок Самарской области. Эстафета',
         place: 'Береза (овраги)',
         coord: [53.505943, 50.109943],
-        reg: 'https://orgeo.ru/event/1133',
+        orgeo: 1133,
         endReg: '2014-09-05 23:55'
     },
     {
@@ -153,7 +153,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Дмитрия Меляшинского',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/1135',
+        orgeo: 1135,
         endReg: '2014-09-11 00:00'
     },
     {
@@ -162,7 +162,7 @@ let samaraEvents2026 = [
         name: 'Кубок классика 6-й этап - Тольятти',
         place: 'карта "Три озера", Комс. р-н',
         coord: [53.494129, 49.503834],
-        reg: 'https://orgeo.ru/event/1181',
+        orgeo: 1181,
         endReg: '2014-09-19 14:00'
     },
     {
@@ -171,7 +171,7 @@ let samaraEvents2026 = [
         name: 'Кубок классика 7-й этап - Тольятти',
         place: 'Тольятти',
         coord: [53.581352, 49.570587],
-        reg: 'https://orgeo.ru/event/1182',
+        orgeo: 1182,
         endReg: '2014-09-19 14:00'
     },
     {
@@ -180,7 +180,7 @@ let samaraEvents2026 = [
         name: 'Кубок Самарской области. Классика',
         place: 'Мастрюково Кубок области',
         coord: [53.48074, 49.950855],
-        reg: 'https://orgeo.ru/event/1230',
+        orgeo: 1230,
         endReg: '2014-10-03 21:00'
     },
     {
@@ -189,7 +189,7 @@ let samaraEvents2026 = [
         name: 'Самарский Марафон',
         place: 'Прибрежный',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/1253',
+        orgeo: 1253,
         endReg: '2014-10-09 23:55'
     },
     {
@@ -198,7 +198,7 @@ let samaraEvents2026 = [
         name: 'Кубок классика 8-й этап - Тольятти',
         place: 'жд\\ст. Канал, широкая просека',
         coord: [53.477535, 49.628994],
-        reg: 'https://orgeo.ru/event/1276',
+        orgeo: 1276,
         endReg: '2014-10-17 23:55'
     },
     {
@@ -208,7 +208,7 @@ let samaraEvents2026 = [
         name: 'Жигулевская Осень (6,7,8 этапы Кубка парков) - Тольятти',
         place: 'Место будет уточнено',
         coord: [53.564388, 49.58741],
-        reg: 'https://orgeo.ru/event/1287',
+        orgeo: 1287,
         endReg: '2014-10-31 15:00'
     },
     {
@@ -217,7 +217,7 @@ let samaraEvents2026 = [
         name: 'На Призы Деда Мороза',
         place: 'Тольятти',
         coord: [53.478371, 49.368092],
-        reg: 'https://orgeo.ru/event/1379',
+        orgeo: 1379,
         endReg: '2014-12-26 17:00'
     },
     {
@@ -226,7 +226,7 @@ let samaraEvents2026 = [
         name: 'Первенство самарской области',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/1390',
+        orgeo: 1390,
         endReg: '2014-12-26 17:00'
     },
     {
@@ -235,7 +235,7 @@ let samaraEvents2026 = [
         name: 'Областные соревнования',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/1422',
+        orgeo: 1422,
         endReg: '2015-01-16 22:00'
     },
     {
@@ -244,7 +244,7 @@ let samaraEvents2026 = [
         name: 'Областные соревнования',
         place: 'Жилгородок',
         coord: [53.439301, 50.12859],
-        reg: 'https://orgeo.ru/event/1501',
+        orgeo: 1501,
         endReg: '2015-02-14 15:00'
     },
     {
@@ -253,7 +253,7 @@ let samaraEvents2026 = [
         name: 'Приз Защитника Отечества',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/1518',
+        orgeo: 1518,
         endReg: '2015-02-20 00:00'
     },
     {
@@ -262,7 +262,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукьянчикова',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/1544',
+        orgeo: 1544,
         endReg: '2015-02-27 23:00'
     },
     {
@@ -271,7 +271,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Комсомольского р-на - Тольятти',
         place: 'Тольятти',
         coord: [53.497272, 49.507244],
-        reg: 'https://orgeo.ru/event/1650',
+        orgeo: 1650,
         endReg: '2015-04-10 16:00'
     },
     {
@@ -280,7 +280,7 @@ let samaraEvents2026 = [
         name: 'Ч и П Самарской области . Спринт',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/1690',
+        orgeo: 1690,
         endReg: '2015-04-17 17:00'
     },
     {
@@ -289,7 +289,7 @@ let samaraEvents2026 = [
         name: 'Памяти А. Балахонкина',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/1713',
+        orgeo: 1713,
         endReg: '2015-04-24 17:00'
     },
     {
@@ -298,7 +298,7 @@ let samaraEvents2026 = [
         name: 'Посвященные «70-летию Победы»',
         place: '?', // !
         coord: [53.472481, 49.477867],
-        reg: 'https://orgeo.ru/event/1758',
+        orgeo: 1758,
         endReg: '2015-05-07 23:00'
     },
     {
@@ -308,7 +308,7 @@ let samaraEvents2026 = [
         name: 'Приз Победы',
         place: '?', // !
         coord: [53.332809, 50.256264],
-        reg: 'https://orgeo.ru/event/1733',
+        orgeo: 1733,
         endReg: '2015-05-07 21:15'
     },
     {
@@ -317,7 +317,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/1697',
+        orgeo: 1697,
         endReg: '2015-05-07 23:00'
     },
     {
@@ -326,7 +326,7 @@ let samaraEvents2026 = [
         name: 'Царь горы',
         place: 'пл. им. В. Грушина',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/1781',
+        orgeo: 1781,
         endReg: '2015-05-15 21:00'
     },
     {
@@ -335,7 +335,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО г. Тольятти 2015 г',
         place: 'Тольятти',
         coord: [53.572155, 49.037792],
-        reg: 'https://orgeo.ru/event/1828',
+        orgeo: 1828,
         endReg: '2015-05-23 13:00'
     },
     {
@@ -344,7 +344,7 @@ let samaraEvents2026 = [
         name: 'Fan - старт',
         place: 'Береза',
         coord: [53.516129, 50.132858],
-        reg: 'https://orgeo.ru/event/1865',
+        orgeo: 1865,
         endReg: '2015-05-29 17:00'
     },
     {
@@ -353,7 +353,7 @@ let samaraEvents2026 = [
         name: 'Ч и П Тольятти - Парковый',
         place: 'Ч и П г. Тольятти - Парковый',
         coord: [53.522034, 49.276211],
-        reg: 'https://orgeo.ru/event/1859',
+        orgeo: 1859,
         endReg: '2015-06-06 12:00'
     },
     {
@@ -363,7 +363,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Прибрежный',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/1904',
+        orgeo: 1904,
         endReg: '2015-06-11 17:00'
     },
     {
@@ -372,7 +372,7 @@ let samaraEvents2026 = [
         name: 'Первенство Самарской области среди обучающихся',
         place: 'Золотой Бор',
         coord: [53.439198, 50.159168],
-        reg: 'https://orgeo.ru/event/1931',
+        orgeo: 1931,
         endReg: '2015-06-16 15:00'
     },
     {
@@ -382,7 +382,7 @@ let samaraEvents2026 = [
         name: 'Открытый летний Чемпионат и первенство г. о. Самара',
         place: 'Мастрюково',
         coord: [53.477551, 49.967186],
-        reg: 'https://orgeo.ru/event/1926',
+        orgeo: 1926,
         endReg: '2015-06-18 23:00'
     },
     {
@@ -391,7 +391,7 @@ let samaraEvents2026 = [
         name: 'ЧиП Самарской области. Кубок Г.В. Шура',
         place: 'Мастрюково 1 км от станции',
         coord: [53.47517, 49.93721],
-        reg: 'https://orgeo.ru/event/2020',
+        orgeo: 2020,
         endReg: '2015-08-27 23:55'
     },
     {
@@ -400,7 +400,7 @@ let samaraEvents2026 = [
         name: 'ЧиП Самарской области. Эстафета',
         place: 'Береза (овраги)',
         coord: [53.505943, 50.109943],
-        reg: 'https://orgeo.ru/event/2068',
+        orgeo: 2068,
         endReg: '2015-09-03 23:00'
     },
     {
@@ -410,7 +410,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Дмитрия Меляшинского',
         place: 'курумоч',
         coord: [53.465927, 50.06675],
-        reg: 'https://orgeo.ru/event/2049',
+        orgeo: 2049,
         endReg: '2015-09-09 23:55'
     },
     {
@@ -419,7 +419,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти классика',
         place: 'Тольятти',
         coord: [53.507786, 49.59642],
-        reg: 'https://orgeo.ru/event/2103',
+        orgeo: 2103,
         endReg: '2015-09-18 20:00'
     },
     {
@@ -428,7 +428,7 @@ let samaraEvents2026 = [
         name: '"Пятнашки" в Пятнашке',
         place: 'интермебель',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/2157',
+        orgeo: 2157,
         endReg: '2015-09-29 23:00'
     },
     {
@@ -437,7 +437,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Мастрюково Кубок области',
         coord: [53.48074, 49.950855],
-        reg: 'https://orgeo.ru/event/2174',
+        orgeo: 2174,
         endReg: '2015-10-01 23:55'
     },
     {
@@ -446,7 +446,7 @@ let samaraEvents2026 = [
         name: 'Самарский Марафон',
         place: 'Золотой Бор',
         coord: [53.439198, 50.159168],
-        reg: 'https://orgeo.ru/event/2212',
+        orgeo: 2212,
         endReg: '2015-10-08 23:55'
     },
     {
@@ -455,7 +455,7 @@ let samaraEvents2026 = [
         name: 'Марафон Тольятти',
         place: 'Тольятти',
         coord: [53.585754, 49.577835],
-        reg: 'https://orgeo.ru/event/2240',
+        orgeo: 2240,
         endReg: '2015-10-17 12:00'
     },
     {
@@ -464,7 +464,7 @@ let samaraEvents2026 = [
         name: '"Звездопад" - Ночное ориентирование',
         place: 'Тольятти',
         coord: [53.477894, 49.452164],
-        reg: 'https://orgeo.ru/event/2254',
+        orgeo: 2254,
         endReg: '2015-10-23 11:00'
     },
     {
@@ -473,7 +473,7 @@ let samaraEvents2026 = [
         name: 'Открытое Первенство ЦДЮТЭ Эдельвейс, Тольятти',
         place: 'Комс р-н, Комсомольское ш. - ул. Есенин',
         coord: [53.477421, 49.452507],
-        reg: 'https://orgeo.ru/event/2256',
+        orgeo: 2256,
         endReg: '2015-10-22 14:00'
     },
     {
@@ -484,7 +484,7 @@ let samaraEvents2026 = [
         place: 'Дубки',
         fmt: 'выбор осени 1 день, выбор осени 2 день',
         coord: [53.283356, 50.206738],
-        reg: 'https://orgeo.ru/event/2258',
+        orgeo: 2258,
         endReg: '2015-10-29 23:00'
     },
     {
@@ -495,7 +495,7 @@ let samaraEvents2026 = [
         place: 'Парки г. Тольятти',
         fmt: 'выбор',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/2277',
+        orgeo: 2277,
         endReg: '2015-10-31 21:00'
     },
     {
@@ -504,7 +504,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/2407',
+        orgeo: 2407,
         endReg: '2015-12-25 23:55'
     },
     {
@@ -513,7 +513,7 @@ let samaraEvents2026 = [
         name: 'Кубок "Сокола"',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/2430',
+        orgeo: 2430,
         endReg: '2016-01-08 23:55'
     },
     {
@@ -522,7 +522,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/2505',
+        orgeo: 2505,
         endReg: '2016-01-23 00:00'
     },
     {
@@ -531,7 +531,7 @@ let samaraEvents2026 = [
         name: 'Спринт',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/2528',
+        orgeo: 2528,
         endReg: '2016-01-29 23:55'
     },
     {
@@ -540,7 +540,7 @@ let samaraEvents2026 = [
         name: 'Приз Защитника Отечества',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/2599',
+        orgeo: 2599,
         endReg: '2016-02-22 00:00'
     },
     {
@@ -549,7 +549,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукьянчикова',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/2626',
+        orgeo: 2626,
         endReg: '2016-02-27 00:00'
     },
     {
@@ -558,7 +558,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Комсомольского р-на - Тольятти',
         place: 'Поворот с трассы - далее по маркировке',
         coord: [53.496708, 49.506989],
-        reg: 'https://orgeo.ru/event/2750',
+        orgeo: 2750,
         endReg: '2016-04-08 16:00'
     },
     {
@@ -567,7 +567,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/2817',
+        orgeo: 2817,
         endReg: '2016-04-15 17:00'
     },
     {
@@ -576,7 +576,7 @@ let samaraEvents2026 = [
         name: 'Мемориал А. Балахонкина',
         place: 'Мемориал А.Балахонкина',
         coord: [53.502174, 50.106232],
-        reg: 'https://orgeo.ru/event/2855',
+        orgeo: 2855,
         endReg: '2016-04-22 23:55'
     },
     {
@@ -585,7 +585,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова',
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
-        reg: 'https://orgeo.ru/event/2835',
+        orgeo: 2835,
         endReg: '2016-05-05 23:00'
     },
     {
@@ -595,7 +595,7 @@ let samaraEvents2026 = [
         name: 'Приз Победы',
         place: 'Л/база "Чайка"',
         coord: [53.351662, 50.234634],
-        reg: 'https://orgeo.ru/event/2915',
+        orgeo: 2915,
         endReg: '2016-05-07 00:00'
     },
     {
@@ -604,7 +604,7 @@ let samaraEvents2026 = [
         name: 'Первенство ФСО Тольятти',
         place: 'Дорога на с/п "Алые Паруса"',
         coord: [53.572971, 49.041527],
-        reg: 'https://orgeo.ru/event/2925',
+        orgeo: 2925,
         endReg: '2016-05-13 22:00'
     },
     {
@@ -613,7 +613,7 @@ let samaraEvents2026 = [
         name: 'Царь горы',
         place: 'пл. им. В. Грушина',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/2988',
+        orgeo: 2988,
         endReg: '2016-05-20 12:00'
     },
     {
@@ -622,7 +622,7 @@ let samaraEvents2026 = [
         name: 'Фан - старт',
         place: 'Прибрежный низ',
         coord: [53.479523, 49.828098],
-        reg: 'https://orgeo.ru/event/3031',
+        orgeo: 3031,
         endReg: '2016-05-27 20:00'
     },
     {
@@ -631,7 +631,7 @@ let samaraEvents2026 = [
         name: 'Открытый Чемпионат Тольятти по классическому ориентированию',
         place: 'Тольятти',
         coord: [53.478306, 49.777996],
-        reg: 'https://orgeo.ru/event/3061',
+        orgeo: 3061,
         endReg: '2016-06-04 20:00'
     },
     {
@@ -641,7 +641,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/3083',
+        orgeo: 3083,
         endReg: '2016-06-09 23:55'
     },
     {
@@ -650,7 +650,7 @@ let samaraEvents2026 = [
         name: 'Первенство Самарской области среди учащихся',
         place: 'Молодецкий курган',
         coord: [53.393238, 49.299595],
-        reg: 'https://orgeo.ru/event/3111',
+        orgeo: 3111,
         endReg: '2016-06-16 17:00'
     },
     {
@@ -660,7 +660,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самара',
         place: 'Прибрежный',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/3127',
+        orgeo: 3127,
         endReg: '2016-06-23 00:00'
     },
     {
@@ -669,7 +669,7 @@ let samaraEvents2026 = [
         name: 'Ориент-Фест-2016',
         place: 'с.Зелёновка',
         coord: [53.50423, 49.607838],
-        reg: 'https://orgeo.ru/event/3192',
+        orgeo: 3192,
         endReg: '2016-07-28 00:00'
     },
     {
@@ -678,7 +678,7 @@ let samaraEvents2026 = [
         name: '"Ориент-Фест 2016", 2 этап',
         place: 'узюково начало',
         coord: [53.629948, 49.671436],
-        reg: 'https://orgeo.ru/event/3224',
+        orgeo: 3224,
         endReg: '2016-08-05 19:00'
     },
     {
@@ -687,7 +687,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Курумоч низ',
         coord: [53.44912, 50.086491],
-        reg: 'https://orgeo.ru/event/3281',
+        orgeo: 3281,
         endReg: '2016-08-26 17:00'
     },
     {
@@ -696,7 +696,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Мастрюки на север',
         coord: [53.481979, 49.97036],
-        reg: 'https://orgeo.ru/event/3282',
+        orgeo: 3282,
         endReg: '2016-09-02 17:00'
     },
     {
@@ -706,7 +706,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Дм. Меляшинского',
         place: 'л/база Динамо',
         coord: [53.36496, 50.214722],
-        reg: 'https://orgeo.ru/event/3283',
+        orgeo: 3283,
         endReg: '2016-09-06 00:00'
     },
     {
@@ -715,7 +715,7 @@ let samaraEvents2026 = [
         name: 'Пятнашки',
         place: 'б/о "Рассвет"',
         coord: [53.278091, 50.222908],
-        reg: 'https://orgeo.ru/event/3402',
+        orgeo: 3402,
         endReg: '2016-09-22 00:00'
     },
     {
@@ -724,7 +724,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Зеленовка',
         coord: [53.497761, 49.626057],
-        reg: 'https://orgeo.ru/event/3403',
+        orgeo: 3403,
         endReg: '2016-09-23 23:55'
     },
     {
@@ -733,7 +733,7 @@ let samaraEvents2026 = [
         name: 'Самарский Марафон',
         place: 'Жилгородок, дорога',
         coord: [53.439445, 50.123955],
-        reg: 'https://orgeo.ru/event/3470',
+        orgeo: 3470,
         endReg: '2016-09-30 23:55'
     },
     {
@@ -742,7 +742,7 @@ let samaraEvents2026 = [
         name: 'Фестиваль «Ориент-Фест 2016»',
         place: 'с.Узюково',
         coord: [53.581863, 49.569901],
-        reg: 'https://orgeo.ru/event/3441',
+        orgeo: 3441,
         endReg: '2016-10-07 12:30'
     },
     {
@@ -751,7 +751,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти - классика',
         place: 'Тольятти',
         coord: [53.513672, 49.653477],
-        reg: 'https://orgeo.ru/event/3511',
+        orgeo: 3511,
         endReg: '2016-10-07 19:00'
     },
     {
@@ -760,7 +760,7 @@ let samaraEvents2026 = [
         name: 'Открытый Чемпионат Тольятти по спортивному ориентированию на удлиненных дистанциях',
         place: 'Тольятти',
         coord: [53.477432, 49.803532],
-        reg: 'https://orgeo.ru/event/3538',
+        orgeo: 3538,
         endReg: '2016-10-14 20:00'
     },
     {
@@ -770,7 +770,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2016',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/3504',
+        orgeo: 3504,
         endReg: '2016-10-14 14:00'
     },
     {
@@ -779,7 +779,7 @@ let samaraEvents2026 = [
         name: 'Открытый кубок МБОУ ДО "Эдельвейс" Тольятти',
         place: 'Тольятти',
         coord: [53.475952, 49.457882],
-        reg: 'https://orgeo.ru/event/3547',
+        orgeo: 3547,
         endReg: '2016-10-19 20:00'
     },
     {
@@ -788,7 +788,7 @@ let samaraEvents2026 = [
         name: 'Осенняя тропа',
         place: 'Дубки, въезд со студёного',
         coord: [53.296329, 50.210968],
-        reg: 'https://orgeo.ru/event/3569',
+        orgeo: 3569,
         endReg: '2016-10-20 21:00'
     },
     {
@@ -797,7 +797,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков - 2016, 2 этап (дозаявки)',
         place: 'Парк Молодежный',
         coord: [53.223595, 50.241673],
-        reg: 'https://orgeo.ru/event/3574',
+        orgeo: 3574,
         endReg: '2016-10-22 16:00'
     },
     {
@@ -807,7 +807,7 @@ let samaraEvents2026 = [
         place: 'Парк Дружба',
         fmt: 'спринт',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/3605',
+        orgeo: 3605,
         endReg: '2016-10-27 23:00'
     },
     {
@@ -816,7 +816,7 @@ let samaraEvents2026 = [
         name: 'Фестиваль "Ориент Фест - 2016"',
         place: 'о/к "Березка, Ягодинский бор',
         coord: [53.559135, 49.021088],
-        reg: 'https://orgeo.ru/event/3597',
+        orgeo: 3597,
         endReg: '2016-10-28 15:00'
     },
     {
@@ -825,7 +825,7 @@ let samaraEvents2026 = [
         name: 'Приз памяти Андрея Маркова',
         place: 'ПКиО Комсомольского р-на',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/3601',
+        orgeo: 3601,
         endReg: '2016-10-31 21:00'
     },
     {
@@ -835,7 +835,7 @@ let samaraEvents2026 = [
         name: 'Выбор осени 2016',
         place: 'Дубки, въезд со студёного',
         coord: [53.296329, 50.210968],
-        reg: 'https://orgeo.ru/event/3598',
+        orgeo: 3598,
         endReg: '2016-11-01 23:30'
     },
     {
@@ -846,7 +846,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк 60-летия Советской Власти',
         fmt: 'спринт',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/3621',
+        orgeo: 3621,
         endReg: '2016-11-03 23:55'
     },
     {
@@ -856,7 +856,7 @@ let samaraEvents2026 = [
         place: 'Парк Загородный',
         fmt: 'классика',
         coord: [53.229156, 50.165455],
-        reg: 'https://orgeo.ru/event/3644',
+        orgeo: 3644,
         endReg: '2016-11-11 15:00'
     },
     {
@@ -865,7 +865,7 @@ let samaraEvents2026 = [
         name: 'Соревнования памяти Л.И.Навалихиной',
         place: 'Автозаводский р-н, Лыжная база',
         coord: [49.300297, 53.498981],
-        reg: 'https://orgeo.ru/event/3668',
+        orgeo: 3668,
         endReg: '2016-11-25 15:00'
     },
     {
@@ -874,7 +874,7 @@ let samaraEvents2026 = [
         name: 'По следам Деда Мороза',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/3796',
+        orgeo: 3796,
         endReg: '2016-12-23 21:00'
     },
     {
@@ -883,7 +883,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/3798',
+        orgeo: 3798,
         endReg: '2016-12-23 23:55'
     },
     {
@@ -892,7 +892,7 @@ let samaraEvents2026 = [
         name: 'Общее Собрание 4-го января',
         place: 'ул. Фрунзе 14Б ("Квадрат")',
         coord: [53.516422, 49.282825],
-        reg: 'https://orgeo.ru/event/3839',
+        orgeo: 3839,
         endReg: '2017-01-03 23:55'
     },
     {
@@ -901,7 +901,7 @@ let samaraEvents2026 = [
         name: 'Кубок "Сокола"',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/3848',
+        orgeo: 3848,
         endReg: '2017-01-13 23:55'
     },
     {
@@ -910,7 +910,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/3939',
+        orgeo: 3939,
         endReg: '2017-01-27 23:55'
     },
     {
@@ -919,7 +919,7 @@ let samaraEvents2026 = [
         name: 'Красноглинский спринт',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/4027',
+        orgeo: 4027,
         endReg: '2017-02-10 23:55'
     },
     {
@@ -928,7 +928,7 @@ let samaraEvents2026 = [
         name: 'Три горки',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/4063',
+        orgeo: 4063,
         endReg: '2017-02-21 23:55'
     },
     {
@@ -937,7 +937,7 @@ let samaraEvents2026 = [
         name: 'Приз Защитника Отечества',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/4070',
+        orgeo: 4070,
         endReg: '2017-02-24 23:55'
     },
     {
@@ -946,7 +946,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукьянчикова',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/4106',
+        orgeo: 4106,
         endReg: '2017-03-03 23:55'
     },
     {
@@ -956,7 +956,7 @@ let samaraEvents2026 = [
         place: 'Комсомольский р-н, АТП-3, Карьер',
         fmt: 'общий старт',
         coord: [53.492729, 49.521942],
-        reg: 'https://orgeo.ru/event/4299',
+        orgeo: 4299,
         endReg: '2017-04-08 11:00'
     },
     {
@@ -965,7 +965,7 @@ let samaraEvents2026 = [
         name: 'Четверг ориентирования',
         place: 'ул. Спортивная, старт',
         coord: [53.499264, 49.274029],
-        reg: 'https://orgeo.ru/event/4359',
+        orgeo: 4359,
         endReg: '2017-04-13 00:00'
     },
     {
@@ -974,7 +974,7 @@ let samaraEvents2026 = [
         name: '1 этап кубка парков',
         place: '1 этап кубка парков',
         coord: [53.507069, 49.272121],
-        reg: 'https://orgeo.ru/event/4360',
+        orgeo: 4360,
         endReg: '2017-04-14 18:00'
     },
     {
@@ -983,7 +983,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/4341',
+        orgeo: 4341,
         endReg: '2017-04-14 23:55'
     },
     {
@@ -992,7 +992,7 @@ let samaraEvents2026 = [
         name: 'Мемориал А.Н. Балахонкина',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/4385',
+        orgeo: 4385,
         endReg: '2017-04-20 23:55'
     },
     {
@@ -1002,7 +1002,7 @@ let samaraEvents2026 = [
         name: 'Приз Победы',
         place: 'Л/база "Чайка"',
         coord: [53.351662, 50.234634],
-        reg: 'https://orgeo.ru/event/4499',
+        orgeo: 4499,
         endReg: '2017-05-05 00:00'
     },
     {
@@ -1011,7 +1011,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова',
         place: 'кемпинг "Русская охота"',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/4446',
+        orgeo: 4446,
         endReg: '2017-05-06 22:00'
     },
     {
@@ -1020,7 +1020,7 @@ let samaraEvents2026 = [
         name: 'Приз Победы (2 этап Парк-тура 2017)',
         place: 'Музей истории и техники ВАЗа',
         coord: [53.553249, 49.25045],
-        reg: 'https://orgeo.ru/event/4493',
+        orgeo: 4493,
         endReg: '2017-05-07 20:00'
     },
     {
@@ -1029,7 +1029,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти 1-й этап',
         place: 'Дорога на Алые паруса',
         coord: [53.571022, 49.03006],
-        reg: 'https://orgeo.ru/event/4531',
+        orgeo: 4531,
         endReg: '2017-05-12 17:00'
     },
     {
@@ -1038,7 +1038,7 @@ let samaraEvents2026 = [
         name: 'Российский Азимут 2017 - Тольятти',
         place: 'Российский Азимут',
         coord: [53.499828, 49.300285],
-        reg: 'https://orgeo.ru/event/4494',
+        orgeo: 4494,
         endReg: '2017-05-19 15:00'
     },
     {
@@ -1047,7 +1047,7 @@ let samaraEvents2026 = [
         name: 'Царь горы',
         place: 'пл. им. В. Грушина',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/4568',
+        orgeo: 4568,
         endReg: '2017-05-19 17:00'
     },
     {
@@ -1056,7 +1056,7 @@ let samaraEvents2026 = [
         name: 'Ночной старт',
         place: 'Вниз от Прибрежного',
         coord: [53.471252, 49.810547],
-        reg: 'https://orgeo.ru/event/4567',
+        orgeo: 4567,
         endReg: '2017-05-20 23:55'
     },
     {
@@ -1065,7 +1065,7 @@ let samaraEvents2026 = [
         name: 'ФАН - старт',
         place: 'Вниз от Прибрежного',
         coord: [53.471252, 49.810547],
-        reg: 'https://orgeo.ru/event/4569',
+        orgeo: 4569,
         endReg: '2017-05-26 17:00'
     },
     {
@@ -1074,7 +1074,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти 2-й этап',
         place: 'Тольятти',
         coord: [53.477432, 49.775379],
-        reg: 'https://orgeo.ru/event/4685',
+        orgeo: 4685,
         endReg: '2017-06-02 17:00'
     },
     {
@@ -1085,7 +1085,7 @@ let samaraEvents2026 = [
         place: 'Станция Курумоч (верх)',
         fmt: 'классика, кросс',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/4781',
+        orgeo: 4781,
         endReg: '2017-06-15 23:55'
     },
     {
@@ -1094,7 +1094,7 @@ let samaraEvents2026 = [
         name: 'Первенство Самарской области среди учащихся',
         place: 'Вниз от Прибрежного',
         coord: [53.471252, 49.810547],
-        reg: 'https://orgeo.ru/event/4804',
+        orgeo: 4804,
         endReg: '2017-06-19 15:00'
     },
     {
@@ -1105,7 +1105,7 @@ let samaraEvents2026 = [
         place: 'Вниз от Прибрежного',
         fmt: 'кросс, классика',
         coord: [53.471252, 49.810547],
-        reg: 'https://orgeo.ru/event/4792',
+        orgeo: 4792,
         endReg: '2017-06-22 23:55'
     },
     {
@@ -1114,7 +1114,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Самара',
         coord: [53.227661, 50.172386],
-        reg: 'https://orgeo.ru/event/4889',
+        orgeo: 4889,
         endReg: '2017-07-19 15:00'
     },
     {
@@ -1123,7 +1123,7 @@ let samaraEvents2026 = [
         name: 'тренировка в п. Волжском',
         place: 'Пойма',
         coord: [53.431892, 50.096416],
-        reg: 'https://orgeo.ru/event/4921',
+        orgeo: 4921,
         endReg: '2017-07-28 23:30'
     },
     {
@@ -1132,7 +1132,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Парк Дружба',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/4962',
+        orgeo: 4962,
         endReg: '2017-08-09 23:00'
     },
     {
@@ -1141,7 +1141,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/4997',
+        orgeo: 4997,
         endReg: '2017-08-16 21:00'
     },
     {
@@ -1150,7 +1150,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Самара',
         coord: [53.33588, 50.22514],
-        reg: 'https://orgeo.ru/event/5015',
+        orgeo: 5015,
         endReg: '2017-08-23 21:00'
     },
     {
@@ -1159,7 +1159,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Курумоч низ',
         coord: [53.44912, 50.086491],
-        reg: 'https://orgeo.ru/event/4963',
+        orgeo: 4963,
         endReg: '2017-08-24 23:55'
     },
     {
@@ -1168,7 +1168,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Сквер академика Кузнецова',
         coord: [53.344086, 50.222713],
-        reg: 'https://orgeo.ru/event/5046',
+        orgeo: 5046,
         endReg: '2017-08-30 21:00'
     },
     {
@@ -1177,7 +1177,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Орленок',
         coord: [53.481136, 49.880112],
-        reg: 'https://orgeo.ru/event/4964',
+        orgeo: 4964,
         endReg: '2017-09-01 17:00'
     },
     {
@@ -1186,7 +1186,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Загородный парк-нижняя парковка',
         coord: [53.229626, 50.161549],
-        reg: 'https://orgeo.ru/event/5125',
+        orgeo: 5125,
         endReg: '2017-09-06 23:00'
     },
     {
@@ -1197,7 +1197,7 @@ let samaraEvents2026 = [
         place: 'Мастрюково Кубок области',
         fmt: 'классика',
         coord: [53.48074, 49.950855],
-        reg: 'https://orgeo.ru/event/5044',
+        orgeo: 5044,
         endReg: '2017-09-07 23:55'
     },
     {
@@ -1206,7 +1206,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '15ка тренировочный старт',
         coord: [53.253262, 50.258114],
-        reg: 'https://orgeo.ru/event/5176',
+        orgeo: 5176,
         endReg: '2017-09-13 23:00'
     },
     {
@@ -1215,7 +1215,7 @@ let samaraEvents2026 = [
         name: 'ЧиП Тольятти',
         place: 'Станция Пискалы',
         coord: [53.48399, 49.724052],
-        reg: 'https://orgeo.ru/event/5166',
+        orgeo: 5166,
         endReg: '2017-09-15 13:00'
     },
     {
@@ -1224,7 +1224,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Парк Молодежный',
         coord: [53.223595, 50.241673],
-        reg: 'https://orgeo.ru/event/5222',
+        orgeo: 5222,
         endReg: '2017-09-20 23:00'
     },
     {
@@ -1233,7 +1233,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Жилгородок, дорога',
         coord: [53.439445, 50.123955],
-        reg: 'https://orgeo.ru/event/5219',
+        orgeo: 5219,
         endReg: '2017-09-22 16:00'
     },
     {
@@ -1242,7 +1242,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/5278',
+        orgeo: 5278,
         endReg: '2017-09-27 23:00'
     },
     {
@@ -1251,7 +1251,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самара на удлиненных дистанциях',
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/5271',
+        orgeo: 5271,
         endReg: '2017-09-29 16:00'
     },
     {
@@ -1260,7 +1260,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'полянка УСЦ "Чайка"',
         coord: [53.358028, 50.241501],
-        reg: 'https://orgeo.ru/event/5341',
+        orgeo: 5341,
         endReg: '2017-10-04 23:00'
     },
     {
@@ -1269,7 +1269,7 @@ let samaraEvents2026 = [
         name: '3 этап открытого Кубка ФСО Тольятти',
         place: '3 Озера',
         coord: [53.502945, 49.513428],
-        reg: 'https://orgeo.ru/event/5302',
+        orgeo: 5302,
         endReg: '2017-10-06 19:00'
     },
     {
@@ -1278,7 +1278,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/5393',
+        orgeo: 5393,
         endReg: '2017-10-11 23:00'
     },
     {
@@ -1287,7 +1287,7 @@ let samaraEvents2026 = [
         name: 'Тольяттинский Марафон',
         place: 'Марафон',
         coord: [53.513363, 49.644745],
-        reg: 'https://orgeo.ru/event/5386',
+        orgeo: 5386,
         endReg: '2017-10-13 18:00'
     },
     {
@@ -1297,7 +1297,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2017',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/5227',
+        orgeo: 5227,
         endReg: '2017-10-14 10:05'
     },
     {
@@ -1306,7 +1306,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '15-ка тренировочный старт',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/5425',
+        orgeo: 5425,
         endReg: '2017-10-18 23:50'
     },
     {
@@ -1316,7 +1316,7 @@ let samaraEvents2026 = [
         place: 'Загородный парк-нижняя парковка',
         fmt: 'парковый спринт',
         coord: [53.229626, 50.161549],
-        reg: 'https://orgeo.ru/event/5411',
+        orgeo: 5411,
         endReg: '2017-10-20 09:00'
     },
     {
@@ -1325,7 +1325,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2017 - дозаявка на 3 этап',
         place: 'Парк Дружба',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/5444',
+        orgeo: 5444,
         endReg: '2017-10-27 06:00'
     },
     {
@@ -1334,7 +1334,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому ориентированию бегом - 1 день',
         place: 'Автозаводский район, "Фанни Парк"',
         coord: [53.518375, 49.268059],
-        reg: 'https://orgeo.ru/event/5470',
+        orgeo: 5470,
         endReg: '2017-11-02 17:00'
     },
     {
@@ -1345,7 +1345,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк им. 60-летия Советской власти',
         fmt: 'выбор',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/5446',
+        orgeo: 5446,
         endReg: '2017-11-02 04:00'
     },
     {
@@ -1354,7 +1354,7 @@ let samaraEvents2026 = [
         name: 'Кубок г.о.Тольятти по парковому ориентированию бегом - 2 день',
         place: 'Автозаводский район, "Парк Победы"',
         coord: [53.511932, 49.276016],
-        reg: 'https://orgeo.ru/event/5471',
+        orgeo: 5471,
         endReg: '2017-11-02 17:00'
     },
     {
@@ -1363,7 +1363,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2017 - дозаявка на 4 этап',
         place: 'Парк Дружба',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/5479',
+        orgeo: 5479,
         endReg: '2017-11-02 23:55'
     },
     {
@@ -1372,7 +1372,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому ориентированию бегом - 3 день',
         place: 'Комсомольский район, Детский парк',
         coord: [53.481529, 49.466305],
-        reg: 'https://orgeo.ru/event/5472',
+        orgeo: 5472,
         endReg: '2017-11-02 17:00'
     },
     {
@@ -1381,7 +1381,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков - дозаявка на утешительный забег финала',
         place: 'Лесопарк им. 60-летия Советской власти',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/5502',
+        orgeo: 5502,
         endReg: '2017-11-10 12:00'
     },
     {
@@ -1390,7 +1390,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные воскресенья',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/5544',
+        orgeo: 5544,
         endReg: '2017-11-17 23:00'
     },
     {
@@ -1399,7 +1399,7 @@ let samaraEvents2026 = [
         name: 'Памяти Л.И.Навалихиной',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/5584',
+        orgeo: 5584,
         endReg: '2017-11-25 17:00'
     },
     {
@@ -1408,7 +1408,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные воскресенья',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/5610',
+        orgeo: 5610,
         endReg: '2017-12-01 23:00'
     },
     {
@@ -1417,7 +1417,7 @@ let samaraEvents2026 = [
         name: 'Открытие сезона',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/5680',
+        orgeo: 5680,
         endReg: '2017-12-15 23:55'
     },
     {
@@ -1426,7 +1426,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/5717',
+        orgeo: 5717,
         endReg: '2017-12-22 23:55'
     },
     {
@@ -1435,7 +1435,7 @@ let samaraEvents2026 = [
         name: 'Соревнования "на приза Деда Мороза"',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/5749',
+        orgeo: 5749,
         endReg: '2017-12-28 23:55'
     },
     {
@@ -1447,7 +1447,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная дистанция, классика',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/5770',
+        orgeo: 5770,
         endReg: '2018-01-04 12:00'
     },
     {
@@ -1456,7 +1456,7 @@ let samaraEvents2026 = [
         name: 'Первенство Самарской области среди обучающихся',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/5818',
+        orgeo: 5818,
         endReg: '2018-01-12 13:00'
     },
     {
@@ -1465,7 +1465,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/5883',
+        orgeo: 5883,
         endReg: '2018-01-26 23:55'
     },
     {
@@ -1475,7 +1475,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         type: 'SKI',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/5955',
+        orgeo: 5955,
         endReg: '2018-02-02 00:00'
     },
     {
@@ -1484,7 +1484,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки 2 этап',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/5991',
+        orgeo: 5991,
         endReg: '2018-02-09 00:00'
     },
     {
@@ -1493,7 +1493,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки 3 этап',
         place: 'Прибрежный',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/6041',
+        orgeo: 6041,
         endReg: '2018-02-16 00:00'
     },
     {
@@ -1502,7 +1502,7 @@ let samaraEvents2026 = [
         name: 'Кубок Защитника Отечества',
         place: 'СДЮСШОР 1',
         coord: [53.304146, 50.280243],
-        reg: 'https://orgeo.ru/event/6110',
+        orgeo: 6110,
         endReg: '2018-02-22 23:55'
     },
     {
@@ -1511,7 +1511,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукьянчикова',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/6153',
+        orgeo: 6153,
         endReg: '2018-03-02 23:55'
     },
     {
@@ -1521,7 +1521,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         fmt: 'комбинированная эстафета 4 этапа',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/6220',
+        orgeo: 6220,
         endReg: '2018-03-09 19:00'
     },
     {
@@ -1530,7 +1530,7 @@ let samaraEvents2026 = [
         name: 'Открытое первенство СДЮСШОР №14 Тольятти',
         place: 'Автоз. р-н, парк Победы, Приморский б-р',
         coord: [53.50753, 49.2743],
-        reg: 'https://orgeo.ru/event/6435',
+        orgeo: 6435,
         endReg: '2018-04-12 20:00'
     },
     {
@@ -1539,7 +1539,7 @@ let samaraEvents2026 = [
         name: 'Открытое первенство СДЮСШОР №14 "Жигули" Тольятти',
         place: 'Автоз. р-н, Приморский б-р, Парк Победы',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/6441',
+        orgeo: 6441,
         endReg: '2018-04-12 20:00'
     },
     {
@@ -1548,7 +1548,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской области',
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/6432',
+        orgeo: 6432,
         endReg: '2018-04-13 23:55'
     },
     {
@@ -1557,7 +1557,7 @@ let samaraEvents2026 = [
         name: 'Смотр-конкурс среди обучающихся МБОУ ДО "Эдельвейс" - 4 этап',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/6379',
+        orgeo: 6379,
         endReg: '2018-04-19 00:00'
     },
     {
@@ -1566,7 +1566,7 @@ let samaraEvents2026 = [
         name: 'Лесной лабиринт',
         place: 'Мехзавод 14 квартал',
         coord: [53.300903, 50.270767],
-        reg: 'https://orgeo.ru/event/6514',
+        orgeo: 6514,
         endReg: '2018-04-19 23:55'
     },
     {
@@ -1575,7 +1575,7 @@ let samaraEvents2026 = [
         name: 'Мемориал А.Балахонкина',
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
-        reg: 'https://orgeo.ru/event/6515',
+        orgeo: 6515,
         endReg: '2018-04-20 23:55'
     },
     {
@@ -1585,7 +1585,7 @@ let samaraEvents2026 = [
         name: 'Городской турнир "Приз Победы"',
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/6625',
+        orgeo: 6625,
         endReg: '2018-05-04 00:00'
     },
     {
@@ -1594,7 +1594,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова',
         place: 'кемпинг "Русская охота"',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/6511',
+        orgeo: 6511,
         endReg: '2018-05-07 23:00'
     },
     {
@@ -1603,7 +1603,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти, 1 этап',
         place: 'дорога на "Алые Паруса"',
         coord: [53.573586, 49.045818],
-        reg: 'https://orgeo.ru/event/6695',
+        orgeo: 6695,
         endReg: '2018-05-11 21:00'
     },
     {
@@ -1612,7 +1612,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/6797',
+        orgeo: 6797,
         endReg: '2018-05-16 23:55'
     },
     {
@@ -1621,7 +1621,7 @@ let samaraEvents2026 = [
         name: 'Российский Азимут - 2018, г. Тольятти',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/6674',
+        orgeo: 6674,
         endReg: '2018-05-17 18:00'
     },
     {
@@ -1630,7 +1630,7 @@ let samaraEvents2026 = [
         name: 'Царь горы',
         place: 'пл. им. В. Грушина',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/6778',
+        orgeo: 6778,
         endReg: '2018-05-18 23:00'
     },
     {
@@ -1639,7 +1639,7 @@ let samaraEvents2026 = [
         name: 'Творческий отчет САКСОР',
         place: 'Горизонт',
         coord: [53.243484, 50.192947],
-        reg: 'https://orgeo.ru/event/6847',
+        orgeo: 6847,
         endReg: '2018-05-22 23:55'
     },
     {
@@ -1648,7 +1648,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Красная Глинка 2',
         coord: [53.385593, 50.170712],
-        reg: 'https://orgeo.ru/event/6842',
+        orgeo: 6842,
         endReg: '2018-05-23 23:00'
     },
     {
@@ -1657,7 +1657,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти, 2 этап',
         place: 'Тольятти',
         coord: [53.509762, 49.667946],
-        reg: 'https://orgeo.ru/event/6814',
+        orgeo: 6814,
         endReg: '2018-05-25 21:00'
     },
     {
@@ -1666,7 +1666,7 @@ let samaraEvents2026 = [
         name: 'Фан - старт',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/6897',
+        orgeo: 6897,
         endReg: '2018-06-01 23:55'
     },
     {
@@ -1675,7 +1675,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/6970',
+        orgeo: 6970,
         endReg: '2018-06-06 23:00'
     },
     {
@@ -1684,7 +1684,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Пятнашка',
         coord: [53.255287, 50.249569],
-        reg: 'https://orgeo.ru/event/7011',
+        orgeo: 7011,
         endReg: '2018-06-13 23:00'
     },
     {
@@ -1695,7 +1695,7 @@ let samaraEvents2026 = [
         place: 'Прибрежный',
         fmt: 'классика, лонг',
         coord: [53.486095, 49.878757],
-        reg: 'https://orgeo.ru/event/7013',
+        orgeo: 7013,
         endReg: '2018-06-14 23:55'
     },
     {
@@ -1704,7 +1704,7 @@ let samaraEvents2026 = [
         name: 'Первенство Самарской области среди обучающихся',
         place: 'Вниз от Прибрежного',
         coord: [53.471252, 49.810547],
-        reg: 'https://orgeo.ru/event/7014',
+        orgeo: 7014,
         endReg: '2018-06-17 23:00'
     },
     {
@@ -1715,7 +1715,7 @@ let samaraEvents2026 = [
         place: 'Вниз от Прибрежного',
         fmt: 'классика, кросс',
         coord: [53.471252, 49.810547],
-        reg: 'https://orgeo.ru/event/7015',
+        orgeo: 7015,
         endReg: '2018-06-21 17:00'
     },
     {
@@ -1724,7 +1724,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Управленческий, тренировочный',
         coord: [53.335793, 50.228535],
-        reg: 'https://orgeo.ru/event/7105',
+        orgeo: 7105,
         endReg: '2018-07-04 22:00'
     },
     {
@@ -1733,7 +1733,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дубки, лесная поляна',
         coord: [53.291016, 50.220284],
-        reg: 'https://orgeo.ru/event/7135',
+        orgeo: 7135,
         endReg: '2018-07-11 17:00'
     },
     {
@@ -1742,7 +1742,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/7158',
+        orgeo: 7158,
         endReg: '2018-07-18 20:00'
     },
     {
@@ -1751,7 +1751,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'пос. Дома ЭМО',
         coord: [53.368313, 50.202648],
-        reg: 'https://orgeo.ru/event/7241',
+        orgeo: 7241,
         endReg: '2018-08-08 21:00'
     },
     {
@@ -1762,7 +1762,7 @@ let samaraEvents2026 = [
         place: 'Верхний Бор',
         fmt: 'спринт. открытие фестиваля, лонг, классика. награждение победителей и призеров. отъезд участников',
         coord: [53.471668, 49.953583],
-        reg: 'https://orgeo.ru/event/7123',
+        orgeo: 7123,
         endReg: '2018-08-14 20:00'
     },
     {
@@ -1772,7 +1772,7 @@ let samaraEvents2026 = [
         place: 'Молодецкий курган',
         fmt: 'выбор',
         coord: [53.392376, 49.300568],
-        reg: 'https://orgeo.ru/event/7323',
+        orgeo: 7323,
         endReg: '2018-08-22 21:00'
     },
     {
@@ -1781,7 +1781,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '15_ка тренировочный старт',
         coord: [53.26239, 50.248066],
-        reg: 'https://orgeo.ru/event/7328',
+        orgeo: 7328,
         endReg: '2018-08-22 00:00'
     },
     {
@@ -1790,7 +1790,7 @@ let samaraEvents2026 = [
         name: 'Самарский областной слет туристов и краеведов',
         place: 'Молодецкий курган',
         coord: [53.411221, 49.534931],
-        reg: 'https://orgeo.ru/event/7324'
+        orgeo: 7324
     },
     {
         id: 'SMR_20180826_1',
@@ -1798,7 +1798,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской области',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/7268',
+        orgeo: 7268,
         endReg: '2018-08-23 23:55'
     },
     {
@@ -1807,7 +1807,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '151 км',
         coord: [53.447487, 50.115768],
-        reg: 'https://orgeo.ru/event/7373',
+        orgeo: 7373,
         endReg: '2018-08-29 00:00'
     },
     {
@@ -1817,7 +1817,7 @@ let samaraEvents2026 = [
         place: 'пл. им. В. Грушина',
         fmt: 'классика',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/7310',
+        orgeo: 7310,
         endReg: '2018-08-30 00:00'
     },
     {
@@ -1826,7 +1826,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дубки, лагерь',
         coord: [53.277824, 50.218563],
-        reg: 'https://orgeo.ru/event/7428',
+        orgeo: 7428,
         endReg: '2018-09-05 19:00'
     },
     {
@@ -1837,7 +1837,7 @@ let samaraEvents2026 = [
         place: 'л/база Динамо',
         fmt: 'спринт, классика',
         coord: [53.36496, 50.214722],
-        reg: 'https://orgeo.ru/event/7311',
+        orgeo: 7311,
         endReg: '2018-09-06 23:55'
     },
     {
@@ -1846,7 +1846,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/7489',
+        orgeo: 7489,
         endReg: '2018-09-12 19:00'
     },
     {
@@ -1855,7 +1855,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Тольятти',
         place: 'Комсомольский р-н, Тольяттинское ПАТП-3',
         coord: [53.492844, 49.513466],
-        reg: 'https://orgeo.ru/event/7447',
+        orgeo: 7447,
         endReg: '2018-09-15 10:00'
     },
     {
@@ -1864,7 +1864,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/7541',
+        orgeo: 7541,
         endReg: '2018-09-19 19:00'
     },
     {
@@ -1873,7 +1873,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: '151 км',
         coord: [53.447487, 50.115768],
-        reg: 'https://orgeo.ru/event/7543',
+        orgeo: 7543,
         endReg: '2018-09-20 23:55'
     },
     {
@@ -1882,7 +1882,7 @@ let samaraEvents2026 = [
         name: 'Марафон Тольятти 2018',
         place: 'жд\\ст. Канал, широкая просека',
         coord: [53.477535, 49.628994],
-        reg: 'https://orgeo.ru/event/7607',
+        orgeo: 7607,
         endReg: '2018-09-29 10:00'
     },
     {
@@ -1891,7 +1891,7 @@ let samaraEvents2026 = [
         name: 'Самарский марафон',
         place: 'Марафон Самара',
         coord: [53.448982, 50.098087],
-        reg: 'https://orgeo.ru/event/7669',
+        orgeo: 7669,
         endReg: '2018-10-05 00:00'
     },
     {
@@ -1900,7 +1900,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2018 (1 этап)',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/7761',
+        orgeo: 7761,
         endReg: '2018-10-11 22:55'
     },
     {
@@ -1909,7 +1909,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти, 4 этап',
         place: '3 Озера Комс.район Тольятти',
         coord: [53.497364, 49.505539],
-        reg: 'https://orgeo.ru/event/7727',
+        orgeo: 7727,
         endReg: '2018-10-12 20:00'
     },
     {
@@ -1918,7 +1918,7 @@ let samaraEvents2026 = [
         name: 'Ночной Лабиринт',
         place: 'Стадион "САЛЮТ"',
         coord: [53.304966, 50.276791],
-        reg: 'https://orgeo.ru/event/7818',
+        orgeo: 7818,
         endReg: '2018-10-18 23:55'
     },
     {
@@ -1927,7 +1927,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2018 (2 этап)',
         place: 'Парк Молодежный',
         coord: [53.223595, 50.241673],
-        reg: 'https://orgeo.ru/event/7762',
+        orgeo: 7762,
         endReg: '2018-10-18 22:55'
     },
     {
@@ -1936,7 +1936,7 @@ let samaraEvents2026 = [
         name: 'Ночной звездопад 2018',
         place: 'кафе "У Юры", загор компл "Анаит"',
         coord: [53.512131, 49.575211],
-        reg: 'https://orgeo.ru/event/7877',
+        orgeo: 7877,
         endReg: '2018-10-26 20:00'
     },
     {
@@ -1945,7 +1945,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2018 (3 этап)',
         place: 'Лесопарк им. 60-летия Советской власти',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/7763',
+        orgeo: 7763,
         endReg: '2018-10-26 13:00'
     },
     {
@@ -1956,7 +1956,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк им. 60-летия Советской власти',
         fmt: 'выбор - 1, выбор - 2',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/7878',
+        orgeo: 7878,
         endReg: '2018-11-01 23:55'
     },
     {
@@ -1966,7 +1966,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти "Парк-тур-2018"',
         place: 'Комсомольский район, Детский парк',
         coord: [53.481529, 49.466305],
-        reg: 'https://orgeo.ru/event/7893',
+        orgeo: 7893,
         endReg: '2018-11-01 22:00'
     },
     {
@@ -1975,7 +1975,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2018 (4 этап)',
         place: 'Парк Дружба',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/7764',
+        orgeo: 7764,
         endReg: '2018-11-01 22:55'
     },
     {
@@ -1984,7 +1984,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2018 (финал)',
         place: 'Стадион Парка Гагарина',
         coord: [53.226593, 50.198364],
-        reg: 'https://orgeo.ru/event/7976',
+        orgeo: 7976,
         endReg: '2018-11-10 11:00'
     },
     {
@@ -1995,7 +1995,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'рогейн',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/7953',
+        orgeo: 7953,
         endReg: '2018-11-16 22:55'
     },
     {
@@ -2004,7 +2004,7 @@ let samaraEvents2026 = [
         name: 'закрытие летнего спортивного сезона 2018, первенство ДДЮТ',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/8062',
+        orgeo: 8062,
         endReg: '2018-11-22 21:00'
     },
     {
@@ -2013,7 +2013,7 @@ let samaraEvents2026 = [
         name: 'Памяти Л.И.Навалихиной',
         place: 'Автозаводский р-н, Лыжная база',
         coord: [49.300297, 53.498981],
-        reg: 'https://orgeo.ru/event/8063',
+        orgeo: 8063,
         endReg: '2018-11-22 21:00'
     },
     {
@@ -2022,7 +2022,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Жилгородок',
         coord: [53.439301, 50.12859],
-        reg: 'https://orgeo.ru/event/8109',
+        orgeo: 8109,
         endReg: '2018-11-30 23:55'
     },
     {
@@ -2031,7 +2031,7 @@ let samaraEvents2026 = [
         name: 'Открытие зимнего сезона',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/8180',
+        orgeo: 8180,
         endReg: '2018-12-08 16:00'
     },
     {
@@ -2040,7 +2040,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'школа 33',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/8237',
+        orgeo: 8237,
         endReg: '2018-12-21 16:00'
     },
     {
@@ -2050,7 +2050,7 @@ let samaraEvents2026 = [
         place: 'Л/база "САКСОР"',
         fmt: 'выбор с общего старта с суперпризами на кп',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/8291',
+        orgeo: 8291,
         endReg: '2018-12-28 16:00'
     },
     {
@@ -2059,7 +2059,7 @@ let samaraEvents2026 = [
         name: 'Новогодний старт',
         place: 'Автозаводский р-н, Лыжная база',
         coord: [49.300297, 53.498981],
-        reg: 'https://orgeo.ru/event/8286',
+        orgeo: 8286,
         endReg: '2018-12-28 14:00'
     },
     {
@@ -2070,7 +2070,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркировка - классика',
         coord: [53.488029, 49.848194],
-        reg: 'https://orgeo.ru/event/8336',
+        orgeo: 8336,
         endReg: '2019-01-03 11:00'
     },
     {
@@ -2081,7 +2081,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.488029, 49.848194],
-        reg: 'https://orgeo.ru/event/8337',
+        orgeo: 8337,
         endReg: '2019-01-05 11:00'
     },
     {
@@ -2090,7 +2090,7 @@ let samaraEvents2026 = [
         name: 'Зима в 15-ке',
         place: 'Лесопарк им 60-летия Советской Власти',
         coord: [53.253975, 50.258152],
-        reg: 'https://orgeo.ru/event/8322',
+        orgeo: 8322,
         endReg: '2019-01-12 15:00'
     },
     {
@@ -2099,7 +2099,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'школа 33',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/8474',
+        orgeo: 8474,
         endReg: '2019-01-18 16:00'
     },
     {
@@ -2109,7 +2109,7 @@ let samaraEvents2026 = [
         place: 'Жилгородок',
         fmt: 'кубок маркировки 2 этап',
         coord: [53.439301, 50.12859],
-        reg: 'https://orgeo.ru/event/8616',
+        orgeo: 8616,
         endReg: '2019-02-01 16:00'
     },
     {
@@ -2118,7 +2118,7 @@ let samaraEvents2026 = [
         name: 'Первенство области среди обучающихся',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/8694',
+        orgeo: 8694,
         endReg: '2019-02-08 16:00'
     },
     {
@@ -2127,7 +2127,7 @@ let samaraEvents2026 = [
         name: '3 этап кубка маркировки',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/8749',
+        orgeo: 8749,
         endReg: '2019-02-15 21:00'
     },
     {
@@ -2136,7 +2136,7 @@ let samaraEvents2026 = [
         name: 'Учебно-тренировочные соревнования в рамках профильной смены кадетских корпусов',
         place: 'ДОЦ "Березки"',
         coord: [53.035686, 49.927017],
-        reg: 'https://orgeo.ru/event/8833'
+        orgeo: 8833
     },
     {
         id: 'SMR_20190223_1',
@@ -2144,7 +2144,7 @@ let samaraEvents2026 = [
         name: 'Приз Защитника Отечества',
         place: 'школа 33',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/8795',
+        orgeo: 8795,
         endReg: '2019-02-21 18:00'
     },
     {
@@ -2154,7 +2154,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         type: 'SKI',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/8811',
+        orgeo: 8811,
         endReg: '2019-02-22 15:00'
     },
     {
@@ -2163,7 +2163,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукьянчикова',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/8864',
+        orgeo: 8864,
         endReg: '2019-03-01 17:00'
     },
     {
@@ -2172,7 +2172,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный забег',
         place: 'Дворец спорта',
         coord: [53.213974, 50.257915],
-        reg: 'https://orgeo.ru/event/8959',
+        orgeo: 8959,
         endReg: '2019-03-09 14:00'
     },
     {
@@ -2181,7 +2181,7 @@ let samaraEvents2026 = [
         name: 'Открытые соревнования МБОУ ДО "Эдельвейс" Тольятти',
         place: '?', // !
         coord: [53.512901, 49.276875],
-        reg: 'https://orgeo.ru/event/4286',
+        orgeo: 4286,
         endReg: '2019-04-11 23:00'
     },
     {
@@ -2190,7 +2190,7 @@ let samaraEvents2026 = [
         name: 'Кубок города Тольятти по спортивному ориентированию бегом "Парк-тур-2019" - 1 этап',
         place: 'Автоз. р-н, парк Победы, Приморский б-р',
         coord: [53.50753, 49.2743],
-        reg: 'https://orgeo.ru/event/9220',
+        orgeo: 9220,
         endReg: '2019-04-10 17:00'
     },
     {
@@ -2199,7 +2199,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Марафон Самара',
         coord: [53.448982, 50.098087],
-        reg: 'https://orgeo.ru/event/9224',
+        orgeo: 9224,
         endReg: '2019-04-11 23:00'
     },
     {
@@ -2208,7 +2208,7 @@ let samaraEvents2026 = [
         name: 'Мемориал А. Балахонкина',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/9348',
+        orgeo: 9348,
         endReg: '2019-04-18 23:55'
     },
     {
@@ -2218,7 +2218,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги - 2019',
         place: 'Самара, Кр.Глинка',
         coord: [53.20216, 50.159618],
-        reg: ['https://orgeo.ru/event/9294','https://orgeo.ru/event/9398'],
+        orgeo: [9294, 9398],
         endReg: '2019-04-24 19:00'
     },
     {
@@ -2227,7 +2227,7 @@ let samaraEvents2026 = [
         name: 'Открытие сезона 2019 Тольятти',
         place: 'Поволжское шоссе, ост. "Озерки" (АТП-3)',
         coord: [53.496326, 49.508278],
-        reg: 'https://orgeo.ru/event/9390',
+        orgeo: 9390,
         endReg: '2019-04-26 23:00'
     },
     {
@@ -2238,7 +2238,7 @@ let samaraEvents2026 = [
         place: 'Золотой Бор',
         fmt: 'выбор, классика, спринт',
         coord: [53.439198, 50.159168],
-        reg: 'https://orgeo.ru/event/9207',
+        orgeo: 9207,
         endReg: '2019-04-28 23:55'
     },
     {
@@ -2249,7 +2249,7 @@ let samaraEvents2026 = [
         place: '151 км',
         fmt: 'выбор, классика',
         coord: [53.447487, 50.115768],
-        reg: 'https://orgeo.ru/event/9505',
+        orgeo: 9505,
         endReg: '2019-05-06 22:55'
     },
     {
@@ -2257,7 +2257,7 @@ let samaraEvents2026 = [
         date: '2019-05-09',
         name: 'Кубок города Тольятти по спортивному ориентированию бегом "Парк-тур-2019" - 2 этап',
         place: 'Тольятти',
-        reg: 'https://orgeo.ru/event/9515',
+        orgeo: 9515,
         endReg: '2019-05-07 13:00'
     },
     {
@@ -2266,7 +2266,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Андрея Рожнова',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/9494',
+        orgeo: 9494,
         endReg: '2019-05-06 22:55'
     },
     {
@@ -2275,7 +2275,7 @@ let samaraEvents2026 = [
         name: 'Кубок ФСО Тольятти 2019 - 1й Этап (ЧиП Тольятти)',
         place: 'Узюковский бор, ост. "СНТ Родники"',
         coord: [53.60741, 49.619671],
-        reg: 'https://orgeo.ru/event/9542',
+        orgeo: 9542,
         endReg: '2019-05-11 18:00'
     },
     {
@@ -2284,7 +2284,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '15_ка тренировочный старт',
         coord: [53.26239, 50.248066],
-        reg: 'https://orgeo.ru/event/9647',
+        orgeo: 9647,
         endReg: '2019-05-15 20:00'
     },
     {
@@ -2293,7 +2293,7 @@ let samaraEvents2026 = [
         name: 'Царь горы 2019',
         place: 'пл. им. В. Грушина',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/9644',
+        orgeo: 9644,
         endReg: '2019-05-16 22:55'
     },
     {
@@ -2302,7 +2302,7 @@ let samaraEvents2026 = [
         name: 'Кубок города Тольятти по спортивному ориентированию бегом "Парк-тур-2019" - 3 этап',
         place: 'ул Спортивная, напротив 8 квартала',
         coord: [53.499138, 49.285286],
-        reg: 'https://orgeo.ru/event/9681',
+        orgeo: 9681,
         endReg: '2019-05-21 13:00'
     },
     {
@@ -2311,7 +2311,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'дома Эмо/Динамо',
         coord: [53.368809, 50.203121],
-        reg: 'https://orgeo.ru/event/9742',
+        orgeo: 9742,
         endReg: '2019-05-22 20:00'
     },
     {
@@ -2321,7 +2321,7 @@ let samaraEvents2026 = [
         place: '125 км (пойма), б/о "Калинка"',
         fmt: 'классика',
         coord: [53.468319, 49.769966],
-        reg: 'https://orgeo.ru/event/9645',
+        orgeo: 9645,
         endReg: '2019-05-24 22:55'
     },
     {
@@ -2330,7 +2330,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дубки, лагерь',
         coord: [53.277824, 50.218563],
-        reg: 'https://orgeo.ru/event/9836',
+        orgeo: 9836,
         endReg: '2019-05-29 19:00'
     },
     {
@@ -2339,7 +2339,7 @@ let samaraEvents2026 = [
         name: 'Кубок города Тольятти по спортивному ориентированию бегом "Парк-тур-2019" - 4 этап',
         place: 'ПКиО Центрального р-на',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/9809',
+        orgeo: 9809,
         endReg: '2019-05-30 20:00'
     },
     {
@@ -2349,7 +2349,7 @@ let samaraEvents2026 = [
         name: 'Ночной старт - Песчаный трейл',
         place: 'кемпинг "Русская охота"',
         coord: [53.504578, 50.069454],
-        reg: ['https://orgeo.ru/event/9805','https://orgeo.ru/event/9754'],
+        orgeo: [9805, 9754],
         endReg: '2019-05-31 22:55'
     },
     {
@@ -2358,7 +2358,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/9900',
+        orgeo: 9900,
         endReg: '2019-06-05 19:00'
     },
     {
@@ -2368,7 +2368,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: '"МИР"',
         coord: [53.470657, 49.810093],
-        reg: 'https://orgeo.ru/event/9914',
+        orgeo: 9914,
         endReg: '2019-06-13 22:00'
     },
     {
@@ -2377,7 +2377,7 @@ let samaraEvents2026 = [
         name: 'Первенство Самарской области среди обучающихся',
         place: '"МИР"',
         coord: [53.470657, 49.810093],
-        reg: 'https://orgeo.ru/event/9915',
+        orgeo: 9915,
         endReg: '2019-06-16 22:55'
     },
     {
@@ -2387,7 +2387,7 @@ let samaraEvents2026 = [
         name: 'Летний чемпионат и первенство Самара',
         place: '"МИР"',
         coord: [53.470657, 49.810093],
-        reg: 'https://orgeo.ru/event/9916',
+        orgeo: 9916,
         endReg: '2019-06-19 22:55'
     },
     {
@@ -2396,7 +2396,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '151 км, Жилгородок',
         coord: [53.438683, 50.121212],
-        reg: 'https://orgeo.ru/event/10047',
+        orgeo: 10047,
         endReg: '2019-07-03 19:00'
     },
     {
@@ -2405,7 +2405,7 @@ let samaraEvents2026 = [
         name: 'Юбилей А.Абрамова',
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/10016',
+        orgeo: 10016,
         endReg: '2019-07-03 00:00'
     },
     {
@@ -2414,7 +2414,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Управленческий, тренировочный',
         coord: [53.335793, 50.228535],
-        reg: 'https://orgeo.ru/event/10091',
+        orgeo: 10091,
         endReg: '2019-07-10 20:00'
     },
     {
@@ -2423,7 +2423,7 @@ let samaraEvents2026 = [
         name: 'Фестиваль PROспорт - Спортивное ориентирование',
         place: 'пл. имени Грушина',
         coord: [53.476357, 49.913624],
-        reg: 'https://orgeo.ru/event/10131',
+        orgeo: 10131,
         endReg: '2019-07-25 20:00'
     },
     {
@@ -2432,7 +2432,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'б/о "Рассвет"',
         coord: [53.278091, 50.222908],
-        reg: 'https://orgeo.ru/event/10194',
+        orgeo: 10194,
         endReg: '2019-07-31 19:00'
     },
     {
@@ -2443,7 +2443,7 @@ let samaraEvents2026 = [
         place: 'б/о "Радуга"',
         fmt: 'спринт, лонг, классика',
         coord: [53.476288, 49.792648],
-        reg: 'https://orgeo.ru/event/8622',
+        orgeo: 8622,
         endReg: '2019-08-14 23:55'
     },
     {
@@ -2452,7 +2452,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'полянка Шура',
         coord: [53.452141, 50.159985],
-        reg: 'https://orgeo.ru/event/10284',
+        orgeo: 10284,
         endReg: '2019-08-22 23:55'
     },
     {
@@ -2461,7 +2461,7 @@ let samaraEvents2026 = [
         name: 'летний Кубок Сокола 2019',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/10391',
+        orgeo: 10391,
         endReg: '2019-08-29 23:00'
     },
     {
@@ -2470,7 +2470,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Прибрежный',
         coord: [53.486916, 49.860821],
-        reg: 'https://orgeo.ru/event/10286',
+        orgeo: 10286,
         endReg: '2019-08-29 23:55'
     },
     {
@@ -2479,7 +2479,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: '15_ка тренировочный старт',
         coord: [53.26239, 50.248066],
-        reg: 'https://orgeo.ru/event/10491',
+        orgeo: 10491,
         endReg: '2019-09-04 23:00'
     },
     {
@@ -2490,7 +2490,7 @@ let samaraEvents2026 = [
         place: 'МДМ',
         fmt: 'выбор, классика',
         coord: [53.449059, 50.086792],
-        reg: 'https://orgeo.ru/event/10126',
+        orgeo: 10126,
         endReg: '2019-09-05 23:55'
     },
     {
@@ -2499,7 +2499,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/10580',
+        orgeo: 10580,
         endReg: '2019-09-11 23:00'
     },
     {
@@ -2508,7 +2508,7 @@ let samaraEvents2026 = [
         name: 'Открытый Чемпионат и Первенство Тольятти 2019 г',
         place: '3 Озера',
         coord: [53.502945, 49.513428],
-        reg: 'https://orgeo.ru/event/10498',
+        orgeo: 10498,
         endReg: '2019-09-13 23:00',
         o_gps: 6430
     },
@@ -2518,7 +2518,7 @@ let samaraEvents2026 = [
         name: 'Кубок города Тольятти по спортивному ориентированию бегом "Парк-тур-2019" - 5 этап',
         place: 'Ул.Юбилейная, 32 квартал, карта "Собор"',
         coord: [53.524231, 49.279774],
-        reg: 'https://orgeo.ru/event/10640',
+        orgeo: 10640,
         endReg: '2019-09-20 12:00'
     },
     {
@@ -2527,7 +2527,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: '151 км, Жилгородок',
         coord: [53.438683, 50.121212],
-        reg: 'https://orgeo.ru/event/10644',
+        orgeo: 10644,
         endReg: '2019-09-19 23:55'
     },
     {
@@ -2536,7 +2536,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/10669',
+        orgeo: 10669,
         endReg: '2019-09-25 23:00'
     },
     {
@@ -2545,7 +2545,7 @@ let samaraEvents2026 = [
         name: '3й этап Кубка ФСО Тольятти',
         place: 'пос. Зеленовка, на восток 1,3 км',
         coord: [53.513721, 49.650089],
-        reg: 'https://orgeo.ru/event/10682',
+        orgeo: 10682,
         endReg: '2019-09-27 23:00'
     },
     {
@@ -2554,7 +2554,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные четверги',
         place: 'Кр.Глинка',
         coord: [53.381779, 50.174019],
-        reg: ['https://orgeo.ru/event/10830','https://orgeo.ru/event/10831'],
+        orgeo: [10830, 10831],
         endReg: '2019-10-02 23:00'
     },
     {
@@ -2563,7 +2563,7 @@ let samaraEvents2026 = [
         name: 'МАРАФОН г. Самара',
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/10822',
+        orgeo: 10822,
         endReg: '2019-10-03 23:55'
     },
     {
@@ -2572,7 +2572,7 @@ let samaraEvents2026 = [
         name: '4й этап Кубка ФСО Тольятти (кросс-лонг)',
         place: 'Зеленовка - ЖигМоре широкая просека',
         coord: [53.496746, 49.563957],
-        reg: 'https://orgeo.ru/event/10864',
+        orgeo: 10864,
         endReg: '2019-10-11 23:00'
     },
     {
@@ -2582,7 +2582,7 @@ let samaraEvents2026 = [
         place: 'школа 33',
         fmt: 'общий старт по забегам',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/10964',
+        orgeo: 10964,
         endReg: '2019-10-17 23:55'
     },
     {
@@ -2591,7 +2591,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2019 (1 этап)',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/10858',
+        orgeo: 10858,
         endReg: '2019-10-18 14:00'
     },
     {
@@ -2600,7 +2600,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2019 (2 этап)',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/10859',
+        orgeo: 10859,
         endReg: '2019-10-24 23:55'
     },
     {
@@ -2611,7 +2611,7 @@ let samaraEvents2026 = [
         place: 'Дубки',
         fmt: 'выбор - спринт с общего старта',
         coord: [53.283356, 50.206738],
-        reg: 'https://orgeo.ru/event/11038',
+        orgeo: 11038,
         endReg: '2019-10-31 15:00',
         o_gps: 6724
     },
@@ -2623,7 +2623,7 @@ let samaraEvents2026 = [
         place: 'Комсомольский район, Детский парк',
         fmt: 'ориентирование бегом, заданное направление и, выбор',
         coord: [53.481529, 49.466305],
-        reg: 'https://orgeo.ru/event/10946',
+        orgeo: 10946,
         endReg: '2019-10-29 21:00'
     },
     {
@@ -2632,7 +2632,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2019 (3 этап)',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/11054',
+        orgeo: 11054,
         endReg: '2019-10-31 23:55'
     },
     {
@@ -2641,7 +2641,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2019 (4 этап)',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/11107',
+        orgeo: 11107,
         endReg: '2019-11-07 22:50'
     },
     {
@@ -2650,7 +2650,7 @@ let samaraEvents2026 = [
         name: 'Открытое первенство ДДЮТ (9 этап Кубка Тольятти)',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/11136',
+        orgeo: 11136,
         endReg: '2019-11-14 14:00'
     },
     {
@@ -2659,7 +2659,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2019 (финал)',
         place: 'Самара',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/11182',
+        orgeo: 11182,
         endReg: '2019-11-16 05:00'
     },
     {
@@ -2668,7 +2668,7 @@ let samaraEvents2026 = [
         name: '"Снежная призма 2019"',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: ['https://orgeo.ru/event/11215','https://orgeo.ru/event/11268'],
+        orgeo: [11215, 11268],
         endReg: '2019-11-22 22:00',
         o_gps: 6790
     },
@@ -2678,7 +2678,7 @@ let samaraEvents2026 = [
         name: 'Памяти Лилии Навалихиной',
         place: 'Л/база Автозаводского р-на, освещёнка',
         coord: [53.497898, 49.30003],
-        reg: 'https://orgeo.ru/event/11217',
+        orgeo: 11217,
         endReg: '2019-11-21 21:00'
     },
     {
@@ -2687,7 +2687,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт по спортивному ориентированию',
         place: 'микрорайон Жилгородок, 27',
         coord: [53.439373, 50.128639],
-        reg: 'https://orgeo.ru/event/11270',
+        orgeo: 11270,
         endReg: '2019-11-29 21:00'
     },
     {
@@ -2697,7 +2697,7 @@ let samaraEvents2026 = [
         place: 'Л/база "САКСОР"',
         type: 'SKI',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/11491',
+        orgeo: 11491,
         endReg: '2019-12-20 19:00'
     },
     {
@@ -2708,7 +2708,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт, выбор с масстарта с возрастным гандикапом',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/11571',
+        orgeo: 11571,
         endReg: '2019-12-28 23:00'
     },
     {
@@ -2718,7 +2718,7 @@ let samaraEvents2026 = [
         place: 'Л/база "САКСОР"',
         type: 'SKI',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/11587',
+        orgeo: 11587,
         endReg: '2020-01-04 20:00'
     },
     {
@@ -2730,7 +2730,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркировка д, классика',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/11588',
+        orgeo: 11588,
         endReg: '2020-01-04 23:00'
     },
     {
@@ -2739,7 +2739,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки - 2020, 1 этап',
         place: 'п/к Авиатор',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/11714',
+        orgeo: 11714,
         endReg: '2020-01-16 23:55'
     },
     {
@@ -2748,7 +2748,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'школа 33',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/11866',
+        orgeo: 11866,
         endReg: '2020-01-30 23:55'
     },
     {
@@ -2757,7 +2757,7 @@ let samaraEvents2026 = [
         name: 'Областные соревнования среди обучающихся 2002 г.р. и моложе',
         place: 'Жилгородок',
         coord: [53.439301, 50.12859],
-        reg: 'https://orgeo.ru/event/11983',
+        orgeo: 11983,
         endReg: '2020-02-13 23:00'
     },
     {
@@ -2766,7 +2766,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство городского округа Самара',
         place: 'школа 33',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/12178',
+        orgeo: 12178,
         endReg: '2020-02-21 23:55'
     },
     {
@@ -2775,7 +2775,7 @@ let samaraEvents2026 = [
         name: 'Прикидка',
         place: 'Дворец спорта',
         coord: [53.213974, 50.257915],
-        reg: 'https://orgeo.ru/event/12113',
+        orgeo: 12113,
         endReg: '2020-02-27 21:00'
     },
     {
@@ -2784,7 +2784,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки - 2020, 3 этап',
         place: 'п/к Авиатор п. Береза',
         coord: [53.516941, 50.136147],
-        reg: 'https://orgeo.ru/event/12245',
+        orgeo: 12245,
         endReg: '2020-02-28 12:00'
     },
     {
@@ -2793,7 +2793,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукъянчикова',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/12307',
+        orgeo: 12307,
         endReg: '2020-03-05 23:55'
     },
     {
@@ -2802,7 +2802,7 @@ let samaraEvents2026 = [
         name: '2-х этапная эстафета',
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/12308',
+        orgeo: 12308,
         endReg: '2020-03-05 23:55'
     },
     {
@@ -2812,7 +2812,7 @@ let samaraEvents2026 = [
         place: '135 км',
         fmt: 'классика 30/40 мин',
         coord: [53.476089, 49.91354],
-        reg: 'https://orgeo.ru/event/12688',
+        orgeo: 12688,
         endReg: '2020-05-29 15:00'
     },
     {
@@ -2823,7 +2823,7 @@ let samaraEvents2026 = [
         place: '151 км, Жилгородок',
         fmt: 'спринт 15/25 минут, классика 30/40',
         coord: [53.438683, 50.121212],
-        reg: 'https://orgeo.ru/event/12712',
+        orgeo: 12712,
         endReg: '2020-06-05 11:00'
     },
     {
@@ -2834,7 +2834,7 @@ let samaraEvents2026 = [
         place: 'Поляна шура',
         fmt: 'выбор 25/35 мин, классика 30/45',
         coord: [53.451504, 50.159313],
-        reg: 'https://orgeo.ru/event/12735',
+        orgeo: 12735,
         endReg: '2020-06-12 11:45'
     },
     {
@@ -2845,7 +2845,7 @@ let samaraEvents2026 = [
         place: '154 КМ, Малая Царевщина',
         fmt: 'классика, спринт',
         coord: [53.439392, 50.158867],
-        reg: 'https://orgeo.ru/event/12812',
+        orgeo: 12812,
         endReg: '2020-06-24 15:00'
     },
     {
@@ -2855,7 +2855,7 @@ let samaraEvents2026 = [
         place: 'Курумоч 05_07_2020',
         fmt: 'классика',
         coord: [53.473026, 50.06543],
-        reg: 'https://orgeo.ru/event/12895',
+        orgeo: 12895,
         endReg: '2020-07-03 17:00',
         o_gps: {
             'Длинная': 7850,
@@ -2869,7 +2869,7 @@ let samaraEvents2026 = [
         place: 'Мехзавод 12_07_2020',
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/12920',
+        orgeo: 12920,
         endReg: '2020-07-10 17:00',
         o_gps: 7886
     },
@@ -2879,7 +2879,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
-        reg: ['https://orgeo.ru/event/12976','https://orgeo.ru/event/13023'],
+        orgeo: [12976, 13023],
         endReg: '2020-07-16 07:00'
     },
     {
@@ -2888,7 +2888,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/13028',
+        orgeo: 13028,
         endReg: '2020-07-23 01:00'
     },
     {
@@ -2898,7 +2898,7 @@ let samaraEvents2026 = [
         place: 'Царев Курган',
         fmt: 'спринт',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/13017',
+        orgeo: 13017,
         endReg: '2020-07-24 17:00',
         o_gps: 7943
     },
@@ -2908,7 +2908,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/13085',
+        orgeo: 13085,
         endReg: '2020-07-30 01:00'
     },
     {
@@ -2917,7 +2917,7 @@ let samaraEvents2026 = [
         name: 'Тренировка Юбилей Сушилина Сергея 30!',
         place: 'Дубки',
         coord: [53.283356, 50.206738],
-        reg: 'https://orgeo.ru/event/13128',
+        orgeo: 13128,
         endReg: '2020-08-07 09:00',
         o_gps: 7975
     },
@@ -2927,7 +2927,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/13086',
+        orgeo: 13086,
         endReg: '2020-08-13 23:55'
     },
     {
@@ -2936,7 +2936,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/13255',
+        orgeo: 13255,
         endReg: '2020-08-20 00:00'
     },
     {
@@ -2945,7 +2945,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Дубки',
         coord: [53.283356, 50.206738],
-        reg: 'https://orgeo.ru/event/13480',
+        orgeo: 13480,
         endReg: '2020-09-05 00:00'
     },
     {
@@ -2955,7 +2955,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'классика',
         coord: [53.482632, 49.922436],
-        reg: 'https://orgeo.ru/event/13386',
+        orgeo: 13386,
         endReg: '2020-09-04 15:00'
     },
     {
@@ -2964,7 +2964,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Парк Молодежный',
         coord: [53.223595, 50.241673],
-        reg: 'https://orgeo.ru/event/13579',
+        orgeo: 13579,
         endReg: '2020-09-10 00:00'
     },
     {
@@ -2975,7 +2975,7 @@ let samaraEvents2026 = [
         place: 'МДМ',
         fmt: 'крос - выбор, классика',
         coord: [53.561619, 49.952812],
-        reg: 'https://orgeo.ru/event/13306',
+        orgeo: 13306,
         endReg: '2020-09-10 18:00'
     },
     {
@@ -2984,7 +2984,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Лесопарк им 60-летия Советской Власти',
         coord: [53.253975, 50.258152],
-        reg: 'https://orgeo.ru/event/13668',
+        orgeo: 13668,
         endReg: '2020-09-17 00:00'
     },
     {
@@ -2993,7 +2993,7 @@ let samaraEvents2026 = [
         name: 'Песчаный трейл 2020 - спортивное ориентирование',
         place: 'кемпинг "Русская охота"',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/13657',
+        orgeo: 13657,
         endReg: '2020-09-18 11:00'
     },
     {
@@ -3002,7 +3002,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие "На Рассвете"',
         place: 'Узюковский бор, напротив СНТ Рассвет',
         coord: [53.604851, 49.614925],
-        reg: 'https://orgeo.ru/event/13662',
+        orgeo: 13662,
         endReg: '2020-09-18 23:00'
     },
     {
@@ -3011,7 +3011,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Парк Гагарина (Парк Хаус)',
         coord: [53.231846, 50.199486],
-        reg: 'https://orgeo.ru/event/13761',
+        orgeo: 13761,
         endReg: '2020-09-23 23:55'
     },
     {
@@ -3020,7 +3020,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Дубки с Можайского',
         coord: [53.283482, 50.205334],
-        reg: 'https://orgeo.ru/event/13799',
+        orgeo: 13799,
         endReg: '2020-09-25 17:00'
     },
     {
@@ -3029,7 +3029,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию "Парк-тур" 2020',
         place: 'Ул.Юбилейная, 32 квартал, карта "Собор"',
         coord: [53.524231, 49.279774],
-        reg: 'https://orgeo.ru/event/13716',
+        orgeo: 13716,
         endReg: '2020-09-24 19:00'
     },
     {
@@ -3039,7 +3039,7 @@ let samaraEvents2026 = [
         place: 'Жилгородок',
         fmt: 'классика',
         coord: [53.449181, 50.116947],
-        reg: 'https://orgeo.ru/event/13762',
+        orgeo: 13762,
         endReg: '2020-09-25 17:00'
     },
     {
@@ -3048,7 +3048,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/13886',
+        orgeo: 13886,
         endReg: '2020-09-30 20:00'
     },
     {
@@ -3057,7 +3057,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие - "Четверг"',
         place: '15ка тренировочный старт',
         coord: [53.253262, 50.258114],
-        reg: 'https://orgeo.ru/event/13898',
+        orgeo: 13898,
         endReg: '2020-10-02 19:00'
     },
     {
@@ -3066,7 +3066,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию "Парк-тур" 2020 - 2 этап',
         place: 'Автоз. р-н, парк Победы, Приморский б-р',
         coord: [53.50753, 49.2743],
-        reg: 'https://orgeo.ru/event/13851',
+        orgeo: 13851,
         endReg: '2020-10-01 19:00'
     },
     {
@@ -3076,7 +3076,7 @@ let samaraEvents2026 = [
         place: '04_10_2020',
         fmt: 'марафон',
         coord: [53.489517, 49.907436],
-        reg: 'https://orgeo.ru/event/13765',
+        orgeo: 13765,
         endReg: '2020-10-02 17:00'
     },
     {
@@ -3085,7 +3085,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому ориентированию - 3 этап',
         place: 'ул Спортивная, напротив 8 квартала',
         coord: [53.499138, 49.285286],
-        reg: 'https://orgeo.ru/event/13968',
+        orgeo: 13968,
         endReg: '2020-10-09 19:00'
     },
     {
@@ -3094,7 +3094,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Тольятти ("Марафон 2020")',
         place: 'пос. Зеленовка, на восток 2,5 км',
         coord: [53.509682, 49.663368],
-        reg: 'https://orgeo.ru/event/13924',
+        orgeo: 13924,
         endReg: '2020-10-09 23:00'
     },
     {
@@ -3103,7 +3103,7 @@ let samaraEvents2026 = [
         name: 'XIX Кубок Тольятти по парковому ориентированию',
         place: 'Памятник Татищеву',
         coord: [53.476616, 49.347771],
-        reg: 'https://orgeo.ru/event/14070',
+        orgeo: 14070,
         endReg: '2020-10-15 19:00'
     },
     {
@@ -3112,7 +3112,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2020 (1 этап)',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/14059',
+        orgeo: 14059,
         endReg: '2020-10-16 19:00'
     },
     {
@@ -3121,7 +3121,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому ориентированию - 5 этап',
         place: 'ул. Спортивная при въезде в СК Дэвис',
         coord: [53.502415, 49.262283],
-        reg: 'https://orgeo.ru/event/14134',
+        orgeo: 14134,
         endReg: '2020-10-22 19:00'
     },
     {
@@ -3130,7 +3130,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2020 (2 этап)',
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
-        reg: 'https://orgeo.ru/event/14132',
+        orgeo: 14132,
         endReg: '2020-10-22 23:55'
     },
     {
@@ -3140,7 +3140,7 @@ let samaraEvents2026 = [
         name: 'Выбор Осени - 2020',
         place: 'Дубки, въезд со студёного',
         coord: [53.296329, 50.210968],
-        reg: 'https://orgeo.ru/event/14174',
+        orgeo: 14174,
         endReg: '2020-10-29 23:55'
     },
     {
@@ -3149,7 +3149,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2020 (3 этап)',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/14179',
+        orgeo: 14179,
         endReg: '2020-10-29 23:55'
     },
     {
@@ -3158,7 +3158,7 @@ let samaraEvents2026 = [
         name: 'Выбор Осени - 2020 - 2 день (отдельно)',
         place: 'Дубки, въезд со студёного',
         coord: [53.296329, 50.210968],
-        reg: 'https://orgeo.ru/event/14225',
+        orgeo: 14225,
         endReg: '2020-11-02 23:55'
     },
     {
@@ -3168,7 +3168,7 @@ let samaraEvents2026 = [
         name: 'XIX Кубок Тольятти по парковому ориентированию - 6,7 и 8 этапы',
         place: 'ПКиО Комсомольского р-на',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/14199',
+        orgeo: 14199,
         endReg: '2020-11-04 19:00'
     },
     {
@@ -3177,7 +3177,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2020 (4 этап)',
         place: 'Парк Молодежный',
         coord: [53.223595, 50.241673],
-        reg: 'https://orgeo.ru/event/14249',
+        orgeo: 14249,
         endReg: '2020-11-05 23:55'
     },
     {
@@ -3186,7 +3186,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков Тольятти - 9 этап',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/14272',
+        orgeo: 14272,
         endReg: '2020-11-12 19:00'
     },
     {
@@ -3195,7 +3195,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2020 - утешительный забег на финале',
         place: 'Парк Дружба - с ул. Победы',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/14295'
+        orgeo: 14295
     },
     {
         id: 'SMR_20201129_1',
@@ -3203,7 +3203,7 @@ let samaraEvents2026 = [
         name: '"Памяти Навалихиных"',
         place: 'Автозаводский р-н, Лыжная база',
         coord: [49.300297, 53.498981],
-        reg: 'https://orgeo.ru/event/14358',
+        orgeo: 14358,
         endReg: '2020-11-26 19:00'
     },
     {
@@ -3212,7 +3212,7 @@ let samaraEvents2026 = [
         name: 'Открытие зимнего сезона',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: ['https://orgeo.ru/event/14572','https://orgeo.ru/event/14602'],
+        orgeo: [14572, 14602],
         endReg: '2020-12-11 18:00'
     },
     {
@@ -3222,7 +3222,7 @@ let samaraEvents2026 = [
         place: 'Мехзавод 12_07_2020',
         fmt: 'дыжная гонка - спринт',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/14734',
+        orgeo: 14734,
         endReg: '2020-12-25 17:00'
     },
     {
@@ -3231,7 +3231,7 @@ let samaraEvents2026 = [
         name: 'на призы Деда Мороза',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/14794',
+        orgeo: 14794,
         endReg: '2020-12-29 17:00'
     },
     {
@@ -3242,7 +3242,7 @@ let samaraEvents2026 = [
         place: 'Л/база "САКСОР"',
         fmt: 'маркировка',
         coord: [53.347836, 50.231838],
-        reg: ['https://orgeo.ru/event/14862','https://orgeo.ru/event/14865'],
+        orgeo: [14862, 14865],
         endReg: '2021-01-07 17:00'
     },
     {
@@ -3252,7 +3252,7 @@ let samaraEvents2026 = [
         place: 'Мехзавод 12_07_2020',
         fmt: 'дыжная гонка - классика',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/15045',
+        orgeo: 15045,
         endReg: '2021-01-22 18:00'
     },
     {
@@ -3261,7 +3261,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки, 1 этап',
         place: 'Самара',
         coord: [53.255463, 50.249203],
-        reg: 'https://orgeo.ru/event/15307',
+        orgeo: 15307,
         endReg: '2021-02-05 15:30'
     },
     {
@@ -3272,7 +3272,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/15510',
+        orgeo: 15510,
         endReg: '2021-02-19 23:55'
     },
     {
@@ -3283,7 +3283,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [53.43861, 50.133953],
-        reg: 'https://orgeo.ru/event/15511',
+        orgeo: 15511,
         endReg: '2021-02-19 00:00'
     },
     {
@@ -3294,7 +3294,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [53.43861, 50.133953],
-        reg: 'https://orgeo.ru/event/15591',
+        orgeo: 15591,
         endReg: '2021-02-26 23:55'
     },
     {
@@ -3303,7 +3303,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный забег',
         place: 'Дворец спорта',
         coord: [53.213974, 50.257915],
-        reg: 'https://orgeo.ru/event/15543',
+        orgeo: 15543,
         endReg: '2021-03-04 00:00'
     },
     {
@@ -3314,7 +3314,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/15745',
+        orgeo: 15745,
         endReg: '2021-03-04 23:55'
     },
     {
@@ -3325,7 +3325,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/15743',
+        orgeo: 15743,
         endReg: '2021-03-05 23:55'
     },
     {
@@ -3334,7 +3334,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию "Парк-тур" 2021',
         place: 'Автоз. р-н, парк Победы, Приморский б-р',
         coord: [53.50753, 49.2743],
-        reg: 'https://orgeo.ru/event/16218',
+        orgeo: 16218,
         endReg: '2021-04-13 20:00'
     },
     {
@@ -3344,7 +3344,7 @@ let samaraEvents2026 = [
         name: 'Открытие сезона 2021 (1й Этап Кубка Тольятти)',
         place: 'АТП-3, Комсомольский р-н',
         coord: [53.494686, 49.512737],
-        reg: 'https://orgeo.ru/event/16279',
+        orgeo: 16279,
         endReg: '2021-04-16 07:00'
     },
     {
@@ -3354,7 +3354,7 @@ let samaraEvents2026 = [
         place: 'Станция Курумоч (верх)',
         fmt: 'спринт',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/16366',
+        orgeo: 16366,
         endReg: '2021-04-16 17:00',
         o_gps: 9457
     },
@@ -3365,7 +3365,7 @@ let samaraEvents2026 = [
         place: 'ПКиО Комсомольского р-на',
         fmt: 'выбор',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/16535',
+        orgeo: 16535,
         endReg: '2021-04-23 16:00'
     },
     {
@@ -3376,7 +3376,7 @@ let samaraEvents2026 = [
         place: 'МДМ',
         fmt: 'классика',
         coord: [53.561619, 49.952812],
-        reg: 'https://orgeo.ru/event/16437',
+        orgeo: 16437,
         endReg: '2021-04-27 23:00'
     },
     {
@@ -3387,7 +3387,7 @@ let samaraEvents2026 = [
         place: 'Мастрюково Кубок области',
         fmt: 'выбор, лонг',
         coord: [53.48074, 49.950855],
-        reg: 'https://orgeo.ru/event/16746',
+        orgeo: 16746,
         endReg: '2021-05-05 23:55'
     },
     {
@@ -3396,7 +3396,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию',
         place: 'Музей истории и техники ВАЗа',
         coord: [53.553249, 49.25045],
-        reg: 'https://orgeo.ru/event/16745',
+        orgeo: 16745,
         endReg: '2021-05-05 21:00'
     },
     {
@@ -3405,7 +3405,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова по спортивному ориентированию',
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
-        reg: 'https://orgeo.ru/event/16715',
+        orgeo: 16715,
         endReg: '2021-05-05 17:00',
         o_gps: {
             'Средняя': 9875,
@@ -3419,7 +3419,7 @@ let samaraEvents2026 = [
         place: 'кемпинг "Русская охота"',
         fmt: 'классика',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/16916',
+        orgeo: 16916,
         endReg: '2021-05-14 14:00',
         o_gps: 9929
     },
@@ -3429,7 +3429,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный "Четверг"',
         place: 'Лесопарк им. 60-летия Советской власти',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/16998',
+        orgeo: 16998,
         endReg: '2021-05-19 09:00'
     },
     {
@@ -3438,7 +3438,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный "Четверг"',
         place: 'Парк Гагарина (Парк Хаус)',
         coord: [53.231846, 50.199486],
-        reg: 'https://orgeo.ru/event/17328',
+        orgeo: 17328,
         endReg: '2021-06-02 23:00'
     },
     {
@@ -3448,7 +3448,7 @@ let samaraEvents2026 = [
         place: 'р. Курумка (Кемпинг)',
         fmt: 'классика',
         coord: [53.511448, 50.092777],
-        reg: 'https://orgeo.ru/event/17201',
+        orgeo: 17201,
         endReg: '2021-06-03 17:00'
     },
     {
@@ -3457,7 +3457,7 @@ let samaraEvents2026 = [
         name: '2й Этап Кубка Тольятти 2021',
         place: 'жд.ст. 125 км - старая турбаза',
         coord: [53.477032, 49.776421],
-        reg: 'https://orgeo.ru/event/17094',
+        orgeo: 17094,
         endReg: '2021-06-04 22:00'
     },
     {
@@ -3468,7 +3468,7 @@ let samaraEvents2026 = [
         place: 'Пискалы, Узюковский бор',
         fmt: 'классика, лонг',
         coord: [53.631519, 49.799393],
-        reg: 'https://orgeo.ru/event/17286',
+        orgeo: 17286,
         endReg: '2021-06-10 23:00'
     },
     {
@@ -3477,7 +3477,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный "Четверг"',
         place: '15_ка тренировочный старт',
         coord: [53.26239, 50.248066],
-        reg: 'https://orgeo.ru/event/17478',
+        orgeo: 17478,
         endReg: '2021-06-16 23:55'
     },
     {
@@ -3488,7 +3488,7 @@ let samaraEvents2026 = [
         place: 'Прибрежный (лес)',
         fmt: 'классика, кросс многодневный',
         coord: [53.495735, 49.880497],
-        reg: 'https://orgeo.ru/event/17454',
+        orgeo: 17454,
         endReg: '2021-06-17 23:55'
     },
     {
@@ -3497,7 +3497,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный "Четверг"',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/17579',
+        orgeo: 17579,
         endReg: '2021-06-30 23:55'
     },
     {
@@ -3506,7 +3506,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный "Четверг"',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/17682',
+        orgeo: 17682,
         endReg: '2021-07-13 23:55'
     },
     {
@@ -3516,7 +3516,7 @@ let samaraEvents2026 = [
         name: 'Демобилизация 2021',
         place: 'Секретариат',
         coord: [53.487305, 49.931095],
-        reg: 'https://orgeo.ru/event/17701',
+        orgeo: 17701,
         endReg: '2021-07-22 20:00',
         o_gps: {
             '24-Длинная': 10484,
@@ -3531,7 +3531,7 @@ let samaraEvents2026 = [
         place: 'Мастрюково Кубок области',
         fmt: 'эстафета 2х',
         coord: [53.48074, 49.950855],
-        reg: 'https://orgeo.ru/event/18018',
+        orgeo: 18018,
         endReg: '2021-08-27 18:00'
     },
     {
@@ -3540,7 +3540,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию',
         place: 'Памятник Татищеву',
         coord: [53.476616, 49.347771],
-        reg: 'https://orgeo.ru/event/18134',
+        orgeo: 18134,
         endReg: '2021-09-02 18:00'
     },
     {
@@ -3550,7 +3550,7 @@ let samaraEvents2026 = [
         place: 'Жилгородок',
         fmt: 'классика',
         coord: [53.449181, 50.116947],
-        reg: 'https://orgeo.ru/event/18114',
+        orgeo: 18114,
         endReg: '2021-09-03 18:00'
     },
     {
@@ -3560,7 +3560,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Дмитрия Меляшинского - 2021',
         place: 'Бинарадка',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/18015',
+        orgeo: 18015,
         endReg: '2021-09-09 11:00'
     },
     {
@@ -3570,7 +3570,7 @@ let samaraEvents2026 = [
         name: 'ЧиП Тольятти (3й Этап Кубка)',
         place: 'Зеленовка, восточная окраина',
         coord: [53.508118, 49.626419],
-        reg: 'https://orgeo.ru/event/17937',
+        orgeo: 17937,
         endReg: '2021-09-17 10:00'
     },
     {
@@ -3579,7 +3579,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию',
         place: 'ПКиО Центрального р-на',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/18509',
+        orgeo: 18509,
         endReg: '2021-09-23 21:00'
     },
     {
@@ -3589,7 +3589,7 @@ let samaraEvents2026 = [
         place: '125 км',
         fmt: 'классика',
         coord: [53.484867, 49.779018],
-        reg: 'https://orgeo.ru/event/18370',
+        orgeo: 18370,
         endReg: '2021-09-24 17:00'
     },
     {
@@ -3598,7 +3598,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию',
         place: 'Ул.Юбилейная, 32 квартал, карта "Собор"',
         coord: [53.524231, 49.279774],
-        reg: 'https://orgeo.ru/event/18630',
+        orgeo: 18630,
         endReg: '2021-09-30 09:00'
     },
     {
@@ -3608,7 +3608,7 @@ let samaraEvents2026 = [
         place: 'Прибрежный',
         fmt: 'лонг',
         coord: [53.486095, 49.878757],
-        reg: 'https://orgeo.ru/event/18371',
+        orgeo: 18371,
         endReg: '2021-10-01 17:00'
     },
     {
@@ -3617,7 +3617,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию "Парк-тур" 2021 - 6 этап',
         place: 'ПКиО Комсомольского р-на',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/18737',
+        orgeo: 18737,
         endReg: '2021-10-07 09:00'
     },
     {
@@ -3626,7 +3626,7 @@ let samaraEvents2026 = [
         name: '4й этап Кубка Тольятти 2021',
         place: 'Широкая просека (с.Зеленовка - Жиг-Море)',
         coord: [53.498039, 49.57428],
-        reg: 'https://orgeo.ru/event/18738',
+        orgeo: 18738,
         endReg: '2021-10-08 22:50'
     },
     {
@@ -3635,7 +3635,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по парковому спортивному ориентированию - 7 этап',
         place: 'Автозаводский район, "Фанни Парк"',
         coord: [53.518375, 49.268059],
-        reg: 'https://orgeo.ru/event/18877',
+        orgeo: 18877,
         endReg: '2021-10-14 09:00'
     },
     {
@@ -3645,7 +3645,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'классика',
         coord: [53.484402, 49.953892],
-        reg: 'https://orgeo.ru/event/18963',
+        orgeo: 18963,
         endReg: '2021-10-23 15:00'
     },
     {
@@ -3654,7 +3654,7 @@ let samaraEvents2026 = [
         name: 'Открытый тренировочный старт клуба "Саксор-Олимпик"',
         place: 'Самара',
         coord: [53.473038, 50.073532],
-        reg: 'https://orgeo.ru/event/19030',
+        orgeo: 19030,
         endReg: '2021-10-30 15:00'
     },
     {
@@ -3664,7 +3664,7 @@ let samaraEvents2026 = [
         place: 'Тольятти',
         fmt: 'классика - ночное',
         coord: [53.509758, 49.663113],
-        reg: 'https://orgeo.ru/event/19079',
+        orgeo: 19079,
         endReg: '2021-11-04 15:00'
     },
     {
@@ -3673,7 +3673,7 @@ let samaraEvents2026 = [
         name: 'Открытый тренировочный старт "Памяти друзей"',
         place: 'дорога на "Алые паруса" (на юг 250 м)',
         coord: [53.571877, 49.05043],
-        reg: 'https://orgeo.ru/event/19089',
+        orgeo: 19089,
         endReg: '2021-11-05 23:50',
         owner: 'AZIMUT'
     },
@@ -3685,7 +3685,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'старт рогейн',
         coord: [53.489979, 49.853989],
-        reg: 'https://orgeo.ru/event/18958',
+        orgeo: 18958,
         endReg: '2021-11-08 20:00'
     },
     {
@@ -3695,7 +3695,7 @@ let samaraEvents2026 = [
         place: 'Тольятти',
         type: 'ROGAINE',
         coord: [53.513672, 49.653477],
-        reg: 'https://orgeo.ru/event/19148',
+        orgeo: 19148,
         endReg: '2021-11-19 23:55'
     },
     {
@@ -3706,7 +3706,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/19662',
+        orgeo: 19662,
         endReg: '2021-12-24 17:00'
     },
     {
@@ -3715,7 +3715,7 @@ let samaraEvents2026 = [
         name: 'на призы Деда Мороза',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/19727',
+        orgeo: 19727,
         endReg: '2021-12-29 21:00'
     },
     {
@@ -3726,7 +3726,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'классика',
         coord: [53.34586, 50.234463],
-        reg: ['https://orgeo.ru/event/19728','https://orgeo.ru/event/19785'],
+        orgeo: [19728, 19785],
         endReg: '2021-12-29 21:00',
         o_gps: {
             'М14': 11769,
@@ -3740,7 +3740,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки, 1 этап',
         place: 'За пансионатом престарелых',
         coord: [53.306557, 50.274712],
-        reg: ['https://orgeo.ru/event/19953','https://orgeo.ru/event/20026'],
+        orgeo: [19953, 20026],
         endReg: '2022-01-14 23:00'
     },
     {
@@ -3749,7 +3749,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарcкой области',
         place: 'За пансионатом престарелых',
         coord: [53.306557, 50.274712],
-        reg: 'https://orgeo.ru/event/20056',
+        orgeo: 20056,
         endReg: '2022-01-28 17:00'
     },
     {
@@ -3760,7 +3760,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [53.489487, 49.852734],
-        reg: 'https://orgeo.ru/event/20548',
+        orgeo: 20548,
         endReg: '2022-02-25 18:00',
         o_gps: {
             'М21': 12109,
@@ -3777,7 +3777,7 @@ let samaraEvents2026 = [
         name: 'памяти Никиты Лукъянчикова',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/20811',
+        orgeo: 20811,
         endReg: '2022-03-04 23:55',
         o_gps: {
             '1': 12166,
@@ -3792,7 +3792,7 @@ let samaraEvents2026 = [
         name: 'Открытие сезона 2022',
         place: 'АТП-3, Комсомольский р-н',
         coord: [53.494316, 49.514061],
-        reg: 'https://orgeo.ru/event/21368',
+        orgeo: 21368,
         endReg: '2022-04-08 22:55'
     },
     {
@@ -3801,7 +3801,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков Тольятти-2022',
         place: 'Автоз. р-н, парк Победы, Приморский б-р',
         coord: [53.50753, 49.2743],
-        reg: 'https://orgeo.ru/event/21401',
+        orgeo: 21401,
         endReg: '2022-04-13 21:00'
     },
     {
@@ -3810,7 +3810,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
-        reg: 'https://orgeo.ru/event/21532',
+        orgeo: 21532,
         endReg: '2022-04-15 17:00'
     },
     {
@@ -3819,7 +3819,7 @@ let samaraEvents2026 = [
         name: '4 этап смотра – конкурса «В мире ориентиров»',
         place: 'ПКиО Комсомольского района',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/21504',
+        orgeo: 21504,
         endReg: '2022-04-20 22:00'
     },
     {
@@ -3828,7 +3828,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Лесопарк им. 60-летия Советской власти',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/21865',
+        orgeo: 21865,
         endReg: '2022-04-27 15:00'
     },
     {
@@ -3837,7 +3837,7 @@ let samaraEvents2026 = [
         name: '1й Этап Кубка Тольятти 2022',
         place: 'дорога на "Алые паруса", Ягодинский бор',
         coord: [53.572388, 49.039059],
-        reg: 'https://orgeo.ru/event/21679',
+        orgeo: 21679,
         endReg: '2022-04-28 21:00'
     },
     {
@@ -3846,7 +3846,7 @@ let samaraEvents2026 = [
         name: 'вв п в',
         place: '"МИР"',
         coord: [53.470657, 49.810093],
-        reg: 'https://orgeo.ru/event/20511',
+        orgeo: 20511,
         endReg: '2022-02-11 22:00'
     },
     {
@@ -3855,7 +3855,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Пискалы, трасса м5',
         coord: [53.514065, 49.714245],
-        reg: 'https://orgeo.ru/event/21975',
+        orgeo: 21975,
         endReg: '2022-04-30 16:00'
     },
     {
@@ -3866,7 +3866,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'выбор, классика',
         coord: [53.562931, 49.961643],
-        reg: 'https://orgeo.ru/event/21562',
+        orgeo: 21562,
         endReg: '2022-05-07 23:00'
     },
     {
@@ -3875,7 +3875,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 2 этап',
         place: 'Музей истории техники',
         coord: [53.553555, 49.243401],
-        reg: 'https://orgeo.ru/event/21939',
+        orgeo: 21939,
         endReg: '2022-05-05 21:00'
     },
     {
@@ -3884,7 +3884,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова по спортивному ориентированию',
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
-        reg: ['https://orgeo.ru/event/21915','https://orgeo.ru/event/25211'],
+        orgeo: [21915, 25211],
         endReg: '2022-05-11 23:00',
         o_gps: 13026
     },
@@ -3894,7 +3894,7 @@ let samaraEvents2026 = [
         name: 'РОССИЙСКИЙ АЗИМУТ- 2022',
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
-        reg: 'https://orgeo.ru/event/21764',
+        orgeo: 21764,
         endReg: '2022-05-20 13:00'
     },
     {
@@ -3903,7 +3903,7 @@ let samaraEvents2026 = [
         name: 'Мемориал Анатолия Балахонкина',
         place: 'Кемпинг, СТД Береза 3',
         coord: [53.511467, 50.092712],
-        reg: 'https://orgeo.ru/event/22152',
+        orgeo: 22152,
         endReg: '2022-05-19 19:00',
         o_gps: {
             'М21': 13088,
@@ -3923,7 +3923,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'общий старт, по группам',
         coord: [53.497936, 49.626163],
-        reg: 'https://orgeo.ru/event/22146',
+        orgeo: 22146,
         endReg: '2022-05-27 22:55'
     },
     {
@@ -3932,7 +3932,7 @@ let samaraEvents2026 = [
         name: 'Соревнования по спортивному ориентированию для детского сада №407',
         place: 'Школа №139',
         coord: [53.24276, 50.192291],
-        reg: 'https://orgeo.ru/event/22603',
+        orgeo: 22603,
         endReg: '2022-05-30 08:25'
     },
     {
@@ -3942,7 +3942,7 @@ let samaraEvents2026 = [
         place: 'Воронежские Озера',
         fmt: 'выбор',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/22656',
+        orgeo: 22656,
         endReg: '2022-05-31 22:00'
     },
     {
@@ -3952,7 +3952,7 @@ let samaraEvents2026 = [
         place: 'кемпинг "Русская охота"',
         fmt: 'классика',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/22526',
+        orgeo: 22526,
         endReg: '2022-06-02 00:00',
         o_gps: {
             '1': 13237,
@@ -3972,7 +3972,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Тольятти',
         place: '3 Озера, ост. Озерки',
         coord: [53.497116, 49.506184],
-        reg: 'https://orgeo.ru/event/22595',
+        orgeo: 22595,
         endReg: '2022-06-04 18:00'
     },
     {
@@ -3981,7 +3981,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/22652',
+        orgeo: 22652,
         endReg: '2022-06-07 23:55'
     },
     {
@@ -3991,7 +3991,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской обл. / 2й этап Кубка Тольятти',
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
-        reg: 'https://orgeo.ru/event/22693',
+        orgeo: 22693,
         endReg: '2022-06-09 23:55'
     },
     {
@@ -4001,7 +4001,7 @@ let samaraEvents2026 = [
         place: 'Тольяттинская поляна Фестивального парка',
         fmt: 'классика',
         coord: [53.4715, 49.916462],
-        reg: 'https://orgeo.ru/event/22759',
+        orgeo: 22759,
         endReg: '2022-06-15 12:00'
     },
     {
@@ -4012,7 +4012,7 @@ let samaraEvents2026 = [
         place: '135 км',
         fmt: 'классика, кросс многодневный',
         coord: [53.476089, 49.91354],
-        reg: 'https://orgeo.ru/event/22732',
+        orgeo: 22732,
         endReg: '2022-06-16 11:00'
     },
     {
@@ -4021,7 +4021,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Парк Загородный',
         coord: [53.229156, 50.165455],
-        reg: 'https://orgeo.ru/event/23099',
+        orgeo: 23099,
         endReg: '2022-07-13 05:00'
     },
     {
@@ -4030,7 +4030,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт - для всей семьи (спортивное ориентирование)',
         place: 'Дубки, политехник',
         coord: [53.283581, 50.205734],
-        reg: 'https://orgeo.ru/event/2022',
+        orgeo: 2022,
         endReg: '2015-08-28 15:00'
     },
     {
@@ -4039,7 +4039,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт - для всей семьи (спортивное ориентирование)',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/23140',
+        orgeo: 23140,
         endReg: '2022-07-28 19:00'
     },
     {
@@ -4048,7 +4048,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Парк Гагарина (Парк Хаус)',
         coord: [53.231846, 50.199486],
-        reg: 'https://orgeo.ru/event/23401',
+        orgeo: 23401,
         endReg: '2022-08-10 23:00'
     },
     {
@@ -4059,7 +4059,7 @@ let samaraEvents2026 = [
         place: 'б/о "Радуга"',
         fmt: 'спринт, классика, многодневный',
         coord: [53.476288, 49.792648],
-        reg: 'https://orgeo.ru/event/21708',
+        orgeo: 21708,
         endReg: '2022-08-10 23:00',
         o_gps: {
             '19-М21': 13852,
@@ -4106,7 +4106,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской обл. 2-х этапная эстафета',
         place: 'Пискалы, Узюковский бор, пер просек',
         coord: [53.629837, 49.774609],
-        reg: 'https://orgeo.ru/event/23484',
+        orgeo: 23484,
         endReg: '2022-08-25 22:55'
     },
     {
@@ -4115,7 +4115,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 3 этап',
         place: 'Памятник Татищеву',
         coord: [53.476616, 49.347771],
-        reg: 'https://orgeo.ru/event/23663',
+        orgeo: 23663,
         endReg: '2022-09-02 09:30'
     },
     {
@@ -4125,7 +4125,7 @@ let samaraEvents2026 = [
         place: 'Мастрюково',
         fmt: 'классика',
         coord: [53.48542, 49.958698],
-        reg: 'https://orgeo.ru/event/23730',
+        orgeo: 23730,
         endReg: '2022-09-02 16:00'
     },
     {
@@ -4134,7 +4134,7 @@ let samaraEvents2026 = [
         name: 'Соревнования по спортивному ориентированию',
         place: 'б.о "Салют"',
         coord: [53.533649, 50.313282],
-        reg: 'https://orgeo.ru/event/23833',
+        orgeo: 23833,
         endReg: '2022-09-01 21:00'
     },
     {
@@ -4143,7 +4143,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/23809',
+        orgeo: 23809,
         endReg: '2022-09-07 22:00'
     },
     {
@@ -4154,7 +4154,7 @@ let samaraEvents2026 = [
         place: 'Курумоч низ',
         fmt: 'выбор - выбор 30/40 мин, заданное направление - классика 40/60 мин',
         coord: [53.45211, 50.083786],
-        reg: 'https://orgeo.ru/event/23245',
+        orgeo: 23245,
         endReg: '2022-09-09 13:00',
         o_gps: 14054
     },
@@ -4164,7 +4164,7 @@ let samaraEvents2026 = [
         name: 'Соревнования по спортивному ориентированию',
         place: 'Стрежень',
         coord: [53.468227, 49.808411],
-        reg: 'https://orgeo.ru/event/24171',
+        orgeo: 24171,
         endReg: '2022-09-16 01:00'
     },
     {
@@ -4173,7 +4173,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Тольятти',
         place: 'широкая просека на востоке Зеленовка',
         coord: [53.505329, 49.589127],
-        reg: 'https://orgeo.ru/event/23949',
+        orgeo: 23949,
         endReg: '2022-09-15 22:55'
     },
     {
@@ -4182,7 +4182,7 @@ let samaraEvents2026 = [
         name: '3й этап Кубка Тольятти',
         place: 'Узюковский бор, напротив СНТ Родники',
         coord: [53.616817, 49.632908],
-        reg: 'https://orgeo.ru/event/23970',
+        orgeo: 23970,
         endReg: '2022-09-17 18:55'
     },
     {
@@ -4192,7 +4192,7 @@ let samaraEvents2026 = [
         place: 'Мастрюково',
         fmt: 'классика',
         coord: [53.48542, 49.958698],
-        reg: 'https://orgeo.ru/event/24180',
+        orgeo: 24180,
         endReg: '2022-09-22 23:55',
         o_gps: {
             'М21': 14170,
@@ -4212,7 +4212,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/24365',
+        orgeo: 24365,
         endReg: '2022-09-28 16:00'
     },
     {
@@ -4221,7 +4221,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 4 этап',
         place: '4 этап - Центральный парк (ул.Гагарина)',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/24190',
+        orgeo: 24190,
         endReg: '2022-09-27 22:00'
     },
     {
@@ -4231,7 +4231,7 @@ let samaraEvents2026 = [
         place: '02_10_2022',
         fmt: 'лонг',
         coord: [53.472309, 49.828175],
-        reg: 'https://orgeo.ru/event/24364',
+        orgeo: 24364,
         endReg: '2022-09-30 17:00'
     },
     {
@@ -4240,7 +4240,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 6 этап',
         place: 'ПКиО Комсомольского р-на',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/24467',
+        orgeo: 24467,
         endReg: '2022-10-05 21:00'
     },
     {
@@ -4249,7 +4249,7 @@ let samaraEvents2026 = [
         name: '4й этап Кубка Тольятти',
         place: 'пос. Прибрежный, СДНТ Орлёнок',
         coord: [53.491085, 49.886189],
-        reg: 'https://orgeo.ru/event/24454',
+        orgeo: 24454,
         endReg: '2022-10-07 23:55'
     },
     {
@@ -4258,7 +4258,7 @@ let samaraEvents2026 = [
         name: 'Лесной спорт для всей семьи - тренировочный четверг',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/24624',
+        orgeo: 24624,
         endReg: '2022-10-12 22:55'
     },
     {
@@ -4267,7 +4267,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 7 этап',
         place: 'Автозаводский район, "Фанни Парк"',
         coord: [53.518375, 49.268059],
-        reg: 'https://orgeo.ru/event/24635',
+        orgeo: 24635,
         endReg: '2022-10-12 21:00'
     },
     {
@@ -4276,7 +4276,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2022 (1 этап)',
         place: 'Лесопарк им 60-летия Советской Власти',
         coord: [53.253975, 50.258152],
-        reg: 'https://orgeo.ru/event/24450',
+        orgeo: 24450,
         endReg: '2022-10-13 23:55'
     },
     {
@@ -4285,7 +4285,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 8 этап',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/24705',
+        orgeo: 24705,
         endReg: '2022-10-19 21:00'
     },
     {
@@ -4294,7 +4294,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2022 (2 этап)',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/24702',
+        orgeo: 24702,
         endReg: '2022-10-20 23:55'
     },
     {
@@ -4303,7 +4303,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию -"Кросс-спринт" - 9 этап',
         place: 'ДДЮТ, автоклуб, Ст.Разина, 99, стр.1',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/24885',
+        orgeo: 24885,
         endReg: '2022-10-26 21:00'
     },
     {
@@ -4312,7 +4312,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2022 (3 этап)',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/24864',
+        orgeo: 24864,
         endReg: '2022-10-28 10:00'
     },
     {
@@ -4321,7 +4321,7 @@ let samaraEvents2026 = [
         name: 'Открытый старт "Памяти друзей"',
         place: 'Жиг-Море, Ловчий+',
         coord: [53.479736, 49.54195],
-        reg: 'https://orgeo.ru/event/24902',
+        orgeo: 24902,
         endReg: '2022-11-02 22:55',
         owner: 'AZIMUT'
     },
@@ -4331,7 +4331,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2022 (4 этап)',
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
-        reg: 'https://orgeo.ru/event/24979',
+        orgeo: 24979,
         endReg: '2022-11-04 19:40'
     },
     {
@@ -4342,7 +4342,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'старт рогейн',
         coord: [53.489979, 49.853989],
-        reg: 'https://orgeo.ru/event/24821',
+        orgeo: 24821,
         endReg: '2022-11-08 20:00'
     },
     {
@@ -4351,7 +4351,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2022 (ФИНАЛ)',
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
-        reg: 'https://orgeo.ru/event/25103',
+        orgeo: 25103,
         endReg: '2022-11-12 15:00'
     },
     {
@@ -4360,7 +4360,7 @@ let samaraEvents2026 = [
         name: 'Памяти Навалихиных',
         place: 'Л/база Автозаводского р-на, освещёнка',
         coord: [53.497898, 49.30003],
-        reg: 'https://orgeo.ru/event/25288',
+        orgeo: 25288,
         endReg: '2022-11-23 23:00'
     },
     {
@@ -4369,7 +4369,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт по спортивному ориентированию',
         place: 'Самара',
         coord: [53.439285, 50.128613],
-        reg: 'https://orgeo.ru/event/25638',
+        orgeo: 25638,
         endReg: '2022-12-16 23:00'
     },
     {
@@ -4380,7 +4380,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/25782',
+        orgeo: 25782,
         endReg: '2022-12-23 23:55'
     },
     {
@@ -4389,7 +4389,7 @@ let samaraEvents2026 = [
         name: 'на призы Деда Мороза',
         place: 'эллипсы на Трех горках',
         coord: [53.346062, 50.242073],
-        reg: 'https://orgeo.ru/event/25841',
+        orgeo: 25841,
         endReg: '2022-12-30 08:00'
     },
     {
@@ -4398,7 +4398,7 @@ let samaraEvents2026 = [
         name: 'Рождественская ночь',
         place: 'Автозаводский р-н, Лыжная база',
         coord: [49.300297, 53.498981],
-        reg: 'https://orgeo.ru/event/25936',
+        orgeo: 25936,
         endReg: '2023-01-03 21:00'
     },
     {
@@ -4407,7 +4407,7 @@ let samaraEvents2026 = [
         name: 'Кубок Сокола',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/26081',
+        orgeo: 26081,
         endReg: '2023-01-13 20:00'
     },
     {
@@ -4418,7 +4418,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'классика',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/26222',
+        orgeo: 26222,
         endReg: '2023-01-20 23:55'
     },
     {
@@ -4427,7 +4427,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки 2 этап',
         place: 'Самара',
         coord: [53.30851, 50.270992],
-        reg: 'https://orgeo.ru/event/26536',
+        orgeo: 26536,
         endReg: '2023-02-03 23:55'
     },
     {
@@ -4438,7 +4438,7 @@ let samaraEvents2026 = [
         place: 'Л/база "САКСОР"',
         fmt: 'выбор, классика, эстафета',
         coord: [53.347836, 50.231838],
-        reg: 'https://orgeo.ru/event/26917',
+        orgeo: 26917,
         endReg: '2023-02-16 00:00'
     },
     {
@@ -4447,7 +4447,7 @@ let samaraEvents2026 = [
         name: 'тест1',
         place: '125 км',
         coord: [53.484867, 49.779018],
-        reg: 'https://orgeo.ru/event/26918'
+        orgeo: 26918
     },
     {
         id: 'SMR_20230219_1',
@@ -4455,7 +4455,7 @@ let samaraEvents2026 = [
         name: 'Кубок Сокола, финал',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/26692',
+        orgeo: 26692,
         endReg: '2023-02-17 23:55',
         o_gps: {
             '1': 15073,
@@ -4473,7 +4473,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'лыжная гонка',
         coord: [53.488258, 49.847916],
-        reg: 'https://orgeo.ru/event/19554',
+        orgeo: 19554,
         endReg: '2023-02-06 21:40'
     },
     {
@@ -4484,7 +4484,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [53.48798, 49.848183],
-        reg: 'https://orgeo.ru/event/26461',
+        orgeo: 26461,
         endReg: '2023-02-24 17:00'
     },
     {
@@ -4493,7 +4493,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукъянчикова',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/27163',
+        orgeo: 27163,
         endReg: '2023-03-03 23:55'
     },
     {
@@ -4502,7 +4502,7 @@ let samaraEvents2026 = [
         name: 'Октрытие сезона 2023',
         place: 'АТП-3, Поволжское ш, ост. Озерки',
         coord: [53.49564, 49.507717],
-        reg: 'https://orgeo.ru/event/27746',
+        orgeo: 27746,
         endReg: '2023-04-07 23:55'
     },
     {
@@ -4511,7 +4511,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Солнечная ул., 21. Горизонт',
         coord: [53.20216, 50.159618],
-        reg: ['https://orgeo.ru/event/28026','https://orgeo.ru/event/28048']
+        orgeo: [28026, 28048]
     },
     {
         id: 'SMR_20230415_2',
@@ -4519,7 +4519,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (дисциплина "Кросс-спринт" - 1 этап',
         place: 'Автоз. р-н, парк Победы, Приморский б-р',
         coord: [53.50753, 49.2743],
-        reg: 'https://orgeo.ru/event/27999',
+        orgeo: 27999,
         endReg: '2023-04-12 21:00'
     },
     {
@@ -4529,7 +4529,7 @@ let samaraEvents2026 = [
         place: 'Курумоч верх',
         fmt: 'спринт',
         coord: [53.448746, 50.097927],
-        reg: 'https://orgeo.ru/event/27931',
+        orgeo: 27931,
         endReg: '2023-04-14 23:55'
     },
     {
@@ -4539,7 +4539,7 @@ let samaraEvents2026 = [
         place: 'Кросс-спринт',
         fmt: 'спринт',
         coord: [53.306461, 50.274578],
-        reg: 'https://orgeo.ru/event/28296',
+        orgeo: 28296,
         endReg: '2023-04-26 09:00'
     },
     {
@@ -4549,7 +4549,7 @@ let samaraEvents2026 = [
         place: 'Кросс-спринт',
         fmt: 'спринт',
         coord: [53.489002, 49.850689],
-        reg: 'https://orgeo.ru/event/28297',
+        orgeo: 28297,
         endReg: '2023-04-28 08:00'
     },
     {
@@ -4558,7 +4558,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные старты',
         place: 'Лесопарк им 60-летия Советской Власти',
         coord: [53.253975, 50.258152],
-        reg: 'https://orgeo.ru/event/28358',
+        orgeo: 28358,
         endReg: '2023-04-28 15:00'
     },
     {
@@ -4567,7 +4567,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти 1й этап "Кросс-классика"',
         place: 'Ягодинский бор, дорога на "Алые паруса"',
         coord: [53.572224, 49.04253],
-        reg: 'https://orgeo.ru/event/28274',
+        orgeo: 28274,
         endReg: '2023-04-28 23:55'
     },
     {
@@ -4578,7 +4578,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'выбор, классика',
         coord: [53.483486, 49.949963],
-        reg: 'https://orgeo.ru/event/28306',
+        orgeo: 28306,
         endReg: '2023-05-05 23:00'
     },
     {
@@ -4587,7 +4587,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (Дисциплина "Кросс-спринт") - 2 этап',
         place: 'Музей истории техники',
         coord: [53.553555, 49.243401],
-        reg: 'https://orgeo.ru/event/28554',
+        orgeo: 28554,
         endReg: '2023-05-07 21:00'
     },
     {
@@ -4596,7 +4596,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова по спортивному ориентированию',
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
-        reg: 'https://orgeo.ru/event/28317',
+        orgeo: 28317,
         endReg: '2023-05-11 22:00'
     },
     {
@@ -4606,7 +4606,7 @@ let samaraEvents2026 = [
         name: 'Практикум по спортивному ориентированию для взрослых',
         place: 'Лесопарк 60летия Советской власти',
         coord: [53.255497, 50.249306],
-        reg: 'https://orgeo.ru/event/28369',
+        orgeo: 28369,
         endReg: '2023-05-12 22:00'
     },
     {
@@ -4616,7 +4616,7 @@ let samaraEvents2026 = [
         place: 'кемпинг "Русская охота"',
         fmt: 'классика',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/28720',
+        orgeo: 28720,
         endReg: '2023-05-18 23:00',
         o_gps: {
             'М16': 16182,
@@ -4633,7 +4633,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/28978',
+        orgeo: 28978,
         endReg: '2023-05-24 15:00'
     },
     {
@@ -4642,7 +4642,7 @@ let samaraEvents2026 = [
         name: 'Соревнования по спортивному ориентированию бегом',
         place: 'Бинарадка',
         coord: [53.562862, 49.961025],
-        reg: 'https://orgeo.ru/event/28934',
+        orgeo: 28934,
         endReg: '2023-05-26 09:00'
     },
     {
@@ -4651,7 +4651,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (дисциплина "Кросс-спринт) - 3 этап',
         place: 'Памятник Татищеву',
         coord: [53.476616, 49.347771],
-        reg: 'https://orgeo.ru/event/28919',
+        orgeo: 28919,
         endReg: '2023-05-24 21:00'
     },
     {
@@ -4660,7 +4660,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Платная парковка парка Гагарина',
         coord: [53.226135, 50.199402],
-        reg: 'https://orgeo.ru/event/29059',
+        orgeo: 29059,
         endReg: '2023-06-01 20:00'
     },
     {
@@ -4670,7 +4670,7 @@ let samaraEvents2026 = [
         place: 'Кемпинг, СТД Береза 3',
         fmt: 'классика',
         coord: [53.511467, 50.092712],
-        reg: 'https://orgeo.ru/event/29097',
+        orgeo: 29097,
         endReg: '2023-06-02 19:00'
     },
     {
@@ -4679,7 +4679,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/29206',
+        orgeo: 29206,
         endReg: '2023-06-07 20:00'
     },
     {
@@ -4689,7 +4689,7 @@ let samaraEvents2026 = [
         name: '2й этап Кубка Тольятти и Чемпионат и Первенство Самарской области',
         place: 'с.п. Пискалы, Узюковски бор',
         coord: [53.630741, 49.792343],
-        reg: 'https://orgeo.ru/event/29118',
+        orgeo: 29118,
         endReg: '2023-06-09 11:00'
     },
     {
@@ -4698,7 +4698,7 @@ let samaraEvents2026 = [
         name: 'Контрольная тренировка',
         place: 'Самара',
         coord: [53.478985, 49.826393],
-        reg: 'https://orgeo.ru/event/29215',
+        orgeo: 29215,
         endReg: '2023-06-14 13:00'
     },
     {
@@ -4709,7 +4709,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'классика, многодневный',
         coord: [53.466492, 49.808025],
-        reg: 'https://orgeo.ru/event/29262',
+        orgeo: 29262,
         endReg: '2023-06-16 12:00'
     },
     {
@@ -4720,7 +4720,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'классика, многодневный',
         coord: [53.486111, 49.794552],
-        reg: 'https://orgeo.ru/event/29338',
+        orgeo: 29338,
         endReg: '2023-06-22 19:00'
     },
     {
@@ -4730,7 +4730,7 @@ let samaraEvents2026 = [
         place: 'Циолковский',
         fmt: 'спринт',
         coord: [53.542313, 50.304283],
-        reg: 'https://orgeo.ru/event/29496',
+        orgeo: 29496,
         endReg: '2023-07-03 18:00'
     },
     {
@@ -4739,7 +4739,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'дубки. поляна рядом с лагерем рассвет',
         coord: [53.278198, 50.216583],
-        reg: 'https://orgeo.ru/event/29567',
+        orgeo: 29567,
         endReg: '2023-07-12 20:00'
     },
     {
@@ -4749,7 +4749,7 @@ let samaraEvents2026 = [
         place: 'Дубки, лагерь',
         type: 'ROGAINE',
         coord: [53.277824, 50.218563],
-        reg: 'https://orgeo.ru/event/29203',
+        orgeo: 29203,
         endReg: '2023-07-11 20:00'
     },
     {
@@ -4758,7 +4758,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные старты',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/29695',
+        orgeo: 29695,
         endReg: '2023-07-28 10:00'
     },
     {
@@ -4769,7 +4769,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: '3',
         coord: [53.603622, 49.613991],
-        reg: 'https://orgeo.ru/event/28597',
+        orgeo: 28597,
         endReg: '2023-08-05 10:00',
         bulletin: 'https://orientlt.ru/wp-content/uploads/2023/05/Мини_Рогейн_Тольятти_2023_инфо.pdf'
     },
@@ -4781,7 +4781,7 @@ let samaraEvents2026 = [
         place: 'б/о "Радуга"',
         fmt: 'спринт, классика, многодневный',
         coord: [53.476288, 49.792648],
-        reg: 'https://orgeo.ru/event/27961',
+        orgeo: 27961,
         endReg: '2023-08-14 11:00',
         bulletin: 'https://orgeo.ru/files/event/file/27961_d38ee14068.pdf'
     },
@@ -4792,7 +4792,7 @@ let samaraEvents2026 = [
         place: 'кемпинг "Русская охота"',
         fmt: 'эстафета',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/29672',
+        orgeo: 29672,
         endReg: '2023-08-25 11:00'
     },
     {
@@ -4801,7 +4801,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской обл. 2-х этапная эстафета',
         place: '3 Озера, центр',
         coord: [53.503101, 49.508339],
-        reg: 'https://orgeo.ru/event/29969',
+        orgeo: 29969,
         endReg: '2023-08-24 22:55'
     },
     {
@@ -4811,7 +4811,7 @@ let samaraEvents2026 = [
         place: 'КУПРИНКА',
         fmt: 'классика',
         coord: [53.469711, 49.767296],
-        reg: 'https://orgeo.ru/event/30117',
+        orgeo: 30117,
         endReg: '2023-08-31 23:55'
     },
     {
@@ -4820,7 +4820,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный четверг',
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
-        reg: 'https://orgeo.ru/event/30158',
+        orgeo: 30158,
         endReg: '2023-09-07 10:00'
     },
     {
@@ -4829,7 +4829,7 @@ let samaraEvents2026 = [
         name: 'Турслёт 2023',
         place: 'Турслёт',
         coord: [53.46595, 49.808811],
-        reg: 'https://orgeo.ru/event/30360',
+        orgeo: 30360,
         endReg: '2023-09-07 00:00'
     },
     {
@@ -4840,7 +4840,7 @@ let samaraEvents2026 = [
         place: 'Бинарадка',
         fmt: 'классика 25/40 мин, классика 40/60 мин, ночной лабиринт',
         coord: [53.562862, 49.961025],
-        reg: ['https://orgeo.ru/event/29395','https://orgeo.ru/event/29921'],
+        orgeo: [29395, 29921],
         endReg: '2023-09-06 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/29395_54a9dbd909.pdf',
         o_gps: {
@@ -4855,7 +4855,7 @@ let samaraEvents2026 = [
         name: '3й этап Кубка/Чемпионат и Первенство Тольятти',
         place: 'трасса М5 Урал (991й км)',
         coord: [53.515865, 49.748032],
-        reg: 'https://orgeo.ru/event/28999',
+        orgeo: 28999,
         endReg: '2023-09-15 11:55',
         o_gps: 17254
     },
@@ -4865,7 +4865,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'СДТ САТУРН',
         coord: [53.305656, 50.208923],
-        reg: 'https://orgeo.ru/event/30555',
+        orgeo: 30555,
         endReg: '2023-09-22 19:00',
         o_gps: 17361
     },
@@ -4876,7 +4876,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'лонг',
         coord: [53.489487, 49.852734],
-        reg: 'https://orgeo.ru/event/30772',
+        orgeo: 30772,
         endReg: '2023-09-29 16:00'
     },
     {
@@ -4887,7 +4887,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'рогейн 14.10',
         coord: [53.351662, 50.234634],
-        reg: 'https://orgeo.ru/event/30194',
+        orgeo: 30194,
         endReg: '2023-10-11 23:00'
     },
     {
@@ -4896,7 +4896,7 @@ let samaraEvents2026 = [
         name: 'Кубок г.o.Тольятти по спортивному ориентированию - 4 этап',
         place: 'ПКиО Комсомольского р-на',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/31091',
+        orgeo: 31091,
         endReg: '2023-10-12 22:00'
     },
     {
@@ -4905,7 +4905,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2023 (1 этап)',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/31162',
+        orgeo: 31162,
         endReg: '2023-10-12 23:55'
     },
     {
@@ -4914,7 +4914,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти 4й этап "Кросс-лонг" ("Марафон Тольятти")',
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
-        reg: 'https://orgeo.ru/event/31010',
+        orgeo: 31010,
         endReg: '2023-10-14 12:30'
     },
     {
@@ -4924,7 +4924,7 @@ let samaraEvents2026 = [
         place: 'л/база Динамо',
         fmt: 'выбор',
         coord: [53.36496, 50.214722],
-        reg: 'https://orgeo.ru/event/31351'
+        orgeo: 31351
     },
     {
         id: 'SMR_20231021_1',
@@ -4932,7 +4932,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков-2023 Тольятти (дисциплина "Кросс-спринт" - 5 этап',
         place: 'Автозаводский район, "Фанни Парк"',
         coord: [53.518375, 49.268059],
-        reg: 'https://orgeo.ru/event/31277',
+        orgeo: 31277,
         endReg: '2023-10-18 22:00'
     },
     {
@@ -4941,7 +4941,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2023 (2 этап)',
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
-        reg: 'https://orgeo.ru/event/31309',
+        orgeo: 31309,
         endReg: '2023-10-19 23:55'
     },
     {
@@ -4952,7 +4952,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: '3',
         coord: [53.603622, 49.613991],
-        reg: 'https://orgeo.ru/event/31191',
+        orgeo: 31191,
         endReg: '2023-10-20 10:00'
     },
     {
@@ -4961,7 +4961,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Тольятти ("кросс-классика")',
         place: 'Зеленовка, юго-восток 600м',
         coord: [53.497936, 49.626163],
-        reg: 'https://orgeo.ru/event/31341',
+        orgeo: 31341,
         endReg: '2023-10-27 15:20'
     },
     {
@@ -4970,7 +4970,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков-2023 - 6 этап',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/31380',
+        orgeo: 31380,
         endReg: '2023-10-25 22:00'
     },
     {
@@ -4979,7 +4979,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2023 (3 этап)',
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
-        reg: 'https://orgeo.ru/event/31404',
+        orgeo: 31404,
         endReg: '2023-10-26 23:55'
     },
     {
@@ -4989,7 +4989,7 @@ let samaraEvents2026 = [
         name: 'Выбор Осени - 2023',
         place: 'Лесопарк им. 60-летия Советской власти',
         coord: [53.253563, 50.258324],
-        reg: 'https://orgeo.ru/event/31352',
+        orgeo: 31352,
         endReg: '2023-11-01 23:55'
     },
     {
@@ -4998,7 +4998,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2023 (4 этап)',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/31495',
+        orgeo: 31495,
         endReg: '2023-11-03 13:55'
     },
     {
@@ -5007,7 +5007,7 @@ let samaraEvents2026 = [
         name: 'Старт "Памяти друзей"',
         place: 'Жиг-Море, "Ловчий+"',
         coord: [53.479565, 49.547604],
-        reg: 'https://orgeo.ru/event/31437',
+        orgeo: 31437,
         endReg: '2023-11-03 23:55',
         owner: 'AZIMUT',
         o_gps: {
@@ -5021,7 +5021,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков-2023 Тольятти - 7 этап',
         place: 'ПКиО Центрального р-на',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/31538',
+        orgeo: 31538,
         endReg: '2023-11-08 22:00'
     },
     {
@@ -5030,7 +5030,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2023 (финал - утеха)',
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/31628',
+        orgeo: 31628,
         endReg: '2023-11-10 23:55',
         o_gps: 17777
     },
@@ -5040,7 +5040,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков-2023, 8 этап',
         place: 'Ул.Революционная-напротив м.Спортмастер',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/31541',
+        orgeo: 31541,
         endReg: '2023-11-08 22:00'
     },
     {
@@ -5049,7 +5049,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков-2023 Тольятти (дисциплина "Кросс-спринт") - 9 этап',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/31666',
+        orgeo: 31666,
         endReg: '2023-11-15 22:00'
     },
     {
@@ -5058,7 +5058,7 @@ let samaraEvents2026 = [
         name: 'Мемориал "Навалихиных"',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/31842',
+        orgeo: 31842,
         endReg: '2023-11-25 11:00'
     },
     {
@@ -5069,7 +5069,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/32341',
+        orgeo: 32341,
         endReg: '2023-12-21 23:55',
         o_gps: 17969
     },
@@ -5079,7 +5079,7 @@ let samaraEvents2026 = [
         name: 'Приз Деда Мороза',
         place: 'Три горки, дел столб',
         coord: [53.346233, 50.241837],
-        reg: 'https://orgeo.ru/event/32461',
+        orgeo: 32461,
         endReg: '2023-12-28 22:55'
     },
     {
@@ -5089,7 +5089,7 @@ let samaraEvents2026 = [
         name: 'Кубок Сокола',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/32620',
+        orgeo: 32620,
         endReg: '2024-01-05 10:55',
         o_gps: {
             '07-1': 18114,
@@ -5105,7 +5105,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'классика',
         coord: [53.306808, 50.26656],
-        reg: 'https://orgeo.ru/event/32879',
+        orgeo: 32879,
         endReg: '2024-01-19 23:00'
     },
     {
@@ -5114,7 +5114,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки - 1 этап',
         place: 'За пансионатом престарелых',
         coord: [53.306557, 50.274712],
-        reg: 'https://orgeo.ru/event/33190',
+        orgeo: 33190,
         endReg: '2024-02-01 23:55'
     },
     {
@@ -5123,7 +5123,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки - 2 этап',
         place: 'Горелый хутор',
         coord: [53.332958, 50.256145],
-        reg: 'https://orgeo.ru/event/33400',
+        orgeo: 33400,
         endReg: '2024-02-09 15:00'
     },
     {
@@ -5132,7 +5132,7 @@ let samaraEvents2026 = [
         name: 'Спортивное ориентирование в рамках Военно-спортивной игры "Зарница"',
         place: 'Школа №165',
         coord: [53.485821, 49.85239],
-        reg: 'https://orgeo.ru/event/33769',
+        orgeo: 33769,
         endReg: '2024-02-19 18:00'
     },
     {
@@ -5141,7 +5141,7 @@ let samaraEvents2026 = [
         name: 'День защитника Отечества',
         place: 'Автозаводский р-н, Лыжная база',
         coord: [49.300297, 53.498981],
-        reg: 'https://orgeo.ru/event/32382',
+        orgeo: 32382,
         endReg: '2024-02-21 22:00'
     },
     {
@@ -5152,7 +5152,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [53.483643, 49.847885],
-        reg: 'https://orgeo.ru/event/33603',
+        orgeo: 33603,
         endReg: '2024-02-23 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/33603_3d2f0336c5.pdf',
         o_gps: 18415
@@ -5163,7 +5163,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукъяничикова - 2024',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/33915',
+        orgeo: 33915,
         endReg: '2024-03-01 17:00',
         o_gps: 18506
     },
@@ -5173,7 +5173,7 @@ let samaraEvents2026 = [
         name: 'Открытая тренировка по спортивному ориентированию',
         place: 'ПКиО Комсомольского р-на',
         coord: [53.480713, 49.465187],
-        reg: 'https://orgeo.ru/event/34626',
+        orgeo: 34626,
         endReg: '2024-04-11 21:00'
     },
     {
@@ -5182,7 +5182,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию - дисциплина «Кросс-спринт» ("Кубок парков-2024")',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/34819',
+        orgeo: 34819,
         endReg: '2024-04-10 20:00'
     },
     {
@@ -5191,7 +5191,7 @@ let samaraEvents2026 = [
         name: 'Октрытие сезона 2024',
         place: 'АТП-3 (центр), Комсомольский р-н',
         coord: [53.494316, 49.513897],
-        reg: 'https://orgeo.ru/event/34742',
+        orgeo: 34742,
         endReg: '2024-04-12 23:55'
     },
     {
@@ -5200,7 +5200,7 @@ let samaraEvents2026 = [
         name: 'Открытый смотр-конкурс Тольятти "Туристская мозаика". 4 этап "В мире ориентиров"',
         place: 'Парк Комсомольского района',
         coord: [53.481869, 49.465881],
-        reg: 'https://orgeo.ru/event/35102',
+        orgeo: 35102,
         endReg: '2024-04-18 22:00'
     },
     {
@@ -5210,7 +5210,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'спринт',
         coord: [53.473118, 50.065834],
-        reg: 'https://orgeo.ru/event/35004',
+        orgeo: 35004,
         endReg: '2024-04-19 17:00'
     },
     {
@@ -5220,7 +5220,7 @@ let samaraEvents2026 = [
         place: 'Частная школа «Интеллект-плюс',
         fmt: 'выбор',
         coord: [53.255219, 50.215042],
-        reg: 'https://orgeo.ru/event/35325',
+        orgeo: 35325,
         endReg: '2024-04-26 00:00'
     },
     {
@@ -5229,7 +5229,7 @@ let samaraEvents2026 = [
         name: 'Спортивное ориентирование',
         place: 'б/о "Стрежень"',
         coord: [53.464565, 49.811592],
-        reg: 'https://orgeo.ru/event/35397',
+        orgeo: 35397,
         endReg: '2024-05-01 01:00'
     },
     {
@@ -5238,7 +5238,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство го Тольятти 2024',
         place: 'Ягодинский б., дорога на "Алые паруса" 3',
         coord: [53.574284, 49.050194],
-        reg: 'https://orgeo.ru/event/35277',
+        orgeo: 35277,
         endReg: '2024-05-04 09:00',
         o_gps: 19295
     },
@@ -5249,7 +5249,7 @@ let samaraEvents2026 = [
         place: 'Стадион школы №146',
         fmt: 'спринт',
         coord: [53.48811, 49.84919],
-        reg: 'https://orgeo.ru/event/35457',
+        orgeo: 35457,
         endReg: '2024-05-03 15:00'
     },
     {
@@ -5259,7 +5259,7 @@ let samaraEvents2026 = [
         place: 'Школа №164',
         fmt: 'спринт',
         coord: [53.51902, 50.134911],
-        reg: 'https://orgeo.ru/event/35528',
+        orgeo: 35528,
         endReg: '2024-05-06 23:00'
     },
     {
@@ -5270,7 +5270,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'выбор, классика',
         coord: [53.488228, 49.786064],
-        reg: 'https://orgeo.ru/event/35364',
+        orgeo: 35364,
         endReg: '2024-05-07 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/35364_32b30e9db2.pdf'
     },
@@ -5280,7 +5280,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков-2024 - 2 этап',
         place: 'Музей истории техники',
         coord: [53.553555, 49.243401],
-        reg: 'https://orgeo.ru/event/35414',
+        orgeo: 35414,
         endReg: '2024-05-06 21:00'
     },
     {
@@ -5290,7 +5290,7 @@ let samaraEvents2026 = [
         place: 'школа 33',
         fmt: 'спринт',
         coord: [53.303711, 50.271408],
-        reg: 'https://orgeo.ru/event/35694',
+        orgeo: 35694,
         endReg: '2024-05-13 18:00'
     },
     {
@@ -5300,7 +5300,7 @@ let samaraEvents2026 = [
         place: 'Школа №139',
         fmt: 'спринт',
         coord: [53.24276, 50.192291],
-        reg: 'https://orgeo.ru/event/35770',
+        orgeo: 35770,
         endReg: '2024-05-15 19:00'
     },
     {
@@ -5311,7 +5311,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'спринт, классика',
         coord: [53.448906, 50.086605],
-        reg: 'https://orgeo.ru/event/35556',
+        orgeo: 35556,
         endReg: '2024-05-16 19:00'
     },
     {
@@ -5320,7 +5320,7 @@ let samaraEvents2026 = [
         name: 'Знакомство со спортивным ориентированием',
         place: 'Самара',
         coord: [53.488922, 49.856907],
-        reg: 'https://orgeo.ru/event/35923',
+        orgeo: 35923,
         endReg: '2024-05-22 23:00'
     },
     {
@@ -5329,7 +5329,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'ж/д станция им. Валерия Грушина',
         coord: [53.476105, 49.913956],
-        reg: 'https://orgeo.ru/event/35828',
+        orgeo: 35828,
         endReg: '2024-05-24 10:00'
     },
     {
@@ -5340,7 +5340,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'рогейн 25.05',
         coord: [53.476105, 49.913956],
-        reg: 'https://orgeo.ru/event/34407',
+        orgeo: 34407,
         endReg: '2024-05-23 00:00'
     },
     {
@@ -5349,7 +5349,7 @@ let samaraEvents2026 = [
         name: '1й этап Кубка го Тольятти 2024',
         place: 'жд станция "Пискалы"',
         coord: [53.482483, 49.737709],
-        reg: 'https://orgeo.ru/event/35775',
+        orgeo: 35775,
         endReg: '2024-05-24 23:55'
     },
     {
@@ -5359,7 +5359,7 @@ let samaraEvents2026 = [
         place: 'Песчаный Трэйл',
         fmt: 'классика',
         coord: [53.511513, 50.088043],
-        reg: 'https://orgeo.ru/event/35914',
+        orgeo: 35914,
         endReg: '2024-05-30 17:00',
         o_gps: {
             'Средняя': 19621,
@@ -5372,7 +5372,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (дисциплина "Кросс-спринт") - 3 этап',
         place: 'Памятник Татищеву',
         coord: [53.476616, 49.347771],
-        reg: 'https://orgeo.ru/event/35876',
+        orgeo: 35876,
         endReg: '2024-05-29 21:00'
     },
     {
@@ -5381,7 +5381,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова по спортивному ориентированию',
         place: 'Курумоч низ, Кубок Рожнова',
         coord: [53.461266, 50.073185],
-        reg: 'https://orgeo.ru/event/35969',
+        orgeo: 35969,
         endReg: '2024-05-30 23:00',
         o_gps: {
             'Средняя': 19639,
@@ -5395,7 +5395,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской области',
         place: 'Узюковский бор, Пискалы, СНТ Природа',
         coord: [53.640984, 49.77486],
-        reg: 'https://orgeo.ru/event/36048',
+        orgeo: 36048,
         endReg: '2024-06-07 10:30'
     },
     {
@@ -5404,7 +5404,7 @@ let samaraEvents2026 = [
         name: 'Спортивное ориентирование в школе',
         place: 'Школа 85',
         coord: [53.20216, 50.159618],
-        reg: 'https://orgeo.ru/event/36336',
+        orgeo: 36336,
         endReg: '2024-06-10 15:50'
     },
     {
@@ -5413,7 +5413,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Золотой Бор, Жилгородок',
         coord: [53.43861, 50.133953],
-        reg: 'https://orgeo.ru/event/36338',
+        orgeo: 36338,
         endReg: '2024-06-14 11:00'
     },
     {
@@ -5423,7 +5423,7 @@ let samaraEvents2026 = [
         name: 'Летний УТС 2024 по спортивному ориентированию',
         place: 'б/о "Стрежень"',
         coord: [53.464565, 49.811592],
-        reg: 'https://orgeo.ru/event/36367',
+        orgeo: 36367,
         endReg: '2024-06-19 13:00'
     },
     {
@@ -5434,7 +5434,7 @@ let samaraEvents2026 = [
         place: 'Стрежень',
         fmt: 'многодневный',
         coord: [53.468227, 49.808411],
-        reg: 'https://orgeo.ru/event/36403',
+        orgeo: 36403,
         endReg: '2024-06-20 18:00'
     },
     {
@@ -5444,7 +5444,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'кемпинг "Русская охота"',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/36733',
+        orgeo: 36733,
         endReg: '2024-07-12 14:00'
     },
     {
@@ -5455,7 +5455,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'летний рогейн 14 июля',
         coord: [53.351662, 50.234634],
-        reg: 'https://orgeo.ru/event/36219',
+        orgeo: 36219,
         endReg: '2024-07-12 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/36219_b3f932fc6d.pdf'
     },
@@ -5465,7 +5465,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие для самых маленьких',
         place: 'Детский городок, парк 50-летия Октября',
         coord: [53.235954, 50.269825],
-        reg: 'https://orgeo.ru/event/36570',
+        orgeo: 36570,
         endReg: '2024-06-27 15:00'
     },
     {
@@ -5474,7 +5474,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: '15ка тренировочный старт',
         coord: [53.253262, 50.258114],
-        reg: 'https://orgeo.ru/event/36871',
+        orgeo: 36871,
         endReg: '2024-07-26 12:00'
     },
     {
@@ -5483,7 +5483,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Малая царевщина 53.435985, 50.146489',
         coord: [53.435982, 50.146358],
-        reg: 'https://orgeo.ru/event/36978',
+        orgeo: 36978,
         endReg: '2024-08-02 12:00'
     },
     {
@@ -5492,7 +5492,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
-        reg: 'https://orgeo.ru/event/37074',
+        orgeo: 37074,
         endReg: '2024-08-09 12:00'
     },
     {
@@ -5502,7 +5502,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'эстафета 2х',
         coord: [53.483051, 49.950005],
-        reg: 'https://orgeo.ru/event/37120',
+        orgeo: 37120,
         endReg: '2024-08-16 17:00'
     },
     {
@@ -5512,7 +5512,7 @@ let samaraEvents2026 = [
         name: 'Учебно-тренировочный сбор',
         place: 'Фестивальная поляна имени В. Грушина',
         coord: [53.472069, 49.910511],
-        reg: 'https://orgeo.ru/event/36291',
+        orgeo: 36291,
         endReg: '2024-08-19 11:00',
         bulletin: 'https://orgeo.ru/files/event/file/36291_f6cbe4bcb6.pdf'
     },
@@ -5524,7 +5524,7 @@ let samaraEvents2026 = [
         place: 'Фестивальная поляна имени В. Грушина',
         fmt: 'спринт, классика, многодневный',
         coord: [53.472069, 49.910511],
-        reg: 'https://orgeo.ru/event/36184',
+        orgeo: 36184,
         endReg: '2024-08-20 17:15',
         bulletin: 'https://orgeo.ru/files/event/file/36184_76b7d281fd.pdf'
     },
@@ -5535,7 +5535,7 @@ let samaraEvents2026 = [
         place: 'Фестивальная поляна имени В. Грушина',
         fmt: 'спринт - общий старт',
         coord: [53.472069, 49.910511],
-        reg: 'https://orgeo.ru/event/36289',
+        orgeo: 36289,
         endReg: '2024-08-21 14:30',
         bulletin: 'https://orgeo.ru/files/event/file/36289_e765af582e.pdf'
     },
@@ -5546,7 +5546,7 @@ let samaraEvents2026 = [
         place: 'Фестивальная поляна имени В. Грушина',
         fmt: 'старт эстафеты 3х',
         coord: [53.472069, 49.910511],
-        reg: 'https://orgeo.ru/event/36878',
+        orgeo: 36878,
         endReg: '2024-08-23 23:00'
     },
     {
@@ -5555,7 +5555,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Дубки, лагерь',
         coord: [53.277824, 50.218563],
-        reg: 'https://orgeo.ru/event/37417',
+        orgeo: 37417,
         endReg: '2024-08-30 12:00'
     },
     {
@@ -5565,7 +5565,7 @@ let samaraEvents2026 = [
         place: 'Прибрежный, "Орленок"',
         fmt: 'классика',
         coord: [53.480099, 49.883087],
-        reg: 'https://orgeo.ru/event/37208',
+        orgeo: 37208,
         endReg: '2024-08-30 17:00'
     },
     {
@@ -5575,7 +5575,7 @@ let samaraEvents2026 = [
         place: 'Поляна',
         fmt: 'выбор',
         coord: [53.466412, 49.808342],
-        reg: 'https://orgeo.ru/event/37658',
+        orgeo: 37658,
         endReg: '2024-09-05 15:00'
     },
     {
@@ -5586,7 +5586,7 @@ let samaraEvents2026 = [
         place: 'Бинарадка',
         fmt: 'классика 30/50 мин, классика 40/60 мин',
         coord: [53.562862, 49.961025],
-        reg: 'https://orgeo.ru/event/36845',
+        orgeo: 36845,
         endReg: '2024-09-04 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/36845_911fa31761.pdf'
     },
@@ -5596,7 +5596,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Мехзавод 12_07_2020',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/37759',
+        orgeo: 37759,
         endReg: '2024-09-13 12:00'
     },
     {
@@ -5605,7 +5605,7 @@ let samaraEvents2026 = [
         name: '3й этап Кубка го Тольятти 2024',
         place: 'Зеленовка, широкая просека',
         coord: [53.504608, 49.588985],
-        reg: 'https://orgeo.ru/event/37716',
+        orgeo: 37716,
         endReg: '2024-09-13 22:55'
     },
     {
@@ -5614,7 +5614,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (Дисциплина "Кросс-спринт")-4 этап',
         place: 'Парк Комсомольского района',
         coord: [53.481869, 49.465881],
-        reg: 'https://orgeo.ru/event/37899',
+        orgeo: 37899,
         endReg: '2024-09-18 22:00'
     },
     {
@@ -5623,7 +5623,7 @@ let samaraEvents2026 = [
         name: '4й этап Кубка го Тольятти 2024',
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
-        reg: 'https://orgeo.ru/event/37934',
+        orgeo: 37934,
         endReg: '2024-09-20 22:55',
         o_gps: {
             '1': 20583,
@@ -5638,7 +5638,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Малая царевщина 154км (2)',
         coord: [53.43996, 50.164333],
-        reg: 'https://orgeo.ru/event/38129',
+        orgeo: 38129,
         endReg: '2024-09-27 12:00'
     },
     {
@@ -5647,7 +5647,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (Дисциплина "Кросс-спринт") - 5 этап',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/38086',
+        orgeo: 38086,
         endReg: '2024-09-25 22:00'
     },
     {
@@ -5657,7 +5657,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'лонг',
         coord: [53.449207, 50.117298],
-        reg: 'https://orgeo.ru/event/38097',
+        orgeo: 38097,
         endReg: '2024-09-27 17:00'
     },
     {
@@ -5666,7 +5666,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: 'Дубки с Можайского',
         coord: [53.283482, 50.205334],
-        reg: 'https://orgeo.ru/event/38283',
+        orgeo: 38283,
         endReg: '2024-10-04 12:00'
     },
     {
@@ -5675,7 +5675,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (Дисциплина "Кросс-спринт") - 6 этап',
         place: 'ул.Революционная, сквер Спасо-Пр.собора',
         coord: [53.535561, 49.409569],
-        reg: 'https://orgeo.ru/event/38251',
+        orgeo: 38251,
         endReg: '2024-10-02 22:00'
     },
     {
@@ -5686,7 +5686,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'осенний рогейн 5 октября',
         coord: [53.283482, 50.205334],
-        reg: 'https://orgeo.ru/event/37093',
+        orgeo: 37093,
         endReg: '2024-10-03 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/37093_cfa20f8b2c.pdf'
     },
@@ -5697,7 +5697,7 @@ let samaraEvents2026 = [
         place: 'БАРСУК',
         fmt: 'лонг',
         coord: [53.315647, 50.212765],
-        reg: 'https://orgeo.ru/event/38263',
+        orgeo: 38263,
         endReg: '2024-10-04 17:00'
     },
     {
@@ -5706,7 +5706,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт',
         place: '15ка тренировочный старт',
         coord: [53.253262, 50.258114],
-        reg: 'https://orgeo.ru/event/38487',
+        orgeo: 38487,
         endReg: '2024-10-11 12:00'
     },
     {
@@ -5715,7 +5715,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию - дисциплина "Кросс-спринт"',
         place: 'ПКиО Центрального р-на',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/38456',
+        orgeo: 38456,
         endReg: '2024-10-09 22:00'
     },
     {
@@ -5726,7 +5726,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'микророгейн',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/38220',
+        orgeo: 38220,
         endReg: '2024-10-09 23:00'
     },
     {
@@ -5736,7 +5736,7 @@ let samaraEvents2026 = [
         place: 'ПКиО Центрального р-на',
         type: 'ROGAINE',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/38455',
+        orgeo: 38455,
         endReg: '2024-10-09 22:00'
     },
     {
@@ -5745,7 +5745,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Тольятти 2024',
         place: 'Узюковский бор, широкая просека',
         coord: [53.603622, 49.613991],
-        reg: 'https://orgeo.ru/event/38368',
+        orgeo: 38368,
         endReg: '2024-10-10 12:00'
     },
     {
@@ -5754,7 +5754,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию - 8 этап (дисциплина "Кросс-спринт")',
         place: 'Автозаводский район, "Фанни Парк"',
         coord: [53.518375, 49.268059],
-        reg: 'https://orgeo.ru/event/38614',
+        orgeo: 38614,
         endReg: '2024-10-16 22:00'
     },
     {
@@ -5763,7 +5763,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2024 (1 этап)',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/38466',
+        orgeo: 38466,
         endReg: '2024-10-17 23:55',
         bulletin: 'http://parkcup.ru/news/54-kubok-parkov-2024.html'
     },
@@ -5774,7 +5774,7 @@ let samaraEvents2026 = [
         place: 'ДК "Пламя"',
         coord: [53.483692, 49.847881],
         fmt: 'спринт - общий старт',
-        reg: ['https://orgeo.ru/event/38729','https://orgeo.ru/event/38730'],
+        orgeo: [38729, 38730],
         endReg: '2024-10-25 22:00'
     },
     {
@@ -5783,7 +5783,7 @@ let samaraEvents2026 = [
         name: 'Кубок го.Тольятти по спортивному ориентированию (дисциплина "Кросс-спринт") - 9 этап',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/38747',
+        orgeo: 38747,
         endReg: '2024-10-23 23:00'
     },
     {
@@ -5792,7 +5792,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2024 (2 этап)',
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
-        reg: 'https://orgeo.ru/event/38781',
+        orgeo: 38781,
         endReg: '2024-10-24 23:00'
     },
     {
@@ -5801,7 +5801,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2024 (3 этап)',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/38864',
+        orgeo: 38864,
         endReg: '2024-10-31 23:55'
     },
     {
@@ -5811,7 +5811,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк 60-летия Советской Власти (МШ)',
         fmt: 'выбор',
         coord: [53.262867, 50.248039],
-        reg: 'https://orgeo.ru/event/38814',
+        orgeo: 38814,
         endReg: '2024-11-02 19:00'
     },
     {
@@ -5822,7 +5822,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'старт рогейн',
         coord: [53.489979, 49.853989],
-        reg: 'https://orgeo.ru/event/38751',
+        orgeo: 38751,
         endReg: '2024-11-04 22:00'
     },
     {
@@ -5831,7 +5831,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2024 (4 этап)',
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
-        reg: 'https://orgeo.ru/event/38979',
+        orgeo: 38979,
         endReg: '2024-11-07 23:55'
     },
     {
@@ -5840,7 +5840,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2024 (финал - утеха)',
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/39150',
+        orgeo: 39150,
         endReg: '2024-11-14 23:55'
     },
     {
@@ -5849,7 +5849,7 @@ let samaraEvents2026 = [
         name: 'Старт "Памяти друзей"',
         place: 'Зеленовка - ЖигМоре, широкая просека2024',
         coord: [53.50024, 49.579063],
-        reg: 'https://orgeo.ru/event/39167',
+        orgeo: 39167,
         endReg: '2024-11-16 09:00',
         owner: 'AZIMUT'
     },
@@ -5859,7 +5859,7 @@ let samaraEvents2026 = [
         name: 'Мемориал "Навалихиных"',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/39301',
+        orgeo: 39301,
         endReg: '2024-11-23 10:00'
     },
     {
@@ -5870,7 +5870,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [53.306557, 50.274712],
-        reg: 'https://orgeo.ru/event/39888',
+        orgeo: 39888,
         endReg: '2024-12-20 17:00'
     },
     {
@@ -5879,7 +5879,7 @@ let samaraEvents2026 = [
         name: 'На призы Деда Мороза',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/40098',
+        orgeo: 40098,
         endReg: '2024-12-29 17:55'
     },
     {
@@ -5888,7 +5888,7 @@ let samaraEvents2026 = [
         name: 'Соревнования по спортивному ориентированию бегом по выбору "Рождественская ночь-2025"',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/40135',
+        orgeo: 40135,
         endReg: '2025-01-03 22:00'
     },
     {
@@ -5898,7 +5898,7 @@ let samaraEvents2026 = [
         name: 'Кубок "Сокола"-2025',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/40292',
+        orgeo: 40292,
         endReg: '2025-01-09 23:55'
     },
     {
@@ -5909,7 +5909,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'классика',
         coord: [53.306557, 50.274712],
-        reg: 'https://orgeo.ru/event/40486',
+        orgeo: 40486,
         endReg: '2025-01-17 23:00'
     },
     {
@@ -5918,7 +5918,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки - 1 этап',
         place: 'ЛЭП Три горки-Горелый хутор',
         coord: [53.345451, 50.244289],
-        reg: 'https://orgeo.ru/event/40874',
+        orgeo: 40874,
         endReg: '2025-01-31 23:55'
     },
     {
@@ -5927,7 +5927,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки - 2025, 2 этап',
         place: 'Мехзавод 12_07_2020',
         coord: [53.306637, 50.274864],
-        reg: 'https://orgeo.ru/event/41068',
+        orgeo: 41068,
         endReg: '2025-02-07 23:55'
     },
     {
@@ -5938,7 +5938,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [53.48798, 49.848183],
-        reg: 'https://orgeo.ru/event/41285',
+        orgeo: 41285,
         endReg: '2025-02-21 23:00',
         o_gps: 21687
     },
@@ -5948,7 +5948,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукъянчикова',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/41674',
+        orgeo: 41674,
         endReg: '2025-03-06 23:55'
     },
     {
@@ -5957,7 +5957,7 @@ let samaraEvents2026 = [
         name: 'Кубок парков Тольятти - «Кросс-спринт» (0830011811Я)',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/42243',
+        orgeo: 42243,
         endReg: '2025-04-09 22:00'
     },
     {
@@ -5966,7 +5966,7 @@ let samaraEvents2026 = [
         name: 'Октрытие сезона 2025',
         place: 'АТП-3, Комсомольский р-н',
         coord: [53.490936, 49.511944],
-        reg: 'https://orgeo.ru/event/42437',
+        orgeo: 42437,
         endReg: '2025-04-11 21:55'
     },
     {
@@ -5975,7 +5975,7 @@ let samaraEvents2026 = [
         name: 'Открытый смотр-конкурс Тольятти "Туристская мозаика". 4 этап "В мире ориентиров"',
         place: 'Комсомольский район, Детский парк',
         coord: [53.481529, 49.466305],
-        reg: 'https://orgeo.ru/event/43156',
+        orgeo: 43156,
         endReg: '2025-04-17 21:00'
     },
     {
@@ -5985,7 +5985,7 @@ let samaraEvents2026 = [
         place: 'Арена соревнований',
         fmt: 'спринт',
         coord: [53.490971, 49.852032],
-        reg: 'https://orgeo.ru/event/43022',
+        orgeo: 43022,
         endReg: '2025-04-17 23:55'
     },
     {
@@ -5994,7 +5994,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство го Тольятти 2025',
         place: 'Ягодинский б., дорога на "Алые паруса" 4',
         coord: [53.572105, 49.051785],
-        reg: 'https://orgeo.ru/event/43252',
+        orgeo: 43252,
         endReg: '2025-05-02 21:00',
         o_gps: 22459
     },
@@ -6004,7 +6004,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кубок парков-2025"',
         place: 'Музей истории и техники ВАЗа',
         coord: [53.553249, 49.25045],
-        reg: 'https://orgeo.ru/event/43545',
+        orgeo: 43545,
         endReg: '2025-05-06 22:00'
     },
     {
@@ -6015,7 +6015,7 @@ let samaraEvents2026 = [
         place: 'пл. им. В. Грушина',
         fmt: 'выбор, классика',
         coord: [53.475964, 49.913628],
-        reg: 'https://orgeo.ru/event/43383',
+        orgeo: 43383,
         endReg: '2025-05-08 23:00'
     },
     {
@@ -6024,7 +6024,7 @@ let samaraEvents2026 = [
         name: 'Кубок го Тольятти 2025 - 1й этап',
         place: 'пос. Зеленовка, на восток 2,5 км',
         coord: [53.509682, 49.663368],
-        reg: 'https://orgeo.ru/event/43684',
+        orgeo: 43684,
         endReg: '2025-05-17 11:55'
     },
     {
@@ -6035,7 +6035,7 @@ let samaraEvents2026 = [
         place: 'кемпинг "Русская охота"',
         fmt: 'выбор, классика',
         coord: [53.504578, 50.069454],
-        reg: 'https://orgeo.ru/event/43895',
+        orgeo: 43895,
         endReg: '2025-05-21 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/43895_9c030efebb.pdf'
     },
@@ -6045,7 +6045,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (Дисциплина «Кросс-спринт» (0830011811Я) - 3 этап',
         place: 'Памятник Татищеву',
         coord: [53.476616, 49.347771],
-        reg: 'https://orgeo.ru/event/44106',
+        orgeo: 44106,
         endReg: '2025-05-28 22:00'
     },
     {
@@ -6054,7 +6054,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова по спортивному ориентированию',
         place: 'Самара',
         coord: [53.455563, 50.07708],
-        reg: 'https://orgeo.ru/event/43471',
+        orgeo: 43471,
         endReg: '2025-06-06 23:55',
         o_gps: 22812
     },
@@ -6065,7 +6065,7 @@ let samaraEvents2026 = [
         name: 'Чемптонат и Первенство Самарской обл (Кубок го Тольятти 2025 - 2й этап)',
         place: '990 км трасса М5-Урал',
         coord: [53.514717, 49.692638],
-        reg: 'https://orgeo.ru/event/44268',
+        orgeo: 44268,
         endReg: '2025-06-11 22:55'
     },
     {
@@ -6076,7 +6076,7 @@ let samaraEvents2026 = [
         place: 'Тольяттинская поляна Фестивального парка',
         fmt: 'многодневный',
         coord: [53.4715, 49.916462],
-        reg: 'https://orgeo.ru/event/44545',
+        orgeo: 44545,
         endReg: '2025-06-18 23:55'
     },
     {
@@ -6086,7 +6086,7 @@ let samaraEvents2026 = [
         name: 'Тренировочное мероприятие по спортивному ориентированию',
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/45160',
+        orgeo: 45160,
         endReg: '2025-07-22 10:00'
     },
     {
@@ -6097,7 +6097,7 @@ let samaraEvents2026 = [
         place: 'мехзавод',
         fmt: 'классика',
         coord: [53.30621, 50.275089],
-        reg: 'https://orgeo.ru/event/45380',
+        orgeo: 45380,
         endReg: '2025-08-07 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/45380_41d9c1c6e8.pdf'
     },
@@ -6108,7 +6108,7 @@ let samaraEvents2026 = [
         place: 'Прибрежный',
         fmt: 'классика',
         coord: [53.491283, 49.85442],
-        reg: 'https://orgeo.ru/event/45503',
+        orgeo: 45503,
         endReg: '2025-08-14 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/45503_c4ccf62be4.pdf'
     },
@@ -6118,7 +6118,7 @@ let samaraEvents2026 = [
         name: 'Кубок го Тольятти 2025 - 3й этап',
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
-        reg: 'https://orgeo.ru/event/45357',
+        orgeo: 45357,
         endReg: '2025-08-16 20:00'
     },
     {
@@ -6130,7 +6130,7 @@ let samaraEvents2026 = [
         coord: [53.471191, 49.914623],
         name: 'Многодневка ЛУКА — 2025',
         link: 'https://o-63.ru/data/2025/mnogodnevka-luka-2025/',
-        reg: 'https://orgeo.ru/event/info/luka_samara2025',
+        orgeo: 'luka_samara2025',
         endReg: '2025-08-20 09:00',
         bulletin: 'https://orgeo.ru/files/event/file/45100_3fff59afc1.pdf',
         map: ['grushina_2001', 'pribrezhny_2010'],
@@ -6151,7 +6151,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'общий старт - спринт - ночное',
         coord: [53.471191, 49.914623],
-        reg: 'https://orgeo.ru/event/45481',
+        orgeo: 45481,
         endReg: '2025-08-19 21:25'
     },
     {
@@ -6161,7 +6161,7 @@ let samaraEvents2026 = [
         place: 'Эстафета Стара Бинарадка',
         fmt: 'эстафета 2х',
         coord: [53.561211, 49.951214],
-        reg: 'https://orgeo.ru/event/45603',
+        orgeo: 45603,
         endReg: '2025-08-29 17:00'
     },
     {
@@ -6171,7 +6171,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'классика',
         coord: [53.485538, 49.789925],
-        reg: 'https://orgeo.ru/event/45897',
+        orgeo: 45897,
         endReg: '2025-09-05 18:30'
     },
     {
@@ -6182,7 +6182,7 @@ let samaraEvents2026 = [
         place: 'Бинарадка',
         fmt: 'классика 30/40 мин, классика 40/50 мин',
         coord: [53.58622, 49.940063],
-        reg: 'https://orgeo.ru/event/45423',
+        orgeo: 45423,
         endReg: '2025-09-11 13:00',
         o_gps: 23390
     },
@@ -6192,7 +6192,7 @@ let samaraEvents2026 = [
         name: 'Ночное ориентирование на Мемориале Дмитрия Меляшинского 2025',
         place: 'Мемориал Меляшинского',
         coord: [53.583866, 49.937283],
-        reg: ['https://orgeo.ru/event/44759','https://orgeo.ru/event/46247'],
+        orgeo: [44759, 46247],
         endReg: '2025-09-11 20:00',
         bulletin: ['https://orgeo.ru/files/event/file/44759_afdaae085c.pdf','https://orgeo.ru/files/event/file/46247_880196a5c6.jpg']
     },
@@ -6203,7 +6203,7 @@ let samaraEvents2026 = [
         place: 'Парк Комсомольского района',
         fmt: 'спринт',
         coord: [53.481869, 49.465881],
-        reg: 'https://orgeo.ru/event/46282',
+        orgeo: 46282,
         endReg: '2025-09-17 22:00'
     },
     {
@@ -6212,7 +6212,7 @@ let samaraEvents2026 = [
         name: 'Кубок го Тольятти 2025 - 4й этап',
         place: 'Зеленовка - ЖигМоре шир просека -09',
         coord: [53.501007, 49.579086],
-        reg: 'https://orgeo.ru/event/46153',
+        orgeo: 46153,
         endReg: '2025-09-19 22:55'
     },
     {
@@ -6221,7 +6221,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию «Кросс-спринт» (0830011811Я) - 5 этап',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/46582',
+        orgeo: 46582,
         endReg: '2025-09-25 22:00'
     },
     {
@@ -6230,7 +6230,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Прибрежный, "Орленок"',
         coord: [53.480099, 49.883087],
-        reg: 'https://orgeo.ru/event/46523',
+        orgeo: 46523,
         endReg: '2025-09-26 17:00'
     },
     {
@@ -6239,7 +6239,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию «Кросс-спринт» (0830011811Я) - 6 этап',
         place: '6 этап, Ул.Революционная-м.Спортмастер',
         coord: [53.522263, 49.274986],
-        reg: 'https://orgeo.ru/event/46732',
+        orgeo: 46732,
         endReg: '2025-10-02 19:00'
     },
     {
@@ -6262,7 +6262,7 @@ let samaraEvents2026 = [
         place: '?', // !
         fmt: 'лонг - общий старт',
         coord: [53.45026, 50.115234],
-        reg: 'https://orgeo.ru/event/46688',
+        orgeo: 46688,
         endReg: '2025-10-03 19:15'
     },
     {
@@ -6271,7 +6271,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт 11.10.25',
         place: 'Барсук',
         coord: [53.307148, 50.209702],
-        reg: 'https://orgeo.ru/event/46912',
+        orgeo: 46912,
         endReg: '2025-10-10 12:00',
         bulletin: 'https://orgeo.ru/files/event/file/46912_739ca4205f.pdf'
     },
@@ -6281,7 +6281,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти - 7 этап',
         place: 'ПКиО Центрального р-на',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/46927',
+        orgeo: 46927,
         fmt: 'спринт',
         endReg: '2025-10-08 22:00'
     },
@@ -6291,7 +6291,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство го Тольятти',
         place: 'Узюковский бор, широкая просека',
         coord: [53.603622, 49.613991],
-        reg: 'https://orgeo.ru/event/46639',
+        orgeo: 46639,
         endReg: '2025-10-10 22:55'
     },
     {
@@ -6301,7 +6301,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         place: 'Автозаводский район, "Фанни Парк"',
         coord: [53.518375, 49.268059],
-        reg: 'https://orgeo.ru/event/47123',
+        orgeo: 47123,
         endReg: '2025-10-15 22:00'
     },
     {
@@ -6310,7 +6310,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2025 (1 этап)',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/47059',
+        orgeo: 47059,
         endReg: '2025-10-16 23:55'
     },
     {
@@ -6320,7 +6320,7 @@ let samaraEvents2026 = [
         name: 'Тренировочные сборы 21-25.10.2025',
         place: 'Радуга',
         coord: [53.475327, 49.791546],
-        reg: 'https://orgeo.ru/event/47032',
+        orgeo: 47032,
         endReg: '2025-10-12 23:55'
     },
     {
@@ -6329,7 +6329,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию (Дисциплина "Кросс-спринт") - 9 этап',
         place: 'ДДЮТ',
         coord: [53.499058, 49.29314],
-        reg: 'https://orgeo.ru/event/47276',
+        orgeo: 47276,
         endReg: '2025-10-22 22:00'
     },
     {
@@ -6338,7 +6338,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2025 (2 этап)',
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
-        reg: 'https://orgeo.ru/event/47314',
+        orgeo: 47314,
         endReg: '2025-10-23 23:55'
     },
     {
@@ -6347,7 +6347,7 @@ let samaraEvents2026 = [
         name: 'Старт "Памяти друзей"',
         place: 'Жиг-Море, Ловчий+',
         coord: [53.479736, 49.542271],
-        reg: 'https://orgeo.ru/event/47258',
+        orgeo: 47258,
         endReg: '2025-10-24 22:55',
         owner: 'AZIMUT'
     },
@@ -6357,7 +6357,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2025 (3 этап)',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/47445',
+        orgeo: 47445,
         endReg: '2025-10-30 23:55'
     },
     {
@@ -6367,7 +6367,7 @@ let samaraEvents2026 = [
         place: 'Дубки (ЛЭП)',
         fmt: 'выбор',
         coord: [53.285645, 50.224873],
-        reg: 'https://orgeo.ru/event/47372',
+        orgeo: 47372,
         endReg: '2025-11-02 23:50'
     },
     {
@@ -6378,7 +6378,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'старт парный рогейн',
         coord: [53.476105, 49.913956],
-        reg: 'https://orgeo.ru/event/47209',
+        orgeo: 47209,
         endReg: '2025-11-05 22:00'
     },
     {
@@ -6387,7 +6387,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2025 (4 этап)',
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
-        reg: 'https://orgeo.ru/event/47638',
+        orgeo: 47638,
         endReg: '2025-11-06 23:55'
     },
     {
@@ -6396,7 +6396,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2025 (финал + утеха)',
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
-        reg: 'https://orgeo.ru/event/47789',
+        orgeo: 47789,
         endReg: '2025-11-14 23:55'
     },
     {
@@ -6405,7 +6405,7 @@ let samaraEvents2026 = [
         name: 'Мемориал "Навалихиных"',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/47945',
+        orgeo: 47945,
         endReg: '2025-11-28 22:55',
         o_gps: 23925
     },
@@ -6415,7 +6415,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт Динамо 14.12.25',
         place: 'Динамо',
         coord: [53.367474, 50.213398],
-        reg: 'https://orgeo.ru/event/48412',
+        orgeo: 48412,
         endReg: '2025-12-12 23:55',
         o_gps: {
             'Длинная': 23963,
@@ -6429,7 +6429,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Мехзавод, пансионат',
         coord: [53.306572, 50.27475],
-        reg: 'https://orgeo.ru/event/48780',
+        orgeo: 48780,
         endReg: '2025-12-26 23:55'
     },
     {
@@ -6438,7 +6438,7 @@ let samaraEvents2026 = [
         name: 'На призы Деда Мороза',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/48802',
+        orgeo: 48802,
         endReg: '2025-12-29 08:00'
     },
     {
@@ -6447,7 +6447,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки, 1 этап',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/48836',
+        orgeo: 48836,
         endReg: '2026-01-01 23:55'
     },
     {
@@ -6457,7 +6457,7 @@ let samaraEvents2026 = [
         name: 'Кубок "Сокола"',
         place: 'Три горки',
         coord: [53.34586, 50.234463],
-        reg: 'https://orgeo.ru/event/48837',
+        orgeo: 48837,
         endReg: '2026-01-01 23:55',
         o_gps: 24018
     },
@@ -6467,7 +6467,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и первенство Самарской области',
         place: 'Мехзавод, пансионат',
         coord: [53.306572, 50.27475],
-        reg: 'https://orgeo.ru/event/49146',
+        orgeo: 49146,
         endReg: '2026-01-16 23:55'
     },
     {
@@ -6478,7 +6478,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: '2',
         coord: [53.498917, 49.296738],
-        reg: 'https://orgeo.ru/event/49147',
+        orgeo: 49147,
         endReg: '2026-01-16 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/49147_b2059eda07.pdf',
         o_gps: 24013
@@ -6489,7 +6489,7 @@ let samaraEvents2026 = [
         name: 'Кубок маркировки, 2 этап',
         place: 'Горелый хутор',
         coord: [53.332958, 50.256145],
-        reg: 'https://orgeo.ru/event/49033',
+        orgeo: 49033,
         endReg: '2026-01-30 23:55'
     },
     {
@@ -6497,7 +6497,7 @@ let samaraEvents2026 = [
         date: '2026-02-08',
         place: 'Загородный парк',
         coord: [53.227402, 50.172916],
-        reg: 'https://orgeo.ru/event/49856',
+        orgeo: 49856,
         endReg: '2026-02-06 23:00',
         name: 'Снежные парки',
         link: 'https://o-63.ru/data/2026/snezhnye-parki/',
@@ -6514,7 +6514,7 @@ let samaraEvents2026 = [
         date: '2026-02-15',
         place: '7a микрорайон',
         coord: [53.245911, 50.217983],
-        reg: 'https://orgeo.ru/event/50095',
+        orgeo: 50095,
         endReg: '2026-02-13 23:55',
         name: 'Снежные парки 2 этап',
         link: 'https://o-63.ru/data/2026/snezhnye-parki-2-etap/',
@@ -6534,7 +6534,7 @@ let samaraEvents2026 = [
         name: 'Снежные парки 3 этап',
         link: 'https://o-63.ru/data/2026/snezhnye-parki-3-etap/',
         res: 'https://t.me/TrainingoClub',
-        reg: 'https://orgeo.ru/event/50351',
+        orgeo: 50351,
         endReg: '2026-02-20 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/50351_24d2ca074d.pdf',
         map: 'park_gagarina',
@@ -6549,7 +6549,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         coord: [53.49015, 49.852936],
         link: 'https://o-63.ru/data/2026/chempionat-i-pervenstvo-g-o-samara-10/',
-        reg: 'https://orgeo.ru/event/50117',
+        orgeo: 50117,
         endReg: '2026-02-20 23:55',
         res: 'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-23_02_26.html?sportorg=1',
         map: 'pribrezhny',
@@ -6561,7 +6561,7 @@ let samaraEvents2026 = [
         name: 'Памяти Никиты Лукъянчикова',
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
-        reg: 'https://orgeo.ru/event/50471',
+        orgeo: 50471,
         endReg: '2026-02-28 10:00'
     },
     {
@@ -6571,7 +6571,7 @@ let samaraEvents2026 = [
         coord: [53.302944, 50.271255],
         name: 'тренирровочный старт',
         link: 'https://o-63.ru/data/2026/21067/',
-        reg: 'https://orgeo.ru/event/50764',
+        orgeo: 50764,
         endReg: '2026-03-06 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/50764_d1fbc94428.pdf',
         res: 'https://t.me/TrainingoClub',
@@ -6588,7 +6588,7 @@ let samaraEvents2026 = [
         name: 'Кубок го Тольятти 2026 - 1й этап',
         place: 'Ягодинский б., дорога на "Алые паруса" 5',
         coord: [53.572411, 49.038864],
-        reg: 'https://orgeo.ru/event/51499',
+        orgeo: 51499,
         endReg: '2026-04-10 22:55'
     },
     {
@@ -6597,7 +6597,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт"» (0830011811Я) - 1 этап',
         place: 'Автозаводский р-н, парк Победы(Юбилейн)',
         coord: [53.507938, 49.274986],
-        reg: 'https://orgeo.ru/event/51830',
+        orgeo: 51830,
         endReg: '2026-04-15 22:00'
     },
     {
@@ -6607,7 +6607,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'спринт',
         coord: [53.461861, 50.080116],
-        reg: 'https://orgeo.ru/event/51755',
+        orgeo: 51755,
         endReg: '2026-04-16 23:55'
     },
     {
@@ -6616,7 +6616,7 @@ let samaraEvents2026 = [
         name: 'Открытый смотр-конкурс Тольятти "Туристская мозаика". 4 этап "В мире ориентиров"',
         place: 'Комсомольский район, Детский парк',
         coord: [53.481529, 49.466305],
-        reg: 'https://orgeo.ru/event/52192',
+        orgeo: 52192,
         endReg: '2026-04-22 14:00'
     },
     {
@@ -6625,7 +6625,7 @@ let samaraEvents2026 = [
         name: '"Кубок парков-2026" Тольятти, дисциплина "Кросс-спринт", 2 этап',
         place: 'Музей истории техники',
         coord: [53.553555, 49.243401],
-        reg: 'https://orgeo.ru/event/52505',
+        orgeo: 52505,
         endReg: '2026-05-07 22:00',
         o_gps: {
             'Длинная': 24915,
@@ -6641,7 +6641,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'выбор, классика',
         coord: [53.483486, 49.949963],
-        reg: 'https://orgeo.ru/event/52507',
+        orgeo: 52507,
         endReg: '2026-05-08 23:55'
     },
     {
@@ -6651,7 +6651,7 @@ let samaraEvents2026 = [
         name: '"Солнечный ориентир - 2026"',
         place: 'МБУ детский сад №116 "Солнечный"',
         coord: [53.522884, 49.291542],
-        reg: 'https://orgeo.ru/event/52819',
+        orgeo: 52819,
         endReg: '2026-05-12 23:00'
     },
     {
@@ -6660,7 +6660,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство го Тольятти',
         place: 'Зеленовка, широкая просека',
         coord: [53.504608, 49.588985],
-        reg: 'https://orgeo.ru/event/52608',
+        orgeo: 52608,
         endReg: '2026-05-15 22:55'
     },
     {
@@ -6671,7 +6671,7 @@ let samaraEvents2026 = [
         place: 'Бинарадка',
         fmt: 'спринт, классика',
         coord: [53.562862, 49.961025],
-        reg: 'https://orgeo.ru/event/52895',
+        orgeo: 52895,
         endReg: '2026-05-21 12:00',
         o_gps: 25151
     },
@@ -6682,7 +6682,7 @@ let samaraEvents2026 = [
         name: 'УТС "ЛУКА-2026"',
         place: 'ЛУКА',
         coord: [53.475315, 49.791512],
-        reg: 'https://orgeo.ru/event/50289',
+        orgeo: 50289,
         endReg: '2026-05-24 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/50289_7a268ada07.pdf'
     },
@@ -6695,7 +6695,7 @@ let samaraEvents2026 = [
         coord: [53.475082, 49.79174],
         name: 'ЛУКА 2026',
         link: 'https://o-63.ru/data/2026/luka-2026/',
-        reg: 'https://orgeo.ru/event/info/50315',
+        orgeo: 50315,
         endReg: '2026-05-24 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/50315_01019be070.pdf',
         owner: [
@@ -6710,7 +6710,7 @@ let samaraEvents2026 = [
         name: 'ЛУКА 2026. Ночное ориентирование',
         place: 'Лука',
         coord: [53.473446, 49.794735],
-        reg: 'https://orgeo.ru/event/52740',
+        orgeo: 52740,
         endReg: '2026-05-25 07:00'
     },
     {
@@ -6720,7 +6720,7 @@ let samaraEvents2026 = [
         name: 'Технический сбор КСО "Жигули"',
         place: 'Самара',
         coord: [53.504681, 49.589077],
-        reg: 'https://orgeo.ru/event/53345',
+        orgeo: 53345,
         endReg: '2026-05-29 18:00'
     },
     {
@@ -6730,7 +6730,7 @@ let samaraEvents2026 = [
         name: 'тренировка азимута',
         place: '135 км',
         coord: [53.476089, 49.91354],
-        reg: 'https://orgeo.ru/event/53490',
+        orgeo: 53490,
         endReg: '2026-06-10 00:00'
     },
     {
@@ -6739,7 +6739,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 3 этап',
         place: '"Эко-парк" п.Шлюзовой',
         coord: [53.467968, 49.540718],
-        reg: 'https://orgeo.ru/event/53233',
+        orgeo: 53233,
         endReg: '2026-06-04 22:00'
     },
     {
@@ -6748,7 +6748,7 @@ let samaraEvents2026 = [
         name: 'Кубок го Тольятти 2026 - 2й этап',
         place: '3 Озера, центр',
         coord: [53.503101, 49.508339],
-        reg: 'https://orgeo.ru/event/53297',
+        orgeo: 53297,
         endReg: '2026-06-06 12:55'
     },
     {
@@ -6758,7 +6758,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство Самарской области (кросс-многодневный)',
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
-        reg: 'https://orgeo.ru/event/53427',
+        orgeo: 53427,
         endReg: '2026-06-11 22:55'
     },
     {
@@ -6767,7 +6767,7 @@ let samaraEvents2026 = [
         name: 'Кубок памяти Андрея Рожнова по спортивному ориентированию',
         place: 'Самара',
         coord: [53.505928, 50.073593],
-        reg: 'https://orgeo.ru/event/53489',
+        orgeo: 53489,
         endReg: '2026-06-18 23:55'
     },
     {
@@ -6776,7 +6776,7 @@ let samaraEvents2026 = [
         name: 'День здоровья "Лабиринт ориентирования"',
         place: '93 школа',
         coord: [53.544567, 49.365345],
-        reg: 'https://orgeo.ru/event/24062026',
+        orgeo: 24062026,
         endReg: '2026-06-23 14:00'
     },
     {
@@ -6787,7 +6787,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         fmt: 'классика, многодневный',
         coord: [53.485744, 49.796169],
-        reg: 'https://orgeo.ru/event/53702',
+        orgeo: 53702,
         endReg: '2026-06-25 19:00'
     },
     {
@@ -6796,7 +6796,7 @@ let samaraEvents2026 = [
         name: 'Соревнования по спортивному ориентированию и туризму',
         place: 'Тольятти',
         coord: [53.517994, 49.687702],
-        reg: 'https://orgeo.ru/event/54144',
+        orgeo: 54144,
         endReg: '2026-07-17 08:00'
     },
     {
@@ -6806,7 +6806,7 @@ let samaraEvents2026 = [
         place: '3 Озера',
         fmt: 'классика - общий старт',
         coord: [53.502945, 49.513428],
-        reg: 'https://orgeo.ru/event/54673',
+        orgeo: 54673,
         endReg: '2026-08-20 01:00'
     },
     {
@@ -6815,7 +6815,7 @@ let samaraEvents2026 = [
         name: 'Чемпионат и Первенство го Тольятти 2026',
         place: '989 км трасса М5-Урал',
         coord: [53.512646, 49.715641],
-        reg: 'https://orgeo.ru/event/54531',
+        orgeo: 54531,
         endReg: '2026-08-20 22:55'
     },
     {
@@ -6825,7 +6825,7 @@ let samaraEvents2026 = [
         place: '151 км, Жилгородок',
         fmt: 'эстафета 2х',
         coord: [53.438683, 50.121212],
-        reg: 'https://orgeo.ru/event/54568',
+        orgeo: 54568,
         endReg: '2026-08-20 23:55'
     },
     {
@@ -6835,7 +6835,7 @@ let samaraEvents2026 = [
         place: 'Автозаводской р-н, Парк Победы',
         fmt: 'спринт - общий старт',
         coord: [53.510731, 49.418667],
-        reg: 'https://orgeo.ru/event/55072',
+        orgeo: 55072,
         endReg: '2026-09-05 10:00'
     },
     {
@@ -6845,7 +6845,7 @@ let samaraEvents2026 = [
         place: 'КУПРИНКА',
         fmt: 'классика',
         coord: [53.469711, 49.767296],
-        reg: 'https://orgeo.ru/event/54943',
+        orgeo: 54943,
         endReg: '2026-09-04 23:55'
     },
     {
@@ -6856,7 +6856,7 @@ let samaraEvents2026 = [
         place: 'Бинарадка МДМ',
         fmt: 'классика 30/40 мин, классика 40/50 мин',
         coord: [53.584137, 49.92683],
-        reg: 'https://orgeo.ru/event/54718',
+        orgeo: 54718,
         endReg: '2026-09-10 23:00',
         o_gps: {
             '12-1': 25932,
@@ -6871,7 +6871,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 4 этап',
         place: 'Парк культуры и отдыха Комсомольского р',
         coord: [53.480892, 49.464111],
-        reg: 'https://orgeo.ru/event/55188',
+        orgeo: 55188,
         endReg: '2026-09-18 17:00'
     },
     {
@@ -6880,7 +6880,7 @@ let samaraEvents2026 = [
         name: 'Кубок го Тольятти 2026 - 4й этап ("Марафон-Тольятти")',
         place: 'Узюковский бор, широкая просека',
         coord: [53.603622, 49.613991],
-        reg: 'https://orgeo.ru/event/55247',
+        orgeo: 55247,
         endReg: '2026-09-19 16:00',
         o_gps: {
             '1': 25998,
@@ -6894,7 +6894,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 5 этап',
         place: 'Парк Победы',
         coord: [53.513378, 49.27652],
-        reg: 'https://orgeo.ru/event/55525',
+        orgeo: 55525,
         endReg: '2026-09-25 18:00'
     },
     {
@@ -6904,7 +6904,7 @@ let samaraEvents2026 = [
         place: 'ж/д станция им. Валерия Грушина',
         fmt: 'лонг',
         coord: [53.476105, 49.913956],
-        reg: 'https://orgeo.ru/event/55544',
+        orgeo: 55544,
         endReg: '2026-09-25 23:55'
     },
     {
@@ -6913,7 +6913,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 6 этап',
         place: 'сквер Спасо‑-Преображенского собора',
         coord: [53.521847, 49.276001],
-        reg: 'https://orgeo.ru/event/55709',
+        orgeo: 55709,
         endReg: '2026-10-02 18:00'
     },
     {
@@ -6922,7 +6922,7 @@ let samaraEvents2026 = [
         name: 'Старт "Памяти друзей"',
         place: 'ст жд Канал - Жиг-Море',
         coord: [53.477886, 49.629444],
-        reg: 'https://orgeo.ru/event/55683',
+        orgeo: 55683,
         endReg: '2026-10-03 08:00',
         owner: 'AZIMUT'
     },
@@ -6932,7 +6932,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 7 этап',
         place: 'парк «Центральный',
         coord: [53.511036, 49.418346],
-        reg: 'https://orgeo.ru/event/55905',
+        orgeo: 55905,
         endReg: '2026-10-09 18:00'
     },
     {
@@ -6942,7 +6942,7 @@ let samaraEvents2026 = [
         place: 'БАРСУК',
         fmt: 'лонг - общий старт',
         coord: [53.315647, 50.212765],
-        reg: 'https://orgeo.ru/event/55955',
+        orgeo: 55955,
         endReg: '2026-10-09 17:00'
     },
     {
@@ -6951,7 +6951,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 8 этап',
         place: 'Тольятти',
         coord: [53.516205, 49.268471],
-        reg: 'https://orgeo.ru/event/56097',
+        orgeo: 56097,
         endReg: '2026-10-16 17:00'
     },
     {
@@ -6960,7 +6960,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2026 (1 этап)',
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
-        reg: 'https://orgeo.ru/event/56080',
+        orgeo: 56080,
         endReg: '2026-10-15 23:55',
         bulletin: 'https://parkcup.ru/etapinfo/41-kubok-parkov-samary-2026-1-i-etap.html'
     },
@@ -6970,7 +6970,7 @@ let samaraEvents2026 = [
         name: 'Тренировочный старт Курумоч (верх)',
         place: 'Самара',
         coord: [53.448914, 50.09713],
-        reg: 'https://orgeo.ru/event/56263',
+        orgeo: 56263,
         endReg: '2026-10-21 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/56263_0a0cc38c39.pdf'
     },
@@ -6980,7 +6980,7 @@ let samaraEvents2026 = [
         name: 'Кубок Тольятти по спортивному ориентированию "Кросс-спринт" - 9 этап',
         place: 'Лыжная база — "Лада парк"',
         coord: [53.500023, 49.301273],
-        reg: 'https://orgeo.ru/event/56261',
+        orgeo: 56261,
         endReg: '2026-10-23 17:00'
     },
     {
@@ -6989,7 +6989,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2026 (2 этап)',
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
-        reg: 'https://orgeo.ru/event/56293',
+        orgeo: 56293,
         endReg: '2026-10-22 23:55',
         bulletin: 'https://parkcup.ru/news/58-kubok-parkov-samary-2026.html'
     },
@@ -6999,7 +6999,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2026 (3 этап)',
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
-        reg: 'https://orgeo.ru/event/56420',
+        orgeo: 56420,
         endReg: '2026-10-29 23:55',
         bulletin: 'https://parkcup.ru/news/58-kubok-parkov-samary-2026.html'
     },
@@ -7010,7 +7010,7 @@ let samaraEvents2026 = [
         place: 'Дубки (ЛЭП)',
         fmt: 'выбор',
         coord: [53.285645, 50.224873],
-        reg: 'https://orgeo.ru/event/56469',
+        orgeo: 56469,
         endReg: '2026-11-02 23:55'
     },
     {
@@ -7021,7 +7021,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         fmt: 'старт парный рогейн',
         coord: [53.483692, 49.847881],
-        reg: 'https://orgeo.ru/event/56252',
+        orgeo: 56252,
         endReg: '2026-11-04 21:00'
     },
     {
@@ -7030,7 +7030,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2026 (4 этап)',
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
-        reg: 'https://orgeo.ru/event/56619',
+        orgeo: 56619,
         endReg: '2026-11-05 23:55'
     },
     {
@@ -7039,7 +7039,7 @@ let samaraEvents2026 = [
         name: 'Кубок Парков Самары - 2026 (Финал - доп. заявка на Утеху)',
         place: 'Лесопарк 60-летия Советской Власти МШ',
         coord: [53.264217, 50.246651],
-        reg: 'https://orgeo.ru/event/56810',
+        orgeo: 56810,
         endReg: '2026-11-13 23:55'
     },
     {
@@ -7048,7 +7048,7 @@ let samaraEvents2026 = [
         name: 'Мемориал "Навалихиных"',
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
-        reg: 'https://orgeo.ru/event/56990',
+        orgeo: 56990,
         endReg: '2026-11-28 08:00'
     },
     {
@@ -7057,7 +7057,7 @@ let samaraEvents2026 = [
         name: 'Снежный спринт тур 1 этап',
         place: '1 этап ССТ',
         coord: [53.488274, 49.847813],
-        reg: 'https://orgeo.ru/event/57310',
+        orgeo: 57310,
         endReg: '2026-12-11 23:55',
         start: '?'
     }

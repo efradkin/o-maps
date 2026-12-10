@@ -7,7 +7,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-комбинация",
         coord: [55.772515, 37.936149],
-        reg: "https://orgeo.ru/event/48519",
+        orgeo: 48519,
         endReg: "2026-01-01 21:00",
         photo: "https://vk.com/albums-78257998",
         owner: "CLEVER_MSK",
@@ -21,7 +21,7 @@ let mskEvents2026 = [
         place: "Город Москва",
         type: "ROGAINE",
         coord: [55.751095, 37.616844],
-        reg: "https://orgeo.ru/event/47967",
+        orgeo: 47967,
         endReg: "2026-01-03 23:55"
     },
     {
@@ -31,7 +31,7 @@ let mskEvents2026 = [
         place: "Раменское, ул. Советская д.36",
         type: "ORIENT",
         coord: [55.569538, 38.228806],
-        reg: "https://orgeo.ru/event/49065",
+        orgeo: 49065,
         endReg: "2026-01-09 21:00"
     },
     {
@@ -42,7 +42,7 @@ let mskEvents2026 = [
         place: "Усадьба Братцево",
         type: "ORIENT",
         coord: [55.848381, 37.400581],
-        reg: "https://orgeo.ru/event/48993",
+        orgeo: 48993,
         bulletin: "https://docs.google.com/document/d/1hxeUdEbzK8K3hJMXTALPfNln0gvhg0Ksso3N8g4AJic/edit?usp=sharing",
         map: 'bratsevo_2026'
     },
@@ -55,7 +55,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.628707, 37.541171],
-        reg: "https://orgeo.ru/event/48823",
+        orgeo: 48823,
         endReg: "2026-01-10 21:00",
         owner: "CLEVER_MSK",
         map: 'big_bitsa_2024'
@@ -79,7 +79,7 @@ let mskEvents2026 = [
         place: "Образовательный комплекс \"Запад\"",
         type: "ORIENT",
         coord: [55.738667, 37.394268],
-        reg: "https://orgeo.ru/event/48892",
+        orgeo: 48892,
         endReg: "2026-01-14 23:55",
         bulletin: "https://docs.google.com/document/d/1XK39tm0RneaAP_OwYtMqlhcgYKxA7yIj-OAtWdDI6sI/edit?usp=sharing"
     },
@@ -92,7 +92,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.77966, 37.445883],
-        reg: "https://orgeo.ru/event/49084",
+        orgeo: 49084,
         endReg: "2026-01-17 21:00",
         owner: "CLEVER_MSK",
         map: '20210529_930'
@@ -105,7 +105,7 @@ let mskEvents2026 = [
         place: "Усадьба Михалково",
         type: "ORIENT",
         coord: [55.842392, 37.521034],
-        reg: "https://orgeo.ru/event/49340",
+        orgeo: 49340,
         bulletin: "https://docs.google.com/document/d/1vyLrnOS8VbzIX2tsoWv7IHqTKBlztoC8fY1SljWb6ZQ/edit?usp=sharing"
     },
     {
@@ -128,7 +128,7 @@ let mskEvents2026 = [
         place: "Площадки около м. Битцевский парк",
         type: "ORIENT",
         coord: [55.599751, 37.553661],
-        reg: "https://orgeo.ru/event/49268",
+        orgeo: 49268,
         endReg: "2026-01-21 23:55",
         bulletin: "https://docs.google.com/document/d/18PaRIMNF6Dpol907a0-RoBziWxNWuX5ZPYj80CkjMw0/edit?usp=sharing"
     },
@@ -152,7 +152,7 @@ let mskEvents2026 = [
         place: "Головинский канал",
         type: "ORIENT",
         coord: [55.845081, 37.507412],
-        reg: "https://orgeo.ru/event/49515",
+        orgeo: 49515,
         bulletin: "https://docs.google.com/document/d/1o0jIJDQEay1ebk4PQOAUbLRKzoTuKqDbBMOZ_BNWSzM/edit?usp=sharing"
     },
     {
@@ -173,7 +173,7 @@ let mskEvents2026 = [
         name: "Радиалка. Лыжынг&Трейл",
         place: "Воскресенский",
         type: "SKI",
-        reg: "https://orgeo.ru/event/48971"
+        orgeo: 48971
     },
     {
         id: 'MSK_20260201_1',
@@ -196,7 +196,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ эст. 4 этапа",
         coord: [55.652843, 37.779896],
-        reg: "https://orgeo.ru/event/49521",
+        orgeo: 49521,
         endReg: "2026-02-05 23:55",
         owner: "CLEVER_MSK",
         map: 'marino_ski_2026'
@@ -210,7 +210,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-спринт",
         coord: [55.769496, 37.935015],
-        reg: "https://orgeo.ru/event/49705",
+        orgeo: 49705,
         endReg: "2026-02-06 21:00"
     },
     {
@@ -235,7 +235,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.631605, 37.742981],
-        reg: "https://orgeo.ru/event/49701",
+        orgeo: 49701,
         endReg: "2026-02-07 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         owner: "CLEVER_MSK"
@@ -249,7 +249,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-спринт",
         coord: [55.738855, 37.394],
-        reg: "https://orgeo.ru/event/winter26",
+        orgeo: "winter26",
         endReg: '2026-02-05 23:55',
         bulletin: 'https://docs.google.com/document/d/1ReqFJA8otxejMYvulrm0R8c9HzVSKDu5dHiiIXsJrAY/edit?tab=t.0',
         map: '20210531_872'
@@ -263,7 +263,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-Классика",
         coord: [55.769496, 37.935015],
-        reg: "https://orgeo.ru/event/49987",
+        orgeo: 49987,
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
     {
@@ -273,7 +273,7 @@ let mskEvents2026 = [
         place: "Волжская LIFE",
         type: "ORIENT",
         coord: [55.696495, 37.744427],
-        reg: "https://orgeo.ru/event/50002",
+        orgeo: 50002,
         endReg: "2026-02-13 12:00"
     },
     {
@@ -282,7 +282,7 @@ let mskEvents2026 = [
         name: "Лыжный Компот-рогейн 2026",
         place: 'Костино',
         type: ['ROGAINE','SKI'],
-        reg: "https://orgeo.ru/event/48983",
+        orgeo: 48983,
         coord: [56.2851064, 37.7760601],
         link: 'https://x-lite.run/ski2026',
         bulletin: 'https://docs.google.com/document/d/1KqK6JzwPShUVaSDSP0v056xVP_bF13eQCfgd6YIzX1g/edit',
@@ -301,7 +301,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.709211, 37.477354],
-        reg: "https://orgeo.ru/event/49703",
+        orgeo: 49703,
         endReg: "2026-02-14 21:00",
         owner: "CLEVER_MSK",
         map: 'matveevskoe_2023'
@@ -315,7 +315,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-спринт",
         coord: [55.652843, 37.779896],
-        reg: "https://orgeo.ru/event/50147",
+        orgeo: 50147,
         endReg: "2026-02-20 15:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'marino_ski_2026'
@@ -329,7 +329,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.631605, 37.742981],
-        reg: "https://orgeo.ru/event/50186",
+        orgeo: 50186,
         endReg: "2026-02-20 21:00"
     },
     {
@@ -341,7 +341,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.855258, 37.485581],
-        reg: "https://orgeo.ru/event/50187",
+        orgeo: 50187,
         endReg: "2026-02-21 21:00",
         map: '20250404_210'
     },
@@ -357,7 +357,7 @@ let mskEvents2026 = [
         place: "Десятка!",
         type: "ORIENT",
         coord: [55.927929, 38.062904],
-        reg: "https://orgeo.ru/event/50284",
+        orgeo: 50284,
         endReg: "2026-02-20 21:00"
     },
     {
@@ -369,7 +369,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.611174, 37.761518],
-        reg: "https://orgeo.ru/event/50188",
+        orgeo: 50188,
         endReg: "2026-02-22 21:00",
         map: 'shmelevka_2026'
     },
@@ -380,7 +380,7 @@ let mskEvents2026 = [
         place: "озеро Пионер",
         type: "ORIENT",
         coord: [55.567799, 38.238636],
-        reg: "https://orgeo.ru/event/49984",
+        orgeo: 49984,
         endReg: "2026-02-20 23:55"
     },
     {
@@ -391,7 +391,7 @@ let mskEvents2026 = [
         place: "Бабушкинский парк",
         type: "ORIENT",
         coord: [55.873123, 37.654099],
-        reg: "https://orgeo.ru/event/50260",
+        orgeo: 50260,
         bulletin: "https://docs.google.com/document/d/1dUU3x-Sy-BVIww-7ak6MCI5lviOff3GR-Ean1QFTvLg/edit?usp=sharing"
     },
     {
@@ -403,7 +403,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.706536, 37.464763],
-        reg: "https://orgeo.ru/event/50355",
+        orgeo: 50355,
         endReg: "2026-02-27 21:00",
         map: 'matveevskoe_2023'
     },
@@ -416,7 +416,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.709654, 37.404053],
-        reg: "https://orgeo.ru/event/50356",
+        orgeo: 50356,
         endReg: "2026-02-28 21:00"
     },
     {
@@ -425,7 +425,7 @@ let mskEvents2026 = [
         date: "2026-03-01",
         name: "XXXVIII МССИ",
         place: "Кунцево",
-        reg: "https://orgeo.ru/event/49865",
+        orgeo: 49865,
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.738855, 37.394],
@@ -439,7 +439,7 @@ let mskEvents2026 = [
         date: "2026-03-01",
         name: "Рогейн Супремус",
         place: "Кунцево",
-        reg: "https://orgeo.ru/event/49864",
+        orgeo: 49864,
         type: "ROGAINE",
         fmt: "лыжный рогейн",
         coord: [55.738855, 37.394],
@@ -455,7 +455,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "спринт",
         coord: [55.797916, 37.072891],
-        reg: "https://orgeo.ru/event/50569",
+        orgeo: 50569,
         endReg: "2026-02-28 12:00"
     },
     {
@@ -466,7 +466,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "общий старт",
         coord: [55.738716, 37.393753],
-        reg: "https://orgeo.ru/event/49862",
+        orgeo: 49862,
         endReg: "2026-02-26 23:55"
     },
     {
@@ -477,7 +477,7 @@ let mskEvents2026 = [
         place: "Сквер Жадова",
         type: "ORIENT",
         coord: [55.800571, 37.470631],
-        reg: "https://orgeo.ru/event/50607",
+        orgeo: 50607,
         bulletin: "https://docs.google.com/document/d/1rcQo-LJFMibEPOrKd0S7y8wl_A6od6cXHaJHa16a4KE/edit?usp=sharing"
     },
     {
@@ -489,7 +489,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.634823, 37.591284],
-        reg: "https://orgeo.ru/event/50357",
+        orgeo: 50357,
         endReg: "2026-03-06 21:00",
         map: '20210104_340'
     },
@@ -501,7 +501,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.631605, 37.742981],
-        reg: "https://orgeo.ru/event/50446",
+        orgeo: 50446,
         endReg: "2026-03-07 20:45",
         owner: "CLEVER_MSK"
     },
@@ -514,7 +514,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.765845, 37.478984],
-        reg: "https://orgeo.ru/event/50358",
+        orgeo: 50358,
         endReg: "2026-03-08 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20230130_202'
@@ -528,7 +528,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.638671, 37.617155],
-        reg: "https://orgeo.ru/event/50359",
+        orgeo: 50359,
         endReg: "2026-03-13 21:45"
     },
     {
@@ -538,7 +538,7 @@ let mskEvents2026 = [
         place: "лесопарк \"Шишкин лес\", лыжная база",
         type: "ORIENT",
         coord: [55.797916, 37.072891],
-        reg: "https://orgeo.ru/event/50845",
+        orgeo: 50845,
         endReg: "2026-03-10 23:55"
     },
     {
@@ -561,7 +561,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.654224, 37.749783],
-        reg: "https://orgeo.ru/event/50360",
+        orgeo: 50360,
         endReg: "2026-03-14 21:00",
         map: 'new_marino_2026'
     },
@@ -572,7 +572,7 @@ let mskEvents2026 = [
         place: "Чернавка (Свободы - Народное Имение)",
         type: "ORIENT",
         coord: [55.576401, 38.230873],
-        reg: "https://orgeo.ru/event/50952",
+        orgeo: 50952,
         endReg: "2026-03-14 18:00"
     },
     {
@@ -584,7 +584,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-long (City Race)",
         coord: [55.650279, 37.739296],
-        reg: "https://orgeo.ru/event/50361",
+        orgeo: 50361,
         endReg: "2026-03-21 14:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20250403_647'
@@ -598,7 +598,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.618533, 37.530857],
-        reg: "https://orgeo.ru/event/50362",
+        orgeo: 50362,
         endReg: "2026-03-21 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'big_bitsa_2024'
@@ -611,7 +611,7 @@ let mskEvents2026 = [
         place: "Ландшафтный парк Митино", // !
         type: "ORIENT",
         coord: [55.835155, 37.382748],
-        reg: "https://orgeo.ru/event/51151",
+        orgeo: 51151,
         bulletin: "https://docs.google.com/document/d/16iaXjy6Wpzve7aQro0i4nzFveYDbhooApN2Bswc7haY/edit?usp=sharing"
     },
     {
@@ -623,7 +623,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.89656, 37.656209],
-        reg: "https://orgeo.ru/event/50363",
+        orgeo: 50363,
         endReg: "2026-03-27 21:00",
         map: 'medvedkovo_2024'
     },
@@ -636,7 +636,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.598837, 37.744504],
-        reg: "https://orgeo.ru/event/50364",
+        orgeo: 50364,
         endReg: "2026-03-28 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'shmelevka_2026'
@@ -667,7 +667,7 @@ let mskEvents2026 = [
         place: "Медик, лес",
         type: "ORIENT",
         coord: [55.742592, 37.386433],
-        reg: "https://orgeo.ru/event/51475",
+        orgeo: 51475,
         endReg: "2026-03-31 23:55",
         bulletin: "https://orgeo.ru/files/event/file/51475_3c645d5997.docx"
     },
@@ -677,7 +677,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Кузьминки",
-        reg: "https://orgeo.ru/event/48489",
+        orgeo: 48489,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.689663, 37.819153],
@@ -691,7 +691,7 @@ let mskEvents2026 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: ["https://orgeo.ru/event/51433", "https://orgeo.ru/event/51586"],
+        orgeo: [51433, 51586],
         endReg: "2026-04-03 11:00"
     },
     {
@@ -703,7 +703,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт (City Race)",
         coord: [55.638538, 37.735537],
-        reg: "https://orgeo.ru/event/50365",
+        orgeo: 50365,
         endReg: "2026-04-03 21:00"
     },
     {
@@ -712,7 +712,7 @@ let mskEvents2026 = [
         date: "2026-04-04",
         name: "Open Band Нокаут Спринт",
         place: "м. Новокузнецкая",
-        reg: "https://orgeo.ru/event/50821",
+        orgeo: 50821,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.742275, 37.629002],
@@ -727,7 +727,7 @@ let mskEvents2026 = [
         place: "Мега Белая Дача",
         type: "INDOOR",
         coord: [55.656368, 37.84515],
-        reg: "https://orgeo.ru/event/50819",
+        orgeo: 50819,
         bulletin: "https://docs.google.com/document/d/1_jzZs6Sv3zshjP0MKLynoqy2ZZpjDzvmhs2XfFzBSuQ/edit?tab=t.0"
     },
     {
@@ -738,7 +738,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.611174, 37.761518],
-        reg: "https://orgeo.ru/event/50447",
+        orgeo: 50447,
         endReg: "2026-04-04 18:00",
         owner: "CLEVER_MSK"
     },
@@ -748,7 +748,7 @@ let mskEvents2026 = [
         name: "Весеннее первенство О-Кунцево",
         start: 'O_KUNTSEVO',
         place: "Кунцево",
-        reg: "https://orgeo.ru/event/48980",
+        orgeo: 48980,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.738855, 37.394],
@@ -762,7 +762,7 @@ let mskEvents2026 = [
         date: "2026-04-05",
         name: "Open Band Нокаут Спринт",
         place: "м. Новокузнецкая",
-        reg: "https://orgeo.ru/event/50823",
+        orgeo: 50823,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.742275, 37.629002],
@@ -777,7 +777,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: ["https://orgeo.ru/event/51528", "https://orgeo.ru/event/51660"],
+        orgeo: [51528, 51660],
         endReg: "2026-04-04 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -787,7 +787,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Кузьминки",
-        reg: "https://orgeo.ru/event/48490",
+        orgeo: 48490,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.689663, 37.819153],
@@ -800,7 +800,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Белая Дача",
-        reg: "https://orgeo.ru/event/48491",
+        orgeo: 48491,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.674133, 37.848701],
@@ -815,7 +815,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.688923, 37.800564],
-        reg: ["https://orgeo.ru/event/51346", "https://orgeo.ru/event/51446"],
+        orgeo: [51346, 51446],
         bulletin: "https://orgeo.ru/files/event/file/51446_e290db9240.pdf",
         endReg: "2026-04-08 23:50"
     },
@@ -827,7 +827,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "City Race",
         coord: [55.74573, 37.619607],
-        reg: "https://orgeo.ru/event/50744",
+        orgeo: 50744,
         endReg: "2026-04-10 21:00",
         owner: "CLEVER_MSK"
     },
@@ -848,7 +848,7 @@ let mskEvents2026 = [
         place: "Битцевский лес",
         type: "ORIENT",
         coord: [55.647491, 37.56897],
-        reg: "https://orgeo.ru/event/51205",
+        orgeo: 51205,
         endReg: "2026-04-09 23:55"
     },
     {
@@ -858,7 +858,7 @@ let mskEvents2026 = [
         place: "Ленинский проспект, 137к2",
         type: "ORIENT",
         coord: [55.642334, 37.475334],
-        reg: "https://orgeo.ru/event/51672",
+        orgeo: 51672,
         endReg: "2026-04-09 23:55",
         bulletin: "https://docs.google.com/document/d/1P46PuvgpEUD9uhOLCFQV-nUistPO8DRdJLE6uax8Ync/edit?usp=sharing"
     },
@@ -869,7 +869,7 @@ let mskEvents2026 = [
         place: "Город Москва",
         type: "ROGAINE",
         coord: [55.751095, 37.616844],
-        reg: "https://orgeo.ru/event/49255",
+        orgeo: 49255,
         endReg: "2026-04-10 00:00"
     },
     {
@@ -879,7 +879,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: ["https://orgeo.ru/event/51574", "https://orgeo.ru/event/51925"],
+        orgeo: [51574, 51925],
         endReg: "2026-04-11 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -889,7 +889,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Белая Дача",
-        reg: "https://orgeo.ru/event/48492",
+        orgeo: 48492,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.674133, 37.848701],
@@ -902,7 +902,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Рублёво-восток",
-        reg: "https://orgeo.ru/event/51869",
+        orgeo: 51869,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.773251, 37.377041],
@@ -917,7 +917,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.77261, 37.377436],
-        reg: "https://orgeo.ru/event/51914",
+        orgeo: 51914,
         endReg: "2026-04-17 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'rublevo_2005'
@@ -931,7 +931,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт-общ. старт (нокаут)",
         coord: [55.731434, 37.502483],
-        reg: "https://orgeo.ru/event/51875",
+        orgeo: 51875,
         endReg: "2026-04-16 23:55",
         bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
     },
@@ -942,7 +942,7 @@ let mskEvents2026 = [
         place: "Музей-заповедник «Абрамцево",
         type: "ORIENT",
         coord: [56.234386, 37.96685],
-        reg: "https://orgeo.ru/event/51506",
+        orgeo: 51506,
         endReg: "2026-04-16 23:55"
     },
     {
@@ -952,7 +952,7 @@ let mskEvents2026 = [
         place: "Авсюнино",
         type: "ORIENT",
         coord: [55.561607, 39.111683],
-        reg: "https://orgeo.ru/event/51892",
+        orgeo: 51892,
         o_gps: 24803
     },
     {
@@ -974,7 +974,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        reg: "https://orgeo.ru/event/51273",
+        orgeo: 51273,
         endReg: "2026-04-18 21:00",
         map: '20230130_140'
     },
@@ -985,7 +985,7 @@ let mskEvents2026 = [
         place: "Лесопарк Чёрная речка",
         type: "ORIENT",
         coord: [56.738514, 37.176743],
-        reg: "https://orgeo.ru/event/51934",
+        orgeo: 51934,
         endReg: "2026-04-17 21:00"
     },
     {
@@ -995,7 +995,7 @@ let mskEvents2026 = [
         place: "Спасопесковская площадь",
         type: "ORIENT",
         coord: [55.750114, 37.587555],
-        reg: "https://orgeo.ru/event/51876",
+        orgeo: 51876,
         endReg: "2026-04-16 23:55",
         bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
     },
@@ -1007,7 +1007,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "общий старт",
         coord: [55.601383, 37.906788],
-        reg: "https://orgeo.ru/event/51559",
+        orgeo: 51559,
         endReg: "2026-04-17 20:00",
         bulletin: "https://forestadventure.ru/retrogaine-inf/",
         o_gps: 24788
@@ -1019,7 +1019,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: ["https://orgeo.ru/event/51576", "https://orgeo.ru/event/52149"],
+        orgeo: [51576, 52149],
         endReg: "2026-04-18 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -1029,7 +1029,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Рублёво-запад",
-        reg: "https://orgeo.ru/event/51871",
+        orgeo: 51871,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
@@ -1041,7 +1041,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Рублёво-запад",
-        reg: "https://orgeo.ru/event/51872",
+        orgeo: 51872,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
@@ -1096,7 +1096,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/52145",
+        orgeo: 52145,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
@@ -1122,7 +1122,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
-        reg: "https://orgeo.ru/event/51924",
+        orgeo: 51924,
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
     },
@@ -1145,7 +1145,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
-        reg: "https://orgeo.ru/event/51924",
+        orgeo: 51924,
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
     },
@@ -1156,7 +1156,7 @@ let mskEvents2026 = [
         place: "Минеево",
         type: "VELO",
         coord: [56.254971, 37.558743],
-        reg: "https://orgeo.ru/event/52393",
+        orgeo: 52393,
         endReg: "2026-04-30 23:55",
         bulletin: "https://docs.google.com/document/d/1PEYCct2K7BsewQyDmMUk6W8CJDTKcDqCobDUiIK-bx4/edit?usp=sharing"
     },
@@ -1178,7 +1178,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.619881, 37.580688],
-        reg: "https://orgeo.ru/event/51924",
+        orgeo: 51924,
         endReg: "2026-04-28 23:55",
         owner: "FSO_MSK"
     },
@@ -1189,7 +1189,7 @@ let mskEvents2026 = [
         place: "оз. Гидра",
         type: "ORIENT",
         coord: [55.565109, 38.182732],
-        reg: "https://orgeo.ru/event/52431",
+        orgeo: 52431,
         endReg: "2026-05-01"
     },
     {
@@ -1198,7 +1198,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Кузьминки",
-        reg: "https://orgeo.ru/event/52389",
+        orgeo: 52389,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.693329, 37.772224],
@@ -1211,7 +1211,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Покровское-Стрешнево",
-        reg: "https://orgeo.ru/event/52367",
+        orgeo: 52367,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
@@ -1227,7 +1227,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.674133, 37.848701],
-        reg: "https://orgeo.ru/event/52161",
+        orgeo: 52161,
         endReg: "2026-05-08 22:00",
         map: '20210103_183'
     },
@@ -1238,7 +1238,7 @@ let mskEvents2026 = [
         place: "ОКЦ \"Моссовет\", ул. Новокосинская, 12",
         type: "ORIENT",
         coord: [55.737576, 37.856182],
-        reg: "https://orgeo.ru/event/47810",
+        orgeo: 47810,
         endReg: "2026-05-06 23:55",
         bulletin: "https://disk.yandex.ru/i/-CHvHAB7IX1fXA"
     },
@@ -1260,7 +1260,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.855258, 37.485581],
-        reg: "https://orgeo.ru/event/50450",
+        orgeo: 50450,
         endReg: "2026-05-09 15:00",
         owner: "CLEVER_MSK",
         map: '20250404_210'
@@ -1289,7 +1289,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.340324, 38.802586],
-        reg: "https://orgeo.ru/event/51748",
+        orgeo: 51748,
         endReg: "2026-05-08 09:55",
         bulletin: "https://docs.google.com/document/d/1yU_MEgXXt03DeCTzRuBBZgUhEzhLi94GEUG5HkOQIfQ/edit?usp=sharing",
         map: 'horlovo_2024'
@@ -1300,7 +1300,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/52368",
+        orgeo: 52368,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
@@ -1326,7 +1326,7 @@ let mskEvents2026 = [
         place: "РГАУ-МСХА им. К.А. Тимирязева, СОК",
         type: "ORIENT",
         coord: [55.834057, 37.564938],
-        reg: "https://orgeo.ru/event/52580",
+        orgeo: 52580,
         endReg: "2026-05-12 20:30",
         bulletin: "https://orgeo.ru/files/event/file/52580_58831db815.docx"
     },
@@ -1336,7 +1336,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/52369",
+        orgeo: 52369,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.626858, 37.544853],
@@ -1350,7 +1350,7 @@ let mskEvents2026 = [
         place: "Леоново МИНИ поляна",
         type: "ORIENT",
         coord: [55.890736, 36.743176],
-        reg: "https://orgeo.ru/event/52793",
+        orgeo: 52793,
         endReg: "2026-05-14 00:00",
         o_gps: 25046
     },
@@ -1371,7 +1371,7 @@ let mskEvents2026 = [
         place: "Леоново МИНИ поляна",
         type: "ORIENT",
         coord: [55.890736, 36.743176],
-        reg: "https://orgeo.ru/event/52792",
+        orgeo: 52792,
         endReg: "2026-05-15 00:00"
     },
     {
@@ -1381,7 +1381,7 @@ let mskEvents2026 = [
         place: "ВДНХ",
         type: "ORIENT",
         coord: [55.837795, 37.613594],
-        reg: "https://orgeo.ru/event/52485",
+        orgeo: 52485,
         endReg: "2026-05-12 23:55",
         bulletin: "https://docs.google.com/document/d/1YrGQqAOTQQtee29QlYtePPIxdWl626a_puW_EZNBchc/edit?usp=sharing"
     },
@@ -1392,7 +1392,7 @@ let mskEvents2026 = [
         place: "ВДНХ",
         type: "ORIENT",
         coord: [55.837795, 37.613594],
-        reg: "https://orgeo.ru/event/52489",
+        orgeo: 52489,
         endReg: "2026-05-14 23:55",
         bulletin: "https://docs.google.com/document/d/1YrGQqAOTQQtee29QlYtePPIxdWl626a_puW_EZNBchc/edit?usp=sharing"
     },
@@ -1405,7 +1405,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс - эст. 3 этапа",
         coord: [55.638416, 37.493855],
-        reg: "https://orgeo.ru/event/52569",
+        orgeo: 52569,
         endReg: "2026-05-14 23:55",
         bulletin: "https://docs.google.com/document/d/1dHoFBDxttjcQkJuM58g7m4hyu5OQ3xhpeKf-UrE3xT4/edit?usp=sharing",
         map: '20210103_264'
@@ -1417,7 +1417,7 @@ let mskEvents2026 = [
         place: "Берёзки, вырубка у жд платформы",
         type: "ROGAINE",
         coord: [56.113976, 37.029747],
-        reg: "https://orgeo.ru/event/51783",
+        orgeo: 51783,
         bulletin: "https://docs.google.com/document/d/1agj8PlVHl3H6Qf7JBe6JovCcJdJ7jKevz0cxyoij_OI/edit?usp=drivesdk"
     },
     {
@@ -1426,7 +1426,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Ясенево",
-        reg: "https://orgeo.ru/event/52370",
+        orgeo: 52370,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.622139, 37.523602],
@@ -1439,7 +1439,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Сосновка",
-        reg: "https://orgeo.ru/event/52371",
+        orgeo: 52371,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760006, 37.398121],
@@ -1454,7 +1454,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.596264, 37.58189],
-        reg: "https://orgeo.ru/event/51922",
+        orgeo: 51922,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
         owner: "FSO_MSK",
@@ -1469,7 +1469,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.596264, 37.58189],
-        reg: "https://orgeo.ru/event/51922",
+        orgeo: 51922,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
         owner: "FSO_MSK",
@@ -1484,7 +1484,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-лонг",
         coord: [55.596264, 37.58189],
-        reg: "https://orgeo.ru/event/51922",
+        orgeo: 51922,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
         owner: "FSO_MSK",
@@ -1497,7 +1497,7 @@ let mskEvents2026 = [
         place: "Лес за ЛФВЭ",
         type: "ORIENT",
         coord: [56.763203, 37.215508],
-        reg: "https://orgeo.ru/event/52960",
+        orgeo: 52960,
         endReg: "2026-05-22 21:00"
     },
     {
@@ -1507,7 +1507,7 @@ let mskEvents2026 = [
         place: "МФТИ Спорт-площадка",
         type: "ROGAINE",
         coord: [55.929863, 37.524033],
-        reg: "https://orgeo.ru/event/47738",
+        orgeo: 47738,
         endReg: "2026-05-21 23:55"
     },
     {
@@ -1516,7 +1516,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/52372",
+        orgeo: 52372,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.624519, 37.546818],
@@ -1529,7 +1529,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Ясенево",
-        reg: "https://orgeo.ru/event/52373",
+        orgeo: 52373,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.62772, 37.538666],
@@ -1566,7 +1566,7 @@ let mskEvents2026 = [
         place: "Академия Спартак",
         type: "ORIENT",
         coord: [55.803795, 37.694748],
-        reg: "https://orgeo.ru/event/51893"
+        orgeo: 51893
     },
     {
         id: 'MSK_20260531_1',
@@ -1587,7 +1587,7 @@ let mskEvents2026 = [
         place: "Геофизика малая",
         type: "ORIENT",
         coord: [55.597385, 38.215118],
-        reg: "https://orgeo.ru/event/53065",
+        orgeo: 53065,
         endReg: "2026-05-30 09:00"
     },
     {
@@ -1597,7 +1597,7 @@ let mskEvents2026 = [
         place: "Теплый Стан, Генерала Тюленева",
         type: "ORIENT",
         coord: [55.6273, 37.488148],
-        reg: "https://orgeo.ru/event/53375",
+        orgeo: 53375,
         endReg: "2026-06-01 16:00",
         bulletin: "https://orgeo.ru/files/event/file/53375_5dbbbdf994.docx"
     },
@@ -1607,7 +1607,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/53216",
+        orgeo: 53216,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.610455, 37.561783],
@@ -1621,7 +1621,7 @@ let mskEvents2026 = [
         place: "Лыткарино, Яма, у моста",
         type: "ORIENT",
         coord: [55.601208, 37.920067],
-        reg: "https://orgeo.ru/event/53377",
+        orgeo: 53377,
         endReg: "2026-06-03 15:00",
         bulletin: "https://orgeo.ru/files/event/file/53377_cf714e63ff.docx"
     },
@@ -1631,7 +1631,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/53219",
+        orgeo: 53219,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
@@ -1645,7 +1645,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/53438",
+        orgeo: 53438,
         endReg: "2026-06-03 09:00"
     },
     {
@@ -1657,7 +1657,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.694963, 37.843986],
-        reg: "https://orgeo.ru/event/52914",
+        orgeo: 52914,
         endReg: "2026-06-05 21:00"
     },
     {
@@ -1668,7 +1668,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "спринт",
         coord: [55.765598, 37.47916],
-        reg: "https://orgeo.ru/event/53153",
+        orgeo: 53153,
         endReg: "2026-06-05 17:20",
         bulletin: "https://orgeo.ru/files/event/file/53153_37e353334a.pdf"
     },
@@ -1679,7 +1679,7 @@ let mskEvents2026 = [
         place: "Нижний Царицынский пруд",
         type: "ORIENT",
         coord: [55.622974, 37.686581],
-        reg: "https://orgeo.ru/event/53290",
+        orgeo: 53290,
         endReg: "2026-06-04 23:55"
     },
     {
@@ -1691,7 +1691,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77261, 37.377436],
-        reg: "https://orgeo.ru/event/52915",
+        orgeo: 52915,
         endReg: "2026-06-06 21:00",
         map: 'rublevo_2005'
     },
@@ -1702,7 +1702,7 @@ let mskEvents2026 = [
         place: "ВДНХ, парковка",
         type: "ORIENT",
         coord: [55.830826, 37.63636],
-        reg: "https://orgeo.ru/event/52514",
+        orgeo: 52514,
         endReg: "2026-06-04 23:55"
     },
     {
@@ -1711,7 +1711,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/53217",
+        orgeo: 53217,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
@@ -1725,7 +1725,7 @@ let mskEvents2026 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/53572",
+        orgeo: 53572,
         endReg: "2026-06-10 00:00"
     },
     {
@@ -1734,7 +1734,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Медик", // !
-        reg: "https://orgeo.ru/event/53527",
+        orgeo: 53527,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
@@ -1749,7 +1749,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "8",
         coord: [55.628707, 37.541171],
-        reg: "https://orgeo.ru/event/52917",
+        orgeo: 52917,
         endReg: "2026-06-11 21:00",
         owner: "CLEVER_MSK",
         o_gps: 25322,
@@ -1764,7 +1764,8 @@ let mskEvents2026 = [
         fmt: "классическая дистанция",
         coord: [55.81104, 37.463455],
         bulletin: "https://docs.google.com/document/d/1fwMDQz-iDC938Nw8IYWIpGoZM41EZUrgmvSo4nPv8OY/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/133", "https://orgeo.ru/event/53530"],
+        orgeo: 53530,
+        reg: "https://buyrun.ru/event/133",
         res: "https://orgeo.ru/files/event/file/53530_41fd45a297.xls",
         start: "MSK_MALAKHIT",
         map: "vsehsvjatskaya_roscha_2025"
@@ -1777,7 +1778,7 @@ let mskEvents2026 = [
         place: "Медик (у турников)",
         type: "ROGAINE",
         coord: [55.741791, 37.391487],
-        reg: "https://orgeo.ru/event/53623"
+        orgeo: 53623
     },
     {
         id: 'MSK_20260613_3',
@@ -1787,7 +1788,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/53154",
+        orgeo: 53154,
         endReg: "2026-06-12 13:55",
         bulletin: "https://orgeo.ru/files/event/file/53154_4a5f25aaf3.pdf"
     },
@@ -1799,7 +1800,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "лонг",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/53155",
+        orgeo: 53155,
         endReg: "2026-06-12 18:55",
         bulletin: "https://orgeo.ru/files/event/file/53155_b8723d9f3c.pdf"
     },
@@ -1812,7 +1813,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        reg: "https://orgeo.ru/event/52918",
+        orgeo: 52918,
         endReg: "2026-06-16 23:55",
         map: '20230130_140'
     },
@@ -1822,7 +1823,7 @@ let mskEvents2026 = [
         name: "Летнее первенство О-Кунцево",
         start: 'O_KUNTSEVO',
         place: "Кунцево",
-        reg: "https://orgeo.ru/event/48981",
+        orgeo: 48981,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.741791, 37.391487],
@@ -1839,7 +1840,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760614, 37.399821],
-        reg: "https://orgeo.ru/event/53124",
+        orgeo: 53124,
         endReg: "2026-06-18 23:55",
         map: '20230130_884'
     },
@@ -1852,7 +1853,8 @@ let mskEvents2026 = [
         fmt: "классическая дистанция",
         coord: [55.849688, 37.408756],
         bulletin: "https://docs.google.com/document/d/1TyQAsATd6S9Idqo_nqwJFl7wMalM6HnB19IdJg0RtHA/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/132", "https://orgeo.ru/event/53529"],
+        orgeo: 53529,
+        reg: "https://buyrun.ru/event/132",
         res: "https://orgeo.ru/files/event/file/53529_cc119d4d42.xlsx",
         owner: "MLKHT",
         map: "20200919_688"
@@ -1865,7 +1867,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "спринт",
         coord: [55.635281, 37.489151],
-        reg: "https://orgeo.ru/event/53156",
+        orgeo: 53156,
         endReg: "2026-06-19 14:55",
         bulletin: "https://orgeo.ru/files/event/file/53156_3431c80a74.pdf"
     },
@@ -1876,7 +1878,7 @@ let mskEvents2026 = [
         place: "Парк Заря",
         type: "ROGAINE",
         coord: [55.763153, 38.087746],
-        reg: "https://orgeo.ru/event/47741",
+        orgeo: 47741,
         endReg: "2026-06-18 23:55"
     },
     {
@@ -1888,7 +1890,8 @@ let mskEvents2026 = [
         fmt: "городской спринт",
         coord: [55.805663, 37.464491],
         bulletin: "https://docs.google.com/document/d/1bRF7dK6UMVZ_rN92Y5GnFdlJ5fNB-Hj7aHdHDqTo_5o/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/134", "https://orgeo.ru/event/53633"],
+        orgeo: 53633,
+        reg: "https://buyrun.ru/event/134",
         res: "https://orgeo.ru/files/event/file/53633_3c46efb227.xlsx",
         owner: "MLKHT",
         map: 'yunost_2026'
@@ -1902,7 +1905,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
-        reg: "https://orgeo.ru/event/53125",
+        orgeo: 53125,
         map: '20210104_258'
     },
     {
@@ -1914,7 +1917,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.739014, 37.794541],
-        reg: "https://orgeo.ru/event/53126",
+        orgeo: 53126,
         endReg: "2026-06-25 23:55",
         map: '20250403_280'
     },
@@ -1925,7 +1928,7 @@ let mskEvents2026 = [
         place: "Серпухов, Городской бор, Слобода",
         type: "ORIENT",
         coord: [54.920609, 37.416901],
-        reg: "https://orgeo.ru/event/53791",
+        orgeo: 53791,
         endReg: "2026-06-25 19:00"
     },
     {
@@ -1936,7 +1939,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "городской спринт",
         coord: [55.794355, 37.462981],
-        reg: ["https://buyrun.ru/event/135", "https://orgeo.ru/event/53737"],
+        orgeo: 53737,
+        reg: "https://buyrun.ru/event/135",
         bulletin: "https://docs.google.com/document/d/1hL33gH9ac8hRpkf3dKGuTc-_7BskLMlWW57kcx9YFLs/edit?tab=t.0",
         res: "https://orgeo.ru/files/event/file/53737_6ecbb72e32.xlsx",
         owner: "MLKHT",
@@ -1950,7 +1954,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классика - общий старт",
         coord: [55.635353, 37.490189],
-        reg: "https://orgeo.ru/event/53157",
+        orgeo: 53157,
         endReg: "2026-06-26 13:55",
         bulletin: "https://orgeo.ru/files/event/file/53157_e752e0f987.pdf"
     },
@@ -1963,7 +1967,8 @@ let mskEvents2026 = [
         fmt: "Классика",
         coord: [55.754234, 37.423019],
         bulletin: "https://docs.google.com/document/d/1MFvSQf49wPltYZY6JDIrwjrZr4Nntm2v4hIYXP3v03M/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/136", "https://orgeo.ru/event/53738"],
+        orgeo: 53738,
+        reg: "https://buyrun.ru/event/136",
         res: "https://orgeo.ru/files/event/file/53738_6ecbb72e32.xlsx",
         owner: "MLKHT",
         map: "20210531_610"
@@ -1977,7 +1982,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
-        reg: "https://orgeo.ru/event/53127",
+        orgeo: 53127,
         endReg: "2026-06-30 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20250404_702'
@@ -1991,7 +1996,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.711741, 37.5825],
-        reg: "https://orgeo.ru/event/53128",
+        orgeo: 53128,
         endReg: "2026-07-02 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'neskuchny_2026'
@@ -2005,7 +2010,8 @@ let mskEvents2026 = [
         fmt: "классическая дистанция",
         coord: [55.848409, 37.400586],
         bulletin: "https://docs.google.com/document/d/1zlaWM_m1naIsxxYRL2SaCN2dDMYtmXoeMF3UmM1VnzQ/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/138", "https://orgeo.ru/event/53880"],
+        orgeo: 53880,
+        reg: "https://buyrun.ru/event/138",
         res: "https://orgeo.ru/files/event/file/53880_3773e2f36a.xlsx",
         owner: "MLKHT",
         map: "bratsevo_2026"
@@ -2017,7 +2023,7 @@ let mskEvents2026 = [
         place: "Школа 538",
         type: "ORIENT",
         coord: [55.650368, 37.57357],
-        reg: "https://orgeo.ru/event/53823",
+        orgeo: 53823,
         endReg: "2026-07-03 22:00",
         bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4"
     },
@@ -2028,7 +2034,7 @@ let mskEvents2026 = [
         place: "Школа 538",
         type: "ORIENT",
         coord: [55.650368, 37.57357],
-        reg: "https://orgeo.ru/event/53824",
+        orgeo: 53824,
         endReg: "2026-07-03 22:00",
         bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4"
     },
@@ -2039,7 +2045,7 @@ let mskEvents2026 = [
         place: "Теплый стан: сцена",
         type: "ROGAINE",
         coord: [55.638351, 37.493855],
-        reg: "https://orgeo.ru/event/53493",
+        orgeo: 53493,
         o_gps: 25552
     },
     {
@@ -2065,7 +2071,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77966, 37.445883],
-        reg: "https://orgeo.ru/event/53129",
+        orgeo: 53129,
         endReg: "2026-07-07 23:55",
         map: '20210529_930'
     },
@@ -2078,7 +2084,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.638538, 37.735537],
-        reg: "https://orgeo.ru/event/53130",
+        orgeo: 53130,
         endReg: "2026-07-09 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -2091,7 +2097,8 @@ let mskEvents2026 = [
         fmt: "Классическая дистанция + городской спринт",
         coord: [55.802366, 37.449027],
         bulletin: "https://docs.google.com/document/d/17HFFtaHYmDdoVw6WYe1LOB7SeNM9qT5w4iMdXK_ZJGQ/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/141", "https://orgeo.ru/event/53970"],
+        orgeo: 53970,
+        reg: "https://buyrun.ru/event/141",
         res: "https://orgeo.ru/files/event/file/53970_b8d55d2265.xlsx",
         owner: "MLKHT",
         map: "lysaya_gora_2026"
@@ -2102,7 +2109,7 @@ let mskEvents2026 = [
         name: 'Летний Компот-рогейн',
         place: 'Ситники',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/48985",
+        orgeo: 48985,
         o_gps: 25564,
         link: 'https://x-lite.run/kr2026',
         bulletin: ['https://docs.google.com/document/d/1d8K6NpI2Uh9xgdB1cKT_Tv4E4sQDfQ4gyNjnnOIUQF0/edit', 'https://docs.google.com/document/d/1eO9moTlwOc6dtT0J5pz10VgC3AcIBByJawFSgnrPZj0/edit'],
@@ -2119,7 +2126,7 @@ let mskEvents2026 = [
         place: "Толтуново (спортфест Совкомбанк)",
         type: "ROGAINE",
         coord: [58.436295, 42.315239],
-        reg: "https://orgeo.ru/event/51040",
+        orgeo: 51040,
         endReg: "2026-07-08"
     },
     {
@@ -2130,7 +2137,7 @@ let mskEvents2026 = [
         place: "Ночная ПРАгулка",
         type: "ROGAINE",
         coord: [54.818459, 40.342411],
-        reg: "https://orgeo.ru/event/49233",
+        orgeo: 49233,
         endReg: "2026-07-08 23:00"
     },
     {
@@ -2142,7 +2149,8 @@ let mskEvents2026 = [
         fmt: "Классическая дистанция + городской спринт",
         coord: [55.799366, 37.41195],
         bulletin: "https://docs.google.com/document/d/1GHIu7NujSWUQ4MBNHkLqs8wfahQRGCQAgBebzx00RI0/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/142", "https://orgeo.ru/event/53971"],
+        orgeo: 53971,
+        reg: "https://buyrun.ru/event/142",
         res: "https://orgeo.ru/files/event/file/53971_d56b6ba998.xlsx",
         owner: "MLKHT",
         map: "yantar_stdm_2026"
@@ -2156,7 +2164,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.668066, 37.538981],
-        reg: "https://orgeo.ru/event/53131",
+        orgeo: 53131,
         endReg: "2026-07-14 23:55",
         map: '20230130_474'
     },
@@ -2169,7 +2177,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.854337, 37.468636],
-        reg: "https://orgeo.ru/event/53132",
+        orgeo: 53132,
         endReg: "2026-07-16 23:55",
         map: '20250404_210'
     },
@@ -2182,7 +2190,8 @@ let mskEvents2026 = [
         fmt: "городской спринт",
         coord: [55.845124, 37.507398],
         bulletin: "https://docs.google.com/document/d/1pp4qrn7J_CO98KbO4Nnd_UJWS1TYw0Xj4XNsnR94QuE/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/144", "https://orgeo.ru/event/54075"],
+        orgeo: 54075,
+        reg: "https://buyrun.ru/event/144",
         res: "https://orgeo.ru/files/event/file/54075_e148f60037.xlsx",
         owner: "MLKHT",
         map: "mikhalkovo_2026"
@@ -2196,7 +2205,8 @@ let mskEvents2026 = [
         fmt: "классическая дистанция",
         coord: [55.842426, 37.520948],
         bulletin: "https://docs.google.com/document/d/1bCG9WFrAky-Pj3eFeMuTSeajI94zfAC4vac9KEuGSOk/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/145", "https://orgeo.ru/event/54074"],
+        orgeo: 54074,
+        reg: "https://buyrun.ru/event/145",
         res: "https://orgeo.ru/files/event/file/54074_3b8068d5f9.xlsx",
         owner: "MLKHT",
         map: "mikhalkovo_2026"
@@ -2208,7 +2218,7 @@ let mskEvents2026 = [
         place: "К югу от стадиона Авангард",
         type: "ORIENT",
         coord: [55.762539, 37.782669],
-        reg: "https://orgeo.ru/event/53867",
+        orgeo: 53867,
         endReg: "2026-07-18 11:55",
         bulletin: "https://orgeo.ru/files/event/file/53867_609b11c967.pdf"
     },
@@ -2221,7 +2231,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
-        reg: "https://orgeo.ru/event/53133",
+        orgeo: 53133,
         endReg: "2026-07-21 23:55",
         map: '20210104_258'
     },
@@ -2234,7 +2244,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.642059, 37.743034],
-        reg: "https://orgeo.ru/event/53134",
+        orgeo: 53134,
         endReg: "2026-07-23 23:55"
     },
     {
@@ -2246,7 +2256,8 @@ let mskEvents2026 = [
         fmt: "Лонг",
         coord: [55.825578, 37.531646],
         bulletin: "https://docs.google.com/document/d/1n48RcIsfIjyqbGCeBCN7tJ7tPwugQQDKAhqWpG5qmwo/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/143", "https://orgeo.ru/event/54109"],
+        orgeo: 54109,
+        reg: "https://buyrun.ru/event/143",
         res: "https://orgeo.ru/files/event/file/54109_4b8674bc63.xlsx",
         owner: "MLKHT",
         map: "20210104_9"
@@ -2258,7 +2269,7 @@ let mskEvents2026 = [
         place: "Измайлово-восток(площадки у Лебедянского)",
         type: "ORIENT",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/54009",
+        orgeo: 54009,
         endReg: "2026-07-24 13:55"
     },
     {
@@ -2267,7 +2278,7 @@ let mskEvents2026 = [
         date: "2026-07-26",
         name: "Большой летний аэророгейн",
         place: "парк Марьинский ручей",
-        reg: "https://orgeo.ru/event/53878",
+        orgeo: 53878,
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.569202, 37.346882],
@@ -2282,7 +2293,8 @@ let mskEvents2026 = [
         fmt: "городской спринт",
         coord: [55.810622, 37.458825],
         bulletin: "https://docs.google.com/document/d/1ZvqcT8qqgxIj5CAI7TQLjyCiXiYHZIheNG0IRMfzaqU/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/143", "https://orgeo.ru/event/54173"],
+        orgeo: 54173,
+        reg: "https://buyrun.ru/event/143",
         res: "https://orgeo.ru/files/event/file/54173_842379b3cb.xlsx",
         owner: "MLKHT",
         map: 'aviatsionnaya_2026'
@@ -2295,7 +2307,7 @@ let mskEvents2026 = [
         place: "пос. Заречный",
         type: "ORIENT",
         coord: [57.000065, 39.151058],
-        reg: "https://orgeo.ru/event/54024",
+        orgeo: 54024,
         endReg: "2026-07-25 23:55"
     },
     {
@@ -2306,7 +2318,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "эстафета 2х",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/53866",
+        orgeo: 53866,
         endReg: "2026-07-25 14:55",
         bulletin: "https://orgeo.ru/files/event/file/53866_e90439f5c9.pdf"
     },
@@ -2319,7 +2331,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.787618, 37.531301],
-        reg: "https://orgeo.ru/event/53135",
+        orgeo: 53135,
         endReg: "2026-07-28 23:55",
         map: 'hodynskoe_pole_2024'
     },
@@ -2330,7 +2342,7 @@ let mskEvents2026 = [
         place: "пос. Заречный",
         type: "ORIENT",
         coord: [57.000065, 39.151058],
-        reg: "https://orgeo.ru/event/54023",
+        orgeo: 54023,
         endReg: "2026-07-25 23:55"
     },
     {
@@ -2342,7 +2354,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        reg: "https://orgeo.ru/event/53136",
+        orgeo: 53136,
         endReg: "2026-07-30 23:55",
         map: '20230130_140'
     },
@@ -2354,7 +2366,8 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.803028, 37.448659],
-        reg: ["https://buyrun.ru/event/143", "https://orgeo.ru/event/53995"],
+        orgeo: 53995,
+        reg: "https://buyrun.ru/event/143",
         bulletin: "https://docs.google.com/document/d/1LqJHYfyuoD79UEhZQDfkBL4W5LrFWUBJiYrqYXSmK28/edit?usp=sharing",
         res: "https://orgeo.ru/files/event/file/53995_35a8e81e5c.xlsx",
         owner: "MLKHT",
@@ -2370,7 +2383,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.725956, 37.7919],
-        reg: "https://orgeo.ru/event/53137",
+        orgeo: 53137,
         endReg: "2026-08-04 23:55",
         map: '20250403_280'
     },
@@ -2383,7 +2396,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77966, 37.445883],
-        reg: "https://orgeo.ru/event/53138",
+        orgeo: 53138,
         endReg: "2026-08-06 23:55",
         map: '20210529_930'
     },
@@ -2394,7 +2407,7 @@ let mskEvents2026 = [
         place: "Парк Истра \"за торговлей\"",
         type: "ORIENT",
         coord: [55.919197, 36.857101],
-        reg: "https://orgeo.ru/event/54366",
+        orgeo: 54366,
         endReg: "2026-08-02 00:00"
     },
     {
@@ -2406,7 +2419,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классика, лонг",
         coord: [55.985748, 37.209106],
-        reg: "https://orgeo.ru/event/53858",
+        orgeo: 53858,
         endReg: "2026-08-03 23:55",
         bulletin: "https://docs.google.com/document/d/1zSwtjFENDBw5GUaidRwT57qX_hHj3vDJPs9Hf-z2Fns/edit?usp=sharing"
     },
@@ -2419,7 +2432,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.855258, 37.485581],
-        reg: "https://orgeo.ru/event/53139",
+        orgeo: 53139,
         endReg: "2026-08-11 23:55",
         map: '20250404_210'
     },
@@ -2432,7 +2445,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.631605, 37.742981],
-        reg: "https://orgeo.ru/event/53140",
+        orgeo: 53140,
         endReg: "2026-08-13 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -2442,7 +2455,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Рублёво-запад",
-        reg: "https://orgeo.ru/event/53929",
+        orgeo: 53929,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
@@ -2467,7 +2480,7 @@ let mskEvents2026 = [
         place: "ТЦ Ривьера",
         type: "ORIENT",
         coord: [55.704941, 37.640316],
-        reg: "https://orgeo.ru/event/54060",
+        orgeo: 54060,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
@@ -2479,7 +2492,7 @@ let mskEvents2026 = [
         place: "Сквер у памятника В.И. Ульянову",
         type: "ORIENT",
         coord: [55.765114, 37.64185],
-        reg: "https://orgeo.ru/event/54061",
+        orgeo: 54061,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
@@ -2497,7 +2510,7 @@ let mskEvents2026 = [
         place: "Сквер у памятника В.И. Ульянову",
         type: "ORIENT",
         coord: [55.765114, 37.64185],
-        reg: "https://orgeo.ru/event/54062",
+        orgeo: 54062,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
         bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
@@ -2508,7 +2521,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Рублёво-восток",
-        reg: "https://orgeo.ru/event/53931",
+        orgeo: 53931,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.773251, 37.377041],
@@ -2520,7 +2533,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Рублёво-запад",
-        reg: "https://orgeo.ru/event/53930",
+        orgeo: 53930,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.783012, 37.362808],
@@ -2535,7 +2548,8 @@ let mskEvents2026 = [
         fmt: "спринт",
         coord: [55.728356, 37.576236],
         bulletin: "https://docs.google.com/document/d/1sZwkpDfBo0OjyZmG8Gv_kObY17mhT3I9CQsA90ynPAA/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/150", "https://orgeo.ru/event/54609"],
+        orgeo: 54609,
+        reg: "https://buyrun.ru/event/150",
         res: "https://orgeo.ru/files/event/file/54609_64d3b59374.xlsx",
         owner: "MLKHT",
         map: 'trubetskih_2026'
@@ -2549,7 +2563,8 @@ let mskEvents2026 = [
         fmt: "лонг",
         coord: [55.807892, 37.550774],
         bulletin: "https://docs.google.com/document/d/1E-tdch9LBZ0oFOJT5YqDDrgjpjzG4otBrAv9H2Bzi4s/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/151", "https://orgeo.ru/event/54611"],
+        orgeo: 54611,
+        reg: "https://buyrun.ru/event/151",
         res: "https://orgeo.ru/files/event/file/54611_217a9c5ecf.xlsx",
         owner: "MLKHT",
         map: "20210104_9"
@@ -2560,7 +2575,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Кузьминки",
-        reg: "https://orgeo.ru/event/54342",
+        orgeo: 54342,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.693329, 37.772224],
@@ -2573,7 +2588,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/54586",
+        orgeo: 54586,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
@@ -2589,7 +2604,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.769496, 37.935015],
-        reg: "https://orgeo.ru/event/54496",
+        orgeo: 54496,
         endReg: "2026-08-28 21:00"
     },
     {
@@ -2610,7 +2625,7 @@ let mskEvents2026 = [
         place: "Ивановское",
         type: "ORIENT",
         coord: [55.759167, 37.822655],
-        reg: "https://orgeo.ru/event/54476",
+        orgeo: 54476,
         endReg: "2026-08-27 23:55"
     },
     {
@@ -2622,7 +2637,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "спринт, классика",
         coord: [55.649727, 37.586727],
-        reg: "https://orgeo.ru/event/54690",
+        orgeo: 54690,
         endReg: "2026-08-28 23:55",
         bulletin: "https://orgeo.ru/files/event/file/54690_e28b9b1940.docx"
     },
@@ -2635,7 +2650,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-многодневный",
         coord: [55.772479, 37.936232],
-        reg: "https://orgeo.ru/event/54496",
+        orgeo: 54496,
         endReg: "2026-08-28 21:00"
     },
     {
@@ -2656,7 +2671,7 @@ let mskEvents2026 = [
         place: "Терлецкий лесопарк( восточный пруд)",
         type: "ORIENT",
         coord: [55.766567, 37.818607],
-        reg: "https://orgeo.ru/event/54477",
+        orgeo: 54477,
         endReg: "2026-08-27 23:55"
     },
     {
@@ -2666,7 +2681,7 @@ let mskEvents2026 = [
         place: "Пронск. Деревня Студенец",
         type: "ROGAINE",
         coord: [54.100334, 39.673012],
-        reg: "https://orgeo.ru/event/52465",
+        orgeo: 52465,
         endReg: "2026-08-26 23:55"
     },
     {
@@ -2676,7 +2691,7 @@ let mskEvents2026 = [
         place: "оз. Гидра",
         type: "ORIENT",
         coord: [55.565109, 38.182732],
-        reg: "https://orgeo.ru/event/54703",
+        orgeo: 54703,
         endReg: "2026-08-29 10:00"
     },
     {
@@ -2685,7 +2700,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/54587",
+        orgeo: 54587,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
@@ -2699,7 +2714,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/51577",
+        orgeo: 51577,
         endReg: "2026-05-02 20:00",
         bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -2709,7 +2724,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/54588",
+        orgeo: 54588,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.585289, 37.570236],
@@ -2724,7 +2739,7 @@ let mskEvents2026 = [
         place: "Шаховская, Дятлово/Красное Село, р. Руза",
         type: "ORIENT",
         coord: [55.93565, 35.509792],
-        reg: "https://orgeo.ru/event/54989"
+        orgeo: 54989
     },
     {
         id: 'MSK_20260905_1',
@@ -2735,7 +2750,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.767518, 37.76987],
-        reg: "https://orgeo.ru/event/54580",
+        orgeo: 54580,
         endReg: "2026-09-04 21:50"
     },
     {
@@ -2772,7 +2787,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/54900",
+        orgeo: 54900,
         endReg: "2026-09-05 20:00",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -2782,7 +2797,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/54903",
+        orgeo: 54903,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.624519, 37.546818],
@@ -2795,7 +2810,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/54902",
+        orgeo: 54902,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.626858, 37.544853],
@@ -2822,7 +2837,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77275, 37.81539],
-        reg: "https://orgeo.ru/event/54582",
+        orgeo: 54582,
         endReg: "2026-09-11 21:00"
     },
     {
@@ -2832,7 +2847,7 @@ let mskEvents2026 = [
         place: "парк \"Лесная опушка\" центральный вход",
         type: "ORIENT",
         coord: [55.604774, 37.965733],
-        reg: "https://orgeo.ru/event/54805",
+        orgeo: 54805,
         endReg: "2026-09-09 23:55"
     },
     {
@@ -2843,7 +2858,7 @@ let mskEvents2026 = [
         place: "Вблизи г. Ступино, будет уточнено",
         type: "ORIENT",
         coord: [54.856739, 38.070683],
-        reg: "https://orgeo.ru/event/51895"
+        orgeo: 51895
     },
     {
         id: 'MSK_20260912_5',
@@ -2852,7 +2867,7 @@ let mskEvents2026 = [
         place: "ФОК Детский стадион",
         type: "ROGAINE",
         coord: [55.927757, 37.82423],
-        reg: "https://orgeo.ru/event/47739",
+        orgeo: 47739,
         endReg: "2026-09-10 23:55"
     },
     {
@@ -2872,7 +2887,7 @@ let mskEvents2026 = [
         place: "Агро-Пустынь. Юг",
         type: "ROGAINE",
         coord: [54.739838, 39.786621],
-        reg: "https://orgeo.ru/event/53555",
+        orgeo: 53555,
         endReg: "2026-09-11 12:00",
         bulletin: "https://docs.google.com/document/d/1fJPVko-eZAPLwoI7b1wjgPebPI8QWyiEQK0sBPJ0J6o/edit?usp=sharing"
     },
@@ -2884,7 +2899,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.797916, 37.072891],
-        reg: "https://orgeo.ru/event/54867",
+        orgeo: 54867,
         endReg: "2026-09-09 23:55"
     },
     {
@@ -2894,7 +2909,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/54904",
+        orgeo: 54904,
         endReg: "2026-09-13 23:55",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -2904,7 +2919,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/55146",
+        orgeo: 55146,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
@@ -2917,7 +2932,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Битцевский лес",
-        reg: "https://orgeo.ru/event/55147",
+        orgeo: 55147,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.632622, 37.58086],
@@ -2931,7 +2946,7 @@ let mskEvents2026 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/55455",
+        orgeo: 55455,
         endReg: "2026-09-17 22:50"
     },
     {
@@ -2943,7 +2958,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.738086, 37.386742],
-        reg: "https://orgeo.ru/event/54583",
+        orgeo: 54583,
         endReg: "2026-09-18 21:00",
         map: '20250404_702'
     },
@@ -2954,7 +2969,7 @@ let mskEvents2026 = [
         place: "Озеро Белый Мох",
         type: "ROGAINE",
         coord: [55.890404, 38.818367],
-        reg: "https://orgeo.ru/event/49242",
+        orgeo: 49242,
         endReg: "2026-09-14 23:55",
         o_gps: 25996
     },
@@ -2966,7 +2981,7 @@ let mskEvents2026 = [
         place: "Воскресенск, Белая гора",
         type: "ORIENT",
         coord: [55.327484, 38.776783],
-        reg: "https://orgeo.ru/event/55212",
+        orgeo: 55212,
         endReg: "2026-09-17 23:55",
         bulletin: "https://orgeo.ru/files/event/file/55212_8265eda8aa.pdf"
     },
@@ -2979,7 +2994,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "выбор, код 0830121811я",
         coord: [55.601685, 37.553543],
-        reg: "https://orgeo.ru/event/55011",
+        orgeo: 55011,
         endReg: "2026-09-16 23:55",
         bulletin: "https://orgeo.ru/files/event/file/55011_a095f97892.pdf"
     },
@@ -2992,7 +3007,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс - лонг",
         coord: [55.338741, 38.903175],
-        reg: "https://orgeo.ru/event/54829",
+        orgeo: 54829,
         endReg: "2026-09-17 23:55",
         bulletin: "https://docs.google.com/document/d/1BcvBNomUrfcUjd7ceWLv8h0L1DB6-X7LjhsHuhCy8yU/edit?tab=t.0",
         map: 'fosforitny_2022'
@@ -3004,7 +3019,7 @@ let mskEvents2026 = [
         place: "Поляна в лесу около ул. Поляны",
         type: "VELO",
         coord: [55.560089, 37.551926],
-        reg: "https://orgeo.ru/event/55246",
+        orgeo: 55246,
         endReg: "2026-09-17 23:55",
         bulletin: "https://docs.google.com/document/d/1wXFQ7V9k8tuVjZW01LPQfBm3W0BQwjUZrQtfLXzlKk8/edit?usp=sharing"
     },
@@ -3015,7 +3030,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/54905",
+        orgeo: 54905,
         endReg: "2026-09-20 23:55",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -3025,7 +3040,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Ясенево",
-        reg: "https://orgeo.ru/event/55148",
+        orgeo: 55148,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.62772, 37.538666],
@@ -3038,7 +3053,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Кузьминки",
-        reg: "https://orgeo.ru/event/55149",
+        orgeo: 55149,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.693329, 37.772224],
@@ -3052,7 +3067,7 @@ let mskEvents2026 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/55584",
+        orgeo: 55584,
         endReg: "2026-09-21 00:00"
     },
     {
@@ -3062,7 +3077,7 @@ let mskEvents2026 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
-        reg: "https://orgeo.ru/event/55582",
+        orgeo: 55582,
         endReg: "2026-09-24 23:55"
     },
     {
@@ -3084,7 +3099,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-эстафета 2х",
         coord: [55.721404, 37.510822],
-        reg: "https://orgeo.ru/event/54727",
+        orgeo: 54727,
         endReg: "2026-09-25 14:00",
         owner: "CLEVER_MSK"
     },
@@ -3109,7 +3124,7 @@ let mskEvents2026 = [
         place: "Мост через р. Воря",
         type: "ORIENT",
         coord: [56.114521, 38.13765],
-        reg: "https://orgeo.ru/event/55464",
+        orgeo: 55464,
         endReg: "2026-09-24 23:00"
     },
     {
@@ -3144,7 +3159,7 @@ let mskEvents2026 = [
         place: "Кинопарк Москино",
         type: "ORIENT",
         coord: [55.419613, 37.256351],
-        reg: "https://orgeo.ru/event/55044",
+        orgeo: 55044,
         endReg: "2026-09-24 23:55",
         bulletin: "https://docs.google.com/document/d/1woGhbVK5x7-n28dtsMYGF9ZmELJz7lABFbRjrn1CacI/edit?usp=sharing"
     },
@@ -3155,7 +3170,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/54906",
+        orgeo: 54906,
         endReg: "2026-09-27 23:55",
         bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
     },
@@ -3165,7 +3180,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Покровское-Стрешнево",
-        reg: "https://orgeo.ru/event/55484",
+        orgeo: 55484,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
@@ -3179,7 +3194,7 @@ let mskEvents2026 = [
         place: "Подтрибунное помещение кампуса МГУ",
         type: "ORIENT",
         coord: [55.70129, 37.537113],
-        reg: "https://orgeo.ru/event/55639",
+        orgeo: 55639,
         endReg: "2026-09-29 23:55"
     },
     {
@@ -3188,7 +3203,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Сосновка",
-        reg: "https://orgeo.ru/event/55485",
+        orgeo: 55485,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760006, 37.398121],
@@ -3202,7 +3217,7 @@ let mskEvents2026 = [
         place: "Лесопарк \"Терлецкий\"",
         type: "ORIENT",
         coord: [55.765892, 37.803577],
-        reg: "https://orgeo.ru/event/55423",
+        orgeo: 55423,
         endReg: "2026-09-30 23:55"
     },
     {
@@ -3223,7 +3238,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "City Race",
         coord: [55.769581, 37.651557],
-        reg: "https://orgeo.ru/event/54726",
+        orgeo: 54726,
         endReg: "2026-10-02 20:00",
         owner: "CLEVER_MSK",
         map: 'clean_lakes_2026'
@@ -3237,7 +3252,8 @@ let mskEvents2026 = [
         fmt: "парковый спринт",
         coord: [55.784728, 37.516126],
         bulletin: "https://docs.google.com/document/d/1vXEvIZ7cvLzEHkgECojcS_OxuXzoMXz2QhvS_8cTPKU/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/153", "https://orgeo.ru/event/55441"],
+        orgeo: 55441,
+        reg: "https://buyrun.ru/event/153",
         res: "https://orgeo.ru/files/event/file/55441_6290608b4d.xls",
         owner: "MLKHT",
         map: "birch_grove_2026"
@@ -3249,7 +3265,7 @@ let mskEvents2026 = [
         place: "Измайлово-восток(площадки у Лебедянского)",
         type: "ORIENT",
         coord: [55.773151, 37.81432],
-        reg: "https://orgeo.ru/event/55424",
+        orgeo: 55424,
         endReg: "2026-09-30 23:55"
     },
     {
@@ -3271,7 +3287,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.67416, 37.849253],
-        reg: "https://orgeo.ru/event/54731",
+        orgeo: 54731,
         endReg: "2026-10-03 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         owner: "CLEVER_MSK",
@@ -3284,7 +3300,7 @@ let mskEvents2026 = [
         place: "\"Покровское-Стрешнево\"",
         type: "ROGAINE",
         coord: [55.81739, 37.47353],
-        reg: "https://orgeo.ru/event/51329"
+        orgeo: 51329
     },
     {
         id: 'MSK_20261004_4',
@@ -3293,7 +3309,7 @@ let mskEvents2026 = [
         place: "Соколка, \"Беседки у проката\"",
         type: "ORIENT",
         coord: [55.914005, 36.896114],
-        reg: "https://orgeo.ru/event/55710",
+        orgeo: 55710,
         endReg: "2026-10-03 16:00"
     },
     {
@@ -3305,7 +3321,7 @@ let mskEvents2026 = [
         type: "VELO",
         fmt: "чип г. москвы по спортивному ориентированию в дисциплине велокросс - эстафета, 2 чел.",
         coord: [55.735954, 37.783257],
-        reg: "https://orgeo.ru/event/55550",
+        orgeo: 55550,
         endReg: "2026-10-01"
     },
     {
@@ -3315,7 +3331,7 @@ let mskEvents2026 = [
         place: "Серебряный Бор (остров)",
         type: "ORIENT",
         coord: [55.779385, 37.425369],
-        reg: "https://orgeo.ru/event/55923",
+        orgeo: 55923,
         endReg: "2026-10-05 16:00",
         bulletin: "https://orgeo.ru/files/event/file/55923_137212ba23.docx"
     },
@@ -3325,7 +3341,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Ясенево",
-        reg: "https://orgeo.ru/event/55486",
+        orgeo: 55486,
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.62772, 37.538666],
@@ -3339,7 +3355,7 @@ let mskEvents2026 = [
         place: "Тимирязевский лесопарк (ул. Пасечная)",
         type: "ORIENT",
         coord: [55.823952, 37.539909],
-        reg: "https://orgeo.ru/event/54996",
+        orgeo: 54996,
         endReg: "2026-10-06 23:55",
         bulletin: "https://orgeo.ru/files/event/file/54996_05123b53ee.docx"
     },
@@ -3349,7 +3365,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Серебряный Бор",
-        reg: "https://orgeo.ru/event/55901",
+        orgeo: 55901,
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.779381, 37.42537],
@@ -3362,7 +3378,7 @@ let mskEvents2026 = [
         name: "Ночное первенство О-Кунцево",
         start: 'O_KUNTSEVO',
         place: "Крылатское",
-        reg: "https://orgeo.ru/event/55649",
+        orgeo: 55649,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.762188, 37.403176],
@@ -3402,7 +3418,7 @@ let mskEvents2026 = [
         bulletin: ['https://docs.google.com/document/d/1Nz6Pnl6GW3aYXW9k1FqaJSxlUMrOUx_QfGKb7dHw9xY/edit', 'https://docs.google.com/document/d/1SqqoJc53sm8v2S7l4nZt3KXCRmgKlHUqCtRurnK5kU4/edit'],
         link: 'https://x-lite.run/fc2026',
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/48988",
+        orgeo: 48988,
         res: ['https://rogaine.ru/results/fc2026/results5.htm', 'https://rogaine.ru/results/fc2026/results3v.htm', 'https://rogaine.ru/results/fc2026/results3k.htm'],
         fmt: '5 часов бегом; 3 часа на велосипеде; 3 часа на моноколесе',
         start: 'KMPT_ROGAINE',
@@ -3416,7 +3432,7 @@ let mskEvents2026 = [
         place: "Измайловский парк (у сквера Молодоженов)",
         type: "ORIENT",
         coord: [55.788242, 37.799885],
-        reg: "https://orgeo.ru/event/55751",
+        orgeo: 55751,
         endReg: "2026-10-08 20:55"
     },
     {
@@ -3427,7 +3443,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.613575, 37.576565],
-        reg: "https://orgeo.ru/event/46826",
+        orgeo: 46826,
         owner: "FSO_MSK",
         map: 'big_bitsa_2024'
     },
@@ -3438,7 +3454,7 @@ let mskEvents2026 = [
         place: "Чернавка (центр)",
         type: "ORIENT",
         coord: [55.573555, 38.234238],
-        reg: "https://orgeo.ru/event/55976",
+        orgeo: 55976,
         endReg: "2026-10-09 23:55"
     },
     {
@@ -3448,7 +3464,7 @@ let mskEvents2026 = [
         place: "Кузьминки восточные, детская площадка",
         type: "ORIENT",
         coord: [55.685772, 37.816723],
-        reg: "https://orgeo.ru/event/56081",
+        orgeo: 56081,
         endReg: "2026-10-12 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56081_d8d0a24e20.docx"
     },
@@ -3458,7 +3474,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Серебряный Бор",
-        reg: "https://orgeo.ru/event/55902",
+        orgeo: 55902,
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.779381, 37.42537],
@@ -3472,7 +3488,7 @@ let mskEvents2026 = [
         place: "Измайлово, метро Измайловская",
         type: "ORIENT",
         coord: [55.785545, 37.782391],
-        reg: "https://orgeo.ru/event/56082",
+        orgeo: 56082,
         endReg: "2026-10-14 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56082_039dc43c46.docx"
     },
@@ -3482,7 +3498,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "л/з «Тропарёвский»",
-        reg: "https://orgeo.ru/event/55903",
+        orgeo: 55903,
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.647988, 37.466378],
@@ -3510,7 +3526,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.708292, 37.55108],
-        reg: "https://orgeo.ru/event/54739",
+        orgeo: 54739,
         endReg: "2026-10-16 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20210104_258'
@@ -3522,7 +3538,7 @@ let mskEvents2026 = [
         place: "Эко-отель Юрты",
         type: "ROGAINE",
         coord: [55.913288, 36.415527],
-        reg: "https://orgeo.ru/event/54202",
+        orgeo: 54202,
         endReg: "2026-10-15 18:00"
     },
     {
@@ -3534,7 +3550,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-лонг-общ. старт",
         coord: [55.371487, 38.812763],
-        reg: ["https://orgeo.ru/event/55386", "https://orgeo.ru/event/56478"],
+        orgeo: [55386, 56478],
         endReg: "2026-10-14 23:55",
         bulletin: "https://docs.google.com/document/d/1OwlT3U-VS7wQVgTyNdULP5Uv1wocD-4DpWHCnfP6MNk/edit?tab=t.0",
         map: 'ostashovo_2024'
@@ -3546,7 +3562,7 @@ let mskEvents2026 = [
         place: "Теплый Стан, Генерала Тюленева",
         type: "ORIENT",
         coord: [55.6273, 37.488148],
-        reg: "https://orgeo.ru/event/56083",
+        orgeo: 56083,
         endReg: "2026-10-19 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56083_895813186e.docx"
     },
@@ -3556,7 +3572,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Ясеневский лесопарк – Мореон",
-        reg: "https://orgeo.ru/event/56117",
+        orgeo: 56117,
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.598554, 37.524075],
@@ -3569,7 +3585,7 @@ let mskEvents2026 = [
         name: "Московский Меридиан",
         start: 'MSK_MERIDIAN',
         place: "Самородинка-запад",
-        reg: "https://orgeo.ru/event/56118",
+        orgeo: 56118,
         type: "ORIENT",
         fmt: "кросс-выбор ночн.",
         coord: [55.662663, 37.500954],
@@ -3582,7 +3598,7 @@ let mskEvents2026 = [
         place: "Лыткарино, Яма, у моста",
         type: "ORIENT",
         coord: [55.601208, 37.920067],
-        reg: "https://orgeo.ru/event/56084",
+        orgeo: 56084,
         endReg: "2026-10-22 16:00",
         bulletin: "https://orgeo.ru/files/event/file/56084_f994dc7eb5.docx"
     },
@@ -3595,7 +3611,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.628707, 37.541171],
-        reg: "https://orgeo.ru/event/54740",
+        orgeo: 54740,
         endReg: "2026-10-23 21:10",
         map: 'big_bitsa_2024'
     },
@@ -3606,7 +3622,7 @@ let mskEvents2026 = [
         place: "Старая Басманная 22кБс6",
         type: "ORIENT",
         coord: [55.766628, 37.666378],
-        reg: "https://orgeo.ru/event/55908",
+        orgeo: 55908,
         endReg: "2026-10-23 19:55"
     },
     {
@@ -3617,7 +3633,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "выбор",
         coord: [55.920135, 36.83733],
-        reg: "https://orgeo.ru/event/56192",
+        orgeo: 56192,
         endReg: "2026-10-21 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56192_73456c5dff.pdf"
     },
@@ -3641,7 +3657,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классика",
         coord: [55.913414, 36.894581],
-        reg: "https://orgeo.ru/event/56193",
+        orgeo: 56193,
         endReg: "2026-10-21 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56193_bf4edfab6b.pdf"
     },
@@ -3652,7 +3668,7 @@ let mskEvents2026 = [
         place: "Лыжная база \"Волкуша\"",
         type: "ORIENT",
         coord: [55.602821, 37.909904],
-        reg: "https://orgeo.ru/event/56131",
+        orgeo: 56131,
         endReg: "2026-10-24 20:00",
         bulletin: "https://telegra.ph/ZOV-TIGRA-2026---oficialnaya-stranica-meropriyatiya-10-11"
     },
@@ -3663,7 +3679,7 @@ let mskEvents2026 = [
         place: "КП Спас-Каменка",
         type: "ROGAINE",
         coord: [56.142078, 37.467937],
-        reg: "https://orgeo.ru/event/47733",
+        orgeo: 47733,
         endReg: "2026-10-23 23:55",
         o_gps: 26197
     },
@@ -3687,7 +3703,8 @@ let mskEvents2026 = [
         fmt: "Ночная классическая дистанция",
         coord: [55.754982, 37.414317],
         bulletin: "https://docs.google.com/document/d/1DID6DMyjEtu0XLz_lBX7ht_wv21yYyEnEh9MvWkBWq8/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/158", "https://orgeo.ru/event/56412"],
+        orgeo: 56412,
+        reg: "https://buyrun.ru/event/158",
         res: "https://malahit-sprint.ru/events/start-2026-10-29-nochnaya-kross-klvssika-krylatskie-holmy",
         owner: "MLKHT",
         map: '20210531_610'
@@ -3699,7 +3716,7 @@ let mskEvents2026 = [
         place: "Парк им. Н. Островского",
         type: "ORIENT",
         coord: [54.883171, 38.084232],
-        reg: "https://orgeo.ru/event/56203",
+        orgeo: 56203,
         endReg: "2026-10-29 18:00"
     },
     {
@@ -3711,7 +3728,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.760614, 37.399821],
-        reg: "https://orgeo.ru/event/54741",
+        orgeo: 54741,
         endReg: "2026-10-30 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20230130_884'
@@ -3723,7 +3740,7 @@ let mskEvents2026 = [
         place: "Парк Елочки",
         type: "ORIENT",
         coord: [55.41869, 37.778851],
-        reg: "https://orgeo.ru/event/56435",
+        orgeo: 56435,
         endReg: "2026-10-30 11:00"
     },
     {
@@ -3735,7 +3752,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.628707, 37.541171],
-        reg: "https://orgeo.ru/event/54742",
+        orgeo: 54742,
         endReg: "2026-10-31 21:00",
         map: 'big_bitsa_2024'
     },
@@ -3746,7 +3763,7 @@ let mskEvents2026 = [
         place: "Кельцы. С-В",
         type: "ROGAINE",
         coord: [54.902481, 40.007263],
-        reg: "https://orgeo.ru/event/55935",
+        orgeo: 55935,
         endReg: "2026-10-30 12:00",
         bulletin: "https://docs.google.com/document/d/1e8sDqKFe3M3420JmiDL8GonQ762YpxaOFUrXueuYMh4/edit?usp=sharing"
     },
@@ -3759,7 +3776,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.624685, 37.89125],
-        reg: "https://orgeo.ru/event/54737",
+        orgeo: 54737,
         endReg: "2026-11-03 21:00",
         maps: 'https://o-mephi.net/cup/prot/MosNanorogaine_2026_1_cont1.jpg'
     },
@@ -3772,7 +3789,8 @@ let mskEvents2026 = [
         fmt: "парковый спринт",
         coord: [55.792382, 37.364131],
         bulletin: "https://docs.google.com/document/d/12E_ygODYGZqvJbS3WlLwnp7bhdqI7xxf-Gjk1Qspjko/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/159", "https://orgeo.ru/event/56529"],
+        orgeo: 56529,
+        reg: "https://buyrun.ru/event/159",
         res: "https://malahit-sprint.ru/events/start-2026-11-04-parkovyj-sprint-park-lipovaya-roscha",
         owner: "MLKHT",
         map: 'lipovaya_roscha_2026'
@@ -3784,7 +3802,7 @@ let mskEvents2026 = [
         place: "Текстильщики (109 квартал)",
         type: "ORIENT",
         coord: [55.696571, 37.744328],
-        reg: "https://orgeo.ru/event/56578",
+        orgeo: 56578,
         endReg: "2026-11-03 20:00"
     },
     {
@@ -3794,7 +3812,7 @@ let mskEvents2026 = [
         place: "Хотьково. Парк Покровский",
         type: "ORIENT",
         coord: [56.250767, 37.987385],
-        reg: "https://orgeo.ru/event/56340",
+        orgeo: 56340,
         endReg: "2026-11-03 20:55"
     },
     {
@@ -3804,7 +3822,7 @@ let mskEvents2026 = [
         place: "МОУ Дашковская СОШ, п.Большевик",
         type: "ORIENT",
         coord: [54.904556, 37.360451],
-        reg: "https://orgeo.ru/event/56537",
+        orgeo: 56537,
         endReg: "2026-11-04 16:00"
     },
     {
@@ -3816,7 +3834,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.711741, 37.5825],
-        reg: "https://orgeo.ru/event/54743",
+        orgeo: 54743,
         endReg: "2026-11-06 21:00",
         map: 'neskuchny_2026'
     },
@@ -3829,7 +3847,8 @@ let mskEvents2026 = [
         fmt: "рогейн",
         coord: [55.842697, 37.401472],
         bulletin: "https://docs.google.com/document/d/1f_96ftcglbiSh_zYfm3H6e9gr5Is6vM89FjMuAMDius/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/160", "https://orgeo.ru/event/56554"],
+        orgeo: 56554,
+        reg: "https://buyrun.ru/event/160",
         res: "https://malahit-sprint.ru/live/start-2026-11-07-mikrogejn-bratcevo",
         owner: "MLKHT",
         map: 'bratsevo_2026'
@@ -3841,7 +3860,7 @@ let mskEvents2026 = [
         place: "ул. Опушка",
         type: "ORIENT",
         coord: [55.422443, 37.749142],
-        reg: "https://orgeo.ru/event/56588",
+        orgeo: 56588,
         endReg: "2026-11-06 11:00"
     },
     {
@@ -3853,7 +3872,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        reg: "https://orgeo.ru/event/54744",
+        orgeo: 54744,
         endReg: "2026-11-07 21:00",
         map: '20230130_140'
     },
@@ -3866,7 +3885,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "старт эстафеты по протоколу",
         coord: [55.601109, 37.909718],
-        reg: "https://orgeo.ru/event/56047",
+        orgeo: 56047,
         endReg: "2026-11-04 23:55",
         bulletin: "https://docs.google.com/document/d/1CmEdQe_DBNKNrbxaWTFtsKlTsaJrBMOKZn5MQt7WzKU/edit?tab=t.0"
     },
@@ -3877,7 +3896,7 @@ let mskEvents2026 = [
         place: "Набережная Мендеева",
         type: "ORIENT",
         coord: [56.751495, 37.191353],
-        reg: "https://orgeo.ru/event/56519",
+        orgeo: 56519,
         endReg: "2026-11-06 21:00"
     },
     {
@@ -3887,7 +3906,7 @@ let mskEvents2026 = [
         place: "Тур-Клуб",
         type: "ORIENT",
         coord: [55.079048, 38.756603],
-        reg: "https://orgeo.ru/event/56632",
+        orgeo: 56632,
         endReg: "2026-11-12 22:50",
         bulletin: "https://orgeo.ru/files/event/file/56632_04da84e620.pdf"
     },
@@ -3900,7 +3919,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.77261, 37.377436],
-        reg: "https://orgeo.ru/event/54745",
+        orgeo: 54745,
         endReg: "2026-11-13 21:00",
         map: 'rublevo_2005'
     },
@@ -3910,7 +3929,7 @@ let mskEvents2026 = [
         name: "Осеннее первенство О-Кунцево",
         start: 'O_KUNTSEVO',
         place: "Крылатское",
-        reg: "https://orgeo.ru/event/55650",
+        orgeo: 55650,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.762188, 37.403176],
@@ -3926,7 +3945,7 @@ let mskEvents2026 = [
         place: "Борисово",
         type: "ORIENT",
         coord: [54.901299, 37.496712],
-        reg: "https://orgeo.ru/event/56344",
+        orgeo: 56344,
         endReg: "2026-11-13 00:10",
         bulletin: "https://forestadventure.ru/bno2026-info/",
         o_gps: 26310,
@@ -3942,7 +3961,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.813183, 37.541855],
-        reg: "https://orgeo.ru/event/54746",
+        orgeo: 54746,
         endReg: "2026-11-14 21:00",
         map: 'timiryazevsky_2026'
     },
@@ -3953,7 +3972,7 @@ let mskEvents2026 = [
         place: "МБОУ Хотьковская СОШ № 1",
         type: "ORIENT",
         coord: [56.245968, 37.990269],
-        reg: "https://orgeo.ru/event/56707",
+        orgeo: 56707,
         endReg: "2026-11-14 12:00"
     },
     {
@@ -3965,7 +3984,8 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "ночная классическая дистанция",
         coord: [55.835108, 37.382668],
-        reg: ["https://buyrun.ru/event/162", "https://orgeo.ru/event/56857"],
+        orgeo: 56857,
+        reg: "https://buyrun.ru/event/162",
         res: "https://malahit-sprint.ru/events/start-2026-11-19-nochnaya-kross-klassika-landshaftnyj-park-mitino",
         bulletin: "https://docs.google.com/document/d/1dtLL0oaDm1tAZPWGslc80WMyiwreSB_Ofk7jm9GRcx8/edit?usp=sharing"
     },
@@ -3978,7 +3998,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.739584, 37.39364],
-        reg: "https://orgeo.ru/event/54747",
+        orgeo: 54747,
         endReg: "2026-11-20 21:00",
         map: '20250404_702'
     },
@@ -3990,7 +4010,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "общий старт",
         coord: [55.41869, 37.778851],
-        reg: "https://orgeo.ru/event/56754",
+        orgeo: 56754,
         endReg: "2026-11-20 11:00"
     },
     {
@@ -4002,7 +4022,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.611174, 37.761518],
-        reg: "https://orgeo.ru/event/54748",
+        orgeo: 54748,
         endReg: "2026-11-21 21:00"
     },
     {
@@ -4020,7 +4040,7 @@ let mskEvents2026 = [
         place: "МФТИ",
         type: "ORIENT",
         coord: [55.929585, 37.521267],
-        reg: "https://orgeo.ru/event/56563"
+        orgeo: 56563
     },
     {
         id: 'MSK_20261122_4',
@@ -4030,7 +4050,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "старт рогейна",
         coord: [55.418228, 37.41843],
-        reg: "https://orgeo.ru/event/56658",
+        orgeo: 56658,
         endReg: "2026-11-20 10:00",
         bulletin: "https://docs.google.com/document/d/1uo_8UK4yxC6zVL9q-9yElFIA5apTRIOXdJTDGIgJaUA/edit?tab=t.0",
         o_gps: 26364
@@ -4040,7 +4060,7 @@ let mskEvents2026 = [
         date: "2026-11-27",
         name: "Открытая тренировка",
         place: "Лысая гора+стадион Октябрь",
-        reg: "https://orgeo.ru/event/56981",
+        orgeo: 56981,
         type: "ORIENT",
         fmt: "классическая дистанция + городской спринт в ночных условиях",
         coord: [55.802366, 37.449027],
@@ -4056,7 +4076,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.67416, 37.849253],
-        reg: "https://orgeo.ru/event/54749",
+        orgeo: 54749,
         endReg: "2026-11-27 21:00",
         map: '20210103_183'
     },
@@ -4067,7 +4087,7 @@ let mskEvents2026 = [
         place: "оз. Гидра",
         type: "ORIENT",
         coord: [55.565109, 38.182732],
-        reg: "https://orgeo.ru/event/56988",
+        orgeo: 56988,
         endReg: "2026-11-27 19:00"
     },
     {
@@ -4077,7 +4097,7 @@ let mskEvents2026 = [
         place: "Красноармейск",
         type: "ORIENT",
         coord: [56.130222, 38.123508],
-        reg: "https://orgeo.ru/event/57032",
+        orgeo: 57032,
         endReg: "2026-11-27 14:00"
     },
     {
@@ -4088,7 +4108,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
-        reg: "https://orgeo.ru/event/54735",
+        orgeo: 54735,
         endReg: "2026-11-28 20:25",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         owner: "CLEVER_MSK",
@@ -4103,7 +4123,8 @@ let mskEvents2026 = [
         fmt: "ночной спринт",
         coord: [55.873166, 37.654401],
         bulletin: "https://docs.google.com/document/d/1Ah2JEdScP9-fZdgqRu7R6zG7L_4QI2Keyh6c4OsoC9o/edit?usp=sharing",
-        reg: ["https://buyrun.ru/event/164", "https://orgeo.ru/event/57129"],
+        orgeo: 57129,
+        reg: "https://buyrun.ru/event/164",
         res: "https://malahit-sprint.ru/live/start-2026-12-03-nochnaya-kross-klassika-babushkinskij-park-skver-po-oloneckomu-proezdu",
         owner: "MLKHT"
     },
@@ -4116,7 +4137,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "2",
         coord: [55.74573, 37.619607],
-        reg: "https://orgeo.ru/event/54736",
+        orgeo: 54736,
         endReg: "2026-12-04 19:00",
         map: 'moscow_center_2026',
         maps: 'https://o-mephi.net/cup/prot/MosNanorogaine_2026_2_cont1.jpg'
@@ -4128,7 +4149,7 @@ let mskEvents2026 = [
         place: "окрестности Звенигорода",
         type: "ORIENT",
         coord: [55.730457, 36.852661],
-        reg: "https://orgeo.ru/event/51897"
+        orgeo: 51897
     },
     {
         id: 'MSK_20261206_1',
@@ -4147,7 +4168,7 @@ let mskEvents2026 = [
         place: "ТЦ Ривьера",
         type: "ORIENT",
         coord: [55.704941, 37.640316],
-        reg: "https://orgeo.ru/event/56458",
+        orgeo: 56458,
         endReg: "2026-12-03 23:55",
         bulletin: "https://docs.google.com/document/d/1elnB8x4GV85tNIsFssjTGDuOOTrskgafxS-RK4qxZms/edit?usp=sharing"
     },
@@ -4158,7 +4179,7 @@ let mskEvents2026 = [
         place: "Кусково (у пл. \"Кусково\")",
         type: "ORIENT",
         coord: [55.738113, 37.794353],
-        reg: "https://orgeo.ru/event/57104",
+        orgeo: 57104,
         endReg: "2026-12-03 23:55",
         bulletin: "https://docs.google.com/document/d/1OEPijQkBM1RXN-PBCAem81omW-A7Xn7XKbX0ksBY-rc/edit?tab=t.0"
     },
@@ -4169,7 +4190,7 @@ let mskEvents2026 = [
         place: "Лес Чёрная речка",
         type: "ORIENT",
         coord: [56.736794, 37.17046],
-        reg: "https://orgeo.ru/event/57151",
+        orgeo: 57151,
         endReg: "2026-12-04 21:00"
     },
     {
@@ -4179,7 +4200,7 @@ let mskEvents2026 = [
         place: "ТЦ Ривьера",
         type: "ORIENT",
         coord: [55.704941, 37.640316],
-        reg: "https://orgeo.ru/event/56459",
+        orgeo: 56459,
         owner: "OPEN_BAND",
         endReg: "2026-12-03 23:55"
     },
@@ -4188,7 +4209,8 @@ let mskEvents2026 = [
         date: "2026-12-10",
         name: "Открытая тренировка",
         place: "Усадьба Михалково",
-        reg: ["https://orgeo.ru/event/57236", "https://buyrun.ru/event/165"],
+        orgeo: 57236,
+        reg: "https://buyrun.ru/event/165",
         type: "ORIENT",
         fmt: "ночная кросс-классика",
         coord: [55.842426, 37.520948],
@@ -4204,7 +4226,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.88257, 37.477713],
-        reg: "https://orgeo.ru/event/56884",
+        orgeo: 56884,
         endReg: "2026-12-11 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20220112_220'
@@ -4216,7 +4238,7 @@ let mskEvents2026 = [
         place: "Холодово (Стрелка)",
         type: "ORIENT",
         coord: [55.59243, 38.214748],
-        reg: "https://orgeo.ru/event/57411",
+        orgeo: 57411,
         endReg: "2026-12-11 23:55"
     },
     {
@@ -4228,7 +4250,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.618874, 37.531153],
-        reg: "https://orgeo.ru/event/56885",
+        orgeo: 56885,
         endReg: "2026-12-12 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'big_bitsa_2024'
@@ -4240,7 +4262,7 @@ let mskEvents2026 = [
         place: "Лагерь Дружба - г. Москва, поселение Фил",
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
-        reg: "https://orgeo.ru/event/56917",
+        orgeo: 56917,
         endReg: "2026-12-11 23:55"
     },
     {
@@ -4263,7 +4285,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.855258, 37.485581],
-        reg: "https://orgeo.ru/event/56886",
+        orgeo: 56886,
         endReg: "2026-12-18 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: '20250404_210'
@@ -4277,7 +4299,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-выбор",
         coord: [55.644514, 37.461288],
-        reg: "https://orgeo.ru/event/56887",
+        orgeo: 56887,
         endReg: "2026-12-19 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         map: 'troparevo_1990'
@@ -4300,7 +4322,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.563934, 37.535591],
-        reg: "https://orgeo.ru/event/57184",
+        orgeo: 57184,
         endReg: "2026-12-17 23:55"
     },
     {
@@ -4320,7 +4342,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.569206, 37.559811],
-        reg: "https://orgeo.ru/event/56839",
+        orgeo: 56839,
         endReg: "2026-12-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56839_19e99a1333.docx",
         owner: "FSO_MSK"
@@ -4333,7 +4355,7 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-классика",
         coord: [55.569206, 37.559811],
-        reg: "https://orgeo.ru/event/56839",
+        orgeo: 56839,
         endReg: "2026-12-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56839_19e99a1333.docx",
         owner: "FSO_MSK"
@@ -4345,7 +4367,7 @@ let mskEvents2026 = [
         place: "Большой газон МГУ",
         type: "ROGAINE",
         coord: [55.71056, 37.535004],
-        reg: "https://orgeo.ru/event/57180",
+        orgeo: 57180,
         endReg: "2026-12-29 23:55",
         bulletin: "https://forestadventure.ru/fa2026-info/"
     },
@@ -4357,7 +4379,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "кросс-классика",
         coord: [55.769496, 37.935015],
-        reg: "https://orgeo.ru/event/57258",
+        orgeo: 57258,
         endReg: "2026-12-31 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=1992625078#gid=1992625078",
         owner: "CLEVER_MSK"
@@ -4370,7 +4392,7 @@ let mskEvents2026 = [
         place: "Кучинский лесопарк северо-запад",
         type: "ORIENT",
         coord: [55.780998, 37.929897],
-        reg: "https://orgeo.ru/event/57402",
+        orgeo: 57402,
         endReg: "2027-01-09 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
@@ -4420,7 +4442,7 @@ let mskEvents2026 = [
         name: "Лыжный Компот-рогейн 2027",
         place: "Сергиево-Посадский",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/57096"
+        orgeo: 57096
     },
     {
         id: 'MSK_20270218_1',
@@ -4470,7 +4492,7 @@ let mskEvents2026 = [
         place: "Жулебино - ММ-2",
         type: "ORIENT",
         coord: [55.695015, 37.842514],
-        reg: "https://orgeo.ru/event/55904",
+        orgeo: 55904,
         owner: "SYTV_N"
     },
     {
@@ -4482,7 +4504,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         fmt: "классика, спринт, многодневный",
         coord: [54.920074, 38.796062],
-        reg: "https://orgeo.ru/event/54678",
+        orgeo: 54678,
         endReg: "2027-05-04 23:00"
     },
     {
@@ -4491,7 +4513,7 @@ let mskEvents2026 = [
         name: "Весенний Компот-рогейн 2027",
         place: "Щелковский",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/57097"
+        orgeo: 57097
     },
     {
         id: 'MSK_20270522_1',
@@ -4500,7 +4522,7 @@ let mskEvents2026 = [
         place: "ЗелАО",
         type: "ROGAINE",
         coord: [55.982639, 37.239456],
-        reg: "https://orgeo.ru/event/56718",
+        orgeo: 56718,
         endReg: "2027-05-19 23:55"
     },
     {
@@ -4511,7 +4533,7 @@ let mskEvents2026 = [
         place: "Ляпино, пожарный водоём",
         type: "ROGAINE",
         coord: [55.947495, 38.868561],
-        reg: "https://orgeo.ru/event/57093"
+        orgeo: 57093
     },
     {
         id: 'MSK_20270717_1',
@@ -4519,7 +4541,7 @@ let mskEvents2026 = [
         name: "Летний Компот-рогейн 2027",
         place: "Пушкинский",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/57098"
+        orgeo: 57098
     },
     {
         id: 'MSK_20270911_1',
@@ -4528,7 +4550,7 @@ let mskEvents2026 = [
         place: "Стадион Металлист",
         type: "ROGAINE",
         coord: [55.909229, 37.857094],
-        reg: "https://orgeo.ru/event/56687",
+        orgeo: 56687,
         endReg: "2027-09-08 23:55"
     },
     {
@@ -4538,7 +4560,7 @@ let mskEvents2026 = [
         place: "Ляпино, пожарный водоём",
         type: "ROGAINE",
         coord: [55.947495, 38.868561],
-        reg: "https://orgeo.ru/event/56956"
+        orgeo: 56956
     },
     {
         id: 'MSK_20271003_1',
@@ -4547,7 +4569,7 @@ let mskEvents2026 = [
         place: "Эко-отель Юрты",
         type: "ROGAINE",
         coord: [55.913288, 36.415527],
-        reg: "https://orgeo.ru/event/56725",
+        orgeo: 56725,
         endReg: "2027-09-30 23:55"
     },
     {
@@ -4556,6 +4578,6 @@ let mskEvents2026 = [
         name: "Рогейн «Финал Компот-Кубка 2027»",
         place: "Пушкинский",
         type: "ROGAINE",
-        reg: "https://orgeo.ru/event/57095"
+        orgeo: 57095
     }
 ]

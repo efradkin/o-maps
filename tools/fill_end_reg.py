@@ -2,7 +2,8 @@
 # -*- coding: utf-8 -*-
 """
 fill_end_reg.py — заполняет поле `endReg` (окончание приёма заявок) в записях
-calendar-*.js по страницам регистрации из поля `reg`.
+calendar-*.js по страницам регистрации из поля `reg` и страницам событий
+orgeo из поля `orgeo` (номер или псевдоним: https://orgeo.ru/event/<orgeo>).
 
 Формат значения: 'YYYY-MM-DD HH:mm' (время московское, как на сайтах
 регистрации). Если время на странице не указано или это конец дня (23:59,
@@ -36,7 +37,7 @@ sportident.online/?…&reg=…), e-mail и прочие сайты не обра
   * если на странице дата не найдена (заявка ещё не открыта, уже закрыта и
     сайт срок не показывает, страница другого вида), запись не меняется —
     срок можно вписать вручную;
-  * новое поле вставляется строкой сразу после поля reg.
+  * новое поле вставляется строкой сразу после поля reg (если его нет — после orgeo).
 
 Скрипт правит файлы в --src на месте. Повторный запуск с теми же аргументами
 ничего не меняет. Перед записью файл
@@ -75,6 +76,9 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fill_bulletins import orgeo_field_urls      # noqa: E402  поле orgeo -> страницы событий
 
 USER_AGENT = 'Mozilla/5.0 (o-maps.spb.ru fill_end_reg)'
 FILE_RE = re.compile(r'^calendar-(?:early|fsor|common|(?:[a-z]+-)?\d{4})\.js$')
@@ -575,7 +579,7 @@ def main():
             by = {}
             for f in flds:
                 by.setdefault(f['key'], f)
-            if 'reg' not in by:
+            if 'reg' not in by and 'orgeo' not in by:
                 continue
             raw = lambda k: text[by[k]['vstart']:by[k]['vend']]
             sget = lambda k: single_string(raw(k)) if k in by else None
@@ -598,18 +602,20 @@ def main():
                                      'пропущена' % (FIELD, raw(FIELD))))
                 continue
             links = []
-            for url in string_literals(raw('reg')):
+            urls = orgeo_field_urls(raw('orgeo')) if 'orgeo' in by else []
+            urls += string_literals(raw('reg')) if 'reg' in by else []
+            for url in urls:
                 site, why = classify(url)
                 if site:
                     links.append((site, url.strip()))
                 else:
                     unsupported.append((fn, rid, url, why))
             if links:
-                tasks.append(dict(file=fn, id=rid, links=links, reg=by['reg'],
+                tasks.append(dict(file=fn, id=rid, links=links, reg=by.get('reg') or by['orgeo'],
                                   last=last))
 
     for rid in sorted(only - seen_only):
-        problems.append(('-', rid, 'запись с таким id и полем reg не найдена'))
+        problems.append(('-', rid, 'запись с таким id и полем reg или orgeo не найдена'))
 
     print('Файлов: %d, записей к обработке: %d (уже с %s, пропущены: %d)' % (
         len(parsed), len(tasks), FIELD, has_end_reg))

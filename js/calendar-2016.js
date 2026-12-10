@@ -70,7 +70,7 @@ let events2016 = [
         type: 'SKI',
         fmt: 'маркированная трасса 0830203811я, комбинация 0830223811я, спринт 0830133811я',
         coord: [59.278816, 32.380589],
-        reg: 'https://orgeo.ru/event/2421',
+        orgeo: 2421,
         endReg: '2016-01-27 23:00'
     },
     {
@@ -83,7 +83,7 @@ let events2016 = [
         type: 'SKI',
         coord: [59.278816, 32.380589],
         start: 'LO_CHAMP',
-        reg: 'https://orgeo.ru/event/2420',
+        orgeo: 2420,
         endReg: '2016-01-27 23:00',
         res: 'https://o-site.spb.ru/_races/16012931/160129_res.htm',
         o_site: '16012931',
@@ -145,7 +145,7 @@ let events2016 = [
         res: 'https://o-site.spb.ru/_races/160221_st/160221_res.htm',
         photo: 'http://vk.com/fotografiruy_vse?z=photo-42649628_403107330%2Falbum-42649628_228558137%2Frev',
         o_site: '160221_st',
-        reg: 'https://orgeo.ru/event/2327',
+        orgeo: 2327,
         map: 'sosnovka_2014',
         bulletin: 'https://o-site.spb.ru/_races/160221_st/160221_info3.pdf',
         o_gps: 900
@@ -188,7 +188,7 @@ let events2016 = [
         coord: [59.730087, 30.397814],
         res: 'https://o-site.spb.ru/_races/160228/160228_res.htm',
         o_site: '160228',
-        reg: 'https://orgeo.ru/event/2327',
+        orgeo: 2327,
         bulletin: 'https://o-site.spb.ru/_races/160228/160228_info_31.pdf',
         maps: [
             'https://o-site.spb.ru/_races/160228/Map10000_MT.gif',
@@ -698,7 +698,7 @@ let events2016 = [
         name: 'Соревнования памяти Ю.А.Березюка',
         res: 'https://o-site.spb.ru/_races/160515_B/160515_res.pdf',
         o_site: '160515_B',
-        reg: 'https://orgeo.ru/event/2705',
+        orgeo: 2705,
         bulletin: 'https://o-site.spb.ru/_races/160515_B/160515_info2.pdf',
         owner: 'EGRV_SRG',
         endReg: '2016-05-10 00:00'
@@ -1494,7 +1494,7 @@ let events2016 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/160925/160925_res.htm',
         o_site: '160925',
-        reg: 'https://orgeo.ru/event/3443',
+        orgeo: 3443,
         reskeep: 237,
         bulletin: 'https://o-site.spb.ru/_races/160925/160925_info3.pdf',
         o_gps: {
@@ -1612,7 +1612,7 @@ let events2016 = [
         video: 'https://www.youtube.com/watch?v=MrbF5BCPIbY',
         start: 'OKINCHITSA',
         o_site: '16100809_Ok',
-        reg: 'https://orgeo.ru/event/3526'
+        orgeo: 3526
     },
     {
         id: 'SPB_20161008_3',
@@ -1943,7 +1943,7 @@ let events2016 = [
         start: 'SNOW_WAY',
         res: 'https://o-site.spb.ru/_races/161127_tropa/161127_res.htm',
         o_site: '161127_tropa',
-        reg: 'https://orgeo.ru/event/3693',
+        orgeo: 3693,
         o_gps: 1584,
         bulletin: 'https://o-site.spb.ru/_races/161127_tropa/161127_info3.pdf'
     },

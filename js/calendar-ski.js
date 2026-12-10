@@ -6,7 +6,7 @@ let skiEvents = [
         place: 'Кириши',
         type: 'SK_RACE',
         coord: [59.441299, 32.277248],
-        reg: 'https://orgeo.ru/event/110',
+        orgeo: 110,
         endReg: '2012-02-25 12:00'
     },
     {
@@ -17,7 +17,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'эстафета',
         coord: [59.441299, 32.277248],
-        reg: 'https://orgeo.ru/event/120'
+        orgeo: 120
     },
     {
         id: 'SKI_20130224_1',
@@ -27,7 +27,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 12.5',
         coord: [59.396507, 31.991604],
-        reg: 'https://orgeo.ru/event/405',
+        orgeo: 405,
         endReg: '2013-02-23 23:00'
     },
     {
@@ -375,7 +375,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 25, 12.5',
         coord: [59.396507, 31.991604],
-        reg: 'https://orgeo.ru/event/1515',
+        orgeo: 1515,
         endReg: '2015-02-20 23:00'
     },
     {
@@ -609,7 +609,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'лыжная гонка',
         coord: [59.436886, 32.056149],
-        reg: 'https://orgeo.ru/event/2606'
+        orgeo: 2606
     },
     {
         id: 'SKI_20160225_1',
@@ -871,7 +871,7 @@ let skiEvents = [
         name: 'Кубок по лыжным гонкам "RED LAKE CUP" 1 этап',
         place: 'Ленинградская обл., п.Коробицыно, ГК "Красное Озеро"',
         fmt: 'дабл - полинг. спринт',
-        reg: 'https://orgeo.ru/event/3676',
+        orgeo: 3676,
         type: 'SK_RACE',
         coord: [60.809151, 30.116699],
         o_time: 16155
@@ -1172,7 +1172,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 20, 10',
         coord: [60.463142, 30.26553],
-        reg: 'https://orgeo.ru/event/4119',
+        orgeo: 4119,
         endReg: '2017-03-10 20:00'
     },
     {
@@ -1479,7 +1479,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 20, 10',
         coord: [59.450741, 32.003532],
-        reg: 'https://orgeo.ru/event/3999',
+        orgeo: 3999,
         endReg: '2018-02-22 18:00'
     },
     {
@@ -2088,7 +2088,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3, 2, 1, 0.3',
         coord: [60.178043, 30.542204],
-        reg: 'https://orgeo.ru/event/10600',
+        orgeo: 10600,
         endReg: '2019-09-28 09:30',
         price: 1
     },
@@ -2118,7 +2118,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '15, 10 классика',
         coord: [60.177197, 30.535995],
-        reg: 'https://orgeo.ru/event/11316',
+        orgeo: 11316,
         endReg: '2019-12-28 00:00'
     },
     {
@@ -2129,7 +2129,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'классика',
         coord: [60.177193, 30.536331],
-        reg: 'https://orgeo.ru/event/11320',
+        orgeo: 11320,
         endReg: '2019-12-28 19:00',
         price: 1
     },
@@ -2152,7 +2152,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'свободный',
         coord: [60.177197, 30.535995],
-        reg: 'https://orgeo.ru/event/11617',
+        orgeo: 11617,
         endReg: '2020-02-01 23:55'
     },
     {
@@ -2182,7 +2182,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'юниоры, юниорки, юноши и девушки 17 - 18 лет, юноши и девушки 15 - 16, спринт - классический стиль',
         coord: [60.177197, 30.535995],
-        reg: 'https://orgeo.ru/event/11618',
+        orgeo: 11618,
         endReg: '2020-02-01 23:55'
     },
     {
@@ -2288,7 +2288,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 7.5, 5',
         coord: [60.177197, 30.535995],
-        reg: 'https://orgeo.ru/event/14482',
+        orgeo: 14482,
         endReg: '2020-12-25 23:55',
         price: 1
     },
@@ -2300,7 +2300,7 @@ let skiEvents = [
         place: 'Токсово СКА',
         type: 'SK_RACE',
         fmt: '20, 10, 5',
-        reg: 'https://orgeo.ru/event/14646',
+        orgeo: 14646,
         o_time: 21098,
         owner: 'KLLG',
         coord: [60.160122, 30.556732],
@@ -2323,7 +2323,7 @@ let skiEvents = [
         date: '2021-01-09',
         name: 'Рождественская гонка',
         place: 'Токсово СКА',
-        reg: 'https://orgeo.ru/event/14708',
+        orgeo: 14708,
         type: 'SK_RACE',
         fmt: '10, 5',
         coord: [60.160122, 30.556732],
@@ -2371,7 +2371,7 @@ let skiEvents = [
         place: 'УТЦ "Кавголово"',
         type: 'SK_RACE',
         coord: [60.177197, 30.535995],
-        reg: 'https://orgeo.ru/event/15002',
+        orgeo: 15002,
         endReg: '2021-02-04 10:00'
     },
     {
@@ -2472,7 +2472,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 20, 10',
         coord: [59.450672, 32.003181],
-        reg: 'https://orgeo.ru/event/15450',
+        orgeo: 15450,
         endReg: '2021-02-20 23:00'
     },
     {
@@ -2535,7 +2535,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'свободный',
         coord: [60.177197, 30.535995],
-        reg: 'https://orgeo.ru/event/15550',
+        orgeo: 15550,
         endReg: '2021-02-24 23:00'
     },
     {
@@ -2586,7 +2586,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'лыжная гонка',
         coord: [60.068146, 30.407072],
-        reg: 'https://orgeo.ru/event/15602',
+        orgeo: 15602,
         endReg: '2021-03-06 00:00'
     },
     {
@@ -3022,7 +3022,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'эстафета',
         coord: [60.062962, 30.405607],
-        reg: 'https://orgeo.ru/event/20442',
+        orgeo: 20442,
         endReg: '2022-02-18 20:00'
     },
     {
@@ -3073,7 +3073,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '2, 1, 0.5',
         coord: [59.912926, 30.516476],
-        reg: 'https://orgeo.ru/event/20317',
+        orgeo: 20317,
         endReg: '2022-02-22 14:00'
     },
     {
@@ -3123,7 +3123,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'эстафета',
         coord: [60.062962, 30.405607],
-        reg: 'https://orgeo.ru/event/20645',
+        orgeo: 20645,
         endReg: '2022-02-25 20:00'
     },
     {
@@ -3889,7 +3889,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '1, 0.5',
         coord: [59.912926, 30.516476],
-        reg: 'https://orgeo.ru/event/26452',
+        orgeo: 26452,
         endReg: '2023-02-10'
     },
     {
@@ -3918,7 +3918,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'лыжная гонка',
         coord: [59.858749, 30.401691],
-        reg: 'https://orgeo.ru/event/26899'
+        orgeo: 26899
     },
     {
         id: 'SKI_20230219_1',
@@ -3957,7 +3957,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 20, 10',
         coord: [59.445671, 31.997791],
-        reg: 'https://orgeo.ru/event/26650',
+        orgeo: 26650,
         endReg: '2023-02-16 14:30'
     },
     {
@@ -4026,7 +4026,7 @@ let skiEvents = [
         date: '2023-02-25',
         name: 'Бугровская лыжня',
         place: 'Мистолово, г/к Охта Парк',
-        reg: 'https://orgeo.ru/event/26933',
+        orgeo: 26933,
         type: 'SK_RACE',
         fmt: '5, 2.5, 1',
         coord: [60.130817, 30.444487],
@@ -4605,7 +4605,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '5, 3',
         coord: [59.439499, 31.994308],
-        reg: 'https://orgeo.ru/event/32502',
+        orgeo: 32502,
         endReg: '2023-12-28 22:00'
     },
     {
@@ -4615,7 +4615,7 @@ let skiEvents = [
         place: 'Опилочный круг (Лыжная трасса)',
         type: 'SK_RACE',
         coord: [59.434502, 31.996067],
-        reg: 'https://orgeo.ru/event/32453',
+        orgeo: 32453,
         endReg: '2023-12-29 21:00'
     },
     {
@@ -4713,7 +4713,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'свободный, эстафета',
         coord: [59.434502, 31.996067],
-        reg: 'https://orgeo.ru/event/32027',
+        orgeo: 32027,
         endReg: '2024-01-11'
     },
     {
@@ -4734,7 +4734,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'свободный',
         coord: [59.439499, 31.994308],
-        reg: 'https://orgeo.ru/event/32761',
+        orgeo: 32761,
         endReg: '2024-01-12 15:00'
     },
     {
@@ -5002,7 +5002,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '1 свободный',
         coord: [59.91486, 30.520008],
-        reg: 'https://orgeo.ru/event/32979',
+        orgeo: 32979,
         endReg: '2024-02-08'
     },
     {
@@ -5270,7 +5270,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'свободный',
         coord: [59.436886, 32.056149],
-        reg: 'https://orgeo.ru/event/33984',
+        orgeo: 33984,
         endReg: '2024-03-02 14:30'
     },
     {
@@ -5492,7 +5492,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '0.7',
         coord: [59.450329, 32.007275],
-        reg: 'https://orgeo.ru/event/37748',
+        orgeo: 37748,
         endReg: '2024-09-13 08:00'
     },
     {
@@ -5776,7 +5776,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '8, 4.5, 3.8, 2.4, 1, 0.03 свободный',
         coord: [59.425892, 31.994894],
-        reg: 'https://orgeo.ru/event/39690',
+        orgeo: 39690,
         endReg: '2025-01-07 15:00'
     },
     {
@@ -5805,7 +5805,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '5, 3',
         coord: [59.439499, 31.994308],
-        reg: 'https://orgeo.ru/event/39162',
+        orgeo: 39162,
         endReg: '2025-01-10 12:00'
     },
     {
@@ -6139,7 +6139,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 4, 2, 1',
         coord: [59.8283, 30.568512],
-        reg: 'https://orgeo.ru/event/40546',
+        orgeo: 40546,
         endReg: '2025-02-14 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/40546_1c8efa0a25.jpg'
     },
@@ -6170,7 +6170,7 @@ let skiEvents = [
         place: 'Румболовский парк',
         type: 'SK_RACE',
         coord: [60.038048, 30.636051],
-        reg: 'https://orgeo.ru/event/41197',
+        orgeo: 41197,
         endReg: '2025-02-13 18:00'
     },
     {
@@ -6237,7 +6237,7 @@ let skiEvents = [
         place: 'Янино-1, ул. Новая, соор. 19, Заневский',
         type: 'SK_RACE',
         coord: [59.947243, 30.573027],
-        reg: 'https://orgeo.ru/event/41452',
+        orgeo: 41452,
         endReg: '2025-02-21 18:00'
     },
     {
@@ -6359,7 +6359,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '9, 6, 3 свободный, эстафета',
         coord: [59.436886, 32.056149],
-        reg: 'https://orgeo.ru/event/39691',
+        orgeo: 39691,
         endReg: '2025-02-28 21:00'
     },
     {
@@ -6859,7 +6859,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '4, 2, 1',
         coord: [59.899872, 31.009554],
-        reg: 'https://orgeo.ru/event/48881',
+        orgeo: 48881,
         endReg: '2025-12-30 22:00'
     },
     {
@@ -6938,7 +6938,7 @@ let skiEvents = [
         place: 'Кириши, Парк Прибрежный',
         type: 'SK_RACE',
         coord: [59.445675, 32.000801],
-        reg: 'https://orgeo.ru/event/49040',
+        orgeo: 49040,
         endReg: '2026-01-06 22:00'
     },
     {
@@ -6957,7 +6957,7 @@ let skiEvents = [
         place: 'Лыжная база г.Кировск',
         type: 'SK_RACE',
         coord: [59.899872, 31.009554],
-        reg: 'https://orgeo.ru/event/49000',
+        orgeo: 49000,
         endReg: '2026-01-07 22:25'
     },
     {
@@ -7274,7 +7274,7 @@ let skiEvents = [
         place: 'Янино-1, ул. Новая, соор. 19, Заневский',
         type: 'SK_RACE',
         coord: [59.947243, 30.573027],
-        reg: 'https://orgeo.ru/event/49138',
+        orgeo: 49138,
         endReg: '2026-01-30 12:00'
     },
     {
@@ -7285,7 +7285,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '5, 3, 2, 1',
         coord: [59.899872, 31.009554],
-        reg: 'https://orgeo.ru/event/49412',
+        orgeo: 49412,
         endReg: '2026-01-31 22:00'
     },
     {
@@ -7411,7 +7411,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'эстафета',
         coord: [59.439499, 31.994308],
-        reg: 'https://orgeo.ru/event/50145',
+        orgeo: 50145,
         endReg: '2026-02-11 18:25'
     },
     {
@@ -8137,7 +8137,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 4, 2, 1',
         coord: [59.828262, 30.568319],
-        reg: 'https://orgeo.ru/event/49234',
+        orgeo: 49234,
         endReg: '2026-02-12 20:00'
     },
     {
@@ -8148,7 +8148,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 5, 3, 2, 1',
         coord: [59.899872, 31.009554],
-        reg: 'https://orgeo.ru/event/49834',
+        orgeo: 49834,
         endReg: '2026-02-12 20:00'
     },
     {
@@ -8159,7 +8159,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '5, 3 свободный',
         coord: [59.439499, 31.994308],
-        reg: 'https://orgeo.ru/event/50144',
+        orgeo: 50144,
         endReg: '2026-02-14 18:00'
     },
     {
@@ -8198,7 +8198,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '50, 30, 20 свободный',
         coord: [59.445507, 31.997568],
-        reg: 'https://orgeo.ru/event/49241',
+        orgeo: 49241,
         endReg: '2026-02-21 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/49241_09b2e4fda8.pdf'
     },
@@ -8210,7 +8210,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '10, 5 свободный',
         coord: [59.445507, 31.997568],
-        reg: 'https://orgeo.ru/event/49581',
+        orgeo: 49581,
         endReg: '2026-02-21 17:00'
     },
     {
@@ -8267,7 +8267,7 @@ let skiEvents = [
         place: 'лыжная трасса Штоль',
         type: 'SK_RACE',
         coord: [58.725616, 29.812418],
-        reg: 'https://orgeo.ru/event/50439',
+        orgeo: 50439,
         endReg: '2026-02-27 23:55',
         price: 1
     },
@@ -8391,7 +8391,7 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: '6, 3, 2, 1, эстафета',
         coord: [59.899872, 31.009554],
-        reg: 'https://orgeo.ru/event/50953',
+        orgeo: 50953,
         endReg: '2026-03-13 21:00'
     },
     {

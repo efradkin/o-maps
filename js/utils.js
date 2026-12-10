@@ -648,8 +648,33 @@ function getEventOTimeLinks(evt) {
     return result;
 }
 
+// Событие orgeo: поле orgeo - номер или псевдоним события (число, строка или массив).
+// Страница события https://orgeo.ru/event/<orgeo> - и регистрация, и результаты;
+// сайт показывает её вместе с ссылками reg, как раньше ссылку orgeo из reg.
+const ORGEO_EVENT_URL = 'https://orgeo.ru/event/';
+const ORGEO_NOT_EVENT = new Set(['organizer', 'index', 'archive', 'create', 'info', 'registration', 'participants']);
+
+// Номер или псевдоним события из ссылки orgeo.ru/event/... (как orgeo_ref в tools/sync_calendar.py), иначе null.
+function orgeoEventRef(url) {
+    const m = String(url ?? '').match(/orgeo\.ru\/event\/(?:info\/|registration\/|participants\/)?([\w-]+)\/?(?:[#?].*)?$/i);
+    return m && !ORGEO_NOT_EVENT.has(m[1].toLowerCase()) ? m[1] : null;
+}
+
+function getEventOrgeoRefs(evt) {
+    return [...new Set(asList(evt?.orgeo)
+        .filter(x => x !== undefined && x !== null && String(x).trim() !== '')
+        .map(x => String(x).trim()))];
+}
+
+function getEventOrgeoLinks(evt) {
+    return getEventOrgeoRefs(evt).map(ref => ORGEO_EVENT_URL + encodeURIComponent(ref));
+}
+
 function getEventRegLinks(evt) {
-    const links = [...asList(evt?.reg).filter(Boolean).filter(url => !isOTimeRaceUrl(url))];
+    const orgeo = getEventOrgeoRefs(evt);
+    const links = [...asList(evt?.reg).filter(Boolean).filter(url => !isOTimeRaceUrl(url))
+        .filter(url => !orgeo.includes(orgeoEventRef(url)))];       // то же событие, что в orgeo
+    links.push(...getEventOrgeoLinks(evt));
     if (!eventHasPassed(evt)) links.push(...getEventOTimeLinks(evt));
     return [...new Set(links)];
 }

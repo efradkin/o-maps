@@ -5,8 +5,9 @@ fill_bulletins.py — заполняет поле `bulletin` в записях c
 
 Источник ссылки:
   * есть `o_site`  -> страница https://o-site.spb.ru/race.php?id=<o_site>;
-  * нет `o_site` или на странице о-сайта бюллетеня нет, а `reg` (строка или
-    массив) содержит ссылки на orgeo.ru -> страницы orgeo.
+  * нет `o_site` или на странице о-сайта бюллетеня нет, а у записи есть
+    событие orgeo — поле `orgeo` (номер, псевдоним или массив) или ссылки на
+    orgeo.ru в `reg` (строка или массив) -> страницы orgeo.
 Если страница о-сайта не загрузилась, orgeo не проверяется (запись попадает
 в «Ошибки загрузки» и обработается при следующем запуске).
 
@@ -530,8 +531,23 @@ def find_osite(task, fetcher):
     return choose(cands, url)
 
 
+ORGEO_EVENT_URL = 'https://orgeo.ru/event/%s'
+ORGEO_FIELD_ITEM = re.compile(r"""'([\w-]+)'|"([\w-]+)"|(\d+)""")
+
+
+def orgeo_field_urls(raw):
+    """Сырое значение поля orgeo (45841, 'blacksea2025', [1, 2]) -> страницы событий orgeo
+    (как sync_calendar.orgeo_url; здесь без импорта sync_calendar — он сам импортирует этот модуль)."""
+    out = []
+    for a, b, n in ORGEO_FIELD_ITEM.findall(re.sub(r'//[^\n]*|/\*.*?\*/', '', raw or '', flags=re.S)):
+        u = ORGEO_EVENT_URL % (a or b or n)
+        if u not in out:
+            out.append(u)
+    return out
+
+
 def find_orgeo(urls, fetcher):
-    """Все ссылки orgeo из reg, по порядку."""
+    """Все страницы событий orgeo записи (поле orgeo, ссылки orgeo из reg), по порядку."""
     cands, errors = [], []
     for u in urls:
         try:
@@ -759,8 +775,9 @@ def main():
                 continue
             if 'bulletin' in by:
                 continue
-            orgeo_urls = [u for u in string_literals(raw('reg'))
-                          if 'orgeo.ru' in u.lower()] if 'reg' in by else []
+            orgeo_urls = orgeo_field_urls(raw('orgeo')) if 'orgeo' in by else []
+            orgeo_urls += [u for u in string_literals(raw('reg'))
+                           if 'orgeo.ru' in u.lower() and u not in orgeo_urls] if 'reg' in by else []
             if 'o_site' in by:
                 if not key:
                     problems.append((fn, rid, 'o_site не является строкой: %s'
@@ -771,7 +788,7 @@ def main():
                                   group=groups[key]))
             elif orgeo_urls:
                 tasks.append(dict(file=fn, id=rid, kind='orgeo',
-                                  urls=orgeo_urls, anchor=by['reg']))
+                                  urls=orgeo_urls, anchor=by.get('reg') or by['orgeo']))
 
     if args.remove:
         edits = {}

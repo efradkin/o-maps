@@ -84,7 +84,7 @@ let events2017 = [
         place: 'База отдыха "Мечта", Будогощь',
         type: 'SKI',
         coord: [59.278816, 32.380589],
-        reg: 'https://orgeo.ru/event/3856',
+        orgeo: 3856,
         endReg: '2017-01-24 22:00'
     },
     {
@@ -98,7 +98,7 @@ let events2017 = [
         coord: [59.278816, 32.380589],
         res: 'https://o-site.spb.ru/_races/17012729/170127_rez.htm',
         o_site: '17012729',
-        reg: 'https://orgeo.ru/event/3855',
+        orgeo: 3855,
         bulletin: 'https://o-site.spb.ru/_races/17012729/17012729_info2.pdf',
         endReg: '2017-01-24 22:00',
         map: 'budogosch_svetloe_winter_2024'
@@ -629,7 +629,7 @@ let events2017 = [
         name: 'Соревнования памяти Ю.А.Березюка',
         place: 'Будогощь',
         coord: [59.298985, 32.460903],
-        reg: 'https://orgeo.ru/event/4112',
+        orgeo: 4112,
         endReg: '2017-04-26 23:55',
         info: '3-и традиционные Соревнования памяти Юрия Александровича Березюка. Кубок города Кириши по спортивному ориентированию. Кубок Профкома ООО «ПО Киришинефтеоргсинтез»',
         o_site: '170514',
@@ -977,7 +977,7 @@ let events2017 = [
         name: 'Кузьмолово - День ориентирования',
         place: 'КШСО',
         coord: [60.107933, 30.492723],
-        reg: 'https://orgeo.ru/event/4666',
+        orgeo: 4666,
         endReg: '2017-05-23 22:00'
     },
     {
@@ -1647,7 +1647,7 @@ let events2017 = [
         coord: [59.278816, 32.380589],
         res: 'https://o-site.spb.ru/_races/170923_velo/170923_res_velo.html',
         o_site: '170923_velo',
-        reg: 'https://orgeo.ru/event/5076',
+        orgeo: 5076,
         bulletin: 'https://o-site.spb.ru/_races/170923_velo/170923_info_velo.pdf',
         endReg: '2017-09-22 18:00'
     },
@@ -1662,7 +1662,7 @@ let events2017 = [
         res: 'https://orgeo.ru/live/#/5260',
         video: 'http://northernwind.spb.ru/videosplit/2018/chspb_marathon',
         o_site: '170924',
-        reg: 'https://orgeo.ru/event/5260',
+        orgeo: 5260,
         reskeep: 236,
         bulletin: 'https://o-site.spb.ru/_races/170924/170924_info3.pdf',
         o_gps: {
@@ -2154,7 +2154,8 @@ let events2017 = [
         fmt: 'спринт',
         coord: [59.869026, 30.196257],
         start: 'SNOW_WAY',
-        reg: ['http://o-reg.spb.ru/entry-list?id=818', 'https://orgeo.ru/event/5596'],
+        orgeo: 5596,
+        reg: 'http://o-reg.spb.ru/entry-list?id=818',
         res: 'https://o-site.spb.ru/_races/171126/171126_res.htm',
         photo: 'https://o-site.spb.ru/_races/171126/171126_photos.rar',
         bulletin: 'https://o-site.spb.ru/_races/171126/171126_info1-3.pdf',
@@ -2248,7 +2249,7 @@ let events2017 = [
         info: 'размещаются в средней общеобразовательной школе № 473 Калининского района по адресу: ул. Верности, д. 28, корп.',
         bulletin: 'https://o-site.spb.ru/_races/171217/171217_info1-3.pdf',
         o_site: '171217',
-        reg: 'https://orgeo.ru/event/5705',
+        orgeo: 5705,
         map: 'piskarevsky_2012',
         o_gps: 3175
     },

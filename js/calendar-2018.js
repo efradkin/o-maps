@@ -95,7 +95,7 @@ let events2018 = [
         name: 'ЧиП СЗФО',
         place: 'База отдыха "Мечта", Будогощь',
         coord: [59.278816, 32.380589],
-        reg: 'https://orgeo.ru/event/8333'
+        orgeo: 8333
     },
     {
         id: 'SPB_20180126_1',
@@ -106,7 +106,7 @@ let events2018 = [
         start: 'LO_CHAMP',
         type: 'SKI',
         coord: [59.278816, 32.380589],
-        reg: 'https://orgeo.ru/event/registration/5769',
+        orgeo: 5769,
         endReg: '2018-01-24 13:00',
         res: 'https://o-site.spb.ru/_races/18012628/180126_res.pdf',
         o_site: '18012628',
@@ -136,7 +136,7 @@ let events2018 = [
         video: 'https://www.youtube.com/watch?v=vPXrpVjzDlQ',
         info: 'Проходят при поддержке ОАО "Фацер"',
         o_site: '180128',
-        reg: 'https://orgeo.ru/event/5925',
+        orgeo: 5925,
         bulletin: 'https://o-site.spb.ru/_races/180128/180128_info3.pdf',
         map: 'pavlovsk_2012'
     },
@@ -388,7 +388,7 @@ let events2018 = [
         date: '2018-03-18',
         name: 'Соревнования по спортивному ориентированию среди жителей Красногвардейского района Санкт-Петербурга',
         place: 'Красногвардейский р-н',
-        reg: 'https://orgeo.ru/event/6251'
+        orgeo: 6251
     },
     {
         id: 'SPB_20180318_2',
@@ -396,7 +396,7 @@ let events2018 = [
         name: 'Соревнования по спортивному ориентированию среди жителей Красногвардейского района Санкт-Петербурга',
         place: 'ул. Коммуны д.51 к.1',
         coord: [59.977673, 30.479654],
-        reg: 'https://orgeo.ru/event/6269',
+        orgeo: 6269,
         endReg: '2018-03-17 23:00'
     },
     {
@@ -440,7 +440,8 @@ let events2018 = [
         coord: [60.145702, 30.205418],
         name: 'Всеволожская тропа:Сертолово',
         start: 'VSEVOLOZHSK_WAY',
-        reg: ['http://o-reg.spb.ru/entry-list?id=865', 'https://orgeo.ru/event/6328'],
+        orgeo: 6328,
+        reg: 'http://o-reg.spb.ru/entry-list?id=865',
         endReg: '2018-04-05 20:00',
         res: 'https://o-site.spb.ru/_races/180408/180804_res.htm',
         o_site: '180408',
@@ -510,7 +511,7 @@ let events2018 = [
         name: 'Соревнования по спортивному квесту среди жителей Красногвардейского района',
         place: 'Полюстровский парк',
         coord: [59.962582, 30.430367],
-        reg: 'https://orgeo.ru/event/6402',
+        orgeo: 6402,
         endReg: '2018-04-20 20:00',
         map: 'polyustrovsky_2022'
     },
@@ -545,7 +546,7 @@ let events2018 = [
         name: 'Царскосельский Азимут',
         res: 'https://orgeo.ru/live/#/6566',
         o_site: '180425ca',
-        reg: 'https://orgeo.ru/event/6566',
+        orgeo: 6566,
         bulletin: 'https://o-site.spb.ru/_races/180425ca/180425_info3.pdf',
         map: 'pushkin_babolovsky_2019'
     },
@@ -620,7 +621,7 @@ let events2018 = [
         place: 'Будогощь',
         coord: [59.315002, 32.412041],
         name: '4-е соревнования Памяти Ю.А.Березюка',
-        reg: 'https://orgeo.ru/event/info/5866',
+        orgeo: 5866,
         endReg: '2018-04-28 23:55',
         o_site: '180506_B',
         bulletin: 'https://o-site.spb.ru/_races/180506_B/180506_info2.pdf',
@@ -1562,7 +1563,7 @@ let events2018 = [
         start: 'LO_CHAMP',
         type: 'VELO',
         coord: [59.278816, 32.380589],
-        reg: 'https://orgeo.ru/event/7454',
+        orgeo: 7454,
         endReg: '2018-09-28 20:00',
         o_site: '180929_velo',
         bulletin: 'https://o-site.spb.ru/_races/180929_velo/18092930_info_velo.pdf'
@@ -1642,7 +1643,7 @@ let events2018 = [
         start: 'LO_CHAMP',
         type: 'VELO',
         coord: [59.278816, 32.380589],
-        reg: 'https://orgeo.ru/event/7454',
+        orgeo: 7454,
         endReg: '2018-09-28 20:00',
         o_site: '180930_velo',
         bulletin: 'http://o-site.spb.ru/_races/180929_velo/18092930_info_velo.pdf'
@@ -1853,7 +1854,8 @@ let events2018 = [
         endDate: '2018-10-21', // !
         place: 'Пальцево',
         name: 'Золотая осень',
-        reg: ['http://o-reg.spb.ru/entry-list?id=951', 'https://orgeo.ru/event/7867'],
+        orgeo: 7867,
+        reg: 'http://o-reg.spb.ru/entry-list?id=951',
         res: 'https://o-site.spb.ru/_races/181020/res1.htm',
         video: ['https://www.youtube.com/watch?v=Exf5pftDSBk','https://www.youtube.com/watch?v=tvYLbNkshfc'],
         owner: 'VYBORG',
@@ -2100,7 +2102,7 @@ let events2018 = [
         place: 'Гарболово',
         // fmt: 'соревнования на дистанции кросс - классика',
         coord: [60.346527, 30.50141],
-        reg: 'https://orgeo.ru/event/7980',
+        orgeo: 7980,
         name: 'Всеволожская тропа, 1 этап',
         start: 'VSEVOLOZHSK_WAY',
         reskeep: 93,
@@ -2238,7 +2240,7 @@ let events2018 = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         coord: [59.604321, 31.194151],
-        reg: 'https://orgeo.ru/event/8075',
+        orgeo: 8075,
         endReg: '2018-12-07 08:30'
     },
     {
@@ -2260,7 +2262,8 @@ let events2018 = [
         coord: [60.00499, 30.392418],
         name: 'Снежная тропа, 4 этап',
         start: 'SNOW_WAY',
-        reg: ['http://www.o-reg.spb.ru/entry-list?id=976', 'https://orgeo.ru/event/8228'],
+        orgeo: 8228,
+        reg: 'http://www.o-reg.spb.ru/entry-list?id=976',
         res: 'https://o-site.spb.ru/_races/181216/https://orgeo.ru/live/#/8228',
         o_site: '181216',
         bulletin: 'https://o-site.spb.ru/_races/181216/181216_info2.pdf',
@@ -2315,7 +2318,7 @@ let events2018 = [
         name: 'Новогодняя тренировка',
         place: 'Клубная тренировка',
         coord: [60.007133, 30.616449],
-        reg: 'https://orgeo.ru/event/8309',
+        orgeo: 8309,
         endReg: '2018-12-28 23:00'
     },
     {
