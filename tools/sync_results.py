@@ -243,6 +243,9 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   --retry-errors    повторить адреса, которые в прошлый раз не скачались с
                     ответом «нет файла» (404 и т. п.; по умолчанию — не раньше
                     чем через 7 дней; сбои связи повторяются и без ключа)
+  --keep-records    не пересобирать records.json (так его запускает
+                    sync_calendar.py -n: календарь там правится на копии и не
+                    записывается, а указатель должен отвечать записанному)
   --hubs            если ссылка из res ведёт не на протокол, а на страницу со
                     ссылками на протоколы, — взять протоколы с неё (по тем же
                     строгим правилам, что и для link)
@@ -276,6 +279,11 @@ https://site/starts/x-2025/results.html), или год записи стоит 
 
 Проверка самого скрипта без интернета — tools/test_sync_results.py (что именно
 проверяется — в его шапке). Запускать после установки и после правок.
+
+Обычно запускается из sync_calendar.py (шаг results) — на той же временной копии
+calendar-*.js, после шагов сайтов, с той же областью (без ключей — с окном
+45 дней). Отдельно его стоит запускать для своих ключей (--offline, --refresh,
+--hubs, --id и т. п.).
 
 Скрипт заменяет fetch_splits.py: тот определял сплиты по слову в ссылке и писал
 в split локальный путь. Вместе их запускать не нужно.
@@ -2771,12 +2779,14 @@ class Job:
                 continue
             head = {k: r.get(k) for k in ('date', 'endDate', 'year', 'name') if isinstance(r.get(k), (str, int))}
             out[r.id] = dict(head, file=r.cf.name, **item)
+        self.records = out
+        if getattr(self.a, 'keep_records', False):  # прогон на копии из sync_calendar.py -n
+            return
         os.makedirs(self.store.dir, exist_ok=True)
         path = os.path.join(self.store.dir, 'records.json')
         with open(path + '.part', 'w', encoding='utf-8', newline='\n') as f:
             json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=True)
         os.replace(path + '.part', path)
-        self.records = out
 
     # --- весь прогон
 
@@ -2898,8 +2908,9 @@ def print_report(job, changed_files, dry):
             print('  %-32s %5d  %s  %d  %d' % (h, n, OG.duration(t), fail, skip))
     verb = 'Будут изменены' if dry else 'Изменены'
     print('\n%s файлы (%d): %s' % (verb, len(changed_files), ', '.join(changed_files) or '—'))
-    print('Хранилище: %s (опись — index.json, указатель по записям — records.json: %d записей)' % (
-        job.store.dir, len(job.records)))
+    print('Хранилище: %s (опись — index.json, указатель по записям — records.json: %d записей%s)' % (
+        job.store.dir, len(job.records),
+        ', не перезаписан' if getattr(job.a, 'keep_records', False) else ''))
 
 
 # ------------------------------------------------------------------- запуск
@@ -2939,6 +2950,8 @@ def main(argv=None):
     ap.add_argument('--retry-errors', action='store_true', help='повторить несостоявшиеся загрузки')
     ap.add_argument('--no-refresh', action='store_true',
                     help='ничего прочитанного не перечитывать: только новое и несостоявшееся')
+    ap.add_argument('--keep-records', action='store_true',
+                    help='не пересобирать records.json (для sync_calendar.py -n)')
     ap.add_argument('--hubs', action='store_true', help='брать протоколы со страниц-списков из res')
     ap.add_argument('--workers', type=int, default=8, help='параллельных загрузок (по умолч. 8)')
     ap.add_argument('--sleep', type=float, default=0.5, metavar='SEC',

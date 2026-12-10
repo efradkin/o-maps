@@ -30,12 +30,21 @@ sync_calendar.py — получение и обновление записей �
             fill_end_reg.py);
   names     start и owner по названию записи (правила NAME_RULES в начале
             скрипта, см. ниже);
+  results   sync_results.py — ссылки на результаты и сплиты (res, split) и их
+            локальные копии в external/results; внешний скрипт, идёт после
+            шагов сайтов: ему нужны o_site, orgeo и reskeep, вписанные ими
+            (и новые записи). Хранилище — в корне сайта над --src (--root).
+            Долгий шаг; отключается --skip results;
   ogps      fill_ogps.py --apply — ссылки на GPS-трансляции o-gps-center.ru;
             внешний скрипт, идёт последним, чтобы видеть новые записи.
-Все шаги работают с временной копией calendar-*.js; в --src файлы
-записываются в конце, только изменившиеся и только если node --check прошёл.
-С -n не записывается ничего, но все шаги, включая внешние, отрабатывают на
-копии, так что отчёт показывает итог всего прогона.
+Все шаги работают с временной копией calendar-*.js (рядом с ней лежит копия
+starts.js — только для чтения); в --src файлы записываются в конце, только
+изменившиеся и только если node --check прошёл. С -n не записывается ничего
+в --src, но все шаги, включая внешние, отрабатывают на копии, так что отчёт
+показывает итог всего прогона. Исключение — хранилище sync_results.py: файлы
+скачиваются и опись index.json обновляется и с -n (это кэш, как у самого
+sync_results.py -n), а указатель records.json с -n не пересобирается
+(ключ --keep-records): он должен отражать то, что записано в календаре.
 
 Какие старты обрабатываются (одно из трёх):
   без ключей     то же, что --fresh 14: старты, прошедшие за последние 14 дней,
@@ -45,10 +54,17 @@ sync_calendar.py — получение и обновление записей �
                  (--year 2010-2019);
   --all          вся история (o-site с 2002 года, orgeo целиком — долго).
 Сюда относятся и события источников (по их датам), и записи календаря (по date
-и endDate). Внешним скриптам передаются те же --fresh/--year (при --all — без
-них). fill_ogps.py принимает только один год, поэтому для нескольких лет он
-запускается один раз без --year — полный проход по списку трансляций, и
-уверенные соответствия впишутся в записи любых лет.
+и endDate). Внешним скриптам передаются те же --fresh/--year:
+  * import_calendar_msk.py, import_calendar_malakhit.py — --fresh N или --year
+    (каждый год отдельно); при --all — без ключей (у них это вся таблица);
+  * fill_ogps.py — --fresh N или --year (только один год: для нескольких лет он
+    запускается без --year — полный проход по списку трансляций, и уверенные
+    соответствия впишутся в записи любых лет); при --all — без ключей;
+  * sync_results.py — --fresh N, --year или --all. Без ключей области
+    sync_results.py запускается тоже без них, со своим окном в 45 дней: он
+    перечитывает страницы стартов первые 30 дней, пока выкладывают протоколы и
+    сплиты, а 14 дней для этого мало. С -v ему передаётся -v.
+Ключ -n внешним скриптам не передаётся: они правят копию (см. выше).
 
 Как источник находит запись календаря:
   1. по ссылке: o-site — записи с тем же o_site (одна страница о-сайта может
@@ -260,12 +276,13 @@ place: начальные п., д., ст., гор. удаляются во вс�
   --year Y         старты года Y (YYYY или YYYY-YYYY; можно повторять).
   --all            вся история.
   --only STEPS     выполнить только эти шаги (через запятую:
-                   msk,malakhit,osite,orgeo,otime,reskeep,endreg,names,ogps).
+                   msk,malakhit,osite,orgeo,otime,reskeep,endreg,names,
+                   results,ogps).
   --skip STEPS     пропустить эти шаги.
   -n, --dry-run    ничего не записывать в --src, только показать.
   -v, --verbose    подробный отчёт: расхождения name/place/fmt/type, события
                    вне регионов, несопоставленные события с неразобранной
-                   датой.
+                   датой; передаётся и sync_results.py.
   --workers N      сколько страниц качать одновременно (по умолчанию 4).
   --zip FILE       упаковать изменённые файлы в архив (внутри — каталог js/);
                    при -n и без изменений архив не создаётся.
@@ -278,6 +295,7 @@ place: начальные п., д., ст., гор. удаляются во вс�
   python tools/sync_calendar.py -n                 # актуальные старты, что изменится
   python tools/sync_calendar.py                    # то же с записью
   python tools/sync_calendar.py --fresh 3 --skip msk,malakhit
+  python tools/sync_calendar.py --skip results     # без результатов и сплитов (быстрее)
   python tools/sync_calendar.py --year 2026 -n -v --out
   python tools/sync_calendar.py --year 2010-2019 --only osite -n
   python tools/sync_calendar.py --all -n --out
@@ -310,7 +328,7 @@ import fill_ogps as OG          # noqa: E402  токены, прогресс, Te
 import fill_bulletins as FB     # noqa: E402  разбор calendar-*.js, бюллетени
 import fill_end_reg as FE       # noqa: E402  сайты регистрации
 
-STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'endreg', 'names', 'ogps']
+STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'endreg', 'names', 'results', 'ogps']
 FRESH_DEFAULT = 14
 SERIES_DAYS = 14        # страница о-сайта длиннее — серия/сезон, а не один старт
 UMBRELLA_DAYS = 60      # записи длиннее — «зонтики», по словам не сопоставляются
@@ -5010,6 +5028,10 @@ def main():
         names = [f for f in sorted(os.listdir(src)) if DATA_FILE.fullmatch(f)]
         for f in names:
             shutil.copy2(os.path.join(src, f), os.path.join(work, f))
+        # starts.js нужен import_calendar_msk.py (организаторы стартов) рядом с calendar-msk-*.js;
+        # в --src он не записывается: names — только calendar-*.js
+        if os.path.isfile(os.path.join(src, 'starts.js')):
+            shutil.copy2(os.path.join(src, 'starts.js'), os.path.join(work, 'starts.js'))
         py = sys.executable
         if 'msk' in steps:
             run_external([py, os.path.join(TOOLS, 'import_calendar_msk.py'), '--src', work] + scope.args(),
@@ -5021,6 +5043,20 @@ def main():
             step_sites(work, scope, steps, a.workers, a.verbose, os.path.join(src, 'starts.js'))
         if 'otime' in steps:
             step_otime(work, scope, a.workers, a.verbose)
+        if 'results' in steps:
+            # --root: хранилище external/results и ссылки './docs/…' — от корня сайта, а не от копии
+            cmd = [py, os.path.join(TOOLS, 'sync_results.py'), '--src', work,
+                   '--root', os.path.dirname(os.path.abspath(src))]
+            if scope.kind == 'all':
+                cmd += ['--all']                # без ключей у него — 45 дней, а не вся история
+            elif scope.kind == 'years' or a.fresh is not None:
+                cmd += scope.args()
+            # без ключей области — его окно по умолчанию (45 дней), см. шапку
+            if a.verbose:
+                cmd += ['-v']
+            if a.dry_run:
+                cmd += ['--keep-records']       # records.json — по записанному календарю
+            run_external(cmd, 'Результаты и сплиты (sync_results.py)')
         if 'ogps' in steps:
             cmd = [py, os.path.join(TOOLS, 'fill_ogps.py'), '--src', work, '--apply']
             if scope.kind == 'fresh':
