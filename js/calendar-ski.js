@@ -9002,7 +9002,8 @@ let skiEvents = [
         fmt: '15, 30',
         coord: [59.71136, 30.420088],
         o_time: 27165,
-        link: 'https://vk.com/cfkcsnews'
+        link: 'https://vk.com/cfkcsnews',
+        price: 0
     },
     {
         id: 'SKI_20270131_RL1',

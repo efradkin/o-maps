@@ -4272,6 +4272,7 @@ let mskEvents2026 = [
         name: "Открытая тренировка",
         place: "Головинский канал",
         orgeo: 57434,
+        reg: "https://buyrun.ru/event/166",
         type: "ORIENT",
         fmt: "ночной спринт",
         coord: [55.845124, 37.507398],

@@ -4380,6 +4380,7 @@ let events2026 = [
         orgeo: 57207,
         endReg: '2026-12-04 20:00',
         bulletin: 'https://o-site.spb.ru/_races/261205_WN/261205_info.pdf',
+        res: 'https://t.me/whitenightesspb/975',
         map: 'orovo_2019'
     },
 /*
@@ -4410,6 +4411,7 @@ let events2026 = [
         bulletin: 'https://orgeo.ru/files/event/file/57144_3d1fb865d3.pdf',
         photo: 'https://vk.ru/album-196511971_312537365',
         video: 'https://t.me/orient_spb/13021/57565',
+        res: 'https://t.me/whitenightesspb/984',
         owner: 'WN',
         map: 'vasiljevsky_wn_2024'
     },
@@ -4475,6 +4477,16 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/261220/261220_info.pdf',
         owner: 'WN',
         map: 'kavgolovo_2017'
+    },
+    {
+        id: 'SPB_20261220_2',
+        date: '2026-12-20',
+        name: 'XIII Кубок Весты №4, П-во Приозерска',
+        place: 'Приозерск, КЦ "Карнавал"',
+        link: 'https://vk.ru/wall-30365190_9863',
+        fmt: 'ночное',
+        owner: 'VESTA_PRIOZERSK',
+        map: 'priozersk_karnaval_2023'
     },
     {
         id: 'SPB_20261226_1',
