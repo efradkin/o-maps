@@ -8994,6 +8994,17 @@ let skiEvents = [
         price: 1
     },
     {
+        id: 'SKI_20270130_1',
+        date: '2027-01-30',
+        name: 'II лыжный марафон «Царская тридцатка»',
+        place: 'Пушкин, Отдельный парк',
+        type: 'SK_RACE',
+        fmt: '15, 30',
+        coord: [59.71136, 30.420088],
+        o_time: 27165,
+        link: 'https://vk.com/cfkcsnews'
+    },
+    {
         id: 'SKI_20270131_RL1',
         date: '2027-01-31',
         name: 'Сокольи горы КЛ',
