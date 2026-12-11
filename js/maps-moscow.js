@@ -1510,6 +1510,15 @@ let moscowMaps = [
         type: ['CITY']
     },
     {
+        name: 'Бабушкинский парк',
+        year: 2026,
+        url: './maps/moscow/ak/babushkinsky_2026.webp',
+        bounds: [[55.8845787, 37.6561975], [55.8824605, 37.6723123], [55.8713262, 37.6510262]],
+        author: ['MNKV','SKLV_V'],
+        type: ['PARK'],
+        owner: 'MLKHT'
+    },
+    {
         name: 'Медведково',
         year: 2022,
         url: './maps/moscow/o-mephi/20210531_623.webp',
@@ -1520,15 +1529,6 @@ let moscowMaps = [
         author: 'MNKV',
         type: ['PARK'],
         owner: 'FSO_MSK'
-    },
-    {
-        name: 'Бабушкинский парк',
-        year: 2026,
-        url: './maps/moscow/ak/babushkinsky_2026.webp',
-        bounds: [[55.8846750, 37.6551247], [55.8832428, 37.6715398], [55.8715067, 37.6516914]],
-        author: ['MNKV','SKLV_V'],
-        type: ['PARK'],
-        owner: 'MLKHT'
     },
     {
         name: 'Медведково',
