@@ -175,27 +175,48 @@ const isObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
  * Одинаковые подписи сайт различает невидимым символом — здесь он убирается.
  */
 function gpsEntries(evt) {
-    const prefixed = (value, prefix) => {
-        if (!isObject(value)) return prefix + value;
-        const out = {};
-        for (const [k, v] of Object.entries(value)) out[k] = prefix + v;
-        return out;
+    // Пустые значения отбрасываются, как normalizeGpsValue(); o_gps — номер, адрес,
+    // объект { 'подпись': номер } или массив номеров (с октября 2026).
+    const hasItem = v => v !== null && v !== undefined && v !== '';
+    const normalize = value => {
+        if (Array.isArray(value)) {
+            const items = value.filter(hasItem);
+            return items.length ? items : null;
+        }
+        if (isObject(value)) {
+            const entries = Object.entries(value).filter(([, v]) => hasItem(v));
+            return entries.length ? Object.fromEntries(entries) : null;
+        }
+        return hasItem(value) ? value : null;
     };
-    let gps = evt.gps;
-    if (!gps && evt.o_gps) gps = prefixed(evt.o_gps, O_GPS_PREFIX);
+    const toOGps = id => (/^https?:\/\//i.test(String(id)) ? String(id) : O_GPS_PREFIX + id);
+    let gps = normalize(evt.gps);
+    const label = gps !== null ? 'GPS' : 'O-GPS';
+    if (gps === null) {
+        const oGps = normalize(evt.o_gps);
+        if (oGps !== null) {
+            gps = isObject(oGps) ? Object.fromEntries(Object.entries(oGps).map(([k, v]) => [k, toOGps(v)]))
+                : Array.isArray(oGps) ? oGps.map(toOGps) : toOGps(oGps);
+        }
+    }
+    // Массив — подписи «GPS 1», «GPS 2»… (getGPS() делает так же, когда есть Livelox или rg).
+    if (Array.isArray(gps)) {
+        gps = gps.length === 1 ? gps[0]
+            : Object.fromEntries(gps.map((url, i) => [label + ' ' + (i + 1), url]));
+    }
 
     const extra = {};
     if (evt.livelox != null) {
-        const ids = asArray(evt.livelox);
+        const ids = asArray(evt.livelox).filter(hasItem);
         ids.forEach((id, i) => { extra['Livelox' + (ids.length > 1 ? ' ' + (i + 1) : '')] = LIVELOX_PREFIX + id; });
     }
     const rg = evt.rg ? (isObject(evt.rg) ? evt.rg : { 'RouteGadget': evt.rg }) : {};
 
     if (!Object.keys(extra).length && !Object.keys(rg).length) {
-        if (!gps) return [];
-        return isObject(gps) ? Object.entries(gps) : asArray(gps).map(v => [evt.gps ? 'GPS' : 'O-GPS', v]);
+        if (gps === null) return [];
+        return isObject(gps) ? Object.entries(gps) : [[label, gps]];
     }
-    const result = !gps ? {} : isObject(gps) ? { ...gps } : { [evt.gps ? 'GPS' : 'O-GPS']: gps };
+    const result = gps === null ? {} : isObject(gps) ? { ...gps } : { [label]: gps };
     for (const [k, v] of [...Object.entries(extra), ...Object.entries(rg)]) {
         let key = k;
         while (key in result) key += '\u200B';
@@ -420,15 +441,61 @@ function orgeoLiveUrls(evt) {
     return [...new Set(nums)].filter(n => !shown.has(n)).map(n => ORGEO_LIVE_URL + n);
 }
 
-/** Ссылки регистрации события: o_reg, reg и страницы событий orgeo — повторяет getEventRegLinks() без o_time. */
+/** O-Time (поле o_time — номер) — повторяет eventHasPassed() и getEventOTimeLinks() из js/utils.js.
+ *  Будущий и текущий старт — ссылка в регистрации, прошедший — в результатах. Решается
+ *  в день сборки выгрузки: старт, прошедший после неё, переедет в результаты со следующей сборкой. */
+const O_TIME_RACE_URL = 'https://reg.o-time.ru/race/';
+const isOTimeRaceUrl = url => /o-time\.ru\/race\/\d+/i.test(String(url ?? ''));
+
+function eventHasPassed(evt) {
+    let date = evt.endDate || evt.date;
+    if (Array.isArray(date)) date = date[date.length - 1];
+    if (date) {
+        const value = String(date).substring(0, 10);
+        if (/^\d{4}-\d{2}-\d{2}$/.test(value)) {
+            const now = new Date();
+            const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'),
+                String(now.getDate()).padStart(2, '0')].join('-');
+            return value < today;
+        }
+    }
+    return !!evt.year && Number(evt.year) < new Date().getFullYear();
+}
+
+function oTimeUrls(evt) {
+    const links = [];
+    if (evt.o_time !== undefined && evt.o_time !== null && evt.o_time !== '') {
+        links.push(O_TIME_RACE_URL + encodeURIComponent(String(evt.o_time)));
+    }
+    for (const url of [...asArray(evt.reg), ...asArray(evt.res)]) {
+        if (isOTimeRaceUrl(url)) links.push(url);
+    }
+    const seen = new Set();
+    return links.filter(url => {
+        const id = (String(url).match(/o-time\.ru\/race\/(\d+)/i) || [])[1];
+        if (!id || seen.has(id)) return false;
+        seen.add(id);
+        return true;
+    });
+}
+
+/** Результаты события: res без ссылок O-Time и O-Time прошедшего старта — повторяет getEventResultLinks(). */
+function eventResultUrls(evt) {
+    const links = asArray(evt.res).filter(Boolean).filter(url => !isOTimeRaceUrl(url));
+    if (eventHasPassed(evt)) links.push(...oTimeUrls(evt));
+    return [...new Set(links)];
+}
+
+/** Ссылки регистрации события: o_reg, reg, страницы событий orgeo и O-Time — повторяет getEventRegLinks(). */
 function eventRegUrls(evt) {
     const refs = v => [...new Set(asArray(v).map(x => String(x ?? '').trim()).filter(Boolean))];
     const orgeo = refs(evt.orgeo);
     const oreg = refs(evt.o_reg);
     const links = oreg.map(ref => OREG_DAY_URL + encodeURIComponent(ref));
-    links.push(...asArray(evt.reg).filter(Boolean)
+    links.push(...asArray(evt.reg).filter(Boolean).filter(u => !isOTimeRaceUrl(u))
         .filter(u => !orgeo.includes(orgeoEventRef(u)) && !oreg.includes(oRegDayRef(u))));
     links.push(...orgeo.map(ref => ORGEO_EVENT_URL + encodeURIComponent(ref)));
+    if (!eventHasPassed(evt)) links.push(...oTimeUrls(evt));
     return [...new Set(links)];
 }
 
@@ -587,8 +654,8 @@ function buildLinks(evt) {
         add({ kind: 'site', label: s.label, url: s.url, iconPath: s.iconPath, slot: 'title' });
     }
 
-    // Регистрация — как getEventRegLinks() в js/utils.js: o-reg из поля o_reg, ссылки reg
-    // и страницы событий orgeo из поля orgeo (номер или псевдоним).
+    // Регистрация — как getEventRegLinks() в js/utils.js: o-reg из поля o_reg, ссылки reg,
+    // страницы событий orgeo из поля orgeo (номер или псевдоним) и O-Time будущего старта.
     for (const r of eventRegUrls(evt)) {
         add({ kind: 'reg', label: regLabel(r), url: r, icon: regIcon(r), slot: 'title' });
     }
@@ -606,7 +673,8 @@ function buildLinks(evt) {
     // (buildEventPlaceOMaps): 🗺️ карта, 🌐 координаты, 🚸 трек. Карта
     // открывается на своей странице (поле page карты или page её старта),
     // остальные — на spb.html; выбранная страница действует и для следующих
-    // ссылок, как на сайте. Трек — только если нет ни карты, ни координат.
+    // ссылок, как на сайте. 🌐 — один раз, после всех карт (с ноября 2026).
+    // Трек — только если нет ни карты, ни координат.
     let mapPage = 'spb.html';
     const hasCoord = Array.isArray(evt.coord) && evt.coord.length === 2;
     const coordLink = () => add({
@@ -623,8 +691,8 @@ function buildLinks(evt) {
                 kind: 'map', label: 'Карта на O-Maps', glyph: '🗺️', slot: 'place',
                 url: `${SITE}${mapPage}?calendar&map=${m}`,
             });
-            if (hasCoord) coordLink();
         }
+        if (hasCoord) coordLink();
     } else if (hasCoord) {
         coordLink();
     } else if (evt.track) {
@@ -649,7 +717,8 @@ function buildLinks(evt) {
         });
     }
 
-    for (const r of asArray(evt.res)) {
+    // Результаты — как getEventResultLinks(): res и O-Time прошедшего старта.
+    for (const r of eventResultUrls(evt)) {
         add({ kind: 'res', label: resLabel(r), url: r, icon: resIcon(r) });
     }
     // Сплиты — любые сервисы и файлы; значок — как у результатов.
@@ -731,8 +800,14 @@ const events = [];
 
 for (const key of Object.keys(buckets)) {
     for (const evt of buckets[key]) {
-        if (!evt || !evt.date) continue;
-        const id = evt.id || `${key}_${evt.date}_${evt.name}`;
+        if (!evt) continue;
+        // Запись только с годом (year без date, с ноября 2026) — как eventSortDate() на сайте:
+        // дата для сортировки — 1 января этого года, а признак yearOnly говорит приложению
+        // показывать только год.
+        const yearOnly = !evt.date && /^\d{4}$/.test(String(evt.year ?? ''));
+        const date = evt.date || (yearOnly ? String(evt.year) + '-01-01' : null);
+        if (!date) continue;
+        const id = evt.id || `${key}_${date}_${evt.name}`;
         if (seen.has(id)) {
             warn(`${id}: идентификатор повторяется (${key}) — в выгрузку попала только первая запись`);
             continue;
@@ -745,8 +820,9 @@ for (const key of Object.keys(buckets)) {
 
         events.push({
             id,
-            date: evt.date,
+            date,
             endDate: evt.endDate || null,
+            yearOnly,
             name: String(evt.name || '').trim(),
             place,
             types: typesOf(evt),
@@ -779,7 +855,10 @@ for (const key of Object.keys(buckets)) {
     }
 }
 
-events.sort((a, b) => (a.date === b.date ? a.id.localeCompare(b.id) : a.date.localeCompare(b.date)));
+// При равной дате запись только с годом (1 января) — раньше записей с датой, как yearOnlyFirst() на сайте.
+events.sort((a, b) => a.date.localeCompare(b.date)
+    || (a.yearOnly ? 0 : 1) - (b.yearOnly ? 0 : 1)
+    || a.id.localeCompare(b.id));
 
 /**
  * Меню сайта — как есть, только `page` разворачивается в абсолютный адрес.

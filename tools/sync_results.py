@@ -339,6 +339,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import warnings
 import zipfile
 from html.parser import HTMLParser
 
@@ -389,6 +390,10 @@ SC.ANCHORS[F_RES] = _TAIL
 SC.ANCHORS[F_SPLIT] = [F_RES] + _TAIL
 F_LIVE = 'orgeo_live'
 SC.ANCHORS[F_LIVE] = ['orgeo', 'o_reg', 'reg', 'link', F_SPLIT, F_RES] + _TAIL
+
+# openpyxl предупреждает о мелочах оформления в чужих xlsx («Print area cannot be set…») — на
+# разбор не влияет, а полосу прогресса ломает. Фильтр глобальный: файлы читаются в нескольких потоках.
+warnings.filterwarnings('ignore', category=UserWarning, module=r'openpyxl(\.|$)')
 
 MISSING_TOOLS = set()           # чего не хватило для чтения файлов (в конец отчёта)
 
