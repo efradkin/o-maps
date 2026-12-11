@@ -63,7 +63,8 @@ let irfEvents = [
             'https://wa.rogaine.asn.au/results/everlasting-placings',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/16-2wrc-results',
             'http://rogaine.asn.au/images/pdf/WRC-1996-results.pdf',
-            'https://rogaining.com.au/results/wrc-results/2nd-world-rogaining-championships-full-results'
+            'https://rogaining.com.au/results/wrc-results/2nd-world-rogaining-championships-full-results',
+            'https://wa.rogaine.asn.au/results'
         ],
         info: 'Абсолютные победители: Дэвид Роулендс, Джеймс Рассел (Австралия). Команд — 271, участников — 640.',
         coord: [-29.4679, 117.303],
@@ -334,10 +335,11 @@ let irfEvents = [
             'https://rogaining.org/attachments/article/227/ERC2007%20results.pdf',
             'https://rogaining.org/attachments/article/227/ERC2007%20category%20winners.pdf',
             'https://web.archive.org/web/20070919222152id_/http://www.rogaining.lv/erc2007/winners.pdf',
-            'http://www.okzk.lv/rogaining_lv/erc2007/24h_splits.htm',
-            'https://web.archive.org/web/20070919222137/http://www.rogaining.lv/erc2007/24h_cp_visits.htm'
+            'https://web.archive.org/web/20070919222137/http://www.rogaining.lv/erc2007/24h_cp_visits.htm',
             // 'http://www.rogaining.lv/erc2007/overall_res.htm' // недоступна
+            'http://www.okzk.lv/rogaining_lv/results.htm'
         ],
+        split: 'http://www.okzk.lv/rogaining_lv/erc2007/24h_splits.htm',
         bulletin: [
             // 'https://web.archive.org/web/20070206163336id_/http://www.rogaining.lv:80/erc2007/bulletin1.pdf'
             'https://web.archive.org/web/20080422032119/http://www.rogaining.lv:80/erc2007/bulletin3.htm'
@@ -369,10 +371,10 @@ let irfEvents = [
             'https://rogaine-spb.narod.ru/erc08/rgn20.htm',
             'https://rogaine-spb.narod.ru/erc08/res.html',
             'https://rogaining.org/attachments/article/226/ERC2008%20results.pdf',
-            'https://rogaine-spb.narod.ru/erc08/rgn20s.htm',
             'https://rogaine-spb.narod.ru/erc08/rgn20i.htm'
             // 'http://www.rogaine-spb.ru/erc08/res.html' // недоступна
         ],
+        split: 'https://rogaine-spb.narod.ru/erc08/rgn20s.htm',
         bulletin: [
             // 'https://rogaine-spb.narod.ru/erc08rus.html'
             // 'https://rogaine-spb.narod.ru/erc08/erc08-2rus.html'
@@ -459,9 +461,10 @@ let irfEvents = [
             'https://web.archive.org/web/20160624002243/http://retki.rogaining.fi/uploads/2009/results24h.htm',
             'https://web.archive.org/web/20160817193348/http://retki.rogaining.fi/index.php?page=erc2009&hl=en',
             'https://rogaining.org/attachments/article/225/ERC2009%20results.pdf',
-            'https://web.archive.org/web/20161104101001/http://retki.rogaining.fi:80/uploads/2009/splits24h.htm'
             // 'http://retki.rogaining.fi/uploads/2009/results24h.htm' // недоступна
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
+        split: 'https://web.archive.org/web/20161104101001/http://retki.rogaining.fi:80/uploads/2009/splits24h.htm',
         bulletin: [
             // 'https://web.archive.org/web/20150102003902/http://retki.rogaining.fi/index.php?page=erc-2009-information&hl=en'
             // 'https://web.archive.org/web/20160817194359/http://retki.rogaining.fi/index.php?page=erc-2009-bulleting-2&hl=en'
@@ -627,9 +630,10 @@ let irfEvents = [
             'https://rogaining.ru/results/erc-results/erc2012/erc2012_results.html',
             'https://web.archive.org/web/20120716041927/http://www.erc2012.lt:80/data/erc.htm',
             'https://rogaining.org/attachments/article/158/ERC2012%20results.xls',
-            'https://web.archive.org/web/20120515231821/http://www.erc2012.lt:80/data/splits.htm'
             // 'http://erc2012.lt/index.php/results' // недоступна
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
+        split: 'https://web.archive.org/web/20120515231821/http://www.erc2012.lt:80/data/splits.htm',
         bulletin: [
             // 'https://web.archive.org/web/20120417021511id_/http://www.erc2012.lt:80/data/erc-b1.pdf'
             // 'https://web.archive.org/web/20120522222223id_/http://www.erc2012.lt:80/data/erc-b-2.pdf'
@@ -676,9 +680,13 @@ let irfEvents = [
             'https://rogaining.cz/wrc2012/files/r_results_wrc.pdf',
             'https://rogaining.cz/wrc2012/en/results.html',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/345-results-of-10th-world-rogaining-championships-2012',
+            'https://web.archive.org/web/20161103121534id_/http://www.rogaining.cz:80/wrc2012/files/results/Optimal_Route.txt',
+            'https://rogaining.cz/wrc2012/files/results/minirog-results.pdf',
+            'https://rogaining.ru/news/rogaine-news/results-events'
+        ],
+        split: [
             'https://web.archive.org/web/20191215002154id_/http://www.rogaining.cz/wrc2012/files/results/Team_Splits_Overall.txt',
             'https://web.archive.org/web/20161103121631id_/http://www.rogaining.cz:80/wrc2012/files/results/Team_Splits_Cat.txt',
-            'https://web.archive.org/web/20161103121534id_/http://www.rogaining.cz:80/wrc2012/files/results/Optimal_Route.txt',
             'https://rogaining.cz/wrc2012/files/CP_Visits.xls'
         ],
         bulletin: [
@@ -726,8 +734,9 @@ let irfEvents = [
             'https://web.archive.org/web/20140104110913id_/http://www.thewildboar.org:80/results%2010th%20erc%202013%20la%20llacuna%20%20irf.pdf',
             'https://web.archive.org/web/20130616121053id_/http://thewildboar.org/resultatsrogaining24h_cat.pdf',
             'https://web.archive.org/web/20140104110854id_/http://www.thewildboar.org:80/resultatsrogaining24h_parcials.pdf',
-            'https://web.archive.org/web/20131220090604id_/http://www.thewildboar.org:80/teamcontrols%2010th%20erc%202013%20la%20llacuna.xlsx'
+            'https://web.archive.org/web/20131220090604id_/http://www.thewildboar.org:80/teamcontrols%2010th%20erc%202013%20la%20llacuna.xlsx',
             // 'http://thewildboar.org/resultatsrogaining24h_abs.pdf' // недоступна
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
         bulletin: 'https://web.archive.org/web/20130203085803id_/http://www.thewildboar.org:80/tourist%20info%2010th%20erc.pdf',
         maps: [
@@ -772,10 +781,12 @@ let irfEvents = [
             'https://wrc2013.rogaining.ru/results/wrc2013_results.htm',
             'https://wrc2013.rogaining.ru/en/wrc2013-results.html',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/250-11th-world-rogaining-championships-2013-russia-results',
-            'https://wrc2013.rogaining.ru/results/wrc2013_splits.htm',
             'https://wrc2013.rogaining.ru/results/wrc2013_stat_controls.htm',
-            'https://wrc2013.rogaining.ru/results/wrc2013_best_planners.pdf'
+            'https://wrc2013.rogaining.ru/results/wrc2013_best_planners.pdf',
+            'https://wrc2013.rogaining.ru/ru/rezultaty.html',
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
+        split: 'https://wrc2013.rogaining.ru/results/wrc2013_splits.htm',
         bulletin: [
             // 'https://wrc2013.rogaining.ru/en/event-info/bulletin2.html'
             // 'https://wrc2013.rogaining.ru/ru/informatsiya/byulleten-2.html'
@@ -835,8 +846,9 @@ let irfEvents = [
         ],
         res: [
             'https://web.archive.org/web/20140702191344/http://www.erc2014.com:80/erc2014-results/',
-            'https://web.archive.org/web/20140702191603/http://www.erc2014.com:80/erc2014est/wp-content/uploads/2014/06/competition/EMRogain_web_eng/web/results.htm'
+            'https://web.archive.org/web/20140702191603/http://www.erc2014.com:80/erc2014est/wp-content/uploads/2014/06/competition/EMRogain_web_eng/web/results.htm',
             // 'http://xtsport.ee/ftp/erc2014/EMRogain_web_eng/results.htm' // недоступна
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
         bulletin: [
             // 'https://rogaining.org/attachments/article/220/ERC%202014%20bid%20Estonia.pdf'
@@ -877,11 +889,11 @@ let irfEvents = [
             'https://web.archive.org/web/20141009015049/http://peakassurance.net/Results_files/results.htm',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/352-12wrc-2014-south-dakota-final-results-2',
             'https://web.archive.org/web/20220519094735id_/https://www.peakassurance.net/Results_files/12WRC2014%20Provisional%20Results.pdf',
-            'https://web.archive.org/web/20160426044353id_/http://peakassurance.net/Results_files/splits_v8.pdf',
-            'https://web.archive.org/web/20220519074446id_/https://www.peakassurance.net/Results_files/12WRC2014_Splits.pdf',
-            'https://web.archive.org/web/20161104230027/http://peakassurance.net:80/Results_files/results_1.htm'
+            'https://web.archive.org/web/20161104230027/http://peakassurance.net:80/Results_files/results_1.htm',
             // 'http://peakassurance.net/Results_files/results.htm' // недоступна
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
+        split: ['https://web.archive.org/web/20160426044353id_/http://peakassurance.net/Results_files/splits_v8.pdf', 'https://web.archive.org/web/20220519074446id_/https://www.peakassurance.net/Results_files/12WRC2014_Splits.pdf'],
         info: 'Абсолютные победители: Сильвер Энсаар, Райн Энсаар, Тиммо Таммемяе (Эстония). Команд — 180, участников — 383. Медали России — MO: Олег Калинин, Андрей Шведов - 3. WO: Нина Михеева, Марина Галкина - 1. WV: Нина Михеева, Марина Галкина - 1. MUV: Александр Лисененков, Евгений Емельянов - 3.',
         coord: [44.2274, -103.786],
         fmt: '24',
@@ -948,7 +960,8 @@ let irfEvents = [
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/313-preliminary-results-gps-13wrc-2015-finland',
             'http://wrc2015.rogaining.fi/files/theme/wrc/splits.htm',
             'http://wrc2015.rogaining.fi/files/theme/wrc/stat_controls.htm',
-            'http://wrc2015.rogaining.fi/files/theme/stat/Rogain_IOFxml3.xml'
+            'http://wrc2015.rogaining.fi/files/theme/stat/Rogain_IOFxml3.xml',
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
         bulletin: [
             // 'http://wrc2015.rogaining.fi/invitation-22-2382015.html'
@@ -1097,10 +1110,10 @@ let irfEvents = [
         res: [
             'https://rogaining.org/attachments/article/321/ERC2017%20results%20short.pdf',
             'https://web.archive.org/web/20170516211133id_/http://rogaining.org:80/attachments/article/330/ERC2017%20results%20short.pdf',
-            'https://web.archive.org/web/20170517031027id_/http://rogaining.it:80/images/Meiting/Risultati/classifiche_corrette.pdf',
-            'https://web.archive.org/web/20170519055305id_/http://rogaining.it:80/images/Meiting/Risultati/split.pdf'
+            'https://web.archive.org/web/20170517031027id_/http://rogaining.it:80/images/Meiting/Risultati/classifiche_corrette.pdf'
             // 'http://rogaining.org/attachments/article/330/ERC2017%20results%20short.pdf' // недоступна
         ],
+        split: 'https://web.archive.org/web/20170519055305id_/http://rogaining.it:80/images/Meiting/Risultati/split.pdf',
         bulletin: [
             // 'https://web.archive.org/web/20170506030344id_/http://www.rogaining.it:80/images/BULLETIN_4.pdf'
             'https://web.archive.org/web/20170506030350id_/http://www.rogaining.it:80/images/BULLETIN_5_ultimo.pdf'
@@ -1129,10 +1142,10 @@ let irfEvents = [
         ],
         res: [
             'http://wrc2017.rogaining.lv/results/',
-            'https://rogaining.org/world-rogaining-championships/wrc-past-results/381-15th-world-rogaining-championships-razna-national-park-latvia-2017',
-            'http://wrc2017.rogaining.lv/results/splits/673.html'
+            'https://rogaining.org/world-rogaining-championships/wrc-past-results/381-15th-world-rogaining-championships-razna-national-park-latvia-2017'
             // 'https://pqe.rogaining.org/events/wrc2017/results' // недоступна
         ],
+        split: 'http://wrc2017.rogaining.lv/results/splits/673.html',
         bulletin: 'https://web.archive.org/web/20191018133532id_/http://wrc2017.rogaining.lv/dokumenti/WRC2017_Bulletin_2.pdf',
         maps: ['http://wrc2017.rogaining.lv/dokumenti/wrc2017_map.jpg'],
         video: 'https://youtu.be/U9I_SksBDAM',
@@ -1458,11 +1471,8 @@ let irfEvents = [
             'https://www.tume.fi/erc2023/blog',
             'https://sport.err.ee/1609117580/maailmameistrid-tammemae-ja-linnus-meil-on-esimesest-korrast-klappinud'
         ],
-        res: [
-            'https://www.tume.fi/erc2023/results',
-            'https://www.tume.fi/erc2023/resultservice',
-            'https://www.tume.fi/erc2023/splittimes'
-        ],
+        res: ['https://www.tume.fi/erc2023/results', 'https://www.tume.fi/erc2023/resultservice'],
+        split: 'https://www.tume.fi/erc2023/splittimes',
         bulletin: [
             // 'https://www.tume.fi/erc2023/ERC2023_Flyer_V2.pdf'
             // 'https://www.tume.fi/erc2023/ERC2023_Bulletin1_V2.pdf'

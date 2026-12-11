@@ -21,7 +21,19 @@ let events2023 = [
         place: 'Мичуринское, б/о "Мечта"',
         name: 'Зимний УТС',
         type: 'SKI',
-        res: 'http://o-site.spb.ru/_races/230108_UTS/230102_result.htm',
+        res: [
+            'http://o-site.spb.ru/_races/230108_UTS/230104_result_day3.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230105_result_day4.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230106_result_day5_lager.htm'
+        ],
+        split: [
+            'http://o-site.spb.ru/_races/230108_UTS/230102_result.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230103_result_day2.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230103_result_day2_lager.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230104_result_day3_lager.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230105_result_day4_lager.htm',
+            'http://o-site.spb.ru/_races/230108_UTS/230106_result_day5.htm'
+        ],
         info: 'Пн 02.01 Результаты Вт 03.01 Лыжи Лагерь Ср 04.01 Лыжи Лагерь Чт 05.01 Лыжи Лагерь Пт 06.01 Лыжи Лагерь',
         o_site: '230108_UTS',
         o_gps: {
@@ -38,7 +50,12 @@ let events2023 = [
         place: 'Мичуринское, б/о "Мечта"',
         name: 'Рождественские старты',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/230108_RS/230107_RS_result_day1.htm',
+        res: [
+            'https://o-site.spb.ru/_races/230108_RS/230107_RS_result_day1.htm',
+            'https://o-site.spb.ru/_races/230108_RS/230107-08_RS_ofresult.zip',
+            'https://o-site.spb.ru/_races/230108_RS/230108_RS_result_day2.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/230108_RS/230108_RS_split_day2.htm',
         info: 'Традиционные Рождественские старты от клуба Норд Вест',
         owner: 'NW',
         o_site: '230108_RS',
@@ -59,6 +76,7 @@ let events2023 = [
         map: 'lembolovo_orekhovo_peski_gk_2026',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/230108R/230108R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/230108R/230108R_split.htm',
         fmt: '5, 2',
         coord: [60.412186, 30.32538],
         start: 'GORNY_CROSS',
@@ -76,6 +94,7 @@ let events2023 = [
         type: 'ROGAINE',
         reg: 'http://www.multsport.ru/starts/winter-rogaine-23/registration.html',
         res: 'https://o-site.spb.ru/_races/230115r/230115_res.pdf',
+        split: 'https://o-site.spb.ru/_races/230115r/230115_split.pdf',
         fmt: '4',
         video: 'https://www.youtube.com/watch?v=h8kIu7V-He8',
         owner: 'MULTSPORT',
@@ -92,7 +111,13 @@ let events2023 = [
         type: 'SKI',
         coord: [59.898659, 31.003803],
         orgeo: 'kirovsk1501',
+        orgeo_live: true,
         endReg: '2023-01-13 21:00',
+        res: [
+            'https://o-site.spb.ru/_races/230115/230115_perv.pdf',
+            'https://o-site.spb.ru/_races/230115/230115_chemp.pdf',
+            'https://o-site.spb.ru/_races/230115/230115_res.pdf'
+        ],
         o_site: '230115',
         map: 'kirovsk_winter_2024'
     },
@@ -108,7 +133,13 @@ let events2023 = [
         start: 'LO_CHAMP',
         orgeo: 'budogosh2023',
         endReg: '2023-01-18 22:00',
-        res: 'https://o-site.spb.ru/_races/23012022/230120_res1.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/23012022/230120_res1.pdf',
+            'https://o-site.spb.ru/_races/23012022/230121_res2.pdf',
+            'https://o-site.spb.ru/_races/23012022/230122_res3.pdf',
+            'https://o-site.spb.ru/_races/23012022/230122_res_Kinaf.pdf',
+            'https://o-site.spb.ru/_races/23012022/230123_resof.zip'
+        ],
         o_site: '23012022',
         maps: [
             'https://o-site.spb.ru/_races/23012022/230120_map.pdf'
@@ -123,7 +154,14 @@ let events2023 = [
         name: 'ЧиП СПб (ЛГ-спринт и ЛГ-классика)',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'http://sportident.online/ol/?id=1029',
+        res: [
+            'http://sportident.online/ol/?id=1029',
+            'https://o-site.spb.ru/_races/230122/20230121_official_sprint.pdf',
+            'https://o-site.spb.ru/_races/230122/230121_ResultList.htm',
+            'https://o-site.spb.ru/_races/230122/20230122_official_klassika.pdf',
+            'https://o-site.spb.ru/_races/230122/230122_ResultList.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/230122/230121_SplitList.htm', 'https://o-site.spb.ru/_races/230122/230122_SplitList.htm'],
         info: 'Чемпионат и Первенство Санкт-Петербурга. Межмуниципальные соревнования. Первенство СФСО Санкт-Петербурга. Программа: 21 января (суббота) — «Лыжная гонка‐спринт»; 22 января (воскресенье) — «Лыжная гонка‐классика».',
         o_site: '230122',
         map: 'silande_winter_2024',
@@ -155,7 +193,8 @@ let events2023 = [
         name: 'Cоревнования Посвященные 79-й годовщине полного снятия блокады Ленинграда',
         type: 'SKI',
         o_reg: 1494,
-        res: 'https://o-site.spb.ru/_races/230129/230129_ResultList.htm',
+        res: ['https://o-site.spb.ru/_races/230129/230129_ResultList.htm', 'https://o-site.spb.ru/_races/230129/230129_ofres.pdf'],
+        split: 'https://o-site.spb.ru/_races/230129/230129_SplitList.htm',
         info: 'Региональные соревнования "Посвященные 79-й годовщине полного снятия блокады Ленинграда" Программа: 29 января (воскресенье) - лыжная гонка-маркированная трасса.',
         o_site: '230129',
         bulletin: 'https://o-site.spb.ru/_races/230129/230129_info2_2.pdf',
@@ -195,7 +234,8 @@ let events2023 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, лг-маркированная трасса',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/230205/230205_res.htm',
+        res: ['https://o-site.spb.ru/_races/230205/230205_res.htm', 'https://o-site.spb.ru/_races/230205/230205_res-of.pdf'],
+        split: 'https://o-site.spb.ru/_races/230205/230205_split.htm',
         strava: 8508408303,
         o_site: '230205',
         bulletin: 'https://o-site.spb.ru/_races/230205/230205_INFO.pdf',
@@ -243,8 +283,16 @@ let events2023 = [
         type: 'SKI',
         coord: [60.24202, 29.133184],
         orgeo: 26782,
+        orgeo_live: true,
         o_reg: 1496,
-        res: 'https://orgeo.ru/live/#/26782/1',
+        res: [
+            'https://orgeo.ru/live/#/26782/1',
+            'https://o-site.spb.ru/_races/230219/230219_res-markir.pdf',
+            'https://o-site.spb.ru/_races/230219/230219_res.htm',
+            'https://o-site.spb.ru/_races/230219/230218_res_klassika.pdf',
+            'https://o-site.spb.ru/_races/230219/230212_res_sprint.pdf'
+        ],
+        split: 'https://o-site.spb.ru/_races/230219/230219_split.htm',
         video: 'https://www.youtube.com/watch?v=cO2KgOjGuS4',
         o_site: '230219',
         map: 'zerkalny_2002',
@@ -272,11 +320,13 @@ let events2023 = [
         name: 'Праздничный маркир',
         type: 'SKI',
         coord: [60.402588, 30.329487],
-        res: 'https://o-site.spb.ru/_races/230223/230223_rez_.htm',
+        res: ['https://o-site.spb.ru/_races/230223/230223_rez_.htm', 'https://o-site.spb.ru/_races/230223/230223_official_prot_.pdf'],
+        split: 'https://o-site.spb.ru/_races/230223/230223_split.htm',
         photo: 'http://disk.yandex.ru/d/uBi4DLg47kkVug',
         info: 'Региональные и межмуниципальные соревнования "Праздничный маркир" В программе соревнований: лыжная гонка-маркированная трасса (вариант "А").',
         o_site: '230223',
         orgeo: 26991,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230223/230223_info1_.pdf',
         map: 'lembolovo_winter_2019',
         maps: [
@@ -307,7 +357,15 @@ let events2023 = [
         strava: [8618271672,8624967044],
         o_site: '23022526',
         orgeo: 27065,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/23022526/230225_info1_.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/23022526/20230225_res.htm',
+            'https://o-site.spb.ru/_races/23022526/20230225_official_prot.pdf',
+            'https://o-site.spb.ru/_races/23022526/230226_rez.htm',
+            'https://o-site.spb.ru/_races/23022526/20230226_official_prot.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/23022526/20230225_spl.htm', 'https://o-site.spb.ru/_races/23022526/230226_splits.htm'],
         map: 'lembolovo_winter_2019',
         o_gps: {
             '25': 15124,
@@ -322,11 +380,13 @@ let events2023 = [
         name: 'Чемпионат высших учебных заведений',
         type: 'SKI',
         orgeo: 27065,
+        orgeo_live: true,
         coord: [60.402588, 30.329487],
         photo: 'http://vk.com/album-154221178_291503790',
         info: 'Студенческие соревнования по спортивному ориентированию среди образовательных организаций высшего образования в рамках Санкт-Петербургской студенческой спортивной лиги. Программа: лыжная гонка - классика.',
         o_site: '230226',
         bulletin: 'https://o-site.spb.ru/_races/230226/230226_vuz_info1_.pdf',
+        res: ['https://o-site.spb.ru/_races/230226/230226_vuz_rez_komand.pdf', 'https://o-site.spb.ru/_races/230226/230226_vuz_rez_.pdf'],
         map: 'lembolovo_winter_2019'
     },
     {
@@ -347,7 +407,19 @@ let events2023 = [
         start: 'SPB_CHAMP',
         place: 'база ВИФК, Токсово',
         type: 'SKI',
-        res: 'http://sportident.online/ol/?id=1150',
+        res: [
+            'http://sportident.online/ol/?id=1150',
+            'https://o-site.spb.ru/_races/23030405/230304_res-of.pdf',
+            'https://o-site.spb.ru/_races/23030405/230304_result_long.htm',
+            'https://o-site.spb.ru/_races/23030405/230305_res_of.pdf',
+            'https://o-site.spb.ru/_races/23030405/230305_result_class.htm',
+            'https://o-site.spb.ru/_races/23030405/230305_result_estaf.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/23030405/230304_split_long.htm',
+            'https://o-site.spb.ru/_races/23030405/230305_split_class.htm',
+            'https://o-site.spb.ru/_races/23030405/230305_split_estaf.htm'
+        ],
         strava: 8657127604,
         o_site: '23030405',
         endDate: '2023-03-05',
@@ -377,9 +449,11 @@ let events2023 = [
         place: 'Удельный парк',
         fmt: 'спринт',
         coord: [60.03701, 30.312908],
-        res: 'https://orgeo.ru/live/#/24205',
+        res: ['https://orgeo.ru/live/#/24205', 'https://o-site.spb.ru/_races/230308_st/230308_res_of.pdf'],
+        split: 'https://o-site.spb.ru/_races/230308_st/230308_split.htm',
         o_site: '230308_st',
         orgeo: 24205,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230308_st/20230308_info2.pdf',
         video: 'https://www.youtube.com/watch?v=roLL6mhHFrQ',
         strava: 8679956622,
@@ -453,6 +527,7 @@ let events2023 = [
         info: 'Информация: Заявка починина, можно заявляться! Шипы, в связи погодных условий, будут разрешены. Старт БЕСПЛАТНЫЙ для всех!',
         o_site: '230318',
         bulletin: 'https://o-site.spb.ru/_races/230318/230319_ib2_vv.pdf',
+        split: 'https://o-site.spb.ru/_races/230318/230318_split.htm',
         map: 'pushkin_school_552_2022'
     },
     {
@@ -474,6 +549,7 @@ let events2023 = [
         orgeo: 27555,
         endReg: '2023-03-25 12:00',
         res: 'https://o-site.spb.ru/_races/230326/230326_res.htm',
+        split: 'https://o-site.spb.ru/_races/230326/230326_split.htm',
         o_site: '230326',
         bulletin: 'https://o-site.spb.ru/_races/230326/230326_info.pdf',
         map: 'osinovaja_roscha_2018'
@@ -486,6 +562,7 @@ let events2023 = [
         fmt: 'спринт',
         coord: [59.935009, 30.357607],
         orgeo: 27676,
+        orgeo_live: true,
         strava: 8811602107,
         owner: 'WN',
         reskeep: 569,
@@ -512,6 +589,7 @@ let events2023 = [
         orgeo: 27702,
         endReg: '2023-04-01 22:00',
         res: 'https://o-site.spb.ru/_races/230402/230402_res.htm',
+        split: ['https://o-site.spb.ru/_races/230402/230402_all_splits.htm', 'https://o-site.spb.ru/_races/230402/230402_split.htm'],
         strava: 8818009842,
         o_site: '230402',
         bulletin: 'https://o-site.spb.ru/_races/230402/230402_info1.pdf',
@@ -553,6 +631,7 @@ let events2023 = [
         fmt: 'спринт',
         coord: [59.912884, 30.319599],
         orgeo: 27799,
+        orgeo_live: true,
         endReg: '2023-04-07 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/27799_1f8426e1ca.pdf'
     },
@@ -562,7 +641,12 @@ let events2023 = [
         place: 'Сосновый Бор',
         name: 'Чемпионат и первенство Ленобласти',
         start: 'LO_CHAMP',
-        res: 'https://o-site.spb.ru/_races/230409/230409_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/230409/230409_res.htm',
+            'https://o-site.spb.ru/_races/230409/230409_res_sprint.pdf',
+            'https://o-site.spb.ru/_races/230409/230409_res_rel.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/230409/230409_split_spint.htm', 'https://o-site.spb.ru/_races/230409/230409_split_c.htm'],
         video: 'https://www.youtube.com/watch?v=tsqtULJyGoc',
         o_site: '230409',
         o_gps: {
@@ -580,7 +664,8 @@ let events2023 = [
         place: 'Сосновый Бор',
         fmt: 'спринт,эстафета',
         coord: [59.885307, 29.08267],
-        orgeo: [27962, 27974]
+        orgeo: [27962, 27974],
+        orgeo_live: true
     },
     {
         id: 'SPB_20230412_1',
@@ -619,8 +704,10 @@ let events2023 = [
         coord: [60.194469, 30.577171],
         name: 'Открытие сезона',
         orgeo: 28147,
+        orgeo_live: true,
         o_reg: 1508,
-        res: 'https://orgeo.ru/live/#/28147',
+        res: ['https://orgeo.ru/live/#/28147', 'https://o-site.spb.ru/_races/230416/230416_of_res3.pdf'],
+        split: 'https://o-site.spb.ru/_races/230416/230416_split.htm',
         info: 'Открытие летнего сезона Федерации спортивного ориентирования Санкт-Петербурга. Официальный старт с присвоением разрядов',
         o_site: '230416',
         bulletin: 'https://o-site.spb.ru/_races/230416/230416_info3.pdf',
@@ -683,7 +770,13 @@ let events2023 = [
         coord: [59.928089, 29.05838],
         name: 'Сосновоборские Дюны',
         start: 'SOSNOVOBORSKY_DUNY',
-        res: 'https://orgeo.ru/live/#/28273/1',
+        res: [
+            'https://orgeo.ru/live/#/28273/1',
+            'https://o-site.spb.ru/_races/230423/230422_res.htm',
+            'https://o-site.spb.ru/_races/230423/230423_res.zip',
+            'https://o-site.spb.ru/_races/230423/230423_res.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/230423/230422_split.htm', 'https://o-site.spb.ru/_races/230423/230423_split.htm'],
         info: 'Внимание! Изменилось место проведения!',
         video: [
             'https://www.youtube.com/watch?v=lfOejh6_0dQ',
@@ -695,6 +788,7 @@ let events2023 = [
         strava: 8942247123,
         o_site: '230423',
         orgeo: 28273,
+        orgeo_live: true,
         o_gps: {
             '22': 15753,
             '23': 15762,
@@ -708,8 +802,8 @@ let events2023 = [
         place: 'Голубая Дача',
         name: 'Кубок Белых Ночей 2022/23, 10 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230422_split.htm',
         o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230422_split.htm',
         map: 'orovo_2019'
     },
     {
@@ -755,6 +849,7 @@ let events2023 = [
         map: 'luga_omchino_gk_2023',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/230429R/230429R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/230429R/230429R_split.htm',
         fmt: '4, 2',
         coord: [58.71888, 29.814526],
         start: 'GORNY_CROSS',
@@ -768,10 +863,10 @@ let events2023 = [
         id: 'SPB_20230429_2',
         date: '2023-04-29',
         place: 'Кавголово',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230429_split.htm',
         name: 'Кубок Белых Ночей #11',
         start: 'KBN',
         strava: 8977074012,
-        res: 'http://o-site.spb.ru/_races/2023_bn/230429_split.htm',
         reskeep: 574,
         map: 'kavgolovo_old_ski_track_2023',
         o_gps: 15848
@@ -784,8 +879,10 @@ let events2023 = [
         coord: [60.134312, 29.952772],
         name: 'Первенство СШОР им. В.Коренькова',
         orgeo: 28235,
+        orgeo_live: true,
         endReg: '2023-04-27 23:55',
-        res: 'https://o-site.spb.ru/_races/230430_kur/230430_rez.htm',
+        res: ['https://o-site.spb.ru/_races/230430_kur/230430_rez.htm', 'https://o-site.spb.ru/_races/230430_kur/230430_ofrez.rar'],
+        split: 'https://o-site.spb.ru/_races/230430_kur/230430_split.htm',
         o_site: '230430_kur',
         bulletin: 'https://o-site.spb.ru/_races/230430_kur/300423_info2.pdf',
         strava: 8982825410,
@@ -799,8 +896,8 @@ let events2023 = [
         place: 'Сосново',
         name: 'Кубок Белых Ночей 2022/23, 12 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230430_split.htm',
-        o_site: 'cbn_2023'
+        o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230430_split.htm'
     },
     {
         id: 'SPB_20230501_1',
@@ -809,10 +906,12 @@ let events2023 = [
         fmt: 'классика, начало старта',
         coord: [60.114243, 30.432558],
         name: 'Яркий Кубок',
-        res: 'https://o-site.spb.ru/_races/230501/230501_split.htm',
+        res: ['https://o-site.spb.ru/_races/230501/230501_res_official.pdf', 'https://o-site.spb.ru/_races/230501/230501_res_predv.htm'],
+        split: 'https://o-site.spb.ru/_races/230501/230501_split.htm',
         info: 'Официальные соревнования с выполнением разрядов.',
         o_site: '230501',
         orgeo: 28287,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230501/230501_info2.pdf',
         map: 'enkolovo_2021',
         start: 'YM_CUP',
@@ -838,8 +937,8 @@ let events2023 = [
         place: 'Первомайское',
         name: 'Кубок Белых Ночей 2022/23, 13 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230501_split.htm',
         o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230501_split.htm',
         map: 'pervomayskoe_2021'
     },
     {
@@ -862,8 +961,8 @@ let events2023 = [
         place: 'Былинное озеро',
         name: 'Кубок Белых Ночей 2022/23, 14 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230506_split.htm',
         o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230506_split.htm',
         map: 'bylinnoe_2023'
     },
     {
@@ -881,8 +980,8 @@ let events2023 = [
         place: 'Садоводство топограф',
         name: 'Кубок Белых Ночей 2022/23, 15 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230507_split.htm',
-        o_site: 'cbn_2023'
+        o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230507_split.htm'
     },
     {
         id: 'SPB_20230507_3',
@@ -915,8 +1014,8 @@ let events2023 = [
         place: 'Мичуринское(склон)',
         name: 'Кубок Белых Ночей 2022/23, 16 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230508_split.htm',
-        o_site: 'cbn_2023'
+        o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230508_split.htm'
     },
     {
         id: 'SPB_20230509_1',
@@ -925,8 +1024,10 @@ let events2023 = [
         coord: [60.367405, 29.553411],
         name: 'Соревнования, посвященные Дню Победы',
         orgeo: 28617,
+        orgeo_live: true,
         o_reg: 1523,
-        res: 'https://o-site.spb.ru/_races/230509/Res_230509.htm',
+        res: ['https://o-site.spb.ru/_races/230509/Res_230509.htm', 'https://o-site.spb.ru/_races/230509/Res_of_230509.pdf'],
+        split: 'https://o-site.spb.ru/_races/230509/Split_230509.htm',
         video: 'https://www.youtube.com/watch?v=3tC8yAoq-2Y',
         o_site: '230509',
         bulletin: 'https://o-site.spb.ru/_races/230509/Info_230509.pdf',
@@ -970,9 +1071,9 @@ let events2023 = [
         id: 'SPB_20230513_2',
         date: '2023-05-13',
         place: 'Пухтолова гора',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230513_split.htm',
         name: 'Кубок Белых Ночей #17',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230513_split.htm',
         strava: 9062244567,
         map: 'pukhtolova_gora_2023',
         o_gps: 16097
@@ -1008,11 +1109,14 @@ let events2023 = [
         fmt: 'выбор',
         coord: [59.705376, 30.371605],
         orgeo: 28059,
+        orgeo_live: true,
         endReg: '2023-05-12 00:00',
         info: 'Первенство Пушкинского р-на по спортивному ориентированию «Царскосельский Азимут» ВНИМАНИЕ!!! Ограничения движения транспортных средств в связи с проведением легкоатлетического пробега «Царскосельский марафон» 14 мая 2021 14 мая в связи с проведением легкоатлетического пробега «Царскосельский марафон» в г. Пушкин движение транспортных средств будет прекращено: - с 7.00 до 13.00 по Садовой ул. в направлении от Парковой ул. к Оранжерейной ул. и Парковой ул. от Красносельского шоссе до Садовой ул. - с 07.00 до 15.00 по Петербургскому шоссе в направлении от Октябрьского бульвара к Детскосельскому бульвару, Дворцовой ул., Садовой ул. от Дворцовой ул. до Оранжерейной ул., Парковой ул. от Красносельского шоссе до дороги на Александровку, по дороге на Александровку и Кузьминскому шоссе.',
         strava: 9068508402,
         o_site: '230513',
         bulletin: 'https://o-site.spb.ru/_races/230513/230514_IB.pdf',
+        res: ['https://o-site.spb.ru/_races/230513/230514_off_rez.pdf', 'https://o-site.spb.ru/_races/230513/230514_pred_rez.htm'],
+        split: 'https://o-site.spb.ru/_races/230513/220424_split.htm',
         map: 'pushkin_babolovsky_2019',
         o_gps: 16113,
         owner: 'EGRV_EGR'
@@ -1023,8 +1127,8 @@ let events2023 = [
         place: 'Симагино',
         name: 'Кубок Белых Ночей 2022/23, 18 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2023_bn/230514_split.htm',
         o_site: 'cbn_2023',
+        split: 'http://o-site.spb.ru/_races/2023_bn/230514_split.htm',
         map: 'vorontsovskoe_simagino_2021'
     },
 /*
@@ -1074,7 +1178,8 @@ let events2023 = [
         place: 'Раздельный парк',
         fmt: 'спринт',
         coord: [59.711834, 30.420385],
-        orgeo: 28880
+        orgeo: 28880,
+        orgeo_live: true
     },
     {
         id: 'SPB_20230518_2',
@@ -1109,10 +1214,13 @@ let events2023 = [
         fmt: 'выбор', // !
         coord: [59.732956, 30.593126],
         orgeo: [28305, 28918],
+        orgeo_live: 28918,
         endReg: '2023-05-19 11:30',
         info: 'Открытый кубок МО г.Колпино по спортивному ориентированию',
         o_site: '230520_kolpino',
         bulletin: ['https://o-site.spb.ru/_races/230520_kolpino/Info1.pdf','http://o-site.spb.ru/_races/230520_kolpino/Tehinfo.pdf'],
+        res: 'https://o-site.spb.ru/_races/230520_kolpino/230520_rez.htm',
+        split: 'https://o-site.spb.ru/_races/230520_kolpino/230520_split.htm',
         map: 'kolpino_chuhonka_2020'
     },
     {
@@ -1123,7 +1231,13 @@ let events2023 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга',
         start: 'SPB_CHAMP',
         o_reg: 1530,
-        res: 'https://orgeo.ru/live/#/28922',
+        orgeo_live: 28922,
+        res: [
+            'https://orgeo.ru/live/#/28922',
+            'https://o-site.spb.ru/_races/230520/230520_ofres_.pdf',
+            'https://o-site.spb.ru/_races/230520/230520_res.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/230520/230520_split.htm',
         o_site: '230520',
         bulletin: 'https://o-site.spb.ru/_races/230520/sprint200523_info3final.pdf',
         strava: 9105042997,
@@ -1138,11 +1252,13 @@ let events2023 = [
         fmt: 'спринт',
         coord: [60.00161, 30.336372],
         name: 'Российский Азимут',
-        res: 'https://o-site.spb.ru/_races/230521_RA/230521_res.pdf',
+        res: ['https://o-site.spb.ru/_races/230521_RA/230521_res.pdf', 'https://o-site.spb.ru/_races/230521_RA/20230521_RES.pdf'],
+        split: 'https://o-site.spb.ru/_races/230521_RA/230521_split.htm',
         video: 'https://www.youtube.com/watch?v=Du4xH4hjQ_0',
         owner: 'SFSO_SPB',
         o_site: '230521_RA',
         orgeo: 28928,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230521_RA/230521-info.pdf',
         strava: 9112152704,
         reskeep: 579,
@@ -1176,6 +1292,7 @@ let events2023 = [
         map: 'kuznechnoe_2009',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/23052728R/230527R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/23052728R/230527R_split.htm',
         video: 'https://www.youtube.com/watch?v=CExiZq9uFn4',
         fmt: '24, 8, 3',
         coord: [61.142269, 29.834038],
@@ -1195,9 +1312,17 @@ let events2023 = [
         coord: [60.140438, 30.51828],
         name: 'Чемпионат и Первенство Санкт-Петербурга',
         start: 'SPB_CHAMP',
-        res: 'https://orgeo.ru/live/#/29049/1',
+        res: [
+            'https://orgeo.ru/live/#/29049/1',
+            'https://o-site.spb.ru/_races/230528/230527_res.pdf',
+            'https://o-site.spb.ru/_races/230528/230527_res.htm',
+            'https://o-site.spb.ru/_races/230528/230528-RES1.pdf',
+            'https://o-site.spb.ru/_races/230528/230528_res.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/230528/230527_split.htm', 'http://orgeo.ru/live/#/29049/2'],
         o_site: '230528',
         orgeo: 29049,
+        orgeo_live: true,
         strava: [9149254568,9154988624],
         reskeep: 595,
         o_gps: {
@@ -1229,7 +1354,7 @@ let events2023 = [
         coord: [60.167961, 30.534094],
         orgeo: 29108,
         endReg: '2023-06-01 12:00',
-        res: 'https://o-site.spb.ru/_races/23_KS_s/230601_split.htm',
+        split: 'https://o-site.spb.ru/_races/23_KS_s/230601_split.htm',
         o_site: '23_KS_s',
         map: 'kavgolovo_2017'
     },
@@ -1250,7 +1375,15 @@ let events2023 = [
         name: 'Выборгская Тройка',
         start: 'VYBORGSKY_TROIKA',
         reg: 'http://sportident.online/entry/?id=5753',
-        res: 'https://o-site.spb.ru/_races/230603-04_VTR/VTR_result_1.htm',
+        res: [
+            'https://o-site.spb.ru/_races/230603-04_VTR/VTR_result_1.htm',
+            'https://o-site.spb.ru/_races/230603-04_VTR/230603_res.pdf',
+            'https://o-site.spb.ru/_races/230603-04_VTR/230604_res.pdf',
+            'https://o-site.spb.ru/_races/230603-04_VTR/VTR_result_2.htm',
+            'https://o-site.spb.ru/_races/230603-04_VTR/VTR_result_3.htm',
+            'https://o-site.spb.ru/_races/230603-04_VTR/VTR_summ.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/230603-04_VTR/VTR_split_2.htm', 'https://o-site.spb.ru/_races/230603-04_VTR/VTR_split_3.htm'],
         video: [
             'https://www.youtube.com/watch?v=0Q3kCnrfgoI',
             'https://www.youtube.com/watch?v=atUgEkEQH7I',
@@ -1278,7 +1411,8 @@ let events2023 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, велокросс-спринт',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/230604/230604_split.htm',
+        res: 'https://o-site.spb.ru/_races/230604/230604_ofrez.pdf',
+        split: 'https://o-site.spb.ru/_races/230604/230604_split.htm',
         video: 'http://vk.com/clip-220245153_456239020',
         o_site: '230604',
         bulletin: 'https://o-site.spb.ru/_races/230604/230604_info.pdf',
@@ -1291,11 +1425,23 @@ let events2023 = [
         place: 'Колосково',
         fmt: 'спринт 20, классика 50, классика 40',
         name: 'Невский Азимут',
-        res: 'https://orgeo.ru/live/#29253/3',
+        res: [
+            'https://o-site.spb.ru/_races/230612/Res_10.06.23.htm',
+            'https://o-site.spb.ru/_races/230612/Res_11.06.23.htm',
+            'https://o-site.spb.ru/_races/230612/Res_12.06.23.htm',
+            'https://o-site.spb.ru/_races/230612/Summa3.htm'
+        ],
+        split: [
+            'https://orgeo.ru/live/#29253/3',
+            'https://o-site.spb.ru/_races/230612/Split_10.06.23.htm',
+            'https://o-site.spb.ru/_races/230612/Split_11.06.23.htm',
+            'https://o-site.spb.ru/_races/230612/Split_12.06.23.htm'
+        ],
         info: 'Многодневные соревнования по спортивному ориентированию «НЕВСКИЙ АЗИМУТ»',
         start: 'NA',
         o_site: '230612',
         orgeo: 29253,
+        orgeo_live: true,
         map: ['na_2023_06_10', 'na_2023_koloskovo', 'na_2023_06_12'],
         o_gps: {
             '10': 16458,
@@ -1430,6 +1576,8 @@ let events2023 = [
         info: 'Тренировочный старт по спортивному ориентированию бегом',
         o_site: 'ch_m_2023',
         bulletin: 'https://o-site.spb.ru/_races/ch_m_2023/230618_info.pdf',
+        res: 'https://o-site.spb.ru/_races/ch_m_2023/230618_res.htm',
+        split: 'https://o-site.spb.ru/_races/ch_m_2023/230618_split.htm',
         strava: 9638656656,
         o_gps: 16507,
         map: 'zelenogorsk_chernye_2023'
@@ -1464,7 +1612,20 @@ let events2023 = [
         endDate: '2023-06-29',
         name: 'Спортивный фестиваль «Яркий Мир»',
         place: 'Орехово',
-        res: 'https://o-site.spb.ru/_races/23062629/230626_split.htm',
+        res: [
+            'https://o-site.spb.ru/_races/23062629/23062629_res3_official.zip',
+            'https://o-site.spb.ru/_races/23062629/23062829_summ.htm',
+            'https://o-site.spb.ru/_races/23062629/2023062627_summa.pdf',
+            'https://o-site.spb.ru/_races/23062629/2023062628_res-lab.pdf',
+            'https://o-site.spb.ru/_races/23062629/2023062628_res-MD5.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/23062629/230626_split.htm',
+            'https://o-site.spb.ru/_races/23062629/230627_split1.htm',
+            'https://o-site.spb.ru/_races/23062629/230627_split2.htm',
+            'https://o-site.spb.ru/_races/23062629/230628_split.htm',
+            'https://o-site.spb.ru/_races/23062629/230629_split.htm'
+        ],
         start: 'YM',
         o_site: '23062629',
         bulletin: 'https://o-site.spb.ru/_races/23062629/23062629_info4.pdf',
@@ -1488,7 +1649,21 @@ let events2023 = [
         fmt: 'спринт, лонг, классика',
         coord: [60.594429, 30.217808],
         name: 'Неделя ориентирования «Белые Ночи»',
-        res: 'https://orgeo.ru/live/#/26278',
+        res: [
+            'https://orgeo.ru/live/#/26278',
+            'https://o-site.spb.ru/_races/bn_2023/230630_res.pdf',
+            'https://o-site.spb.ru/_races/bn_2023/230701_res.pdf',
+            'https://o-site.spb.ru/_races/bn_2023/230702_res.pdf',
+            'https://o-site.spb.ru/_races/bn_2023/summa3.htm',
+            'https://o-site.spb.ru/_races/bn_2023/230629_split.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/bn_2023/split1.htm',
+            'https://o-site.spb.ru/_races/bn_2023/split2.htm',
+            'https://o-site.spb.ru/_races/bn_2023/split3.htm',
+            'https://o-site.spb.ru/_races/bn_2023/230627_split.htm',
+            'https://o-site.spb.ru/_races/bn_2023/230628_split.htm'
+        ],
         info: '52-е Многодневные соревнования по спортивному ориентированию Работа секретариата 30 июня с 13.00 до 19.00.',
         video: [
             'https://www.youtube.com/watch?v=tPWKitRe-x0',
@@ -1499,6 +1674,7 @@ let events2023 = [
         start: 'WN',
         o_site: 'bn_2023',
         orgeo: 26278,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/bn_2023/bn_2023_info.pdf',
         map: ['wn_2023_06_30', 'wn_2023_07_01', 'wn_2023_07_02'],
         o_gps: { '30': 16673, '01': 16701, '02': 16699 },
@@ -1541,13 +1717,13 @@ let events2023 = [
         coord: [60.516933, 29.976624],
         orgeo: 29174,
         endReg: '2023-07-08 00:00',
-        res: 'https://o-site.spb.ru/_races/br_2023/230709_orient.htm',
         info: 'Рогейн, ориентировние, исследование новых мест',
         strava: [9419128022,9419135962],
         map: 'bylinny_2023',
         owner: 'WN',
         o_site: 'br_2023',
         bulletin: 'https://o-site.spb.ru/_races/br_2023/230709_info.pdf',
+        split: ['https://o-site.spb.ru/_races/br_2023/230709_orient.htm', 'https://o-site.spb.ru/_races/br_2023/230709_rogaine.htm'],
         o_gps: {
             'Средняя': 16752,
             'Рогейн': 16755
@@ -1560,6 +1736,7 @@ let events2023 = [
         coord: [60.161926, 30.491419],
         name: 'Тренировочный старт',
         orgeo: 29431,
+        orgeo_live: true,
         endReg: '2023-07-08 23:55',
         res: 'https://o-site.spb.ru/_races/230709/230609_res.pdf',
         o_site: '230709',
@@ -1576,9 +1753,9 @@ let events2023 = [
         start: 'PERSPEKTIVA',
         orgeo: 29517,
         endReg: '2023-07-15 12:00',
-        res: 'https://o-site.spb.ru/_races/230716/230716_split.htm',
         o_site: '230716',
         bulletin: 'https://o-site.spb.ru/_races/230716/230716_info.pdf',
+        split: 'https://o-site.spb.ru/_races/230716/230716_split.htm',
         o_gps: 16811,
         strava: 9462844137,
         reskeep: 589,
@@ -1594,7 +1771,8 @@ let events2023 = [
         coord: [61.122356, 29.884197],
         orgeo: 29326,
         endReg: '2023-07-20 11:55',
-        res: 'https://o-site.spb.ru/_races/23072223/230822_SPLIT.html',
+        res: 'https://o-site.spb.ru/_races/23072223/23072223_sum.htm',
+        split: ['https://o-site.spb.ru/_races/23072223/230822_SPLIT.html', 'https://o-site.spb.ru/_races/23072223/230723_split.htm'],
         o_site: '23072223',
         bulletin: 'https://o-site.spb.ru/_races/23072223/23072223_info1.pdf',
         reskeep: [611, 612],
@@ -1652,9 +1830,9 @@ let events2023 = [
         name: 'Кубок Белых Ночей 23 и 24 этапы',
         start: 'KBN',
         o_reg: 1550,
-        res: ['https://o-site.spb.ru/_races/cbn_2023/230805_split.htm','https://o-site.spb.ru/_races/cbn_2023/230806_split.htm'],
         map: ['smoljanoe_2015','bylinnoe_2023','pervomayskoe_2021'],
         o_site: 'cbn_2023',
+        split: ['https://o-site.spb.ru/_races/cbn_2023/230805_split.htm', 'https://o-site.spb.ru/_races/cbn_2023/230806_split.htm'],
         reskeep: [604, 605]
     },
     {
@@ -1667,9 +1845,9 @@ let events2023 = [
         coord: [60.456219, 30.287008],
         orgeo: 29735,
         endReg: '2023-08-05 12:00',
-        res: 'https://o-site.spb.ru/_races/230806/230806_split.htm',
         o_site: '230806',
         bulletin: 'https://o-site.spb.ru/_races/230806/230806_info.pdf',
+        split: 'https://o-site.spb.ru/_races/230806/230806_split.htm',
         reskeep: 610,
         map: 'orekhovo_2024'
     },
@@ -1679,9 +1857,9 @@ let events2023 = [
         endDate: '2023-08-13',
         name: 'Яркий Кубок 192, Техника и Тактика 1',
         place: 'Лосево',
-        res: ['https://o-site.spb.ru/_races/23081213/230812_split.htm','https://o-site.spb.ru/_races/23081213/230813_split-67-70-71.htm'],
         o_site: '23081213',
         bulletin: 'https://o-site.spb.ru/_races/23081213/230801213_info.pdf',
+        split: ['https://o-site.spb.ru/_races/23081213/230812_split.htm', 'https://o-site.spb.ru/_races/23081213/230813_split-67-70-71.htm'],
         reskeep: [607, 608],
         start: 'YM_CUP',
         maps: [
@@ -1711,7 +1889,8 @@ let events2023 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, велокросс-общий старт',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/230813/230813_ResultList.htm',
+        res: ['https://o-site.spb.ru/_races/230813/230813_ResultList.htm', 'https://o-site.spb.ru/_races/230813/230813_ofres.pdf'],
+        split: 'https://o-site.spb.ru/_races/230813/230813SplitList.htm',
         o_site: '230813',
         bulletin: 'https://o-site.spb.ru/_races/230813/230813_info.pdf'
     },
@@ -1781,12 +1960,13 @@ let events2023 = [
         place: 'оз Журавлевское',
         coord: [60.622128, 29.81539],
         name: 'Зеленый Змей',
-        res: 'https://o-site.spb.ru/_races/230826ZZ/230826ZZ_split.htm',
         info: 'Традиционные соревнования в заданном направлении с большим количеством КП',
         start: 'GS',
         o_site: '230826ZZ',
         orgeo: 7887,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230826ZZ/230826ZZ_info.pdf',
+        split: ['https://o-site.spb.ru/_races/230826ZZ/230826ZZ_split.htm', 'https://o-site.spb.ru/_races/230826ZZ/230826ZZ_split_experimental.htm'],
         o_gps: 17075,
         strava: 9723034967,
         reskeep: 590,
@@ -1814,6 +1994,7 @@ let events2023 = [
         place: 'База отдыха "Мечта", Будогощь',
         coord: [59.278816, 32.380589],
         orgeo: 30037,
+        orgeo_live: true,
         endReg: '2023-08-25 15:30'
     },
     {
@@ -1824,11 +2005,12 @@ let events2023 = [
         coord: [60.402199, 29.682331],
         name: 'Первомайская средняя',
         orgeo: 29813,
+        orgeo_live: true,
         endReg: '2023-08-26 20:00',
-        res: 'https://o-site.spb.ru/_races/230827_bn/230827_res.htm',
         info: 'Тренировочный старт по спортивному ориентированию бегом',
         o_site: '230827_bn',
         bulletin: 'https://o-site.spb.ru/_races/230827_bn/230827_info.pdf',
+        split: 'https://o-site.spb.ru/_races/230827_bn/230827_res.htm',
         map: 'pervomayskoe_2021',
         o_gps: 17088
     },
@@ -1842,7 +2024,8 @@ let events2023 = [
         start: 'PERSPEKTIVA',
         orgeo: 29896,
         endReg: '2023-08-26 12:00',
-        res: 'https://o-site.spb.ru/_races/230827_infop/230827_split_p.htm',
+        res: 'https://o-site.spb.ru/_races/230827_infop/230708_res_p.htm',
+        split: 'https://o-site.spb.ru/_races/230827_infop/230827_split_p.htm',
         o_site: '230827_infop',
         bulletin: 'https://o-site.spb.ru/_races/230827_infop/230827_info.pdf',
         map: 'rzhevsky_2024',
@@ -1859,6 +2042,7 @@ let events2023 = [
         orgeo: 29897,
         endReg: '2023-08-26 22:00',
         res: 'https://o-site.spb.ru/_races/230827_R/230827_res.htm',
+        split: 'https://o-site.spb.ru/_races/230827_R/230827_split_r.htm',
         o_site: '230827_R',
         bulletin: 'https://o-site.spb.ru/_races/230827_R/230827_R.pdf',
         strava: 9730244634,
@@ -1873,7 +2057,8 @@ let events2023 = [
         place: 'База отдыха "Мечта", Будогощь',
         fmt: '1 вид - спринт, 2 вид - классика, 3 вид - эстафета',
         coord: [59.278816, 32.380589],
-        orgeo: 30230
+        orgeo: 30230,
+        orgeo_live: true
     },
     {
         id: 'SPB_20230903_1',
@@ -1883,9 +2068,11 @@ let events2023 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, велокросс-классика',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/230903/230903_rez.htm',
+        res: ['https://o-site.spb.ru/_races/230903/230903_rez.htm', 'https://o-site.spb.ru/_races/230903/230903_ofres2.pdf'],
+        split: 'https://o-site.spb.ru/_races/230903/230903_split.htm',
         o_site: '230903',
         orgeo: 30256,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230903/230903_info.pdf',
         map: 'lembolovo_velo_2023'
     },
@@ -1914,6 +2101,7 @@ let events2023 = [
         orgeo: 30154,
         endReg: '2023-09-07 23:55',
         res: 'https://o-site.spb.ru/_races/230909_df/230909_r.htm',
+        split: 'https://o-site.spb.ru/_races/230909_df/230909_s.htm',
         o_site: '230909_df',
         map: 'lembolovo_2024'
     },
@@ -1922,7 +2110,8 @@ let events2023 = [
         date: '2023-09-09',
         place: 'Румболовский парк',
         name: 'Приз газеты «Всеволожские вести»',
-        res: 'https://o-site.spb.ru/_races/230909/230909_split.htm',
+        res: 'https://o-site.spb.ru/_races/230909/230909_res_official.pdf',
+        split: 'https://o-site.spb.ru/_races/230909/230909_split.htm',
         start: 'VSEV_VESTI',
         o_site: '230909',
         bulletin: 'https://o-site.spb.ru/_races/230909/230909_info.pdf',
@@ -1945,7 +2134,9 @@ let events2023 = [
         place: 'Каннельярви',
         name: 'Чемпионат и Первенство Санкт-Петербурга, кросс-лонг',
         start: 'SPB_CHAMP',
-        res: 'https://orgeo.ru/live/#/28922',
+        res: ['https://orgeo.ru/live/#/28922', 'https://o-site.spb.ru/_races/230910/230910_ofres2.pdf'],
+        orgeo_live: 28922,
+        split: 'https://o-site.spb.ru/_races/230910/split.htm',
         photo: 'http://vk.com/album-220245153_298747435',
         video: 'http://vk.com/clip-220245153_456239024',
         o_site: '230910',
@@ -1978,6 +2169,7 @@ let events2023 = [
         place: 'Будогощь',
         coord: [59.284115, 32.444244],
         orgeo: 29512,
+        orgeo_live: true,
         endReg: '2023-09-07 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/29512_6502b35d3b.pdf'
     },
@@ -2004,6 +2196,7 @@ let events2023 = [
         place: 'Сквер Спортивный',
         coord: [59.450848, 32.030399],
         orgeo: 30465,
+        orgeo_live: true,
         map: 'kirishi_skver_sportivny_2023'
     },
     {
@@ -2014,7 +2207,12 @@ let events2023 = [
         name: 'Эстафета «Змей Горыныч»',
         orgeo: 29700,
         endReg: '2023-09-13 23:55',
-        res: 'https://o-site.spb.ru/_races/230916_zg_relay/230916_club_itog.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/230916_zg_relay/230916_club_itog.pdf',
+            'https://o-site.spb.ru/_races/230916_zg_relay/res1.htm',
+            'https://o-site.spb.ru/_races/230916_zg_relay/res2.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/230916_zg_relay/split2.htm', 'https://o-site.spb.ru/_races/230916_zg_relay/split1.htm'],
         photo: 'http://vk.com/album-220245153_299049860',
         info: 'Новая клубная эстафета «Змей Горыныч» Организаторы эстафеты: клуб "Кузьмолово" и АНО "ОПОРА СО СПб и ЛО "Импульс"". Мероприятие проходит при поддержке Движения Первых и СФСО Санкт-Петербурга.',
         o_site: '230916_zg_relay',
@@ -2052,7 +2250,17 @@ let events2023 = [
         start: 'SPB_CHAMP',
         place: 'Пушкин',
         o_reg: [1559, 1560],
-        res: 'https://o-site.spb.ru/_races/230916_gl/Res_160923.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/230916_gl/Res_160923.pdf',
+            'https://o-site.spb.ru/_races/230916_gl/230917_res_open.htm',
+            'https://o-site.spb.ru/_races/230916_gl/Res_17.09.23.pdf'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/230916_gl/230916_split_open.htm',
+            'https://o-site.spb.ru/_races/230916_gl/230917_split_open.htm',
+            'https://o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm',
+            'https://o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm'
+        ],
         o_site: '230916_gl',
         bulletin: 'https://o-site.spb.ru/_races/230916_gl/Info_16170923_gl.pdf'
     },
@@ -2073,7 +2281,13 @@ let events2023 = [
         date: '2023-09-17',
         place: 'Былинное оз',
         name: 'Мемориал Владимира Алексеева',
-        res: 'https://orgeo.ru/live/#/28922',
+        res: [
+            'https://orgeo.ru/live/#/28922',
+            'https://o-site.spb.ru/_races/230917/230917_MA_res.pdf',
+            'https://o-site.spb.ru/_races/230917/230917_2.pdf'
+        ],
+        orgeo_live: 28922,
+        split: 'https://o-site.spb.ru/_races/230917/split.htm',
         map: 'bylinnoe_2023',
         owner: 'WN',
         o_site: '230917',
@@ -2103,7 +2317,8 @@ let events2023 = [
         fmt: 'спринт', // !
         name: 'Золотая осень',
         o_reg: 1557,
-        res: 'https://o-site.spb.ru/_races/230922_zo/230922_Split_ZO.htm',
+        res: 'https://o-site.spb.ru/_races/230922_zo/ZO_ofres.pdf',
+        split: 'https://o-site.spb.ru/_races/230922_zo/230922_Split_ZO.htm',
         owner: 'VYBORG',
         o_site: '230922_zo',
         bulletin: 'https://o-site.spb.ru/_races/230922_zo/230922_info1_zo.pdf',
@@ -2115,7 +2330,17 @@ let events2023 = [
         endDate: '2023-09-25',
         name: 'Старты в Зеркальном',
         place: 'Зеркальный',
-        res: 'https://o-site.spb.ru/_races/230925/230922_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/230925/230922_res.htm',
+            'https://o-site.spb.ru/_races/230925/230922_res_of.pdf',
+            'https://o-site.spb.ru/_races/230925/230923_res_of.pdf',
+            'https://o-site.spb.ru/_races/230925/230925_res_of.pdf'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/230925/230922_split.htm',
+            'https://o-site.spb.ru/_races/230925/230923_split.htm',
+            'https://o-site.spb.ru/_races/230925/230925_split.htm'
+        ],
         info: '25 сентября - спринт. Старт в 10.30',
         o_site: '230925',
         o_gps: {
@@ -2135,6 +2360,7 @@ let events2023 = [
         map: 'molodezhnoe_gk_2024',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/230923R/230923R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/230923R/230323R_split.htm',
         fmt: '5(4), 2',
         coord: [60.198723, 29.526632],
         start: 'GORNY_CROSS',
@@ -2149,6 +2375,7 @@ let events2023 = [
         place: 'Гарболово',
         name: 'Золотые кольца',
         res: 'https://o-site.spb.ru/_races/230923/20230923SV_results.pdf',
+        split: ['https://o-site.spb.ru/_races/230923/230923SV_split.htm', 'https://o-site.spb.ru/_races/230923/230923TT_split.htm'],
         info: 'Традиционные соревнования семейных пар - командные соревнования с раздельным выбором После них - тренировка "Техника и Тактика".',
         start: 'WEDDING',
         o_site: '230923',
@@ -2162,7 +2389,8 @@ let events2023 = [
         type: ['ORIENT', 'ROGAINE'],
         place: 'Яппиля',
         o_reg: [1555, 1558],
-        res: 'https://o-site.spb.ru/_races/230924/230924_split.htm',
+        res: 'https://o-site.spb.ru/_races/230924/230924-res.pdf',
+        split: 'https://o-site.spb.ru/_races/230924/230924_split.htm',
         video: [
             'https://www.youtube.com/watch?v=zrHmTnWIQhk',
             'https://rutube.ru/video/d0cfec4658b9f623f39c9c6ae643feff/'
@@ -2181,7 +2409,7 @@ let events2023 = [
         date: '2023-09-27',
         place: 'ГБОУ СОШ №464, Санкт-Петербург, г.Павловск, ул.Мичурина д.17',
         name: 'Спортивное ориентирование - в школу, Пушкинский район (Павловск)',
-        res: 'https://o-site.spb.ru/_races/230927/230927_res_lab.pdf',
+        res: ['https://o-site.spb.ru/_races/230927/230927_res_lab.pdf', 'https://o-site.spb.ru/_races/230927/230927_res_sprint.pdf'],
         photo: 'http://vk.com/album-154221178_297022821',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по физической культуре и спорту Санкт-Петербурга Комитета по образованию Санкт-Петербурга ГБНОУ "Балтийский Берег"',
         o_site: '230927',
@@ -2193,7 +2421,7 @@ let events2023 = [
         date: '2023-09-29',
         place: 'ГБОУ СОШ №437, Санкт-Петербург, п. Песочный, ул. Ленинградская д. 53',
         name: 'Спортивное ориентирование - в школу, Курортный район (Песочное)',
-        res: 'https://o-site.spb.ru/_races/230929/230929_res_lab.pdf',
+        res: ['https://o-site.spb.ru/_races/230929/230929_res_lab.pdf', 'https://o-site.spb.ru/_races/230929/230929_res_sprint.pdf'],
         photo: 'http://vk.com/album-154221178_297173240',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по физической культуре и спорту Санкт-Петербурга Комитета по образованию Санкт-Петербурга ГБНОУ "Балтийский Берег"',
         o_site: '230929',
@@ -2207,7 +2435,8 @@ let events2023 = [
         name: 'Мамонт шоу 2023',
         place: 'ж/д станция Орехово',
         coord: [60.463142, 30.26553],
-        orgeo: 30901
+        orgeo: 30901,
+        orgeo_live: true
     },
     {
         id: 'SPB_20230930_1',
@@ -2241,6 +2470,7 @@ let events2023 = [
         place: 'Сосновый Бор',
         fmt: 'классика',
         orgeo: 30558,
+        orgeo_live: true,
         owner: 'YUVENTA'
     },
     {
@@ -2252,8 +2482,10 @@ let events2023 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, кросс-классика-общий старт',
         start: 'SPB_CHAMP',
         orgeo: 30917,
+        orgeo_live: true,
         o_reg: 1553,
-        res: 'https://orgeo.ru/live/#/30917',
+        res: ['https://orgeo.ru/live/#/30917', 'https://o-site.spb.ru/_races/231001/231001-resof.pdf'],
+        split: 'https://o-site.spb.ru/_races/231001/231001_split.htm',
         o_gps: 17437,
         info: 'Проходит при поддержке: ДОЛ "Зарница", ГУП "Горэлектротранс"',
         o_site: '231001',
@@ -2267,7 +2499,7 @@ let events2023 = [
         date: '2023-10-03',
         place: 'ГБОУ СОШ №57, аллея Поликарпова, 7',
         name: 'Спортивное ориентирование - в школу, Приморский район',
-        res: 'https://o-site.spb.ru/_races/231003/231003_res_lab.pdf',
+        res: ['https://o-site.spb.ru/_races/231003/231003_res_lab.pdf', 'https://o-site.spb.ru/_races/231003/231003_res_sprint.pdf'],
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по физической культуре и спорту Санкт-Петербурга Комитета по образованию Санкт-Петербурга ГБНОУ "Балтийский Берег"',
         o_site: '231003',
         map: 'school_57_2023',
@@ -2300,6 +2532,7 @@ let events2023 = [
         fmt: 'спринт, эстафета, спринт, спринт - фестиваль',
         coord: [59.940285, 30.31291],
         orgeo: 29568,
+        orgeo_live: true,
         endReg: '2023-10-04 21:00',
         bulletin: 'http://o-site.spb.ru/_races/231009_NS/231009_info2.pdf'
     },
@@ -2312,6 +2545,7 @@ let events2023 = [
         orgeo: 30567,
         endReg: '2023-10-03 23:55',
         res: 'http://touristclub.ru/wp-content/uploads/2023/10/res_okin_23.htm',
+        split: 'http://touristclub.ru/wp-content/uploads/2023/10/split_okin_23.htm',
         start: 'OKINCHITSA',
         o_site: '231007_okinchica',
         o_gps: {
@@ -2329,6 +2563,7 @@ let events2023 = [
         place: 'База отдыха "Мечта", Будогощь',
         coord: [59.278816, 32.380589],
         orgeo: 30653,
+        orgeo_live: true,
         endReg: '2023-10-06 16:00'
     },
     {
@@ -2349,7 +2584,8 @@ let events2023 = [
         date: '2023-10-12',
         name: 'ПРОБА',
         place: 'Всеволожский',
-        orgeo: 31201
+        orgeo: 31201,
+        orgeo_live: true
     },
     {
         id: 'SPB_20231013_1',
@@ -2367,10 +2603,13 @@ let events2023 = [
         place: 'Выборг',
         name: 'Золотая осень',
         orgeo: 28922,
+        orgeo_live: true,
         o_reg: 1565,
         owner: 'VYBORG',
         o_site: '231014_ZO',
         bulletin: 'https://o-site.spb.ru/_races/231014_ZO/231015_Zol-Os_info-2.pdf',
+        res: ['https://o-site.spb.ru/_races/231014_ZO/231014_ZO_res.pdf', 'https://o-site.spb.ru/_races/231014_ZO/231015_ZO_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/231014_ZO/split1.htm',
         reskeep: 622
     },
     {
@@ -2383,7 +2622,9 @@ let events2023 = [
         strava: 10035784170,
         o_site: '231014_PZVP',
         orgeo: 30823,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/231014_PZVP/231014_info2_PZVP.pdf',
+        res: 'https://o-site.spb.ru/_races/231014_PZVP/231014_PZVP_ofrez.pdf',
         map: 'sestroretskie_detskie_djuny_2020',
         o_gps: 17563,
         endReg: '2023-10-11 23:55'
@@ -2412,6 +2653,7 @@ let events2023 = [
         type: 'ROGAINE',
         coord: [60.208984, 29.740747],
         res: 'https://o-site.spb.ru/_races/231015R/231015R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/231015R/231015R_split.htm',
         start: 'GORNY_CROSS',
         strava: 10042669382,
         o_site: '231015R',
@@ -2430,7 +2672,8 @@ let events2023 = [
         start: 'LO_CHAMP',
         place: 'Солнечное',
         o_reg: 1566,
-        res: 'https://o-site.spb.ru/_races/231015_LO/split2.htm',
+        res: 'https://o-site.spb.ru/_races/231015_LO/231015_LO-res.pdf',
+        split: 'https://o-site.spb.ru/_races/231015_LO/split2.htm',
         o_site: '231015_LO',
         bulletin: 'https://o-site.spb.ru/_races/231015_LO/231015_info_LO-2.pdf',
         reskeep: 623
@@ -2445,8 +2688,9 @@ let events2023 = [
         type: 'VELO',
         coord: [60.235657, 29.651684],
         orgeo: 31242,
+        orgeo_live: true,
         o_reg: 1564,
-        res: 'https://o-site.spb.ru/_races/231015/231015_rez_velo.pdf',
+        res: ['https://o-site.spb.ru/_races/231015/231015_rez_velo.pdf', 'https://o-site.spb.ru/_races/231015/231015_ofres.pdf'],
         o_site: '231015',
         bulletin: 'https://o-site.spb.ru/_races/231015/231015_info.pdf',
         map: 'pukhtolova_gora_velo_2025'
@@ -2458,6 +2702,7 @@ let events2023 = [
         place: 'Всеволожск, Румболовский парк',
         coord: [60.037125, 30.633188],
         orgeo: 30950,
+        orgeo_live: true,
         endReg: '2023-10-10 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/30950_4b217c5192.pdf'
     },
@@ -2477,6 +2722,7 @@ let events2023 = [
         place: 'Крестовский Остров',
         coord: [59.967823, 30.250195],
         orgeo: 31280,
+        orgeo_live: true,
         endReg: '2023-10-19 23:55',
         res: 'https://o-site.spb.ru/_races/231020/231020Results - SportOrg.pdf',
         o_site: '231020',
@@ -2509,6 +2755,7 @@ let events2023 = [
         fmt: 'ночная эстафета',
         reg: 'http://sportident.online/entry/?id=5890',
         res: 'https://o-site.spb.ru/_races/211023_50Verst/result_50_verst.htm',
+        split: 'https://o-site.spb.ru/_races/211023_50Verst/split_50_verst.htm',
         video: 'https://www.youtube.com/watch?v=4AEOH9mFkNU',
         info: 'IV клубная ночная эстафета 50 ВЁРСТ',
         o_site: '211023_50Verst',
@@ -2537,7 +2784,8 @@ let events2023 = [
         place: 'Каннельярви',
         name: 'Первенство КСО Nord West',
         reg: 'http://sportident.online/entry/?id=5896',
-        res: 'http://sportident.online/ol/?id=1496',
+        res: ['http://sportident.online/ol/?id=1496', 'https://o-site.spb.ru/_races/231022_perv_NW/result_NW.htm'],
+        split: 'https://o-site.spb.ru/_races/231022_perv_NW/split_NW.htm',
         info: 'Открытое первенство КСО Nord West',
         video: 'https://www.youtube.com/watch?v=7qIqG0FqbH4',
         o_site: '231022_perv_NW',
@@ -2556,7 +2804,12 @@ let events2023 = [
         name: 'Чемпионат СПб по ориентированию среди ВУЗов',
         start: 'SPB_CHAMP',
         o_reg: 1567,
-        res: 'http://sportident.online/ol/?id=1493',
+        res: [
+            'http://sportident.online/ol/?id=1493',
+            'https://o-site.spb.ru/_races/231022/result_komand_VUZy.pdf',
+            'https://o-site.spb.ru/_races/231022/result_VUZy.pdf'
+        ],
+        split: 'https://o-site.spb.ru/_races/231022/split_VUZy.htm',
         o_site: '231022',
         bulletin: 'https://o-site.spb.ru/_races/231022/231022_info_VYZ.pdf',
         reskeep: 625,
@@ -2571,6 +2824,7 @@ let events2023 = [
         orgeo: 31278,
         reg: 'http://forms.yandex.ru/u/634410cecacde36db3fe3357/',
         endReg: '2023-10-23 20:00',
+        res: 'https://o-site.spb.ru/_races/231024_TA/AnswersTA.pdf',
         info: 'Региональный этап финального мероприятия «Всероссийские игры по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций» Заявки на участие принимаются с 10.00 (МСК) 16 октября 2023 года до 12.00 (МСК) 23 октября 2023 года. Мероприятие проводится с 10.00 до 20.00 (МСК) 24 октября 2023 года в дистанционном формате, в информационно-телекоммуникационной сети «Интернет».',
         o_site: '231024_TA',
         maps: [
@@ -2584,6 +2838,7 @@ let events2023 = [
         place: 'Клуб Ассоль',
         coord: [59.441673, 32.011719],
         orgeo: 31291,
+        orgeo_live: true,
         endReg: '2023-10-24 16:30'
     },
     {
@@ -2593,16 +2848,17 @@ let events2023 = [
         name: 'Кубок СПАСКа по ориентированию',
         place: 'Адмиралтейский',
         fmt: 'спринт',
-        orgeo: 31450
+        orgeo: 31450,
+        orgeo_live: true
     },
     {
         id: 'SPB_20231028_1',
         date: '2023-10-28',
         place: '2-е Ждановское оз, Мельничный ручей',
         name: '«Техника и Тактика - 2»',
-        res: 'https://o-site.spb.ru/_races/231028TT/231028TT_split.htm',
         o_site: '231028TT',
         bulletin: 'https://o-site.spb.ru/_races/231028TT/231028TT_info1.pdf',
+        split: 'https://o-site.spb.ru/_races/231028TT/231028TT_split.htm',
         map: 'vsevolozhsk_zhdanovskie_oz_2014'
     },
     {
@@ -2612,6 +2868,7 @@ let events2023 = [
         place: 'Новое Сертолово',
         coord: [60.161945, 30.194485],
         orgeo: 30770,
+        orgeo_live: true,
         endReg: '2023-10-26 23:55',
         owner: 'SFSO_LO',
         o_site: '231028_sert',
@@ -2638,6 +2895,7 @@ let events2023 = [
         date: '2023-10-28',
         place: 'Сосновый бор',
         orgeo: 31158,
+        orgeo_live: true,
         name: 'Ночной рогейн',
         type: 'ROGAINE',
         fmt: '1,5',
@@ -2662,7 +2920,8 @@ let events2023 = [
         date: '2023-10-28',
         name: 'КУБОК СПАСКАа по ориентированию 2023',
         place: 'Адмиралтейский',
-        orgeo: 31468
+        orgeo: 31468,
+        orgeo_live: true
     },
     {
         id: 'SPB_20231029_1',
@@ -2671,8 +2930,10 @@ let events2023 = [
         place: 'Серово',
         fmt: 'классика',
         orgeo: 31477,
+        orgeo_live: true,
         o_reg: 1568,
-        res: 'https://o-site.spb.ru/_races/231029/Res1_231029.htm',
+        res: ['https://o-site.spb.ru/_races/231029/Res1_231029.htm', 'https://o-site.spb.ru/_races/231029/Res_of_231029.pdf'],
+        split: 'https://o-site.spb.ru/_races/231029/Split1_231029.htm',
         info: 'Официальный старт, включённый в календарь физкультурно-спортивных мероприятий Санкт-Петербурга, с выполнением массовых разрядов',
         strava: 10124307608,
         o_site: '231029',
@@ -2694,10 +2955,14 @@ let events2023 = [
         coord: [60.194469, 30.577171],
         orgeo: 31302,
         endReg: '2023-10-31 12:00',
-        res: 'https://o-site.spb.ru/_races/231103_P/231101_split.htm',
         info: 'Серия тренировочных стартов на осенних каникулах, 1, 2 и 3 ноября В программе: 01.11.2023 (Ср) 11:00 - Выбор и заданное направление(на выбор). Место проведения: Токсово ВИФК 02.11.2022 (Чт) 11:00 - Заданное направление. Место проведения: Токсово, СКА 03.11.2022 (Пт) 11:00 - Заданное направление - Орлиная гора. Место проведения: Орлиная Гора',
         o_site: '231103_P',
         bulletin: 'https://o-site.spb.ru/_races/231103_P/UTS.pdf',
+        split: [
+            'https://o-site.spb.ru/_races/231103_P/231101_split.htm',
+            'https://o-site.spb.ru/_races/231103_P/231102_split.htm',
+            'https://o-site.spb.ru/_races/231103_P/231103_split.htm'
+        ],
         endDate: '2023-11-03',
         o_gps: 17712,
         map: 'toksovo_vifk_2020'
@@ -2709,6 +2974,7 @@ let events2023 = [
         place: 'УТК ВИФК Токсово',
         coord: [60.179482, 30.557199],
         orgeo: 31551,
+        orgeo_live: true,
         bulletin: 'https://orgeo.ru/files/event/file/31551_0fa4a005f5.pdf'
     },
     {
@@ -2718,8 +2984,10 @@ let events2023 = [
         place: 'Снегирёвка',
         fmt: 'лонг',
         orgeo: 31570,
+        orgeo_live: true,
         o_reg: 1570,
-        res: 'https://o-site.spb.ru/_races/231104_OM/Res_OM_231104.htm',
+        res: ['https://o-site.spb.ru/_races/231104_OM/Res_OM_231104.htm', 'https://o-site.spb.ru/_races/231104_OM/Res_of_231104.pdf'],
+        split: 'https://o-site.spb.ru/_races/231104_OM/Split_OM_231104.htm',
         info: 'Традиционные праздничные соревнования КСО "Азимут"',
         strava: 10157953030,
         video: ['https://www.youtube.com/watch?v=4-RZFClk0FY','https://www.youtube.com/watch?v=oUmx_E2DtAA'],
@@ -2741,13 +3009,13 @@ let events2023 = [
         coord: [60.161575, 30.493732],
         orgeo: 31217,
         endReg: '2023-11-03 23:55',
-        res: 'https://o-site.spb.ru/_races/231105_P/231105_split1.htm',
         o_site: '231105_P',
         o_gps: {
             'ALL': 17744,
             'А': 17747
         },
         bulletin: 'https://o-site.spb.ru/_races/231105_P/231105_info.pdf',
+        split: 'https://o-site.spb.ru/_races/231105_P/231105_split1.htm',
         map: 'toksovo_malinovaya_gora_2018'
     },
     {
@@ -2759,10 +3027,11 @@ let events2023 = [
         coord: [60.372383, 30.260702],
         name: 'Васкеловская средняя + лонг общий старт',
         orgeo: 30933,
+        orgeo_live: true,
         endReg: '2023-11-05 20:30',
-        res: 'https://o-site.spb.ru/_races/231107_bn/231106_split.htm',
         o_site: '231107_bn',
         bulletin: 'https://o-site.spb.ru/_races/231107_bn/231106_info.pdf',
+        split: 'https://o-site.spb.ru/_races/231107_bn/231106_split.htm',
         o_gps: 17756,
         map: 'stekljanny_2021'
     },
@@ -2789,6 +3058,7 @@ let events2023 = [
         orgeo: 30951,
         endReg: '2023-11-09',
         res: 'https://o-site.spb.ru/_races/231111/231111_res.htm',
+        split: 'https://o-site.spb.ru/_races/231111/231111_split.htm',
         strava: 10198903643,
         start: 'MARKIR_110',
         fmt: 'маркир',
@@ -2811,6 +3081,7 @@ let events2023 = [
         name: 'Горный кросс-98',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/231112R/231112R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/231112R/231112R_split.htm',
         fmt: '6(5), 2',
         coord: [60.463142, 30.26553],
         start: 'GORNY_CROSS',
@@ -2830,7 +3101,10 @@ let events2023 = [
         photo: 'http://vk.com/album-30365190_299230795',
         o_site: '231112_LO',
         orgeo: 31663,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/231112_LO/231112_info-2.pdf',
+        res: ['https://o-site.spb.ru/_races/231112_LO/231112_res.pdf', 'https://o-site.spb.ru/_races/231112_LO/231112_res.htm'],
+        split: 'https://o-site.spb.ru/_races/231112_LO/231112_split.htm',
         strava: 10204714151,
         reskeep: 627,
         map: 'petjajarvy_2024',
@@ -2843,6 +3117,7 @@ let events2023 = [
         place: 'МО Сертолово',
         coord: [60.147133, 30.205254],
         orgeo: 31559,
+        orgeo_live: true,
         endReg: '2023-11-09',
         map: 'sertolovo_2016'
     },
@@ -2854,6 +3129,7 @@ let events2023 = [
         fmt: 'спринт',
         coord: [59.735348, 30.594612],
         orgeo: 31664,
+        orgeo_live: true,
         map: 'kolpino_chuhonka_2020'
     },
     {
@@ -2863,6 +3139,7 @@ let events2023 = [
         place: 'ГБОУ СОШ №14',
         coord: [59.896053, 30.482716],
         orgeo: 31738,
+        orgeo_live: true,
         type: 'INDOOR'
     },
     {
@@ -2887,6 +3164,7 @@ let events2023 = [
         place: 'ГБОУ СОШ №339',
         coord: [59.903667, 30.462872],
         orgeo: 31767,
+        orgeo_live: true,
         type: 'INDOOR'
     },
     {
@@ -2901,6 +3179,7 @@ let events2023 = [
         orgeo: 31632,
         endReg: '2023-11-17 00:05',
         res: 'https://o-site.spb.ru/_races/231119/231119_res.htm',
+        split: 'https://o-site.spb.ru/_races/231119/231119_split.htm',
         strava: 10244406309,
         o_site: '231119',
         o_gps: {
@@ -2916,11 +3195,11 @@ let events2023 = [
         place: 'Пискаревский парк',
         name: 'Ориентир НатАлка',
         o_reg: 1572,
-        res: 'https://o-site.spb.ru/_races/2023_Orientir/Split1_231125.htm',
         info: 'Традиционный тренировочный старт, проводимый КСО "Азимут"',
         strava: 10279018304,
         o_site: '2023_Orientir',
         bulletin: 'https://o-site.spb.ru/_races/2023_Orientir/Info_231125.pdf',
+        split: 'https://o-site.spb.ru/_races/2023_Orientir/Split1_231125.htm',
         map: 'piskarevsky_2024',
         start: 'NATALKA',
         o_gps: {
@@ -2939,8 +3218,14 @@ let events2023 = [
         fmt: 'спринт', // !
         coord: [59.970383, 30.431116],
         orgeo: 'denmateri23',
+        orgeo_live: true,
         endReg: '2023-11-24 12:00',
-        res: 'https://o-site.spb.ru/_races/231125/231125_rez.htm',
+        res: [
+            'https://o-site.spb.ru/_races/231125/231125_rez.htm',
+            'https://o-site.spb.ru/_races/231125/231125_offrez.pdf',
+            'https://o-site.spb.ru/_races/231125/ofres.pdf'
+        ],
+        split: 'https://o-site.spb.ru/_races/231125/231125_split.htm',
         o_site: '231125',
         o_gps: {
             'М': 17844,
@@ -2956,10 +3241,10 @@ let events2023 = [
         coord: [60.254189, 29.798115],
         name: 'Кубок Белых Ночей 2023/24, 4 этап',
         start: 'KBN',
-        res: 'https://o-site.spb.ru/_races/kbn_2024/231125_res.htm',
         o_site: 'kbn_2024',
         orgeo: 31676,
         bulletin: 'https://orgeo.ru/files/event/file/31676_61e29d6cf9.pdf',
+        split: 'https://o-site.spb.ru/_races/kbn_2024/231125_res.htm',
         endReg: '2023-11-24 20:00',
         map: 'bolotnaya_station_2019'
     },
@@ -2971,6 +3256,7 @@ let events2023 = [
         fmt: 'маркир',
         coord: [59.434502, 31.996067],
         orgeo: 31546,
+        orgeo_live: true,
         endReg: '2023-11-24 13:35'
     },
     {
@@ -2981,7 +3267,12 @@ let events2023 = [
         name: 'Снежная тропа',
         start: 'SNOW_WAY',
         o_reg: 1571,
-        res: 'https://orgeo.ru/live/#/31914/1',
+        res: [
+            'https://orgeo.ru/live/#/31914/1',
+            'https://o-site.spb.ru/_races/231126_st/231126_prot.pdf',
+            'https://o-site.spb.ru/_races/231126_st/231126_res.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/231126_st/231126_split.htm',
         photo: 'http://vk.com/album-154221178_299675518',
         info: '26 ноября в парке Сосновка (Санкт-Петербург) пройдут соревнования "Снежная тропа" в дисциплине "кросс-выбор" (с первым заданным КП).',
         video: ['http://tvspb.ru/programs/stories/3199531','https://www.youtube.com/watch?v=swrcvd4uRvo'],
@@ -3037,10 +3328,10 @@ let events2023 = [
         coord: [59.966599, 30.635651],
         orgeo: 31919,
         endReg: '2023-12-02 20:00',
-        res: 'https://o-site.spb.ru/_races/kbn_2024/231203_res.htm',
         map: 'orovo_2019',
         o_site: 'kbn_2024',
-        bulletin: 'https://o-site.spb.ru/_races/kbn_2024/231203_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/kbn_2024/231203_info.pdf',
+        split: 'https://o-site.spb.ru/_races/kbn_2024/231203_res.htm'
     },
     {
         id: 'SPB_20231209_1',
@@ -3061,8 +3352,10 @@ let events2023 = [
         coord: [59.73888, 30.616499],
         name: 'Соревнования Колпинского р-на по спортивному ориентированию (лабиринт)',
         orgeo: 16374,
+        orgeo_live: true,
         endReg: '2023-12-11 16:00',
-        res: 'https://o-site.spb.ru/_races/231212_labirint/231212_rez.htm',
+        res: ['https://o-site.spb.ru/_races/231212_labirint/231212_rez.htm', 'https://o-site.spb.ru/_races/231212_labirint/231212_ofrez.pdf'],
+        split: 'https://o-site.spb.ru/_races/231212_labirint/231212_split.htm',
         info: 'Физкультурноe мероприятие «Соревнования Колпинского района Санкт-Петербурга по спортивному ориентированию (лабиринт), посвященные Дню Героев Отечества» К участию в Мероприятии допускаются сборные команды образовательных организаций, учреждений дополнительного образования детей, туристских и спортивных клубов Колпинского района Санкт-Петербурга. Число участников от одной организации не ограничено.',
         o_site: '231212_labirint',
         bulletin: 'https://o-site.spb.ru/_races/231212_labirint/231212_inf_bul.pdf'
@@ -3090,7 +3383,12 @@ let events2023 = [
         name: 'Снежная тропа',
         start: 'SNOW_WAY',
         o_reg: 1573,
-        res: 'https://orgeo.ru/live/#/31914/1',
+        res: [
+            'https://orgeo.ru/live/#/31914/1',
+            'https://o-site.spb.ru/_races/231217/231217_res-of.pdf',
+            'https://o-site.spb.ru/_races/231217/231217_res.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/231217/231217_split.htm',
         o_site: '231217',
         bulletin: 'https://o-site.spb.ru/_races/231217/231217_info2.pdf',
         reskeep: 634,
@@ -3109,9 +3407,12 @@ let events2023 = [
         type: 'SKI',
         coord: [60.10915, 30.499659],
         orgeo: 32439,
+        orgeo_live: true,
         o_reg: 1574,
         o_site: '231224_OS',
         bulletin: 'https://o-site.spb.ru/_races/231224_OS/231224_info2.pdf',
+        res: ['https://o-site.spb.ru/_races/231224_OS/231224_ofres.pdf', 'https://o-site.spb.ru/_races/231224_OS/231224_res.htm'],
+        split: 'https://o-site.spb.ru/_races/231224_OS/231224_split.htm',
         o_gps: 17963
     },
     {
@@ -3122,10 +3423,11 @@ let events2023 = [
         coord: [60.187805, 30.547298],
         name: 'Приз Деда Мороза',
         orgeo: [32173, 32172],
+        orgeo_live: 32172,
         endReg: '2023-12-23 20:00',
-        res: 'https://o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm',
         o_site: '2023_bn_moroz',
         bulletin: 'https://o-site.spb.ru/_races/2023_bn_moroz/231224_info.pdf',
+        split: 'https://o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm',
         map: 'kavgolovo_old_ski_track_2023'
     },
     {

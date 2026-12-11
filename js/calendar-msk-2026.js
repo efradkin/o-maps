@@ -4003,6 +4003,7 @@ let mskEvents2026 = [
         start: 'O_KUNTSEVO',
         place: "Крылатское",
         orgeo: 55650,
+        orgeo_live: true,
         type: "ORIENT",
         fmt: "кросс-спринт",
         coord: [55.762188, 37.403176],
@@ -4269,6 +4270,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [56.736794, 37.17046],
         orgeo: 57151,
+        orgeo_live: true,
         endReg: "2026-12-04 21:00"
     },
     {

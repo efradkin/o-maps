@@ -21,7 +21,12 @@ let events2018 = [
         place: 'Мичуринское',
         name: 'Рождественские старты 2018',
         reg: 'http://sportident.ru/entry/event_info.php?id=3625',
-        res: 'https://o-site.spb.ru/_races/18010708/180107_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/18010708/180107_res.htm',
+            'https://o-site.spb.ru/_races/18010708/180107-08_sum.htm',
+            'https://o-site.spb.ru/_races/18010708/180108_res.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/18010708/180107_spl.htm', 'https://o-site.spb.ru/_races/18010708/180108_spl.htm'],
         owner: 'NW',
         o_site: '18010708',
         bulletin: 'https://o-site.spb.ru/_races/18010708/180107-08_info2.pdf',
@@ -37,6 +42,7 @@ let events2018 = [
         place: 'Орехово',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/180113R/180113R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/180113R/180113R_split.htm',
         fmt: '6, 3',
         o_site: '180113R',
         bulletin: 'https://o-site.spb.ru/_races/180113R/180113R_info.pdf',
@@ -48,7 +54,7 @@ let events2018 = [
         place: 'Голубая Дача',
         name: 'Northern Winter - рогейн',
         type: 'ROGAINE',
-        res: 'https://o-site.spb.ru/_races/180114/180114_res.htm',
+        res: ['https://o-site.spb.ru/_races/180114/180114_res.htm', 'https://o-site.spb.ru/_races/180114/180114_split.htm'],
         o_site: '180114'
     },
     {
@@ -58,10 +64,10 @@ let events2018 = [
         type: 'SKI',
         place: 'Кузьмоловский',
         o_reg: 829,
-        res: 'https://o-site.spb.ru/_races/180114_VV/180114_split.html',
         start: 'VSEV_VESTI',
         o_site: '180114_VV',
-        bulletin: 'https://o-site.spb.ru/_races/180114_VV/180114_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/180114_VV/180114_info.pdf',
+        split: 'https://o-site.spb.ru/_races/180114_VV/180114_split.html'
     },
     {
         id: 'SPB_20180120_1',
@@ -71,7 +77,8 @@ let events2018 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         fmt: 'маркир',
-        res: 'https://o-site.spb.ru/_races/180120/20180120_res.htm',
+        res: ['https://o-site.spb.ru/_races/180120/20180120_res.htm', 'https://o-site.spb.ru/_races/180120/180120_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180120/20180120_split.htm',
         o_site: '180120',
         maps: [
             'https://o-site.spb.ru/_races/180120/180120_markir_map.pdf'
@@ -84,7 +91,8 @@ let events2018 = [
         name: 'ЧиП СПб, ЛГ-спринт',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/180121/20180121_res.htm',
+        res: ['https://o-site.spb.ru/_races/180121/20180121_res.htm', 'https://o-site.spb.ru/_races/180121/180121_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180121/20180121_split.htm',
         o_site: '180121',
         bulletin: 'https://o-site.spb.ru/_races/180121/18012021_info2_3.pdf'
     },
@@ -108,7 +116,18 @@ let events2018 = [
         coord: [59.278816, 32.380589],
         orgeo: 5769,
         endReg: '2018-01-24 13:00',
-        res: 'https://o-site.spb.ru/_races/18012628/180126_res.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/18012628/180126_res.pdf',
+            'https://o-site.spb.ru/_races/18012628/18012628_komP.pdf',
+            'https://o-site.spb.ru/_races/18012628/18012628_komC.pdf',
+            'https://o-site.spb.ru/_races/18012628/180127_res.pdf',
+            'https://o-site.spb.ru/_races/18012628/180128_res.pdf'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/18012628/180126_split.pdf',
+            'https://o-site.spb.ru/_races/18012628/180127_split.pdf',
+            'https://o-site.spb.ru/_races/18012628/180128_split.pdf'
+        ],
         o_site: '18012628',
         bulletin: 'https://o-site.spb.ru/_races/18012628/18012628_info1.pdf',
         map: 'budogosch_svetloe_winter_2024'
@@ -132,11 +151,13 @@ let events2018 = [
         place: 'Павловский парк',
         fmt: 'спринт',
         name: 'Соревнования ко Дню снятия Блокады',
-        res: 'https://o-site.spb.ru/_races/180128/180128_split.htm',
+        res: 'https://o-site.spb.ru/_races/180128/180128_res.pdf',
+        split: 'https://o-site.spb.ru/_races/180128/180128_split.htm',
         video: 'https://www.youtube.com/watch?v=vPXrpVjzDlQ',
         info: 'Проходят при поддержке ОАО "Фацер"',
         o_site: '180128',
         orgeo: 5925,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/180128/180128_info3.pdf',
         map: 'pavlovsk_2012'
     },
@@ -149,6 +170,7 @@ let events2018 = [
         fmt: 'выбор',
         o_reg: 836,
         res: 'https://o-site.spb.ru/_races/180204_BN/180204_res.htm',
+        split: 'https://o-site.spb.ru/_races/180204_BN/180204_split.htm',
         o_site: '180204_BN',
         bulletin: 'https://o-site.spb.ru/_races/180204_BN/180204_info.pdf'
     },
@@ -160,7 +182,8 @@ let events2018 = [
         type: 'SKI',
         fmt: 'спринт',
         o_reg: 834,
-        res: 'https://o-site.spb.ru/_races/180204/180204_res.htm',
+        res: ['https://o-site.spb.ru/_races/180204/180204_res.htm', 'https://o-site.spb.ru/_races/180204/180204_res2.pdf'],
+        split: 'https://o-site.spb.ru/_races/180204/180204_split.htm',
         info: 'Соревнования состоятся в районе ЗЦ Зеркальный 04 февраля - Лыжная гонка-спринт 11 февраля - Лыжная гонка-маркированная трасса (с проколами в карте) На соревнования заявки принимаются только от коллективов Санкт-Петербурга.',
         owner: 'SFSO_SPB',
         o_site: '180204',
@@ -174,7 +197,8 @@ let events2018 = [
         place: 'Цвелодубово',
         type: 'SKI',
         o_reg: [838, 839],
-        res: 'https://o-site.spb.ru/_races/18021011_matreshka/180210M_res.htm',
+        res: ['https://o-site.spb.ru/_races/18021011_matreshka/180210M_res.htm', 'https://o-site.spb.ru/_races/18021011_matreshka/180211M_res.htm'],
+        split: ['https://o-site.spb.ru/_races/18021011_matreshka/180210M_split.htm', 'https://o-site.spb.ru/_races/18021011_matreshka/180211M_split.htm'],
         o_site: '18021011_matreshka',
         bulletin: 'https://o-site.spb.ru/_races/18021011_matreshka/20180210_info_1_1.pdf',
         maps: [
@@ -189,7 +213,12 @@ let events2018 = [
         name: 'Всероссийская зимняя Универсиада, 1 этап',
         type: 'SKI',
         o_reg: 837,
-        res: 'https://o-site.spb.ru/_races/18021011/180210_rez.htm',
+        res: [
+            'https://o-site.spb.ru/_races/18021011/180210_rez.htm',
+            'https://o-site.spb.ru/_races/18021011/18021011_komres.pdf',
+            'https://o-site.spb.ru/_races/18021011/180211_res.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/18021011/180210_splits.htm', 'https://o-site.spb.ru/_races/18021011/180211_splits.htm'],
         info: 'Спортсмены, не представившие все необходимые документы в мандатную комиссию, не будут включены в стартовые протоколы и допущены к соревнованиям!',
         o_site: '18021011',
         bulletin: 'https://o-site.spb.ru/_races/18021011/20180210_info_1.pdf',
@@ -205,7 +234,8 @@ let events2018 = [
         type: 'SKI',
         fmt: 'маркир',
         o_reg: 834,
-        res: 'https://o-site.spb.ru/_races/180204/180211_split.htm',
+        res: ['https://o-site.spb.ru/_races/180204/180211_res.pdf', 'https://o-site.spb.ru/_races/180204/180211_res.htm'],
+        split: 'https://o-site.spb.ru/_races/180204/180211_split.htm',
         info: 'Соревнования состоятся в районе ЗЦ Зеркальный 04 февраля - Лыжная гонка-спринт 11 февраля - Лыжная гонка-маркированная трасса (с проколами в карте) На соревнования заявки принимаются только от коллективов Санкт-Петербурга.',
         owner: 'SFSO_SPB',
         o_site: '180204',
@@ -234,7 +264,8 @@ let events2018 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         o_reg: 841,
-        res: 'https://o-site.spb.ru/_races/180223/180223_res.htm',
+        res: ['https://o-site.spb.ru/_races/180223/180223_res.htm', 'https://o-site.spb.ru/_races/180223/18023_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180223/180223_split.htm',
         o_site: '180223',
         bulletin: 'https://o-site.spb.ru/_races/180223/18022325_info1.pdf'
     },
@@ -244,7 +275,8 @@ let events2018 = [
         place: 'Рахья',
         name: 'Всеволожская тропа, 1 этап',
         start: 'VSEVOLOZHSK_WAY',
-        res: 'http://o-site.spb.ru/_races/180223VT/180223_split.htm',
+        res: 'http://o-site.spb.ru/_races/180223VT/180223_res.htm',
+        split: 'http://o-site.spb.ru/_races/180223VT/180223_split.htm',
         o_site: '180223VT',
         map: 'rakhja_2017'
     },
@@ -256,7 +288,8 @@ let events2018 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         o_reg: 843,
-        res: 'https://o-site.spb.ru/_races/180224/180224_res.htm',
+        res: ['https://o-site.spb.ru/_races/180224/180224_res.htm', 'https://o-site.spb.ru/_races/180224/180224_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180224/180224_split.htm',
         o_site: '180224'
     },
     {
@@ -265,7 +298,8 @@ let events2018 = [
         place: 'Дюны',
         name: 'Кубок Белых Ночей 2017/18, 8 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180224_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180224_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180224_split.htm',
         o_site: '2018WN',
         map: 'sestroretsk_tamozhennaya_doroga_2021'
     },
@@ -276,9 +310,9 @@ let events2018 = [
         fmt: 'выбор',
         name: 'ОРИЕНТИР-КОЛОМЯГИ',
         o_reg: 844,
-        res: 'https://o-site.spb.ru/_races/180225_ok/180225_res.htm',
         o_site: '180225_ok',
         bulletin: 'https://o-site.spb.ru/_races/180225_ok/180225_info.pdf',
+        split: 'https://o-site.spb.ru/_races/180225_ok/180225_res.htm',
         map: 'novoorlovsky_2015'
     },
     {
@@ -289,7 +323,8 @@ let events2018 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         o_reg: 842,
-        res: 'https://o-site.spb.ru/_races/180225/180225_res.htm',
+        res: ['https://o-site.spb.ru/_races/180225/180225_res.htm', 'https://o-site.spb.ru/_races/180225/180225_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180225/180225_split.htm',
         o_site: '180225'
     },
     {
@@ -312,7 +347,8 @@ let events2018 = [
         name: 'ЧиП СПб, ЛГ',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/180304/180204_res.htm',
+        res: ['https://o-site.spb.ru/_races/180304/180204_res.htm', 'https://o-site.spb.ru/_races/180304/180304_RES.pdf'],
+        split: 'https://o-site.spb.ru/_races/180304/180204_split.htm',
         o_site: '180304',
         bulletin: 'https://o-site.spb.ru/_races/180304/180304_info1_2.pdf'
     },
@@ -322,7 +358,8 @@ let events2018 = [
         place: 'Охта-парк',
         name: 'Кубок Белых Ночей 2017/18, 9 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180304_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180304_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180304_split.htm',
         o_site: '2018WN',
         map: 'toksovo_okhta_park_2008'
     },
@@ -333,7 +370,8 @@ let events2018 = [
         name: 'Всеволожская тропа: Токсово',
         start: 'VSEVOLOZHSK_WAY',
         o_reg: 848,
-        res: 'http://o-site.spb.ru/_races/180223VT/180308_split.htm',
+        res: 'http://o-site.spb.ru/_races/180223VT/180308_res.htm',
+        split: 'http://o-site.spb.ru/_races/180223VT/180308_split.htm',
         o_site: '180223VT'
     },
     {
@@ -343,7 +381,19 @@ let events2018 = [
         name: 'Sprint Camp SPb 2018',
         place: 'СПб',
         reg: 'http://sportident.ru/entry/event_info.php?id=3724',
-        res: ['https://o-site.spb.ru/_races/180309-11/180309_SC_split.htm','https://o-site.spb.ru/_races/180309-11/180310_SCutro_split.htm','https://o-site.spb.ru/_races/180309-11/180310_SCden_split.htm','https://o-site.spb.ru/_races/180309-11/180311_SC_split.htm','https://o-site.spb.ru/_races/180309-11/180309_11_SC_sum.htm'],
+        res: [
+            'https://o-site.spb.ru/_races/180309-11/180309_11_SC_sum.htm',
+            'https://o-site.spb.ru/_races/180309-11/180309_SC_rez.htm',
+            'https://o-site.spb.ru/_races/180309-11/180310_SCutro_rez.htm',
+            'https://o-site.spb.ru/_races/180309-11/180310_SCden_rez.htm',
+            'https://o-site.spb.ru/_races/180309-11/180311_SC_rez.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/180309-11/180309_SC_split.htm',
+            'https://o-site.spb.ru/_races/180309-11/180310_SCutro_split.htm',
+            'https://o-site.spb.ru/_races/180309-11/180310_SCden_split.htm',
+            'https://o-site.spb.ru/_races/180309-11/180311_SC_split.htm'
+        ],
         o_site: '180309-11',
         bulletin: 'https://o-site.spb.ru/_races/180309-11/18030911_info.pdf'
     },
@@ -353,7 +403,8 @@ let events2018 = [
         place: 'Воейково',
         name: 'Кубок Белых Ночей 2017/18, 10 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180309_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180309_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180309_split.htm',
         o_site: '2018WN',
         map: 'voejkovo_2009'
     },
@@ -364,7 +415,8 @@ let events2018 = [
         fmt: 'кросс - классика',
         name: 'П-во Выборгского р-на',
         o_reg: 850,
-        res: 'https://o-site.spb.ru/_races/180311/180311_res.htm',
+        res: ['https://o-site.spb.ru/_races/180311/180311_res.htm', 'https://o-site.spb.ru/_races/180311/180311_res_.pdf'],
+        split: 'https://o-site.spb.ru/_races/180311/180311_split.htm',
         info: 'Соревнования являются официальным первенством Выборгского р-на СПб, в детских, юниорских и основных группах возможно выполнение массовых разрядов.',
         owner: 'VYBORG',
         o_site: '180311',
@@ -378,7 +430,7 @@ let events2018 = [
         fmt: 'кросс - классика общий старт',
         name: 'Весёлый ветер',
         o_reg: 852,
-        res: 'https://o-site.spb.ru/_races/180317_P/180317_res.htm',
+        res: ['https://o-site.spb.ru/_races/180317_P/180317_res.htm', 'https://o-site.spb.ru/_races/180317_P/180317_res.pdf'],
         o_site: '180317_P',
         bulletin: 'https://o-site.spb.ru/_races/180317_P/180317_info2_3.pdf',
         map: 'pushkin_nizhny_2019'
@@ -408,6 +460,7 @@ let events2018 = [
         start: 'ORIENTIR',
         o_reg: 863,
         res: 'https://o-site.spb.ru/_races/180331/180331_res.htm',
+        split: 'https://o-site.spb.ru/_races/180331/180331_split.htm',
         info: 'Традиционная серия тренировочных стартов, проводимых КСО "Азимут"',
         o_site: '180331',
         bulletin: 'https://o-site.spb.ru/_races/180331/180331_info2.pdf'
@@ -418,9 +471,9 @@ let events2018 = [
         name: 'Весенние капели',
         place: 'Болотная станция, Юкки',
         o_reg: 866,
-        res: 'https://o-site.spb.ru/_races/180401/180407_res_.htm',
         o_site: '180401',
-        bulletin: 'https://o-site.spb.ru/_races/180401/180401_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/180401/180401_info.pdf',
+        split: 'https://o-site.spb.ru/_races/180401/180407_res_.htm'
     },
     {
         id: 'SPB_20180407_2',
@@ -428,7 +481,8 @@ let events2018 = [
         place: 'Кавголово, Орлиная гора',
         name: 'Кубок Белых Ночей 2017/18, 11 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180407_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180407_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180407_split.htm',
         o_site: '2018WN',
         map: 'kavgolovo_old_ski_track_2023'
     },
@@ -444,6 +498,7 @@ let events2018 = [
         o_reg: 865,
         endReg: '2018-04-05 20:00',
         res: 'https://o-site.spb.ru/_races/180408/180804_res.htm',
+        split: 'https://o-site.spb.ru/_races/180408/180804_spl.htm',
         o_site: '180408',
         bulletin: 'https://o-site.spb.ru/_races/180408/180408_info.pdf',
         map: 'sertolovo_2016'
@@ -455,6 +510,7 @@ let events2018 = [
         name: 'Кубок Всеволожского района',
         o_reg: 869,
         res: 'https://o-site.spb.ru/_races/180414/180414_res.htm',
+        split: 'https://o-site.spb.ru/_races/180414/180414_split.htm',
         o_site: '180414',
         bulletin: 'https://o-site.spb.ru/_races/180414/180414_info.pdf',
         map: 'orovo_2019'
@@ -465,6 +521,7 @@ let events2018 = [
         name: 'Тренировка',
         place: 'Пухтолова гора',
         res: 'https://o-site.spb.ru/_races/180415_tr/180415_res.htm',
+        split: 'https://o-site.spb.ru/_races/180415_tr/180415_split.htm',
         o_site: '180415_tr',
         map: 'pukhtolova_gora_2025'
     },
@@ -474,7 +531,8 @@ let events2018 = [
         name: 'Первенство Красногвардейского района',
         place: 'Полюстровский парк',
         reg: 'https://o-site.spb.ru/_races/180418_K/180418_zayavka.xls',
-        res: 'https://o-site.spb.ru/_races/180418_K/180418_RES_K.htm',
+        res: ['https://o-site.spb.ru/_races/180418_K/180418_RES_K.htm', 'https://o-site.spb.ru/_races/180418_K/180418_res_3.pdf'],
+        split: 'https://o-site.spb.ru/_races/180418_K/180418_split_K.htm',
         o_site: '180418_K',
         bulletin: 'https://o-site.spb.ru/_races/180418_K/180418_info3.pdf',
         map: 'polyustrovsky_2022'
@@ -484,7 +542,8 @@ let events2018 = [
         date: '2018-04-18',
         place: 'ГБОУ школа №552, Пушкин, ул Хазова, 7А',
         name: 'Спортивное ориентирование - в школу, Пушкинский р-н',
-        res: 'https://o-site.spb.ru/_races/180418/180418_res_lab.pdf',
+        res: ['https://o-site.spb.ru/_races/180418/180418_res_lab.pdf', 'https://o-site.spb.ru/_races/180418/180418_res.htm'],
+        split: 'https://o-site.spb.ru/_races/180418/180418_split.htm',
         photo: 'http://vk.com/album-51571395_253168487',
         video: 'https://www.youtube.com/watch?v=2f03F-oMZ38',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
@@ -500,7 +559,12 @@ let events2018 = [
         start: 'SOSNOVOBORSKY_DUNY',
         place: 'Сосновый Бор',
         o_reg: 859,
-        res: 'https://o-site.spb.ru/_races/180421-22_/180421_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/180421-22_/180421_res.htm',
+            'https://o-site.spb.ru/_races/180421-22_/18042122_res.rar',
+            'https://o-site.spb.ru/_races/180421-22_/180422_res.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/180421-22_/180421_split.htm', 'https://o-site.spb.ru/_races/180421-22_/180422_split.htm'],
         video: ['https://www.youtube.com/watch?v=9B7c5O_CGBY','https://www.youtube.com/watch?v=oi8F_92svGk'],
         o_site: '180421-22_',
         bulletin: 'https://o-site.spb.ru/_races/180421-22_/180421_22_info3.pdf'
@@ -522,6 +586,7 @@ let events2018 = [
         name: 'Открытая тренировка МТБО',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/180422/180422_result.htm',
+        split: 'https://o-site.spb.ru/_races/180422/180422_split.htm',
         o_site: '180422',
         bulletin: 'https://o-site.spb.ru/_races/180422/20180422_info2.pdf'
     },
@@ -530,7 +595,8 @@ let events2018 = [
         date: '2018-04-25',
         place: 'школа №467, Колпино, бул Трудящихся, 9',
         name: 'Спортивное ориентирование в школу, Колпинский р-н',
-        res: 'https://o-site.spb.ru/_races/180425/180425_res_lab.htm',
+        res: ['https://o-site.spb.ru/_races/180425/180425_res_lab.htm', 'https://o-site.spb.ru/_races/180425/180425_res.htm'],
+        split: 'https://o-site.spb.ru/_races/180425/180425_split.htm',
         photo: 'http://vk.com/album-51571395_253323178',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '180425',
@@ -544,9 +610,10 @@ let events2018 = [
         fmt: 'выбор',
         coord: [59.730087, 30.397814],
         name: 'Царскосельский Азимут',
-        res: 'https://orgeo.ru/live/#/6566',
+        res: ['https://orgeo.ru/live/#/6566', 'https://o-site.spb.ru/_races/180425ca/180425_res__.htm'],
         o_site: '180425ca',
         orgeo: 6566,
+        orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/180425ca/180425_info3.pdf',
         map: 'pushkin_babolovsky_2019'
     },
@@ -557,9 +624,9 @@ let events2018 = [
         name: 'Кубок Коротких рогейнов, 1 этап',
         start: 'KKR',
         type: 'ROGAINE',
-        res: 'http://o-site.spb.ru/_races/2018_kkr/180428_split.htm',
         o_site: '2018_kkr',
         bulletin: 'https://o-site.spb.ru/_races/2018_kkr/181014_info_kkr.pdf',
+        split: 'http://o-site.spb.ru/_races/2018_kkr/180428_split.htm',
         map: 'voejkovo_2014'
     },
     {
@@ -570,6 +637,7 @@ let events2018 = [
         map: 'luga_omchino_gk_2023',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/180501R/180501R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/180501R/180501R_split.htm',
         video: 'https://www.youtube.com/watch?v=rEV23hEStHc',
         fmt: '5(4), 2',
         start: 'GORNY_CROSS',
@@ -582,7 +650,12 @@ let events2018 = [
         name: 'Первенство СДЮСШ ОР №2 СПБ ГДТЮ',
         place: 'Поляны',
         o_reg: 880,
-        res: 'https://o-site.spb.ru/_races/180415_SD2/180430_RES.htm',
+        res: [
+            'https://o-site.spb.ru/_races/180415_SD2/180430_RES.htm',
+            'https://o-site.spb.ru/_races/180415_SD2/180501_res.pdf',
+            'https://o-site.spb.ru/_races/180415_SD2/180501_res.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/180415_SD2/180501_split.htm',
         owner: 'ANCHKV',
         o_site: '180415_SD2'
     },
@@ -634,7 +707,8 @@ let events2018 = [
         place: 'Осельки',
         name: 'Кубок Белых Ночей 2017/18, 12 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180506_split_BN.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180506_res_BN.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180506_split_BN.htm',
         o_site: '2018WN',
         map: 'oselki_2015'
     },
@@ -645,6 +719,7 @@ let events2018 = [
         name: 'Соревнования, посвящённые Дню Победы',
         o_reg: 882,
         res: 'https://o-site.spb.ru/_races/180509/180509_res.htm',
+        split: 'https://o-site.spb.ru/_races/180509/180509_split.htm',
         info: 'ВНИМАНИЕ! При заявке на этот старт тестируется новая версия сайта o-reg.spb.ru "Старые" логин и пароль на новом сайте работают! Если возникают проблемы с заявкой - пишите на электронную почту гл. секретаря или звоните ему (см. информацию о старте).',
         o_site: '180509',
         bulletin: 'https://o-site.spb.ru/_races/180509/180509_info3.pdf',
@@ -657,7 +732,8 @@ let events2018 = [
         place: 'Симагино',
         name: 'Кубок Белых Ночей 2017/18, 13 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180512_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180512_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180512_split.htm',
         o_site: '2018WN',
         map: 'vorontsovskoe_simagino_2021'
     },
@@ -668,7 +744,8 @@ let events2018 = [
         name: 'Кубок Коротких рогейнов, 2 этап',
         start: 'KKR',
         type: 'ROGAINE',
-        res: 'http://o-site.spb.ru/_races/2018_kkr/180512_kkr_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018_kkr/180512_kkr_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018_kkr/180512_kkr_split.htm',
         o_site: '2018_kkr',
         bulletin: 'https://o-site.spb.ru/_races/2018_kkr/181014_info_kkr.pdf',
         map: 'vorontsovskoe_simagino_2021'
@@ -679,7 +756,8 @@ let events2018 = [
         place: 'Пухтолова гора',
         name: 'Памяти друзей',
         o_reg: 883,
-        res: 'https://o-site.spb.ru/_races/180513/180513_res.htm',
+        res: ['https://o-site.spb.ru/_races/180513/180513_res.htm', 'https://o-site.spb.ru/_races/180513/180513_res_kids.htm'],
+        split: ['https://o-site.spb.ru/_races/180513/180513_split.htm', 'https://o-site.spb.ru/_races/180513/180513_split_kids.htm'],
         info: 'ВНИМАНИЕ! При заявке на этот старт продолжает тестироваться новая версия сайта o-reg.spb.ru "Старые" логин и пароль на новом сайте работают! Если возникают проблемы с заявкой - пишите на электронную почту гл. секретаря или звоните ему (см. информацию о старте).',
         o_site: '180513',
         bulletin: 'https://o-site.spb.ru/_races/180513/180513_info3.pdf',
@@ -691,7 +769,8 @@ let events2018 = [
         date: '2018-05-16',
         place: 'Гимназия №642 «Земля и Вселенная», Морская наб, 15-2',
         name: 'Спортивное ориентирование в школу, Василеостровский район',
-        res: 'https://o-site.spb.ru/_races/180516/180516_res_lab.htm',
+        res: ['https://o-site.spb.ru/_races/180516/180516_res_lab.htm', 'https://o-site.spb.ru/_races/180516/180516_res.htm'],
+        split: 'https://o-site.spb.ru/_races/180516/180516_split.htm',
         photo: 'http://vk.com/fazer_russia?z=album-51571395_253824443',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '180516',
@@ -704,7 +783,7 @@ let events2018 = [
         place: 'Павлово (Колтуши)',
         name: 'Российский Азимут - ЛО',
         o_reg: 886,
-        res: 'https://o-site.spb.ru/_races/180519_RALO/180519_rez_RA_LO.htm',
+        res: ['https://o-site.spb.ru/_races/180519_RALO/180519_rez_RA_LO.htm', 'https://o-site.spb.ru/_races/180519_RALO/180519_rez_nov_RA_LO.htm'],
         owner: 'SFSO_LO',
         o_site: '180519_RALO'
     },
@@ -715,6 +794,7 @@ let events2018 = [
         place: 'Сосновка',
         o_reg: 884,
         res: 'https://o-site.spb.ru/_races/180519_RA_SPb/180519_RES.htm',
+        split: 'https://o-site.spb.ru/_races/180519_RA_SPb/180519_SPLIT.htm',
         owner: 'SFSO_SPB',
         o_site: '180519_RA_SPb',
         bulletin: 'https://o-site.spb.ru/_races/180519_RA_SPb/info_ra.pdf',
@@ -758,7 +838,8 @@ let events2018 = [
         name: 'Чемпионат и первенство СПб - спринт',
         start: 'SPB_CHAMP',
         o_reg: 887,
-        res: 'https://o-site.spb.ru/_races/180520/180520_rez_sprint.htm',
+        res: ['https://o-site.spb.ru/_races/180520/180520_rez_sprint.htm', 'https://o-site.spb.ru/_races/180520/180520_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180520/180520_split_sprint.htm',
         info: 'Организаторы: Региональная физкультурно-спортивная общественная организация «Спортивная Федерация спортивного ориентирования Санкт-Петербурга» КСО Норд-Вест Со-организаторы: Комитет по физической культуре и спорту Санкт-Петербурга ГАУ «Центр подготовки спортивных сборных команд Санкт-Петербурга»',
         o_site: '180520',
         rg: {
@@ -783,7 +864,16 @@ let events2018 = [
         endDate: '2018-05-26', // !
         name: 'Спартакиада ВС РФ среди сборных команд ВУЗов',
         place: 'Сертолово, Вартемяги',
-        res: 'https://o-site.spb.ru/_races/180524-26/1805_it.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/180524-26/1805_it.pdf',
+            'https://o-site.spb.ru/_races/180524-26/180524_res_l.pdf',
+            'https://o-site.spb.ru/_races/180524-26/180525_RES.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/180524-26/180525_SPLIT.htm',
+            'https://o-site.spb.ru/_races/180524-26/180526_res.htm',
+            'https://o-site.spb.ru/_races/180524-26/180526_split.htm'
+        ],
         o_site: '180524-26'
     },
     {
@@ -793,7 +883,19 @@ let events2018 = [
         place: 'Выборг',
         name: 'Выборгская тройка',
         start: 'VYBORGSKY_TROIKA',
-        res: 'https://o-site.spb.ru/_races/18052627/180526-27_summ.htm',
+        res: [
+            'https://o-site.spb.ru/_races/18052627/180526-27_summ.htm',
+            'https://o-site.spb.ru/_races/18052627/180526_res.pdf',
+            'https://o-site.spb.ru/_races/18052627/180526_V3_rez.htm',
+            'https://o-site.spb.ru/_races/18052627/180526_night_rez.htm',
+            'https://o-site.spb.ru/_races/18052627/180527_res.pdf',
+            'https://o-site.spb.ru/_races/18052627/180527_rez.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/18052627/180526_V3_split.htm',
+            'https://o-site.spb.ru/_races/18052627/180526_night_split.htm',
+            'https://o-site.spb.ru/_races/18052627/180527_split.htm'
+        ],
         video: [
             'https://www.youtube.com/watch?v=iewVI7ESxTY',
             'https://www.youtube.com/watch?v=g4qiWghYddA',
@@ -854,7 +956,7 @@ let events2018 = [
         name: 'Чемпионат и Первенство СПБ - велокросс эстафета',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/180602r/180602_relay.htm',
+        res: ['https://o-site.spb.ru/_races/180602r/180602_relay.htm', 'https://o-site.spb.ru/_races/180602r/180602_res_rel.pdf'],
         o_site: '180602r',
         reskeep: 21
     },
@@ -865,7 +967,8 @@ let events2018 = [
         name: 'Чемпионат и Первенство СПб - велокросс спринт',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/180702/20180602_sprint_res.htm',
+        res: ['https://o-site.spb.ru/_races/180702/20180602_sprint_res.htm', 'https://o-site.spb.ru/_races/180702/180602_res_sprint.pdf'],
+        split: 'https://o-site.spb.ru/_races/180702/20180602_sprint_split.htm',
         o_site: '180702',
         bulletin: 'https://o-site.spb.ru/_races/180702/20180602_sprint_info1.pdf',
         reskeep: 21
@@ -876,7 +979,8 @@ let events2018 = [
         place: 'Петяярви',
         name: 'Кубок Белых Ночей 2017/18, 14 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180602_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180602_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180602_split.htm',
         o_site: '2018WN'
     },
     {
@@ -886,7 +990,8 @@ let events2018 = [
         name: 'Чемпионат и первенство СПб - лонг',
         start: 'SPB_CHAMP',
         o_reg: 898,
-        res: 'https://o-site.spb.ru/_races/180603/180603_res.htm',
+        res: ['https://o-site.spb.ru/_races/180603/180603_res.htm', 'https://o-site.spb.ru/_races/180603/180603_res1.pdf'],
+        split: 'https://o-site.spb.ru/_races/180603/180603_split.htm',
         photo: ['https://vk.com/album-154221178_254263417','https://vk.com/album610978_254267483'],
         video: [
             'https://youtu.be/iDRiiKAvL7g',
@@ -909,7 +1014,17 @@ let events2018 = [
         place: 'Орехово',
         name: 'Невский Азимут',
         o_reg: 881,
-        res: 'https://o-site.spb.ru/_races/18060911/180609_res_.htm',
+        res: [
+            'https://o-site.spb.ru/_races/18060911/180609_res_.htm',
+            'https://o-site.spb.ru/_races/18060911/18060911_summa_.htm',
+            'https://o-site.spb.ru/_races/18060911/180610_res_.htm',
+            'https://o-site.spb.ru/_races/18060911/180611_res_.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/18060911/180609_split_.htm',
+            'https://o-site.spb.ru/_races/18060911/180610_split_.htm',
+            'https://o-site.spb.ru/_races/18060911/180611_split_.htm'
+        ],
         bulletin: 'https://o-site.spb.ru/_races/18060911/18060911_info1_.pdf',
         start: 'NA',
         o_site: '18060911',
@@ -923,9 +1038,9 @@ let events2018 = [
         place: 'Орехово',
         type: 'VELO',
         o_reg: 900,
-        res: 'https://o-site.spb.ru/_races/180610V/180610V_split.htm',
         o_site: '180610V',
-        bulletin: 'https://o-site.spb.ru/_races/180610V/180610v_info.html'
+        bulletin: 'https://o-site.spb.ru/_races/180610V/180610v_info.html',
+        split: 'https://o-site.spb.ru/_races/180610V/180610V_split.htm'
     },
     {
         id: 'SPB_20180610_2',
@@ -944,6 +1059,7 @@ let events2018 = [
         type: 'VELO',
         o_reg: 893,
         res: 'https://o-site.spb.ru/_races/180611/20180611_res.htm',
+        split: 'https://o-site.spb.ru/_races/180611/20180611_split.htm',
         o_site: '180611',
         bulletin: 'https://o-site.spb.ru/_races/180611/20180611_mtbo_info1.pdf'
     },
@@ -954,7 +1070,8 @@ let events2018 = [
         name: 'ЧиП СПб, велокросс-классика',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/180612/20180612_res2.htm',
+        res: ['https://o-site.spb.ru/_races/180612/20180612_res2.htm', 'https://o-site.spb.ru/_races/180612/180612_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180612/20180612_split2.htm',
         o_site: '180612',
         bulletin: 'https://o-site.spb.ru/_races/180612/20180612_class_info1.pdf',
         reskeep: 19
@@ -965,7 +1082,20 @@ let events2018 = [
         endDate: '2018-06-16',
         name: 'Спортивный Фестиваль «Яркий Мир»',
         place: 'Орехово',
-        res: 'https://o-site.spb.ru/_races/18061216/180613_lab_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/18061216/180613_lab_res.htm',
+            'https://o-site.spb.ru/_races/18061216/18061316_res_offic.zip',
+            'https://o-site.spb.ru/_races/18061216/180614_summa.pdf',
+            'https://o-site.spb.ru/_races/18061216/18061516_summa.pdf',
+            'https://o-site.spb.ru/_races/18061216/180615b_res.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/18061216/180613_split.htm',
+            'https://o-site.spb.ru/_races/18061216/180614p_split.htm',
+            'https://o-site.spb.ru/_races/18061216/180614f_split.htm',
+            'https://o-site.spb.ru/_races/18061216/180615_split.htm',
+            'https://o-site.spb.ru/_races/18061216/180616_split.htm'
+        ],
         photo: 'http://vk.com/photo-128591100_456242365',
         video: 'https://www.youtube.com/watch?v=AduqKHuaVeM',
         start: 'YM',
@@ -988,8 +1118,8 @@ let events2018 = [
         date: '2018-06-12',
         place: 'Орехово',
         name: 'Яркий Кубок 2018, 2 этап',
-        res: 'http://www.o-site.spb.ru/_races/2018YC/180612_split.htm',
         o_site: '2018YC',
+        split: 'http://www.o-site.spb.ru/_races/2018YC/180612_split.htm',
         start: 'YM_CUP'
     },
     {
@@ -1018,7 +1148,18 @@ let events2018 = [
         place: 'Петяярви',
         name: 'Неделя ориентирования «Белые Ночи»',
         reg: 'http://o-reg.spb.ru',
-        res: 'https://o-site.spb.ru/_races/180701/180629_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/180701/180629_res.htm',
+            'https://o-site.spb.ru/_races/180701/180630_res.htm',
+            'https://o-site.spb.ru/_races/180701/180701_res.htm',
+            'https://o-site.spb.ru/_races/180701/1806290701_res.zip',
+            'https://o-site.spb.ru/_races/180701/1806290701_sum.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/180701/180629_split.htm',
+            'https://o-site.spb.ru/_races/180701/180630_split.htm',
+            'https://o-site.spb.ru/_races/180701/180701_split.htm'
+        ],
         video: 'https://www.youtube.com/watch?v=bcpXFSBki-E',
         info: 'Организаторы: Клуб спортивного ориентирования «Белые Ночи». При поддержке «Региональной спортивной федерации спортивного ориентирования Ленинградской области».',
         start: 'WN',
@@ -1035,7 +1176,8 @@ let events2018 = [
         place: 'Петяярви',
         type: 'VELO',
         o_reg: 908,
-        res: 'https://o-site.spb.ru/_races/180630v/180630v_rez1.htm',
+        res: ['https://o-site.spb.ru/_races/180630v/180630v_rez1.htm', 'https://o-site.spb.ru/_races/180630v/180701v_rez.htm'],
+        split: ['https://o-site.spb.ru/_races/180630v/180630v_spl1.htm', 'https://o-site.spb.ru/_races/180630v/180701v_spl.htm'],
         info: 'Вечерние вело-старты на многодневке Белые Ночи',
         map: ['petjajarvy_2024','wn_2018_06_30'],
         start: 'WN',
@@ -1061,7 +1203,12 @@ let events2018 = [
         place: 'оз Тихое',
         name: 'Летнее Первенство Белых Ночей',
         o_reg: 910,
-        res: 'https://o-site.spb.ru/_races/18070708/180707_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/18070708/180707_res.htm',
+            'https://o-site.spb.ru/_races/18070708/180708_res.htm',
+            'https://o-site.spb.ru/_races/18070708/180708_sum.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/18070708/180707_split.htm', 'https://o-site.spb.ru/_races/18070708/180708_split.htm'],
         map: 'tikhoe_2024',
         owner: 'WN',
         o_site: '18070708',
@@ -1093,7 +1240,8 @@ let events2018 = [
         place: 'Мичуринское',
         name: 'Кубок Белых Ночей 2017/18, 15 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180714_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180714_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180714_split.htm',
         o_site: '2018WN'
     },
     {
@@ -1103,6 +1251,7 @@ let events2018 = [
         name: 'Тренировка FoxTeam',
         o_reg: 913,
         res: 'https://o-site.spb.ru/_races/180715_Fox/180715_res.htm',
+        split: 'https://o-site.spb.ru/_races/180715_Fox/180715_split.htm',
         o_site: '180715_Fox',
         bulletin: 'https://o-site.spb.ru/_races/180715_Fox/180715_info.pdf',
         map: 'pervomayskoe_2021'
@@ -1117,6 +1266,7 @@ let events2018 = [
         fmt: '6, 3',
         link: 'https://vk.com/gornycross',
         res: 'https://o-site.spb.ru/_races/180715R/180715R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/180715R/180715R_split.htm',
         o_site: '180715R',
         bulletin: 'https://o-site.spb.ru/_races/180715R/180715R_info.pdf',
         start: 'GORNY_CROSS'
@@ -1125,8 +1275,8 @@ let events2018 = [
         id: 'SPB_20180722_1',
         date: '2018-07-22',
         place: 'Сярьги',
+        split: 'http://www.o-site.spb.ru/_races/2018YC/180722_split.htm',
         name: 'Яркий Кубок 2018/2019, 3 этап. Кросс-классика',
-        res: 'http://www.o-site.spb.ru/_races/2018YC/180722_split.htm',
         reskeep: 1,
         start: 'YM_CUP',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#242',
@@ -1139,7 +1289,8 @@ let events2018 = [
         name: 'Кубок Коротких рогейнов, 3 этап',
         start: 'KKR',
         type: 'ROGAINE',
-        res: 'http://o-site.spb.ru/_races/2018_kkr/180722_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018_kkr/180722_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018_kkr/180722_split.htm',
         o_site: '2018_kkr',
         bulletin: 'https://o-site.spb.ru/_races/2018_kkr/181014_info_kkr.pdf'
     },
@@ -1158,7 +1309,8 @@ let events2018 = [
         place: 'Воробьёво озеро',
         name: 'Кубок Белых Ночей 2017/18, 16 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180728_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180728_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180728_split.htm',
         o_site: '2018WN',
         map: 'vorobjevo_2024'
     },
@@ -1168,7 +1320,8 @@ let events2018 = [
         place: 'Воробьёво озеро',
         name: 'Кубок Белых Ночей 2017/18, 17 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180729_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180729_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180729_split.htm',
         o_site: '2018WN',
         map: 'vorobjevo_2024'
     },
@@ -1190,7 +1343,8 @@ let events2018 = [
         place: 'Ильичёво',
         name: 'Кубок Белых Ночей 2017/18, 18 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180805_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180805_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180805_split.htm',
         o_site: '2018WN',
         map: 'ilychevo_2016'
     },
@@ -1199,7 +1353,8 @@ let events2018 = [
         date: '2018-08-11',
         name: 'Кубок Белых Ночей - 2017/18',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/2018WN/180811_split.htm',
+        res: 'http://o-site.spb.ru/_races/2018WN/180811_res.htm',
+        split: 'http://o-site.spb.ru/_races/2018WN/180811_split.htm',
         o_site: '2018WN',
         map: 'vorobjevo_2024'
     },
@@ -1210,11 +1365,8 @@ let events2018 = [
         place: 'Мичуринское',
         name: 'Чемпионат России по рогейну на велосипедах',
         type: ['ROGAINE','VELO'],
-        res: [
-            'http://www.multsport.ru/starts/bike-rogaine-rus-2018/results.html',
-            'http://www.multsport.ru/images/rogRus18/rezult.htm',
-            'http://www.multsport.ru/images/rogRus18/split.htm'
-        ],
+        res: ['http://www.multsport.ru/starts/bike-rogaine-rus-2018/results.html', 'http://www.multsport.ru/images/rogRus18/rezult.htm'],
+        split: 'http://www.multsport.ru/images/rogRus18/split.htm',
         fmt: '18, 6',
         start: 'RRC',
         owner: 'MULTSPORT',
@@ -1251,6 +1403,7 @@ let events2018 = [
         name: 'Ладожский ориентир',
         o_reg: 922,
         res: 'https://o-site.spb.ru/_races/180812_/180812_res.htm',
+        split: 'https://o-site.spb.ru/_races/180812_/180812_split.htm',
         o_site: '180812_',
         bulletin: 'https://o-site.spb.ru/_races/180812_/180812_info.pdf',
         map: 'lembolovo_2024'
@@ -1260,8 +1413,8 @@ let events2018 = [
         date: '2018-08-18',
         place: 'Каменногорск',
         name: 'Яркий Кубок 2018, 4 этап',
-        res: 'http://www.o-site.spb.ru/_races/2018YC/180818_split.htm',
         o_site: '2018YC',
+        split: 'http://www.o-site.spb.ru/_races/2018YC/180818_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#243',
         start: 'YM_CUP'
     },
@@ -1270,8 +1423,8 @@ let events2018 = [
         date: '2018-08-19',
         place: 'Каменногорск',
         name: 'Яркий Кубок 2018/2019, 1 этап',
-        res: 'http://www.o-site.spb.ru/_races/2018YC/180819_split.htm',
         o_site: '2018YC',
+        split: 'http://www.o-site.spb.ru/_races/2018YC/180819_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#244',
         start: 'YM_CUP'
     },
@@ -1279,7 +1432,11 @@ let events2018 = [
         id: 'SPB_20180825_1',
         date: '2018-08-25',
         name: 'History Race',
-        res: 'https://o-site.spb.ru/_races/180825/HistoryRace2018_rez.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/180825/HistoryRace2018_rez.pdf',
+            'https://o-site.spb.ru/_races/180825/rez_prolog.htm',
+            'https://o-site.spb.ru/_races/180825/rez_prolog_relay.htm'
+        ],
         o_site: '180825',
         type: ['ROGAINE','VELO'],
         o_gps: 4241
@@ -1291,6 +1448,7 @@ let events2018 = [
         name: 'Соревнования Памяти Димы Фатидинова',
         o_reg: 920,
         res: 'https://o-site.spb.ru/_races/180826_/180826_res.htm',
+        split: 'https://o-site.spb.ru/_races/180826_/180826_split.htm',
         o_site: '180826_',
         bulletin: 'https://o-site.spb.ru/_races/180826_/180826_bull.PDF',
         map: 'ilychevo_2016'
@@ -1303,7 +1461,8 @@ let events2018 = [
         place: 'Зеленогорск, Чёрные оз',
         type: 'VELO',
         o_reg: 891,
-        res: 'https://o-site.spb.ru/_races/180901/180901_res.htm',
+        res: ['https://o-site.spb.ru/_races/180901/180901_res.htm', 'https://o-site.spb.ru/_races/180901/180901_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180901/split_final.htm',
         o_site: '180901',
         bulletin: 'https://o-site.spb.ru/_races/180901/20180901_massstart_info2.pdf',
         map: 'zelenogorsk_chernye_velo_2025'
@@ -1312,8 +1471,8 @@ let events2018 = [
         id: 'SPB_20180902_1',
         date: '2018-09-02',
         place: 'Гарболово',
+        split: 'http://www.o-site.spb.ru/_races/2018YC/180902_split.htm',
         name: 'Яркий Кубок, 2 этап. Общий старт',
-        res: 'http://www.o-site.spb.ru/_races/2018YC/180902_split.htm',
         reskeep: 26,
         start: 'YM_CUP'
     },
@@ -1354,7 +1513,7 @@ let events2018 = [
         name: 'Чемпионат и первенство СПб - эстафета 2 человека',
         start: 'SPB_CHAMP',
         o_reg: 925,
-        res: 'https://o-site.spb.ru/_races/180908/res.htm',
+        res: ['https://o-site.spb.ru/_races/180908/res.htm', 'https://o-site.spb.ru/_races/180908/180908_res1.pdf'],
         info: 'Организаторы: Региональная физкультурно-спортивная общественная организация «Спортивная Федерация спортивного ориентирования Санкт-Петербурга» Со-организаторы: Комитет по физической культуре и спорту Санкт-Петербурга ГАУ «Центр подготовки спортивных сборных команд Санкт-Петербурга»',
         video: [
             'http://northernwind.spb.ru/videosplit/2018/chspb_relay2',
@@ -1380,6 +1539,7 @@ let events2018 = [
         name: 'Классика Белых Ночей',
         o_reg: 927,
         res: 'https://o-site.spb.ru/_races/180909_/180909_res_.htm',
+        split: 'https://o-site.spb.ru/_races/180909_/180909_split_.htm',
         info: '9-е традиционные соревнования на призы компании "Триколор", проводимые клубом "Белые Ночи"',
         map: 'stekljanny_2021',
         owner: 'WN',
@@ -1402,8 +1562,8 @@ let events2018 = [
         place: 'Токсово, Изумрудное озеро',
         name: 'Кузьмоловские старты, 1 этап',
         start: 'KUZMOLOVSKY_STARTS',
-        res: 'http://o-site.spb.ru/_races/2018_KS/ResultList13092018.htm',
         o_site: '2018_KS',
+        split: 'http://o-site.spb.ru/_races/2018_KS/ResultList13092018.htm',
         map: 'toksovo_izumrudnoe_2007'
     },
     {
@@ -1415,6 +1575,7 @@ let events2018 = [
         start: 'LO_CHAMP',
         o_reg: 930,
         res: 'https://o-site.spb.ru/_races/180915_LO/180915_res_.htm',
+        split: 'https://o-site.spb.ru/_races/180915_LO/180915_split_.htm',
         o_site: '180915_LO',
         bulletin: 'http://o-site.spb.ru/_races/180916_LO/18091516_info.pdf'
     },
@@ -1441,6 +1602,7 @@ let events2018 = [
         start: 'LO_CHAMP',
         o_reg: 931,
         res: 'https://o-site.spb.ru/_races/180916_LO/180916_res.htm',
+        split: 'https://o-site.spb.ru/_races/180916_LO/180916_split.htm',
         o_site: '180916_LO',
         bulletin: 'https://o-site.spb.ru/_races/180916_LO/18091516_info.pdf',
         reskeep: 41
@@ -1461,9 +1623,9 @@ let events2018 = [
         place: 'Токсово, Малиновая гора',
         name: 'Кузьмоловские старты, 2 этап',
         start: 'KUZMOLOVSKY_STARTS',
-        res: 'http://o-site.spb.ru/_races/2018_KS/ResultList20092018.htm',
         reskeep: 51,
         o_site: '2018_KS',
+        split: 'http://o-site.spb.ru/_races/2018_KS/ResultList20092018.htm',
         map: 'toksovo_malinovaya_gora_2018'
     },
     {
@@ -1472,7 +1634,19 @@ let events2018 = [
         endDate: '2018-09-24', // !
         name: 'Старты в Зеркальном',
         place: 'Зеркальный',
-        res: ['https://o-site.spb.ru/_races/180921-24/180921_split.htm','https://o-site.spb.ru/_races/180921-24/180922_split.htm','https://o-site.spb.ru/_races/180921-24/180924_split.htm'],
+        res: [
+            'https://o-site.spb.ru/_races/180921-24/180921_vybor.pdf',
+            'https://o-site.spb.ru/_races/180921-24/180921_res.htm',
+            'https://o-site.spb.ru/_races/180921-24/180922_klassika.pdf',
+            'https://o-site.spb.ru/_races/180921-24/180922_res.htm',
+            'https://o-site.spb.ru/_races/180921-24/180924_sprint.pdf',
+            'https://o-site.spb.ru/_races/180921-24/180924_res.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/180921-24/180921_split.htm',
+            'https://o-site.spb.ru/_races/180921-24/180922_split.htm',
+            'https://o-site.spb.ru/_races/180921-24/180924_split.htm'
+        ],
         o_site: '180921-24',
         map: 'zerkalny_2002',
         o_gps: 4375
@@ -1485,6 +1659,7 @@ let events2018 = [
         start: 'SPB_CHAMP',
         o_reg: 935,
         res: 'https://o-site.spb.ru/_races/180922_deaf/180922_rez_deaf.htm',
+        split: 'https://o-site.spb.ru/_races/180922_deaf/180922_split_deaf.htm',
         o_site: '180922_deaf',
         bulletin: 'https://o-site.spb.ru/_races/180922_deaf/180922_chip_spb_deaf_info2.pdf',
         map: 'sestroretsk_tamozhennaya_doroga_2012'
@@ -1495,7 +1670,8 @@ let events2018 = [
         place: 'Сестрорецкие Дюны',
         name: 'Цикл стартов МаТрёшка, 2 этап',
         start: 'MATRESHKA',
-        res: 'http://o-site.spb.ru/_races/1804-11/180922_split_MT.htm',
+        res: 'http://o-site.spb.ru/_races/1804-11/180922_rez_MT.htm',
+        split: 'http://o-site.spb.ru/_races/1804-11/180922_split_MT.htm',
         reskeep: 54,
         o_site: '1804-11'
     },
@@ -1506,7 +1682,8 @@ let events2018 = [
         name: 'Чемпионат и первенство СПб - марафон',
         start: 'SPB_CHAMP',
         o_reg: 934,
-        res: 'https://o-site.spb.ru/_races/180923/180923res.htm',
+        res: ['https://o-site.spb.ru/_races/180923/180923res.htm', 'https://o-site.spb.ru/_races/180923/180923-2_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180923/180923split.htm',
         info: 'Организаторы: Региональная физкультурно-спортивная общественная организация «Спортивная Федерация спортивного ориентирования Санкт-Петербурга» Со-организаторы: Комитет по физической культуре и спорту Санкт-Петербурга ГАУ «Центр подготовки спортивных сборных команд Санкт-Петербурга» РФСОО КСО «Гольфстрим»',
         video: 'http://www.northernwind.spb.ru/videosplit/2018/chspb_marathon/',
         owner: 'GOLFSTREAM',
@@ -1525,7 +1702,8 @@ let events2018 = [
         place: 'ГБОУ лицей №101, ГБОУ шк №468',
         name: 'Спортивное ориентирование в школу, Выборгский р-н',
         start: 'SCHOOL',
-        res: 'https://o-site.spb.ru/_races/180926/180926_res_lab.htm',
+        res: ['https://o-site.spb.ru/_races/180926/180926_res_lab.htm', 'https://o-site.spb.ru/_races/180926/180926_res.htm'],
+        split: 'https://o-site.spb.ru/_races/180926/180926_split.htm',
         photo: 'http://vk.com/fazer_russia?w=wall-51571395_6078',
         info: 'состоится 17 октября (среда), адрес: актовый зал ДДЮТ (ул. Сантьяго-де-Куба д.4 корп.2), начало в 18-00. Сменная обувь обязательна! Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         // owner: 'VYBORG',
@@ -1537,9 +1715,9 @@ let events2018 = [
         place: 'Осиновая роща',
         name: 'Кузьмоловские старты, 3 этап',
         start: 'KUZMOLOVSKY_STARTS',
-        res: 'http://o-site.spb.ru/_races/2018_KS/ResultList27092018.html',
         reskeep: 52,
         o_site: '2018_KS',
+        split: 'http://o-site.spb.ru/_races/2018_KS/ResultList27092018.html',
         map: 'osinovaja_roscha_2018'
     },
     {
@@ -1548,7 +1726,8 @@ let events2018 = [
         place: 'Токсово',
         name: 'Золотые кольца (Свадебные)',
         o_reg: 942,
-        res: 'https://o-site.spb.ru/_races/180929_/180929_res.pdf',
+        res: ['https://o-site.spb.ru/_races/180929_/180929_res.pdf', 'https://o-site.spb.ru/_races/180929_/180929_res_fit.htm'],
+        split: 'https://o-site.spb.ru/_races/180929_/180929_split.htm',
         info: '44-е традиционные соревнования супружеских пар. Допускаются пары по интересам.',
         start: 'WEDDING',
         o_site: '180929_',
@@ -1584,6 +1763,7 @@ let events2018 = [
         start: 'SPB_CHAMP',
         place: 'Пухтолова гора',
         res: 'https://o-site.spb.ru/_races/180929_deaf/180929_rez_deaf.htm',
+        split: 'https://o-site.spb.ru/_races/180929_deaf/180929_split_deaf.htm',
         o_site: '180929_deaf',
         bulletin: 'https://o-site.spb.ru/_races/180929_deaf/180929_chip_spb_deaf_info.pdf',
         map: 'pukhtolova_gora_2025'
@@ -1594,7 +1774,8 @@ let events2018 = [
         place: 'Зеленогорск, Черные озера',
         name: 'Цикл стартов МаТрёшка, 3 этап',
         start: 'MATRESHKA',
-        res: 'http://o-site.spb.ru/_races/1804-11/180929_split_MT.htm',
+        res: 'http://o-site.spb.ru/_races/1804-11/180929_rez_MT.htm',
+        split: 'http://o-site.spb.ru/_races/1804-11/180929_split_MT.htm',
         reskeep: 53,
         o_site: '1804-11'
     },
@@ -1630,6 +1811,7 @@ let events2018 = [
         fmt: '6, 3',
         link: 'https://vk.com/gornycross',
         res: 'https://o-site.spb.ru/_races/180929R/180929R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/180929R/180929R_split.htm',
         o_site: '180929R',
         bulletin: 'https://o-site.spb.ru/_races/180929R/180929R_info.pdf',
         start: 'GORNY_CROSS'
@@ -1654,7 +1836,8 @@ let events2018 = [
         place: 'Лемболово',
         name: 'Чемпионат и первенство СПб - эстафета - 3 чел',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/180930/180930res.htm',
+        res: ['https://o-site.spb.ru/_races/180930/180930res.htm', 'https://o-site.spb.ru/_races/180930/180930_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/180930/180930_split.htm',
         info: 'Организаторы: Региональная физкультурно-спортивная общественная организация «Спортивная Федерация спортивного ориентирования Санкт-Петербурга» Со-организаторы: Комитет по физической культуре и спорту Санкт-Петербурга ГАУ «Центр подготовки спортивных сборных команд Санкт-Петербурга» КСО «Веста»',
         o_site: '180930',
         bulletin: 'https://o-site.spb.ru/_races/180930/180930_info3_v3.pdf',
@@ -1688,7 +1871,7 @@ let events2018 = [
         place: 'шк №17, ул Бабушкина, 58-1В, Куракина дача',
         name: 'Спортивное ориентирование в школу, Невский р-н',
         start: 'SCHOOL',
-        res: 'https://o-site.spb.ru/_races/181003/181003_res_lab.pdf',
+        res: ['https://o-site.spb.ru/_races/181003/181003_res_lab.pdf', 'https://o-site.spb.ru/_races/181003/181003_res_trail.pdf'],
         photo: 'http://vk.com/album-51571395_256951294',
         info: 'Специальный этап на базе школы для детей с ограниченными возможностями здоровья! Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '181003',
@@ -1700,9 +1883,9 @@ let events2018 = [
         place: 'Кузьмолово',
         name: 'Кузьмоловские старты, 4 этап',
         start: 'KUZMOLOVSKY_STARTS',
-        res: 'http://o-site.spb.ru/_races/2018_KS/results04102018.htm',
         reskeep: 71,
-        o_site: '2018_KS'
+        o_site: '2018_KS',
+        split: 'http://o-site.spb.ru/_races/2018_KS/results04102018.htm'
     },
     {
         id: 'SPB_20181006_1',
@@ -1748,7 +1931,8 @@ let events2018 = [
         place: 'Силанде',
         name: 'Чемпионат и первенство СПб - классика',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/181007/181007_res3.htm',
+        res: ['https://o-site.spb.ru/_races/181007/181007_res3.htm', 'https://o-site.spb.ru/_races/181007/181007_resall.pdf'],
+        split: 'https://o-site.spb.ru/_races/181007/181007_split3.htm',
         info: 'Организаторы: Региональная физкультурно-спортивная общественная организация «Спортивная Федерация спортивного ориентирования Санкт-Петербурга» Со-организаторы: Комитет по физической культуре и спорту Санкт-Петербурга ГАУ «Центр подготовки спортивных сборных команд Санкт-Петербурга»',
         o_site: '181007',
         bulletin: 'https://o-site.spb.ru/_races/181007/181007_info2_v3.pdf',
@@ -1762,7 +1946,8 @@ let events2018 = [
         date: '2018-10-10',
         name: 'Спортивное ориентирование в школу, Калининский р-н',
         place: 'ГБОУ СОШ №175, пр Просвещения, 106-2',
-        res: 'https://o-site.spb.ru/_races/181010/181010_res_lab.htm',
+        res: ['https://o-site.spb.ru/_races/181010/181010_res_lab.htm', 'https://o-site.spb.ru/_races/181010/181010_res.htm'],
+        split: 'https://o-site.spb.ru/_races/181010/181010_split.htm',
         photo: 'http://vk.com/album-51571395_257119311',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '181010',
@@ -1775,6 +1960,7 @@ let events2018 = [
         name: 'Старт памяти одноклубника Коли Иванова',
         place: 'Кузьмолово',
         res: 'https://o-site.spb.ru/_races/181010_PK/181010_PPK_rez.htm',
+        split: 'https://o-site.spb.ru/_races/181010_PK/181010_PPK_split.htm',
         o_site: '181010_PK',
         bulletin: 'https://o-site.spb.ru/_races/181010_PK/181010_Koli_Ivanova.pdf',
         reskeep: 63
@@ -1785,9 +1971,9 @@ let events2018 = [
         place: 'Токсово, СКА',
         name: 'Кузьмоловские старты, 5 этап',
         start: 'KUZMOLOVSKY_STARTS',
-        res: 'http://o-site.spb.ru/_races/2018_KS/ResultList11102018.htm',
         reskeep: 72,
-        o_site: '2018_KS'
+        o_site: '2018_KS',
+        split: 'http://o-site.spb.ru/_races/2018_KS/ResultList11102018.htm'
     },
     {
         id: 'SPB_20181013_1',
@@ -1809,6 +1995,7 @@ let events2018 = [
         name: 'Тренировка от FoxTeam',
         o_reg: 947,
         res: 'https://o-site.spb.ru/_races/181013_Fox/181013_res.htm',
+        split: 'https://o-site.spb.ru/_races/181013_Fox/181013_split.htm',
         o_site: '181013_Fox',
         bulletin: 'https://o-site.spb.ru/_races/181013_Fox/181013_info.pdf',
         reskeep: 62,
@@ -1822,7 +2009,7 @@ let events2018 = [
         place: 'Зеленогорск, Чёрные оз',
         type: 'ROGAINE',
         o_reg: 928,
-        res: 'http://o-site.spb.ru/_races/2018_kkr/180428_res.htm',
+        res: ['http://o-site.spb.ru/_races/2018_kkr/180428_res.htm', 'https://o-site.spb.ru/_races/2018_kkr/181014_res.htm'],
         o_site: '2018_kkr',
         bulletin: 'https://o-site.spb.ru/_races/2018_kkr/181014_info_kkr.pdf'
     },
@@ -1830,9 +2017,9 @@ let events2018 = [
         id: 'SPB_20181014_2',
         date: '2018-10-14',
         place: 'Черные оз',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181014_split.htm',
         name: 'Кубок Белых ночей, 1 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181014_split.htm',
         reskeep: 61,
         map: 'zelenogorsk_chernye_2023'
     },
@@ -1842,9 +2029,9 @@ let events2018 = [
         place: 'Токсово',
         name: 'Кузьмоловские старты, 6 этап',
         start: 'KUZMOLOVSKY_STARTS',
-        res: 'http://o-site.spb.ru/_races/2018_KS/ResultList18102018.htm',
         reskeep: 64,
-        o_site: '2018_KS'
+        o_site: '2018_KS',
+        split: 'http://o-site.spb.ru/_races/2018_KS/ResultList18102018.htm'
     },
     {
         id: 'SPB_20181020_1',
@@ -1855,8 +2042,10 @@ let events2018 = [
         place: 'Пальцево',
         name: 'Золотая осень',
         orgeo: 7867,
+        orgeo_live: true,
         o_reg: 951,
-        res: 'https://o-site.spb.ru/_races/181020/res1.htm',
+        res: ['https://o-site.spb.ru/_races/181020/res1.htm', 'https://o-site.spb.ru/_races/181020/res2.htm'],
+        split: ['https://o-site.spb.ru/_races/181020/split1.htm', 'https://o-site.spb.ru/_races/181020/split2.htm'],
         video: ['https://www.youtube.com/watch?v=Exf5pftDSBk','https://www.youtube.com/watch?v=tvYLbNkshfc'],
         owner: 'VYBORG',
         o_site: '181020',
@@ -1883,6 +2072,7 @@ let events2018 = [
         place: 'Колпино, парк Чухонка',
         name: 'Открытое Первенство МО г.Колпино',
         res: 'https://o-site.spb.ru/_races/181021k/181021_res.htm',
+        split: 'https://o-site.spb.ru/_races/181021k/181021_split.htm',
         o_site: '181021k',
         bulletin: 'https://o-site.spb.ru/_races/181021k/181021_info2.pdf',
         map: 'kolpino_chuhonka_2020'
@@ -1894,6 +2084,7 @@ let events2018 = [
         name: 'Памяти Зои Викторовны Пятаковой',
         o_reg: 955,
         res: 'https://o-site.spb.ru/_races/181021_/181021_res_PZV.htm',
+        split: 'https://o-site.spb.ru/_races/181021_/181021_split_PZV.htm',
         o_site: '181021_',
         bulletin: 'https://o-site.spb.ru/_races/181021_/181021_info_.pdf',
         map: 'sestroretsk_tamozhennaya_doroga_2012'
@@ -1915,7 +2106,8 @@ let events2018 = [
         date: '2018-10-24',
         place: 'шк №212, ул Ярослава Гашека, 9-2',
         name: 'Спортивное ориентирование в школу, Фрунзенский район',
-        res: 'https://o-site.spb.ru/_races/181024/181024_res_lab.htm',
+        res: ['https://o-site.spb.ru/_races/181024/181024_res_lab.htm', 'https://o-site.spb.ru/_races/181024/181024_res.htm'],
+        split: 'https://o-site.spb.ru/_races/181024/181024_split.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '181024',
         map: 'school_212_2018',
@@ -1929,6 +2121,7 @@ let events2018 = [
         type: 'ROGAINE',
         reg: 'http://sport-orient.ru/products/uncategorized/klo-final',
         res: 'https://o-site.spb.ru/_races/181027r/181027r_res.pdf',
+        split: 'https://o-site.spb.ru/_races/181027r/181027r_Split.pdf',
         o_site: '181027r'
     },
     {
@@ -1938,7 +2131,12 @@ let events2018 = [
         name: 'Чемпионат СПб по ориентированию среди ВУЗов',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/',
+        res: [
+            'http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/',
+            'http://o-site.spb.ru/_races/181027/VUZ_result_com.pdf',
+            'http://o-site.spb.ru/_races/181027/VUZ_result.pdf'
+        ],
+        split: 'http://o-site.spb.ru/_races/181027/VUZ_split.htm',
         photo: 'http://vk.com/spb_orient?z=album-154221178_257632174',
         video: 'http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/',
         o_site: '181027',
@@ -1950,7 +2148,8 @@ let events2018 = [
         date: '2018-10-27',
         place: 'Васкелово',
         name: 'Петербургская осень',
-        res: 'http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/',
+        res: ['http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/', 'http://o-site.spb.ru/_races/181027_/osen_res.htm'],
+        split: 'http://o-site.spb.ru/_races/181027_/osen_splits.htm',
         photo: 'http://vk.com/spb_orient?z=album-154221178_257632174',
         video: 'http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/',
         start: 'SPB_AUTUMN',
@@ -1973,8 +2172,8 @@ let events2018 = [
         id: 'SPB_20181028_2',
         date: '2018-10-28',
         name: 'Яркий Кубок - 2018/2019',
-        res: 'http://www.o-site.spb.ru/_races/2018YC/181028_split.htm',
         o_site: '2018YC',
+        split: 'http://www.o-site.spb.ru/_races/2018YC/181028_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#245',
         reskeep: 69,
         map: 'lembolovo_2024',
@@ -1996,6 +2195,7 @@ let events2018 = [
         name: 'Тренировка FoxTeam',
         o_reg: 961,
         res: 'https://o-site.spb.ru/_races/181103/181103_res.htm',
+        split: 'https://o-site.spb.ru/_races/181103/181103_splits.htm',
         o_site: '181103',
         bulletin: 'https://o-site.spb.ru/_races/181103/181103_info.pdf',
         reskeep: 81,
@@ -2005,9 +2205,9 @@ let events2018 = [
         id: 'SPB_20181104_1',
         date: '2018-11-04',
         place: 'Петяярви',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181104_split.htm',
         name: 'Кубок Белых Ночей, 2 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181104_split.htm',
         reskeep: 76,
         map: 'petjajarvy_2024'
     },
@@ -2025,9 +2225,9 @@ let events2018 = [
         id: 'SPB_20181105_2',
         date: '2018-11-05',
         place: 'садоводство Топограф',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181105_split.htm',
         name: 'Кубок Белых Ночей, 3 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181105_split.htm',
         reskeep: 80,
         map: 'topograph_2017'
     },
@@ -2038,7 +2238,8 @@ let events2018 = [
         fmt: 'маркир бегом',
         name: 'Маркир-110',
         o_reg: 953,
-        res: 'https://o-site.spb.ru/_races/181111_mt/181111_split.htm',
+        res: 'https://o-site.spb.ru/_races/181111_mt/181111_res2.htm',
+        split: 'https://o-site.spb.ru/_races/181111_mt/181111_split.htm',
         bulletin: 'https://o-site.spb.ru/_races/181111_mt/181111_markir110_info1.PDF',
         start: 'MARKIR_110',
         o_site: '181111_mt',
@@ -2052,9 +2253,9 @@ let events2018 = [
         id: 'SPB_20181111_2',
         date: '2018-11-11',
         place: 'Охта-парк',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181110_split.htm',
         name: 'Кубок Белых ночей, 4 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181110_split.htm',
         reskeep: 91,
         map: 'toksovo_okhta_park_2008'
     },
@@ -2069,6 +2270,7 @@ let events2018 = [
         link: 'https://vk.com/gornycross',
         start: 'GORNY_CROSS',
         res: 'https://o-site.spb.ru/_races/181117R/181117R_res.pdf',
+        split: 'https://o-site.spb.ru/_races/181117R/181117R_split.htm',
         o_site: '181117R',
         bulletin: 'https://o-site.spb.ru/_races/181117R/181117R_info.pdf'
     },
@@ -2081,6 +2283,7 @@ let events2018 = [
         type: 'ROGAINE',
         o_reg: 962,
         res: 'https://o-site.spb.ru/_races/181118_rog/181118_res.htm',
+        split: 'https://o-site.spb.ru/_races/181118_rog/181118_split.htm',
         o_site: '181118_rog',
         bulletin: 'https://o-site.spb.ru/_races/181118_rog/181118_info.pdf',
         reskeep: 92
@@ -2090,7 +2293,8 @@ let events2018 = [
         date: '2018-11-18',
         place: 'ФМЛ №239, ул Кирочная, 8',
         name: 'Соревнования по спортивному ориентированию в закрытых помещениях «Лабиринты разума»',
-        res: 'http://o-site.spb.ru/_races/181118_LR/181118_rez2.htm',
+        res: ['http://o-site.spb.ru/_races/181118_LR/181118_rez2.htm', 'http://o-site.spb.ru/_races/181118_LR/181118_res_sum2.pdf'],
+        split: 'http://o-site.spb.ru/_races/181118_LR/181118_splits2.htm',
         photo: 'http://vk.com/album-154221178_258244225',
         info: 'Соревнования по спортивному ориентированию в закрытых помещениях',
         o_site: '181118_LR',
@@ -2115,7 +2319,8 @@ let events2018 = [
         place: 'Первомайское',
         name: 'Кубок Белых Ночей 2018/19, 5 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181118_split.htm',
+        res: 'http://o-site.spb.ru/_races/201819_BN/181118_res.htm',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181118_split.htm',
         o_site: '201819_BN',
         map: 'pervomayskoe_2021'
     },
@@ -2133,7 +2338,8 @@ let events2018 = [
         place: 'Малиновая гора',
         name: 'Цикл стартов МаТрёшка, 4 этап',
         start: 'MATRESHKA',
-        res: 'http://o-site.spb.ru/_races/1804-11/181124_MT_split.htm',
+        res: 'http://o-site.spb.ru/_races/1804-11/181124_MT_rez.htm',
+        split: 'http://o-site.spb.ru/_races/1804-11/181124_MT_split.htm',
         o_site: '1804-11',
         maps: [
             'https://o-site.spb.ru/_races/1804-11/181124_map.jpg'
@@ -2146,7 +2352,8 @@ let events2018 = [
         place: 'Буферный парк, Пушкин',
         name: 'Снежная Тропа, 1 этап',
         start: 'SNOW_WAY',
-        res: 'https://o-site.spb.ru/_races/181125/res1.htm',
+        res: ['https://o-site.spb.ru/_races/181125/res1.htm', 'https://o-site.spb.ru/_races/181125/181125_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/181125/split1.htm',
         bulletin: 'https://o-site.spb.ru/_races/181125/ib3.pdf',
         o_site: '181125',
         reskeep: 94,
@@ -2169,7 +2376,8 @@ let events2018 = [
         place: 'Сосновка',
         name: 'Ориентир НатАлка',
         o_reg: 969,
-        res: 'http://o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_res.htm',
+        res: ['http://o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_res.htm', 'http://o-site.spb.ru/_races/181201_NatAlka/NatAlka_itog.pdf'],
+        split: 'https://o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_spl.htm',
         info: 'Традиционный тренировочный старт, проводимый КСО "Азимут". В 2018 году старт проводится в память об организаторе тренировки Яшуковой Натальи Викторовны.',
         o_site: '181201_NatAlka',
         bulletin: 'https://o-site.spb.ru/_races/181201_NatAlka/181201.pdf',
@@ -2184,9 +2392,9 @@ let events2018 = [
         id: 'SPB_20181202_1',
         date: '2018-12-02',
         place: 'Зеленогорск',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181202_split.htm',
         name: 'Кубок Белых ночей, 6 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181202_split.htm',
         reskeep: 95,
         map: 'zelenogorsk_schuchye_2020'
     },
@@ -2196,7 +2404,8 @@ let events2018 = [
         place: 'Орехово',
         name: 'Цикл стартов МаТрёшка, 5 этап',
         start: 'MATRESHKA',
-        res: 'http://o-site.spb.ru/_races/1804-11/181202_split_MT.htm',
+        res: 'http://o-site.spb.ru/_races/1804-11/181202_rez_MT.htm',
+        split: 'http://o-site.spb.ru/_races/1804-11/181202_split_MT.htm',
         reskeep: 96,
         map: 'orekhovo_rakitinskoe_2004',
         o_site: '1804-11'
@@ -2215,9 +2424,9 @@ let events2018 = [
         id: 'SPB_20181208_2',
         date: '2018-12-08',
         place: 'Голубые дачи',
+        split: 'http://o-site.spb.ru/_races/201819_BN/181208_split.htm',
         name: 'Кубок Белых Ночей, 7 этап',
         start: 'KBN',
-        res: 'http://o-site.spb.ru/_races/201819_BN/181208_split.htm',
         reskeep: 128,
         map: 'orovo_2019'
     },
@@ -2227,7 +2436,8 @@ let events2018 = [
         place: 'Пухтолова гора',
         name: 'Цикл стартов МаТрёшка, 6 этап',
         start: 'MATRESHKA',
-        res: 'https://o-site.spb.ru/_races/1804-11/181209_split_MT.htm',
+        res: 'https://o-site.spb.ru/_races/1804-11/181209_rez_MT.htm',
+        split: 'https://o-site.spb.ru/_races/1804-11/181209_split_MT.htm',
         o_site: '1804-11',
         reskeep: 99,
         map: 'pukhtolova_gora_2009'
@@ -2250,6 +2460,7 @@ let events2018 = [
         name: 'Приз Деда Мороза',
         o_reg: 977,
         res: 'https://o-site.spb.ru/_races/181215_bn/181215_res.htm',
+        split: 'https://o-site.spb.ru/_races/181215_bn/181215_split.htm',
         o_site: '181215_bn',
         bulletin: 'https://o-site.spb.ru/_races/181215_bn/181215_info2.pdf',
         owner: 'WN',
@@ -2263,8 +2474,14 @@ let events2018 = [
         name: 'Снежная тропа, 4 этап',
         start: 'SNOW_WAY',
         orgeo: 8228,
+        orgeo_live: true,
         o_reg: 976,
-        res: 'https://o-site.spb.ru/_races/181216/https://orgeo.ru/live/#/8228',
+        res: [
+            'https://o-site.spb.ru/_races/181216/https://orgeo.ru/live/#/8228',
+            'https://o-site.spb.ru/_races/181216/181216_res2.pdf',
+            'https://o-site.spb.ru/_races/181216/1812162_res.htm'
+        ],
+        split: 'https://o-site.spb.ru/_races/181216/split161218.htm',
         o_site: '181216',
         bulletin: 'https://o-site.spb.ru/_races/181216/181216_info2.pdf',
         reskeep: 101,
@@ -2285,7 +2502,8 @@ let events2018 = [
         place: 'Приютино',
         name: 'Всеволожская тропа',
         start: 'VSEVOLOZHSK_WAY',
-        res: 'https://o-site.spb.ru/_races/181223vt/181223_VT_split.htm',
+        res: 'https://o-site.spb.ru/_races/181223vt/181223_VT_rez.htm',
+        split: 'https://o-site.spb.ru/_races/181223vt/181223_VT_split.htm',
         o_site: '181223vt',
         map: 'prijutino_2016'
     },
@@ -2296,6 +2514,7 @@ let events2018 = [
         place: 'Румболовский парк',
         o_reg: 978,
         res: 'https://o-site.spb.ru/_races/181223_NO/181223_res.htm',
+        split: 'https://o-site.spb.ru/_races/181223_NO/181223_split.htm',
         info: '23 декабря 2018г., воскресенье – г. Всеволожск. Соревнования проводятся в Румболовском парке у Церкви Спаса Нерукотворного образа Старт: с 12:00',
         o_site: '181223_NO',
         reskeep: 102,
@@ -2307,7 +2526,11 @@ let events2018 = [
         name: 'Новогодняя Эстафета',
         place: 'Лемболово',
         type: 'SKI',
-        res: 'http://www.northernwind.spb.ru/videosplit/2018/nyrelay/',
+        res: [
+            'http://www.northernwind.spb.ru/videosplit/2018/nyrelay/',
+            'http://reg.o-time.ru/result/18207.pdf',
+            'http://reg.o-time.ru/result/18207k.pdf'
+        ],
         video: 'http://www.northernwind.spb.ru/videosplit/2018/nyrelay/',
         o_site: 'new_year_relay_2018',
         map: 'lembolovo_winter_2019'
@@ -2326,9 +2549,9 @@ let events2018 = [
         date: '2018-12-31',
         name: 'Тренировка FoxTeam',
         place: 'парк Лесотехнической Академии',
-        res: 'https://o-site.spb.ru/_races/181231/181231_split.htm',
         o_site: '181231',
         bulletin: 'https://o-site.spb.ru/_races/181231/181231_info.pdf',
+        split: 'https://o-site.spb.ru/_races/181231/181231_split.htm',
         map: 'lesotekchnicheskaya_2025'
     }
 ];

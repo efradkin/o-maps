@@ -2282,7 +2282,7 @@ let eventsEarly = [
         planner: 'PVLV_M',
         start: 'ORIENTIR',
         map: 'orientir_1991_04_27',
-        res: ['./docs/1991/1991_04_27_yukki_omaps.pdf','./docs/1991/1991_04_27_yukki_omaps.pdf'],
+        res: './docs/1991/1991_04_27_yukki_omaps.pdf',
         me: 'МА'
     },
     {
@@ -3428,7 +3428,13 @@ let eventsEarly = [
         name: 'Чемпионат мира по лыжному ориентированию среди ветеранов',
         type: 'SKI',
         info: 'Первый в истории чемпионат мира по лыжному ориентированию среди ветеранов (The First World Masters Ski-Orienteering Championships), по инициативе В.П. Бородина.',
-        link: 'https://o-site.spb.ru/history/WMSOC-99/index.html'
+        link: 'https://o-site.spb.ru/history/WMSOC-99/index.html',
+        res: [
+            'https://o-site.spb.ru/history/WMSOC-99/results1.html',
+            'https://o-site.spb.ru/history/WMSOC-99/results2.html',
+            'https://o-site.spb.ru/history/WMSOC-99/results3.html',
+            'https://o-site.spb.ru/history/WMSOC-99/results4.html'
+        ]
     },
     {
         id: 'SPB_19990307_1',
@@ -3706,10 +3712,10 @@ let eventsEarly = [
         name: 'Три-О-Тлон',
         start: 'TRI_O_TLON',
         type: 'MULTI',
-        res: 'https://o-site.spb.ru/_races/TOT2002/TOT2002_res.htm',
         photo: 'http://o-site.spb.ru/gallery.php?id=gallery03',
         info: 'Первый Три-О-Тлон',
-        o_site: 'TOT2002'
+        o_site: 'TOT2002',
+        split: 'https://o-site.spb.ru/_races/TOT2002/TOT2002_res.htm'
     },
     {
         id: 'SPB_20021005_1',
@@ -3789,10 +3795,10 @@ let eventsEarly = [
         name: 'Три-О-Тлон',
         start: 'TRI_O_TLON',
         type: 'MULTI',
-        res: 'https://o-site.spb.ru/_races/TOT2003/TOT2003_res.htm',
         photo: 'http://o-site.spb.ru/gallery.php?id=gallery04',
         info: 'Второй выпуск гонки',
-        o_site: 'TOT2003'
+        o_site: 'TOT2003',
+        split: 'https://o-site.spb.ru/_races/TOT2003/TOT2003_res.htm'
     },
     {
         id: 'SPB_20030927_1',
@@ -3800,16 +3806,13 @@ let eventsEarly = [
         place: 'Черкасово',
         name: 'Осенний марш-бросок',
         type: 'TOURISM',
+        split: ['https://kandid.ru/?p=5_2003_1', 'https://kandid.ru/?p=5_2003_2'],
         start: 'MB',
         map: 'cherkasovo_mb_2003',
         maps: [
             'https://kandid.ru/maps03/map1.jpg',
             'https://kandid.ru/maps03/map2.jpg',
             'https://kandid.ru/maps03/map3.jpg'
-        ],
-        res: [
-            'https://kandid.ru/?p=5_2003_1',
-            'https://kandid.ru/?p=5_2003_2'
         ],
         photo: 'https://kandid.ru/?p=4_9',
     }

@@ -149,8 +149,8 @@ let events2006 = [
         name: 'Чемпионат СПб, эстафета',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/060311/060311_split.zip',
-        o_site: '060311'
+        o_site: '060311',
+        split: 'https://o-site.spb.ru/_races/060311/060311_split.zip'
     },
     {
         id: 'SPB_20060312_1',
@@ -168,6 +168,7 @@ let events2006 = [
         name: 'Кубок клуба Гольфстрим, 3 этап, Первенство КО, Первенство ВУЗов',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/060319_GS/060319_res.zip',
+        split: 'https://o-site.spb.ru/_races/060319_GS/060319_res.zip',
         info: 'Открытый кубок клуба Гольфстрим по лыжному ориентированию, , Чемпионат Санкт-Петербурга среди ВУЗов, Первенство Комитета по образованию Санкт-Петербурга. Соревнования личные, проводятся по группам МЖ14 (1993-92 г.р.), МЖ16 (1991-90 г.р.), МЖ18 (1989-88 г.р.), МЖ21А , МЖ21В, МЖ45 (1961-52), МЖ55(1951 и старше).',
         owner: 'GOLFSTREAM',
         o_site: '060319_GS',
@@ -181,6 +182,7 @@ let events2006 = [
         name: 'Сосновоборские Дюны',
         start: 'SOSNOVOBORSKY_DUNY',
         res: 'https://o-site.spb.ru/_races/06040809/06040809_res.ZIP',
+        split: 'https://o-site.spb.ru/_races/06040809/06040809_res.ZIP',
         info: '8 апреля, суббота – укороченная дистанция. 9 апреля, воскресенье –One man relay с раздельного старта. Группы МЖ10,12, Fitness - классическая дистанция.',
         o_site: '06040809'
     },
@@ -209,6 +211,7 @@ let events2006 = [
         place: 'Дюны',
         name: 'Кубок Яркого Мира, 1 этап',
         res: 'https://o-site.spb.ru/_races/060423_ym/060423_res.zip',
+        split: 'https://o-site.spb.ru/_races/060423_ym/060423_split.htm',
         info: '1 этап популярных соревнований. Возрастные группы:МЖ 10 12 14 16 18 21а 21б 40 50 60 М45 М55, гр.7-8 лет без зачета в Кубок',
         start: 'YM_CUP',
         o_site: '060423_ym',
@@ -234,6 +237,7 @@ let events2006 = [
         place: 'Будогощь',
         name: 'Открытый кубок СЗФО, Первенство ЛО, 2 этап Кубка Яркого Мира',
         res: 'https://o-site.spb.ru/_races/060429_Kir/result-SZFO.rar',
+        split: 'https://o-site.spb.ru/_races/060429_Kir/result-SZFO.rar',
         info: 'Открытый кубок СЗФО, Открытый чемпионат и первенство Ленинградской области, Второй этап Кубка Яркого Мира',
         start: ['YM_CUP','LO_CHAMP'],
         o_site: '060429_Kir'
@@ -255,6 +259,7 @@ let events2006 = [
         place: 'Кузьмолово',
         name: 'Кубок Яркого Мира, 3 этап',
         res: 'https://o-site.spb.ru/_races/060508_ym/060508_res.zip',
+        split: 'https://o-site.spb.ru/_races/060508_ym/060508_res.zip',
         start: 'YM_CUP',
         o_site: '060508_ym',
         maps: './original_maps/starts/other/kuzmolovo_kym_2006_05_08_omaps.webp'
@@ -264,10 +269,10 @@ let events2006 = [
         date: '2006-05-09',
         place: 'Лемболово',
         name: 'Кубок СПб, классика',
-        res: 'https://o-site.spb.ru/_races/060509/060509_split.htm',
         info: 'Кубок Санкт-Петербурга, посвященный Дню Победы. Соревнования являются 1-м этапом 2-го многоэтапного Кубка ФСО СПб и 2-м этапом Кубка Невский Азимут-2006.',
         fmt: 'эстафета одного участника',
         o_site: '060509',
+        split: 'https://o-site.spb.ru/_races/060509/060509_split.htm',
         map: 'lembolovo_2002'
     },
     {
@@ -307,9 +312,9 @@ let events2006 = [
         date: '2006-05-14',
         place: 'Орехово',
         name: 'Кубок СПб Памяти Друзей',
-        res: 'https://o-site.spb.ru/_races/060514/060514_res.zip',
         info: 'Соревнования являются 2-м этапом 2-го многоэтапного Кубка ФСО СПб и 3-м этапом Кубка «Невский Азимут-2006».',
         o_site: '060514',
+        split: 'https://o-site.spb.ru/_races/060514/060514_res.zip',
         owner: 'AZIMUT'
     },
     {
@@ -328,7 +333,8 @@ let events2006 = [
         endDate: '2006-05-21',
         place: 'Петяярви',
         name: 'Кубок центра Ладога, 3-й и 4-й этапы',
-        res: 'https://o-site.spb.ru/_races/06052021/Ladoga-results.rar',
+        res: ['https://o-site.spb.ru/_races/06052021/Ladoga-results.rar', 'https://o-site.spb.ru/_races/06052021/ladoga_res.zip'],
+        split: 'https://o-site.spb.ru/_races/06052021/Ladoga-results.rar',
         info: 'Открытый лично-командный Кубок «Центра «Ладога» по спортивному ориентированию бегом среди обучающихся в МОУ ДОД Ленинградской области, 3,4 этапы.',
         o_site: '06052021'
     },
@@ -341,17 +347,15 @@ let events2006 = [
         link: 'https://vk.com/bikeadventure',
         res: [
             'https://www.bikeadventure.ru/arhiv/arhiv-2006-1.php',
-            'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06.html'
+            'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06.html',
+            'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06os.html'
         ],
         start: 'BA',
         map: 'mednoe_ba_2006',
         maps: [
             'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/map_06.jpg'
         ],
-        split: [
-            'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06s.html',
-            'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06os.html'
-        ],
+        split: 'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06s.html',
     },
     {
         id: 'SPB_20060527_1',
@@ -415,6 +419,7 @@ let events2006 = [
         place: 'Каннельярви',
         name: 'Невский Азимут',
         res: 'https://o-site.spb.ru/_races/06061012_NA/NA_res.rar',
+        split: 'https://o-site.spb.ru/_races/06061012_NA/NA_res.rar',
         info: 'XVII МНОГОДНЕВНЫЕ ЛИЧНО-КОМАНДНЫЕ СОРЕВНОВАНИЯ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ «НЕВСКИЙ АЗИМУТ-2006»',
         start: 'NA',
         o_site: '06061012_NA',
@@ -436,9 +441,9 @@ let events2006 = [
         endDate: '2006-06-15',
         place: 'Первомайский',
         name: 'Яркий Мир',
-        res: 'https://o-site.spb.ru/_races/06061315_YM/YM2006_res.rar',
         start: 'YM',
         o_site: '06061315_YM',
+        split: 'https://o-site.spb.ru/_races/06061315_YM/YM2006_res.rar',
         map: 'wn_sprint_2006'
     },
     {
@@ -459,10 +464,10 @@ let events2006 = [
         endDate: '2006-06-21',
         place: 'Кузнечное',
         name: 'Карельские Скалы',
-        res: 'https://o-site.spb.ru/_races/06061921/KS_res.zip',
         info: 'Одна из самых интересных с точки зрения ориентирования многодневок в России. Для соревнований снято 2,5 км2 новых районов (сентябрь-октябрь 2005г.) и использовано 8 км2 заново откорректированных районов съемки 1997-1998 гг.',
         start: 'KS',
         o_site: '06061921',
+        split: 'https://o-site.spb.ru/_races/06061921/KS_res.zip',
         map: ['ks_2006_06_19', 'ks_2006_06_20', 'ks_2006_06_21']
     },
     {
@@ -510,17 +515,17 @@ let events2006 = [
             'https://rogaine-spb.narod.ru/race0706/results/RGN23.HTM',
             'https://rogaine-spb.narod.ru/race0706/results/RGN28.HTM',
             'https://rogaine-spb.narod.ru/race0706/results/RGN28V.HTM',
-            'https://rogaine-spb.narod.ru/race0706/results/RGN224.HTM'
+            'https://rogaine-spb.narod.ru/race0706/results/RGN224.HTM',
+            'https://rogaine-spb.narod.ru/race0706/results/RGN23I.HTM',
+            'https://rogaine-spb.narod.ru/race0706/results/RGN28I.HTM',
+            'https://rogaine-spb.narod.ru/race0706/results/RGN28VI.HTM',
+            'https://rogaine-spb.narod.ru/race0706/results/RGN224I.HTM'
         ],
         split: [
             'https://rogaine-spb.narod.ru/race0706/results/RGN23S.HTM',
             'https://rogaine-spb.narod.ru/race0706/results/RGN28S.HTM',
             'https://rogaine-spb.narod.ru/race0706/results/RGN28VS.HTM',
-            'https://rogaine-spb.narod.ru/race0706/results/RGN224S.HTM',
-            'https://rogaine-spb.narod.ru/race0706/results/RGN23I.HTM',
-            'https://rogaine-spb.narod.ru/race0706/results/RGN28I.HTM',
-            'https://rogaine-spb.narod.ru/race0706/results/RGN28VI.HTM',
-            'https://rogaine-spb.narod.ru/race0706/results/RGN224I.HTM'
+            'https://rogaine-spb.narod.ru/race0706/results/RGN224S.HTM'
         ],
         maps: 'https://rogaine-spb.narod.ru/race0706/map.gif',
         photo: 'https://rogaine-spb.narod.ru/race0706/photoalex.html',
@@ -547,6 +552,7 @@ let events2006 = [
         place: 'Ягодное',
         name: 'Кубок Яркого Мира, 6-й и 7-й этапы',
         res: 'https://o-site.spb.ru/_races/06080506/6-7etap_res.rar',
+        split: 'https://o-site.spb.ru/_races/06080506/6-7etap_res.rar',
         start: 'YM_CUP',
         o_site: '06080506'
     },
@@ -556,10 +562,10 @@ let events2006 = [
         place: 'Кавголово, Орлиная гора',
         name: 'Гонка ориентировщиков',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/060826/SPb_Gonka_rez.html',
         info: 'Ежегодная открытая кросс-кантрийная велогонка ориентировщиков',
         fmt: 'по кругам',
         o_site: '060826',
+        split: 'https://o-site.spb.ru/_races/060826/SPb_Gonka_rez.html',
         map: 'orlinaya_gora_2004'
     },
     {
@@ -581,6 +587,7 @@ let events2006 = [
         place: 'Медное озеро, 69-й км (Чёрный лес)',
         name: 'Кубок Яркого Мира, 8-й и 10-й этапы',
         res: 'https://o-site.spb.ru/_races/06090203/8-10etaps_res.rar',
+        split: 'https://o-site.spb.ru/_races/06090203/8-10etaps_res.rar',
         start: 'YM_CUP',
         o_site: '06090203',
         map: 'mednoe_rfar_2006'
@@ -600,6 +607,7 @@ let events2006 = [
         place: 'Дюны',
         name: 'Первенство КО',
         res: 'https://o-site.spb.ru/_races/06091017_KO/060910_res.zip',
+        split: 'https://o-site.spb.ru/_races/06091017_KO/060910_res.zip',
         o_site: '06091017_KO',
         map: 'solnechnoe_djuny_2007',
         maps: './original_maps/starts/other/djuny_2006_09_10_omaps.webp'
@@ -664,11 +672,8 @@ let events2006 = [
             'https://kandid.ru/maps06/map_bo.jpg',
             'https://kandid.ru/maps06/taiwan_bo.jpg'
         ],
-        res: [
-            'https://kandid.ru/?p=5_2006_1',
-            'https://kandid.ru/protocol06.rar'
-        ],
-        split: 'https://kandid.ru/?p=5_2006_2',
+        res: 'https://kandid.ru/?p=5_2006_1',
+        split: ['https://kandid.ru/?p=5_2006_2', 'https://kandid.ru/protocol06.rar'],
         photo: 'https://kandid.ru/?p=4_12',
     },
     {
@@ -694,6 +699,7 @@ let events2006 = [
         place: 'Яппиля',
         name: 'Пер-во клуба MILE-SPORT',
         res: 'https://o-site.spb.ru/_races/060930/060930_res.rar',
+        split: 'https://o-site.spb.ru/_races/060930/060930_res.rar',
         o_site: '060930'
     },
     {
@@ -701,7 +707,7 @@ let events2006 = [
         date: '2006-10-01',
         name: 'Марафон На Холмах Яппиля',
         place: 'Яппиля',
-        res: 'https://o-site.spb.ru/_races/061001/061001_res.zip',
+        res: ['https://o-site.spb.ru/_races/061001/061001_res.zip', 'https://o-site.spb.ru/_races/061001/EH2006_res.zip'],
         o_site: '061001'
     },
     {
@@ -710,10 +716,10 @@ let events2006 = [
         // endDate: '2006-10-08',
         place: 'Сосново',
         name: 'XXXV Соревнования по ночному ориентированию памяти А. Окинчица',
-        res: 'https://o-site.spb.ru/_races/061007/okinchic.zip',
         info: 'Традиционные ночные командные соревнования по ориентированию проводятся с целью популяризации соревнований в сложных метеорологических условиях',
         start: 'OKINCHITSA',
-        o_site: '061007'
+        o_site: '061007',
+        split: 'https://o-site.spb.ru/_races/061007/okinchic.zip'
     },
     {
         id: 'SPB_20061014_1',
@@ -732,10 +738,10 @@ let events2006 = [
         endDate: '2006-10-15',
         place: 'Гвардейское',
         name: 'Золотая Осень',
-        res: 'https://o-site.spb.ru/_races/061014_vib/results.rar',
         info: 'ЕЖЕГОДНЫЕ ТРАДИЦИОННЫЕ СОРЕВНОВАНИЯ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ ЗОЛОТАЯ ОСЕНЬ - 2006',
         owner: 'VYBORG',
         o_site: '061014_vib',
+        split: 'https://o-site.spb.ru/_races/061014_vib/results.rar',
         map: 'gvardeyskoe_2004'
     },
     {
@@ -744,6 +750,7 @@ let events2006 = [
         place: 'оз Хепоярви',
         name: 'Кубок Яркого Мира, Финал',
         res: 'https://o-site.spb.ru/_races/061015_ym/final-2006.rar',
+        split: 'https://o-site.spb.ru/_races/061015_ym/final-2006.rar',
         start: 'YM_CUP',
         o_site: '061015_ym'
     },
@@ -766,17 +773,15 @@ let events2006 = [
         link: 'https://vk.com/bikeadventure',
         res: [
             'https://www.bikeadventure.ru/arhiv/arhiv-2006-2.php',
-            'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006.html'
+            'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006.html',
+            'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006i.html'
         ],
         start: 'BA',
         map: 'leypyasuo_ba_2006',
         maps: [
             'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/oct_06.jpg'
         ],
-        split: [
-            'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006i.html',
-            'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006s.html'
-        ],
+        split: 'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006s.html',
     },
     {
         id: 'SPB_20061022_1',
@@ -785,6 +790,7 @@ let events2006 = [
         name: '48-й летний Ч-т и Пер-во СПб по спортивному ориентированию, марафон',
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/061022/res.rar',
+        split: 'https://o-site.spb.ru/_races/061022/res.rar',
         o_site: '061022',
         map: 'vaskelovo_bannoe_2006',
         maps: ['./original_maps/starts/other/bannoe_2006_10_22_1_omaps.webp','./original_maps/starts/other/bannoe_2006_10_22_2_omaps.webp']

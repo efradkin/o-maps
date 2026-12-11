@@ -21,6 +21,7 @@ let events2005 = [
         name: 'Рождественские Старты',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/050109/results.zip',
+        split: 'https://o-site.spb.ru/_races/050109/results.zip',
         fmt: 'заданное направление',
         owner: 'NW',
         o_site: '050109'
@@ -206,6 +207,7 @@ let events2005 = [
         place: 'Кузьмолово',
         name: 'Кубок Яркого Мира, 2 этап',
         res: 'https://o-site.spb.ru/_races/050424/YM_et2res.zip',
+        split: 'https://o-site.spb.ru/_races/050424/YM_et2res.zip',
         start: 'YM_CUP',
         o_site: '050424',
         maps: './original_maps/starts/other/kuzmolovo_kym_2005_04_05_omaps.webp'
@@ -246,6 +248,7 @@ let events2005 = [
         place: 'Петяярви',
         name: 'Кубок Яркого Мира, 3-4-й этапы',
         res: 'https://o-site.spb.ru/_races/050501/34YMres.zip',
+        split: 'https://o-site.spb.ru/_races/050501/34YMres.zip',
         start: 'YM_CUP',
         o_site: '050501'
     },
@@ -384,6 +387,7 @@ let events2005 = [
         place: 'Орехово',
         name: 'Невский Азимут 2005',
         res: 'https://o-site.spb.ru/_races/050610/na2005.rar',
+        split: 'https://o-site.spb.ru/_races/050610/na2005.rar',
         start: 'NA',
         o_site: '050610',
         map: ['orekhovo_vetrennoe_2004','orekhovo_borkovo_2004']
@@ -407,6 +411,7 @@ let events2005 = [
         place: '67км',
         name: 'Яркий Мир 2005',
         res: 'https://o-site.spb.ru/_races/050613/result_ym_2005.rar',
+        split: 'https://o-site.spb.ru/_races/050613/result_ym_2005.rar',
         start: 'YM',
         o_site: '050613'
     },
@@ -417,6 +422,7 @@ let events2005 = [
         place: 'Кузнечное',
         name: 'Белые Ночи',
         res: 'https://o-site.spb.ru/_races/050517/WN.zip',
+        split: 'https://o-site.spb.ru/_races/050517/WN.zip',
         fmt: 'многодневка',
         start: ['WN','YM'],
         o_site: '050517',
@@ -429,6 +435,7 @@ let events2005 = [
         place: 'Кузнечное',
         name: 'Карельские Скалы',
         res: 'https://o-site.spb.ru/_races/050620/KS_res.zip',
+        split: 'https://o-site.spb.ru/_races/050620/KS_res.zip',
         fmt: 'сумма 3-х дней',
         start: 'KS',
         o_site: '050620',
@@ -460,9 +467,9 @@ let events2005 = [
         place: 'Кавголово, Орлиная гора',
         name: 'Гонка ориентировщиков',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/050716/gonkaO2005res.htm',
         fmt: 'по кругам',
         o_site: '050716',
+        split: 'https://o-site.spb.ru/_races/050716/gonkaO2005res.htm',
         map: 'orlinaya_gora_2004'
     },
     {
@@ -507,6 +514,7 @@ let events2005 = [
         start: 'TRI_O_TLON',
         type: 'MULTI',
         res: 'https://o-site.spb.ru/_races/tri-o-tlon-2005/TOT2005_res.htm',
+        split: 'https://o-site.spb.ru/_races/tri-o-tlon-2005/TOT2005_split.htm',
         publish: 'https://o-site.spb.ru/race.php?id=tri-o-tlon-2005',
         photo: 'http://o-site.spb.ru/photos.php?page=2',
         o_site: 'tri-o-tlon-2005',
@@ -520,9 +528,9 @@ let events2005 = [
         endDate: '2005-08-07',
         place: 'Кузнечное',
         name: 'Кубок Яркого Мира, 7-8-й этапы',
-        res: 'https://o-site.spb.ru/_races/050806ym/ym_et7et8_res.zip',
         start: 'YM_CUP',
         o_site: '050806ym',
+        split: 'https://o-site.spb.ru/_races/050806ym/ym_et7et8_res.zip',
         maps: './original_maps/starts/other/kuznechnoe_kym_2005_08_07_omaps.webp'
     },
     {
@@ -567,8 +575,8 @@ let events2005 = [
         date: '2005-09-17',
         place: '67км',
         name: 'Краски Осени',
-        res: 'https://o-site.spb.ru/_races/050917_az/050917_res.zip',
-        o_site: '050917_az'
+        o_site: '050917_az',
+        split: 'https://o-site.spb.ru/_races/050917_az/050917_res.zip'
     },
     {
         id: 'SPB_20050918_1',
@@ -586,8 +594,8 @@ let events2005 = [
         place: 'Красная Поляна, Сочи',
         region: 'KRASNODAR',
         name: 'Salomon Pro Race',
-        res: 'https://o-site.spb.ru/_races/SPR2005/SPR_res.zip',
-        o_site: 'SPR2005'
+        o_site: 'SPR2005',
+        split: 'https://o-site.spb.ru/_races/SPR2005/SPR_res.zip'
     },
     {
         id: 'SPB_20050924_1',
@@ -605,12 +613,12 @@ let events2005 = [
         place: 'Мюллюпельто',
         name: 'Осенний марш-бросок',
         type: 'TOURISM',
+        split: 'https://kandid.ru/?p=5_2005',
         start: 'MB',
         map: 'myllypelto_mb_2005',
         maps: [
             'https://kandid.ru/maps05/mbmap_2005.jpg'
         ],
-        res: 'https://kandid.ru/?p=5_2005',
         photo: 'https://kandid.ru/?p=4_11',
     },
     {
@@ -666,6 +674,7 @@ let events2005 = [
         place: 'Будогощь, Кириши',
         name: 'Кубок СЗФО',
         res: 'https://o-site.spb.ru/_races/05100709_Kirishi/05100709.zip',
+        split: 'https://o-site.spb.ru/_races/05100709_Kirishi/05100709.zip',
         o_site: '05100709_Kirishi'
     },
     {

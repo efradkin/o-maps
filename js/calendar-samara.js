@@ -318,6 +318,7 @@ let samaraEvents2026 = [
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
         orgeo: 1697,
+        orgeo_live: true,
         endReg: '2015-05-07 23:00'
     },
     {
@@ -1298,6 +1299,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.20216, 50.159618],
         orgeo: 5227,
+        orgeo_live: true,
         endReg: '2017-10-14 10:05'
     },
     {
@@ -1763,6 +1765,7 @@ let samaraEvents2026 = [
         fmt: 'спринт. открытие фестиваля, лонг, классика. награждение победителей и призеров. отъезд участников',
         coord: [53.471668, 49.953583],
         orgeo: 7123,
+        orgeo_live: true,
         endReg: '2018-08-14 20:00'
     },
     {
@@ -1773,6 +1776,7 @@ let samaraEvents2026 = [
         fmt: 'выбор',
         coord: [53.392376, 49.300568],
         orgeo: 7323,
+        orgeo_live: true,
         endReg: '2018-08-22 21:00'
     },
     {
@@ -1818,6 +1822,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.475964, 49.913628],
         orgeo: 7310,
+        orgeo_live: true,
         endReg: '2018-08-30 00:00'
     },
     {
@@ -1838,6 +1843,7 @@ let samaraEvents2026 = [
         fmt: 'спринт, классика',
         coord: [53.36496, 50.214722],
         orgeo: 7311,
+        orgeo_live: true,
         endReg: '2018-09-06 23:55'
     },
     {
@@ -1865,6 +1871,7 @@ let samaraEvents2026 = [
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
         orgeo: 7541,
+        orgeo_live: true,
         endReg: '2018-09-19 19:00'
     },
     {
@@ -1874,6 +1881,7 @@ let samaraEvents2026 = [
         place: '151 км',
         coord: [53.447487, 50.115768],
         orgeo: 7543,
+        orgeo_live: true,
         endReg: '2018-09-20 23:55'
     },
     {
@@ -1883,6 +1891,7 @@ let samaraEvents2026 = [
         place: 'жд\\ст. Канал, широкая просека',
         coord: [53.477535, 49.628994],
         orgeo: 7607,
+        orgeo_live: true,
         endReg: '2018-09-29 10:00'
     },
     {
@@ -1910,6 +1919,7 @@ let samaraEvents2026 = [
         place: '3 Озера Комс.район Тольятти',
         coord: [53.497364, 49.505539],
         orgeo: 7727,
+        orgeo_live: true,
         endReg: '2018-10-12 20:00'
     },
     {
@@ -1937,6 +1947,7 @@ let samaraEvents2026 = [
         place: 'кафе "У Юры", загор компл "Анаит"',
         coord: [53.512131, 49.575211],
         orgeo: 7877,
+        orgeo_live: true,
         endReg: '2018-10-26 20:00'
     },
     {
@@ -2100,6 +2111,7 @@ let samaraEvents2026 = [
         place: 'школа 33',
         coord: [53.303711, 50.271408],
         orgeo: 8474,
+        orgeo_live: true,
         endReg: '2019-01-18 16:00'
     },
     {
@@ -2128,6 +2140,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         coord: [53.34586, 50.234463],
         orgeo: 8749,
+        orgeo_live: true,
         endReg: '2019-02-15 21:00'
     },
     {
@@ -2136,7 +2149,8 @@ let samaraEvents2026 = [
         name: 'Учебно-тренировочные соревнования в рамках профильной смены кадетских корпусов',
         place: 'ДОЦ "Березки"',
         coord: [53.035686, 49.927017],
-        orgeo: 8833
+        orgeo: 8833,
+        orgeo_live: true
     },
     {
         id: 'SMR_20190223_1',
@@ -2155,6 +2169,7 @@ let samaraEvents2026 = [
         type: 'SKI',
         coord: [53.34586, 50.234463],
         orgeo: 8811,
+        orgeo_live: true,
         endReg: '2019-02-22 15:00'
     },
     {
@@ -2164,6 +2179,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         coord: [53.34586, 50.234463],
         orgeo: 8864,
+        orgeo_live: true,
         endReg: '2019-03-01 17:00'
     },
     {
@@ -2200,6 +2216,7 @@ let samaraEvents2026 = [
         place: 'Марафон Самара',
         coord: [53.448982, 50.098087],
         orgeo: 9224,
+        orgeo_live: true,
         endReg: '2019-04-11 23:00'
     },
     {
@@ -2219,6 +2236,7 @@ let samaraEvents2026 = [
         place: 'Самара, Кр.Глинка',
         coord: [53.20216, 50.159618],
         orgeo: [9294, 9398],
+        orgeo_live: 9398,
         endReg: '2019-04-24 19:00'
     },
     {
@@ -2250,6 +2268,7 @@ let samaraEvents2026 = [
         fmt: 'выбор, классика',
         coord: [53.447487, 50.115768],
         orgeo: 9505,
+        orgeo_live: true,
         endReg: '2019-05-06 22:55'
     },
     {
@@ -2267,6 +2286,7 @@ let samaraEvents2026 = [
         place: 'р. Курумка (Кемпинг)',
         coord: [53.511448, 50.092777],
         orgeo: 9494,
+        orgeo_live: true,
         endReg: '2019-05-06 22:55'
     },
     {
@@ -2285,6 +2305,7 @@ let samaraEvents2026 = [
         place: '15_ка тренировочный старт',
         coord: [53.26239, 50.248066],
         orgeo: 9647,
+        orgeo_live: true,
         endReg: '2019-05-15 20:00'
     },
     {
@@ -2312,6 +2333,7 @@ let samaraEvents2026 = [
         place: 'дома Эмо/Динамо',
         coord: [53.368809, 50.203121],
         orgeo: 9742,
+        orgeo_live: true,
         endReg: '2019-05-22 20:00'
     },
     {
@@ -2331,6 +2353,7 @@ let samaraEvents2026 = [
         place: 'Дубки, лагерь',
         coord: [53.277824, 50.218563],
         orgeo: 9836,
+        orgeo_live: true,
         endReg: '2019-05-29 19:00'
     },
     {
@@ -2359,6 +2382,7 @@ let samaraEvents2026 = [
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
         orgeo: 9900,
+        orgeo_live: true,
         endReg: '2019-06-05 19:00'
     },
     {
@@ -2378,6 +2402,7 @@ let samaraEvents2026 = [
         place: '"МИР"',
         coord: [53.470657, 49.810093],
         orgeo: 9915,
+        orgeo_live: true,
         endReg: '2019-06-16 22:55'
     },
     {
@@ -2397,6 +2422,7 @@ let samaraEvents2026 = [
         place: '151 км, Жилгородок',
         coord: [53.438683, 50.121212],
         orgeo: 10047,
+        orgeo_live: true,
         endReg: '2019-07-03 19:00'
     },
     {
@@ -2415,6 +2441,7 @@ let samaraEvents2026 = [
         place: 'Управленческий, тренировочный',
         coord: [53.335793, 50.228535],
         orgeo: 10091,
+        orgeo_live: true,
         endReg: '2019-07-10 20:00'
     },
     {
@@ -2433,6 +2460,7 @@ let samaraEvents2026 = [
         place: 'б/о "Рассвет"',
         coord: [53.278091, 50.222908],
         orgeo: 10194,
+        orgeo_live: true,
         endReg: '2019-07-31 19:00'
     },
     {
@@ -2444,6 +2472,7 @@ let samaraEvents2026 = [
         fmt: 'спринт, лонг, классика',
         coord: [53.476288, 49.792648],
         orgeo: 8622,
+        orgeo_live: true,
         endReg: '2019-08-14 23:55'
     },
     {
@@ -2480,6 +2509,7 @@ let samaraEvents2026 = [
         place: '15_ка тренировочный старт',
         coord: [53.26239, 50.248066],
         orgeo: 10491,
+        orgeo_live: true,
         endReg: '2019-09-04 23:00'
     },
     {
@@ -2491,6 +2521,7 @@ let samaraEvents2026 = [
         fmt: 'выбор, классика',
         coord: [53.449059, 50.086792],
         orgeo: 10126,
+        orgeo_live: true,
         endReg: '2019-09-05 23:55'
     },
     {
@@ -2500,6 +2531,7 @@ let samaraEvents2026 = [
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
         orgeo: 10580,
+        orgeo_live: true,
         endReg: '2019-09-11 23:00'
     },
     {
@@ -2528,6 +2560,7 @@ let samaraEvents2026 = [
         place: '151 км, Жилгородок',
         coord: [53.438683, 50.121212],
         orgeo: 10644,
+        orgeo_live: true,
         endReg: '2019-09-19 23:55'
     },
     {
@@ -2537,6 +2570,7 @@ let samaraEvents2026 = [
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
         orgeo: 10669,
+        orgeo_live: true,
         endReg: '2019-09-25 23:00'
     },
     {
@@ -2555,6 +2589,7 @@ let samaraEvents2026 = [
         place: 'Кр.Глинка',
         coord: [53.381779, 50.174019],
         orgeo: [10830, 10831],
+        orgeo_live: true,
         endReg: '2019-10-02 23:00'
     },
     {
@@ -2564,6 +2599,7 @@ let samaraEvents2026 = [
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
         orgeo: 10822,
+        orgeo_live: true,
         endReg: '2019-10-03 23:55'
     },
     {
@@ -2583,6 +2619,7 @@ let samaraEvents2026 = [
         fmt: 'общий старт по забегам',
         coord: [53.303711, 50.271408],
         orgeo: 10964,
+        orgeo_live: true,
         endReg: '2019-10-17 23:55'
     },
     {
@@ -2601,6 +2638,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.20216, 50.159618],
         orgeo: 10859,
+        orgeo_live: true,
         endReg: '2019-10-24 23:55'
     },
     {
@@ -2633,6 +2671,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.20216, 50.159618],
         orgeo: 11054,
+        orgeo_live: true,
         endReg: '2019-10-31 23:55'
     },
     {
@@ -2642,6 +2681,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.20216, 50.159618],
         orgeo: 11107,
+        orgeo_live: true,
         endReg: '2019-11-07 22:50'
     },
     {
@@ -2660,6 +2700,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.20216, 50.159618],
         orgeo: 11182,
+        orgeo_live: true,
         endReg: '2019-11-16 05:00'
     },
     {
@@ -2669,6 +2710,7 @@ let samaraEvents2026 = [
         place: 'Л/база "САКСОР"',
         coord: [53.347836, 50.231838],
         orgeo: [11215, 11268],
+        orgeo_live: 11215,
         endReg: '2019-11-22 22:00',
         o_gps: 6790
     },
@@ -2688,6 +2730,7 @@ let samaraEvents2026 = [
         place: 'микрорайон Жилгородок, 27',
         coord: [53.439373, 50.128639],
         orgeo: 11270,
+        orgeo_live: true,
         endReg: '2019-11-29 21:00'
     },
     {
@@ -2767,6 +2810,7 @@ let samaraEvents2026 = [
         place: 'школа 33',
         coord: [53.303711, 50.271408],
         orgeo: 12178,
+        orgeo_live: true,
         endReg: '2020-02-21 23:55'
     },
     {
@@ -2813,6 +2857,7 @@ let samaraEvents2026 = [
         fmt: 'классика 30/40 мин',
         coord: [53.476089, 49.91354],
         orgeo: 12688,
+        orgeo_live: true,
         endReg: '2020-05-29 15:00'
     },
     {
@@ -2824,6 +2869,7 @@ let samaraEvents2026 = [
         fmt: 'спринт 15/25 минут, классика 30/40',
         coord: [53.438683, 50.121212],
         orgeo: 12712,
+        orgeo_live: true,
         endReg: '2020-06-05 11:00'
     },
     {
@@ -2835,6 +2881,7 @@ let samaraEvents2026 = [
         fmt: 'выбор 25/35 мин, классика 30/45',
         coord: [53.451504, 50.159313],
         orgeo: 12735,
+        orgeo_live: true,
         endReg: '2020-06-12 11:45'
     },
     {
@@ -2846,6 +2893,7 @@ let samaraEvents2026 = [
         fmt: 'классика, спринт',
         coord: [53.439392, 50.158867],
         orgeo: 12812,
+        orgeo_live: true,
         endReg: '2020-06-24 15:00'
     },
     {
@@ -2856,6 +2904,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.473026, 50.06543],
         orgeo: 12895,
+        orgeo_live: true,
         endReg: '2020-07-03 17:00',
         o_gps: {
             'Длинная': 7850,
@@ -2870,6 +2919,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
         orgeo: 12920,
+        orgeo_live: true,
         endReg: '2020-07-10 17:00',
         o_gps: 7886
     },
@@ -2899,6 +2949,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.422588, 50.11874],
         orgeo: 13017,
+        orgeo_live: true,
         endReg: '2020-07-24 17:00',
         o_gps: 7943
     },
@@ -3213,6 +3264,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         coord: [53.34586, 50.234463],
         orgeo: [14572, 14602],
+        orgeo_live: 14602,
         endReg: '2020-12-11 18:00'
     },
     {
@@ -3223,6 +3275,7 @@ let samaraEvents2026 = [
         fmt: 'дыжная гонка - спринт',
         coord: [53.306637, 50.274864],
         orgeo: 14734,
+        orgeo_live: true,
         endReg: '2020-12-25 17:00'
     },
     {
@@ -3243,6 +3296,7 @@ let samaraEvents2026 = [
         fmt: 'маркировка',
         coord: [53.347836, 50.231838],
         orgeo: [14862, 14865],
+        orgeo_live: 14865,
         endReg: '2021-01-07 17:00'
     },
     {
@@ -3253,6 +3307,7 @@ let samaraEvents2026 = [
         fmt: 'дыжная гонка - классика',
         coord: [53.306637, 50.274864],
         orgeo: 15045,
+        orgeo_live: true,
         endReg: '2021-01-22 18:00'
     },
     {
@@ -3295,6 +3350,7 @@ let samaraEvents2026 = [
         fmt: 'маркированная трасса',
         coord: [53.43861, 50.133953],
         orgeo: 15591,
+        orgeo_live: true,
         endReg: '2021-02-26 23:55'
     },
     {
@@ -3315,6 +3371,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.34586, 50.234463],
         orgeo: 15745,
+        orgeo_live: true,
         endReg: '2021-03-04 23:55'
     },
     {
@@ -3326,6 +3383,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
         orgeo: 15743,
+        orgeo_live: true,
         endReg: '2021-03-05 23:55'
     },
     {
@@ -3345,6 +3403,7 @@ let samaraEvents2026 = [
         place: 'АТП-3, Комсомольский р-н',
         coord: [53.494686, 49.512737],
         orgeo: 16279,
+        orgeo_live: true,
         endReg: '2021-04-16 07:00'
     },
     {
@@ -3366,6 +3425,7 @@ let samaraEvents2026 = [
         fmt: 'выбор',
         coord: [53.480713, 49.465187],
         orgeo: 16535,
+        orgeo_live: true,
         endReg: '2021-04-23 16:00'
     },
     {
@@ -3458,6 +3518,7 @@ let samaraEvents2026 = [
         place: 'жд.ст. 125 км - старая турбаза',
         coord: [53.477032, 49.776421],
         orgeo: 17094,
+        orgeo_live: true,
         endReg: '2021-06-04 22:00'
     },
     {
@@ -3469,6 +3530,7 @@ let samaraEvents2026 = [
         fmt: 'классика, лонг',
         coord: [53.631519, 49.799393],
         orgeo: 17286,
+        orgeo_live: true,
         endReg: '2021-06-10 23:00'
     },
     {
@@ -3498,6 +3560,7 @@ let samaraEvents2026 = [
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
         orgeo: 17579,
+        orgeo_live: true,
         endReg: '2021-06-30 23:55'
     },
     {
@@ -3507,6 +3570,7 @@ let samaraEvents2026 = [
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
         orgeo: 17682,
+        orgeo_live: true,
         endReg: '2021-07-13 23:55'
     },
     {
@@ -3517,6 +3581,7 @@ let samaraEvents2026 = [
         place: 'Секретариат',
         coord: [53.487305, 49.931095],
         orgeo: 17701,
+        orgeo_live: true,
         endReg: '2021-07-22 20:00',
         o_gps: {
             '24-Длинная': 10484,
@@ -3571,6 +3636,7 @@ let samaraEvents2026 = [
         place: 'Зеленовка, восточная окраина',
         coord: [53.508118, 49.626419],
         orgeo: 17937,
+        orgeo_live: true,
         endReg: '2021-09-17 10:00'
     },
     {
@@ -3609,6 +3675,7 @@ let samaraEvents2026 = [
         fmt: 'лонг',
         coord: [53.486095, 49.878757],
         orgeo: 18371,
+        orgeo_live: true,
         endReg: '2021-10-01 17:00'
     },
     {
@@ -3627,6 +3694,7 @@ let samaraEvents2026 = [
         place: 'Широкая просека (с.Зеленовка - Жиг-Море)',
         coord: [53.498039, 49.57428],
         orgeo: 18738,
+        orgeo_live: true,
         endReg: '2021-10-08 22:50'
     },
     {
@@ -3646,6 +3714,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.484402, 49.953892],
         orgeo: 18963,
+        orgeo_live: true,
         endReg: '2021-10-23 15:00'
     },
     {
@@ -3655,6 +3724,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.473038, 50.073532],
         orgeo: 19030,
+        orgeo_live: true,
         endReg: '2021-10-30 15:00'
     },
     {
@@ -3686,6 +3756,7 @@ let samaraEvents2026 = [
         fmt: 'старт рогейн',
         coord: [53.489979, 49.853989],
         orgeo: 18958,
+        orgeo_live: true,
         endReg: '2021-11-08 20:00'
     },
     {
@@ -3707,6 +3778,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.34586, 50.234463],
         orgeo: 19662,
+        orgeo_live: true,
         endReg: '2021-12-24 17:00'
     },
     {
@@ -3727,6 +3799,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.34586, 50.234463],
         orgeo: [19728, 19785],
+        orgeo_live: 19785,
         endReg: '2021-12-29 21:00',
         o_gps: {
             'М14': 11769,
@@ -3741,6 +3814,7 @@ let samaraEvents2026 = [
         place: 'За пансионатом престарелых',
         coord: [53.306557, 50.274712],
         orgeo: [19953, 20026],
+        orgeo_live: 20026,
         endReg: '2022-01-14 23:00'
     },
     {
@@ -3750,6 +3824,7 @@ let samaraEvents2026 = [
         place: 'За пансионатом престарелых',
         coord: [53.306557, 50.274712],
         orgeo: 20056,
+        orgeo_live: true,
         endReg: '2022-01-28 17:00'
     },
     {
@@ -3761,6 +3836,7 @@ let samaraEvents2026 = [
         fmt: 'маркированная трасса',
         coord: [53.489487, 49.852734],
         orgeo: 20548,
+        orgeo_live: true,
         endReg: '2022-02-25 18:00',
         o_gps: {
             'М21': 12109,
@@ -3793,6 +3869,7 @@ let samaraEvents2026 = [
         place: 'АТП-3, Комсомольский р-н',
         coord: [53.494316, 49.514061],
         orgeo: 21368,
+        orgeo_live: true,
         endReg: '2022-04-08 22:55'
     },
     {
@@ -3811,6 +3888,7 @@ let samaraEvents2026 = [
         place: 'Станция Курумоч (верх)',
         coord: [53.461906, 50.079151],
         orgeo: 21532,
+        orgeo_live: true,
         endReg: '2022-04-15 17:00'
     },
     {
@@ -3838,6 +3916,7 @@ let samaraEvents2026 = [
         place: 'дорога на "Алые паруса", Ягодинский бор',
         coord: [53.572388, 49.039059],
         orgeo: 21679,
+        orgeo_live: true,
         endReg: '2022-04-28 21:00'
     },
     {
@@ -3847,6 +3926,7 @@ let samaraEvents2026 = [
         place: '"МИР"',
         coord: [53.470657, 49.810093],
         orgeo: 20511,
+        orgeo_live: true,
         endReg: '2022-02-11 22:00'
     },
     {
@@ -3867,6 +3947,7 @@ let samaraEvents2026 = [
         fmt: 'выбор, классика',
         coord: [53.562931, 49.961643],
         orgeo: 21562,
+        orgeo_live: true,
         endReg: '2022-05-07 23:00'
     },
     {
@@ -3885,6 +3966,7 @@ let samaraEvents2026 = [
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
         orgeo: [21915, 25211],
+        orgeo_live: 21915,
         endReg: '2022-05-11 23:00',
         o_gps: 13026
     },
@@ -3895,6 +3977,7 @@ let samaraEvents2026 = [
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
         orgeo: 21764,
+        orgeo_live: true,
         endReg: '2022-05-20 13:00'
     },
     {
@@ -3904,6 +3987,7 @@ let samaraEvents2026 = [
         place: 'Кемпинг, СТД Береза 3',
         coord: [53.511467, 50.092712],
         orgeo: 22152,
+        orgeo_live: true,
         endReg: '2022-05-19 19:00',
         o_gps: {
             'М21': 13088,
@@ -3924,6 +4008,7 @@ let samaraEvents2026 = [
         fmt: 'общий старт, по группам',
         coord: [53.497936, 49.626163],
         orgeo: 22146,
+        orgeo_live: true,
         endReg: '2022-05-27 22:55'
     },
     {
@@ -3933,6 +4018,7 @@ let samaraEvents2026 = [
         place: 'Школа №139',
         coord: [53.24276, 50.192291],
         orgeo: 22603,
+        orgeo_live: true,
         endReg: '2022-05-30 08:25'
     },
     {
@@ -3943,6 +4029,7 @@ let samaraEvents2026 = [
         fmt: 'выбор',
         coord: [53.242485, 50.224575],
         orgeo: 22656,
+        orgeo_live: true,
         endReg: '2022-05-31 22:00'
     },
     {
@@ -3953,6 +4040,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.504578, 50.069454],
         orgeo: 22526,
+        orgeo_live: true,
         endReg: '2022-06-02 00:00',
         o_gps: {
             '1': 13237,
@@ -3973,6 +4061,7 @@ let samaraEvents2026 = [
         place: '3 Озера, ост. Озерки',
         coord: [53.497116, 49.506184],
         orgeo: 22595,
+        orgeo_live: true,
         endReg: '2022-06-04 18:00'
     },
     {
@@ -3982,6 +4071,7 @@ let samaraEvents2026 = [
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
         orgeo: 22652,
+        orgeo_live: true,
         endReg: '2022-06-07 23:55'
     },
     {
@@ -3992,6 +4082,7 @@ let samaraEvents2026 = [
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
         orgeo: 22693,
+        orgeo_live: true,
         endReg: '2022-06-09 23:55'
     },
     {
@@ -4002,6 +4093,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.4715, 49.916462],
         orgeo: 22759,
+        orgeo_live: true,
         endReg: '2022-06-15 12:00'
     },
     {
@@ -4022,6 +4114,7 @@ let samaraEvents2026 = [
         place: 'Парк Загородный',
         coord: [53.229156, 50.165455],
         orgeo: 23099,
+        orgeo_live: true,
         endReg: '2022-07-13 05:00'
     },
     {
@@ -4040,6 +4133,7 @@ let samaraEvents2026 = [
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
         orgeo: 23140,
+        orgeo_live: true,
         endReg: '2022-07-28 19:00'
     },
     {
@@ -4060,6 +4154,7 @@ let samaraEvents2026 = [
         fmt: 'спринт, классика, многодневный',
         coord: [53.476288, 49.792648],
         orgeo: 21708,
+        orgeo_live: true,
         endReg: '2022-08-10 23:00',
         o_gps: {
             '19-М21': 13852,
@@ -4135,6 +4230,7 @@ let samaraEvents2026 = [
         place: 'б.о "Салют"',
         coord: [53.533649, 50.313282],
         orgeo: 23833,
+        orgeo_live: true,
         endReg: '2022-09-01 21:00'
     },
     {
@@ -4155,6 +4251,7 @@ let samaraEvents2026 = [
         fmt: 'выбор - выбор 30/40 мин, заданное направление - классика 40/60 мин',
         coord: [53.45211, 50.083786],
         orgeo: 23245,
+        orgeo_live: true,
         endReg: '2022-09-09 13:00',
         o_gps: 14054
     },
@@ -4165,6 +4262,7 @@ let samaraEvents2026 = [
         place: 'Стрежень',
         coord: [53.468227, 49.808411],
         orgeo: 24171,
+        orgeo_live: true,
         endReg: '2022-09-16 01:00'
     },
     {
@@ -4174,6 +4272,7 @@ let samaraEvents2026 = [
         place: 'широкая просека на востоке Зеленовка',
         coord: [53.505329, 49.589127],
         orgeo: 23949,
+        orgeo_live: true,
         endReg: '2022-09-15 22:55'
     },
     {
@@ -4183,6 +4282,7 @@ let samaraEvents2026 = [
         place: 'Узюковский бор, напротив СНТ Родники',
         coord: [53.616817, 49.632908],
         orgeo: 23970,
+        orgeo_live: true,
         endReg: '2022-09-17 18:55'
     },
     {
@@ -4232,6 +4332,7 @@ let samaraEvents2026 = [
         fmt: 'лонг',
         coord: [53.472309, 49.828175],
         orgeo: 24364,
+        orgeo_live: true,
         endReg: '2022-09-30 17:00'
     },
     {
@@ -4277,6 +4378,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк им 60-летия Советской Власти',
         coord: [53.253975, 50.258152],
         orgeo: 24450,
+        orgeo_live: true,
         endReg: '2022-10-13 23:55'
     },
     {
@@ -4295,6 +4397,7 @@ let samaraEvents2026 = [
         place: 'Парк Победы',
         coord: [53.193295, 50.20219],
         orgeo: 24702,
+        orgeo_live: true,
         endReg: '2022-10-20 23:55'
     },
     {
@@ -4313,6 +4416,7 @@ let samaraEvents2026 = [
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
         orgeo: 24864,
+        orgeo_live: true,
         endReg: '2022-10-28 10:00'
     },
     {
@@ -4332,6 +4436,7 @@ let samaraEvents2026 = [
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
         orgeo: 24979,
+        orgeo_live: true,
         endReg: '2022-11-04 19:40'
     },
     {
@@ -4352,6 +4457,7 @@ let samaraEvents2026 = [
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
         orgeo: 25103,
+        orgeo_live: true,
         endReg: '2022-11-12 15:00'
     },
     {
@@ -4370,6 +4476,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.439285, 50.128613],
         orgeo: 25638,
+        orgeo_live: true,
         endReg: '2022-12-16 23:00'
     },
     {
@@ -4408,6 +4515,7 @@ let samaraEvents2026 = [
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
         orgeo: 26081,
+        orgeo_live: true,
         endReg: '2023-01-13 20:00'
     },
     {
@@ -4419,6 +4527,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.306637, 50.274864],
         orgeo: 26222,
+        orgeo_live: true,
         endReg: '2023-01-20 23:55'
     },
     {
@@ -4428,6 +4537,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.30851, 50.270992],
         orgeo: 26536,
+        orgeo_live: true,
         endReg: '2023-02-03 23:55'
     },
     {
@@ -4439,6 +4549,7 @@ let samaraEvents2026 = [
         fmt: 'выбор, классика, эстафета',
         coord: [53.347836, 50.231838],
         orgeo: 26917,
+        orgeo_live: true,
         endReg: '2023-02-16 00:00'
     },
     {
@@ -4456,6 +4567,7 @@ let samaraEvents2026 = [
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
         orgeo: 26692,
+        orgeo_live: true,
         endReg: '2023-02-17 23:55',
         o_gps: {
             '1': 15073,
@@ -4474,6 +4586,7 @@ let samaraEvents2026 = [
         fmt: 'лыжная гонка',
         coord: [53.488258, 49.847916],
         orgeo: 19554,
+        orgeo_live: true,
         endReg: '2023-02-06 21:40'
     },
     {
@@ -4485,6 +4598,7 @@ let samaraEvents2026 = [
         fmt: 'маркированная трасса',
         coord: [53.48798, 49.848183],
         orgeo: 26461,
+        orgeo_live: true,
         endReg: '2023-02-24 17:00'
     },
     {
@@ -4494,6 +4608,7 @@ let samaraEvents2026 = [
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
         orgeo: 27163,
+        orgeo_live: true,
         endReg: '2023-03-03 23:55'
     },
     {
@@ -4503,6 +4618,7 @@ let samaraEvents2026 = [
         place: 'АТП-3, Поволжское ш, ост. Озерки',
         coord: [53.49564, 49.507717],
         orgeo: 27746,
+        orgeo_live: true,
         endReg: '2023-04-07 23:55'
     },
     {
@@ -4530,6 +4646,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.448746, 50.097927],
         orgeo: 27931,
+        orgeo_live: true,
         endReg: '2023-04-14 23:55'
     },
     {
@@ -4540,6 +4657,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.306461, 50.274578],
         orgeo: 28296,
+        orgeo_live: true,
         endReg: '2023-04-26 09:00'
     },
     {
@@ -4550,6 +4668,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.489002, 49.850689],
         orgeo: 28297,
+        orgeo_live: true,
         endReg: '2023-04-28 08:00'
     },
     {
@@ -4568,6 +4687,7 @@ let samaraEvents2026 = [
         place: 'Ягодинский бор, дорога на "Алые паруса"',
         coord: [53.572224, 49.04253],
         orgeo: 28274,
+        orgeo_live: true,
         endReg: '2023-04-28 23:55'
     },
     {
@@ -4579,6 +4699,7 @@ let samaraEvents2026 = [
         fmt: 'выбор, классика',
         coord: [53.483486, 49.949963],
         orgeo: 28306,
+        orgeo_live: true,
         endReg: '2023-05-05 23:00'
     },
     {
@@ -4597,6 +4718,7 @@ let samaraEvents2026 = [
         place: 'Курумоч низ',
         coord: [53.45211, 50.083786],
         orgeo: 28317,
+        orgeo_live: true,
         endReg: '2023-05-11 22:00'
     },
     {
@@ -4617,6 +4739,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.504578, 50.069454],
         orgeo: 28720,
+        orgeo_live: true,
         endReg: '2023-05-18 23:00',
         o_gps: {
             'М16': 16182,
@@ -4643,6 +4766,7 @@ let samaraEvents2026 = [
         place: 'Бинарадка',
         coord: [53.562862, 49.961025],
         orgeo: 28934,
+        orgeo_live: true,
         endReg: '2023-05-26 09:00'
     },
     {
@@ -4671,6 +4795,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.511467, 50.092712],
         orgeo: 29097,
+        orgeo_live: true,
         endReg: '2023-06-02 19:00'
     },
     {
@@ -4680,6 +4805,7 @@ let samaraEvents2026 = [
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
         orgeo: 29206,
+        orgeo_live: true,
         endReg: '2023-06-07 20:00'
     },
     {
@@ -4690,6 +4816,7 @@ let samaraEvents2026 = [
         place: 'с.п. Пискалы, Узюковски бор',
         coord: [53.630741, 49.792343],
         orgeo: 29118,
+        orgeo_live: true,
         endReg: '2023-06-09 11:00'
     },
     {
@@ -4699,6 +4826,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.478985, 49.826393],
         orgeo: 29215,
+        orgeo_live: true,
         endReg: '2023-06-14 13:00'
     },
     {
@@ -4710,6 +4838,7 @@ let samaraEvents2026 = [
         fmt: 'классика, многодневный',
         coord: [53.466492, 49.808025],
         orgeo: 29262,
+        orgeo_live: true,
         endReg: '2023-06-16 12:00'
     },
     {
@@ -4721,6 +4850,7 @@ let samaraEvents2026 = [
         fmt: 'классика, многодневный',
         coord: [53.486111, 49.794552],
         orgeo: 29338,
+        orgeo_live: true,
         endReg: '2023-06-22 19:00'
     },
     {
@@ -4731,6 +4861,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.542313, 50.304283],
         orgeo: 29496,
+        orgeo_live: true,
         endReg: '2023-07-03 18:00'
     },
     {
@@ -4740,6 +4871,7 @@ let samaraEvents2026 = [
         place: 'дубки. поляна рядом с лагерем рассвет',
         coord: [53.278198, 50.216583],
         orgeo: 29567,
+        orgeo_live: true,
         endReg: '2023-07-12 20:00'
     },
     {
@@ -4750,6 +4882,7 @@ let samaraEvents2026 = [
         type: 'ROGAINE',
         coord: [53.277824, 50.218563],
         orgeo: 29203,
+        orgeo_live: true,
         endReg: '2023-07-11 20:00'
     },
     {
@@ -4782,6 +4915,7 @@ let samaraEvents2026 = [
         fmt: 'спринт, классика, многодневный',
         coord: [53.476288, 49.792648],
         orgeo: 27961,
+        orgeo_live: true,
         endReg: '2023-08-14 11:00',
         bulletin: 'https://orgeo.ru/files/event/file/27961_d38ee14068.pdf'
     },
@@ -4793,6 +4927,7 @@ let samaraEvents2026 = [
         fmt: 'эстафета',
         coord: [53.504578, 50.069454],
         orgeo: 29672,
+        orgeo_live: true,
         endReg: '2023-08-25 11:00'
     },
     {
@@ -4812,6 +4947,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.469711, 49.767296],
         orgeo: 30117,
+        orgeo_live: true,
         endReg: '2023-08-31 23:55'
     },
     {
@@ -4821,6 +4957,7 @@ let samaraEvents2026 = [
         place: 'Дружба тренировочный четверг',
         coord: [53.203163, 50.218735],
         orgeo: 30158,
+        orgeo_live: true,
         endReg: '2023-09-07 10:00'
     },
     {
@@ -4830,6 +4967,7 @@ let samaraEvents2026 = [
         place: 'Турслёт',
         coord: [53.46595, 49.808811],
         orgeo: 30360,
+        orgeo_live: true,
         endReg: '2023-09-07 00:00'
     },
     {
@@ -4841,6 +4979,7 @@ let samaraEvents2026 = [
         fmt: 'классика 25/40 мин, классика 40/60 мин, ночной лабиринт',
         coord: [53.562862, 49.961025],
         orgeo: [29395, 29921],
+        orgeo_live: 29395,
         endReg: '2023-09-06 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/29395_54a9dbd909.pdf',
         o_gps: {
@@ -4856,6 +4995,7 @@ let samaraEvents2026 = [
         place: 'трасса М5 Урал (991й км)',
         coord: [53.515865, 49.748032],
         orgeo: 28999,
+        orgeo_live: true,
         endReg: '2023-09-15 11:55',
         o_gps: 17254
     },
@@ -4866,6 +5006,7 @@ let samaraEvents2026 = [
         place: 'СДТ САТУРН',
         coord: [53.305656, 50.208923],
         orgeo: 30555,
+        orgeo_live: true,
         endReg: '2023-09-22 19:00',
         o_gps: 17361
     },
@@ -4877,6 +5018,7 @@ let samaraEvents2026 = [
         fmt: 'лонг',
         coord: [53.489487, 49.852734],
         orgeo: 30772,
+        orgeo_live: true,
         endReg: '2023-09-29 16:00'
     },
     {
@@ -4906,6 +5048,7 @@ let samaraEvents2026 = [
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
         orgeo: 31162,
+        orgeo_live: true,
         endReg: '2023-10-12 23:55'
     },
     {
@@ -4915,6 +5058,7 @@ let samaraEvents2026 = [
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
         orgeo: 31010,
+        orgeo_live: true,
         endReg: '2023-10-14 12:30'
     },
     {
@@ -4924,7 +5068,8 @@ let samaraEvents2026 = [
         place: 'л/база Динамо',
         fmt: 'выбор',
         coord: [53.36496, 50.214722],
-        orgeo: 31351
+        orgeo: 31351,
+        orgeo_live: true
     },
     {
         id: 'SMR_20231021_1',
@@ -4942,6 +5087,7 @@ let samaraEvents2026 = [
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
         orgeo: 31309,
+        orgeo_live: true,
         endReg: '2023-10-19 23:55'
     },
     {
@@ -4980,6 +5126,7 @@ let samaraEvents2026 = [
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
         orgeo: 31404,
+        orgeo_live: true,
         endReg: '2023-10-26 23:55'
     },
     {
@@ -4990,6 +5137,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк им. 60-летия Советской власти',
         coord: [53.253563, 50.258324],
         orgeo: 31352,
+        orgeo_live: true,
         endReg: '2023-11-01 23:55'
     },
     {
@@ -4999,6 +5147,7 @@ let samaraEvents2026 = [
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
         orgeo: 31495,
+        orgeo_live: true,
         endReg: '2023-11-03 13:55'
     },
     {
@@ -5031,6 +5180,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
         orgeo: 31628,
+        orgeo_live: true,
         endReg: '2023-11-10 23:55',
         o_gps: 17777
     },
@@ -5070,6 +5220,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.306637, 50.274864],
         orgeo: 32341,
+        orgeo_live: true,
         endReg: '2023-12-21 23:55',
         o_gps: 17969
     },
@@ -5090,6 +5241,7 @@ let samaraEvents2026 = [
         place: 'Три горки, у столба',
         coord: [53.346123, 50.239986],
         orgeo: 32620,
+        orgeo_live: true,
         endReg: '2024-01-05 10:55',
         o_gps: {
             '07-1': 18114,
@@ -5106,6 +5258,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.306808, 50.26656],
         orgeo: 32879,
+        orgeo_live: true,
         endReg: '2024-01-19 23:00'
     },
     {
@@ -5115,6 +5268,7 @@ let samaraEvents2026 = [
         place: 'За пансионатом престарелых',
         coord: [53.306557, 50.274712],
         orgeo: 33190,
+        orgeo_live: true,
         endReg: '2024-02-01 23:55'
     },
     {
@@ -5124,6 +5278,7 @@ let samaraEvents2026 = [
         place: 'Горелый хутор',
         coord: [53.332958, 50.256145],
         orgeo: 33400,
+        orgeo_live: true,
         endReg: '2024-02-09 15:00'
     },
     {
@@ -5133,6 +5288,7 @@ let samaraEvents2026 = [
         place: 'Школа №165',
         coord: [53.485821, 49.85239],
         orgeo: 33769,
+        orgeo_live: true,
         endReg: '2024-02-19 18:00'
     },
     {
@@ -5153,6 +5309,7 @@ let samaraEvents2026 = [
         fmt: 'маркированная трасса',
         coord: [53.483643, 49.847885],
         orgeo: 33603,
+        orgeo_live: true,
         endReg: '2024-02-23 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/33603_3d2f0336c5.pdf',
         o_gps: 18415
@@ -5164,6 +5321,7 @@ let samaraEvents2026 = [
         place: 'Три горки',
         coord: [53.34586, 50.234463],
         orgeo: 33915,
+        orgeo_live: true,
         endReg: '2024-03-01 17:00',
         o_gps: 18506
     },
@@ -5192,6 +5350,7 @@ let samaraEvents2026 = [
         place: 'АТП-3 (центр), Комсомольский р-н',
         coord: [53.494316, 49.513897],
         orgeo: 34742,
+        orgeo_live: true,
         endReg: '2024-04-12 23:55'
     },
     {
@@ -5211,6 +5370,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.473118, 50.065834],
         orgeo: 35004,
+        orgeo_live: true,
         endReg: '2024-04-19 17:00'
     },
     {
@@ -5221,6 +5381,7 @@ let samaraEvents2026 = [
         fmt: 'выбор',
         coord: [53.255219, 50.215042],
         orgeo: 35325,
+        orgeo_live: true,
         endReg: '2024-04-26 00:00'
     },
     {
@@ -5230,6 +5391,7 @@ let samaraEvents2026 = [
         place: 'б/о "Стрежень"',
         coord: [53.464565, 49.811592],
         orgeo: 35397,
+        orgeo_live: true,
         endReg: '2024-05-01 01:00'
     },
     {
@@ -5250,6 +5412,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.48811, 49.84919],
         orgeo: 35457,
+        orgeo_live: true,
         endReg: '2024-05-03 15:00'
     },
     {
@@ -5260,6 +5423,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.51902, 50.134911],
         orgeo: 35528,
+        orgeo_live: true,
         endReg: '2024-05-06 23:00'
     },
     {
@@ -5271,6 +5435,7 @@ let samaraEvents2026 = [
         fmt: 'выбор, классика',
         coord: [53.488228, 49.786064],
         orgeo: 35364,
+        orgeo_live: true,
         endReg: '2024-05-07 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/35364_32b30e9db2.pdf'
     },
@@ -5291,6 +5456,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.303711, 50.271408],
         orgeo: 35694,
+        orgeo_live: true,
         endReg: '2024-05-13 18:00'
     },
     {
@@ -5301,6 +5467,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.24276, 50.192291],
         orgeo: 35770,
+        orgeo_live: true,
         endReg: '2024-05-15 19:00'
     },
     {
@@ -5312,6 +5479,7 @@ let samaraEvents2026 = [
         fmt: 'спринт, классика',
         coord: [53.448906, 50.086605],
         orgeo: 35556,
+        orgeo_live: true,
         endReg: '2024-05-16 19:00'
     },
     {
@@ -5321,6 +5489,7 @@ let samaraEvents2026 = [
         place: 'Самара',
         coord: [53.488922, 49.856907],
         orgeo: 35923,
+        orgeo_live: true,
         endReg: '2024-05-22 23:00'
     },
     {
@@ -5330,6 +5499,7 @@ let samaraEvents2026 = [
         place: 'ж/д станция им. Валерия Грушина',
         coord: [53.476105, 49.913956],
         orgeo: 35828,
+        orgeo_live: true,
         endReg: '2024-05-24 10:00'
     },
     {
@@ -5341,6 +5511,7 @@ let samaraEvents2026 = [
         fmt: 'рогейн 25.05',
         coord: [53.476105, 49.913956],
         orgeo: 34407,
+        orgeo_live: true,
         endReg: '2024-05-23 00:00'
     },
     {
@@ -5350,6 +5521,7 @@ let samaraEvents2026 = [
         place: 'жд станция "Пискалы"',
         coord: [53.482483, 49.737709],
         orgeo: 35775,
+        orgeo_live: true,
         endReg: '2024-05-24 23:55'
     },
     {
@@ -5360,6 +5532,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.511513, 50.088043],
         orgeo: 35914,
+        orgeo_live: true,
         endReg: '2024-05-30 17:00',
         o_gps: {
             'Средняя': 19621,
@@ -5382,6 +5555,7 @@ let samaraEvents2026 = [
         place: 'Курумоч низ, Кубок Рожнова',
         coord: [53.461266, 50.073185],
         orgeo: 35969,
+        orgeo_live: true,
         endReg: '2024-05-30 23:00',
         o_gps: {
             'Средняя': 19639,
@@ -5396,6 +5570,7 @@ let samaraEvents2026 = [
         place: 'Узюковский бор, Пискалы, СНТ Природа',
         coord: [53.640984, 49.77486],
         orgeo: 36048,
+        orgeo_live: true,
         endReg: '2024-06-07 10:30'
     },
     {
@@ -5414,6 +5589,7 @@ let samaraEvents2026 = [
         place: 'Золотой Бор, Жилгородок',
         coord: [53.43861, 50.133953],
         orgeo: 36338,
+        orgeo_live: true,
         endReg: '2024-06-14 11:00'
     },
     {
@@ -5424,6 +5600,7 @@ let samaraEvents2026 = [
         place: 'б/о "Стрежень"',
         coord: [53.464565, 49.811592],
         orgeo: 36367,
+        orgeo_live: true,
         endReg: '2024-06-19 13:00'
     },
     {
@@ -5435,6 +5612,7 @@ let samaraEvents2026 = [
         fmt: 'многодневный',
         coord: [53.468227, 49.808411],
         orgeo: 36403,
+        orgeo_live: true,
         endReg: '2024-06-20 18:00'
     },
     {
@@ -5445,6 +5623,7 @@ let samaraEvents2026 = [
         place: 'кемпинг "Русская охота"',
         coord: [53.504578, 50.069454],
         orgeo: 36733,
+        orgeo_live: true,
         endReg: '2024-07-12 14:00'
     },
     {
@@ -5456,6 +5635,7 @@ let samaraEvents2026 = [
         fmt: 'летний рогейн 14 июля',
         coord: [53.351662, 50.234634],
         orgeo: 36219,
+        orgeo_live: true,
         endReg: '2024-07-12 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/36219_b3f932fc6d.pdf'
     },
@@ -5466,6 +5646,7 @@ let samaraEvents2026 = [
         place: 'Детский городок, парк 50-летия Октября',
         coord: [53.235954, 50.269825],
         orgeo: 36570,
+        orgeo_live: true,
         endReg: '2024-06-27 15:00'
     },
     {
@@ -5475,6 +5656,7 @@ let samaraEvents2026 = [
         place: '15ка тренировочный старт',
         coord: [53.253262, 50.258114],
         orgeo: 36871,
+        orgeo_live: true,
         endReg: '2024-07-26 12:00'
     },
     {
@@ -5484,6 +5666,7 @@ let samaraEvents2026 = [
         place: 'Малая царевщина 53.435985, 50.146489',
         coord: [53.435982, 50.146358],
         orgeo: 36978,
+        orgeo_live: true,
         endReg: '2024-08-02 12:00'
     },
     {
@@ -5493,6 +5676,7 @@ let samaraEvents2026 = [
         place: 'Царев Курган',
         coord: [53.422588, 50.11874],
         orgeo: 37074,
+        orgeo_live: true,
         endReg: '2024-08-09 12:00'
     },
     {
@@ -5503,6 +5687,7 @@ let samaraEvents2026 = [
         fmt: 'эстафета 2х',
         coord: [53.483051, 49.950005],
         orgeo: 37120,
+        orgeo_live: true,
         endReg: '2024-08-16 17:00'
     },
     {
@@ -5513,6 +5698,7 @@ let samaraEvents2026 = [
         place: 'Фестивальная поляна имени В. Грушина',
         coord: [53.472069, 49.910511],
         orgeo: 36291,
+        orgeo_live: true,
         endReg: '2024-08-19 11:00',
         bulletin: 'https://orgeo.ru/files/event/file/36291_f6cbe4bcb6.pdf'
     },
@@ -5525,6 +5711,7 @@ let samaraEvents2026 = [
         fmt: 'спринт, классика, многодневный',
         coord: [53.472069, 49.910511],
         orgeo: 36184,
+        orgeo_live: true,
         endReg: '2024-08-20 17:15',
         bulletin: 'https://orgeo.ru/files/event/file/36184_76b7d281fd.pdf'
     },
@@ -5536,6 +5723,7 @@ let samaraEvents2026 = [
         fmt: 'спринт - общий старт',
         coord: [53.472069, 49.910511],
         orgeo: 36289,
+        orgeo_live: true,
         endReg: '2024-08-21 14:30',
         bulletin: 'https://orgeo.ru/files/event/file/36289_e765af582e.pdf'
     },
@@ -5556,6 +5744,7 @@ let samaraEvents2026 = [
         place: 'Дубки, лагерь',
         coord: [53.277824, 50.218563],
         orgeo: 37417,
+        orgeo_live: true,
         endReg: '2024-08-30 12:00'
     },
     {
@@ -5566,6 +5755,7 @@ let samaraEvents2026 = [
         fmt: 'классика',
         coord: [53.480099, 49.883087],
         orgeo: 37208,
+        orgeo_live: true,
         endReg: '2024-08-30 17:00'
     },
     {
@@ -5587,6 +5777,7 @@ let samaraEvents2026 = [
         fmt: 'классика 30/50 мин, классика 40/60 мин',
         coord: [53.562862, 49.961025],
         orgeo: 36845,
+        orgeo_live: true,
         endReg: '2024-09-04 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/36845_911fa31761.pdf'
     },
@@ -5597,6 +5788,7 @@ let samaraEvents2026 = [
         place: 'Мехзавод 12_07_2020',
         coord: [53.306637, 50.274864],
         orgeo: 37759,
+        orgeo_live: true,
         endReg: '2024-09-13 12:00'
     },
     {
@@ -5606,6 +5798,7 @@ let samaraEvents2026 = [
         place: 'Зеленовка, широкая просека',
         coord: [53.504608, 49.588985],
         orgeo: 37716,
+        orgeo_live: true,
         endReg: '2024-09-13 22:55'
     },
     {
@@ -5624,6 +5817,7 @@ let samaraEvents2026 = [
         place: 'Пискалы, Узюковский бор',
         coord: [53.631454, 49.7995],
         orgeo: 37934,
+        orgeo_live: true,
         endReg: '2024-09-20 22:55',
         o_gps: {
             '1': 20583,
@@ -5639,6 +5833,7 @@ let samaraEvents2026 = [
         place: 'Малая царевщина 154км (2)',
         coord: [53.43996, 50.164333],
         orgeo: 38129,
+        orgeo_live: true,
         endReg: '2024-09-27 12:00'
     },
     {
@@ -5658,6 +5853,7 @@ let samaraEvents2026 = [
         fmt: 'лонг',
         coord: [53.449207, 50.117298],
         orgeo: 38097,
+        orgeo_live: true,
         endReg: '2024-09-27 17:00'
     },
     {
@@ -5667,6 +5863,7 @@ let samaraEvents2026 = [
         place: 'Дубки с Можайского',
         coord: [53.283482, 50.205334],
         orgeo: 38283,
+        orgeo_live: true,
         endReg: '2024-10-04 12:00'
     },
     {
@@ -5687,6 +5884,7 @@ let samaraEvents2026 = [
         fmt: 'осенний рогейн 5 октября',
         coord: [53.283482, 50.205334],
         orgeo: 37093,
+        orgeo_live: true,
         endReg: '2024-10-03 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/37093_cfa20f8b2c.pdf'
     },
@@ -5707,6 +5905,7 @@ let samaraEvents2026 = [
         place: '15ка тренировочный старт',
         coord: [53.253262, 50.258114],
         orgeo: 38487,
+        orgeo_live: true,
         endReg: '2024-10-11 12:00'
     },
     {
@@ -5764,6 +5963,7 @@ let samaraEvents2026 = [
         place: 'Парк Металлург',
         coord: [53.233997, 50.268452],
         orgeo: 38466,
+        orgeo_live: true,
         endReg: '2024-10-17 23:55',
         bulletin: 'http://parkcup.ru/news/54-kubok-parkov-2024.html'
     },
@@ -5775,6 +5975,7 @@ let samaraEvents2026 = [
         coord: [53.483692, 49.847881],
         fmt: 'спринт - общий старт',
         orgeo: [38729, 38730],
+        orgeo_live: 38729,
         endReg: '2024-10-25 22:00'
     },
     {
@@ -5793,6 +5994,7 @@ let samaraEvents2026 = [
         place: 'Парк Дружбы',
         coord: [53.203102, 50.218712],
         orgeo: 38781,
+        orgeo_live: true,
         endReg: '2024-10-24 23:00'
     },
     {
@@ -5802,6 +6004,7 @@ let samaraEvents2026 = [
         place: 'Воронежские Озера',
         coord: [53.242485, 50.224575],
         orgeo: 38864,
+        orgeo_live: true,
         endReg: '2024-10-31 23:55'
     },
     {
@@ -5812,6 +6015,7 @@ let samaraEvents2026 = [
         fmt: 'выбор',
         coord: [53.262867, 50.248039],
         orgeo: 38814,
+        orgeo_live: true,
         endReg: '2024-11-02 19:00'
     },
     {
@@ -5832,6 +6036,7 @@ let samaraEvents2026 = [
         place: 'Парк Гагарина (Стадион)',
         coord: [53.226692, 50.198147],
         orgeo: 38979,
+        orgeo_live: true,
         endReg: '2024-11-07 23:55'
     },
     {
@@ -5841,6 +6046,7 @@ let samaraEvents2026 = [
         place: 'Лесопарк 60-летия Советской Власти',
         coord: [53.254078, 50.253689],
         orgeo: 39150,
+        orgeo_live: true,
         endReg: '2024-11-14 23:55'
     },
     {
@@ -5850,6 +6056,7 @@ let samaraEvents2026 = [
         place: 'Зеленовка - ЖигМоре, широкая просека2024',
         coord: [53.50024, 49.579063],
         orgeo: 39167,
+        orgeo_live: true,
         endReg: '2024-11-16 09:00',
         owner: 'AZIMUT'
     },
@@ -5860,6 +6067,7 @@ let samaraEvents2026 = [
         place: 'Лыжная база (Автозаводский район)',
         coord: [53.499386, 49.30077],
         orgeo: 39301,
+        orgeo_live: true,
         endReg: '2024-11-23 10:00'
     },
     {
@@ -5871,6 +6079,7 @@ let samaraEvents2026 = [
         fmt: 'спринт',
         coord: [53.306557, 50.274712],
         orgeo: 39888,
+        orgeo_live: true,
         endReg: '2024-12-20 17:00'
     },
     {

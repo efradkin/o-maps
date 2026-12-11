@@ -6,7 +6,7 @@ let events2012 = [
         place: 'Мичуринское, б/о Мечта',
         name: 'Зимний УТС в «Мечте»',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/12010309/120107_res.html',
+        res: ['https://o-site.spb.ru/_races/12010309/120107_res.html', 'https://o-site.spb.ru/_races/12010309/120108_res.htm'],
         video: 'https://www.youtube.com/watch?v=GS7svQdT-DE',
         info: 'Сбор в Мичуринском 03-09.01.2012 г. Кубок Ленинградской области по спортивному ориентированию на лыжах. Кубок «Центра «Ладога»',
         o_site: '12010309',
@@ -19,6 +19,7 @@ let events2012 = [
         name: 'На приз газеты Всеволожские Вести',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/120115/120115_RES.htm',
+        split: 'https://o-site.spb.ru/_races/120115/120115_SPLIT.htm',
         video: 'https://www.youtube.com/watch?v=nFDmj7o-u0A',
         start: 'VSEV_VESTI',
         o_site: '120115'
@@ -31,6 +32,7 @@ let events2012 = [
         map: 'lembolovo_orekhovo_peski_gk_2026',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/120121/120121_res.xls',
+        split: 'https://o-site.spb.ru/_races/120121/120121_split.htm',
         start: 'GORNY_CROSS',
         o_site: '120121'
     },
@@ -52,7 +54,8 @@ let events2012 = [
         place: 'Павловский парк',
         name: 'Снежная Тропа, 3 этап',
         start: 'SNOW_WAY',
-        res: 'https://o-site.spb.ru/_races/120122/120122_res.htm',
+        res: ['https://o-site.spb.ru/_races/120122/120122_res.htm', 'https://o-site.spb.ru/_races/120122/120122_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120122/120122_split.htm',
         o_site: '120122',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#94',
         bulletin: 'https://o-site.spb.ru/_races/120122/120122_info3.htm',
@@ -65,7 +68,8 @@ let events2012 = [
         name: 'Пер-во СПб среди обучающихся по лыжному ориентированию',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/120129/120129_split.htm',
+        res: 'https://o-site.spb.ru/_races/120129/120129_res.pdf',
+        split: 'https://o-site.spb.ru/_races/120129/120129_split.htm',
         o_site: '120129',
         bulletin: 'https://o-site.spb.ru/_races/120129/120129_info3.htm'
     },
@@ -107,7 +111,12 @@ let events2012 = [
         place: 'база ВИФК, Токсово',
         name: 'Зимняя Универсиада',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/12020910/120209_res.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/12020910/120209_res.pdf',
+            'https://o-site.spb.ru/_races/12020910/12020910_res_team.pdf',
+            'https://o-site.spb.ru/_races/12020910/120210_res.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/12020910/120209_split.htm', 'https://o-site.spb.ru/_races/12020910/120210_split.htm'],
         info: 'Вторая зимняя Универсиада Санкт-Петербурга по спортивному ориентированию на лыжах. Допускаются только команды ВУЗов (полные и неполные). Максимальные составы 5 М + 5 Ж.',
         o_site: '12020910',
         bulletin: 'https://o-site.spb.ru/_races/12020910/12020910_info3.htm',
@@ -123,6 +132,7 @@ let events2012 = [
         place: 'ГОУ СОШ №512, ул Народная, 44',
         publish: 'https://o-site.spb.ru/race.php?id=120211',
         res: 'https://o-site.spb.ru/_races/120211/120211_res.htm',
+        split: 'https://o-site.spb.ru/_races/120211/120211_split.htm',
         info: 'ОТКРЫТОЕ ПЕРВЕНСТВО НЕВСКОГО РАЙОНА САНКТ-ПЕТЕРБУРГА СРЕДИ ОБУЧАЮЩИХСЯ по СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ В УСЛОВИЯХ ЗАКРЫТОГО ПОМЕЩЕНИЯ',
         o_site: '120211',
         bulletin: 'https://o-site.spb.ru/_races/120211/120211_info.htm'
@@ -134,6 +144,7 @@ let events2012 = [
         name: 'Открытая тренировка на ВИФКе',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/120212/120212_res.htm',
+        split: 'https://o-site.spb.ru/_races/120212/120212_split.htm',
         o_site: '120212',
         bulletin: 'https://o-site.spb.ru/_races/120212/20120212_info.htm',
         map: 'toksovo_vifk_winter_2023'
@@ -145,7 +156,12 @@ let events2012 = [
         name: 'Зимний Чемпионат и Первенство СПб, спринт',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/120219/120219_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/120219/120219_res.htm',
+            'https://o-site.spb.ru/_races/120219/120219_res_p.pdf',
+            'https://o-site.spb.ru/_races/120219/120219_res_1p.pdf'
+        ],
+        split: 'https://o-site.spb.ru/_races/120219/120219_split.htm',
         o_site: '120219',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#95',
         bulletin: 'https://o-site.spb.ru/_races/120219/120219_info2.htm'
@@ -169,7 +185,8 @@ let events2012 = [
         name: 'Зимний Чемпионат и Первенство СПб, Маркированная дистанция',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/120226_1/120226_RES.htm',
+        res: ['https://o-site.spb.ru/_races/120226_1/120226_RES.htm', 'https://o-site.spb.ru/_races/120226_1/120226_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120226_1/120226_SPLIT.htm',
         o_site: '120226_1',
         bulletin: 'https://o-site.spb.ru/_races/120226_1/120226_info3.htm',
         maps: [
@@ -184,7 +201,8 @@ let events2012 = [
         name: 'Зимний Чемпионат и Первенство СПб, ЛОНГ',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/120308/120308_res.htm',
+        res: ['https://o-site.spb.ru/_races/120308/120308_res.htm', 'https://o-site.spb.ru/_races/120308/120308_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120308/120308_split.htm',
         o_site: '120308',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#96',
         bulletin: 'https://o-site.spb.ru/_races/120308/120308_info3_1.htm'
@@ -219,9 +237,9 @@ let events2012 = [
         res: [
             'https://100x24.ru/2012/results/100x24_2012_res_24h.htm',
             'https://100x24.ru/2012/results/100x24_results_6h.htm',
-            'https://100x24.ru/results.htm',
-            'https://100x24.ru/2012/results/100x24_2012_split_24h.htm'
+            'https://100x24.ru/results.htm'
         ],
+        split: 'https://100x24.ru/2012/results/100x24_2012_split_24h.htm',
         maps: ['https://100x24.ru/2012/maps/100x24_2012.gif'],
         // photo: 'https://picasaweb.google.com/apatenkov/100x242012' // недоступна
         coord: [60.383, 30.218]
@@ -233,7 +251,8 @@ let events2012 = [
         name: 'Зимний Чемпионат и Первенство СПб, классика',
         start: 'SPB_CHAMP',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/120310/120310_RES.htm',
+        res: ['https://o-site.spb.ru/_races/120310/120310_RES.htm', 'https://o-site.spb.ru/_races/120310/120310_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120310/120310_SPLIT.htm',
         o_site: '120310',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#97',
         bulletin: 'https://o-site.spb.ru/_races/120310/120310_info3.htm'
@@ -243,7 +262,7 @@ let events2012 = [
         date: '2012-03-14',
         place: 'Пушкин, Нижний парк',
         name: 'Царскосельский Азимут',
-        res: 'https://o-site.spb.ru/_races/120314/120314_res.htm',
+        res: ['https://o-site.spb.ru/_races/120314/120314_res.htm', 'https://o-site.spb.ru/_races/120314/120314_split.htm'],
         o_site: '120314',
         bulletin: 'https://o-site.spb.ru/_races/120314/120314_info.htm',
         map: 'pushkin_nizhny_2019'
@@ -265,7 +284,8 @@ let events2012 = [
         name: 'Чемпионат и Первенство СПб, эстафета',
         type: 'SKI',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/120318/120318_res.htm',
+        res: ['https://o-site.spb.ru/_races/120318/120318_res.htm', 'https://o-site.spb.ru/_races/120318/120318_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120318/120318_split.htm',
         photo: 'https://www.markir.spb.ru/photos/2012/2012.htm',
         video: 'https://www.youtube.com/watch?v=nYf_-WZoB1U',
         o_site: '120318',
@@ -280,7 +300,8 @@ let events2012 = [
         id: 'SPB_20120325_1',
         date: '2012-03-25',
         name: 'Ориентир-1',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120325_split_.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120325_res_.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120325_split_.htm',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -323,6 +344,7 @@ let events2012 = [
         start: 'VSEVOLOZHSK_WAY',
         place: 'Кузьмоловский',
         res: 'https://o-site.spb.ru/_races/120408_tropa/120408_res.htm',
+        split: 'https://o-site.spb.ru/_races/120408_tropa/120408_split.htm',
         info: 'ПОДРОБНАЯ ИНФОРМАЦИЯ О ВРЕМЕНИ И МЕСТЕ ПРОВЕДЕНИЯ ПОЯВИТСЯ В ЧЕТВЕРГ. ЗАЯВКИ БУДУТ ПРИНИМАТЬСЯ ДО 24:00 ПЯТНИЦЫ 06 АПРЕЛЯ.',
         o_site: '120408_tropa',
         bulletin: 'https://o-site.spb.ru/_races/120408_tropa/120408_info.pdf'
@@ -340,9 +362,9 @@ let events2012 = [
         id: 'SPB_20120419_1',
         date: '2012-04-19',
         name: 'Кубок команды 110%, 1 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120419_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120419_res.htm',
         start: 'CUP_110'
     },
     {
@@ -369,7 +391,12 @@ let events2012 = [
         place: 'Сосновый Бор',
         name: 'Сосновоборские Дюны',
         start: 'SOSNOVOBORSKY_DUNY',
-        res: 'https://o-site.spb.ru/_races/12042122/120421_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/12042122/120421_res.htm',
+            'https://o-site.spb.ru/_races/12042122/120422_res.htm',
+            'https://o-site.spb.ru/_races/12042122/120422_summ.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/12042122/120421_split.htm', 'https://o-site.spb.ru/_races/12042122/120422_split1.htm'],
         o_site: '12042122',
         rg: {
             '21': 'https://o-site.spb.ru/cgi-bin/rg2.php#99',
@@ -413,6 +440,11 @@ let events2012 = [
         name: 'Чемпионат и Первенство ЛО, Майская Многодневка',
         start: 'LO_CHAMP',
         res: 'https://o-site.spb.ru/_races/12042901/12042901_res.zip',
+        split: [
+            'http://moscompass.ru/news/2012/20120429split_Cvel.htm',
+            'http://moscompass.ru/news/2012/20120430split_fin.htm',
+            'http://moscompass.ru/news/2012/20120501split_Cve.htm'
+        ],
         video: 'https://www.youtube.com/watch?v=OCvA6n1Spoc',
         info: 'КАРТЫ ДЛЯ СОРЕВНОВАНИЙ ПОДГОТОВЛЕНЫ В 2011 г. Членам многодетных семей и малообеспеченным гражданам при предъявлении соответствующих документов предоставляется скидка на стартовый взнос в размере 50%.',
         o_site: '12042901',
@@ -429,7 +461,8 @@ let events2012 = [
         date: '2012-05-06',
         place: 'Суоранда',
         name: 'Кубок Яркого Мира 2012, 1 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120506_split.htm',
+        res: 'https://o-site.spb.ru/_races/2012CupYM/120506_res_official.pdf',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120506_split.htm',
         o_site: '2012CupYM',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#105',
         start: 'YM_CUP',
@@ -440,8 +473,8 @@ let events2012 = [
         date: '2012-05-07',
         place: 'Дюны-Солнечное',
         name: 'Кубок Яркого Мира 2012, 2 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120507_split.htm',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120507_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#106',
         start: 'YM_CUP'
     },
@@ -469,6 +502,7 @@ let events2012 = [
         place: 'Токсово, оз Светлое',
         name: 'Соревнования, посвящённые Дню Победы',
         res: 'https://o-site.spb.ru/_races/120509_Az/120509_res_.htm',
+        split: 'https://o-site.spb.ru/_races/120509_Az/120509_split_.htm',
         o_site: '120509_Az',
         bulletin: 'https://o-site.spb.ru/_races/120509_Az/120509_info.htm',
         owner: 'AZIMUT'
@@ -500,6 +534,7 @@ let events2012 = [
         place: 'Лемболово',
         name: 'Памяти друзей',
         res: 'https://o-site.spb.ru/_races/120513_Az/120513_res.htm',
+        split: 'https://o-site.spb.ru/_races/120513_Az/120513_split.htm',
         o_site: '120513_Az',
         bulletin: 'https://o-site.spb.ru/_races/120513_Az/120513_info.htm',
         map: 'lembolovo_2002',
@@ -509,7 +544,8 @@ let events2012 = [
         id: 'SPB_20120516_1',
         date: '2012-05-16',
         name: 'Ориентир-3',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120516_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120516_res.xls',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120516_split.htm',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -521,7 +557,11 @@ let events2012 = [
         place: 'Дюны',
         name: 'Чемпионат и Первенство СПб среди инвалидов по слуху',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/12051718/120517_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/12051718/120517_res.htm',
+            'https://o-site.spb.ru/_races/12051718/12051718_res.htm',
+            'https://o-site.spb.ru/_races/12051718/120518_res.htm'
+        ],
         o_site: '12051718',
         bulletin: 'https://o-site.spb.ru/_races/12051718/12051718_info2.htm',
         map: 'solnechnoe_djuny_2007'
@@ -530,9 +570,9 @@ let events2012 = [
         id: 'SPB_20120517_2',
         date: '2012-05-17',
         name: 'Кубок команды 110%, 3 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120517_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120517_res.htm',
         start: 'CUP_110'
     },
     {
@@ -541,6 +581,7 @@ let events2012 = [
         place: 'Выборг, Интендантская гора',
         name: 'Первенство г. Выборга',
         res: 'https://o-site.spb.ru/_races/120519/120519_res.pdf',
+        split: 'https://o-site.spb.ru/_races/120519/120519_split.htm',
         video: 'https://www.youtube.com/watch?v=jgAHPeAbOeg',
         owner: 'VYBORG',
         o_site: '120519'
@@ -553,8 +594,8 @@ let events2012 = [
         name: 'Чемпионат Ленинградской области по велоориентированию',
         start: 'LO_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/120519_velo/120519_res.htm',
-        o_site: '120519_velo'
+        o_site: '120519_velo',
+        split: ['https://o-site.spb.ru/_races/120519_velo/120519_res.htm', 'https://o-site.spb.ru/_races/120519_velo/120519_split.htm']
     },
     {
         id: 'SPB_20120519_4',
@@ -593,7 +634,8 @@ let events2012 = [
         date: '2012-05-20',
         place: 'Колтуши',
         name: 'Российский Азимут ЛО',
-        res: 'https://o-site.spb.ru/_races/2012_RA-LO/120520-lo_res.zip',
+        res: ['https://o-site.spb.ru/_races/2012_RA-LO/120520-lo_res.zip', 'https://o-site.spb.ru/_races/2012_RA-LO/120520-lo_res_official.pdf'],
+        split: 'https://o-site.spb.ru/_races/2012_RA-LO/120520-lo-split.htm',
         video: 'https://www.youtube.com/watch?v=CMSe0LC4dG8',
         owner: 'SFSO_LO',
         o_site: '2012_RA-LO',
@@ -605,6 +647,7 @@ let events2012 = [
         place: 'Удельный парк',
         name: 'Российский Азимут СПб',
         res: 'https://o-site.spb.ru/_races/120520/120520_fam.htm',
+        split: 'https://o-site.spb.ru/_races/120520/120520_split.htm',
         owner: 'SFSO_SPB',
         o_site: '120520',
         bulletin: 'https://o-site.spb.ru/_races/120520/120520_info1.htm',
@@ -614,7 +657,8 @@ let events2012 = [
         id: 'SPB_20120523_1',
         date: '2012-05-23',
         name: 'Ориентир-4',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120523_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120523_res.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120523_split.htm',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -623,9 +667,9 @@ let events2012 = [
         id: 'SPB_20120524_1',
         date: '2012-05-24',
         name: 'Кубок команды 110%, 4 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120524_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120524_res.htm',
         start: 'CUP_110'
     },
     {
@@ -645,6 +689,7 @@ let events2012 = [
         name: 'Горный кросс-30',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/12052627/12052627_res.pdf',
+        split: 'https://o-site.spb.ru/_races/12052627/12052627_split-after-correction.htm',
         info: 'Чемпионат Санкт-Петербурга по рогейну/Горный Кросс - 30',
         start: 'GORNY_CROSS',
         o_site: '12052627',
@@ -656,7 +701,8 @@ let events2012 = [
         name: 'Первенство СПб среди обучающихся',
         start: 'SPB_CHAMP',
         place: 'Пухтола гора',
-        res: 'https://o-site.spb.ru/_races/120527/120527_res.htm',
+        res: ['https://o-site.spb.ru/_races/120527/120527_res.htm', 'https://o-site.spb.ru/_races/120527/120527_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120527/120527_split.htm',
         o_site: '120527',
         bulletin: 'https://o-site.spb.ru/_races/120527/120527_info3.htm',
         map: 'pukhtolova_gora_2009'
@@ -665,7 +711,8 @@ let events2012 = [
         id: 'SPB_20120530_1',
         date: '2012-05-30',
         name: 'Ориентир-5',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120530_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120530_res.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120530_split.htm',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -674,9 +721,9 @@ let events2012 = [
         id: 'SPB_20120531_1',
         date: '2012-05-31',
         name: 'Кубок команды 110%, 5 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120531_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120531_res.htm',
         start: 'CUP_110'
     },
     {
@@ -685,7 +732,14 @@ let events2012 = [
         place: 'парк Ново-Знаменка',
         name: 'Чемпионат и Первенство СПб, спринт',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/120602/120602_res1.htm',
+        res: [
+            'https://o-site.spb.ru/_races/120602/120602_res1.htm',
+            'https://o-site.spb.ru/_races/120602/120602_res_fin_.pdf',
+            'https://o-site.spb.ru/_races/120602/120602_res_.pdf',
+            'https://o-site.spb.ru/_races/120602/120602_res2.htm',
+            'https://o-site.spb.ru/_races/120602/120602_summa.pdf'
+        ],
+        split: ['https://o-site.spb.ru/_races/120602/120602_split_1.htm', 'https://o-site.spb.ru/_races/120602/120602_split_2.htm'],
         o_site: '120602',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#108',
         bulletin: 'https://o-site.spb.ru/_races/120602/120602_info3.htm',
@@ -697,7 +751,8 @@ let events2012 = [
         place: 'Токсово',
         name: 'Чемпионат и Первенство СПб, эстафета',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/120603/120603_res.htm',
+        res: ['https://o-site.spb.ru/_races/120603/120603_res.htm', 'https://o-site.spb.ru/_races/120603/120603_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120603/120603_split.htm',
         o_site: '120603',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#107',
         bulletin: 'https://o-site.spb.ru/_races/120603/120603_info2.pdf',
@@ -707,9 +762,9 @@ let events2012 = [
         id: 'SPB_20120607_1',
         date: '2012-06-07',
         name: 'Кубок команды 110%, 6 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120607_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120607_res.htm',
         start: 'CUP_110'
     },
     {
@@ -718,7 +773,8 @@ let events2012 = [
         place: 'Лемболово',
         name: 'Чемпионат и Первенство СПб, лонг',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/120610/120610_res.htm',
+        res: ['https://o-site.spb.ru/_races/120610/120610_res.htm', 'https://o-site.spb.ru/_races/120610/120610_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120610/120610_split.htm',
         o_site: '120610',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#109',
         bulletin: 'https://o-site.spb.ru/_races/120610/120610_info3.pdf',
@@ -742,7 +798,13 @@ let events2012 = [
         endDate: '2012-06-17',
         place: 'Первомайское',
         name: 'Невский Азимут',
-        res: 'https://o-site.spb.ru/_races/12061517_NA/120615_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/12061517_NA/120615_res.htm',
+            'https://o-site.spb.ru/_races/12061517_NA/120616_res.htm',
+            'https://o-site.spb.ru/_races/12061517_NA/120617_res_gand.htm',
+            'https://o-site.spb.ru/_races/12061517_NA/120617_res_ut.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/12061517_NA/120615_split.htm', 'https://o-site.spb.ru/_races/12061517_NA/120616_split.htm'],
         info: 'XXII многодневные соревнования «Невский Азимут»',
         start: 'NA',
         o_site: '12061517_NA',
@@ -755,7 +817,15 @@ let events2012 = [
         endDate: '2012-06-24',
         place: 'Первомайское',
         name: 'Фестиваль «Белые Ночи-2012»',
-        res: 'https://o-site.spb.ru/_races/12061924/fest-1day.htm',
+        res: ['https://o-site.spb.ru/_races/12061924/fest-res-official.zip', 'https://o-site.spb.ru/_races/12061924/fest-summ.zip'],
+        split: [
+            'https://o-site.spb.ru/_races/12061924/fest-1day.htm',
+            'https://o-site.spb.ru/_races/12061924/fest-2day.htm',
+            'https://o-site.spb.ru/_races/12061924/fest-3day.htm',
+            'https://o-site.spb.ru/_races/12061924/fest-4day.htm',
+            'https://o-site.spb.ru/_races/12061924/fest-5day.htm',
+            'https://o-site.spb.ru/_races/12061924/fest-6day.htm'
+        ],
         start: ['WN','YM'],
         o_site: '12061924',
         rg: {
@@ -827,8 +897,8 @@ let events2012 = [
         date: '2012-07-15',
         place: 'Воейково',
         name: 'Кубок Яркого Мира 2012, 3 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120715_split.htm',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120715_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#116',
         start: 'YM_CUP',
         map: 'voejkovo_2009'
@@ -862,9 +932,14 @@ let events2012 = [
         res: [
             'http://rrc2012.rogaining.ru/results/results24.htm',
             'http://rrc2012.rogaining.ru/results/results8k.htm',
-            'http://rrc2012.rogaining.ru/results/splits/results24_s.htm',
             'http://rrc2012.rogaining.ru/results/stat_controls.htm',
-            'http://rrc2012.rogaining.ru/results/teamresult_0.htm'
+            'http://rrc2012.rogaining.ru/results/teamresult_0.htm',
+            'https://rrc2012.rogaining.ru/results/results3.htm'
+        ],
+        split: [
+            'http://rrc2012.rogaining.ru/results/splits/results24_s.htm',
+            'https://rrc2012.rogaining.ru/results/splits/results8k_s.htm',
+            'https://rrc2012.rogaining.ru/results/splits/results3_s.htm'
         ],
         maps: ['http://rrc2012.rogaining.ru/download/9rrc_map.jpg'],
         photo: [
@@ -885,8 +960,8 @@ let events2012 = [
         date: '2012-07-22',
         place: 'Токсово, оз. Светлое',
         name: 'Кузьмоловские вожди',
-        res: 'https://o-site.spb.ru/_races/120722/120722_res.htm',
-        o_site: '120722'
+        o_site: '120722',
+        split: 'https://o-site.spb.ru/_races/120722/120722_res.htm'
     },
     {
         id: 'SPB_20120728_1',
@@ -897,6 +972,7 @@ let events2012 = [
         start: 'TRI_O_TLON',
         type: 'MULTI',
         res: 'https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip',
+        split: ['https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip', 'https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_split.zip'],
         photo: 'http://o-site.spb.ru/gallery.php?id=gallery_TOT2012_IS',
         info: 'Старейшая мультиспортивная гонка в России: в 2012-м году исполнится 10 лет со дня первого Три-О-Тлона, состоявшегося в августе 2002-го года. Классическая мультигонка по набору дисциплин: треккинг, велоориентирование, байдарка, верёвочные этапы. Нас поддерживают: Альпина Спортивная Линия Red Fox & Inov8 Яркий Мир SkiTent Спортсистем Альпиндустрия Эксперты Приключений Информационная поддержка: O-site x-race.info adventureraces.ru carabin.ru',
         o_site: 'tri-o-tlon-2012',
@@ -908,7 +984,8 @@ let events2012 = [
         date: '2012-08-05',
         name: 'Ориентир-6',
         start: 'ORIENTIR',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120805_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120805_res.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120805_split.htm',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
     },
@@ -917,8 +994,8 @@ let events2012 = [
         date: '2012-08-11',
         place: 'Ягодное',
         name: 'Кубок Яркого Мира 2012, 4 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120811_split.htm',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120811_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#118',
         start: 'YM_CUP'
     },
@@ -927,8 +1004,8 @@ let events2012 = [
         date: '2012-08-12',
         place: 'Ягодное',
         name: 'Кубок Яркого Мира 2012, 5 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120812_split.htm',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120812_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#119',
         start: 'YM_CUP'
     },
@@ -937,7 +1014,8 @@ let events2012 = [
         date: '2012-08-19',
         name: 'Ориентир-7',
         start: 'ORIENTIR',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120819_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120819_res.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120819_split.htm',
         o_site: '120325_Or',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#120',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
@@ -948,7 +1026,7 @@ let events2012 = [
         place: 'Токсово',
         name: 'РОГЕЙН-110',
         type: 'ROGAINE',
-        res: 'https://o-site.spb.ru/_races/120825/120825_res.pdf',
+        res: ['https://o-site.spb.ru/_races/120825/120825_res.pdf', 'https://o-site.spb.ru/_races/120825/120825_split.htm'],
         start: 'ROGAINE_110',
         o_site: '120825',
         bulletin: 'https://o-site.spb.ru/_races/120825/120825_info2.pdf'
@@ -978,8 +1056,8 @@ let events2012 = [
         date: '2012-09-01',
         place: 'оз Пасторское',
         name: 'Кубок Яркого Мира 2012, 6 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120901_split.htm',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120901_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#122',
         start: 'YM_CUP',
         map: 'pastorskoe_mednoe_2009'
@@ -989,8 +1067,8 @@ let events2012 = [
         date: '2012-09-02',
         place: 'оз Пасторское',
         name: 'Кубок Яркого Мира 2012, 7 этап',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/120902_split.htm',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/120902_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#123',
         start: 'YM_CUP',
         map: 'pastorskoe_mednoe_2009'
@@ -999,7 +1077,8 @@ let events2012 = [
         id: 'SPB_20120905_1',
         date: '2012-09-05',
         name: 'Ориентир-8',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120905_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120905_res.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120905_split.htm',
         start: 'ORIENTIR',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
@@ -1018,7 +1097,8 @@ let events2012 = [
         place: 'Орехово',
         name: 'Чемпионат и Первенство СПб Общий старт',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/120909/120909_res_all.htm',
+        res: ['https://o-site.spb.ru/_races/120909/120909_res_all.htm', 'https://o-site.spb.ru/_races/120909/120909_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/120909/120909_split_all.htm',
         o_site: '120909',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#124',
         bulletin: 'https://o-site.spb.ru/_races/120909/120909_info4.htm',
@@ -1028,7 +1108,8 @@ let events2012 = [
         id: 'SPB_20120912_1',
         date: '2012-09-12',
         name: 'Ориентир-9',
-        res: 'http://o-site.spb.ru/_races/120325_Or/120912_split.htm',
+        res: 'http://o-site.spb.ru/_races/120325_Or/120912_res.htm',
+        split: 'http://o-site.spb.ru/_races/120325_Or/120912_split.htm',
         start: 'ORIENTIR',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
@@ -1037,9 +1118,9 @@ let events2012 = [
         id: 'SPB_20120913_1',
         date: '2012-09-13',
         name: 'Кубок команды 110%, 7 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120913_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120913_res.htm',
         start: 'CUP_110'
     },
     {
@@ -1048,6 +1129,7 @@ let events2012 = [
         place: 'Лемболово',
         name: 'Золотые кольца',
         res: 'https://o-site.spb.ru/_races/120915_ZK/120915_res.htm',
+        split: 'https://o-site.spb.ru/_races/120915_ZK/120915_split.htm',
         info: 'Золотые кольца (Свадебные). Традиционные командные соревнования семейных пар и пар по интересам.',
         start: 'WEDDING',
         o_site: '120915_ZK',
@@ -1061,7 +1143,12 @@ let events2012 = [
         name: 'Чемпионат СПб по велоориентированию',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/120915/120915_res_midl.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/120915/120915_res_midl.pdf',
+            'https://o-site.spb.ru/_races/120915/120915_res_sprint.htm',
+            'https://o-site.spb.ru/_races/120915/120915_res_sprint.pdf'
+        ],
+        split: 'https://o-site.spb.ru/_races/120915/120915_split_sprint.htm',
         o_site: '120915',
         rg: {
             'спринт': 'https://o-site.spb.ru/cgi-bin/rg2.php#125',
@@ -1086,6 +1173,7 @@ let events2012 = [
         name: 'Открытое п-во КСО Азимут',
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/120916_Az/120916_res.htm',
+        split: 'https://o-site.spb.ru/_races/120916_Az/120916_split.htm',
         logo: 'azimut.gif',
         o_site: '120916_Az',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#127',
@@ -1106,8 +1194,8 @@ let events2012 = [
         id: 'SPB_20120919_1',
         date: '2012-09-19',
         place: 'ул Сикейроса',
+        split: 'http://o-site.spb.ru/_races/121013/120919_split.htm',
         name: 'Sprint Tour Spb',
-        res: 'http://o-site.spb.ru/_races/121013/120919_split.htm',
         start: 'SPRINT_TOUR',
         map: 'school_101_2011'
     },
@@ -1115,9 +1203,9 @@ let events2012 = [
         id: 'SPB_20120920_1',
         date: '2012-09-20',
         name: 'Кубок команды 110%, 8 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120920_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120920_res.htm',
         start: 'CUP_110'
     },
     {
@@ -1127,6 +1215,12 @@ let events2012 = [
         name: 'Критериум-26',
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/120922_Cr/120922_res.xls',
+        split: [
+            'https://o-site.spb.ru/_races/120922_Cr/120922_split1.htm',
+            'https://o-site.spb.ru/_races/120922_Cr/120922_split2.htm',
+            'https://o-site.spb.ru/_races/120922_Cr/120922_split3.htm',
+            'https://o-site.spb.ru/_races/120922_Cr/120922_split4.htm'
+        ],
         info: 'Традиционные соревнования по ориентированию в заданном направлении по спец. правилам (дистанция в виде суммы ннескольких коротких петель).',
         o_site: '120922_Cr',
         bulletin: 'https://o-site.spb.ru/_races/120922_Cr/120922_info.htm'
@@ -1137,6 +1231,7 @@ let events2012 = [
         name: 'Открытое Пер-во Калининского р-на',
         place: 'шк №156',
         res: 'https://o-site.spb.ru/_races/120922/120922_res.htm',
+        split: 'https://o-site.spb.ru/_races/120922/120922_split.htm',
         o_site: '120922',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#128',
         bulletin: 'https://o-site.spb.ru/_races/120922/120922_info2.htm',
@@ -1148,6 +1243,7 @@ let events2012 = [
         place: 'Симагино-Огоньки',
         name: 'Классика Белых Ночей',
         res: 'https://o-site.spb.ru/_races/120923/120923_res.htm',
+        split: 'https://o-site.spb.ru/_races/120923/120923_split.htm',
         owner: 'WN',
         o_site: '120923',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#129',
@@ -1157,7 +1253,8 @@ let events2012 = [
         id: 'SPB_20120926_1',
         date: '2012-09-26',
         name: 'Sprint Tour SPb, 2 этап',
-        res: 'http://o-site.spb.ru/_races/121013/120926_split.htm',
+        res: 'http://o-site.spb.ru/_races/121013/120926_res.htm',
+        split: 'http://o-site.spb.ru/_races/121013/120926_split.htm',
         o_site: '121013',
         start: 'SPRINT_TOUR'
     },
@@ -1173,9 +1270,9 @@ let events2012 = [
         id: 'SPB_20120927_2',
         date: '2012-09-27',
         name: 'Кубок команды 110%, 9 этап',
-        res: 'http://o-site.spb.ru/_races/121025/120927_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/120927_res.htm',
         start: 'CUP_110'
     },
     {
@@ -1196,7 +1293,8 @@ let events2012 = [
         place: 'Орехово',
         name: 'Чемпионат и Первенство Ленинградской области',
         start: 'LO_CHAMP',
-        res: 'https://o-site.spb.ru/_races/12092829/120929_res.pdf',
+        res: ['https://o-site.spb.ru/_races/12092829/120929_res.pdf', 'https://o-site.spb.ru/_races/12092829/120930_res.pdf'],
+        split: ['https://o-site.spb.ru/_races/12092829/120929_split1.htm', 'https://o-site.spb.ru/_races/12092829/120930_split.htm'],
         o_site: '12092829',
         bulletin: 'https://o-site.spb.ru/_races/12092829/12092930_info.pdf',
         map: 'orekhovo_rakitinskoe_2004'
@@ -1238,7 +1336,8 @@ let events2012 = [
         place: 'Зеркальный, оз Тарасовское',
         name: 'Чемпионат СПб - марафон, Марафон На Холмах Яппиля',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/120930/120930_res.htm',
+        res: ['https://o-site.spb.ru/_races/120930/120930_res.htm', 'https://o-site.spb.ru/_races/120930/120930_rez.pdf'],
+        split: 'https://o-site.spb.ru/_races/120930/120930_split.htm',
         o_site: '120930',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#130',
         o_gps: {
@@ -1252,7 +1351,8 @@ let events2012 = [
         id: 'SPB_20121003_1',
         date: '2012-10-03',
         name: 'Sprint Tour SPb, 3 этап',
-        res: 'http://o-site.spb.ru/_races/121013/121003_split.htm',
+        res: 'http://o-site.spb.ru/_races/121013/121003_res.htm',
+        split: 'http://o-site.spb.ru/_races/121013/121003_split.htm',
         o_site: '121013',
         start: 'SPRINT_TOUR'
     },
@@ -1260,9 +1360,9 @@ let events2012 = [
         id: 'SPB_20121004_1',
         date: '2012-10-04',
         name: 'Кубок команды 110%, 10 этап',
-        res: 'http://o-site.spb.ru/_races/121025/121004_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/121004_res.htm',
         start: 'CUP_110'
     },
     {
@@ -1282,11 +1382,11 @@ let events2012 = [
         place: 'Зеленогорск, Рощино',
         map: 'zelenogorsk_gk_2009',
         type: 'ROGAINE',
-        res: 'https://o-site.spb.ru/_races/121006GK/121006GK_res.zip',
         fmt: '6, 3',
         start: 'GORNY_CROSS',
         o_site: '121006GK',
-        bulletin: 'https://o-site.spb.ru/_races/121006GK/GK121006_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/121006GK/GK121006_info.pdf',
+        split: 'https://o-site.spb.ru/_races/121006GK/121006GK_res.zip'
     },
     {
         id: 'SPB_20121007_1',
@@ -1294,7 +1394,8 @@ let events2012 = [
         place: 'Ильичёво, 103-я высота',
         name: 'Чемпионат и Первенство СПб, средняя дистанция',
         start: 'SPB_CHAMP',
-        res: 'https://o-site.spb.ru/_races/121007/121007_split.htm',
+        res: 'https://o-site.spb.ru/_races/121007/121007_prot.pdf',
+        split: 'https://o-site.spb.ru/_races/121007/121007_split.htm',
         video: 'http://youtu.be/o9hg5vGSgjI',
         o_site: '121007',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#131',
@@ -1307,6 +1408,7 @@ let events2012 = [
         place: 'ГОУ СОШ #339, ул Дыбенко, 12-2',
         name: 'Кубок школьного двора',
         res: 'https://o-site.spb.ru/_races/121011/121011_res.htm',
+        split: 'https://o-site.spb.ru/_races/121011/121011_split.htm',
         o_site: '121011',
         bulletin: 'https://o-site.spb.ru/_races/121011/121011_info.htm',
         maps: [
@@ -1317,9 +1419,9 @@ let events2012 = [
         id: 'SPB_20121011_2',
         date: '2012-10-11',
         name: 'Кубок команды 110%, 11 этап',
-        res: 'http://o-site.spb.ru/_races/121025/121011_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/121011_res.htm',
         start: 'CUP_110'
     },
     {
@@ -1328,6 +1430,7 @@ let events2012 = [
         name: 'Памяти Николая Иванова',
         place: 'Токсово',
         res: 'https://o-site.spb.ru/_races/121012/121012_res.htm',
+        split: 'https://o-site.spb.ru/_races/121012/121012_split.htm',
         o_site: '121012',
         bulletin: 'https://o-site.spb.ru/_races/121012/121012_info.pdf'
     },
@@ -1337,7 +1440,8 @@ let events2012 = [
         name: 'Sprint Tour Spb',
         place: 'Литейный пр',
         link: 'https://swann74.livejournal.com/49881.html',
-        res: 'http://o-site.spb.ru/_races/121013/121013_split.xls',
+        res: 'http://o-site.spb.ru/_races/121013/121013_res.htm',
+        split: 'http://o-site.spb.ru/_races/121013/121013_split.xls',
         start: 'SPRINT_TOUR',
         o_site: '121013'
     },
@@ -1348,6 +1452,7 @@ let events2012 = [
         place: 'Лемболово',
         name: 'Ночные соревнования памяти А.Окинчица',
         res: 'https://o-site.spb.ru/_races/121013_Ok/121014_res.htm',
+        split: 'https://o-site.spb.ru/_races/121013_Ok/121014_split.htm',
         info: 'XLI НОЧНЫЕ СОРЕВНОВАНИЯ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ ТУРИСТОВ САНКТ-ПЕТЕРБУРГА И ЛЕНИНГРАДСКОЙ ОБЛАСТИ ПАМЯТИ АНАТОЛИЯ ОКИНЧИЦА',
         start: 'OKINCHITSA',
         o_site: '121013_Ok',
@@ -1360,6 +1465,7 @@ let events2012 = [
         place: 'парк Академика Сахарова',
         name: 'Первенство учащихся Калининского района по парковому ориентированию',
         res: 'https://o-site.spb.ru/_races/121017/121017_res.htm',
+        split: 'https://o-site.spb.ru/_races/121017/121017_split.htm',
         info: 'Старт соревнований открытый – с 14.15 до 16.30 ориентирование по выбору. Дополнительно введена группа (OPEN) для участников не вошедших в положение. Для данных соревнований нарисована новая карта парка Академика Сахарова.',
         o_site: '121017',
         map: 'sakharova_2015'
@@ -1368,9 +1474,9 @@ let events2012 = [
         id: 'SPB_20121018_1',
         date: '2012-10-18',
         name: 'Кубок команды 110%, 12 этап',
-        res: 'http://o-site.spb.ru/_races/121025/121018_res.htm',
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: 'http://o-site.spb.ru/_races/121025/121018_res.htm',
         start: 'CUP_110'
     },
     {
@@ -1380,7 +1486,8 @@ let events2012 = [
         place: 'Выборг',
         name: 'Золотая Осень',
         link: 'https://swann74.livejournal.com/50643.html',
-        res: 'https://o-site.spb.ru/_races/12102021/121020_res.htm',
+        res: ['https://o-site.spb.ru/_races/12102021/121020_res.htm', 'https://o-site.spb.ru/_races/12102021/121021_res.htm'],
+        split: ['https://o-site.spb.ru/_races/12102021/121020_split.htm', 'https://o-site.spb.ru/_races/12102021/121021_split.htm'],
         video: 'https://www.youtube.com/watch?v=ONRgfh2ptn0',
         owner: 'VYBORG',
         o_site: '12102021',
@@ -1394,10 +1501,14 @@ let events2012 = [
         date: '2012-10-25',
         name: 'Кубок команды 110%, 13 этап',
         place: 'Кавголово',
-        res: 'http://o-site.spb.ru/_races/121025/120419_res.htm',
         start: 'CUP_110',
         o_site: '121025',
-        bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
+        split: [
+            'http://o-site.spb.ru/_races/121025/120419_res.htm',
+            'https://o-site.spb.ru/_races/121025/121025_split.htm',
+            'https://o-site.spb.ru/_races/121025/121025_res.htm'
+        ]
     },
     {
         id: 'SPB_20121027_1',
@@ -1406,6 +1517,7 @@ let events2012 = [
         name: 'Петербургская осень',
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/121027_Az/121027_res.htm',
+        split: 'https://o-site.spb.ru/_races/121027_Az/121027_split.htm',
         o_site: '121027_Az',
         bulletin: 'https://o-site.spb.ru/_races/121027_Az/121027_info2.htm',
         start: 'SPB_AUTUMN'
@@ -1416,6 +1528,7 @@ let events2012 = [
         place: 'Осиновая Роща',
         name: 'ХЭЛОУИН',
         res: 'https://o-site.spb.ru/_races/121027/121027_res.htm',
+        split: 'https://o-site.spb.ru/_races/121027/121027_split.htm',
         info: 'Цели и задачи: поднятие креативности у судей и участников, создание положительного настроя на восстановительный период после тяжёлого летнего сезона, борьба с тёмными силами, суевериями и мракобесиями, за спортивный образ жизни в ночных условиях.',
         o_site: '121027',
         bulletin: 'https://o-site.spb.ru/_races/121027/121027_info2.htm',
@@ -1426,9 +1539,9 @@ let events2012 = [
         date: '2012-10-28',
         name: 'Кубок Яркого Мира 2012',
         place: 'Первомайское, Тайвань',
-        res: 'http://www.o-site.spb.ru/_races/2012CupYM/121028_split.htm',
         start: 'YM_CUP',
         o_site: '2012CupYM',
+        split: 'http://www.o-site.spb.ru/_races/2012CupYM/121028_split.htm',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#135',
         map: 'pervomayskoe_2021'
     },
@@ -1437,7 +1550,8 @@ let events2012 = [
         date: '2012-10-28',
         place: 'Щеглово',
         name: 'Соревнования Памяти Димы Лисового',
-        res: 'https://o-site.spb.ru/_races/121028_/121028_OR_res.htm',
+        res: ['https://o-site.spb.ru/_races/121028_/121028_OR_res.htm', 'https://o-site.spb.ru/_races/121028_/121028_TUR_res.htm'],
+        split: ['https://o-site.spb.ru/_races/121028_/121028_OR_split.htm', 'https://o-site.spb.ru/_races/121028_/121028_TUR_split.htm'],
         o_site: '121028_',
         map: 'scheglovo_1987'
     },
@@ -1478,6 +1592,7 @@ let events2012 = [
         name: 'Осенний марафон',
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/121103_Az/121103_res.htm',
+        split: 'https://o-site.spb.ru/_races/121103_Az/121103_split.htm',
         info: 'Традиционный осенний старт КСО "Азимут" на удлинённой дистанции',
         o_site: '121103_Az',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#136',
@@ -1491,7 +1606,8 @@ let events2012 = [
         place: 'Мичуринское',
         name: 'Чемпионат и Первенство ЛО',
         start: 'LO_CHAMP',
-        res: 'https://o-site.spb.ru/_races/12110405/121104_split.htm',
+        res: 'https://o-site.spb.ru/_races/12110405/12110405_res_official.zip',
+        split: ['https://o-site.spb.ru/_races/12110405/121104_split.htm', 'https://o-site.spb.ru/_races/12110405/121105_split.htm'],
         o_site: '12110405',
         bulletin: 'https://o-site.spb.ru/_races/12110405/12110405_info.htm'
     },
@@ -1502,6 +1618,7 @@ let events2012 = [
         place: 'Мичуринское',
         name: 'УТС в Мечте',
         res: 'https://o-site.spb.ru/_races/12110411/URS_res.zip',
+        split: 'https://o-site.spb.ru/_races/12110411/URS_res.zip',
         o_site: '12110411',
         bulletin: 'https://o-site.spb.ru/_races/12110411/12110411_info.htm'
     },
@@ -1521,6 +1638,7 @@ let events2012 = [
         name: 'Соревнования по велоориентированию памяти Бориса Панкратьева',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/121110_MTBO/121110_res.htm',
+        split: 'https://o-site.spb.ru/_races/121110_MTBO/121110_split.htm',
         o_site: '121110_MTBO',
         map: 'lembolovo_russia_2007'
     },
@@ -1530,7 +1648,8 @@ let events2012 = [
         place: 'Пискаревский парк',
         name: 'Кубок СПб по парковому ориентированию «Снежная Тропа», 1 этап',
         start: 'SNOW_WAY',
-        res: 'http://o-site.spb.ru/_races/121118_tropa/121118_SPLIT.htm',
+        res: 'http://o-site.spb.ru/_races/121118_tropa/121118_res_2.pdf',
+        split: 'http://o-site.spb.ru/_races/121118_tropa/121118_SPLIT.htm',
         o_site: '121118_tropa',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#137',
         bulletin: 'https://o-site.spb.ru/_races/121118_tropa/130317_info_3.html',
@@ -1544,6 +1663,7 @@ let events2012 = [
         name: 'Горный кросс-33',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/121124/121124_res.zip',
+        split: 'https://o-site.spb.ru/_races/121124/121124_split.htm',
         start: 'GORNY_CROSS',
         o_site: '121124',
         bulletin: 'https://o-site.spb.ru/_races/121124/121124_info3.pdf'
@@ -1553,7 +1673,8 @@ let events2012 = [
         date: '2012-11-25',
         place: 'Сосновка',
         name: 'Ориентир НатАлка',
-        res: 'https://o-site.spb.ru/_races/120325_Or/121125_split_.htm',
+        res: 'https://o-site.spb.ru/_races/120325_Or/121125_res_.htm',
+        split: 'https://o-site.spb.ru/_races/120325_Or/121125_split_.htm',
         o_site: '120325_Or',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#138',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
@@ -1566,8 +1687,8 @@ let events2012 = [
         place: 'Токсово',
         name: 'Всеволожская тропа, 1 этап',
         start: 'VSEVOLOZHSK_WAY',
-        res: 'http://www.o-site.spb.ru/_races/130407/121125_res1.pdf',
-        o_site: '130407'
+        o_site: '130407',
+        split: 'http://www.o-site.spb.ru/_races/130407/121125_res1.pdf'
     },
     {
         id: 'SPB_20121208_1',
@@ -1583,7 +1704,8 @@ let events2012 = [
         place: 'Парк Муринский',
         name: 'Кубок СПб по парковому ориентированию «Снежная Тропа», 2 этап',
         start: 'SNOW_WAY',
-        res: 'http://o-site.spb.ru/_races/121118_tropa/121209_split.htm',
+        res: 'http://o-site.spb.ru/_races/121118_tropa/121209_res2.pdf',
+        split: 'http://o-site.spb.ru/_races/121118_tropa/121209_split.htm',
         o_site: '121118_tropa',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#139',
         o_gps: 15,
@@ -1608,6 +1730,7 @@ let events2012 = [
         place: 'Рощино',
         publish: 'https://o-site.spb.ru/race.php?id=121216_2',
         res: 'https://o-site.spb.ru/_races/121216_2/121216_res.htm',
+        split: 'https://o-site.spb.ru/_races/121216_2/121216_split.htm',
         o_site: '121216_2',
         bulletin: 'https://o-site.spb.ru/_races/121216_2/20121216%20info_2.htm',
         maps: [
@@ -1620,7 +1743,8 @@ let events2012 = [
         place: 'Невская Дубровка',
         name: 'Всеволожская тропа, 2 этап',
         start: 'VSEVOLOZHSK_WAY',
-        res: 'http://www.o-site.spb.ru/_races/130407/121216_split.htm',
+        res: 'http://www.o-site.spb.ru/_races/130407/121216_res.htm',
+        split: 'http://www.o-site.spb.ru/_races/130407/121216_split.htm',
         o_site: '130407',
         map: 'nevskaya_dubrovka_2003'
     },
@@ -1649,9 +1773,9 @@ let events2012 = [
         date: '2012-12-23',
         place: 'Всеволожск',
         name: 'Приз Деда Мороза',
-        res: 'https://o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm',
         o_site: '121223_DMP',
         bulletin: 'https://o-site.spb.ru/_races/121223_DMP/121223_info.pdf',
+        split: 'https://o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm',
         map: 'vsevolozhsk_rumbolovo_2014'
     }
 ];

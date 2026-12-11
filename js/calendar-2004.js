@@ -142,9 +142,9 @@ let events2004 = [
         place: 'Кавголово',
         name: 'Гонка ориентировщиков',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/040703/O-Gonka.html',
         info: 'Мужская дистанция 26 км ( 5 кругов по лыжной трассе ). Женская дистанция 10.4 км ( 2 круга).',
         o_site: '040703',
+        split: 'https://o-site.spb.ru/_races/040703/O-Gonka.html',
         map: 'kavgolovo_2004'
     },
     {
@@ -200,11 +200,11 @@ let events2004 = [
         date: '2004-09-05',
         place: '69км, Чёрный лес',
         name: 'Кубок Яркий Мир, 4 этап',
-        res: 'https://o-site.spb.ru/_races/040905/4e-split.zip',
         info: 'Возрастные группы: МЖ 10 12 14 16 40 50 60 Ж21 М21а М21б',
         fmt: 'средняя дистанция',
         start: 'YM_CUP',
         o_site: '040905',
+        split: 'https://o-site.spb.ru/_races/040905/4e-split.zip',
         map: 'sosnovo_black_forest_1986'
     },
     {

@@ -52,7 +52,8 @@ let events2007 = [
         place: 'Сосновая поляна',
         name: 'Снежная тропа, 4 этап',
         start: 'SNOW_WAY',
-        res: 'https://o-site.spb.ru/_races/070121/result.zip',
+        res: 'https://o-site.spb.ru/_races/070121/tropa_sum4et.zip',
+        split: 'https://o-site.spb.ru/_races/070121/result.zip',
         info: 'Многоэтапные соревнования по парковому ориентированию бегом на заснеженном грунте.',
         o_site: '070121',
         bulletin: 'https://o-site.spb.ru/_races/070121/info.htm',
@@ -89,10 +90,10 @@ let events2007 = [
         place: 'Ильичёво',
         name: 'Кубок ОК Гольфстрим, 1 этап',
         type: 'SKI',
-        res: 'https://o-site.spb.ru/_races/070204/070204_res.zip',
         info: 'Зимнее первенство Комитета по образованию Санкт-Петербурга 2 день и Первенство «ОК Гольфстрим» (1 этап кубка ОК Гольфстрим»)',
         owner: 'GOLFSTREAM',
         o_site: '070204',
+        split: 'https://o-site.spb.ru/_races/070204/070204_res.zip',
         map: 'zelenogorsk_chernye_winter'
     },
     {
@@ -160,6 +161,7 @@ let events2007 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/070224/070224_res.htm',
+        split: 'https://o-site.spb.ru/_races/070224/070224_split.htm',
         info: 'Зимний чемпионат Санкт-Петербурга',
         o_site: '070224',
         bulletin: 'https://o-site.spb.ru/_races/070224/070224_info.htm',
@@ -173,6 +175,7 @@ let events2007 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/070225/070225_res.htm',
+        split: 'https://o-site.spb.ru/_races/070225/070225_split.htm',
         info: 'Зимний чемпионат Санкт-Петербурга',
         o_site: '070225',
         bulletin: 'https://o-site.spb.ru/_races/070224/070224_info.htm',
@@ -185,6 +188,7 @@ let events2007 = [
         name: 'Кубок ОК Гольфстрим, 4 этап',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/070304_GS/070304_res.zip',
+        split: 'https://o-site.spb.ru/_races/070304_GS/070304_res.zip',
         owner: 'GOLFSTREAM',
         o_site: '070304_GS'
     },
@@ -205,6 +209,7 @@ let events2007 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/070308/070308_res.htm',
+        split: 'https://o-site.spb.ru/_races/070308/070308_split.htm',
         o_site: '070308',
         bulletin: 'http://o-time.ru/images/all/info/chspb080307.htm',
         map: '2x2_2006_04_29'
@@ -216,6 +221,7 @@ let events2007 = [
         name: 'Первенство ВУЗов',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/070310/070310_res.zip',
+        split: 'https://o-site.spb.ru/_races/070310/070310_res.zip',
         o_site: '070310'
     },
     {
@@ -225,7 +231,7 @@ let events2007 = [
         fmt: 'заданное направление – удлиненная дистанция',
         name: 'Кубок ОК Гольфстрим, 5 этап',
         type: 'SKI',
-        res: 'http://sportsystem.ru/files/Golfstrim_11_03.rar',
+        res: ['http://sportsystem.ru/files/Golfstrim_11_03.rar', 'https://o-site.spb.ru/_races/070311/GS_sum.zip'],
         owner: 'GOLFSTREAM',
         o_site: '070311'
     },
@@ -263,7 +269,8 @@ let events2007 = [
         place: 'Павловский парк',
         name: 'Снежная Тропа, Финал',
         start: 'SNOW_WAY',
-        res: 'https://o-site.spb.ru/_races/070318/070318.zip',
+        res: 'https://o-site.spb.ru/_races/070318/tropa_summa.zip',
+        split: 'https://o-site.spb.ru/_races/070318/070318.zip',
         o_site: '070318',
         map: 'pavlovsk_2012'
     },
@@ -314,6 +321,7 @@ let events2007 = [
         place: 'Зеленогорск, Чёрные оз',
         name: 'Открытие Летнего Сезона',
         res: 'https://o-site.spb.ru/_races/070415_AZ/070415_AZ_result.zip',
+        split: 'https://o-site.spb.ru/_races/070415_AZ/070415_AZ_result.zip',
         info: 'Открытое первенство СДЮШОР Курортного р-на на приз Открытия летнего сезона',
         o_site: '070415_AZ',
         bulletin: 'https://o-site.spb.ru/_races/070415_AZ/070415_AZ_info2.htm',
@@ -364,6 +372,7 @@ let events2007 = [
         name: 'Открытие вело-О',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070421v/070421v_R.htm',
+        split: 'https://o-site.spb.ru/_races/070421v/070421v_Rs.htm',
         photo: 'http://photofile.ru/users/gns/2622143/',
         info: 'Открытие сезона 2007 года по вело ориентированию. Старт в 11:00. Группы М, Ж и МЖ-14. Укороченная дистанция средней сложности в заданном направлении.',
         o_site: '070421v',
@@ -375,6 +384,7 @@ let events2007 = [
         date: '2007-04-22',
         name: 'Кубок Яркого Мира, 1 этап',
         res: 'https://o-site.spb.ru/_races/070422/070422_res.zip',
+        split: 'https://o-site.spb.ru/_races/070422/070422_res.zip',
         info: 'Двенадцатые традиционные массовые многоэтапные соревнования по спортивному ориентированию на призы сети магазинов «Яркий Мир»',
         start: 'YM_CUP',
         o_site: '070422'
@@ -386,6 +396,7 @@ let events2007 = [
         name: 'MTBO SPb Cup #1',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070422v/070422v_R.htm',
+        split: 'https://o-site.spb.ru/_races/070422v/070422v_Rs.htm',
         info: 'Кубок по вело-О MTBO SPb Cup, 1 этап. Старт в 10:30. Группы М, Ж и МЖ-14. Укороченная дистанция простой сложности в заданном направлении.',
         o_site: '070422v',
         bulletin: 'https://o-site.spb.ru/_races/070422v/MTBO_SPb_Club-MTBO_SPb_Cup_1-2007.html'
@@ -415,8 +426,8 @@ let events2007 = [
         place: 'Шалово',
         name: 'Чемпионат и первенство ЛО, Кубок СЗФО',
         start: 'LO_CHAMP',
-        res: 'https://o-site.spb.ru/_races/070429_lo/may1.zip',
         o_site: '070429_lo',
+        split: 'https://o-site.spb.ru/_races/070429_lo/may1.zip',
         endDate: '2007-05-01',
         map: 'luga_omelchenko_2006'
     },
@@ -427,6 +438,7 @@ let events2007 = [
         name: 'MTBO SPb Cup #2',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070429v/070429v_r.htm',
+        split: 'https://o-site.spb.ru/_races/070429v/070429v_rs.htm',
         info: 'Кубок по вело-О MTBO SPb Cup, 2 этап. Старт в 11:00. Группы М, Ж и МЖ-14. Укороченная дистанция средней сложности в заданном направлении.',
         o_site: '070429v',
         bulletin: 'https://o-site.spb.ru/_races/070429v/MTBO_SPb_Cup_2-2007.html'
@@ -455,6 +467,7 @@ let events2007 = [
         name: 'День Победы',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070509v/070509vr.htm',
+        split: 'https://o-site.spb.ru/_races/070509v/070509vrs.htm',
         photo: 'http://photofile.ru/users/jb7/2674010/',
         info: 'Соревнования по вело-О. Старт в 10:30. Группы М, Ж и МЖ-14. Дистанция средней сложности в заданном направлении.',
         o_site: '070509v',
@@ -475,6 +488,7 @@ let events2007 = [
         place: 'Лемболово',
         name: 'Памяти Друзей',
         res: 'https://o-site.spb.ru/_races/070513/070513_results.zip',
+        split: 'https://o-site.spb.ru/_races/070513/070513_results.zip',
         o_site: '070513',
         map: 'lembolovo_2002',
         owner: 'AZIMUT'
@@ -504,6 +518,7 @@ let events2007 = [
         place: 'Зеленогорск',
         name: 'Лесной ландыш',
         res: 'https://o-site.spb.ru/_races/070519/070519_res.zip',
+        split: 'https://o-site.spb.ru/_races/070519/070519_res.zip',
         o_site: '070519',
         bulletin: 'https://o-site.spb.ru/_races/070519/070519_info2.htm'
     },
@@ -515,6 +530,7 @@ let events2007 = [
         name: 'Кубок СПб по вело-О, Middle',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070520v/mtbocup200507.htm',
+        split: 'https://o-site.spb.ru/_races/070520v/mtbocup200507s.htm',
         photo: 'http://photofile.ru/users/jb7/2711556/',
         info: 'Ориенирование на велосипеде. Старт в 11:30. Группы М, Ж и МЖ-14. Дистанция средней сложности в заданном направлении, средняя.',
         o_site: '070520v',
@@ -528,6 +544,7 @@ let events2007 = [
         name: 'Кубок СПб по вело-О, Long',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070519v/mtbocup190507.htm',
+        split: 'https://o-site.spb.ru/_races/070519v/mtbocup190507s.htm',
         info: 'Ориенирование на велосипеде. Старт в 11:30. Группы М, Ж и МЖ-14. Дистанция средней сложности в заданном направлении, длинная.',
         o_site: '070519v',
         bulletin: 'https://o-site.spb.ru/_races/070519v/MTBO_2007_SC1.html'
@@ -538,6 +555,7 @@ let events2007 = [
         place: 'Пискаревский парк',
         name: 'Российский Азимут',
         res: 'https://o-site.spb.ru/_races/070520/070520_results.zip',
+        split: 'https://o-site.spb.ru/_races/070520/070520_splits.zip',
         info: 'Всероссийские массовые соревнования по спортивному ориентированию',
         owner: 'SFSO_SPB',
         o_site: '070520',
@@ -583,7 +601,8 @@ let events2007 = [
         link: 'https://vk.com/bikeadventure',
         res: [
             'https://www.bikeadventure.ru/arhiv/arhiv-2007-1.php',
-            'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/ba2007.html'
+            'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/ba2007.html',
+            'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/ba2007i.html'
         ],
         start: 'BA',
         map: 'lebedevka_ba_2007',
@@ -593,10 +612,7 @@ let events2007 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/map_3.jpg',
             'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/map_4.jpg'
         ],
-        split: [
-            'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/ba2007s.html',
-            'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/ba2007i.html'
-        ],
+        split: 'https://www.bikeadventure.ru/upload/files/arhiv-2007-1/ba2007s.html',
     },
     {
         id: 'SPB_20070527_1',
@@ -623,6 +639,7 @@ let events2007 = [
         start: 'SPB_CHAMP',
         place: 'Белоостров',
         res: 'https://o-site.spb.ru/_races/070602/070602_results.htm',
+        split: 'https://o-site.spb.ru/_races/070602/070602_splits.htm',
         info: '49-й Чемпионат и Первенство СПб, эстафета',
         o_site: '070602'
     },
@@ -645,7 +662,8 @@ let events2007 = [
         name: 'Чемпионат СПб, лонг',
         start: 'SPB_CHAMP',
         place: 'Белоостров',
-        res: 'https://o-site.spb.ru/_races/070603/070603_osv.osv',
+        res: 'https://o-site.spb.ru/_races/070603/070603_results.htm',
+        split: ['https://o-site.spb.ru/_races/070603/070603_osv.osv', 'https://o-site.spb.ru/_races/070603/070603_splits.htm'],
         info: '49-й Чемпионат и Первенство СПб, кросс',
         o_site: '070603'
     },
@@ -678,7 +696,14 @@ let events2007 = [
         endDate: '2007-06-12',
         place: 'Петяярви',
         name: 'SPb-2-Open',
-        res: 'https://o-site.spb.ru/_races/070610_Spb2/spb2summ.htm',
+        res: [
+            'https://o-site.spb.ru/_races/070610_Spb2/spb2summ.htm',
+            'https://o-site.spb.ru/_races/070610_Spb2/070611choise_results.htm',
+            'https://o-site.spb.ru/_races/070610_Spb2/070611sprint_results.htm',
+            'https://o-site.spb.ru/_races/070610_Spb2/070612_results.htm',
+            'https://o-site.spb.ru/_races/070610_Spb2/0706spb2_results.zip'
+        ],
+        split: ['https://o-site.spb.ru/_races/070610_Spb2/070612_splits.htm', 'https://o-site.spb.ru/_races/070610_Spb2/0706spb2_results.zip'],
         info: 'Самая молодая из Питерских многодневок. Программа: 10 июня - Вечерний Тренировочный полигон. 11 июня - Две спринтерские дистанции (з.н. и выбор). 11 июня - Вечером суперспринтерские OFFroad эстафеты и дискотека. 12 июня - Классическая дистанция и Награждение. Специальные дистанции для детей от 3 до 7 лет. Каждый может выиграть ДжекПот - денежный приз за абсолютное первенство в своей возрастной группе!',
         o_site: '070610_Spb2'
     },
@@ -702,6 +727,7 @@ let events2007 = [
         place: 'Ягодное',
         name: 'Яркий Мир 2007',
         res: 'https://o-site.spb.ru/_races/070618_YM/YM2007_res.zip',
+        split: 'https://o-site.spb.ru/_races/070618_YM/070618_YM_splits.zip',
         info: 'Традиционная многодневка на призы сети фотомагазинов Яркий Мир',
         start: 'YM',
         o_site: '070618_YM'
@@ -712,6 +738,7 @@ let events2007 = [
         place: 'Лосево',
         name: 'Карельские Скалы',
         res: 'https://o-site.spb.ru/_races/070626_KS/KS_res.zip',
+        split: 'https://o-site.spb.ru/_races/070626_KS/KS_split.zip',
         info: 'Одна из самых интересных и качественных многодневок в России.',
         start: 'KS',
         o_site: '070626_KS',
@@ -726,6 +753,7 @@ let events2007 = [
         place: 'Мичуринское',
         name: 'Белые Ночи',
         res: 'https://o-site.spb.ru/_races/070629_WN/w-n2007.zip',
+        split: 'https://o-site.spb.ru/_races/070629_WN/w-n2007.zip',
         info: '37-е издание старейшей многодневки',
         start: ['WN','YM'],
         o_site: '070629_WN',
@@ -737,6 +765,7 @@ let events2007 = [
         place: 'Орехово',
         name: 'Кубок Яркого Мира, 3 этап',
         res: 'https://o-site.spb.ru/_races/070708/070708_res.zip',
+        split: 'https://o-site.spb.ru/_races/070708/070708_res.zip',
         start: 'YM_CUP',
         o_site: '070708',
         map: 'orekhovo_rakitinskoe_2004',
@@ -750,6 +779,7 @@ let events2007 = [
         start: 'SPB_CHAMP',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070721v/070721v_rez.html',
+        split: 'https://o-site.spb.ru/_races/070721v/070721v_spl.html',
         info: 'Ориенирование на велосипеде. Старт в 11:30. Группы МЖЭ, МЖН и МЖ-14. Дистанция средней сложности в заданном направлении, средняя. Приглашаем всех в увлекательное путешествие.',
         o_site: '070721v',
         bulletin: 'https://o-site.spb.ru/_races/070721v/MTBO_SPb_Ch1-2007.html'
@@ -773,6 +803,7 @@ let events2007 = [
         start: 'SPB_CHAMP',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070722v/070722v_rez.html',
+        split: 'https://o-site.spb.ru/_races/070722v/070722v_spl.html',
         info: 'Ориенирование на велосипеде. Старт в 11:30. Группы МЖЭ, МЖН и МЖ-14. Дистанция средней сложности в заданном направлении, спринт. Приглашаем всех в увлекательное путешествие.',
         o_site: '070722v',
         bulletin: 'https://o-site.spb.ru/_races/070722v/MTBO_SPb_Ch2-2007.html'
@@ -787,6 +818,7 @@ let events2007 = [
         type: 'MULTI',
         publish: 'https://o-site.spb.ru/race.php?id=tri-o-tlon-2007',
         res: 'https://o-site.spb.ru/_races/tri-o-tlon-2007/TOT2007_res.htm',
+        split: 'https://o-site.spb.ru/_races/tri-o-tlon-2007/TOT2007_split.zip',
         photo: 'http://o-site.spb.ru/gallery.php?id=gallery_TOT2007',
         info: 'Старейшая мультиспортивная гонка в России, в 2007-м году состоится уже 6-й Три-О-Тлон, который начал свою историю с 2002-го года. Победитель в номинации Самая качественная гонка 2005-го года согласно опросу, проведённому среди мультиспортсменов сайтом adventureraces.ru Согласно тому же опросу, двукратный победитель в номинации Лучший новый вид в мультиспорте (в 2004-м - болотинг, в 2005-м - пампасинг). Классическая гонка по набору дисциплин: треккинг, велосипед, байдарка, верёвочные этапы. Основная направленность гонки - навигация. Три дистанции - длинная, средняя и для начинающих. Участвуют команды из 2-х человек любого пола.',
         o_site: 'tri-o-tlon-2007',
@@ -802,6 +834,7 @@ let events2007 = [
         place: 'Замостье',
         name: '4-ый этап Кубка Яркого Мира',
         res: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
+        split: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
         start: 'YM_CUP',
         o_site: '070804',
         bulletin: 'https://o-site.spb.ru/_races/070804/07080405_info.htm',
@@ -813,6 +846,7 @@ let events2007 = [
         place: 'Замостье',
         name: '5-ый этап Кубка Яркого Мира',
         res: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
+        split: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
         start: 'YM_CUP',
         o_site: '070805',
         bulletin: 'https://o-site.spb.ru/_races/070804/07080405_info.htm',
@@ -825,6 +859,7 @@ let events2007 = [
         name: 'Чемпионат СЗФО по вело-О, Middle',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070818v/070818r.htm',
+        split: 'https://o-site.spb.ru/_races/070818v/070818rs1.htm',
         info: 'Ориенирование на велосипеде. Старт в 11:00. Группы МЖЭ, МЖН и МЖ-14. Дистанция в заданном направлении, средняя. Приглашаем всех.',
         owner: 'SFSO_LO',
         o_site: '070818v',
@@ -840,6 +875,7 @@ let events2007 = [
         name: 'Чемпионат СЗФО по вело-О, Sprint',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070819v/070819r.htm',
+        split: 'https://o-site.spb.ru/_races/070819v/070819rs1.htm',
         photo: 'http://photofile.ru/users/jb7/2998717/',
         info: 'Ориенирование на велосипеде. Старт в 11:00. Группы МЖЭ, МЖН и МЖ-14. Дистанция в заданном направлении, спринт. Приглашаем всех.',
         owner: 'SFSO_LO',
@@ -874,9 +910,9 @@ let events2007 = [
             'https://rogaine-spb.narod.ru/race0807/rgn8r.html',
             'https://rogaine-spb.narod.ru/race0807/rgn8vr.html',
             'https://rogaine-spb.narod.ru/race0807/rgn3r.html',
-            'https://rogaine-spb.narod.ru/race0807/rgn24s.html',
             'https://rogaine-spb.narod.ru/race0807/rgn24i.html'
         ],
+        split: 'https://rogaine-spb.narod.ru/race0807/rgn24s.html',
         maps: [
             'https://rogaine-spb.narod.ru/race0807/map.gif',
             'https://rogaining.ru/results/rrc-results/rrc2007_map.jpg'
@@ -899,6 +935,7 @@ let events2007 = [
         place: 'Молния, Токсово',
         name: 'Кубок Яркого Мира, 6 этап',
         res: 'https://o-site.spb.ru/_races/070901/070901_res.zip',
+        split: 'https://o-site.spb.ru/_races/070901/070901_res.zip',
         start: 'YM_CUP',
         o_site: '070901',
         bulletin: 'https://o-site.spb.ru/_races/070901/07090102_info.htm'
@@ -909,6 +946,7 @@ let events2007 = [
         place: 'Молния, Токсово',
         name: 'Кубок Яркого Мира, 7 этап',
         res: 'https://o-site.spb.ru/_races/070902/070902_res.zip',
+        split: ['https://o-site.spb.ru/_races/070902/070902_res.zip', 'https://o-site.spb.ru/_races/070902/split-7e-new.zip'],
         start: 'YM_CUP',
         o_site: '070902'
     },
@@ -928,6 +966,7 @@ let events2007 = [
         name: 'Чемпионат MTBO SPb Club по вело-О, Long',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/070909v/070909r.htm',
+        split: 'https://o-site.spb.ru/_races/070909v/070909rs.htm',
         info: 'Ориенирование на велосипеде. Старт в 12:00. Группы МЖЭ, МЖН и МЖ-14. Дистанция в заданном направлении, длинная. Приглашаем всех.',
         owner: 'SFSO_LO',
         o_site: '070909v',
@@ -941,6 +980,7 @@ let events2007 = [
         name: 'Первенство Санкт-Петербурга среди ветеранов',
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/070915/070915_res.zip',
+        split: 'https://o-site.spb.ru/_races/070915/070915_res.zip',
         o_site: '070915'
     },
     {
@@ -949,6 +989,7 @@ let events2007 = [
         place: 'Солнечное',
         name: 'Кубок Аничкова Дворца',
         res: 'https://o-site.spb.ru/_races/070916palcup/070916palcup_res.htm',
+        split: 'https://o-site.spb.ru/_races/070916palcup/070916palcup_splits.htm',
         o_site: '070916palcup'
     },
     {
@@ -958,6 +999,7 @@ let events2007 = [
         name: 'Чемпионат СПб, марафон',
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/070916/070916_res.htm',
+        split: 'https://o-site.spb.ru/_races/070916/070916_splits.htm',
         fmt: 'эстафета одного участника',
         o_site: '070916',
         map: 'solnechnoe_djuny_2007'
@@ -981,7 +1023,8 @@ let events2007 = [
         place: 'Ильичёво',
         name: 'Пер-во ЛО среди обучающихся',
         start: 'LO_CHAMP',
-        res: 'https://o-site.spb.ru/_races/07092223/070922_res.htm',
+        res: ['https://o-site.spb.ru/_races/07092223/070922_res.htm', 'https://o-site.spb.ru/_races/07092223/07092223_ressum.zip'],
+        split: ['https://o-site.spb.ru/_races/07092223/070922_splits.htm', 'https://o-site.spb.ru/_races/07092223/070922lab_res.htm'],
         info: 'Первенство Ленинградской области среди обучающихся по спортивному ориентированию бегом',
         o_site: '07092223',
         bulletin: 'https://o-site.spb.ru/_races/07092223/07092223_info2.htm',
@@ -1003,6 +1046,7 @@ let events2007 = [
         place: 'Орехово',
         name: 'Осенний марш-бросок',
         type: 'TOURISM',
+        split: 'https://kandid.ru/?p=5_2007',
         start: 'MB',
         map: 'orekhovo_mb_2007',
         gps: './original_maps/rogaine/beketov/orekhovo_mb_2007_den_omaps.gif',
@@ -1010,7 +1054,6 @@ let events2007 = [
             'https://kandid.ru/maps07/mb2007_1.gif',
             'https://kandid.ru/maps07/mb2007_2.gif'
         ],
-        res: 'https://kandid.ru/?p=5_2007',
         photo: 'https://kandid.ru/?p=4_13',
     },
     {
@@ -1019,6 +1062,7 @@ let events2007 = [
         place: 'Павловск',
         name: 'Шестиэтапные Эстафеты',
         res: 'https://o-site.spb.ru/_races/070923/070923_res.htm',
+        split: 'https://o-site.spb.ru/_races/070923/070923_splits.zip',
         info: 'ШЕСТИЭТАПНЫЕ ЭСТАФЕТЫ НА ПРИЗЫ КЛУБА «СЕВЕРНЫЙ ВЕТЕР»',
         o_site: '070923',
         map: 'pavlovsk_2012'
@@ -1028,10 +1072,10 @@ let events2007 = [
         date: '2007-09-27',
         place: 'Варколово',
         name: 'Ночной Кубок 110%, 1 этап',
-        res: 'https://o-site.spb.ru/_races/071122/070927_110cup1_res.htm',
         info: 'Открытые тренировки по ориентированию в ночных условиях',
         start: 'CUP_110',
-        o_site: '071122'
+        o_site: '071122',
+        split: 'https://o-site.spb.ru/_races/071122/070927_110cup1_res.htm'
     },
     {
         id: 'SPB_20070929_1',
@@ -1040,6 +1084,7 @@ let events2007 = [
         name: 'Открытое первенство клуба «Миля Спорт»',
         owner: 'MILYA_SPORT',
         res: 'https://o-site.spb.ru/_races/070929/070929_res.htm',
+        split: 'https://o-site.spb.ru/_races/070929/070929_splits.zip',
         o_site: '070929',
         map: 'orekhovo_rakitinskoe_2004'
     },
@@ -1057,6 +1102,7 @@ let events2007 = [
         place: 'Орехово',
         name: 'Кубок ОК Гольфстрим',
         res: 'https://o-site.spb.ru/_races/070930/070930_res.htm',
+        split: 'https://o-site.spb.ru/_races/070930/070930_splits.txt',
         owner: 'GOLFSTREAM',
         o_site: '070930',
         map: 'orekhovo_rakitinskoe_2004'
@@ -1067,12 +1113,12 @@ let events2007 = [
         endDate: '2007-10-07',
         place: 'Выборг',
         name: 'Выборг 2007',
-        res: 'https://o-site.spb.ru/_races/07100507/07100507_res.zip',
         photo: 'http://photofile.ru/users/swantest/3160625/',
         info: 'Кубок СЗФО, Чемпионат и Первенство Ленинградской области, Традиционные соревнования «Золотая осень», Финал Кубка Яркого Мира',
         owner: 'VYBORG',
         o_site: '07100507',
-        bulletin: 'https://o-site.spb.ru/_races/07100507/07100506_info.zip'
+        bulletin: 'https://o-site.spb.ru/_races/07100507/07100506_info.zip',
+        split: 'https://o-site.spb.ru/_races/07100507/07100507_res.zip'
     },
     {
         id: 'SPB_20071006_1',
@@ -1080,6 +1126,7 @@ let events2007 = [
         place: 'Токсово',
         name: 'Первенство ВУЗов',
         res: 'https://o-site.spb.ru/_races/071006_VUZ/071006_vuzi_res.htm',
+        split: 'https://o-site.spb.ru/_races/071006_VUZ/071006_vuzi_splits.zip',
         info: 'Чемпионат Санкт-Петербурга по спортивному ориентированию бегом среди ВУЗов',
         o_site: '071006_VUZ'
     },
@@ -1088,9 +1135,9 @@ let events2007 = [
         date: '2007-10-11',
         place: 'оз Изумрудное',
         name: 'Ночной Кубок 110%, 2 этап',
-        res: 'https://o-site.spb.ru/_races/071122/071011_110cup2_res.htm',
         start: 'CUP_110',
         o_site: '071122',
+        split: 'https://o-site.spb.ru/_races/071122/071011_110cup2_res.htm',
         map: 'toksovo_izumrudnoe_2007'
     },
     {
@@ -1099,7 +1146,8 @@ let events2007 = [
         // endDate: '2007-10-14',
         place: 'Сосново',
         name: 'XXXVI Соревнования по ночному ориентированию памяти А. Окинчица',
-        res: 'https://o-site.spb.ru/_races/071013/071013_res.htm',
+        res: ['https://o-site.spb.ru/_races/071013/071013_res.htm', 'https://o-site.spb.ru/_races/071013/071013_res_fit.htm'],
+        split: 'https://o-site.spb.ru/_races/071013/071013_splits.zip',
         info: 'XXXVI ночные соревнования по спортивному ориентированию памяти Анатолия Окинчица Про обязательное страхование: При отсутствии страхового полиса его можно оформить при подаче заявки (страховое покрытие 30000 руб, страховой взнос 14 руб с человека).',
         start: 'OKINCHITSA',
         o_site: '071013',
@@ -1120,9 +1168,9 @@ let events2007 = [
         place: 'Токсово, Малиновая гора',
         fmt: 'спринт комбинация (ориентирование, выбор + заданное направление)',
         name: 'Кубок ОК Гольфстрим, 3 этап',
-        res: 'https://o-site.spb.ru/_races/071021_golfcup/071021_splits.zip',
         owner: 'GOLFSTREAM',
         o_site: '071021_golfcup',
+        split: 'https://o-site.spb.ru/_races/071021_golfcup/071021_splits.zip',
         map: 'toksovo_malinovaya_gora_1997'
     },
     {
@@ -1130,9 +1178,9 @@ let events2007 = [
         date: '2007-10-25',
         place: 'Токсово',
         name: 'Ночной Кубок 110%, 3 этап',
-        res: 'https://o-site.spb.ru/_races/071122/071025_110cup3_res.htm',
         start: 'CUP_110',
-        o_site: '071122'
+        o_site: '071122',
+        split: 'https://o-site.spb.ru/_races/071122/071025_110cup3_res.htm'
     },
     {
         id: 'SPB_20071027_1',
@@ -1140,6 +1188,7 @@ let events2007 = [
         place: 'Песочная',
         name: 'Ночные эстафеты',
         res: 'https://o-site.spb.ru/_races/071027/071027_res.htm',
+        split: 'https://o-site.spb.ru/_races/071027/071027_splits.htm',
         o_site: '071027',
         map: 'pesochnaya_2005'
     },
@@ -1167,6 +1216,7 @@ let events2007 = [
         place: '43-км Выборгского ш',
         name: 'Финал Кубка ФСО',
         res: 'https://o-site.spb.ru/_races/071028/071028_res.htm',
+        split: 'https://o-site.spb.ru/_races/071028/071028_splits.htm',
         o_site: '071028'
     },
     {
@@ -1186,6 +1236,7 @@ let events2007 = [
         fmt: 'классика 40/50 мин',
         name: 'Кубок Центра Ладога, 1 этап',
         res: 'https://o-site.spb.ru/_races/071104/071104_res.zip',
+        split: 'https://o-site.spb.ru/_races/071104/071104_res.zip',
         info: 'Открытые, многоэтапные, личные соревнования с подведением командного зачета',
         o_site: '071104',
         bulletin: 'https://o-site.spb.ru/_races/071104/071104_info.htm'
@@ -1206,9 +1257,7 @@ let events2007 = [
             'https://rogaine-spb.narod.ru/race1107/r3.htm',
             'https://rogaine-spb.narod.ru/race1107/r8.htm',
             'https://rogaine-spb.narod.ru/race1107/r8v.htm',
-            'https://rogaine-spb.narod.ru/race1107/r24.htm'
-        ],
-        split: [
+            'https://rogaine-spb.narod.ru/race1107/r24.htm',
             'https://rogaine-spb.narod.ru/race1107/rgn33i.htm',
             'https://rogaine-spb.narod.ru/race1107/rgn38i.htm',
             'https://rogaine-spb.narod.ru/race1107/rgn38vi.htm',
@@ -1228,6 +1277,7 @@ let events2007 = [
         fmt: 'удлиненная дистанция, заданное направление.',
         name: 'Осенний марафон',
         res: 'https://o-site.spb.ru/_races/071105/071105_res.zip',
+        split: 'https://o-site.spb.ru/_races/071105/071105_res.zip',
         o_site: '071105',
         map: 'orekhovo_rakitinskoe_2004',
         start: 'AUTUMN_MARATHON'
@@ -1237,9 +1287,9 @@ let events2007 = [
         date: '2007-11-15',
         place: 'Кузьмоловский',
         name: 'Ночной Кубок 110%, 4 этап',
-        res: 'https://o-site.spb.ru/_races/071122/071115_res.htm',
         start: 'CUP_110',
-        o_site: '071122'
+        o_site: '071122',
+        split: 'https://o-site.spb.ru/_races/071122/071115_res.htm'
     },
     {
         id: 'SPB_20071118_1',
@@ -1248,6 +1298,7 @@ let events2007 = [
         name: 'Снежная Тропа, 1 этап',
         start: 'SNOW_WAY',
         res: 'https://o-site.spb.ru/_races/071118/071118_res.htm',
+        split: 'https://o-site.spb.ru/_races/071118/071118_splits.htm',
         info: '1 этап самых популярных и массовых соревнований по ориентированию в зимний период. Cоревнования 2008 года будут проведены в пять этапов: 1 этап 18 ноября 2007 г. Шуваловский парк 2 этап 02 декабря 2007 г. Пискаревский парк 3 этап 16 декабря 2007 г. Парк "Александрино" 4 этап 10 февраля 2008 г. по назначению 5 этап 16 марта 2008 г. Павловcкий парк',
         o_site: '071118',
         bulletin: 'https://o-site.spb.ru/_races/071118/071118_info.htm',
@@ -1261,9 +1312,9 @@ let events2007 = [
         date: '2007-11-22',
         place: 'Кузьмоловский',
         name: 'Ночной Кубок 110%, 5 этап',
-        res: 'https://o-site.spb.ru/_races/071122/071122_110cup5_res.htm',
         start: 'CUP_110',
-        o_site: '071122'
+        o_site: '071122',
+        split: 'https://o-site.spb.ru/_races/071122/071122_110cup5_res.htm'
     },
     {
         id: 'SPB_20071125_1',
@@ -1271,6 +1322,7 @@ let events2007 = [
         place: 'Всеволожск, оз Длинное',
         name: 'Чемпионат и Пер-во Всеволожского р-на',
         res: 'https://o-site.spb.ru/_races/071125/071125_res.htm',
+        split: 'https://o-site.spb.ru/_races/071125/071125_splits.zip',
         info: 'Соревнования проводятся по группам: МЖ10 (1997 г.р. и младше), МЖ-12 (1996-1995 г.р.), МЖ-14 (1994-1993г.р.), МЖ-16 (1992-1991г.р.), МЖ-21 (1990г.р. и старше), М,Ж-40 (1967-1953 г.р.), МЖ-55 (1952 г.р. и старше)',
         owner: 'SFSO_LO',
         o_site: '071125',
@@ -1284,6 +1336,7 @@ let events2007 = [
         name: 'Снежная Тропа, 2 этап',
         start: 'SNOW_WAY',
         res: 'https://o-site.spb.ru/_races/071202/071202_res_itog.htm',
+        split: 'https://o-site.spb.ru/_races/071202/071202_splits.htm',
         info: '2 этап самых популярных и массовых соревнований по ориентированию в зимний период. Cоревнования 2008 года будут проведены в пять этапов: 1 этап 18 ноября 2007 г. Шуваловский парк 2 этап 02 декабря 2007 г. Пискаревский парк 3 этап 16 декабря 2007 г. Парк "Александрино" 4 этап 10 февраля 2008 г. по назначению 5 этап 16 марта 2008 г. Павловcкий парк',
         o_site: '071202',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#1',
@@ -1299,6 +1352,7 @@ let events2007 = [
         name: 'Горный кросс-8',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/071208_gk/071209_res.htm',
+        split: 'https://o-site.spb.ru/_races/071208_gk/071209_res.zip',
         info: 'Рогейн в форматах 6 часов и 3 часа',
         start: 'GORNY_CROSS',
         o_site: '071208_gk',
@@ -1310,7 +1364,8 @@ let events2007 = [
         place: 'парк Александрино',
         name: 'Снежная Тропа, 3 этап',
         start: 'SNOW_WAY',
-        res: 'https://o-site.spb.ru/_races/071216/071216_res.htm',
+        res: ['https://o-site.spb.ru/_races/071216/071216_res.htm', 'https://o-site.spb.ru/_races/071216/071216_snowlab_res.txt'],
+        split: 'https://o-site.spb.ru/_races/071216/071216_splits.htm',
         info: '3 этап самых популярных и массовых соревнований по ориентированию в зимний период. Cоревнования 2008 года будут проведены в пять этапов: 1 этап 18 ноября 2007 г. Шуваловский парк 2 этап 02 декабря 2007 г. Пискаревский парк 3 этап 16 декабря 2007 г. Парк "Александрино" 4 этап 10 февраля 2008 г. по назначению 5 этап 16 марта 2008 г. Павловcкий парк',
         o_site: '071216',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#2',

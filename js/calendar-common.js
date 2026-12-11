@@ -73,7 +73,8 @@ let commonEvents = [
         link: [
             './books/blagovo_first_azimuths_2026_omaps.pdf#page=218',
             'https://rufso.ru/history/'
-        ]
+        ],
+        res: 'https://rufso.ru/wp-content/uploads/2020/12/1968-Результаты.pdf'
     },
     {
         id: 'SPB_19690302_1',
@@ -381,7 +382,8 @@ let commonEvents = [
         date: '2007-06-22',
         place: 'Ягодное',
         name: 'Мемориал Михаила Святкина',
-        res: 'https://o-site.spb.ru/_races/070622/070622_res.zip',
+        res: ['https://o-site.spb.ru/_races/070622/070622_res.zip', 'https://o-site.spb.ru/_races/070622/070622_commonres.zip'],
+        split: ['https://o-site.spb.ru/_races/070622/070622_splits.zip', 'https://o-site.spb.ru/_races/070622/070622_commonres.zip'],
         info: 'XV Мемориал Михаила Святкина. Ожидается участие более двух с половиной тысяч спортсменов из различных регионов России, а также Белоруссии, Украины, Финляндии и Швеции.',
         start: 'MMS',
         region: 'SPB',
@@ -405,11 +407,8 @@ let commonEvents = [
             // 'http://dw.school2.ru/doc/rogain2008.html' // недоступна
             // 'http://senege.rogaining.ru/content/view/40' // недоступна
         ],
-        res: [
-            'http://senege.rogaining.ru/results/rgn110508.htm',
-            'http://senege.rogaining.ru/results/5rrc_splits.htm',
-            'http://senege.rogaining.ru/results/5rrc_info.htm'
-        ],
+        res: ['http://senege.rogaining.ru/results/rgn110508.htm', 'http://senege.rogaining.ru/results/5rrc_info.htm'],
+        split: 'http://senege.rogaining.ru/results/5rrc_splits.htm',
         bulletin: [
             // 'http://senege.rogaining.ru/content/view/7/34/'
             // 'http://senege.rogaining.ru/content/view/25/49/'
@@ -448,7 +447,8 @@ let commonEvents = [
         endDate: '2009-06-28',
         place: 'Кузнечное',
         name: 'Мемориал Святкина',
-        res: 'https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip',
+        res: ['https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip', 'https://o-site.spb.ru/_races/09062628/090628_res.htm'],
+        split: 'https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip',
         info: '17-й Мемориал Михаила Святкина',
         start: 'MMS',
         region: 'SPB',
@@ -471,9 +471,10 @@ let commonEvents = [
             'http://7rrc.rogaining.ru/results/results24.htm',
             'http://7rrc.rogaining.ru/results/results8.htm',
             'http://7rrc.rogaining.ru/results/results4.htm',
-            'http://7rrc.rogaining.ru/results/splits/results24_s.htm',
-            'http://7rrc.rogaining.ru/results/stat_controls24.htm'
+            'http://7rrc.rogaining.ru/results/stat_controls24.htm',
+            'https://7rrc.rogaining.ru/results/splits/results4_s.htm'
         ],
+        split: ['http://7rrc.rogaining.ru/results/splits/results24_s.htm', 'https://7rrc.rogaining.ru/results/splits/results8_s.htm'],
         bulletin: [
             // 'http://7rrc.rogaining.ru/download/7rrc_invitation.pdf'
             // 'http://7rrc.rogaining.ru/content/view/2/3/'
@@ -510,7 +511,12 @@ let commonEvents = [
         endDate: '2010-06-27',
         place: 'Лемболово',
         name: 'Мемориал Михаила Святкина',
-        res: 'https://o-site.spb.ru/_races/10062527/100625_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/10062527/100625_res.htm',
+            'https://o-site.spb.ru/_races/10062527/100626_res.zip',
+            'https://o-site.spb.ru/_races/10062527/100627_res.zip'
+        ],
+        split: 'https://o-site.spb.ru/_races/10062527/MS2010_split.zip',
         start: 'MMS',
         region: 'SPB',
         o_site: '10062527',
@@ -530,9 +536,10 @@ let commonEvents = [
         res: [
             'http://ski.rogaining.ru/results/results24.htm',
             'http://ski.rogaining.ru/results/results6.htm',
-            'http://ski.rogaining.ru/results/results24_s.htm',
-            'http://ski.rogaining.ru/results/stat_controls.htm'
+            'http://ski.rogaining.ru/results/stat_controls.htm',
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
+        split: ['http://ski.rogaining.ru/results/results24_s.htm', 'https://ski.rogaining.ru/results/results6_s.htm'],
         bulletin: [
             // 'http://ski.rogaining.ru/content/view/2/3/'
             // 'http://ski.rogaining.ru/content/view/6/8/'
@@ -564,7 +571,25 @@ let commonEvents = [
         endDate: '2011-06-26',
         name: 'Мемориал Михаила Святкина',
         place: 'Лемболово',
-        res: 'https://o-site.spb.ru/_races/11062126/110621_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/11062126/110621_res.htm',
+            'https://o-site.spb.ru/_races/11062126/110622_res.htm',
+            'https://o-site.spb.ru/_races/11062126/110623_res.htm',
+            'https://o-site.spb.ru/_races/11062126/110623_sum.htm',
+            'https://o-site.spb.ru/_races/11062126/110624_res.htm',
+            'https://o-site.spb.ru/_races/11062126/110625_res.htm',
+            'https://o-site.spb.ru/_races/11062126/110626_resA.htm',
+            'https://o-site.spb.ru/_races/11062126/110626_resB.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/11062126/110621_split.htm',
+            'https://o-site.spb.ru/_races/11062126/110622_split.htm',
+            'https://o-site.spb.ru/_races/11062126/110623_split.htm',
+            'https://o-site.spb.ru/_races/11062126/110624_split.htm',
+            'https://o-site.spb.ru/_races/11062126/110625_split.htm',
+            'https://o-site.spb.ru/_races/11062126/110626_splitB.htm',
+            'https://o-site.spb.ru/_races/11062126/110626_splitA.htm'
+        ],
         start: 'MMS',
         region: 'SPB',
         o_site: '11062126',
@@ -603,8 +628,12 @@ let commonEvents = [
             'http://rrc2011.rogaining.ru/results/results24.htm',
             'http://rrc2011.rogaining.ru/results/results8.htm',
             'http://rrc2011.rogaining.ru/results/results4.htm',
-            'http://rrc2011.rogaining.ru/results/splits/results24s.htm',
             'http://rrc2011.rogaining.ru/results/stat_controls24.htm'
+        ],
+        split: [
+            'http://rrc2011.rogaining.ru/results/splits/results24s.htm',
+            'https://rrc2011.rogaining.ru/results/splits/results8s.htm',
+            'https://rrc2011.rogaining.ru/results/splits/results4s.htm'
         ],
         bulletin: [
             // 'http://rrc2011.rogaining.ru/content/view/1/3/'
@@ -634,7 +663,24 @@ let commonEvents = [
         endDate: '2012-07-01',
         name: 'XX Мемориал Михаила Святкина',
         place: 'Лемболово',
-        res: 'https://o-site.spb.ru/_races/120626/120626_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/120626/120626_res.htm',
+            'https://o-site.spb.ru/_races/120626/120627_res.htm',
+            'https://o-site.spb.ru/_races/120626/120627-28_SUM.htm',
+            'https://o-site.spb.ru/_races/120626/120629_res.htm',
+            'https://o-site.spb.ru/_races/120626/120629_res_final.htm',
+            'https://o-site.spb.ru/_races/120626/120630_res.htm',
+            'https://o-site.spb.ru/_races/120626/120701_res.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/120626/120626_split.htm',
+            'https://o-site.spb.ru/_races/120626/120627_split.htm',
+            'https://o-site.spb.ru/_races/120626/120628_SPLIT.htm',
+            'https://o-site.spb.ru/_races/120626/120629_split.htm',
+            'https://o-site.spb.ru/_races/120626/120629_split_final.htm',
+            'https://o-site.spb.ru/_races/120626/120630_split.htm',
+            'https://o-site.spb.ru/_races/120626/120701_split.htm'
+        ],
         info: 'Ленинградская область, Лемболово, 26 июня – 1 июля 2012 г.',
         start: 'MMS',
         region: 'SPB',
@@ -649,6 +695,7 @@ let commonEvents = [
         name: 'Кубок Карельского Перешейка',
         place: 'Боровинка, оз Новинское',
         res: 'https://o-site.spb.ru/_races/12070306/KKP2012_res.zip',
+        split: 'https://o-site.spb.ru/_races/12070306/KKP2012_res.zip',
         start: 'KKP',
         region: 'SPB',
         o_site: '12070306',
@@ -668,6 +715,7 @@ let commonEvents = [
         coord: [61.614262, 50.711834],
         owner: 'FSOR',
         orgeo: 286,
+        orgeo_live: true,
         endReg: '2012-12-01 12:00'
     },
     {
@@ -820,10 +868,8 @@ let commonEvents = [
             // 'http://mosplay.ru/wp-content/uploads/2013/03/Fin-6h.htm' // недоступна
             // 'http://mosplay.ru/wp-content/uploads/2013/03/Fin-3h.htm' // недоступна
         ],
-        res: [
-            'https://web.archive.org/web/20131026201241id_/http://mosplay.ru/wp-content/uploads/2013/03/Fin-24h.htm',
-            'https://web.archive.org/web/20130306012506id_/http://mosplay.ru:80/wp-content/uploads/2013/03/Split-3h-6h-24h.htm'
-        ],
+        res: ['https://web.archive.org/web/20131026201241id_/http://mosplay.ru/wp-content/uploads/2013/03/Fin-24h.htm', 'https://rogaining.ru/news/rogaine-news/results-events'],
+        split: 'https://web.archive.org/web/20130306012506id_/http://mosplay.ru:80/wp-content/uploads/2013/03/Split-3h-6h-24h.htm',
         bulletin: [
             // 'https://web.archive.org/web/20130225033303/http://mosplay.ru:80/wp-content/uploads/2013/02/3ChempRossii.htm'
             'https://web.archive.org/web/20130319082054id_/http://mosplay.ru:80/wp-content/uploads/2013/02/Infobyul1-3CHR.pdf'
@@ -846,7 +892,8 @@ let commonEvents = [
         fmt: 'маркированная трасса, классика, эстафета 3х',
         coord: [55.676903, 60.493458],
         owner: 'FSOR',
-        orgeo: 436
+        orgeo: 436,
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20130320_1',
@@ -958,6 +1005,7 @@ let commonEvents = [
         fmt: 'спринт, эстафета 3х',
         owner: 'FSOR',
         orgeo: [457, 569],
+        orgeo_live: 569,
         endReg: '2013-06-19 00:00'
     },
     {
@@ -1017,6 +1065,11 @@ let commonEvents = [
         name: 'XXI Мемориал Михаила Святкина, ЧиП СЗФО',
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/13062830_MS/130630_res.htm',
+        split: [
+            'https://o-site.spb.ru/_races/13062830_MS/130628_split.htm',
+            'https://o-site.spb.ru/_races/13062830_MS/130629_split.htm',
+            'https://o-site.spb.ru/_races/13062830_MS/130630_split.htm'
+        ],
         info: 'Мемориал проводится 28-30 июня 2013 года в Выборгском районе Ленинградской области. ЧиП СЗФО - лично-командные соревнования, группы: МЖ-Элита, МЖ-14, 16, 18, 20.',
         start: 'MMS',
         region: 'SPB',
@@ -1116,9 +1169,10 @@ let commonEvents = [
         ],
         res: [
             'http://rrc2013.rogaining.ru/results/results.htm',
-            'http://rrc2013.rogaining.ru/results/splits/results.htm',
-            'http://rrc2013.rogaining.ru/results/stat_controls.htm'
+            'http://rrc2013.rogaining.ru/results/stat_controls.htm',
+            'https://rogaining.ru/news/rogaine-news/results-events'
         ],
+        split: 'http://rrc2013.rogaining.ru/results/splits/results.htm',
         bulletin: [
             // 'http://rrc2013.rogaining.ru/content/view/1/3/'
             // 'http://rrc2013.rogaining.ru/content/view/2/4/'
@@ -1211,6 +1265,7 @@ let commonEvents = [
         coord: [57.204014, 60.118446],
         owner: 'FSOR',
         orgeo: 691,
+        orgeo_live: true,
         endReg: '2013-12-28 23:55'
     },
     {
@@ -1225,6 +1280,7 @@ let commonEvents = [
         coord: [57.204014, 60.118446],
         owner: 'FSOR',
         orgeo: 691,
+        orgeo_live: true,
         endReg: '2013-12-28 23:55'
     },
     {
@@ -1238,6 +1294,7 @@ let commonEvents = [
         fmt: 'маркированная трасса, классика, эстафета 3х',
         owner: 'FSOR',
         orgeo: [727, 736],
+        orgeo_live: 736,
         endReg: '2014-01-22 18:00'
     },
     {
@@ -1263,7 +1320,13 @@ let commonEvents = [
         fmt: 'маркированная трасса, классика, эстафета 3х',
         orgeo: 763,
         endReg: '2014-01-21 00:00',
-        res: 'https://o-site.spb.ru/_races/140125/140125_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/140125/140125_res.htm',
+            'https://o-site.spb.ru/_races/140125/14012527_szfo.zip',
+            'https://o-site.spb.ru/_races/140125/14012527_cfo.zip',
+            'https://o-site.spb.ru/_races/140125/140126_res.htm'
+        ],
+        split: ['https://o-site.spb.ru/_races/140125/140125_split.htm', 'https://o-site.spb.ru/_races/140125/140126_split.htm'],
         info: 'Чемпионат и первенство СЗФО Чемпионат и первенство ЦФО III зимняя всероссийская Универсиада, 2 этап (СЗФО, ЦФО)',
         o_site: '140125',
         bulletin: 'https://o-site.spb.ru/_races/140125/14012527_info2a.pdf',
@@ -1423,6 +1486,7 @@ let commonEvents = [
         coord: [55.521626, 65.34507],
         owner: 'FSOR',
         orgeo: 900,
+        orgeo_live: true,
         endReg: '2014-04-23 23:00',
         bulletin: 'http://orienteer.16mb.com/results/2014/04/30/bulletin2_urfo_2014.pdf'
     },
@@ -1481,7 +1545,8 @@ let commonEvents = [
         endDate: '2014-06-26',
         place: 'Выборг',
         name: 'Кубок Карельского перешейка',
-        res: 'https://o-site.spb.ru/_races/14062326_KKP/140623_res.htm',
+        res: ['https://o-site.spb.ru/_races/14062326_KKP/140623_res.htm', 'https://o-site.spb.ru/_races/14062326_KKP/140624_res.htm'],
+        split: 'https://o-site.spb.ru/_races/14062326_KKP/140624_split.htm',
         start: 'KKP',
         region: 'SPB',
         o_site: '14062326_KKP',
@@ -1499,6 +1564,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '14062326_KKP',
+        split: 'https://o-site.spb.ru/_races/14062326_KKP/140623_split.htm',
         map: 'kkp_gusinaja_2014_06_23',
         o_gps: 214
     },
@@ -1511,6 +1577,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '14062326_KKP',
+        res: 'https://o-site.spb.ru/_races/14062326_KKP/140625_res.htm',
+        split: 'https://o-site.spb.ru/_races/14062326_KKP/140625_split.htm',
         map: 'kkp_gusinaja_2014_06_25',
         o_gps: {
             'М': 217,
@@ -1526,6 +1594,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '14062326_KKP',
+        res: 'https://o-site.spb.ru/_races/14062326_KKP/140626_res.htm',
+        split: 'https://o-site.spb.ru/_races/14062326_KKP/140626_split.htm',
         map: 'kkp_goritsa_2014_06_26',
         o_gps: {
             'М': 219,
@@ -1556,6 +1626,7 @@ let commonEvents = [
         coord: [54.786503, 83.033379],
         owner: 'FSOR',
         orgeo: 1020,
+        orgeo_live: true,
         endReg: '2014-06-24 00:00',
         bulletin: 'http://orient.nsk.ru/2014/06/2014-chip-sfo-novosibirsk-bulletin-no2.pdf'
     },
@@ -1607,7 +1678,16 @@ let commonEvents = [
         place: 'Поляны',
         name: 'XXII Мемориал Михаила Святкина',
         reg: 'http://o-reg.spb.ru',
-        res: 'https://o-site.spb.ru/_races/14062729/140629_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/14062729/140629_res.htm',
+            'https://o-site.spb.ru/_races/14062729/140627_res.htm',
+            'https://o-site.spb.ru/_races/14062729/140628_res.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/14062729/140627_SPLIT.htm',
+            'https://o-site.spb.ru/_races/14062729/140628_split.htm',
+            'https://o-site.spb.ru/_races/14062729/140629_split.htm'
+        ],
         start: 'MMS',
         region: 'SPB',
         o_site: '14062729',
@@ -1704,9 +1784,9 @@ let commonEvents = [
         res: [
             'http://rrc2014.rogaining.ru/results/results24.htm',
             'http://rrc2014.rogaining.ru/results/results8k.htm',
-            'http://rrc2014.rogaining.ru/results/splits/results24_s.htm',
             'http://rrc2014.rogaining.ru/results/stat_controls24.htm'
         ],
+        split: ['http://rrc2014.rogaining.ru/results/splits/results24_s.htm', 'https://rrc2014.rogaining.ru/results/splits/results8k_s.htm'],
         bulletin: [
             // 'http://rrc2014.rogaining.ru/bulletin1'
             // 'http://rrc2014.rogaining.ru/download/rrc2014_bulletin1_eng.pdf'
@@ -1846,6 +1926,7 @@ let commonEvents = [
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
         orgeo: 1246,
+        orgeo_live: true,
         endReg: '2014-12-07 21:00'
     },
     {
@@ -1860,6 +1941,7 @@ let commonEvents = [
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
         orgeo: 1246,
+        orgeo_live: true,
         endReg: '2014-12-07 21:00'
     },
     {
@@ -1874,6 +1956,7 @@ let commonEvents = [
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
         orgeo: 1264,
+        orgeo_live: true,
         endReg: '2014-12-07 00:00'
     },
     {
@@ -1888,6 +1971,7 @@ let commonEvents = [
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
         orgeo: 1264,
+        orgeo_live: true,
         endReg: '2014-12-07 00:00'
     },
     {
@@ -1995,6 +2079,7 @@ let commonEvents = [
         coord: [55.852676, 52.406094],
         owner: 'FSOR',
         orgeo: 1320,
+        orgeo_live: true,
         endReg: '2015-01-22 00:00'
     },
     {
@@ -2031,6 +2116,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 1534,
+        orgeo_live: true,
         endReg: '2015-03-02 23:55'
     },
     {
@@ -2137,6 +2223,7 @@ let commonEvents = [
         coord: [55.486858, 65.07505],
         owner: 'FSOR',
         orgeo: 1630,
+        orgeo_live: true,
         endReg: '2015-04-27 00:00'
     },
     {
@@ -2203,7 +2290,19 @@ let commonEvents = [
         endDate: '2015-06-25',
         name: 'Кубок Карельского Перешейка',
         place: 'Боровинка',
-        res: 'https://o-site.spb.ru/_races/150621-27/150622_rezKKP.html',
+        res: [
+            'https://o-site.spb.ru/_races/150621-27/150622_rezKKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150623_rezKKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150624_rezKKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150624_sum4KKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150625_rezKKP.html'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/150621-27/150622_splitKKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150623_splitKKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150624_splitKKP.html',
+            'https://o-site.spb.ru/_races/150621-27/150625_splitKKP.html'
+        ],
         o_gps: {
             'М': 558,
             'Ж': 559,
@@ -2229,6 +2328,7 @@ let commonEvents = [
         coord: [57.104443, 53.171921],
         owner: 'FSOR',
         orgeo: 1741,
+        orgeo_live: true,
         endReg: '2015-06-21 23:55'
     },
     {
@@ -2261,7 +2361,16 @@ let commonEvents = [
         place: 'Красная Долина',
         name: 'Мемориал Михаила Святкина',
         o_reg: 481,
-        res: 'https://o-site.spb.ru/_races/15062628/150626_RES.htm',
+        res: [
+            'https://o-site.spb.ru/_races/15062628/150626_RES.htm',
+            'https://o-site.spb.ru/_races/15062628/150627_RES.htm',
+            'https://o-site.spb.ru/_races/15062628/150628_RES.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/15062628/150626_SPLIT.htm',
+            'https://o-site.spb.ru/_races/15062628/150627_SPLIT.htm',
+            'https://o-site.spb.ru/_races/15062628/150628_SPLIT.htm'
+        ],
         video: 'https://www.youtube.com/watch?v=vGTwNTZuqT4',
         start: 'MMS',
         region: 'SPB',
@@ -2339,7 +2448,8 @@ let commonEvents = [
             'https://rogaining.ru/news/rogaine-news/announcement/rrc2015-kayak',
             'https://rogaining.ru/news/rrf-events-2015'
         ],
-        res: 'http://www.sarsport.ru/sportmir/sorevnovaniya/events2015/1-y-chempionat-rossii-po-rogeynu-na-baydarkah/rezultaty-1-ogo-chempionat-rossii-po-rogeynu-na-baydarkah/',
+        res: ['http://kras-rogaining.ru/images/stories/%D0%A2%D0%9E%D0%9C%D0%A1%D0%9A%D0%98%D0%99_%D1%80%D0%BE%D0%B3%D0%B5%D0%B9%D0%BD/Rezultaty_2015.doc', 'https://rogaining.ru/download/doc/cfo2015/cfo2015_results.htm'],
+        split: 'http://www.sarsport.ru/sportmir/sorevnovaniya/events2015/1-y-chempionat-rossii-po-rogeynu-na-baydarkah/rezultaty-1-ogo-chempionat-rossii-po-rogeynu-na-baydarkah/',
         bulletin: [
             // 'http://www.sarsport.ru/sportmir/sorevnovaniya/events2015/1-y-chempionat-rossii-po-rogeynu-na-baydarkah/polozhenie-1-y-chempionat-rossii-po-rogeynu-na-baydarkah/'
             'http://www.sarsport.ru/sportmir/sorevnovaniya/events2015/1-y-chempionat-rossii-po-rogeynu-na-baydarkah/informatsiya-1-y-chempionat-rossii-po-rogeynu-na-baydarkah/'
@@ -2447,7 +2557,7 @@ let commonEvents = [
             // 'http://x-race.info/news/57291/chempionat-rossii-po-rogeynu-krasnoyarsk-intervyu-s-organizatorami' // недоступна
         ],
         map: 'krasnoyarsk_rrc_2015',
-        res: 'http://kras-rogaining.ru/images/Kras-rogaining_2015/results24%20%D1%87%D0%B0%D1%81%D0%B0%20%D0%B1%D0%B5%D0%B3%D0%BE%D0%BC.htm',
+        res: ['http://kras-rogaining.ru/images/Kras-rogaining_2015/results24%20%D1%87%D0%B0%D1%81%D0%B0%20%D0%B1%D0%B5%D0%B3%D0%BE%D0%BC.htm', 'https://rogaining.ru/news/rogaine-news/results-events'],
         maps: [
             'http://kras-rogaining.ru/images/stories/Kras-rogaining_2015/%D0%9A%D0%B0%D1%80%D1%82%D0%B0/MAP_CHR_2015.jpg',
             'http://kras-rogaining.ru/images/stories/Kras-rogaining_2015/MAP_CR_2015.jpg'
@@ -2542,6 +2652,7 @@ let commonEvents = [
         coord: [44.589142, 33.520264],
         owner: 'FSOR',
         orgeo: 2358,
+        orgeo_live: true,
         endReg: '2016-01-04 20:00',
         video: [
             'https://www.youtube.com/watch?v=sN4Hl8IHCeA',
@@ -2671,6 +2782,7 @@ let commonEvents = [
         fmt: 'спринт, классика',
         owner: 'FSOR',
         orgeo: [2382, 2764],
+        orgeo_live: 2382,
         endReg: '2016-03-18 23:55',
         res: 'https://rufso.orgeo.ru/event/results/2764',
         video: [
@@ -2783,6 +2895,7 @@ let commonEvents = [
         coord: [55.856449, 48.479347],
         owner: 'FSOR',
         orgeo: 2676,
+        orgeo_live: true,
         endReg: '2016-04-21 00:00',
         bulletin: 'http://kazanorient.my1.ru/_ld/10/1030_Vh_.pdf',
         o_stuff: [1310, 1312, 1320, 1324, 1325, 1326, 1332, 1333]
@@ -2798,6 +2911,7 @@ let commonEvents = [
         coord: [55.268559, 65.326118],
         owner: 'FSOR',
         orgeo: 2678,
+        orgeo_live: true,
         endReg: '2016-04-21 22:00',
         o_gps: 1064
     },
@@ -2900,7 +3014,11 @@ let commonEvents = [
         endDate: '2016-06-24',
         name: 'Кубок Карельского Перешейка',
         place: 'Выборг',
-        res: 'http://moscompass.ru/news/2016/2016062021.htm',
+        res: [
+            'http://moscompass.ru/news/2016/2016062021.htm',
+            'https://o-site.spb.ru/_races/160619-24/16_06_19-23_vserosKKP.rar',
+            'https://o-site.spb.ru/_races/160619-24/2016_06_19-23ChampRos.rar'
+        ],
         o_gps: {
             'М': 1217,
             'Ж': 1218,
@@ -2924,8 +3042,18 @@ let commonEvents = [
         place: 'Коробицыно',
         coord: [59.875996, 29.873159],
         orgeo: 3140,
+        orgeo_live: true,
         o_reg: 594,
-        res: 'https://o-site.spb.ru/_races/20160624/160626_res.htm',
+        res: [
+            'https://o-site.spb.ru/_races/20160624/160626_res.htm',
+            'https://o-site.spb.ru/_races/20160624/160624_res.htm',
+            'https://o-site.spb.ru/_races/20160624/160625_res.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/20160624/160624_split.htm',
+            'https://o-site.spb.ru/_races/20160624/160625_split.htm',
+            'https://o-site.spb.ru/_races/20160624/160626_split.htm'
+        ],
         video: [
             'https://www.youtube.com/watch?v=83b-nz750Ho',
             'https://www.youtube.com/watch?v=sEFfuhMcC9M'
@@ -2960,6 +3088,7 @@ let commonEvents = [
         coord: [53.998665, 45.800373],
         owner: 'FSOR',
         orgeo: 3049,
+        orgeo_live: true,
         endReg: '2016-06-27 23:50',
         o_gps: {
             '01-М': 1246,
@@ -3173,7 +3302,8 @@ let commonEvents = [
         ],
         res: [
             'https://rogaining.ru/results/rrc-results/rrc2016_bike_results.pdf',
-            'https://rogaining.ru/download/doc/kirov_bike_2016_results.pdf'
+            'https://rogaining.ru/download/doc/kirov_bike_2016_results.pdf',
+            'https://rogaining.ru/download/doc/rrc_bike_2016_results.pdf'
         ],
         bulletin: [
             // 'https://drive.google.com/file/d/1XNx-UXWW0s36KhSWINYyGXLsj0nGfWzn49df-lv2Dbk/view'
@@ -3225,6 +3355,7 @@ let commonEvents = [
         coord: [56.513966, 85.072243],
         owner: 'FSOR',
         orgeo: 3555,
+        orgeo_live: true,
         endReg: '2016-11-24 13:00'
     },
     {
@@ -3260,6 +3391,7 @@ let commonEvents = [
         coord: [55.742573, 37.625427],
         owner: 'FSOR',
         orgeo: 3802,
+        orgeo_live: true,
         o_gps: {
             '24-М21Э/20': 1636,
             '24-Ж21Э/20': 1637,
@@ -3328,6 +3460,7 @@ let commonEvents = [
         fmt: 'маркированная трасса, классика, эстафета 3х',
         owner: 'FSOR',
         orgeo: [3770, 3919],
+        orgeo_live: 3919,
         endReg: '2017-01-16 00:00'
     },
     {
@@ -3341,6 +3474,7 @@ let commonEvents = [
         fmt: 'маркированная трасса, классика, эстафета 3х',
         owner: 'FSOR',
         orgeo: [3652, 3767],
+        orgeo_live: true,
         endReg: '2017-01-17 13:00',
         o_stuff: [1631, 1632, 1638]
     },
@@ -3356,6 +3490,7 @@ let commonEvents = [
         coord: [53.287682, 83.731865],
         owner: 'FSOR',
         orgeo: 3781,
+        orgeo_live: true,
         endReg: '2017-01-17 00:00'
     },
     {
@@ -3382,6 +3517,7 @@ let commonEvents = [
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
         orgeo: 3821,
+        orgeo_live: true,
         endReg: '2017-02-24 00:00',
         o_stuff: [1687, 1688]
     },
@@ -3428,6 +3564,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 3834,
+        orgeo_live: true,
         endReg: '2017-03-21 20:00',
         o_gps: {
             '30-Ж18/20': 1990,
@@ -3528,6 +3665,7 @@ let commonEvents = [
         coord: [44.5466, 40.108322],
         owner: 'FSOR',
         orgeo: 4168,
+        orgeo_live: true,
         endReg: '2017-04-24 17:00',
         o_gps: {
             '29-М': 2187,
@@ -3652,6 +3790,7 @@ let commonEvents = [
         coord: [55.742573, 37.625427],
         owner: 'FSOR',
         orgeo: 4678,
+        orgeo_live: true,
         o_stuff: 1879
     },
     {
@@ -3696,7 +3835,7 @@ let commonEvents = [
         endDate: '2017-06-23',
         place: 'Каменногорск, Пруды',
         name: 'Кубок Карельского Перешейка',
-        res: 'https://o-site.spb.ru/_races/20170518_23KKP/vseros_KKP.rar',
+        res: ['https://o-site.spb.ru/_races/20170518_23KKP/vseros_KKP.rar', 'https://o-site.spb.ru/_races/20170518_23KKP/KKP_res.rar'],
         o_gps: {
             'М': 2456,
             'Ж': 2457,
@@ -3762,6 +3901,7 @@ let commonEvents = [
         coord: [51.752502, 55.107788],
         owner: 'FSOR',
         orgeo: 3432,
+        orgeo_live: true,
         endReg: '2017-06-29 01:00',
         o_gps: 2511,
         o_stuff: [1997, 1998, 1999, 2000, 2001, 2002, 2003]
@@ -3777,6 +3917,7 @@ let commonEvents = [
         coord: [48.665829, 135.499878],
         owner: 'FSOR',
         orgeo: 4815,
+        orgeo_live: true,
         endReg: '2017-06-27 10:00'
     },
     {
@@ -4108,7 +4249,8 @@ let commonEvents = [
         fmt: 'классика',
         coord: [55.620216, 37.685379],
         owner: 'FSOR',
-        orgeo: 5739
+        orgeo: 5739,
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20180103_2',
@@ -4136,6 +4278,7 @@ let commonEvents = [
         coord: [44.676056, 34.416641],
         owner: 'FSOR',
         orgeo: 5510,
+        orgeo_live: true,
         endReg: '2017-12-26 00:00'
     },
     {
@@ -4178,6 +4321,7 @@ let commonEvents = [
         coord: [57.204014, 60.118446],
         owner: 'FSOR',
         orgeo: 5801,
+        orgeo_live: true,
         endReg: '2018-01-16 23:55',
         o_gps: {
             '19': 3316,
@@ -4229,6 +4373,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 6090,
+        orgeo_live: true,
         endReg: '2018-03-05 21:00'
     },
     {
@@ -4242,6 +4387,7 @@ let commonEvents = [
         coord: [43.577946, 39.725945],
         owner: 'FSOR',
         orgeo: 5833,
+        orgeo_live: true,
         endReg: '2018-03-04 23:55'
     },
     {
@@ -4271,6 +4417,7 @@ let commonEvents = [
         coord: [64.461647, 40.945629],
         owner: 'FSOR',
         orgeo: 5759,
+        orgeo_live: true,
         endReg: '2018-03-19 22:00'
     },
     {
@@ -4340,6 +4487,7 @@ let commonEvents = [
         fmt: 'многодневный',
         owner: 'FSOR',
         orgeo: 6472,
+        orgeo_live: true,
         map: 'pskov_carbuilder_ra_2010'
     },
     {
@@ -4414,6 +4562,7 @@ let commonEvents = [
         coord: [55.268559, 65.326118],
         owner: 'FSOR',
         orgeo: 6321,
+        orgeo_live: true,
         endReg: '2018-04-26 22:00',
         o_gps: {
             '29-М21': 3756,
@@ -4432,7 +4581,20 @@ let commonEvents = [
         coord: [60.160122, 30.556732],
         name: 'ЧиП СЗФО, Майская многодневка',
         region: 'SPB',
-        res: 'https://o-site.spb.ru/_races/180429/180429_resNW.htm',
+        res: [
+            'https://o-site.spb.ru/_races/180429/180429_resNW.htm',
+            'https://o-site.spb.ru/_races/180429/180429_resO.htm',
+            'https://o-site.spb.ru/_races/180429/180430_resSZFO.htm',
+            'https://o-site.spb.ru/_races/180429/180501_res.htm',
+            'https://o-site.spb.ru/_races/180429/180502_res.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/180429/180429_splitNW.htm',
+            'https://o-site.spb.ru/_races/180429/180429_splitO.htm',
+            'https://o-site.spb.ru/_races/180429/180430_splitSZFO.htm',
+            'https://o-site.spb.ru/_races/180429/180501_split.htm',
+            'https://o-site.spb.ru/_races/180429/180502_split.htm'
+        ],
         o_site: '180429',
         orgeo: 6464,
         bulletin: 'https://o-site.spb.ru/_races/180429/1804290502_info_.pdf',
@@ -4470,6 +4632,7 @@ let commonEvents = [
         coord: [55.752289, 37.675365],
         owner: 'FSOR',
         orgeo: 6411,
+        orgeo_live: true,
         endReg: '2018-05-21 23:55',
         video: [
             'https://www.youtube.com/watch?v=y7OKqPJrUDw',
@@ -4487,6 +4650,7 @@ let commonEvents = [
         fmt: 'спринт, классика, выбор, эстафета 3х, эстафета 2х',
         owner: 'FSOR',
         orgeo: [6895, 6162],
+        orgeo_live: 6895,
         endReg: '2018-05-24 12:00',
         o_stuff: [3457, 3461, 3462, 3463, 3464, 3465],
         map: 'vidogoschi_2021'
@@ -4543,6 +4707,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '180617-18',
+        res: 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar',
         video: 'http://northernwind.spb.ru/videosplit/2018//kkp/day1',
         reskeep: 13,
         o_gps: {
@@ -4560,6 +4725,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '180617-18',
+        res: ['http://www.moscompass.ru/news/2018/20180619.htm', 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar'],
         map: 'kkp_solnechnoe_2018_06_19',
         o_gps: {
             'М': 4032,
@@ -4578,6 +4744,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '180617-18',
+        res: ['http://www.moscompass.ru/news/2018/20180620.htm', 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar'],
         map: 'kkp_solnechnoe_2018_06_20',
         o_gps: {
             'М': 4036,
@@ -4600,6 +4767,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '180617-18',
+        res: 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar',
         map: 'kkp_trostinka_2018_06_21',
         o_gps: {
             'Ж': 4039,
@@ -4622,7 +4790,8 @@ let commonEvents = [
         coord: [60.605316, 30.100992],
         orgeo: 6775,
         endReg: '2018-06-12 23:55',
-        res: 'https://o-site.spb.ru/_races/180622mms/1rez.htm',
+        res: ['https://o-site.spb.ru/_races/180622mms/1rez.htm', 'https://o-site.spb.ru/_races/180622mms/res3.htm'],
+        split: ['https://o-site.spb.ru/_races/180622mms/1split.htm', 'https://o-site.spb.ru/_races/180622mms/split3.htm'],
         video: 'https://www.youtube.com/watch?v=DmBYqYQ_XwQ',
         start: 'MMS',
         region: 'SPB',
@@ -4667,6 +4836,7 @@ let commonEvents = [
         coord: [55.3773, 41.616249],
         owner: 'FSOR',
         orgeo: 7094,
+        orgeo_live: true,
         o_stuff: [2539, 2540, 2541]
     },
     {
@@ -4751,6 +4921,7 @@ let commonEvents = [
         coord: [44.412766, 33.716579],
         owner: 'FSOR',
         orgeo: 7145,
+        orgeo_live: true,
         video: [
             'https://www.youtube.com/watch?v=lWrgcgZbe2o',
             'https://www.youtube.com/watch?v=7lLaeoFOi7I'
@@ -4795,7 +4966,7 @@ let commonEvents = [
             'https://rogaining.ru/news/rrc2018-entry',
             'https://rogaining.ru/news/rrc2018-results'
         ],
-        res: 'http://o-sibsport.ru/Documents/2018/2018_ChR_Rogein/24_ch/results24_1.htm',
+        res: ['http://o-sibsport.ru/Documents/2018/2018_ChR_Rogein/24_ch/results24_1.htm', 'http://o-sibsport.ru/Documents/2018/2018_ChR_Rogein/6_ch/results6.htm'],
         bulletin: [
             // 'http://kras-rogaining.ru/news/2-uncategorised/353-informatsiya-krasnoyarskij-rogejn-2017.html'
             'http://kras-rogaining.ru/blizhajshie-meropriyatiya-2/2-uncategorised/422-byulleten-1-15-j-chempionat-rossii-po-rogejnu.html'
@@ -4833,6 +5004,7 @@ let commonEvents = [
         fmt: 'спринт, классика, лонг',
         owner: 'FSOR',
         orgeo: 7347,
+        orgeo_live: true,
         o_stuff: [2655, 2656, 2657, 2658]
     },
     {
@@ -4871,6 +5043,7 @@ let commonEvents = [
         coord: [52.523556, 48.070465],
         owner: 'FSOR',
         orgeo: 7229,
+        orgeo_live: true,
         endReg: '2018-09-11 23:55'
     },
     {
@@ -4960,6 +5133,7 @@ let commonEvents = [
         coord: [56.104721, 40.016541],
         owner: 'FSOR',
         orgeo: 7918,
+        orgeo_live: true,
         o_stuff: [2743, 2744]
     },
     {
@@ -4973,6 +5147,7 @@ let commonEvents = [
         coord: [44.577709, 38.080212],
         owner: 'FSOR',
         orgeo: 7289,
+        orgeo_live: true,
         endReg: '2018-10-30 23:55'
     },
     {
@@ -5002,6 +5177,7 @@ let commonEvents = [
         coord: [56.236931, 84.963531],
         owner: 'FSOR',
         orgeo: 7852,
+        orgeo_live: true,
         endReg: '2018-11-30 16:00'
     },
     {
@@ -5016,6 +5192,7 @@ let commonEvents = [
         coord: [56.236931, 84.963531],
         owner: 'FSOR',
         orgeo: 7852,
+        orgeo_live: true,
         endReg: '2018-11-30 16:00'
     },
     {
@@ -5047,6 +5224,7 @@ let commonEvents = [
         coord: [55.764282, 37.773182],
         owner: 'FSOR',
         orgeo: 7959,
+        orgeo_live: true,
         endReg: '2018-12-26 00:05',
         video: [
             'https://www.youtube.com/watch?v=j7tuNYcEWLM',
@@ -5080,6 +5258,7 @@ let commonEvents = [
         coord: [44.676056, 34.416641],
         owner: 'FSOR',
         orgeo: 7703,
+        orgeo_live: true,
         endReg: '2018-12-25 23:00',
         o_stuff: [2788, 2789, 2790, 4331, 4332, 4333]
     },
@@ -5120,6 +5299,7 @@ let commonEvents = [
         coord: [54.461819, 53.536488],
         owner: 'FSOR',
         orgeo: 8425,
+        orgeo_live: true,
         endReg: '2019-01-22 22:00',
         map: 'oktyabrsky_spartak_winter_2006'
     },
@@ -5164,12 +5344,24 @@ let commonEvents = [
         region: 'SPB',
         type: 'SKI',
         coord: [60.367405, 29.553411],
-        res: 'http://www.northernwind.spb.ru/videosplit/',
+        res: [
+            'http://www.northernwind.spb.ru/videosplit/',
+            'https://o-site.spb.ru/_races/190201/res_veterany.rar',
+            'https://o-site.spb.ru/_races/190201/stud_res.rar',
+            'https://o-site.spb.ru/_races/190201/SPB_vseros_res.rar',
+            'https://o-site.spb.ru/_races/190201/summa_veterany.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/190201/split1.htm',
+            'https://o-site.spb.ru/_races/190201/split2.htm',
+            'https://o-site.spb.ru/_races/190201/split3.htm'
+        ],
         photo: 'http://photosport.online/index.html',
         info: 'Всероссийские соревнования по спортивному ориентированию (лыжные дисциплины) Всероссийские соревнования среди спортсменов среднего, старшего и пожилого возраста по спортивному ориентированию «Чемпионат Ветеранов» Всероссийские соревнования среди студентов',
         video: 'http://www.northernwind.spb.ru/videosplit/',
         o_site: '190201',
         orgeo: 8277,
+        orgeo_live: true,
         map: 'tsvelodubovo_winter_2003',
         o_gps: {
             '01-М': 4960,
@@ -5191,6 +5383,7 @@ let commonEvents = [
         fmt: 'классика, общий старт, эстафета 3х',
         owner: 'FSOR',
         orgeo: [8660, 8935],
+        orgeo_live: 8935,
         endReg: '2019-02-26 23:55'
     },
     {
@@ -5214,6 +5407,7 @@ let commonEvents = [
         coord: [44.131283, 43.02599],
         owner: 'FSOR',
         orgeo: 7992,
+        orgeo_live: true,
         endReg: '2019-03-15 23:55',
         res: 'https://rufso.orgeo.ru/event/results/7992',
         o_stuff: [2845, 2846, 2847],
@@ -5231,6 +5425,7 @@ let commonEvents = [
         coord: [64.536926, 40.565571],
         owner: 'FSOR',
         orgeo: 8240,
+        orgeo_live: true,
         endReg: '2019-03-19 04:10'
     },
     {
@@ -5244,6 +5439,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'blacksea2019',
+        orgeo_live: true,
         endReg: '2019-03-17 23:55',
         o_gps: {
             '28-Ж': 5179,
@@ -5284,6 +5480,7 @@ let commonEvents = [
         coord: [44.412766, 33.716579],
         owner: 'FSOR',
         orgeo: 8457,
+        orgeo_live: true,
         endReg: '2019-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/8457'
     },
@@ -5298,6 +5495,7 @@ let commonEvents = [
         coord: [44.550163, 33.956154],
         owner: 'FSOR',
         orgeo: 8624,
+        orgeo_live: true,
         endReg: '2019-03-31 23:00',
         res: 'https://rufso.orgeo.ru/event/results/8624'
     },
@@ -5311,7 +5509,8 @@ let commonEvents = [
         fmt: 'спринт, классика, лонг',
         coord: [50.512901, 40.2229],
         owner: 'FSOR',
-        orgeo: 9031
+        orgeo: 9031,
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20190411_3',
@@ -5397,6 +5596,7 @@ let commonEvents = [
         coord: [50.537979, 36.650105],
         owner: 'FSOR',
         orgeo: 8963,
+        orgeo_live: true,
         endReg: '2019-04-17 14:00',
         o_stuff: [2910, 2911, 2923]
     },
@@ -5411,6 +5611,7 @@ let commonEvents = [
         coord: [43.884151, 42.713432],
         owner: 'FSOR',
         orgeo: 8692,
+        orgeo_live: true,
         endReg: '2019-04-22 23:55'
     },
     {
@@ -5424,6 +5625,7 @@ let commonEvents = [
         coord: [55.211201, 44.129539],
         owner: 'FSOR',
         orgeo: 8211,
+        orgeo_live: true,
         endReg: '2019-04-22 23:55',
         o_gps: {
             '29-1': 5562,
@@ -5442,6 +5644,7 @@ let commonEvents = [
         coord: [55.268559, 65.326118],
         owner: 'FSOR',
         orgeo: 9011,
+        orgeo_live: true,
         endReg: '2019-04-24 22:00',
         o_gps: {
             '27-М21': 5581,
@@ -5475,6 +5678,7 @@ let commonEvents = [
         coord: [55.615341, 37.551888],
         owner: 'FSOR',
         orgeo: 9443,
+        orgeo_live: true,
         endReg: '2019-05-20 20:00',
         video: [
             'https://www.youtube.com/watch?v=NNxhFF4FIJg',
@@ -5492,6 +5696,7 @@ let commonEvents = [
         coord: [56.212254, 43.384933],
         owner: 'FSOR',
         orgeo: 9184,
+        orgeo_live: true,
         endReg: '2019-05-23 09:50',
         o_stuff: [2964, 2965, 2974, 2975, 2976, 2977],
         reskeep: [144, 147, 148],
@@ -5546,6 +5751,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
+        res: ['https://o-site.spb.ru/_races/190616-21_KKP/190617-20_kkp.rar', 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar'],
+        split: 'https://o-site.spb.ru/_races/190616-21_KKP/20190617_kkp_1_splits.htm',
         reskeep: 167,
         video: 'http://northernwind.spb.ru/videosplit/2019/kkp/day1',
         o_gps: {
@@ -5563,6 +5770,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
+        res: ['https://o-site.spb.ru/_races/190616-21_KKP/190618_res.htm', 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar'],
+        split: 'https://o-site.spb.ru/_races/190616-21_KKP/190618_split.htm',
         map: 'kkp_prudy_2019_06_18',
         o_gps: {
             'М': 5957,
@@ -5585,6 +5794,12 @@ let commonEvents = [
         region: 'SPB',
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/190616-21_KKP/190619_res.htm',
+            'http://www.moscompass.ru/news/2019/20190619sum.htm',
+            'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar'
+        ],
+        split: 'https://o-site.spb.ru/_races/190616-21_KKP/190619_split.htm',
         map: 'kkp_prudy_2019_06_19',
         o_gps: {
             'М': 5964,
@@ -5605,6 +5820,7 @@ let commonEvents = [
         region: 'SPB',
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
+        res: 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar',
         map: 'kkp_prudy_2019_06_20',
         o_gps: {
             'М': 5967,
@@ -5623,8 +5839,18 @@ let commonEvents = [
         coord: [60.591782, 30.222816],
         name: 'XXVII Мемориал М.Святкина',
         orgeo: 9132,
+        orgeo_live: true,
         endReg: '2019-06-12 08:30',
-        res: 'https://o-site.spb.ru/_races/190623MMS/res1.htm',
+        res: [
+            'https://o-site.spb.ru/_races/190623MMS/res1.htm',
+            'https://o-site.spb.ru/_races/190623MMS/res2.htm',
+            'https://o-site.spb.ru/_races/190623MMS/res3.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/190623MMS/split1.htm',
+            'https://o-site.spb.ru/_races/190623MMS/split2.htm',
+            'https://o-site.spb.ru/_races/190623MMS/split3.htm'
+        ],
         video: 'https://www.youtube.com/watch?v=0Hr9Tw0Cv5M',
         start: 'MMS',
         region: 'SPB',
@@ -5655,6 +5881,7 @@ let commonEvents = [
         fmt: 'спринт, лонг, эстафета 3х',
         owner: 'FSOR',
         orgeo: [9121, 10029],
+        orgeo_live: 10029,
         endReg: '2019-06-22 21:00',
         o_stuff: [3016, 3050]
     },
@@ -5682,6 +5909,7 @@ let commonEvents = [
         coord: [60.984615, 69.027267],
         owner: 'FSOR',
         orgeo: 'urfo2019',
+        orgeo_live: true,
         endReg: '2019-06-24 20:00',
         o_gps: {
             '29': 6051,
@@ -5749,6 +5977,7 @@ let commonEvents = [
         coord: [55.975983, 43.323795],
         owner: 'FSOR',
         orgeo: 8729,
+        orgeo_live: true,
         endReg: '2019-06-25 23:55',
         o_gps: {
             '06': 6090,
@@ -5767,6 +5996,7 @@ let commonEvents = [
         coord: [44.412106, 33.717201],
         owner: 'FSOR',
         orgeo: 9806,
+        orgeo_live: true,
         endReg: '2019-07-05 22:55',
         video: 'https://www.youtube.com/watch?v=0SW-U3K680A'
     },
@@ -5806,6 +6036,7 @@ let commonEvents = [
         fmt: 'лонг, общий старт, эстафета 2х, выбор',
         owner: 'FSOR',
         orgeo: [10038, 10152],
+        orgeo_live: 10152,
         endReg: '2019-07-15 22:00'
     },
     {
@@ -5819,6 +6050,7 @@ let commonEvents = [
         coord: [58.281528, 56.30463],
         owner: 'FSOR',
         orgeo: 9828,
+        orgeo_live: true,
         endReg: '2019-07-15 09:00'
     },
     {
@@ -5854,7 +6086,22 @@ let commonEvents = [
         place: 'Поляны, ДОЛ Университетский, ДОЛ Волна',
         name: 'Фестиваль 60-летия спортивного ориентирования в России',
         region: 'SPB',
-        res: 'http://o-site.spb.ru/_races/19080105/res1.htm',
+        res: [
+            'http://o-site.spb.ru/_races/19080105/res1.htm',
+            'https://o-site.spb.ru/_races/19080105/20190806_vseros.rar',
+            'https://o-site.spb.ru/_races/19080105/PervRos_SPb_res.rar',
+            'https://o-site.spb.ru/_races/19080105/Veterany-summa.pdf',
+            'http://o-site.spb.ru/_races/19080105/r_2est.htm',
+            'http://o-site.spb.ru/_races/19080105/r_2fest.htm',
+            'http://o-site.spb.ru/_races/19080105/r_3%20(1).htm',
+            'http://o-site.spb.ru/_races/19080105/res3.htm',
+            'http://o-site.spb.ru/_races/19080105/r_3sum.htm'
+        ],
+        split: [
+            'http://o-site.spb.ru/_races/19080105/split1.htm',
+            'http://o-site.spb.ru/_races/19080105/r_2fest_spl.htm',
+            'http://o-site.spb.ru/_races/19080105/split3.htm'
+        ],
         photo: 'http://vk.com/album-154221178_264969152',
         video: [
             'https://www.youtube.com/watch?v=yPT8N3zEwxs',
@@ -5889,6 +6136,7 @@ let commonEvents = [
         coord: [57.501656, 42.330311],
         owner: 'FSOR',
         orgeo: 10017,
+        orgeo_live: true,
         endReg: '2019-08-01 00:00',
         o_stuff: [3078, 3079, 3080, 3082, 3083, 3084]
     },
@@ -5903,6 +6151,7 @@ let commonEvents = [
         coord: [56.087219, 40.437428],
         owner: 'FSOR',
         orgeo: 10301,
+        orgeo_live: true,
         res: 'https://rufso.orgeo.ru/event/results/10301',
         video: [
             'https://youtu.be/XessFz3mInU',
@@ -5921,6 +6170,7 @@ let commonEvents = [
         coord: [57.635136, 27.828114],
         owner: 'FSOR',
         orgeo: 10369,
+        orgeo_live: true,
         o_gps: {
             '24-1': 6254,
             '24-2': 6255,
@@ -5946,8 +6196,9 @@ let commonEvents = [
         res: [
             'https://rogaining-ural.ru/upload/results/rrc20190824/results_total.html',
             'https://rogaining-ural.ru/upload/results/rrc20190824/results_class.html',
-            'https://rogaining-ural.ru/upload/results/rrc20190824/stat_controls.html'
+            'https://rogaining-ural.ru/upload/results/rrc20190824/stat_controls.html',
             // 'https://rogaining-ural.ru/upload/results/nurog20190824/results_format.html' // недоступна
+            'https://rogaining-ural.ru/upload/results/nurog20190824/results_class.html'
         ],
         maps: ['https://rogaining-ural.ru/upload/results/rrc20190824/myroute/map20190824.jpg'],
         map: 'verkh_neyvinsky_rrc_2019',
@@ -5977,6 +6228,7 @@ let commonEvents = [
         coord: [54.768459, 32.049599],
         owner: 'FSOR',
         orgeo: 10178,
+        orgeo_live: true,
         endReg: '2019-09-12 15:00',
         o_gps: 6398
     },
@@ -6035,6 +6287,7 @@ let commonEvents = [
         coord: [43.127121, 131.898788],
         owner: 'FSOR',
         orgeo: 10490,
+        orgeo_live: true,
         endReg: '2019-10-10 02:00'
     },
     {
@@ -6048,6 +6301,7 @@ let commonEvents = [
         coord: [56.088463, 40.103394],
         owner: 'FSOR',
         orgeo: 11024,
+        orgeo_live: true,
         o_gps: {
             '25-М16': 6702,
             '27': 6705
@@ -6065,6 +6319,7 @@ let commonEvents = [
         coord: [54.925205, 20.166349],
         owner: 'FSOR',
         orgeo: 9599,
+        orgeo_live: true,
         endReg: '2019-11-01 22:55',
         res: 'https://rufso.orgeo.ru/event/results/9599',
         video: [
@@ -6113,6 +6368,7 @@ let commonEvents = [
         coord: [55.156544, 59.698799],
         owner: 'FSOR',
         orgeo: 10939,
+        orgeo_live: true,
         endReg: '2019-12-09 12:00',
         res: 'https://rufso.orgeo.ru/event/results/10939'
     },
@@ -6129,6 +6385,7 @@ let commonEvents = [
         coord: [55.599274, 37.585777],
         owner: 'FSOR',
         orgeo: 'o_noviy_god_2019',
+        orgeo_live: true,
         endReg: '2019-12-25 19:50',
         video: [
             'https://www.youtube.com/watch?v=sPBoMDJIhsA',
@@ -6148,6 +6405,7 @@ let commonEvents = [
         coord: [58.03688, 56.416512],
         owner: 'FSOR',
         orgeo: 10932,
+        orgeo_live: true,
         endReg: '2020-01-02 09:00'
     },
     {
@@ -6161,6 +6419,7 @@ let commonEvents = [
         coord: [44.676044, 34.416977],
         owner: 'FSOR',
         orgeo: 11123,
+        orgeo_live: true,
         endReg: '2019-12-25 23:00',
         o_gps: 6946,
         o_stuff: [3259, 3336, 3337, 3338, 3339]
@@ -6206,6 +6465,7 @@ let commonEvents = [
         coord: [56.401413, 65.32579],
         owner: 'FSOR',
         orgeo: 'tmn2019',
+        orgeo_live: true,
         endReg: '2020-01-22 12:00',
         o_gps: 7048
     },
@@ -6232,6 +6492,7 @@ let commonEvents = [
         coord: [51.913132, 85.979195],
         owner: 'FSOR',
         orgeo: 11543,
+        orgeo_live: true,
         endReg: '2020-01-20 20:00'
     },
     {
@@ -6257,6 +6518,7 @@ let commonEvents = [
         fmt: 'спринт, классика, эстафета 3х',
         owner: 'FSOR',
         orgeo: [12252, 12282],
+        orgeo_live: true,
         endReg: '2020-02-25 00:00'
     },
     {
@@ -6269,7 +6531,8 @@ let commonEvents = [
         type: 'SKI',
         fmt: 'спринт, классика, эстафета 3х',
         owner: 'FSOR',
-        orgeo: [12298, 12297]
+        orgeo: [12298, 12297],
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20200320_2',
@@ -6282,6 +6545,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'blacksea2020',
+        orgeo_live: true,
         endReg: '2020-03-10 23:55'
     },
     {
@@ -6753,11 +7017,8 @@ let commonEvents = [
         ],
         map: 'chr_2020_rogeyn_2020',
         o_gps: 8154,
-        res: [
-            'https://rogaining.ru/results/rrc-results/rrc2020-results.html',
-            'https://rogaining.ru/download/results/rrc_2020_results.xls',
-            'https://rogaining.ru/download/results/rrc2020_results.xls'
-        ],
+        res: 'https://rogaining.ru/results/rrc-results/rrc2020-results.html',
+        split: ['https://rogaining.ru/download/results/rrc_2020_results.xls', 'https://rogaining.ru/download/results/rrc2020_results.xls'],
         maps: ['https://rogaining.ru/results/rrc-results/rrc2020_map.jpg'],
         bulletin: [
             // 'https://rogaining.ru/download/doc/rrc2020_bulletin_1.pdf'
@@ -6791,6 +7052,7 @@ let commonEvents = [
         coord: [55.629574, 37.87059],
         owner: 'FSOR',
         orgeo: 13373,
+        orgeo_live: true,
         endReg: '2020-09-14 00:00'
     },
     {
@@ -6805,6 +7067,7 @@ let commonEvents = [
         coord: [54.847027, 83.095444],
         owner: 'FSOR',
         orgeo: 13171,
+        orgeo_live: true,
         endReg: '2020-09-18 23:55'
     },
     {
@@ -6850,6 +7113,7 @@ let commonEvents = [
         coord: [56.109978, 40.334423],
         owner: 'FSOR',
         orgeo: 'vsr2020',
+        orgeo_live: true,
         o_stuff: [3707, 3712, 3731, 3736, 3737]
     },
     {
@@ -6875,6 +7139,7 @@ let commonEvents = [
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
         orgeo: 'uu2020',
+        orgeo_live: true,
         endReg: '2020-11-25 09:00'
     },
     {
@@ -6914,6 +7179,7 @@ let commonEvents = [
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
         orgeo: 'gornaz',
+        orgeo_live: true,
         endReg: '2020-12-09 13:00',
         res: 'https://rufso.orgeo.ru/event/results/gornaz'
     },
@@ -6930,6 +7196,7 @@ let commonEvents = [
         coord: [55.601685, 37.553543],
         owner: 'FSOR',
         orgeo: 'o_noviy_god_2020',
+        orgeo_live: true,
         endReg: '2020-12-23 23:00',
         video: [
             'https://www.youtube.com/watch?v=khgylMn2ahE',
@@ -6948,6 +7215,7 @@ let commonEvents = [
         coord: [58.334614, 58.386513],
         owner: 'FSOR',
         orgeo: 14469,
+        orgeo_live: true,
         endReg: '2021-01-02 10:00'
     },
     {
@@ -6961,6 +7229,7 @@ let commonEvents = [
         coord: [44.676056, 34.416641],
         owner: 'FSOR',
         orgeo: 14563,
+        orgeo_live: true,
         endReg: '2020-12-25 22:00',
         o_gps: {
             '04-М': 8759,
@@ -6983,6 +7252,7 @@ let commonEvents = [
         coord: [54.461819, 53.536488],
         owner: 'FSOR',
         orgeo: 14997,
+        orgeo_live: true,
         res: 'https://rufso.orgeo.ru/event/results/14997',
         map: 'oktyabrsky_spartak_winter_2006'
     },
@@ -7001,6 +7271,7 @@ let commonEvents = [
         info: '1 этап Первых Всероссийских игр по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций. В программе: виртуальная О-дистанция по исторической части Выборга! 22 января в 16:00 (МСК) на платформе ZOOM состоится Всероссийский обучающий семинар "Трейл-ориентирование - спорт равных возможностей", на котором представители оргкомитета расскажут о специфике прохождения дистанции 1 этапа Игр в онлайн-формате.',
         o_site: '270120',
         bulletin: 'https://o-site.spb.ru/_races/270120/Informatsionny_byul2-2.pdf',
+        res: 'https://o-site.spb.ru/_races/270120/prot_v2.pdf',
         map: 'vyborg_rfar_2013'
     },
     {
@@ -7037,6 +7308,7 @@ let commonEvents = [
         coord: [57.974739, 56.159405],
         owner: 'FSOR',
         orgeo: 'pfo2021',
+        orgeo_live: true,
         endReg: '2021-01-27 09:00'
     },
     {
@@ -7051,6 +7323,7 @@ let commonEvents = [
         coord: [52.305813, 104.35894],
         owner: 'FSOR',
         orgeo: 14596,
+        orgeo_live: true,
         endReg: '2021-01-28 04:00'
     },
     {
@@ -7063,7 +7336,18 @@ let commonEvents = [
         coord: [60.64481, 30.201199],
         place: 'Петровское',
         fmt: 'маркированная трасса, классика, эстафета',
-        res: 'https://o-site.spb.ru/_races/21012830/210129_rez.htm',
+        res: [
+            'https://o-site.spb.ru/_races/21012830/210129_rez.htm',
+            'https://o-site.spb.ru/_races/21012830/21012931_resFO.zip',
+            'https://o-site.spb.ru/_races/21012830/210130_rez.htm',
+            'https://o-site.spb.ru/_races/21012830/210131_rez.htm',
+            'https://o-site.spb.ru/_races/21012830/210131_mass_rez.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/21012830/210130_spl.htm',
+            'https://o-site.spb.ru/_races/21012830/210131_spl.htm',
+            'https://o-site.spb.ru/_races/21012830/210131_mass_spl.htm'
+        ],
         o_site: '21012830',
         orgeo: 14523,
         o_gps: {
@@ -7099,7 +7383,8 @@ let commonEvents = [
         reg: 'http://forms.gle/SkGXeRE7ZWmej4US9',
         info: '2 этап Первых Всероссийских игр по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций. В программе: виртуальная О-дистанция по курортному парку г.Кисловодск. 19 февраля в 16:00 (МСК) на платформе ZOOM состоится Всероссийский обучающий семинар "Трейл-ориентирование - ресурс дополнительного образования", на котором представители оргкомитета расскажут о специфике прохождения дистанции 2 этапа Игр в онлайн-формате.',
         o_site: '210225_azimut',
-        bulletin: 'https://o-site.spb.ru/_races/210225_azimut/Informatsionny_byul_1_po_etapu_2.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/210225_azimut/Informatsionny_byul_1_po_etapu_2.pdf',
+        res: 'https://o-site.spb.ru/_races/210225_azimut/official_prot.pdf'
     },
     {
         id: 'MAJOR_20210311_2',
@@ -7113,6 +7398,7 @@ let commonEvents = [
         coord: [64.462059, 40.945724],
         owner: 'FSOR',
         orgeo: 14978,
+        orgeo_live: true,
         endReg: '2021-03-03 00:00',
         res: 'https://rufso.orgeo.ru/event/results/14978'
     },
@@ -7123,7 +7409,8 @@ let commonEvents = [
         type: 'TRAIL_O',
         info: '3 этап Первых Всероссийских игр по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций. В программе: виртуальная О-дистанция по Елагину острову (СПб). 15 марта в 12:00 (МСК) на платформе ZOOM состоится Всероссийский обучающий семинар "Трейл-ориентирование - ресурс дополнительного образования", на котором представители оргкомитета расскажут о специфике прохождения дистанции 3 этапа Игр в онлайн-формате.',
         o_site: '210316_azimut',
-        bulletin: 'https://o-site.spb.ru/_races/210316_azimut/Inf_bul.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/210316_azimut/Inf_bul.pdf',
+        res: 'http://drive.google.com/drive/folders/1vI9CL_XHW0TtpfW8XeuUvMc_8lTlMwBo?usp=sharing'
     },
     {
         id: 'MAJOR_20210320_1',
@@ -7136,6 +7423,7 @@ let commonEvents = [
         coord: [44.120075, 43.076881],
         owner: 'FSOR',
         orgeo: 15041,
+        orgeo_live: true,
         endReg: '2021-03-19 00:00',
         o_gps: {
             '22': 9182,
@@ -7157,6 +7445,7 @@ let commonEvents = [
         coord: [44.577709, 38.080212],
         owner: 'FSOR',
         orgeo: 'blacksea2021',
+        orgeo_live: true,
         endReg: '2021-03-17 15:00',
         o_gps: {
             '28-М': 9266,
@@ -7188,6 +7477,7 @@ let commonEvents = [
         coord: [48.718079, 44.504639],
         owner: 'FSOR',
         orgeo: 'kubok_rossii2021',
+        orgeo_live: true,
         endReg: '2021-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/kubok_rossii2021'
     },
@@ -7227,6 +7517,7 @@ let commonEvents = [
         fmt: 'многодневный, классика, общий старт',
         owner: 'FSOR',
         orgeo: [15904, 16497],
+        orgeo_live: 16497,
         endReg: '2021-04-13 04:00',
         o_gps: {
             '16-М': 9391,
@@ -7287,6 +7578,7 @@ let commonEvents = [
         coord: [56.863323, 35.88699],
         owner: 'FSOR',
         orgeo: 15398,
+        orgeo_live: true,
         endReg: '2021-04-19 20:00'
     },
     {
@@ -7300,6 +7592,7 @@ let commonEvents = [
         coord: [47.653923, 41.992069],
         owner: 'FSOR',
         orgeo: 16316,
+        orgeo_live: true,
         endReg: '2021-04-20 09:00',
         bulletin: 'https://docs.google.com/document/d/1_aOIYxaBSLx73RhudfIW-ZVB7GU53HtpaF_ckY-ZvE4/edit?usp=sharing',
         o_gps: {
@@ -7323,6 +7616,7 @@ let commonEvents = [
         coord: [53.476288, 49.792648],
         owner: 'FSOR',
         orgeo: 12068,
+        orgeo_live: true,
         endReg: '2021-04-18 16:45',
         o_gps: {
             '23-М50': 9493,
@@ -7357,6 +7651,7 @@ let commonEvents = [
         coord: [55.329231, 62.672791],
         owner: 'FSOR',
         orgeo: 'kurgan2021',
+        orgeo_live: true,
         endReg: '2021-04-21 18:00',
         o_gps: {
             '23-1': 9550,
@@ -7419,6 +7714,7 @@ let commonEvents = [
         coord: [56.215927, 43.359737],
         owner: 'FSOR',
         orgeo: 12717,
+        orgeo_live: true,
         endReg: '2021-04-30 23:00',
         bulletin: 'https://fsono.ru/wp-content/uploads/2021/04/202105_dzer_infobul2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/12717',
@@ -7443,7 +7739,8 @@ let commonEvents = [
         ],
         res: [
             'https://rogaining.ru/results/rrc-results/rrc2021-results.html',
-            'https://rogaining.ru/download/doc/rrc_2021_results.xlsx'
+            'https://rogaining.ru/download/doc/rrc_2021_results.xlsx',
+            'https://zalesye2021.ru/wp-content/uploads/2021/09/Расследование-Юбилей-А.-Невского.pdf'
         ],
         bulletin: [
             // 'https://zalesye2021.ru/wp-content/uploads/2020/06/Event_and_Team_Presentation_RRC_Zalesje2021_02.06.2020-%D1%80%D1%83%D1%81.pdf'
@@ -7483,6 +7780,7 @@ let commonEvents = [
         fmt: 'классика, лонг, многодневный, эстафета 2х',
         owner: 'FSOR',
         orgeo: 'o_slet_moscow_2021',
+        orgeo_live: true,
         o_gps: 10046
     },
     {
@@ -7495,6 +7793,7 @@ let commonEvents = [
         fmt: 'выбор, классика, эстафета 2х, спринт, эстафета 3х',
         owner: 'FSOR',
         orgeo: 15763,
+        orgeo_live: true,
         endReg: '2021-05-30 23:55'
     },
     {
@@ -7508,6 +7807,7 @@ let commonEvents = [
         coord: [48.331596, 134.919403],
         owner: 'FSOR',
         orgeo: 17091,
+        orgeo_live: true,
         endReg: '2021-06-12 00:00'
     },
     {
@@ -7521,6 +7821,7 @@ let commonEvents = [
         coord: [48.331596, 134.919403],
         owner: 'FSOR',
         orgeo: 17091,
+        orgeo_live: true,
         endReg: '2021-06-12 00:00'
     },
     {
@@ -7529,7 +7830,12 @@ let commonEvents = [
         endDate: '2021-06-18',
         place: 'Каменногорск',
         name: 'Фестиваль трейл-ориентирования (Карельские скалы)',
-        res: 'https://o-site.spb.ru/_races/210618_trailo/210615_absolyut.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/210618_trailo/210615_absolyut.pdf',
+            'https://o-site.spb.ru/_races/210618_trailo/210615_P-class.pdf',
+            'https://o-site.spb.ru/_races/210618_trailo/210616_absolyut.pdf',
+            'https://o-site.spb.ru/_races/210618_trailo/20210616_protokol_P_class.pdf'
+        ],
         info: 'Всероссийские соревнования по трейл-ориентированию "ЧЕМПИОНАТ ФЕДЕРАЦИИ СПОРТИВНОГО ОРИЕНТИРОВАНИЯ" Всероссийские соревнования по трейл-ориентированию "ПЕРВЕНСТВО ФЕДЕРАЦИИ СПОРТИВНОГО ОРИЕНТИРОВАНИЯ"',
         type: 'TRAIL_O',
         coord: [60.992455, 29.183138],
@@ -7682,6 +7988,7 @@ let commonEvents = [
         coord: [56.329918, 44.009193],
         owner: 'FSOR',
         orgeo: 17264,
+        orgeo_live: true,
         endReg: '2021-06-20 23:55',
         o_gps: {
             '25-М': 10281,
@@ -7716,6 +8023,7 @@ let commonEvents = [
         coord: [56.401413, 65.32579],
         owner: 'FSOR',
         orgeo: 'tyumen2021',
+        orgeo_live: true,
         endReg: '2021-06-21 20:00'
     },
     {
@@ -7729,6 +8037,7 @@ let commonEvents = [
         coord: [55.344639, 86.05896],
         owner: 'FSOR',
         orgeo: 16252,
+        orgeo_live: true,
         endReg: '2021-06-22 18:00',
         o_gps: {
             '25-М': 10283,
@@ -7759,6 +8068,7 @@ let commonEvents = [
         coord: [56.329918, 44.009193],
         owner: 'FSOR',
         orgeo: 17263,
+        orgeo_live: true,
         endReg: '2021-06-20 23:55',
         o_gps: {
             '02-Ж': 10350,
@@ -7787,11 +8097,8 @@ let commonEvents = [
             'https://rogaining.ru/news/rrf-news/kayak-rrc-2021-results',
             'https://o-site.spb.ru/race.php?id=2021GK'
         ],
-        res: [
-            'https://vk.com/doc3096232_603829968',
-            'https://o-site.spb.ru/_races/2021GK/210703R_res.pdf',
-            'https://o-site.spb.ru/_races/2021GK/210703R_split.htm'
-        ],
+        res: ['https://vk.com/doc3096232_603829968', 'https://o-site.spb.ru/_races/2021GK/210703R_res.pdf'],
+        split: 'https://o-site.spb.ru/_races/2021GK/210703R_split.htm',
         photo: 'https://vk.com/album-31941981_280409041',
         bulletin: 'https://rogaining.ru/download/doc/gk82_bul_4.pdf',
         endDate: '2021-07-04',
@@ -7810,6 +8117,7 @@ let commonEvents = [
         coord: [44.412106, 33.717201],
         owner: 'FSOR',
         orgeo: 15486,
+        orgeo_live: true,
         endReg: '2021-07-05 20:00',
         o_gps: {
             '11-М16': 10458,
@@ -7834,6 +8142,7 @@ let commonEvents = [
         coord: [53.286835, 83.70134],
         owner: 'FSOR',
         orgeo: 17373,
+        orgeo_live: true,
         endReg: '2021-07-11 20:00',
         res: 'https://rufso.orgeo.ru/event/results/17373',
         o_gps: {
@@ -7883,6 +8192,7 @@ let commonEvents = [
         coord: [57.004021, 40.979687],
         owner: 'FSOR',
         orgeo: 'sitc_road',
+        orgeo_live: true,
         endReg: '2021-08-10 23:55',
         video: [
             'https://www.youtube.com/watch?v=PixQdFlW4V8',
@@ -7902,6 +8212,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 16219,
+        orgeo_live: true,
         endReg: '2021-08-12 08:00',
         res: 'https://rufso.orgeo.ru/event/results/16219'
     },
@@ -7928,6 +8239,7 @@ let commonEvents = [
         fmt: 'спринт, общий старт, эстафета 4х',
         owner: 'FSOR',
         orgeo: [17768, 17767],
+        orgeo_live: true,
         o_gps: {
             '22-М': 10735,
             '22-Ж': 10736
@@ -7945,6 +8257,7 @@ let commonEvents = [
         coord: [58.372765, 33.298676],
         owner: 'FSOR',
         orgeo: 17616,
+        orgeo_live: true,
         endReg: '2021-08-20 00:00',
         video: 'https://www.youtube.com/watch?v=XHDBdTLBAPI',
         o_stuff: [4484, 4487]
@@ -7958,9 +8271,21 @@ let commonEvents = [
         fmt: 'классика, мн.кросс, лонг',
         coord: [58.372765, 33.298676],
         orgeo: 17616,
+        orgeo_live: true,
         endReg: '2021-08-20 00:00',
         o_site: '20210827_okulovka',
-        bulletin: 'https://o-site.spb.ru/_races/20210827_okulovka/b4.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/20210827_okulovka/b4.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/20210827_okulovka/res1.htm',
+            'https://o-site.spb.ru/_races/20210827_okulovka/res2.htm',
+            'https://o-site.spb.ru/_races/20210827_okulovka/res3.htm',
+            'https://o-site.spb.ru/_races/20210827_okulovka/summa2.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/20210827_okulovka/split1.htm',
+            'https://o-site.spb.ru/_races/20210827_okulovka/split2.htm',
+            'https://o-site.spb.ru/_races/20210827_okulovka/split_3.htm'
+        ]
     },
     {
         id: 'SPB_20210905_1',
@@ -7993,6 +8318,7 @@ let commonEvents = [
         coord: [54.785507, 83.034309],
         owner: 'FSOR',
         orgeo: 'prostory2021',
+        orgeo_live: true,
         endReg: '2021-09-05 23:55'
     },
     {
@@ -8017,6 +8343,7 @@ let commonEvents = [
         coord: [54.94788, 41.33157],
         owner: 'FSOR',
         orgeo: 17660,
+        orgeo_live: true,
         endReg: '2021-09-12 20:00',
         o_gps: 10940,
         o_stuff: [4515, 4516, 4517, 4522, 4523, 4524],
@@ -8033,6 +8360,7 @@ let commonEvents = [
         coord: [46.347088, 48.015942],
         owner: 'FSOR',
         orgeo: 17648,
+        orgeo_live: true,
         endReg: '2021-09-13 23:50',
         bulletin: 'https://disk.yandex.ru/i/JnXHcnwvbgIqiw'
     },
@@ -8061,6 +8389,7 @@ let commonEvents = [
         coord: [42.864079, 132.646637],
         owner: 'FSOR',
         orgeo: 'pacific_ocean',
+        orgeo_live: true,
         endReg: '2021-09-28 17:00',
         o_gps: {
             '01-М': 11117,
@@ -8093,6 +8422,7 @@ let commonEvents = [
         coord: [51.554958, 45.921677],
         owner: 'FSOR',
         orgeo: 17443,
+        orgeo_live: true,
         endReg: '2021-10-05 20:40',
         res: 'https://rufso.orgeo.ru/event/results/17443'
     },
@@ -8116,7 +8446,8 @@ let commonEvents = [
         fmt: 'спринт, классика, многодневный',
         coord: [56.109978, 40.334423],
         owner: 'FSOR',
-        orgeo: 19011
+        orgeo: 19011,
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20211104_1',
@@ -8129,6 +8460,7 @@ let commonEvents = [
         coord: [44.563335, 40.096333],
         owner: 'FSOR',
         orgeo: 18092,
+        orgeo_live: true,
         endReg: '2021-11-03 13:00',
         res: 'https://rufso.orgeo.ru/event/results/18092',
         o_gps: 11491
@@ -8164,6 +8496,7 @@ let commonEvents = [
         coord: [61.25716, 73.160667],
         owner: 'FSOR',
         orgeo: 18459,
+        orgeo_live: true,
         endReg: '2021-11-15 00:00',
         res: 'https://rufso.orgeo.ru/event/results/18459',
         o_gps: {
@@ -8208,6 +8541,7 @@ let commonEvents = [
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
         orgeo: 18568,
+        orgeo_live: true,
         endReg: '2021-11-30 08:00',
         res: 'https://rufso.orgeo.ru/event/results/18568',
         o_gps: {
@@ -8254,6 +8588,7 @@ let commonEvents = [
         coord: [54.421131, 53.445721],
         owner: 'FSOR',
         orgeo: 19398,
+        orgeo_live: true,
         endReg: '2021-12-31 23:55'
     },
     {
@@ -8267,6 +8602,7 @@ let commonEvents = [
         coord: [44.676056, 34.416641],
         owner: 'FSOR',
         orgeo: 19257,
+        orgeo_live: true,
         endReg: '2021-12-25 23:00',
         o_gps: 11798,
         video: [
@@ -8297,6 +8633,7 @@ let commonEvents = [
         coord: [61.763985, 34.349205],
         owner: 'FSOR',
         orgeo: 19504,
+        orgeo_live: true,
         endReg: '2022-01-21 15:00',
         res: 'https://orgeo.ru/files/event/file/19504_cbfddafe5c.zip'
     },
@@ -8343,6 +8680,7 @@ let commonEvents = [
         coord: [57.204449, 60.120972],
         owner: 'FSOR',
         orgeo: 19737,
+        orgeo_live: true,
         endReg: '2022-01-18 23:55',
         o_gps: {
             '21-М': 11897,
@@ -8368,6 +8706,7 @@ let commonEvents = [
         fmt: 'спринт, классика, эстафета 3х',
         owner: 'FSOR',
         orgeo: [19475, 20120],
+        orgeo_live: 20120,
         endReg: '2022-01-18 23:00'
     },
     {
@@ -8394,6 +8733,7 @@ let commonEvents = [
         coord: [58.993954, 38.407375],
         owner: 'FSOR',
         orgeo: 19246,
+        orgeo_live: true,
         endReg: '2022-01-23 10:00',
         res: 'https://rufso.orgeo.ru/event/results/19246'
     },
@@ -8441,6 +8781,7 @@ let commonEvents = [
         coord: [54.805351, 56.035713],
         owner: 'FSOR',
         orgeo: 20485,
+        orgeo_live: true,
         endReg: '2022-02-26 19:00'
     },
     {
@@ -8455,6 +8796,7 @@ let commonEvents = [
         coord: [54.805351, 56.035713],
         owner: 'FSOR',
         orgeo: 20493,
+        orgeo_live: true,
         endReg: '2022-03-01 00:00',
         res: [
             'https://orgeo.ru/files/event/file/20493_d3863c8478.pdf',
@@ -8482,6 +8824,7 @@ let commonEvents = [
         coord: [64.462059, 40.945724],
         owner: 'FSOR',
         orgeo: 20119,
+        orgeo_live: true,
         endReg: '2022-03-10 23:00'
     },
     {
@@ -8495,6 +8838,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'blacksea2022',
+        orgeo_live: true,
         endReg: '2022-03-15 15:00',
         o_gps: {
             '21-М18': 12252,
@@ -8545,6 +8889,7 @@ let commonEvents = [
         coord: [54.795185, 83.107819],
         owner: 'FSOR',
         orgeo: 'nsk2022',
+        orgeo_live: true,
         endReg: '2022-03-15 23:55',
         res: 'https://rufso.orgeo.ru/event/results/nsk2022',
         o_gps: 12307
@@ -8560,6 +8905,7 @@ let commonEvents = [
         coord: [44.136578, 43.045334],
         owner: 'FSOR',
         orgeo: 19537,
+        orgeo_live: true,
         endReg: '2022-03-21 23:05',
         res: 'https://rufso.orgeo.ru/event/results/19537',
         o_gps: {
@@ -8591,6 +8937,7 @@ let commonEvents = [
         coord: [44.135117, 43.03157],
         owner: 'FSOR',
         orgeo: 19546,
+        orgeo_live: true,
         endReg: '2022-04-05 09:00',
         res: 'https://rufso.orgeo.ru/event/results/19546',
         o_gps: {
@@ -8609,6 +8956,7 @@ let commonEvents = [
         fmt: 'спринт, лонг, классика',
         owner: 'FSOR',
         orgeo: 21519,
+        orgeo_live: true,
         o_gps: 12612,
         video: 'https://www.youtube.com/watch?v=Wu8jGwAoh8g',
         map: 'pavlovsk_school_464'
@@ -8637,6 +8985,7 @@ let commonEvents = [
         coord: [44.136578, 43.045334],
         owner: 'FSOR',
         orgeo: 19552,
+        orgeo_live: true,
         endReg: '2022-04-13 18:00',
         res: 'https://rufso.orgeo.ru/event/results/19552'
     },
@@ -8661,6 +9010,7 @@ let commonEvents = [
         coord: [53.286835, 83.70134],
         owner: 'FSOR',
         orgeo: 21166,
+        orgeo_live: true,
         endReg: '2022-04-13 20:00',
         o_gps: {
             '22': 12704,
@@ -8681,6 +9031,7 @@ let commonEvents = [
         coord: [52.727421, 41.645596],
         owner: 'FSOR',
         orgeo: 20444,
+        orgeo_live: true,
         endReg: '2022-04-19 21:00'
     },
     {
@@ -8694,6 +9045,7 @@ let commonEvents = [
         coord: [43.00415, 44.722118],
         owner: 'FSOR',
         orgeo: 20725,
+        orgeo_live: true,
         endReg: '2022-04-20 12:00'
     },
     {
@@ -8707,6 +9059,7 @@ let commonEvents = [
         coord: [53.11953, 45.137451],
         owner: 'FSOR',
         orgeo: 20971,
+        orgeo_live: true,
         endReg: '2022-04-15 23:55',
         o_gps: {
             '22-М55': 12710,
@@ -8732,6 +9085,7 @@ let commonEvents = [
         coord: [55.521626, 65.34507],
         owner: 'FSOR',
         orgeo: 'kurgan2022',
+        orgeo_live: true,
         endReg: '2022-04-20 12:00',
         o_gps: 12723
     },
@@ -8746,6 +9100,7 @@ let commonEvents = [
         coord: [53.286835, 83.70134],
         owner: 'FSOR',
         orgeo: 21166,
+        orgeo_live: true,
         endReg: '2022-04-13 20:00',
         o_gps: {
             '26-ALL': 12764,
@@ -8786,6 +9141,7 @@ let commonEvents = [
         coord: [55.601685, 37.553543],
         owner: 'FSOR',
         orgeo: 22006,
+        orgeo_live: true,
         endReg: '2022-05-25 23:55'
     },
     {
@@ -8798,6 +9154,7 @@ let commonEvents = [
         fmt: 'эстафета 2х, эстафета 3х, лонг, выбор, классика',
         owner: 'FSOR',
         orgeo: 'vseros_day5',
+        orgeo_live: true,
         o_gps: {
             '31': 13213,
             '01': 13222,
@@ -8829,10 +9186,11 @@ let commonEvents = [
         info: 'Личные соревнования. Группы: МЖ-Элита, 14, 16, 18. Кросс-выбор — М: Владислав Митяков (27_ХКСШОР (Спринт)) - 1, Иван Козорез (27_Хабаровский край) - 2, Дмитрий Гоманюк (27_ХКСШОР (Спринт)) - 3; Ж: Вероника Бобришова (27_СК Ильинка, Хабар) - 1, Алина Игнатова (27_СШОР №4 "Импульс") - 2, Анастасия Бугаенко (27_ХКСШОР (Спринт)) - 3. Кросс-классика-общий старт — М: Иван Козорез (27_Хабаровский край) - 1, Максим Жилин (27_СШОР №4 "Импульс") - 2, Максим Трифоненко (27_ВВО, Хабаровск) - 3; Ж: Мария Воробьева (27_СШОР №4 "Импульс") - 1, Алина Игнатова (27_СШОР №4 "Импульс") - 2, Анастасия Кравченко (27_г.Хабаровск, Хаба) - 3. Сумма 2х дней — М: Иван Козорез (27_Хабаровский край) - 1, Вячеслав Чекун (27_Хабаровск, лично) - 2, Дмитрий Семенов (27_ХКСШОР (Спринт)) - 3; Ж: Алена Трапезникова (27_Комсомольск-на-Ам) - 1, Мария Воробьева (27_СШОР №4 "Импульс") - 2, Алина Игнатова (27_СШОР №4 "Импульс") - 3. Кросс-многодневный (финал) — М: Иван Козорез (27_Хабаровский край) - 1, Вячеслав Чекун (27_Хабаровск, лично) - 2, Василий Глухарев (3_Бурятия, Улан-Удэ) - 3; Ж: Алена Трапезникова (27_Комсомольск-на-Ам) - 1, Мария Воробьева (27_СШОР №4 "Импульс") - 2, Наталья Наумова (27_Хабаровск, лично) - 3.',
         fmt: 'выбор, классика, общий старт, многодневный',
         coord: [48.331596, 134.919403],
+        split: 'https://rufso.orgeo.ru/event/results/22163',
         owner: 'FSOR',
         orgeo: 22163,
-        endReg: '2022-06-10 07:00',
-        res: 'https://rufso.orgeo.ru/event/results/22163'
+        orgeo_live: true,
+        endReg: '2022-06-10 07:00'
     },
     {
         id: 'MAJOR_20220612_2',
@@ -8845,8 +9203,9 @@ let commonEvents = [
         coord: [48.331596, 134.919403],
         owner: 'FSOR',
         orgeo: 22163,
+        orgeo_live: true,
         endReg: '2022-06-10 07:00',
-        res: 'https://rufso.orgeo.ru/event/results/22163',
+        split: 'https://rufso.orgeo.ru/event/results/22163',
         o_gps: 13421
     },
     {
@@ -8875,6 +9234,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
+        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220613_KKP_1split.htm',
         video: [
             'http://vk.com/video-93257360_456239179',
             'https://vkvideo.ru/video-93257360_456239172',
@@ -8901,6 +9261,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
+        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220614_KKP_2split.htm',
         map: 'kkp_paltsevo_2022_06_14',
         o_gps: {
             'М': 13335,
@@ -8929,6 +9290,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
+        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220615_KKP_3split.htm',
         reskeep: 548,
         strava: 7312045246,
         video: [
@@ -8956,6 +9318,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
+        res: 'https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_of.rar',
+        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_4split.htm',
         map: 'kkp_paltsevo_2022_06_16',
         o_gps: {
             'М': 13340,
@@ -8982,7 +9346,11 @@ let commonEvents = [
         region: 'SPB',
         orgeo: 22255,
         endReg: '2022-06-11 10:00',
-        res: 'http://disk.yandex.ru/d/5pcfarHbOr3aDA%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5',
+        res: [
+            'http://disk.yandex.ru/d/5pcfarHbOr3aDA%D0%9E%D1%84%D0%B8%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5',
+            'https://o-site.spb.ru/_races/220618_trailo/13_06_modelny_start_PreO.pdf',
+            'https://o-site.spb.ru/_races/220618_trailo/13_06_modelny_start_SPRINT.pdf'
+        ],
         info: 'ВСЕРОССИЙСКИЕ СОРЕВНОВАНИЯ ПО ТРЕЙЛ-ОРИЕНТИРОВАНИЮ «ЧЕМПИОНАТ И ПЕРВЕНСТВО ФЕДЕРАЦИИ СПОРТИВНОГО ОРИЕНТИРОВАНИЯ РОССИИ»',
         type: 'TRAIL_O',
         coord: [60.799774, 28.771322],
@@ -9018,11 +9386,18 @@ let commonEvents = [
         fmt: 'кросс многодневный',
         coord: [60.524792, 30.326813],
         orgeo: 21591,
+        orgeo_live: true,
         endReg: '2022-06-11 00:05',
         start: 'MMS',
         region: 'SPB',
         o_site: '22061820',
         bulletin: 'https://o-site.spb.ru/_races/22061820/22061721_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/22061820/220620_rezest.htm',
+        split: [
+            'https://o-site.spb.ru/_races/22061820/split1.htm',
+            'https://o-site.spb.ru/_races/22061820/split2.htm',
+            'https://o-site.spb.ru/_races/22061820/split0.htm'
+        ],
         strava: [7328784020,7333156174],
         reskeep: [545, 546],
         map: ['mms_2022_06_17','mms_2022_06_18','mms_2022_06_19','mms_2022_06_21'],
@@ -9045,6 +9420,7 @@ let commonEvents = [
         coord: [57.025421, 53.19561],
         owner: 'FSOR',
         orgeo: 21743,
+        orgeo_live: true,
         endReg: '2022-06-19 23:00',
         o_gps: {
             '25': 13479,
@@ -9072,6 +9448,7 @@ let commonEvents = [
         coord: [54.925373, 60.172337],
         owner: 'FSOR',
         orgeo: 22546,
+        orgeo_live: true,
         endReg: '2022-06-22 16:00'
     },
     {
@@ -9098,6 +9475,7 @@ let commonEvents = [
         coord: [54.786503, 83.033379],
         owner: 'FSOR',
         orgeo: 'chip_sfo_2022',
+        orgeo_live: true,
         endReg: '2022-06-17 23:55',
         o_gps: {
             '25': 13461,
@@ -9129,6 +9507,7 @@ let commonEvents = [
         coord: [55.742477, 43.183304],
         owner: 'FSOR',
         orgeo: 19477,
+        orgeo_live: true,
         endReg: '2022-06-24 21:00',
         o_stuff: [5010, 5011, 5012, 5013, 5014, 5015, 5016, 5017, 5019, 5020, 5021, 5022, 5023, 5028, 5029, 5030]
     },
@@ -9179,6 +9558,7 @@ let commonEvents = [
         coord: [50.27494, 127.534142],
         owner: 'FSOR',
         orgeo: 22382,
+        orgeo_live: true,
         endReg: '2022-07-20 07:00',
         res: 'https://rufso.orgeo.ru/event/results/22382'
     },
@@ -9193,6 +9573,7 @@ let commonEvents = [
         coord: [58.281528, 56.30463],
         owner: 'FSOR',
         orgeo: 'permperiod22',
+        orgeo_live: true,
         endReg: '2022-07-18 06:00',
         o_gps: 13774,
         o_stuff: [5143, 5144, 5145, 5146, 5665, 5666]
@@ -9208,6 +9589,7 @@ let commonEvents = [
         coord: [56.025684, 43.305382],
         owner: 'FSOR',
         orgeo: 22719,
+        orgeo_live: true,
         endReg: '2022-07-24 23:55',
         o_stuff: [5081, 5093, 5094, 5095, 5096, 5097]
     },
@@ -9254,6 +9636,7 @@ let commonEvents = [
         coord: [57.016106, 40.981323],
         owner: 'FSOR',
         orgeo: 'sitc_road_2022',
+        orgeo_live: true,
         endReg: '2022-08-07 23:55'
     },
     {
@@ -9267,6 +9650,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 21526,
+        orgeo_live: true,
         endReg: '2022-08-11 16:00',
         o_gps: {
             '12': 13802,
@@ -9298,6 +9682,7 @@ let commonEvents = [
         coord: [56.705101, 36.374249],
         owner: 'FSOR',
         orgeo: 21942,
+        orgeo_live: true,
         endReg: '2022-08-23 12:00',
         o_gps: {
             '26-М45': 14015,
@@ -9340,7 +9725,8 @@ let commonEvents = [
         fmt: 'спринт, классика, эстафета 3х',
         coord: [56.178299, 40.8466],
         owner: 'FSOR',
-        orgeo: 23798
+        orgeo: 23798,
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20220908_1',
@@ -9368,6 +9754,7 @@ let commonEvents = [
         coord: [59.202164, 37.185833],
         owner: 'FSOR',
         orgeo: 23516,
+        orgeo_live: true,
         endReg: '2022-09-11 23:55',
         o_gps: {
             '16-М': 14099,
@@ -9387,7 +9774,11 @@ let commonEvents = [
         region: 'SPB',
         orgeo: 23932,
         endReg: '2022-09-15 23:55',
-        res: 'https://o-site.spb.ru/_races/220917_trailo/protokol_elita_preO.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/220917_trailo/protokol_elita_preO.pdf',
+            'https://o-site.spb.ru/_races/220917_trailo/220917_tempo.pdf',
+            'https://o-site.spb.ru/_races/220917_trailo/predv_res_20221709_festival_PREO.pdf'
+        ],
         info: 'Кубок Санкт-Петербурга по спортивному ориентированию – спорт лиц с поражением опорно-двигательного аппарата 2022 год Всероссийские соревнования по спортивному ориентированию «Балтийский берег» Всероссийский фестиваль среди обучающихся, обучающихся с ограниченными возможностями здоровья и инвалидов по ориентированию на местности в 2022 году',
         type: 'TRAIL_O',
         coord: [59.844349, 30.153456],
@@ -9406,6 +9797,7 @@ let commonEvents = [
         coord: [54.846836, 83.095421],
         owner: 'FSOR',
         orgeo: 'prostory2022',
+        orgeo_live: true,
         endReg: '2022-09-16 23:55',
         res: 'https://rufso.orgeo.ru/event/results/prostory2022'
     },
@@ -9420,6 +9812,7 @@ let commonEvents = [
         coord: [48.358021, 135.119568],
         owner: 'FSOR',
         orgeo: 23472,
+        orgeo_live: true,
         endReg: '2022-09-27 08:00',
         res: 'https://rufso.orgeo.ru/event/results/23472',
         o_gps: {
@@ -9445,6 +9838,7 @@ let commonEvents = [
         coord: [57.607117, 39.96159],
         owner: 'FSOR',
         orgeo: 23543,
+        orgeo_live: true,
         endReg: '2022-09-26 23:55',
         res: 'https://rufso.orgeo.ru/event/results/23543'
     },
@@ -9459,6 +9853,7 @@ let commonEvents = [
         coord: [42.864079, 132.646637],
         owner: 'FSOR',
         orgeo: 23634,
+        orgeo_live: true,
         endReg: '2022-10-03 17:00',
         res: 'https://rufso.orgeo.ru/event/results/23634',
         o_gps: {
@@ -9490,7 +9885,19 @@ let commonEvents = [
         place: 'Пушкин, Сестрорецкие Дюны, Ласковый пляж',
         name: 'Всероссийские соревнования, Фестиваль «Невский спринт»',
         region: 'SPB',
-        res: 'https://o-site.spb.ru/_races/221010_vseros/221008_res_sum.htm',
+        res: [
+            'https://o-site.spb.ru/_races/221010_vseros/221008_res_sum.htm',
+            'https://o-site.spb.ru/_races/221010_vseros/20221008_rez_Sprint.pdf',
+            'https://o-site.spb.ru/_races/221010_vseros/20221008_rez_PreO.pdf',
+            'https://o-site.spb.ru/_races/221010_vseros/221009_of-res.rar',
+            'https://o-site.spb.ru/_races/221010_vseros/res3relay.htm',
+            'https://o-site.spb.ru/_races/221010_vseros/summa_fest.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/221010_vseros/221008_split.htm',
+            'https://o-site.spb.ru/_races/221010_vseros/split1.htm',
+            'https://o-site.spb.ru/_races/221010_vseros/res3fest.htm'
+        ],
         photo: [
             'http://vk.com/album-154221178_287261227',
             'http://vk.com/album-154221178_287261185',
@@ -9530,6 +9937,7 @@ let commonEvents = [
         coord: [56.109978, 40.334423],
         owner: 'FSOR',
         orgeo: 24856,
+        orgeo_live: true,
         video: [
             'https://t.me/lamporient/922',
             'https://www.youtube.com/watch?v=qYxvXBvwSyA'
@@ -9547,6 +9955,7 @@ let commonEvents = [
         coord: [44.577709, 38.080212],
         owner: 'FSOR',
         orgeo: 23626,
+        orgeo_live: true,
         endReg: '2022-10-29 23:55',
         res: 'https://rufso.orgeo.ru/event/results/23626',
         o_gps: {
@@ -9595,6 +10004,7 @@ let commonEvents = [
         coord: [61.319016, 63.275417],
         owner: 'FSOR',
         orgeo: 24343,
+        orgeo_live: true,
         endReg: '2022-12-07 00:00',
         res: 'https://rufso.orgeo.ru/event/results/24343'
     },
@@ -9611,6 +10021,7 @@ let commonEvents = [
         coord: [55.599274, 37.585777],
         owner: 'FSOR',
         orgeo: 'o_noviy_god_2022',
+        orgeo_live: true,
         endReg: '2022-12-21 23:55',
         video: 'https://www.youtube.com/watch?v=jcba52jvSTs'
     },
@@ -9627,6 +10038,7 @@ let commonEvents = [
         coord: [55.599274, 37.585777],
         owner: 'FSOR',
         orgeo: 'o_noviy_god_2022',
+        orgeo_live: true,
         endReg: '2022-12-21 23:55',
         video: 'https://www.youtube.com/watch?v=jcba52jvSTs'
     },
@@ -9642,6 +10054,7 @@ let commonEvents = [
         coord: [48.354332, 134.98764],
         owner: 'FSOR',
         orgeo: 'ta22',
+        orgeo_live: true,
         endReg: '2022-12-25 11:40',
         o_gps: 14770
     },
@@ -9657,6 +10070,7 @@ let commonEvents = [
         coord: [56.23542, 43.445271],
         owner: 'FSOR',
         orgeo: 22947,
+        orgeo_live: true,
         endReg: '2022-12-26 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/22947_224e631dbe.pdf'
     },
@@ -9714,6 +10128,7 @@ let commonEvents = [
         coord: [52.727402, 41.645817],
         owner: 'FSOR',
         orgeo: 25259,
+        orgeo_live: true,
         endReg: '2023-01-23 21:00'
     },
     {
@@ -9747,6 +10162,7 @@ let commonEvents = [
         coord: [55.329231, 62.672791],
         owner: 'FSOR',
         orgeo: 25147,
+        orgeo_live: true,
         endReg: '2023-01-23 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/25147_22ec24a7ba.pdf'
     },
@@ -9762,6 +10178,7 @@ let commonEvents = [
         coord: [54.597591, 55.728489],
         owner: 'FSOR',
         orgeo: 25300,
+        orgeo_live: true,
         endReg: '2023-01-20 00:00'
     },
     {
@@ -9776,6 +10193,7 @@ let commonEvents = [
         coord: [51.913132, 85.979195],
         owner: 'FSOR',
         orgeo: 25469,
+        orgeo_live: true,
         endReg: '2023-01-24 18:00'
     },
     {
@@ -9790,6 +10208,7 @@ let commonEvents = [
         coord: [56.388134, 43.734669],
         owner: 'FSOR',
         orgeo: 25120,
+        orgeo_live: true,
         endReg: '2023-02-01 23:55',
         o_gps: {
             '06-М25': 14990,
@@ -9824,6 +10243,7 @@ let commonEvents = [
         coord: [51.581604, 45.936356],
         owner: 'FSOR',
         orgeo: 25449,
+        orgeo_live: true,
         endReg: '2023-02-14 23:00',
         res: 'https://rufso.orgeo.ru/event/results/25449'
     },
@@ -9849,6 +10269,7 @@ let commonEvents = [
         coord: [56.008228, 92.722687],
         owner: 'FSOR',
         orgeo: 25834,
+        orgeo_live: true,
         endReg: '2023-02-25 20:00',
         res: 'https://rufso.orgeo.ru/event/results/25834'
     },
@@ -9933,6 +10354,7 @@ let commonEvents = [
         coord: [44.036335, 43.013107],
         owner: 'FSOR',
         orgeo: 25795,
+        orgeo_live: true,
         endReg: '2023-03-13 00:00',
         o_stuff: [5434, 5435, 5436, 5437, 5438, 5439, 5440, 5441, 5442, 5443, 5444, 5445, 5446, 5448, 5451, 5453, 5454],
         start: 'PASTUKHOVA'
@@ -9948,6 +10370,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'blacksea2023',
+        orgeo_live: true,
         endReg: '2023-03-20 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/26151_13155c9931.pdf',
         o_gps: {
@@ -10021,6 +10444,7 @@ let commonEvents = [
         fmt: 'многодневный',
         owner: 'FSOR',
         orgeo: [28066, 27621],
+        orgeo_live: 28066,
         endReg: '2023-04-11 00:00',
         o_gps: {
             '14-1': 15578,
@@ -10067,6 +10491,7 @@ let commonEvents = [
         coord: [52.443172, 103.748718],
         owner: 'FSOR',
         orgeo: 27083,
+        orgeo_live: true,
         endReg: '2023-04-18 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/27083_fcda750910.pdf',
         o_gps: {
@@ -10110,6 +10535,7 @@ let commonEvents = [
         coord: [45.045296, 41.926247],
         owner: 'FSOR',
         orgeo: 27196,
+        orgeo_live: true,
         endReg: '2023-04-17 23:55'
     },
     {
@@ -10123,6 +10549,7 @@ let commonEvents = [
         coord: [53.200905, 44.922791],
         owner: 'FSOR',
         orgeo: 27427,
+        orgeo_live: true,
         endReg: '2023-04-15 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/27427_7b77f3a5a4.pdf',
         o_gps: {
@@ -10147,6 +10574,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 25933,
+        orgeo_live: true,
         endReg: '2023-04-20 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/25933_a72c26fbb7.pdf',
         o_stuff: 5505
@@ -10162,6 +10590,7 @@ let commonEvents = [
         coord: [52.443172, 103.748718],
         owner: 'FSOR',
         orgeo: 27083,
+        orgeo_live: true,
         endReg: '2023-04-18 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/27083_fcda750910.pdf',
         o_gps: {
@@ -10216,9 +10645,20 @@ let commonEvents = [
         owner: 'FSOR',
         region: 'SPB',
         orgeo: 28179,
+        orgeo_live: true,
         endReg: '2023-05-06 23:00',
         bulletin: 'http://o-site.spb.ru/_races/230511/info_1.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/28179'
+        res: [
+            'https://rufso.orgeo.ru/event/results/28179',
+            'https://o-site.spb.ru/_races/230511/230514_res.htm',
+            'https://o-site.spb.ru/_races/230511/230515_VS_res.zip',
+            'https://o-site.spb.ru/_races/230511/230515_PR_res.zip'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/230511/230512_split.htm',
+            'https://o-site.spb.ru/_races/230511/230513_split.htm',
+            'https://o-site.spb.ru/_races/230511/230514_split.htm'
+        ]
     },
     {
         id: 'MAJOR_20230525_1',
@@ -10232,6 +10672,7 @@ let commonEvents = [
         coord: [55.601685, 37.553543],
         owner: 'FSOR',
         orgeo: 28204,
+        orgeo_live: true,
         endReg: '2023-05-23 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/28204_f96caa4496.doc',
         o_gps: {
@@ -10269,6 +10710,7 @@ let commonEvents = [
         coord: [51.554958, 45.921677],
         owner: 'FSOR',
         orgeo: 27475,
+        orgeo_live: true,
         endReg: '2023-05-23 23:00'
     },
     {
@@ -10282,6 +10724,7 @@ let commonEvents = [
         coord: [51.554958, 45.921677],
         owner: 'FSOR',
         orgeo: 27475,
+        orgeo_live: true,
         endReg: '2023-05-23 23:00'
     },
     {
@@ -10295,6 +10738,7 @@ let commonEvents = [
         coord: [55.648872, 42.3069],
         owner: 'FSOR',
         orgeo: 27339,
+        orgeo_live: true,
         endReg: '2023-06-01',
         o_gps: {
             '10-М18/21А/35/40': 16505,
@@ -10328,6 +10772,7 @@ let commonEvents = [
         coord: [48.310722, 134.988586],
         owner: 'FSOR',
         orgeo: 28676,
+        orgeo_live: true,
         endReg: '2023-06-09 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/28676_0a9b1cb2e6.pdf',
         res: 'https://rufso.orgeo.ru/event/results/28676'
@@ -10343,6 +10788,7 @@ let commonEvents = [
         coord: [48.310722, 134.988586],
         owner: 'FSOR',
         orgeo: 28676,
+        orgeo_live: true,
         endReg: '2023-06-09 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/28676_0a9b1cb2e6.pdf',
         res: 'https://rufso.orgeo.ru/event/results/28676'
@@ -10375,6 +10821,7 @@ let commonEvents = [
         owner: 'FSOR',
         region: 'SPB',
         orgeo: 28788,
+        orgeo_live: true,
         endReg: '2023-06-20 23:00',
         bulletin: 'https://o-site.spb.ru/_races/mms2023/Info2.pdf'
     },
@@ -10406,6 +10853,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230619_res.pdf',
         strava: 9321298380,
         reskeep: 599,
         map: 'kkp_prudy_2023_06_19',
@@ -10441,6 +10889,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230620_res.pdf',
         strava: 9321303067,
         reskeep: 600,
         map: 'kkp_prudy_2023_06_20',
@@ -10474,6 +10923,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230621-res.pdf',
         strava: 9321307758,
         reskeep: 601,
         video: [
@@ -10502,6 +10952,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230622_res.pdf',
         strava: 9321312836,
         reskeep: 602,
         video: [
@@ -10531,6 +10982,7 @@ let commonEvents = [
         place: 'Сосново, Уловное оз',
         coord: [60.591782, 30.222816],
         orgeo: 28788,
+        orgeo_live: true,
         endReg: '2023-06-20 23:00',
         video: [
             'https://www.youtube.com/watch?v=mFBr2MNJL9M',
@@ -10540,6 +10992,18 @@ let commonEvents = [
         region: 'SPB',
         o_site: 'mms2023',
         bulletin: 'https://o-site.spb.ru/_races/mms2023/Info2.pdf',
+        res: [
+            'https://o-site.spb.ru/_races/mms2023/230624_res_fitn.htm',
+            'https://o-site.spb.ru/_races/mms2023/230625_res.htm',
+            'https://o-site.spb.ru/_races/mms2023/official.pdf',
+            'https://o-site.spb.ru/_races/mms2023/res2.htm'
+        ],
+        split: [
+            'https://o-site.spb.ru/_races/mms2023/230624_split_fitn.htm',
+            'https://o-site.spb.ru/_races/mms2023/230625_split.htm',
+            'https://o-site.spb.ru/_races/mms2023/split2.htm',
+            'https://o-site.spb.ru/_races/mms2023/split1.htm'
+        ],
         reskeep: [598, 596, 597],
         map: ['mms_2023_06_23','mms_2023_06_24','mms_2023_06_25'],
         planner: 'TSVTKV_D',
@@ -10577,6 +11041,7 @@ let commonEvents = [
         coord: [56.008652, 48.447422],
         owner: 'FSOR',
         orgeo: 27792,
+        orgeo_live: true,
         endReg: '2023-06-23 21:00',
         o_gps: {
             '01-Ж14': 16715,
@@ -10596,6 +11061,7 @@ let commonEvents = [
         coord: [56.871422, 35.855419],
         owner: 'FSOR',
         orgeo: 28472,
+        orgeo_live: true,
         endReg: '2023-06-27 12:00',
         o_stuff: [5753, 5756, 6712, 6714, 6715]
     },
@@ -10610,6 +11076,7 @@ let commonEvents = [
         coord: [60.984615, 69.027267],
         owner: 'FSOR',
         orgeo: 28418,
+        orgeo_live: true,
         endReg: '2023-06-27 00:00',
         o_gps: {
             '30-М': 16650,
@@ -10630,6 +11097,7 @@ let commonEvents = [
         fmt: 'спринт, лонг, эстафета 3х',
         owner: 'FSOR',
         orgeo: [29301, 28589],
+        orgeo_live: 28589,
         endReg: '2023-06-27 18:00',
         o_gps: {
             '30-М': 16658,
@@ -10677,6 +11145,7 @@ let commonEvents = [
         coord: [48.744961, 44.720768],
         owner: 'FSOR',
         orgeo: 28983,
+        orgeo_live: true,
         endReg: '2023-06-23 23:00',
         o_gps: {
             '30-Ж10': 16572,
@@ -10694,6 +11163,7 @@ let commonEvents = [
         coord: [56.025684, 43.305382],
         owner: 'FSOR',
         orgeo: 28332,
+        orgeo_live: true,
         endReg: '2023-07-01 23:55',
         o_stuff: [5783, 5784, 5785, 5786, 5787, 5788, 5901, 5902, 5903, 5904, 5997, 5998]
     },
@@ -10754,6 +11224,7 @@ let commonEvents = [
         coord: [44.412106, 33.717201],
         owner: 'FSOR',
         orgeo: 28101,
+        orgeo_live: true,
         endReg: '2023-07-06 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/28101_41cbb1e4e5.pdf',
         o_gps: 16872
@@ -10769,6 +11240,7 @@ let commonEvents = [
         coord: [52.04295, 113.50058],
         owner: 'FSOR',
         orgeo: 'o_zab2023',
+        orgeo_live: true,
         endReg: '2023-07-10 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/27050_0655373f58.pdf',
         res: 'https://rufso.orgeo.ru/event/results/o_zab2023',
@@ -10788,6 +11260,7 @@ let commonEvents = [
         coord: [58.281528, 56.30463],
         owner: 'FSOR',
         orgeo: 26263,
+        orgeo_live: true,
         endReg: '2023-07-17 08:00',
         o_stuff: [5827, 5828, 5829]
     },
@@ -10812,6 +11285,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 27781,
+        orgeo_live: true,
         endReg: '2023-08-01 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/27781_33f61ab2a5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/27781'
@@ -10827,6 +11301,7 @@ let commonEvents = [
         coord: [55.490517, 31.640467],
         owner: 'FSOR',
         orgeo: 27413,
+        orgeo_live: true,
         endReg: '2023-08-11 09:30',
         bulletin: 'https://smolfso.ru/vserossijskie-sorevnovanija-pamjati-puteshestvennika-n-m-przhevalskogo/',
         o_stuff: [5883, 5923, 5925, 5926]
@@ -10881,6 +11356,7 @@ let commonEvents = [
         coord: [56.992409, 40.967789],
         owner: 'FSOR',
         orgeo: 29190,
+        orgeo_live: true,
         endReg: '2023-08-14 23:55',
         bulletin: 'https://www.ivfso.ru/positions/2023/230817-21_info_3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/29190',
@@ -10905,6 +11381,7 @@ let commonEvents = [
         coord: [51.558956, 45.948032],
         owner: 'FSOR',
         orgeo: 29444,
+        orgeo_live: true,
         endReg: '2023-08-15 23:00',
         res: 'https://rufso.orgeo.ru/event/results/29444'
     },
@@ -10919,6 +11396,7 @@ let commonEvents = [
         coord: [56.329918, 44.009193],
         owner: 'FSOR',
         orgeo: 29467,
+        orgeo_live: true,
         endReg: '2023-08-14 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/29467_ac45f607fc.pdf',
         res: 'https://rufso.orgeo.ru/event/results/29467',
@@ -10935,6 +11413,7 @@ let commonEvents = [
         coord: [57.456444, 56.959423],
         owner: 'FSOR',
         orgeo: 29004,
+        orgeo_live: true,
         endReg: '2023-08-21 08:00',
         bulletin: 'https://orgeo.ru/files/event/file/29004_3bc2ee7e40.doc',
         o_stuff: 5935,
@@ -10967,6 +11446,7 @@ let commonEvents = [
         coord: [56.329918, 44.009193],
         owner: 'FSOR',
         orgeo: 29965,
+        orgeo_live: true,
         endReg: '2023-09-06 10:20',
         bulletin: 'https://orgeo.ru/files/event/file/29965_4d4ec32528.pdf',
         o_stuff: [5971, 5972]
@@ -10982,6 +11462,7 @@ let commonEvents = [
         coord: [55.628704, 40.667343],
         owner: 'FSOR',
         orgeo: 30320,
+        orgeo_live: true,
         o_stuff: [6004, 6006]
     },
     {
@@ -11009,6 +11490,7 @@ let commonEvents = [
         coord: [57.824371, 28.322937],
         owner: 'FSOR',
         orgeo: 29918,
+        orgeo_live: true,
         endReg: '2023-09-07 23:50',
         bulletin: 'https://orgeo.ru/files/event/file/29918_2ed22ea18f.pdf',
         map: 'pskov_kremlin_2003'
@@ -11023,7 +11505,7 @@ let commonEvents = [
         fmt: 'соревнования в дисциплине спринт',
         orgeo: 30161,
         endReg: '2023-09-15 00:00',
-        res: 'https://o-site.spb.ru/_races/230916_tr/230916_res.pdf',
+        res: ['https://o-site.spb.ru/_races/230916_tr/230916_res.pdf', 'https://o-site.spb.ru/_races/230916_tr/230917_PreO_res.pdf'],
         info: 'Всероссийские соревнования по спортивному ориентированию в дисциплинах трейл-ориентирования «Балтийский берег» Всероссийский фестиваль среди обучающихся, обучающихся с ограниченными возможностями здоровья и инвалидов по ориентированию на местности в 2023 году',
         type: 'TRAIL_O',
         coord: [60.013451, 30.353416],
@@ -11053,6 +11535,7 @@ let commonEvents = [
         coord: [54.846836, 83.095421],
         owner: 'FSOR',
         orgeo: 'prostory2023',
+        orgeo_live: true,
         endReg: '2023-09-20 11:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2023/09/2023-sibirskie-prostory-bulletin-no2-v2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prostory2023'
@@ -11079,6 +11562,7 @@ let commonEvents = [
         coord: [57.085056, 65.85244],
         owner: 'FSOR',
         orgeo: 'zolotaya_osen_2023',
+        orgeo_live: true,
         endReg: '2023-09-26 04:00',
         o_gps: {
             '30': 17395,
@@ -11098,6 +11582,7 @@ let commonEvents = [
         coord: [42.864079, 132.646637],
         owner: 'FSOR',
         orgeo: 'pacific_ocean_2023',
+        orgeo_live: true,
         endReg: '2023-10-04 15:30',
         o_gps: {
             '06-1': 17483,
@@ -11123,7 +11608,23 @@ let commonEvents = [
         name: 'Всероссийские соревнования "Невский спринт"',
         region: 'SPB',
         place: 'УТЦ Кавголово, Парголово, шк №97',
-        res: 'https://orgeo.ru/live/#/29568/1',
+        res: [
+            'https://orgeo.ru/live/#/29568/1',
+            'https://o-site.spb.ru/_races/231009_NS/231006-resVS.pdf',
+            'https://o-site.spb.ru/_races/231009_NS/231007_resVS.pdf',
+            'https://o-site.spb.ru/_races/231009_NS/231007rea_relay2.htm',
+            'https://o-site.spb.ru/_races/231009_NS/231008_res10-12.zip',
+            'https://o-site.spb.ru/_races/231009_NS/231008_resVS.pdf',
+            'https://o-site.spb.ru/_races/231009_NS/231008_summa.htm'
+        ],
+        orgeo_live: 29568,
+        split: [
+            'https://o-site.spb.ru/_races/231009_NS/231006_split.htm',
+            'https://o-site.spb.ru/_races/231009_NS/231007split2.htm',
+            'https://o-site.spb.ru/_races/231009_NS/231007split-rel.htm',
+            'https://o-site.spb.ru/_races/231009_NS/231008_split.htm',
+            'https://o-site.spb.ru/_races/231009_NS/231008_split_F.htm'
+        ],
         o_gps: 17533,
         video: [
             'https://www.youtube.com/watch?v=pSrwKLYU-OE',
@@ -11156,11 +11657,8 @@ let commonEvents = [
             'https://rogaining.ru/news/rrf-news/rrc2023-5',
             'https://rogaining.ru/news/rrf-news/rrc2023-results'
         ],
-        res: [
-            'https://rogaining.ru/results/rrc-results/rrc2023_results.pdf',
-            'https://vk.com/doc43236248_670769293',
-            'https://disk.yandex.ru/d/urMwAl50LPo6vw'
-        ],
+        res: ['https://rogaining.ru/results/rrc-results/rrc2023_results.pdf', 'https://vk.com/doc43236248_670769293'],
+        split: 'https://disk.yandex.ru/d/urMwAl50LPo6vw',
         bulletin: [
             // 'https://drive.google.com/file/d/1v8I7WpDTT8wWoschc4H6voOMFF1c85mK/view?usp=sharing'
             // 'https://drive.google.com/file/d/1Z7RM4SKeK_o7BqXs15SMRbG_gEF5oZX_/view?usp=sharing'
@@ -11195,6 +11693,7 @@ let commonEvents = [
         coord: [56.109978, 40.334423],
         owner: 'FSOR',
         orgeo: 'vsr2023',
+        orgeo_live: true,
         o_gps: {
             '28-Ж': 17693,
             '29-Ж': 17695
@@ -11223,6 +11722,7 @@ let commonEvents = [
         coord: [61.25716, 73.160667],
         owner: 'FSOR',
         orgeo: 30717,
+        orgeo_live: true,
         endReg: '2023-11-21 00:00',
         o_gps: {
             '23-М': 17837,
@@ -11242,7 +11742,7 @@ let commonEvents = [
         orgeo: 22932,
         reg: 'http://forms.yandex.ru/u/634410cecacde36db3fe3357/',
         endReg: '2023-11-27 16:30',
-        res: 'http://disk.yandex.ru/i/Ze24i6Khs2igaA',
+        res: ['http://disk.yandex.ru/i/Ze24i6Khs2igaA', 'http://disk.yandex.ru/d/5VfIGcNL4ecduA'],
         info: 'Всероссийский этап финального мероприятия «Всероссийские игры по ориентированию «ТОЧНЫЙ АЗИМУТ» среди обучающихся образовательных организаций»',
         o_site: '231128_TA',
         bulletin: 'https://o-site.spb.ru/_races/231128_TA/TochnnyAzimut2023_vseros_bul.pdf',
@@ -11263,6 +11763,7 @@ let commonEvents = [
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
         orgeo: 30659,
+        orgeo_live: true,
         endReg: '2023-11-28 06:00'
     },
     {
@@ -11277,6 +11778,7 @@ let commonEvents = [
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
         orgeo: 31032,
+        orgeo_live: true,
         endReg: '2023-12-07 07:00'
     },
     {
@@ -11291,6 +11793,7 @@ let commonEvents = [
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
         orgeo: 31033,
+        orgeo_live: true,
         endReg: '2023-12-07 08:00',
         res: 'https://rufso.orgeo.ru/event/results/31033'
     },
@@ -11307,6 +11810,7 @@ let commonEvents = [
         coord: [55.738449, 37.29985],
         owner: 'FSOR',
         orgeo: 31947,
+        orgeo_live: true,
         endReg: '2023-12-19 23:55'
     },
     {
@@ -11321,6 +11825,7 @@ let commonEvents = [
         coord: [48.354332, 134.98764],
         owner: 'FSOR',
         orgeo: 31685,
+        orgeo_live: true,
         endReg: '2023-12-25 09:00',
         o_gps: {
             '27': 17988,
@@ -11340,6 +11845,7 @@ let commonEvents = [
         coord: [55.33168, 62.670731],
         owner: 'FSOR',
         orgeo: 29458,
+        orgeo_live: true,
         endReg: '2023-12-25 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/29458_b7eabc4436.pdf',
         res: [
@@ -11358,6 +11864,7 @@ let commonEvents = [
         coord: [44.682507, 34.413692],
         owner: 'FSOR',
         orgeo: 31467,
+        orgeo_live: true,
         endReg: '2023-12-25 23:00',
         bulletin: 'https://orient-simf.ru/doc/doc_2023/bul1_legendi_krima_2024.pdf',
         res: 'https://orgeo.ru/files/event/file/31467_aeb0deb56c.zip',
@@ -11380,6 +11887,7 @@ let commonEvents = [
         coord: [58.993954, 38.407375],
         owner: 'FSOR',
         orgeo: 31625,
+        orgeo_live: true,
         endReg: '2024-01-23 15:00',
         res: 'https://orgeo.ru/files/event/file/31625_9031754608.zip',
         o_gps: {
@@ -11403,6 +11911,7 @@ let commonEvents = [
         coord: [56.328487, 41.286125],
         owner: 'FSOR',
         orgeo: 32074,
+        orgeo_live: true,
         endReg: '2024-01-20 23:55',
         bulletin: 'http://www.vlacem.ru/Arhiv/2024/CFO2024/Bul%201%20_%20CFO%202024%20_%20Kovrov.pdf'
     },
@@ -11433,6 +11942,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 32416,
+        orgeo_live: true,
         endReg: '2024-01-24 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/32416_2771c96aba.pdf',
         o_gps: {
@@ -11459,6 +11969,7 @@ let commonEvents = [
         coord: [54.597591, 55.728489],
         owner: 'FSOR',
         orgeo: 32385,
+        orgeo_live: true,
         endReg: '2024-01-24 23:55'
     },
     {
@@ -11473,6 +11984,7 @@ let commonEvents = [
         coord: [54.79525, 83.107735],
         owner: 'FSOR',
         orgeo: 'sfo2024',
+        orgeo_live: true,
         endReg: '2024-01-23 08:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2024/01/2024-chip-sfo-bulletin-no2.pdf'
     },
@@ -11498,6 +12010,7 @@ let commonEvents = [
         coord: [43.884151, 42.713432],
         owner: 'FSOR',
         orgeo: 'dolinaroz24',
+        orgeo_live: true,
         endReg: '2024-01-28 23:55',
         bulletin: 'https://www.fso-sk.ru/content/files/Informatsionny_byulleten__2_VS_Dolina_Roz.pdf',
         res: 'https://orgeo.ru/files/event/file/30311_5c63aa798f.pdf',
@@ -11515,6 +12028,7 @@ let commonEvents = [
         coord: [56.008228, 92.722687],
         owner: 'FSOR',
         orgeo: 32897,
+        orgeo_live: true,
         endReg: '2024-02-05 20:00',
         res: [
             'https://rufso.orgeo.ru/event/results/32897',
@@ -11542,6 +12056,7 @@ let commonEvents = [
         coord: [56.008228, 92.722687],
         owner: 'FSOR',
         orgeo: 33202,
+        orgeo_live: true,
         endReg: '2024-02-11 20:00',
         res: 'https://orgeo.ru/files/event/file/33202_f0bf45d81e.zip',
         o_gps: {
@@ -11561,6 +12076,7 @@ let commonEvents = [
         coord: [52.307945, 104.341431],
         owner: 'FSOR',
         orgeo: 31850,
+        orgeo_live: true,
         endReg: '2024-03-04 08:00',
         res: 'https://rufso.orgeo.ru/event/results/31850',
         o_gps: 18536
@@ -11577,6 +12093,7 @@ let commonEvents = [
         coord: [52.307945, 104.341431],
         owner: 'FSOR',
         orgeo: 31850,
+        orgeo_live: true,
         endReg: '2024-03-04 08:00',
         res: 'https://rufso.orgeo.ru/event/results/31850'
     },
@@ -11616,6 +12133,7 @@ let commonEvents = [
         coord: [50.744598, 86.36985],
         owner: 'FSOR',
         orgeo: 33606,
+        orgeo_live: true,
         endReg: '2024-03-12 18:00',
         res: 'https://rufso.orgeo.ru/event/results/33606'
     },
@@ -11631,6 +12149,7 @@ let commonEvents = [
         coord: [64.462059, 40.945724],
         owner: 'FSOR',
         orgeo: 32563,
+        orgeo_live: true,
         endReg: '2024-03-10 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/32563_909f7ab6f5.docx'
     },
@@ -11645,6 +12164,7 @@ let commonEvents = [
         coord: [44.601681, 38.017742],
         owner: 'FSOR',
         orgeo: 'blacksea2024',
+        orgeo_live: true,
         endReg: '2024-03-17 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/32443_938246112a.pdf',
         o_gps: {
@@ -11664,6 +12184,7 @@ let commonEvents = [
         coord: [44.095879, 43.063061],
         owner: 'FSOR',
         orgeo: 'pastuhova24',
+        orgeo_live: true,
         endReg: '2024-03-20 20:30',
         bulletin: 'https://www.fso-sk.ru/content/files/202403_ib2_pastuhov.pdf',
         o_gps: {
@@ -11724,6 +12245,7 @@ let commonEvents = [
         fmt: 'спринт, лонг, классика',
         owner: 'FSOR',
         orgeo: 'vsan24',
+        orgeo_live: true,
         bulletin: 'https://orientpskov.ru/uploads/files/%D0%92%D0%A1%D0%90%D0%9D2024%D0%98%D0%9D%D0%A4%D0%9E.pdf',
         o_gps: {
             '19': 18971,
@@ -11746,6 +12268,7 @@ let commonEvents = [
         coord: [53.698315, 91.654625],
         owner: 'FSOR',
         orgeo: 'sfo_vs_sibazimut2024',
+        orgeo_live: true,
         endReg: '2024-04-21 13:00',
         o_gps: {
             '24-М21': 19049,
@@ -11785,6 +12308,7 @@ let commonEvents = [
         fmt: 'спринт, многодневный, эстафета 2х',
         owner: 'FSOR',
         orgeo: 'szfo_2024',
+        orgeo_live: true,
         bulletin: 'http://orientpskov.ru/uploads/files/INFOBULSZFO%2004%202024.pdf',
         o_gps: {
             '26-М18': 19089,
@@ -11807,6 +12331,7 @@ let commonEvents = [
         coord: [54.350975, 36.207981],
         owner: 'FSOR',
         orgeo: 34324,
+        orgeo_live: true,
         endReg: '2024-04-22 12:55',
         bulletin: 'https://orgeo.ru/files/event/file/34324_a4a98909a8.pdf',
         res: [
@@ -11828,6 +12353,7 @@ let commonEvents = [
         coord: [57.085056, 65.85244],
         owner: 'FSOR',
         orgeo: 'tyumen2024',
+        orgeo_live: true,
         endReg: '2024-04-23 09:00',
         bulletin: 'https://orgeo.ru/files/event/file/33467_f657113fc0.pdf'
     },
@@ -11842,6 +12368,7 @@ let commonEvents = [
         coord: [55.203644, 44.129112],
         owner: 'FSOR',
         orgeo: 34698,
+        orgeo_live: true,
         endReg: '2024-04-22 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/34698_74fb3e15de.pdf',
         o_gps: {
@@ -11867,6 +12394,7 @@ let commonEvents = [
         coord: [44.367748, 38.539333],
         owner: 'FSOR',
         orgeo: 34592,
+        orgeo_live: true,
         endReg: '2024-04-23 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/34592_a3cbdd92a8.pdf'
     },
@@ -11908,6 +12436,7 @@ let commonEvents = [
         coord: [53.190262, 44.998466],
         owner: 'FSOR',
         orgeo: 34244,
+        orgeo_live: true,
         endReg: '2024-05-01',
         bulletin: 'https://orgeo.ru/files/event/file/34244_a700665469.pdf'
     },
@@ -11923,6 +12452,7 @@ let commonEvents = [
         coord: [55.628788, 37.540672],
         owner: 'FSOR',
         orgeo: 35363,
+        orgeo_live: true,
         endReg: '2024-05-21 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/35363_e22df87acd.doc'
     },
@@ -11952,6 +12482,7 @@ let commonEvents = [
         coord: [53.998665, 45.800373],
         owner: 'FSOR',
         orgeo: 34913,
+        orgeo_live: true,
         endReg: '2024-05-30 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/34913_208d5c51e5.pdf',
         o_gps: {
@@ -11984,6 +12515,7 @@ let commonEvents = [
         coord: [55.769268, 42.479763],
         owner: 'FSOR',
         orgeo: 34323,
+        orgeo_live: true,
         endReg: '2024-06-07 23:55',
         o_stuff: [6653, 6773, 6774, 6775, 6911]
     },
@@ -11998,6 +12530,7 @@ let commonEvents = [
         coord: [48.34964, 135.037766],
         owner: 'FSOR',
         orgeo: 35861,
+        orgeo_live: true,
         endReg: '2024-06-10 12:00',
         res: 'https://rufso.orgeo.ru/event/results/35861'
     },
@@ -12012,6 +12545,7 @@ let commonEvents = [
         coord: [48.34964, 135.037766],
         owner: 'FSOR',
         orgeo: 35861,
+        orgeo_live: true,
         endReg: '2024-06-10 12:00',
         res: 'https://rufso.orgeo.ru/event/results/35861'
     },
@@ -12193,6 +12727,7 @@ let commonEvents = [
         coord: [52.523556, 48.070465],
         owner: 'FSOR',
         orgeo: 35704,
+        orgeo_live: true,
         endReg: '2024-06-21 23:00',
         o_gps: {
             '28-1': 19871,
@@ -12231,6 +12766,7 @@ let commonEvents = [
         coord: [57.21801, 60.091877],
         owner: 'FSOR',
         orgeo: 36414,
+        orgeo_live: true,
         endReg: '2024-06-25 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/36414_000b2b2179.pdf',
         o_stuff: [6745, 6747, 6748, 6749, 6750]
@@ -12246,6 +12782,7 @@ let commonEvents = [
         coord: [49.063885, 40.663254],
         owner: 'FSOR',
         orgeo: 36010,
+        orgeo_live: true,
         endReg: '2024-06-23 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/36010_d94a72b482.pdf',
         o_gps: {
@@ -12271,6 +12808,7 @@ let commonEvents = [
         coord: [52.308064, 104.340614],
         owner: 'FSOR',
         orgeo: 'babr2024',
+        orgeo_live: true,
         endReg: '2024-06-25 12:00',
         bulletin: 'https://orgeo.ru/files/event/file/35496_b84ea48fc0.pdf',
         o_gps: {
@@ -12293,6 +12831,7 @@ let commonEvents = [
         coord: [50.27494, 127.534142],
         owner: 'FSOR',
         orgeo: 35915,
+        orgeo_live: true,
         endReg: '2024-06-24 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/35915_331654f3f8.pdf',
         o_gps: {
@@ -12313,6 +12852,7 @@ let commonEvents = [
         coord: [55.730843, 37.494404],
         owner: 'FSOR',
         orgeo: 36580,
+        orgeo_live: true,
         res: 'https://rufso.orgeo.ru/event/results/36580'
     },
     {
@@ -12368,6 +12908,7 @@ let commonEvents = [
         coord: [42.966488, 131.885452],
         owner: 'FSOR',
         orgeo: 'ostrov_russky24',
+        orgeo_live: true,
         endReg: '2024-07-02 10:00'
     },
     {
@@ -12381,6 +12922,7 @@ let commonEvents = [
         coord: [56.329918, 44.009193],
         owner: 'FSOR',
         orgeo: 36202,
+        orgeo_live: true,
         endReg: '2024-07-01 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/36202_76d6f9c116.pdf',
         o_gps: {
@@ -12404,6 +12946,7 @@ let commonEvents = [
         coord: [44.412106, 33.717201],
         owner: 'FSOR',
         orgeo: 34513,
+        orgeo_live: true,
         endReg: '2024-07-05 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/34513_9fecaf50de.pdf'
     },
@@ -12418,6 +12961,7 @@ let commonEvents = [
         coord: [56.463989, 84.962547],
         owner: 'FSOR',
         orgeo: 34906,
+        orgeo_live: true,
         endReg: '2024-07-02 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/34906_6985acad50.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34906',
@@ -12437,6 +12981,7 @@ let commonEvents = [
         coord: [53.805611, 58.634037],
         owner: 'FSOR',
         orgeo: 36633,
+        orgeo_live: true,
         endReg: '2024-07-14 23:55'
     },
     {
@@ -12450,6 +12995,7 @@ let commonEvents = [
         coord: [58.281528, 56.30463],
         owner: 'FSOR',
         orgeo: 'permperiod24',
+        orgeo_live: true,
         endReg: '2024-07-14 23:00'
     },
     {
@@ -12481,6 +13027,7 @@ let commonEvents = [
         coord: [56.942814, 39.277351],
         owner: 'FSOR',
         orgeo: 35128,
+        orgeo_live: true,
         endReg: '2024-07-21 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/35128_14c64fb5fc.pdf',
         o_gps: {
@@ -12507,6 +13054,7 @@ let commonEvents = [
         coord: [57.316288, 55.177502],
         owner: 'FSOR',
         orgeo: 'osa24',
+        orgeo_live: true,
         endReg: '2024-07-21 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/34235_50a41f1717.pdf',
         o_gps: {
@@ -12527,6 +13075,7 @@ let commonEvents = [
         coord: [56.705101, 36.374249],
         owner: 'FSOR',
         orgeo: 'pr2024',
+        orgeo_live: true,
         endReg: '2024-07-28 21:00',
         res: 'https://rufso.orgeo.ru/event/results/pr2024',
         o_gps: {
@@ -12547,6 +13096,7 @@ let commonEvents = [
         coord: [54.780247, 39.800583],
         owner: 'FSOR',
         orgeo: 36366,
+        orgeo_live: true,
         endReg: '2024-07-30 20:00',
         res: 'https://rufso.orgeo.ru/event/results/36366',
         o_gps: 20165,
@@ -12563,6 +13113,7 @@ let commonEvents = [
         coord: [55.673409, 60.344799],
         owner: 'FSOR',
         orgeo: 34633,
+        orgeo_live: true,
         endReg: '2024-08-15 16:30',
         bulletin: 'https://orgeo.ru/files/event/file/34633_bdb1ccf81a.pdf',
         o_gps: {
@@ -12582,6 +13133,7 @@ let commonEvents = [
         coord: [56.996159, 40.977058],
         owner: 'FSOR',
         orgeo: 36757,
+        orgeo_live: true,
         endReg: '2024-08-12 10:00',
         bulletin: 'https://ivfso_ru.regruproxy.ru/docs/240815-19_info_3.pdf',
         o_gps: 20286
@@ -12646,6 +13198,7 @@ let commonEvents = [
         coord: [55.507236, 31.843441],
         owner: 'FSOR',
         orgeo: 34240,
+        orgeo_live: true,
         endReg: '2024-08-15 23:00',
         bulletin: 'https://smolfso.ru/wp-content/uploads/2024/07/bjulleten-2.-smolensk-kr-vs-19-26.08.2024.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34240',
@@ -12663,6 +13216,7 @@ let commonEvents = [
         coord: [53.278191, 83.615997],
         owner: 'FSOR',
         orgeo: 36269,
+        orgeo_live: true,
         endReg: '2024-08-21 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/36269_f6210a88d1.pdf',
         res: 'https://rufso.orgeo.ru/event/results/36269'
@@ -12690,6 +13244,7 @@ let commonEvents = [
         coord: [55.893566, 37.460403],
         owner: 'FSOR',
         orgeo: 'kubok2024',
+        orgeo_live: true,
         endReg: '2024-08-26',
         bulletin: 'https://orgeo.ru/files/event/file/36992_a66db3d97a.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kubok2024',
@@ -12707,6 +13262,7 @@ let commonEvents = [
         coord: [55.893566, 37.460403],
         owner: 'FSOR',
         orgeo: 'kubok2024',
+        orgeo_live: true,
         endReg: '2024-08-26',
         bulletin: 'https://orgeo.ru/files/event/file/36992_a66db3d97a.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kubok2024',
@@ -12723,6 +13279,7 @@ let commonEvents = [
         coord: [57.127163, 53.16713],
         owner: 'FSOR',
         orgeo: 36472,
+        orgeo_live: true,
         endReg: '2024-08-31 23:00',
         res: 'https://rufso.orgeo.ru/event/results/36472'
     },
@@ -12779,6 +13336,7 @@ let commonEvents = [
         coord: [55.711533, 52.225513],
         owner: 'FSOR',
         orgeo: 'pfo_2024',
+        orgeo_live: true,
         endReg: '2024-09-09 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/36537_8998105699.pdf',
         o_gps: {
@@ -12799,6 +13357,7 @@ let commonEvents = [
         coord: [61.7822, 34.36208],
         owner: 'FSOR',
         orgeo: 37311,
+        orgeo_live: true,
         endReg: '2024-09-10 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/37311_b6ff40952f.pdf'
     },
@@ -12823,6 +13382,7 @@ let commonEvents = [
         coord: [52.265602, 104.195442],
         owner: 'FSOR',
         orgeo: 37260,
+        orgeo_live: true,
         endReg: '2024-09-11 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/37260_ed15afe1f4.pdf',
         o_gps: {
@@ -12843,6 +13403,7 @@ let commonEvents = [
         coord: [55.268559, 65.326118],
         owner: 'FSOR',
         orgeo: 'kurgan2024',
+        orgeo_live: true,
         endReg: '2024-09-09 21:00'
     },
     {
@@ -12880,6 +13441,7 @@ let commonEvents = [
         coord: [52.265602, 104.195442],
         owner: 'FSOR',
         orgeo: 37260,
+        orgeo_live: true,
         endReg: '2024-09-11 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/37260_ed15afe1f4.pdf',
         o_gps: 20576
@@ -12905,6 +13467,7 @@ let commonEvents = [
         coord: [48.35247, 134.982925],
         owner: 'FSOR',
         orgeo: 37006,
+        orgeo_live: true,
         endReg: '2024-09-22 14:00'
     },
     {
@@ -12929,6 +13492,7 @@ let commonEvents = [
         coord: [42.864079, 132.646637],
         owner: 'FSOR',
         orgeo: 34852,
+        orgeo_live: true,
         endReg: '2024-09-30 10:00',
         bulletin: 'https://orgeo.ru/files/event/file/34852_ab40da8508.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34852'
@@ -12944,6 +13508,7 @@ let commonEvents = [
         coord: [57.08786, 65.783257],
         owner: 'FSOR',
         orgeo: 'zolotaya_osen_2024',
+        orgeo_live: true,
         endReg: '2024-10-07 23:00',
         o_gps: {
             '11-М21': 20788,
@@ -12979,6 +13544,7 @@ let commonEvents = [
         fmt: 'спринт, классика, эстафета',
         coord: [59.940285, 30.31291],
         orgeo: 37598,
+        orgeo_live: true,
         endReg: '2024-10-11 14:00',
         owner: 'SFSO_SPB',
         o_site: '241014',
@@ -13025,6 +13591,7 @@ let commonEvents = [
         coord: [56.109978, 40.334423],
         owner: 'FSOR',
         orgeo: 38795,
+        orgeo_live: true,
         o_stuff: 7094
     },
     {
@@ -13038,6 +13605,7 @@ let commonEvents = [
         coord: [44.609138, 40.113209],
         owner: 'FSOR',
         orgeo: 37314,
+        orgeo_live: true,
         endReg: '2024-10-22 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/37314_d1c5607978.pdf',
         res: [
@@ -13079,6 +13647,7 @@ let commonEvents = [
         coord: [61.25716, 73.160667],
         owner: 'FSOR',
         orgeo: 38656,
+        orgeo_live: true,
         endReg: '2024-11-25 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/38656_ab62b90131.pdf',
         res: 'https://orgeo.ru/files/event/file/38656_7b9c9c6e12.zip',
@@ -13103,6 +13672,7 @@ let commonEvents = [
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
         orgeo: 37081,
+        orgeo_live: true,
         endReg: '2024-12-04 08:00',
         o_gps: {
             '07-М': 21231,
@@ -13121,6 +13691,7 @@ let commonEvents = [
         coord: [56.233433, 84.961433],
         owner: 'FSOR',
         orgeo: 38693,
+        orgeo_live: true,
         endReg: '2024-12-10 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/38693_65172fbb3c.pdf',
         res: 'https://rufso.orgeo.ru/event/results/38693'
@@ -13137,6 +13708,7 @@ let commonEvents = [
         coord: [48.354332, 134.98764],
         owner: 'FSOR',
         orgeo: 38707,
+        orgeo_live: true,
         endReg: '2024-12-25 05:00',
         o_gps: 21300
     },
@@ -13153,6 +13725,7 @@ let commonEvents = [
         coord: [55.613575, 37.576565],
         owner: 'FSOR',
         orgeo: 38992,
+        orgeo_live: true,
         endReg: '2024-12-25 23:55',
         bulletin: [
             'https://orgeo.ru/files/event/file/38992_5266a713ba.pdf',
@@ -13440,7 +14013,7 @@ let commonEvents = [
         coord: [44.133297, 43.025406],
         owner: 'FSOR',
         orgeo: 'pastuhova25',
-        orgeo_live: 41308,
+        orgeo_live: true,
         endReg: '2025-03-16 23:50',
         bulletin: 'https://orgeo.ru/files/event/file/38593_f250adc0ce.pdf',
         res: 'https://rufso.orgeo.ru/event/results/pastuhova25',
@@ -13667,7 +14240,7 @@ let commonEvents = [
         coord: [55.926567, 49.204975],
         owner: 'FSOR',
         orgeo: 'pfo_kazan_2025',
-        orgeo_live: 43497,
+        orgeo_live: true,
         endReg: '2025-04-22 09:50',
         o_gps: {
             '26': 22377,
@@ -13853,7 +14426,7 @@ let commonEvents = [
         coord: [55.648872, 42.3069],
         owner: 'FSOR',
         orgeo: 'vazimut2025',
-        orgeo_live: 43913,
+        orgeo_live: true,
         endReg: '2025-06-06 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/41731_671535b0f1.pdf',
         res: [
@@ -14152,7 +14725,7 @@ let commonEvents = [
         coord: [53.698315, 91.654625],
         owner: 'FSOR',
         orgeo: 'shpsfo2025',
-        orgeo_live: 44899,
+        orgeo_live: true,
         endReg: '2025-06-21 16:00',
         bulletin: 'https://orgeo.ru/files/event/file/42972_bb1b107e71.pdf'
     },
@@ -14949,7 +15522,7 @@ let commonEvents = [
         coord: [57.145901, 65.522331],
         owner: 'FSOR',
         orgeo: 'zolotaya_osen',
-        orgeo_live: 47257,
+        orgeo_live: true,
         endReg: '2025-10-06 22:00'
     },
     {
@@ -15219,7 +15792,7 @@ let commonEvents = [
         coord: [64.461647, 40.945629],
         owner: 'FSOR',
         orgeo: 'chipszfocfo2026',
-        orgeo_live: 49120,
+        orgeo_live: true,
         endReg: '2026-01-19 20:00',
         o_gps: {
             '27': 24161,
@@ -15310,7 +15883,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'blacksea2026',
-        orgeo_live: 50577,
+        orgeo_live: true,
         endReg: '2026-03-17 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/49066_82bd76e38b.pdf',
         o_gps: {
@@ -15489,7 +16062,7 @@ let commonEvents = [
         coord: [57.145901, 65.522331],
         owner: 'FSOR',
         orgeo: 'tumen2026',
-        orgeo_live: 50580,
+        orgeo_live: true,
         endReg: '2026-04-20 12:00',
         bulletin: 'https://orgeo.ru/files/event/file/49471_ead06c3738.pdf',
         o_gps: {
@@ -15572,7 +16145,7 @@ let commonEvents = [
         coord: [44.136578, 43.045334],
         owner: 'FSOR',
         orgeo: 'cup_velo_2026',
-        orgeo_live: 50580,
+        orgeo_live: true,
         endReg: '2026-04-20 20:00',
         res: [
             'https://rufso.orgeo.ru/event/results/cup_velo_2026',
@@ -15633,7 +16206,7 @@ let commonEvents = [
         coord: [56.215927, 43.359737],
         owner: 'FSOR',
         orgeo: 'prdz26',
-        orgeo_live: 51213,
+        orgeo_live: true,
         endReg: '2026-05-12 19:40',
         bulletin: 'https://orgeo.ru/files/event/file/49483_669092a4a9.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz26',
@@ -16115,7 +16688,7 @@ let commonEvents = [
         coord: [53.020115, 36.146893],
         owner: 'FSOR',
         orgeo: 'chip_cfo57',
-        orgeo_live: 52790,
+        orgeo_live: true,
         endReg: '2026-06-30 21:55',
         bulletin: [
             'https://orgeo.ru/files/event/file/51937_c8db55e0ec.pdf',
@@ -16437,7 +17010,7 @@ let commonEvents = [
         coord: [56.209213, 43.357044],
         owner: 'FSOR',
         orgeo: 'vstrechadz',
-        orgeo_live: 51135,
+        orgeo_live: true,
         endReg: '2026-07-27 09:10',
         bulletin: 'https://orgeo.ru/files/event/file/49719_ce13360c0b.pdf',
         res: [
@@ -16606,7 +17179,7 @@ let commonEvents = [
         coord: [55.634525, 60.657635],
         owner: 'FSOR',
         orgeo: 'urfo2026',
-        orgeo_live: 54543,
+        orgeo_live: true,
         endReg: '2026-08-25 21:00'
     },
     {
@@ -16817,7 +17390,7 @@ let commonEvents = [
         coord: [54.846451, 83.095757],
         owner: 'FSOR',
         orgeo: 'prostory2026',
-        orgeo_live: 54437,
+        orgeo_live: true,
         endReg: '2026-09-14 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/54315_86453e5dd3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prostory2026'

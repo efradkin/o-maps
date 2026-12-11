@@ -7,6 +7,7 @@ let skiEvents = [
         type: 'SK_RACE',
         coord: [59.441299, 32.277248],
         orgeo: 110,
+        orgeo_live: true,
         endReg: '2012-02-25 12:00'
     },
     {
@@ -17,7 +18,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'эстафета',
         coord: [59.441299, 32.277248],
-        orgeo: 120
+        orgeo: 120,
+        orgeo_live: true
     },
     {
         id: 'SKI_20130224_1',
@@ -3890,6 +3892,7 @@ let skiEvents = [
         fmt: '1, 0.5',
         coord: [59.912926, 30.516476],
         orgeo: 26452,
+        orgeo_live: true,
         endReg: '2023-02-10'
     },
     {
@@ -3918,7 +3921,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'лыжная гонка',
         coord: [59.858749, 30.401691],
-        orgeo: 26899
+        orgeo: 26899,
+        orgeo_live: true
     },
     {
         id: 'SKI_20230219_1',
@@ -5003,6 +5007,7 @@ let skiEvents = [
         fmt: '1 свободный',
         coord: [59.91486, 30.520008],
         orgeo: 32979,
+        orgeo_live: true,
         endReg: '2024-02-08'
     },
     {
@@ -5493,6 +5498,7 @@ let skiEvents = [
         fmt: '0.7',
         coord: [59.450329, 32.007275],
         orgeo: 37748,
+        orgeo_live: true,
         endReg: '2024-09-13 08:00'
     },
     {

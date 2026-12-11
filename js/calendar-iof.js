@@ -100,7 +100,7 @@ let iofEvents = [
             'https://www.ifklinkos.se/vm68/vm68.htm',
             'https://en.wikipedia.org/wiki/1968_World_Orienteering_Championships'
         ],
-        res: 'https://web.archive.org/web/20200706033933/https://old.orienteering.org/events/?event_id=10',
+        split: 'https://web.archive.org/web/20200706033933/https://old.orienteering.org/events/?event_id=10',
         gps: {
             'M': 'https://www.ifklinkos.se/vm68/herr.gif',
             'W': 'https://www.ifklinkos.se/vm68/dam.gif',
@@ -601,10 +601,8 @@ let iofEvents = [
         place: 'Inverness, Scotland, UK (Инвернесс, Шотландия, Великобритания)',
         name: 'Чемпионат мира (WOC)',
         link: 'https://en.wikipedia.org/wiki/1999_World_Orienteering_Championships',
-        res: [
-            'https://web.archive.org/web/20200706035219/https://old.orienteering.org/events/?event_id=32',
-            'http://lazarus.elte.hu/tajfutas/history/1999.htm'
-        ],
+        res: 'https://web.archive.org/web/20200706035219/https://old.orienteering.org/events/?event_id=32',
+        split: 'http://lazarus.elte.hu/tajfutas/history/1999.htm',
         maps: 'http://www.orientering.dk/julekalender06/AM2-2.jpg',
         coord: [57.4778, -4.2247],
         fmt: 'middle, long, relay',
@@ -667,10 +665,8 @@ let iofEvents = [
         place: 'Tampere, Finland (Тампере, Финляндия)',
         name: 'Чемпионат мира (WOC)',
         link: 'https://en.wikipedia.org/wiki/2001_World_Orienteering_Championships',
-        res: [
-            'https://web.archive.org/web/20200706035302/https://old.orienteering.org/events/?event_id=33',
-            'http://lazarus.elte.hu/tajfutas/history/2001.htm'
-        ],
+        res: 'https://web.archive.org/web/20200706035302/https://old.orienteering.org/events/?event_id=33',
+        split: 'http://lazarus.elte.hu/tajfutas/history/2001.htm',
         maps: [
             // карты с сайта организаторов (Wayback Machine, woc2001.fi):
             'https://web.archive.org/web/20010622133854id_/http://www.woc2001.fi:80/a_news/kartta01.gif'
@@ -763,9 +759,22 @@ let iofEvents = [
             'https://en.wikipedia.org/wiki/2003_World_Orienteering_Championships'
         ],
         res: [
-            'https://web.archive.org/web/20200706035406/https://old.orienteering.org/events/?event_id=34',
-            'http://lazarus.elte.hu/tajfutas/history/2003.htm'
+            'https://www.o-l.ch/olwm2003/static/lists/rl_middle_final_women.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_middle_final_men.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_middle_final_women_splits.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_middle_final_men_splits.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_middle_split.pdf',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_middle_quali_splits.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_mq_split.pdf',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_long_split.pdf',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_sprint_men_splits.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_sprint_women_splits.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_sprint_split.pdf',
+            'https://www.o-l.ch/olwm2003/static/lists/sl_sprint_final_women.html',
+            'https://www.o-l.ch/olwm2003/static/lists/lq_results_total.html',
+            'https://www.o-l.ch/olwm2003/static/lists/rl_split_lq.pdf'
         ],
+        split: ['https://web.archive.org/web/20200706035406/https://old.orienteering.org/events/?event_id=34', 'http://lazarus.elte.hu/tajfutas/history/2003.htm'],
         video: [
             'https://www.youtube.com/watch?v=rB1OqPyDEkI' // WOC 2003 MD.wmv (sim5907)
         ],
@@ -903,10 +912,8 @@ let iofEvents = [
         info: 'Миддл — Ж: Татьяна Рябкина - 2; М: Валентин Новиков - 2. Эстафета — М: Михаил Мамлеев, Андрей Храмов, Валентин Новиков - 2.',
         name: 'Чемпионат мира (WOC)',
         link: 'https://en.wikipedia.org/wiki/2004_World_Orienteering_Championships',
-        res: [
-            'https://web.archive.org/web/20211025103454/https://old.orienteering.sport/events/?event_id=35',
-            'http://lazarus.elte.hu/tajfutas/history/2004.htm'
-        ],
+        res: 'https://web.archive.org/web/20211025103454/https://old.orienteering.sport/events/?event_id=35',
+        split: 'http://lazarus.elte.hu/tajfutas/history/2004.htm',
         maps: [
             // найдены через omaps.worldofo.com (Suggested maps):
             // 'https://omaps.worldofo.com/index.php?id=15931', // лонг (фото карты, Panoramio)
@@ -991,10 +998,8 @@ let iofEvents = [
             // 'https://web.archive.org/web/20040805022423id_/http://www.woc2005.jp:80/Bulletin1.pdf',
             'https://web.archive.org/web/20041013170652id_/http://www.woc2005.jp:80/Bulletin2.pdf'
         ],
-        res: [
-            'https://web.archive.org/web/20200706035619/https://old.orienteering.org/events/?event_id=36',
-            'http://lazarus.elte.hu/tajfutas/history/2005.htm'
-        ],
+        res: 'https://web.archive.org/web/20200706035619/https://old.orienteering.org/events/?event_id=36',
+        split: 'http://lazarus.elte.hu/tajfutas/history/2005.htm',
         video: [
             'https://www.youtube.com/watch?v=_QjSwrYxIBw' // Interview mit Marc Lauenstein WOC 2005 (Maxi)
         ],
@@ -1221,7 +1226,7 @@ let iofEvents = [
             // 'https://web.archive.org/web/20051109002353id_/http://www.woc2006.dk:80/BulletinWOC2006nr2.pdf',
             'https://web.archive.org/web/20070103212042id_/http://www.woc2006.dk:80/Bulletin4.pdf'
         ],
-        res: 'https://web.archive.org/web/20200706035725/https://old.orienteering.org/events/?event_id=37',
+        split: 'https://web.archive.org/web/20200706035725/https://old.orienteering.org/events/?event_id=37',
         photo: [
             'https://commons.wikimedia.org/wiki/Category:World_Orienteering_Championships_2006' // Wikimedia Commons
         ],
@@ -1661,7 +1666,7 @@ let iofEvents = [
         name: 'Чемпионат мира (WOC)',
         // сайт не работает: woc2008.cz, woc2008.orientacnisporty.cz
         link: 'https://en.wikipedia.org/wiki/2008_World_Orienteering_Championships',
-        res: 'https://web.archive.org/web/20190904201059/https://old.orienteering.org/events/?event_id=51',
+        split: 'https://web.archive.org/web/20190904201059/https://old.orienteering.org/events/?event_id=51',
         maps: [
             // 'https://mapy.ceskyorientak.cz/mapa/olomouc-botanicka-zahrada-2008',
             'https://mapy.ceskyorientak.cz/data/jpg/5046a.jpg',
@@ -1883,7 +1888,7 @@ let iofEvents = [
         name: 'Чемпионат мира (WOC)',
         // сайт не работает: live.woc2009.hu
         link: 'https://en.wikipedia.org/wiki/2009_World_Orienteering_Championships',
-        res: 'https://web.archive.org/web/20200706040112/https://old.orienteering.org/events/?event_id=52',
+        split: 'https://web.archive.org/web/20200706040112/https://old.orienteering.org/events/?event_id=52',
         maps: [
             // 'https://news.worldofo.com/2009/08/20/woc-sprint-2009-map-and-results/',
             // 'https://news.worldofo.com/2009/08/19/woc-middle-gueorgiou-and-brozkova-map/',
@@ -2004,7 +2009,9 @@ let iofEvents = [
         name: 'EOC #2, лонг (квалификация)',
         place: 'Primorsko, Bulgaria (Приморско, Болгария)',
         res: [
-            'http://eoc2010.orienteering.bg/files/results_long_q_men.pdf', // мужчины
+            'http://eoc2010.orienteering.bg/files/results_long_q_men.pdf' // мужчины
+        ],
+        split: [
             'http://eoc2010.orienteering.bg/files/results_long_q_women.pdf' // женщины
         ],
         maps: [
@@ -2171,7 +2178,7 @@ let iofEvents = [
             // 'https://old.orienteering.sport/wp-content/uploads/2011/02/Bulletin-3-WOC-2010.pdf',
             'https://old.orienteering.sport/wp-content/uploads/2011/02/Bulletin-4-WOC-20101.pdf'
         ],
-        res: 'https://web.archive.org/web/20200706040226/https://old.orienteering.org/events/?event_id=4',
+        split: 'https://web.archive.org/web/20200706040226/https://old.orienteering.org/events/?event_id=4',
         photo: [
             'https://commons.wikimedia.org/wiki/Category:World_Orienteering_Championships_2010' // Wikimedia Commons
         ],
@@ -3086,7 +3093,7 @@ let iofEvents = [
             // 'https://old.orienteering.sport/wp-content/uploads/2012/05/Bulletin-32.pdf',
             'https://old.orienteering.sport/wp-content/uploads/2012/07/Bulletin-41.pdf'
         ],
-        res: 'https://web.archive.org/web/20160812223959/http://orienteering.org/events/?event_id=54',
+        split: 'https://web.archive.org/web/20160812223959/http://orienteering.org/events/?event_id=54',
         maps: [
             'https://news.worldofo.com/wp-content/uploads/2012/07/mapsprint.png',
             'https://news.worldofo.com/wp-content/uploads/2012/07/mapmenq.png',
@@ -3427,7 +3434,7 @@ let iofEvents = [
             // 'https://old.orienteering.sport/wp-content/uploads/2013/11/Bulletin-3.pdf',
             'https://old.orienteering.sport/wp-content/uploads/2013/07/Bulletin-4.pdf'
         ],
-        res: 'https://web.archive.org/web/20161009212708/http://orienteering.org/events/?event_id=55',
+        split: 'https://web.archive.org/web/20161009212708/http://orienteering.org/events/?event_id=55',
         photo: [
             'https://commons.wikimedia.org/wiki/Category:World_Orienteering_Championships_2013' // Wikimedia Commons
         ],
@@ -5837,10 +5844,10 @@ let iofEvents = [
         date: '2017-07-30',
         name: 'EMTBOC #1, спринт',
         place: 'Orléans, France (Орлеан, Франция)',
-        res: [
+        coord: [47.9025, 1.909],
+        split: [
             'https://web.archive.org/web/20170807200956id_/http://www.mtbo17.fr:80/images/documents/results_EMTBOC_WMMTBOC_day1_sprint_split.pdf' // спринт
         ],
-        coord: [47.9025, 1.909],
         type: 'VELO',
         fmt: 'sprint',
         start: 'EMTBOC'
@@ -5851,10 +5858,10 @@ let iofEvents = [
         date: '2017-08-01',
         name: 'EMTBOC #2, миддл',
         place: 'Orléans, France (Орлеан, Франция)',
-        res: [
+        coord: [47.9025, 1.909],
+        split: [
             'https://web.archive.org/web/20170807201808id_/http://www.mtbo17.fr:80/images/documents/results_EMTBOC_WMMTBOC_day3_middle_split.pdf' // миддл
         ],
-        coord: [47.9025, 1.909],
         type: 'VELO',
         fmt: 'middle',
         start: 'EMTBOC'
@@ -5866,10 +5873,10 @@ let iofEvents = [
         name: 'EMTBOC #3, лонг',
         place: 'Orléans, France (Орлеан, Франция)',
         info: 'Ж: Ольга Шипилова-Виноградова - 1. М: Руслан Грицан - 2.',
-        res: [
+        coord: [47.9025, 1.909],
+        split: [
             'https://web.archive.org/web/20200306084622id_/http://mtbo17.fr/images/documents/results_EMTBOC_WMMTBOC_day4_long_split.pdf' // лонг
         ],
-        coord: [47.9025, 1.909],
         type: 'VELO',
         fmt: 'long',
         start: 'EMTBOC'
