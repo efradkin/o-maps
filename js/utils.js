@@ -1152,6 +1152,36 @@ function getFirstTrack(t) {
     return t.gpx;
 }
 
+// ID трека: имя GPX-файла без папки, расширения и суффикса _omaps
+// (tracks/ski/ohtapark_ski_omaps.gpx -> ohtapark_ski). Это значение параметров
+// track и onlytrack в ссылках и поля track в записях календаря.
+function gpxTrackId(path) {
+    const name = extractFileName(path);
+    return name.endsWith('_omaps') ? name.substring(0, name.length - 6) : name;
+}
+
+// Трек t подходит под значение параметра track/onlytrack: ID одного из его
+// GPX-файлов совпадает точно (раньше искалась подстрока пути). Имя файла
+// целиком, с суффиксом _omaps, тоже принимается - для старых ссылок.
+function isTrackForParam(t, param) {
+    if (!param || !t || !t.gpx) {
+        return false;
+    }
+    const paths = typeof t.gpx === 'object' ? Object.values(t.gpx) : [t.gpx];
+    return paths.some(p => typeof p === 'string' && (gpxTrackId(p) === param || extractFileName(p) === param));
+}
+
+// Ссылка 🚸 на трек события (поле track). Лыжная гонка открывается на карте
+// лыжных трасс, остальные - на общей карте маршрутов.
+function getEventTrackUrl(event) {
+    const page = asList(event.type).includes('SK_RACE') ? 'ski-tracks.html' : 'tracks.html';
+    return `${page}?track=${encodeURIComponent(event.track)}&calendar`;
+}
+
+function buildEventTrackLink(event, content) {
+    return buildLink(getEventTrackUrl(event), content, 'Трек на O-Maps');
+}
+
 function trackLink(url, exclusive) {
     let fileName = extractFileName(url);
     if (fileName.endsWith('_omaps')) fileName = fileName.substring(0, fileName.length - 6);
@@ -3195,7 +3225,8 @@ function getEventPlace(event) {
     return place;
 }
 
-// Место события: ссылки на O-Maps (поля map, coord, track) и внешние карты (поля maps и o_stuff).
+// Место события: ссылки на O-Maps (поля map, coord, track - каждая, если поле есть)
+// и внешние карты (поля maps и o_stuff).
 function buildEventPlace(event, suffix) {
     return buildEventPlaceOMaps(event, suffix) + buildEventExternalMaps(event);
 }
@@ -3243,11 +3274,18 @@ function buildEventPlaceOMaps(event, suffix) {
         if (event.coord) {
             result += buildLink(`${mapPage}?x=${event.coord[0]}&y=${event.coord[1]}&calendar${suffix ? '&'+suffix : ''}`, ' 🌐', 'Место на O-Maps');
         }
+        if (event.track) {
+            result += buildEventTrackLink(event, ' 🚸');
+        }
         return result;
     } else if (event.coord) {
-        return buildLink(`${mapPage}?x=${event.coord[0]}&y=${event.coord[1]}&calendar${suffix ? '&'+suffix : ''}`, place + ' 🌐', 'Место на O-Maps');
+        let result = buildLink(`${mapPage}?x=${event.coord[0]}&y=${event.coord[1]}&calendar${suffix ? '&'+suffix : ''}`, place + ' 🌐', 'Место на O-Maps');
+        if (event.track) {
+            result += buildEventTrackLink(event, ' 🚸');
+        }
+        return result;
     }  else if (event.track) {
-        return buildLink(`tracks.html?track=${event.track}&calendar`,place + ' 🚸', 'Трек на O-Maps');
+        return buildEventTrackLink(event, place + ' 🚸');
     } else {
         return place ?? '';
     }

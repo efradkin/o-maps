@@ -180,7 +180,7 @@
     maps: ['https://some.link/map.jpg'], // ссылки на внешние изображения или PDF карт дистанций - строка или массив строк
     o_stuff: 123, // номер карты в архиве maps.o-stuff.net (из адреса show_map.php?map=123) - число или массив чисел
     coord: [123, 456], // координаты старта
-    track: 'track_name', // маршрут на O-Maps (значение параметра track в ссылке tracks.html?track=...)
+    track: 'track_name', // ID маршрута на O-Maps: имя GPX-файла без папки и суффикса _omaps.gpx (ohtapark_ski для tracks/ski/ohtapark_ski_omaps.gpx); у лыжных гонок ставится скриптом tools/fill_ski_tracks.py
     owner: 'OWNER', // код владельца - строка или массив строк
     planner: 'PLANNER', // код планировщика дистанции - строка или массив строк
     start: 'START', // код старта-многодневки - строка или массив строк

@@ -162,7 +162,7 @@ function isTrackAcceptable(t) {
     if (!firstTrack) {
         return false;
     }
-    if (ONLY_TRACK_NAME_PARAM && !firstTrack.includes(ONLY_TRACK_NAME_PARAM)) {
+    if (ONLY_TRACK_NAME_PARAM && !isTrackForParam(t, ONLY_TRACK_NAME_PARAM)) {
         return false;
     }
     return true;
@@ -177,7 +177,7 @@ function loadTracks() {
     for (let i = trackLoadQueue.length - 1; i >= 0; i--) {
         const item = trackLoadQueue[i];
         const bounds = TRACK_BOUNDS_INDEX[item.path];
-        const isUrlTarget = (TRACK_NAME_PARAM && item.path.includes(TRACK_NAME_PARAM)) || (ONLY_TRACK_NAME_PARAM && item.path.includes(ONLY_TRACK_NAME_PARAM));
+        const isUrlTarget = isTrackForParam(item.track, TRACK_NAME_PARAM);
         if (!item.force && (!isTrackAcceptable(item.track) || !isTrackLayerActive(item.track) ||
             (!isUrlTarget && (!bounds || !viewBounds.intersects(L.latLngBounds([[bounds[0], bounds[1]], [bounds[2], bounds[3]]])))))) {
             trackQueuedPaths.delete(item.path);
@@ -192,7 +192,7 @@ function loadTracks() {
 
         const path = getFirstTrack(t);
         const bounds = TRACK_BOUNDS_INDEX[path];
-        const isUrlTarget = (TRACK_NAME_PARAM && path.includes(TRACK_NAME_PARAM)) || (ONLY_TRACK_NAME_PARAM && path.includes(ONLY_TRACK_NAME_PARAM));
+        const isUrlTarget = isTrackForParam(t, TRACK_NAME_PARAM);
         if (!isUrlTarget && (!bounds || !viewBounds.intersects(L.latLngBounds([[bounds[0], bounds[1]], [bounds[2], bounds[3]]])))) {
             continue;
         }
@@ -332,7 +332,7 @@ function loadTrack(t, path) {
                     target.setAttribute('stroke-width', width === '6' || width === '3' ? 7 : 6);
                 });
 
-                if (!trackUrlLocated && TRACK_NAME_PARAM && path.includes(TRACK_NAME_PARAM)) {
+                if (!trackUrlLocated && isTrackForParam(t, TRACK_NAME_PARAM)) {
                     trackUrlLocated = true;
                     map.fitBounds(gpxLayer.getBounds());
                 }

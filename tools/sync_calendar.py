@@ -40,7 +40,12 @@ sync_calendar.py — получение и обновление записей �
             (и новые записи). Хранилище — в корне сайта над --src (--root).
             Долгий шаг; отключается --skip results;
   ogps      fill_ogps.py --apply — ссылки на GPS-трансляции o-gps-center.ru;
-            внешний скрипт, идёт последним, чтобы видеть новые записи.
+            внешний скрипт, идёт после шагов сайтов, чтобы видеть новые записи;
+  tracks    fill_ski_tracks.py — поле track (ID лыжной трассы из
+            js/tracks-ski.js) у записей calendar-ski.js, где его ещё нет:
+            по словарю мест, coord и названию трассы; внешний скрипт, идёт
+            последним, чтобы видеть новые записи. Трассы и GPX — из корня
+            сайта над --src (--root). Без -v — короткий отчёт (--quiet).
 Все шаги работают с временной копией calendar-*.js (рядом с ней лежит копия
 starts.js — только для чтения); в --src файлы записываются в конце, только
 изменившиеся и только если node --check прошёл. С -n не записывается ничего
@@ -65,6 +70,8 @@ sync_results.py -n), а указатель records.json с -n не пересо�
     запускается без --year — полный проход по списку трансляций, и уверенные
     соответствия впишутся в записи любых лет); при --all — без ключей;
     с -v ему передаётся -v (без него — без построчного списка вписанных o_gps);
+  * fill_ski_tracks.py — --fresh N, --year или --all (без ключей у него —
+    вся история, поэтому область передаётся всегда); с -v ему передаётся -v;
   * sync_results.py — --fresh N, --year или --all. Без ключей области
     sync_results.py запускается тоже без них, со своим окном в 45 дней: он
     перечитывает страницы стартов первые 30 дней, пока выкладывают протоколы и
@@ -300,7 +307,7 @@ place: начальные п., д., ст., гор. удаляются во вс�
   --all            вся история.
   --only STEPS     выполнить только эти шаги (через запятую:
                    msk,malakhit,osite,orgeo,otime,reskeep,endreg,names,
-                   results,ogps).
+                   results,ogps,tracks).
   --skip STEPS     пропустить эти шаги.
   -n, --dry-run    ничего не записывать в --src, только показать.
   -v, --verbose    подробный отчёт: расхождения name/place/fmt/type, события
@@ -351,7 +358,7 @@ import fill_ogps as OG          # noqa: E402  токены, прогресс, Te
 import fill_bulletins as FB     # noqa: E402  разбор calendar-*.js, бюллетени
 import fill_end_reg as FE       # noqa: E402  сайты регистрации
 
-STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'endreg', 'names', 'results', 'ogps']
+STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'endreg', 'names', 'results', 'ogps', 'tracks']
 FRESH_DEFAULT = 14
 SERIES_DAYS = 14        # страница о-сайта длиннее — серия/сезон, а не один старт
 UMBRELLA_DAYS = 60      # записи длиннее — «зонтики», по словам не сопоставляются
@@ -477,7 +484,7 @@ NOAUTO_FILES = OG.NOAUTO_FILES
 NOAUTO_TYPES = OG.NOAUTO_TYPES
 NEW_ORDER = ['id', 'date', 'endDate', 'name', 'start', 'place', 'type', 'fmt', 'coord',
              'o_site', 'orgeo', 'o_reg', 'reg', 'endReg', 'bulletin', 'owner']
-SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord', 'o_site',
+SKI_NEW_ORDER = ['id', 'date', 'endDate', 'name', 'place', 'type', 'fmt', 'coord', 'track', 'o_site',
                  'o_time', 'link', 'orgeo', 'o_reg', 'reg', 'endReg', 'bulletin', 'owner', 'start', 'price', 'map']
 # после какого поля вставлять новое поле существующей записи (первое найденное)
 ANCHORS = {
@@ -491,6 +498,7 @@ ANCHORS = {
     'owner': ['endReg', 'reg', 'o_reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
     'start': ['owner', 'endReg', 'reg', 'o_reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
     'link': ['coord', 'fmt', 'type', 'place', 'name'],
+    'track': ['coord', 'place', 'name'],                # fill_ski_tracks.py: track сразу после coord
     'price': ['owner', 'reg', 'o_reg', 'orgeo', 'link', 'coord', 'fmt', 'type', 'place', 'name'],
 }
 TECH = {'reg', 'orgeo', 'o_reg', 'bulletin', 'date', 'endDate', 'coord', 'endReg'}
@@ -5188,6 +5196,13 @@ def main():
             if a.verbose:
                 cmd += ['-v']                   # без -v — без списка вписанных записей
             run_external(cmd, 'GPS-трансляции (fill_ogps.py)')
+        if 'tracks' in steps:
+            # --root: tracks-ski.js и GPX — из корня сайта, правится копия calendar-ski.js
+            cmd = [py, os.path.join(TOOLS, 'fill_ski_tracks.py'), '--src', work,
+                   '--root', os.path.dirname(os.path.abspath(src))]
+            cmd += ['--all'] if scope.kind == 'all' else scope.args()   # без ключей у него — вся история
+            cmd += ['-v'] if a.verbose else ['--quiet']
+            run_external(cmd, 'Лыжные трассы (fill_ski_tracks.py)')
 
         open_band_owners_added, removed_org_links = cleanup_redundant_links(
             work, scope, os.path.join(src, 'starts.js'))

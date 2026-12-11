@@ -288,7 +288,7 @@
             links.push(`<a href="${defaultMapPage}?x=${evt.coord[0]}&y=${evt.coord[1]}&calendar" title="Место на O-Maps">🌐</a>`);
         }
         if (evt.track) {
-            links.push(`<a href="tracks.html?track=${encodeURIComponent(evt.track)}&calendar" title="Трек на O-Maps">🚸</a>`);
+            links.push(`<a href="${getEventTrackUrl(evt)}" title="Трек на O-Maps">🚸</a>`);
         }
         return links.join(' ');
     }
@@ -941,7 +941,7 @@
         } else if (evt.coord) {
             mapLinkEl.href = `${ctx.mapPage}?x=${evt.coord[0]}&y=${evt.coord[1]}&calendar`;
         } else if (evt.track) {
-            mapLinkEl.href = 'tracks.html?track=' + encodeURIComponent(evt.track) + '&calendar';
+            mapLinkEl.href = getEventTrackUrl(evt);
         } else {
             mapLinkEl.href = ctx.mapPage + '?calendar';
         }

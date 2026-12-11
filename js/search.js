@@ -268,7 +268,7 @@
 
     // ---------------------------------------------------------- вывод --
 
-    function eventIconsHtml(meta, date, endDate, flags) {
+    function eventIconsHtml(meta, date, endDate, flags, types) {
         if (!meta) return '';
         const eventMeta = {...meta, date: date, endDate: endDate};
         const icons = [];
@@ -288,8 +288,9 @@
             });
         } else if (meta.coord) {
             icons.push(buildLink(`spb.html?x=${meta.coord[0]}&y=${meta.coord[1]}&calendar`, '🌐', 'Место на O-Maps'));
-        } else if (meta.track) {
-            icons.push(buildLink(`tracks.html?track=${encodeURIComponent(meta.track)}&calendar`, '🚸', 'Трек на O-Maps'));
+        }
+        if (meta.track) {
+            icons.push(buildEventTrackLink({track: meta.track, type: types}, '🚸'));
         }
 
         if (meta.maps || meta.o_stuff) icons.push(buildEventExternalMaps(meta));
@@ -312,7 +313,7 @@
         const t = typesHtml(types);
         if (t) extra.push(t);
         const meta = r[10] || {};
-        const icons = eventIconsHtml(meta, date, endDate, flags);
+        const icons = eventIconsHtml(meta, date, endDate, flags, String(types || '').split(','));
         const russialoppetLogo = meta.russialoppet
             ? '<img src="./logo/russialoppet.gif" alt="RussiaLoppet" title="RussiaLoppet" class="sheet-icon search-logo"> '
             : '';

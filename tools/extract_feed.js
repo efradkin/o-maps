@@ -674,7 +674,8 @@ function buildLinks(evt) {
     // открывается на своей странице (поле page карты или page её старта),
     // остальные — на spb.html; выбранная страница действует и для следующих
     // ссылок, как на сайте. 🌐 — один раз, после всех карт (с ноября 2026).
-    // Трек — только если нет ни карты, ни координат.
+    // Трек — всегда, если есть поле track (с декабря 2026); лыжная гонка
+    // открывается на ski-tracks.html (getEventTrackUrl в js/utils.js).
     let mapPage = 'spb.html';
     const hasCoord = Array.isArray(evt.coord) && evt.coord.length === 2;
     const coordLink = () => add({
@@ -695,10 +696,12 @@ function buildLinks(evt) {
         if (hasCoord) coordLink();
     } else if (hasCoord) {
         coordLink();
-    } else if (evt.track) {
+    }
+    if (evt.track) {
+        const trackPage = asArray(evt.type).includes('SK_RACE') ? 'ski-tracks.html' : 'tracks.html';
         add({
             kind: 'place', label: 'Трек на O-Maps', glyph: '🚸', slot: 'place',
-            url: `${SITE}tracks.html?track=${evt.track}&calendar`,
+            url: `${SITE}${trackPage}?track=${encodeURIComponent(evt.track)}&calendar`,
         });
     }
 
