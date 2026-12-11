@@ -447,7 +447,8 @@ let mskEvents2025 = [
         fmt: "рогейн ранняя весна",
         coord: [55.598343, 37.920422],
         orgeo: 5665,
-        endReg: "2018-03-21 00:00"
+        endReg: "2018-03-21 00:00",
+        o_gps: 3502
     },
     {
         id: 'MSK_20180408_1',
@@ -544,6 +545,7 @@ let mskEvents2025 = [
         endReg: "2018-05-23 00:00"
     },
 */
+/*
     {
         id: 'MSK_20180527_1',
         date: "2018-05-27",
@@ -552,8 +554,10 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [56.793205, 36.920605],
         orgeo: 6601,
-        endReg: "2018-05-25 00:00"
+        endReg: "2018-05-25 00:00",
+        o_gps: 3872
     },
+*/
     {
         id: 'MSK_20180622_1',
         date: "2018-06-22",
@@ -598,7 +602,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.677841, 36.962624],
         orgeo: 5670,
-        endReg: "2018-09-12 00:00"
+        endReg: "2018-09-12 00:00",
+        o_gps: 4314
     },
     {
         id: 'MSK_20180929_1',
@@ -641,7 +646,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [56.167858, 37.49036],
         orgeo: 5671,
-        endReg: "2018-10-17 00:00"
+        endReg: "2018-10-17 00:00",
+        o_gps: 4572
     },
     {
         id: 'MSK_20181111_1',
@@ -828,7 +834,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.781124, 37.441967],
         orgeo: 8650,
-        endReg: "2019-02-16 23:55"
+        endReg: "2019-02-16 23:55",
+        start: "MSK_WINTER"
     },
     {
         id: 'MSK_20190217_1',
@@ -880,7 +887,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.815914, 37.566658],
         orgeo: 8857,
-        endReg: "2019-03-02 23:55"
+        endReg: "2019-03-02 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20190303_1',
@@ -911,7 +919,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.851799, 37.758026],
         orgeo: 8121,
-        endReg: "2019-02-28 00:00"
+        endReg: "2019-02-28 00:00",
+        o_gps: 5053
     },
     {
         id: 'MSK_20190308_1',
@@ -941,7 +950,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.612011, 37.585148],
         orgeo: 8895,
-        endReg: "2019-03-16 23:55"
+        endReg: "2019-03-16 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20190317_1',
@@ -973,7 +983,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.598598, 37.546036],
         orgeo: 8898,
-        endReg: "2019-03-24 23:55"
+        endReg: "2019-03-24 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20190325_1',
@@ -1038,7 +1049,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.841404, 37.642399],
         orgeo: 8900,
-        endReg: "2019-04-06 23:55"
+        endReg: "2019-04-06 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20190407_1',
@@ -1174,7 +1186,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.781124, 37.441967],
         orgeo: 8902,
-        endReg: "2019-05-04 23:55"
+        endReg: "2019-05-04 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20190505_1',
@@ -1195,7 +1208,8 @@ let mskEvents2025 = [
         type: "VELO",
         coord: [55.8573, 37.362305],
         orgeo: 8904,
-        endReg: "2019-05-10 23:55"
+        endReg: "2019-05-10 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20190511_1',
@@ -1217,7 +1231,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2019. 1 этап",
         coord: [55.689434, 37.775673],
         orgeo: 9060,
-        endReg: "2019-05-12 23:55"
+        endReg: "2019-05-12 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 5694
     },
     {
         id: 'MSK_20190515_1',
@@ -1269,7 +1285,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [57.097698, 37.686066],
         orgeo: 9651,
-        endReg: "2019-05-23 00:00"
+        endReg: "2019-05-23 00:00",
+        o_gps: 5783
     },
     {
         id: 'MSK_20190602_1',
@@ -1312,7 +1329,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2019. 2 этап",
         coord: [54.861061, 38.13081],
         orgeo: 9061,
-        endReg: "2019-06-09 23:55"
+        endReg: "2019-06-09 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 5883
     },
     {
         id: 'MSK_20190613_1',
@@ -1551,7 +1570,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.705212, 37.666275],
         orgeo: 8133,
-        endReg: "2019-07-24 00:00"
+        endReg: "2019-07-24 00:00",
+        o_gps: 6095
     },
     {
         id: 'MSK_20190728_1',
@@ -1627,7 +1647,8 @@ let mskEvents2025 = [
         fmt: '2',
         coord: [55.643242, 37.578712],
         orgeo: 9063,
-        endReg: "2019-08-11 23:55"
+        endReg: "2019-08-11 23:55",
+        o_gps: 6249
     },
     {
         id: 'MSK_20190816_1',
@@ -1684,7 +1705,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2019. 5 этап",
         coord: [55.773926, 37.782604],
         orgeo: 9064,
-        endReg: "2019-09-01 23:55"
+        endReg: "2019-09-01 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 6342
     },
     {
         id: 'MSK_20190914_1',
@@ -1705,7 +1728,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [56.169567, 37.56374],
         orgeo: 8125,
-        endReg: "2019-09-11 00:00"
+        endReg: "2019-09-11 00:00",
+        o_gps: 6443
     },
     {
         id: 'MSK_20190916_1',
@@ -1872,7 +1896,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2019. 6 этап",
         coord: [55.569206, 37.559811],
         orgeo: 9065,
-        endReg: "2019-10-13 23:55"
+        endReg: "2019-10-13 23:55",
+        start: "MSK_NANO_ROGAINE"
     },
     {
         id: 'MSK_20191014_1',
@@ -1926,7 +1951,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.262741, 39.296486],
         orgeo: 8127,
-        endReg: "2019-10-15 23:55"
+        endReg: "2019-10-15 23:55",
+        o_gps: 6645
     },
     {
         id: 'MSK_20191020_1',
@@ -2003,7 +2029,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.8573, 37.362305],
         orgeo: 10319,
-        endReg: "2019-11-03 23:55"
+        endReg: "2019-11-03 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20191104_1',
@@ -2024,7 +2051,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.759789, 37.817429],
         orgeo: 10336,
-        endReg: "2019-11-09 23:55"
+        endReg: "2019-11-09 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20191110_1',
@@ -2056,7 +2084,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.609383, 37.694893],
         orgeo: 10338,
-        endReg: "2019-11-16 23:55"
+        endReg: "2019-11-16 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20191117_1',
@@ -2087,6 +2116,16 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.912514, 37.456947],
         orgeo: 11328
+    },
+    {
+        id: 'MSK_20191117_5',
+        date: "2019-11-17",
+        name: "\"Финал\" - 11-й этап кубка \"Золотой Маршрут\"",
+        place: "метро Прокшино",
+        type: "ROGAINE",
+        coord: [55.582127, 37.423882],
+        orgeo: 8132,
+        endReg: "2019-11-14 00:00"
     },
 /*
     {
@@ -2153,7 +2192,8 @@ let mskEvents2025 = [
         fmt: '2',
         coord: [55.846157, 37.3396],
         orgeo: 10309,
-        endReg: "2019-11-30 23:55"
+        endReg: "2019-11-30 23:55",
+        o_gps: 6807
     },
     {
         id: 'MSK_20191203_1',
@@ -2194,7 +2234,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.846157, 37.339558],
         orgeo: 10341,
-        endReg: "2019-12-07 23:55"
+        endReg: "2019-12-07 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20191208_1',
@@ -2226,7 +2267,8 @@ let mskEvents2025 = [
         fmt: "общий старт",
         coord: [55.392132, 37.74889],
         orgeo: 11229,
-        endReg: "2019-12-13 00:00"
+        endReg: "2019-12-13 00:00",
+        o_gps: 6841
     },
     {
         id: 'MSK_20191214_3',
@@ -2236,7 +2278,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.622593, 37.694901],
         orgeo: 10343,
-        endReg: "2019-12-14 23:55"
+        endReg: "2019-12-14 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20191215_1',
@@ -2257,7 +2300,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.664101, 37.652145],
         orgeo: 10345,
-        endReg: "2019-12-21 23:55"
+        endReg: "2019-12-21 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20191222_1',
@@ -2300,7 +2344,8 @@ let mskEvents2025 = [
         fmt: "салтыковский нанорогейн 2019",
         coord: [55.769451, 37.934933],
         orgeo: 11172,
-        endReg: "2020-01-07 23:55"
+        endReg: "2020-01-07 23:55",
+        o_gps: 6935
     },
     {
         id: 'MSK_20200112_1',
@@ -2363,7 +2408,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [54.861061, 38.13081],
         orgeo: 11694,
-        endReg: "2020-01-18 23:55"
+        endReg: "2020-01-18 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20200119_1',
@@ -2450,7 +2496,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.689663, 37.819153],
         orgeo: 11783,
-        endReg: "2020-02-01 23:55"
+        endReg: "2020-02-01 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20200202_1',
@@ -2504,7 +2551,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.900871, 37.598862],
         orgeo: 11936,
-        endReg: "2020-02-15 23:55"
+        endReg: "2020-02-15 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20200216_1',
@@ -2561,7 +2609,8 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "спринт, классика",
         coord: [55.599274, 37.585777],
-        orgeo: 11759
+        orgeo: 11759,
+        start: "MSK"
     },
     {
         id: 'MSK_20200223_1',
@@ -2721,7 +2770,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.642876, 37.578754],
         orgeo: 11335,
-        endReg: "2020-03-10 23:55"
+        endReg: "2020-03-10 23:55",
+        o_gps: 7246
     },
     {
         id: 'MSK_20200315_1',
@@ -2731,7 +2781,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.63517, 37.488663],
         orgeo: 12084,
-        endReg: "2020-03-15 23:55"
+        endReg: "2020-03-15 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20200316_1',
@@ -3011,7 +3062,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.948006, 37.563465],
         orgeo: 12643,
-        endReg: "2020-05-15 20:00"
+        endReg: "2020-05-15 20:00",
+        o_gps: 7526
     },
     {
         id: 'MSK_20200521_1',
@@ -3044,6 +3096,17 @@ let mskEvents2025 = [
         coord: [55.914223, 36.86594],
         orgeo: 12674,
         endReg: "2020-05-27 16:00"
+    },
+    {
+        id: 'MSK_20200530_1',
+        date: "2020-05-30",
+        name: "Фестиваль \"Золото Сенежа\" - 4й этап кубка \"Золотой Маршрут\" 2020, старт на СУШЕ",
+        place: "Строгинский залив",
+        type: "ROGAINE",
+        coord: [55.803257, 37.439442],
+        orgeo: 11334,
+        endReg: "2020-05-28 22:00",
+        o_gps: 7608
     },
     {
         id: 'MSK_20200531_1',
@@ -3198,7 +3261,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.948589, 37.412228],
         orgeo: 12796,
-        endReg: "2020-06-26 19:00"
+        endReg: "2020-06-26 19:00",
+        o_gps: 7785
     },
     {
         id: 'MSK_20200627_2',
@@ -3239,7 +3303,8 @@ let mskEvents2025 = [
         fmt: '2',
         coord: [55.689674, 37.77504],
         orgeo: 12098,
-        endReg: "2020-06-28 23:55"
+        endReg: "2020-06-28 23:55",
+        o_gps: 7803
     },
     {
         id: 'MSK_20200630_1',
@@ -3304,7 +3369,8 @@ let mskEvents2025 = [
         fmt: '2',
         coord: [54.861061, 38.13081],
         orgeo: 12100,
-        endReg: "2020-07-05 23:55"
+        endReg: "2020-07-05 23:55",
+        o_gps: 7852
     },
     {
         id: 'MSK_20200707_1',
@@ -3487,7 +3553,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.751095, 37.616844],
         orgeo: 11331,
-        endReg: "2020-07-30 22:00"
+        endReg: "2020-07-30 22:00",
+        o_gps: 7944
     },
     {
         id: 'MSK_20200802_1',
@@ -3627,7 +3694,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2020. 7 этап",
         coord: [55.598724, 37.57674],
         orgeo: 12103,
-        endReg: "2020-08-30 23:50"
+        endReg: "2020-08-30 23:50",
+        start: "MSK_NANO_ROGAINE"
     },
     {
         id: 'MSK_20200905_1',
@@ -3673,7 +3741,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.780998, 37.929897],
         orgeo: 13287,
-        endReg: "2020-09-05 23:55"
+        endReg: "2020-09-05 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20200905_5',
@@ -3684,7 +3753,8 @@ let mskEvents2025 = [
         fmt: "чемпионат и первенство москвы, велокрсс - спринт",
         coord: [55.780998, 37.929897],
         orgeo: 13400,
-        endReg: "2020-09-03 13:55"
+        endReg: "2020-09-03 13:55",
+        start: "MSK"
     },
     {
         id: 'MSK_20200906_1',
@@ -3741,7 +3811,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.73772, 37.87384],
         orgeo: 13289,
-        endReg: "2020-09-12 23:55"
+        endReg: "2020-09-12 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20200917_1',
@@ -3796,7 +3867,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.649681, 37.58662],
         orgeo: 13290,
-        endReg: "2020-09-20 23:55"
+        endReg: "2020-09-20 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20200921_1',
@@ -3819,7 +3891,8 @@ let mskEvents2025 = [
         fmt: "старт ночного ориентирования. кросс - выбор, старт на дистанции спортивное ориентирование. кросс - классика",
         coord: [56.136993, 38.113102],
         orgeo: 13443,
-        endReg: "2020-09-24 19:00"
+        endReg: "2020-09-24 19:00",
+        o_gps: 8221
     },
     {
         id: 'MSK_20200926_1',
@@ -3854,7 +3927,8 @@ let mskEvents2025 = [
         type: "VELO",
         coord: [55.409958, 38.800461],
         orgeo: 13538,
-        endReg: "2020-09-24 22:00"
+        endReg: "2020-09-24 22:00",
+        o_gps: 8204
     },
     {
         id: 'MSK_20201001_1',
@@ -3897,7 +3971,8 @@ let mskEvents2025 = [
         fmt: "чемпионат и первенство москвы, кросс - классика",
         coord: [55.55341, 37.397484],
         orgeo: 13475,
-        endReg: "2020-10-01 08:00"
+        endReg: "2020-10-01 08:00",
+        start: "MSK"
     },
     {
         id: 'MSK_20201004_1',
@@ -3962,7 +4037,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2020. 8 этап",
         coord: [55.600044, 37.90942],
         orgeo: 12104,
-        endReg: "2020-10-10 23:55"
+        endReg: "2020-10-10 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 8318
     },
     {
         id: 'MSK_20201011_1',
@@ -4030,7 +4107,8 @@ let mskEvents2025 = [
         res: ['https://rogaine.ru/results/fc2020/results.htm'],
         maps: ['https://rogaine.ru/results/fc2020/map.jpg'],
         fmt: '100 КП за 3 часа бегом',
-        start: 'KMPT_ROGAINE'
+        start: 'KMPT_ROGAINE',
+        o_gps: 8360
     },
     {
         id: 'MSK_20201018_1',
@@ -4040,7 +4118,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.866982, 37.425423],
         orgeo: 14014,
-        endReg: "2020-10-18 23:55"
+        endReg: "2020-10-18 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20201019_1',
@@ -4085,7 +4164,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.708427, 37.550716],
         orgeo: 13295,
-        endReg: "2020-10-24 23:55"
+        endReg: "2020-10-24 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20201024_4',
@@ -4095,7 +4175,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.262741, 39.296486],
         orgeo: 11332,
-        endReg: "2020-10-21 23:00"
+        endReg: "2020-10-21 23:00",
+        o_gps: 8414
     },
     {
         id: 'MSK_20201025_1',
@@ -4116,7 +4197,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.825348, 37.481171],
         orgeo: 13296,
-        endReg: "2020-10-31 23:55"
+        endReg: "2020-10-31 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20201101_1',
@@ -4150,7 +4232,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [55.560551, 37.551311],
         orgeo: 12105,
-        endReg: "2020-11-04 23:55"
+        endReg: "2020-11-04 23:55",
+        o_gps: 8487
     },
     {
         id: 'MSK_20201107_1',
@@ -4171,7 +4254,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.666016, 37.458256],
         orgeo: 13297,
-        endReg: "2020-11-07 23:55"
+        endReg: "2020-11-07 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20201108_1',
@@ -4224,7 +4308,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.637604, 37.508904],
         orgeo: 13299,
-        endReg: "2020-11-14 23:55"
+        endReg: "2020-11-14 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20201115_1',
@@ -4234,7 +4319,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.60075, 37.8787],
         orgeo: 14277,
-        endReg: "2020-11-12 23:55"
+        endReg: "2020-11-12 23:55",
+        start: "MSK_WEDDING"
     },
     {
         id: 'MSK_20201115_2',
@@ -4266,7 +4352,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.630638, 37.535862],
         orgeo: 13291,
-        endReg: "2020-11-21 23:55"
+        endReg: "2020-11-21 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20201122_1',
@@ -4288,6 +4375,16 @@ let mskEvents2025 = [
         coord: [55.753174, 38.116959],
         orgeo: 14350,
         endReg: "2020-11-21 23:55"
+    },
+    {
+        id: 'MSK_20201122_3',
+        date: "2020-11-22",
+        name: "\"Финал\" - 8-й этап кубка \"Золотой Маршрут\" 2020",
+        place: "Московская обл., ст. Купавна",
+        type: "ROGAINE",
+        coord: [55.753174, 38.116959],
+        orgeo: 11329,
+        endReg: "2020-11-19 23:00"
     },
     {
         id: 'MSK_20201126_1',
@@ -4330,7 +4427,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2020. внеочередной ночной этап!!!",
         coord: [54.858421, 37.861839],
         orgeo: 14267,
-        endReg: "2020-11-28 23:55"
+        endReg: "2020-11-28 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 8584
     },
     {
         id: 'MSK_20201129_1',
@@ -4353,7 +4452,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [55.843067, 37.343666],
         orgeo: 12106,
-        endReg: "2020-12-05 23:55"
+        endReg: "2020-12-05 23:55",
+        o_gps: 8622
     },
     {
         id: 'MSK_20201212_1',
@@ -4373,7 +4473,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.695, 37.84407],
         orgeo: 14296,
-        endReg: "2020-12-12 23:55"
+        endReg: "2020-12-12 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20201213_1',
@@ -4403,7 +4504,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.796928, 37.828354],
         orgeo: 14297,
-        endReg: "2020-12-19 23:55"
+        endReg: "2020-12-19 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20201220_1',
@@ -4446,7 +4548,8 @@ let mskEvents2025 = [
         fmt: "салтыковский нанорогейн 2021",
         coord: [55.769451, 37.934933],
         orgeo: 14740,
-        endReg: "2021-01-07 23:55"
+        endReg: "2021-01-07 23:55",
+        o_gps: 8802
     },
     {
         id: 'MSK_20210109_1',
@@ -4456,7 +4559,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.73772, 37.87384],
         orgeo: 14777,
-        endReg: "2021-01-09 23:55"
+        endReg: "2021-01-09 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20210110_1',
@@ -4567,7 +4671,8 @@ let mskEvents2025 = [
         type: "SKI",
         coord: [56.168083, 37.490456],
         orgeo: 15101,
-        endReg: "2021-02-04 10:00"
+        endReg: "2021-02-04 10:00",
+        start: "MSK"
     },
     {
         id: 'MSK_20210206_2',
@@ -4621,7 +4726,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.785049, 37.940483],
         orgeo: 15129,
-        endReg: "2021-02-22 23:55"
+        endReg: "2021-02-22 23:55",
+        start: "MSK_WINTER"
     },
     {
         id: 'MSK_20210223_1',
@@ -4677,7 +4783,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.652508, 37.56937],
         orgeo: 15319,
-        endReg: "2021-02-26 23:55"
+        endReg: "2021-02-26 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210228_1',
@@ -4725,6 +4832,17 @@ let mskEvents2025 = [
         o_gps: 9089
     },
     {
+        id: 'MSK_20210306_2',
+        date: "2021-03-06",
+        name: "Московская Весна 2021, 3 этап",
+        start: "MSK_SPRING",
+        place: "Нагатинский Затон (к/т) \"Орбита\"",
+        type: "ORIENT",
+        coord: [55.673382, 37.665379],
+        orgeo: 15446,
+        endReg: "2021-03-05 23:55"
+    },
+    {
         id: 'MSK_20210307_1',
         date: "2021-03-07",
         name: "Московская Весна 2021, 4 этап",
@@ -4732,7 +4850,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.612011, 37.585148],
         orgeo: 15447,
-        endReg: "2021-03-06 23:55"
+        endReg: "2021-03-06 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210308_1',
@@ -4775,7 +4894,19 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.969025, 37.211929],
         orgeo: 14497,
-        endReg: "2021-03-10 23:55"
+        endReg: "2021-03-10 23:55",
+        o_gps: 9119
+    },
+    {
+        id: 'MSK_20210313_3',
+        date: "2021-03-13",
+        name: "Московская Весна 2021, 5 этап",
+        start: "MSK_SPRING",
+        place: "Северное Чертаново",
+        type: "ORIENT",
+        coord: [55.63464, 37.591171],
+        orgeo: 15595,
+        endReg: "2021-03-12 23:55"
     },
     {
         id: 'MSK_20210314_1',
@@ -4785,7 +4916,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.63517, 37.488663],
         orgeo: 15596,
-        endReg: "2021-03-13 23:55"
+        endReg: "2021-03-13 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210315_1',
@@ -4811,6 +4943,17 @@ let mskEvents2025 = [
         o_gps: 9151
     },
     {
+        id: 'MSK_20210320_2',
+        date: "2021-03-20",
+        name: "Московская Весна 2021, 7 этап",
+        start: "MSK_SPRING",
+        place: "район Вешняки",
+        type: "ORIENT",
+        coord: [55.733768, 37.822792],
+        orgeo: 15597,
+        endReg: "2021-03-19 23:55"
+    },
+    {
         id: 'MSK_20210321_1',
         date: "2021-03-21",
         name: "Московская Весна 2021, 8 этап",
@@ -4818,7 +4961,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.60112, 37.585266],
         orgeo: 15598,
-        endReg: "2021-03-20 23:55"
+        endReg: "2021-03-20 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210322_1',
@@ -4843,6 +4987,17 @@ let mskEvents2025 = [
         o_gps: 9222
     },
     {
+        id: 'MSK_20210327_2',
+        date: "2021-03-27",
+        name: "Московская Весна 2021, 9 этап",
+        start: "MSK_SPRING",
+        place: "Парк Зюзино",
+        type: "ORIENT",
+        coord: [55.649681, 37.58662],
+        orgeo: 15599,
+        endReg: "2021-03-26 23:55"
+    },
+    {
         id: 'MSK_20210328_1',
         date: "2021-03-28",
         name: "Московская Весна 2021, \"*\" этап",
@@ -4850,7 +5005,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.597408, 37.514782],
         orgeo: 16047,
-        endReg: "2021-03-28 00:10"
+        endReg: "2021-03-28 00:10",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210329_1',
@@ -4892,7 +5048,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.782951, 37.767857],
         orgeo: 16026,
-        endReg: "2021-04-03 20:00"
+        endReg: "2021-04-03 20:00",
+        o_gps: 9282
     },
     {
         id: 'MSK_20210404_3',
@@ -4902,7 +5059,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.598717, 37.545326],
         orgeo: 15601,
-        endReg: "2021-04-03 23:55"
+        endReg: "2021-04-03 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210405_1',
@@ -4923,7 +5081,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.784893, 37.781425],
         orgeo: 16280,
-        endReg: "2021-04-11 21:00"
+        endReg: "2021-04-11 21:00",
+        o_gps: 9312
     },
     {
         id: 'MSK_20210410_1',
@@ -4955,7 +5114,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.841354, 37.642403],
         orgeo: 15901,
-        endReg: "2021-04-09 23:55"
+        endReg: "2021-04-09 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210411_1',
@@ -5032,7 +5192,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2020. 1 этап",
         coord: [55.779961, 37.361801],
         orgeo: 16130,
-        endReg: "2021-04-16 23:55"
+        endReg: "2021-04-16 23:55",
+        o_gps: 9420
     },
     {
         id: 'MSK_20210418_1',
@@ -5124,7 +5285,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.866982, 37.425423],
         orgeo: 16237,
-        endReg: "2021-05-08 23:55"
+        endReg: "2021-05-08 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210509_2',
@@ -5190,7 +5352,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2020. 2 этап",
         coord: [55.798397, 37.845753],
         orgeo: 16255,
-        endReg: "2021-05-14 23:55"
+        endReg: "2021-05-14 23:55",
+        o_gps: 9911
     },
     {
         id: 'MSK_20210515_4',
@@ -5199,7 +5362,8 @@ let mskEvents2025 = [
         place: "Стадион Медик",
         type: "VELO",
         coord: [55.741154, 37.393559],
-        orgeo: 16802
+        orgeo: 16802,
+        start: "MSK"
     },
     {
         id: 'MSK_20210516_1',
@@ -5258,6 +5422,17 @@ let mskEvents2025 = [
         endReg: "2021-05-28 23:55"
     },
     {
+        id: 'MSK_20210529_2',
+        date: "2021-05-29",
+        name: "Фестиваль \"Золото Сенежа\" - 4й этап кубка \"Золотой Маршрут\" 2021, старт на СУШЕ",
+        place: "Берег южнее деревни Барское-Мелечкино",
+        type: "ROGAINE",
+        coord: [56.116913, 36.764736],
+        orgeo: 14500,
+        endReg: "2021-05-26 23:55",
+        o_gps: 10017
+    },
+    {
         id: 'MSK_20210530_1',
         date: "2021-05-30",
         name: "Муниципальные соревнования по спортивному ориентированию \"Летнее Первенство ЦДЮТК\"",
@@ -5307,7 +5482,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2021. 3 этап",
         coord: [54.861061, 38.13081],
         orgeo: 16256,
-        endReg: "2021-06-05 23:55"
+        endReg: "2021-06-05 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 10127
     },
     {
         id: 'MSK_20210612_1',
@@ -5317,7 +5494,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.857292, 37.362637],
         orgeo: 16242,
-        endReg: "2021-06-11 23:55"
+        endReg: "2021-06-11 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210613_1',
@@ -5338,7 +5516,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.843067, 37.343666],
         orgeo: 16244,
-        endReg: "2021-06-13 23:55"
+        endReg: "2021-06-13 23:55",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20210615_1',
@@ -5573,7 +5752,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [54.858421, 37.861839],
         orgeo: 16259,
-        endReg: "2021-07-17 23:55"
+        endReg: "2021-07-17 23:55",
+        o_gps: 10543
     },
     {
         id: 'MSK_20210720_1',
@@ -5605,7 +5785,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.551685, 38.857773],
         orgeo: 17696,
-        endReg: "2021-07-23 00:00"
+        endReg: "2021-07-23 00:00",
+        o_gps: 10582
     },
     {
         id: 'MSK_20210725_1',
@@ -5615,7 +5796,8 @@ let mskEvents2025 = [
         type: "VELO",
         coord: [55.551685, 38.857773],
         orgeo: 17622,
-        endReg: "2021-07-23 00:00"
+        endReg: "2021-07-23 00:00",
+        o_gps: 10579
     },
     {
         id: 'MSK_20210725_2',
@@ -5625,7 +5807,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.551685, 38.857773],
         orgeo: 17623,
-        endReg: "2021-07-23 00:00"
+        endReg: "2021-07-23 00:00",
+        o_gps: 10588
     },
     {
         id: 'MSK_20210727_1',
@@ -5767,7 +5950,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.552437, 38.855824],
         orgeo: 15701,
-        endReg: "2021-08-25 23:55"
+        endReg: "2021-08-25 23:55",
+        o_gps: 10843
     },
     {
         id: 'MSK_20210829_1',
@@ -5778,7 +5962,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2021. 8 этап",
         coord: [55.596268, 37.919655],
         orgeo: 16261,
-        endReg: "2021-08-28 23:55"
+        endReg: "2021-08-28 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 10842
     },
     {
         id: 'MSK_20210903_1',
@@ -5892,7 +6078,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [55.773926, 37.782604],
         orgeo: 16262,
-        endReg: "2021-09-10 23:55"
+        endReg: "2021-09-10 23:55",
+        o_gps: 10917
     },
     {
         id: 'MSK_20210912_1',
@@ -6154,7 +6341,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2021. 10 этап",
         coord: [55.597256, 37.553886],
         orgeo: 16263,
-        endReg: "2021-10-09 23:55"
+        endReg: "2021-10-09 23:55",
+        start: "MSK_NANO_ROGAINE"
     },
     {
         id: 'MSK_20211015_1',
@@ -6175,7 +6363,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.736168, 37.403042],
         orgeo: 18707,
-        endReg: "2021-10-14 18:00"
+        endReg: "2021-10-14 18:00",
+        start: "O_KUNTSEVO"
     },
     {
         id: 'MSK_20211016_1',
@@ -6198,7 +6387,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [55.600044, 37.90942],
         orgeo: 16264,
-        endReg: "2021-10-15 23:55"
+        endReg: "2021-10-15 23:55",
+        o_gps: 11298
     },
     {
         id: 'MSK_20211017_1',
@@ -6257,6 +6447,16 @@ let mskEvents2025 = [
         endReg: "2021-10-21 00:00"
     },
     {
+        id: 'MSK_20211023_3',
+        date: "2021-10-23",
+        name: "Трансфер на рогейн \"Поздняя Осень\" и обратно",
+        place: "Новочеркасское",
+        type: "ROGAINE",
+        coord: [55.294113, 38.866665],
+        orgeo: 18765,
+        endReg: "2021-10-22 00:00"
+    },
+    {
         id: 'MSK_20211024_1',
         date: "2021-10-24",
         name: "Московская Осень 2021, ** этап",
@@ -6264,7 +6464,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.738998, 37.346867],
         orgeo: 18620,
-        endReg: "2021-10-23 23:55"
+        endReg: "2021-10-23 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20211025_1',
@@ -6294,7 +6495,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.596268, 37.919655],
         orgeo: 18887,
-        endReg: "2021-10-27 23:55"
+        endReg: "2021-10-27 23:55",
+        start: "MSK_WEDDING"
     },
     {
         id: 'MSK_20211030_2',
@@ -6313,7 +6515,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.632179, 37.739845],
         orgeo: 17867,
-        endReg: "2021-10-29 23:55"
+        endReg: "2021-10-29 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20211031_1',
@@ -6335,7 +6538,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2021. 12 этап",
         coord: [55.560551, 37.551311],
         orgeo: 16265,
-        endReg: "2021-11-03 23:55"
+        endReg: "2021-11-03 23:55",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 11472
     },
     {
         id: 'MSK_20211105_1',
@@ -6357,7 +6562,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.561497, 37.715969],
         orgeo: 17870,
-        endReg: "2021-11-05 23:55"
+        endReg: "2021-11-05 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20211107_1',
@@ -6423,7 +6629,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.863293, 37.408146],
         orgeo: 17872,
-        endReg: "2021-11-12 23:55"
+        endReg: "2021-11-12 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20211113_5',
@@ -6485,7 +6692,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.689663, 37.819153],
         orgeo: 17874,
-        endReg: "2021-11-19 23:55"
+        endReg: "2021-11-19 23:55",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20211121_1',
@@ -6561,7 +6769,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [55.843067, 37.343666],
         orgeo: 16266,
-        endReg: "2021-12-03 23:55"
+        endReg: "2021-12-03 23:55",
+        o_gps: 11646
     },
     {
         id: 'MSK_20211204_2',
@@ -6591,7 +6800,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.88076, 37.481022],
         orgeo: 19282,
-        endReg: "2021-12-10 23:55"
+        endReg: "2021-12-10 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20211212_1',
@@ -6613,7 +6823,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2021. 14 этап",
         coord: [55.777924, 37.438782],
         orgeo: 19281,
-        endReg: "2021-12-11 23:55"
+        endReg: "2021-12-11 23:55",
+        start: "MSK_NANO_ROGAINE"
     },
     {
         id: 'MSK_20211218_1',
@@ -6634,7 +6845,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.806904, 37.930714],
         orgeo: 19285,
-        endReg: "2021-12-17 23:55"
+        endReg: "2021-12-17 23:55",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20211219_1',
@@ -6710,7 +6922,8 @@ let mskEvents2025 = [
         fmt: "салтыковский нанорогейн 2022",
         coord: [55.785049, 37.940483],
         orgeo: 19681,
-        endReg: "2022-01-06 21:00"
+        endReg: "2022-01-06 21:00",
+        o_gps: 11820
     },
     {
         id: 'MSK_20220109_1',
@@ -6810,7 +7023,8 @@ let mskEvents2025 = [
         fmt: "зимний нанорогейн 2022",
         coord: [55.612499, 37.562122],
         orgeo: 19879,
-        endReg: "2022-01-29 21:00"
+        endReg: "2022-01-29 21:00",
+        o_gps: 11932
     },
     {
         id: 'MSK_20220206_1',
@@ -6856,6 +7070,15 @@ let mskEvents2025 = [
         coord: [55.7178, 37.791649],
         orgeo: 20528,
         endReg: "2022-02-19 18:00"
+    },
+    {
+        id: 'MSK_20220219_3',
+        date: "2022-02-19",
+        name: "Московские субботы ◪ Кусково",
+        place: "метро Кузьминки, Высота",
+        type: "ORIENT",
+        coord: [55.699821, 37.765301],
+        orgeo: 20683
     },
     {
         id: 'MSK_20220220_1',
@@ -6934,7 +7157,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.60112, 37.585266],
         orgeo: 20626,
-        endReg: "2022-03-05 21:00"
+        endReg: "2022-03-05 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220307_1',
@@ -6975,7 +7199,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.63464, 37.591171],
         orgeo: 20630,
-        endReg: "2022-03-11 21:00"
+        endReg: "2022-03-11 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220313_1',
@@ -7007,7 +7232,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.733768, 37.822792],
         orgeo: 20746,
-        endReg: "2022-03-18 21:00"
+        endReg: "2022-03-18 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220319_2',
@@ -7058,7 +7284,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.649681, 37.58662],
         orgeo: 20748,
-        endReg: "2022-03-25 21:00"
+        endReg: "2022-03-25 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220327_1',
@@ -7079,7 +7306,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.762554, 37.829617],
         orgeo: 20751,
-        endReg: "2022-04-01 21:00"
+        endReg: "2022-04-01 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220403_1',
@@ -7228,7 +7456,8 @@ let mskEvents2025 = [
         type: "VELO",
         coord: [55.763004, 37.39669],
         orgeo: 22039,
-        endReg: "2022-05-04 23:55"
+        endReg: "2022-05-04 23:55",
+        start: "O_KUNTSEVO"
     },
     {
         id: 'MSK_20220507_1',
@@ -7239,7 +7468,7 @@ let mskEvents2025 = [
         type: "VELO",
         fmt: "спринт, строгино, классика, битца, общий старт, кузьминки",
         coord: [55.816067, 37.406681],
-        orgeo: 21890,
+        orgeo: [21890, 22118],
         endReg: "2022-05-05 23:55"
     },
     {
@@ -7251,7 +7480,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2022. 2 этап",
         coord: [55.689663, 37.819153],
         orgeo: 21353,
-        endReg: "2022-05-06 21:00"
+        endReg: "2022-05-06 21:00",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 12901
     },
     {
         id: 'MSK_20220508_1',
@@ -7322,7 +7553,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.764214, 37.411617],
         orgeo: 21968,
-        endReg: "2022-05-12 18:00"
+        endReg: "2022-05-12 18:00",
+        start: "MSK"
     },
     {
         id: 'MSK_20220515_1',
@@ -7357,6 +7589,18 @@ let mskEvents2025 = [
         orgeo: 21986,
         orgeo_live: true,
         endReg: "2022-05-18 23:55"
+    },
+    {
+        id: 'MSK_20220521_2',
+        date: "2022-05-21",
+        endDate: "2022-05-22",
+        name: "Фестиваль \"Золото Сенежа\" - 3й этап кубка \"Золотой Маршрут\" 2022, старт на СУШЕ",
+        place: "Берег Б/О \"Юкос\"",
+        type: "ROGAINE",
+        coord: [56.086155, 36.753708],
+        orgeo: 19365,
+        endReg: "2022-05-18 23:50",
+        o_gps: 13061
     },
     {
         id: 'MSK_20220522_1',
@@ -7397,7 +7641,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.843067, 37.343666],
         orgeo: 21170,
-        endReg: "2022-05-21 21:00"
+        endReg: "2022-05-21 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220522_5',
@@ -7438,7 +7683,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.650375, 37.739555],
         orgeo: 22027,
-        endReg: "2022-06-03 21:00"
+        endReg: "2022-06-03 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220604_2',
@@ -7448,7 +7694,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.650375, 37.739555],
         orgeo: 22064,
-        endReg: "2022-06-03 21:00"
+        endReg: "2022-06-03 21:00",
+        start: "MSK_SPRINT_TOUR"
     },
     {
         id: 'MSK_20220605_1',
@@ -7490,7 +7737,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.695, 37.84407],
         orgeo: 21172,
-        endReg: "2022-06-10 21:00"
+        endReg: "2022-06-10 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20220612_1',
@@ -7544,7 +7792,8 @@ let mskEvents2025 = [
         fmt: "рогейн большая битца",
         coord: [55.604767, 37.559036],
         orgeo: 22502,
-        endReg: "2022-06-17 21:00"
+        endReg: "2022-06-17 21:00",
+        o_gps: 13411
     },
     {
         id: 'MSK_20220619_1',
@@ -7589,7 +7838,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [54.858421, 37.861839],
         orgeo: 22503,
-        endReg: "2022-06-25 21:00"
+        endReg: "2022-06-25 21:00",
+        o_gps: 13467
     },
     {
         id: 'MSK_20220628_1',
@@ -7660,7 +7910,8 @@ let mskEvents2025 = [
         fmt: '1, 2',
         coord: [54.861061, 38.13081],
         orgeo: 22504,
-        endReg: "2022-07-09 21:00"
+        endReg: "2022-07-09 21:00",
+        o_gps: 13554
     },
     {
         id: 'MSK_20220712_1',
@@ -7693,7 +7944,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.72234, 37.845409],
         orgeo: 19371,
-        endReg: "2022-07-13 23:50"
+        endReg: "2022-07-13 23:50",
+        o_gps: 13577
     },
     {
         id: 'MSK_20220717_1',
@@ -7714,7 +7966,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.769291, 37.784451],
         orgeo: 23074,
-        endReg: "2022-07-16 21:00"
+        endReg: "2022-07-16 21:00",
+        start: "MSK_SUMMER"
     },
     {
         id: 'MSK_20220719_1',
@@ -7801,7 +8054,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.777924, 37.438782],
         orgeo: 22853,
-        endReg: "2022-07-30 21:00"
+        endReg: "2022-07-30 21:00",
+        o_gps: 13738
     },
     {
         id: 'MSK_20220802_1',
@@ -7930,7 +8184,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2022. 5 этап",
         coord: [55.337357, 38.903812],
         orgeo: 22505,
-        endReg: "2022-08-27 21:00"
+        endReg: "2022-08-27 21:00",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 13962
     },
     {
         id: 'MSK_20220902_1',
@@ -7965,7 +8221,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.628941, 37.723629],
         orgeo: 23498,
-        endReg: "2022-09-02 21:00"
+        endReg: "2022-09-02 21:00",
+        start: "MSK_SPRINT_TOUR"
     },
     {
         id: 'MSK_20220903_3',
@@ -7975,7 +8232,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.628941, 37.723629],
         orgeo: 23500,
-        endReg: "2022-09-02 21:00"
+        endReg: "2022-09-02 21:00",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20220904_1',
@@ -8030,7 +8288,8 @@ let mskEvents2025 = [
         fmt: "рогейн большое измайлово",
         coord: [55.798397, 37.845753],
         orgeo: 23276,
-        endReg: "2022-09-09 21:00"
+        endReg: "2022-09-09 21:00",
+        o_gps: 14024
     },
     {
         id: 'MSK_20220911_1',
@@ -8050,7 +8309,8 @@ let mskEvents2025 = [
         type: "VELO",
         coord: [55.981396, 37.548836],
         orgeo: 23355,
-        endReg: "2022-09-08 23:55"
+        endReg: "2022-09-08 23:55",
+        o_gps: 14038
     },
     {
         id: 'MSK_20220917_1',
@@ -8060,7 +8320,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.342579, 38.883793],
         orgeo: 19588,
-        endReg: "2022-09-16 23:55"
+        endReg: "2022-09-16 23:55",
+        o_gps: 14143
     },
     {
         id: 'MSK_20220918_1',
@@ -8202,7 +8463,9 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2022. 6 этап",
         coord: [55.863293, 37.408146],
         orgeo: 24139,
-        endReg: "2022-10-08 21:00"
+        endReg: "2022-10-08 21:00",
+        start: "MSK_NANO_ROGAINE",
+        o_gps: 14341
     },
     {
         id: 'MSK_20221015_1',
@@ -8264,7 +8527,19 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.631012, 38.274822],
         orgeo: 19369,
-        endReg: "2022-10-19 23:50"
+        endReg: "2022-10-19 23:50",
+        o_gps: 14437
+    },
+    {
+        id: 'MSK_20221022_3',
+        date: "2022-10-22",
+        name: "Московская Осень 2022, x этап, Центр соревнований в парке Дубки! Старт спринта выносной",
+        start: "MSK_AUTUMN",
+        place: "Тимирязевский р-н",
+        type: "ORIENT",
+        coord: [55.815914, 37.566658],
+        orgeo: 24189,
+        endReg: "2022-10-21 21:00"
     },
     {
         id: 'MSK_20221023_1',
@@ -8284,7 +8559,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.586353, 37.924938],
         orgeo: 24711,
-        endReg: "2022-10-20 21:00"
+        endReg: "2022-10-20 21:00",
+        start: "MSK_WEDDING"
     },
     {
         id: 'MSK_20221023_3',
@@ -8305,7 +8581,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.598663, 37.525135],
         orgeo: 24188,
-        endReg: "2022-10-22 21:00"
+        endReg: "2022-10-22 21:00",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20221029_1',
@@ -8327,7 +8604,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.767185, 37.769794],
         orgeo: 24130,
-        endReg: "2022-10-28 21:00"
+        endReg: "2022-10-28 21:00",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20221030_1',
@@ -8370,7 +8648,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2022. 8 этап",
         coord: [55.560551, 37.551311],
         orgeo: 24141,
-        endReg: "2022-11-03 21:00"
+        endReg: "2022-11-03 21:00",
+        start: "MSK_NANO_ROGAINE"
     },
     {
         id: 'MSK_20221105_1',
@@ -8390,7 +8669,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.60078, 37.672009],
         orgeo: 24132,
-        endReg: "2022-11-04 21:00"
+        endReg: "2022-11-04 21:00",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20221106_1',
@@ -8454,7 +8734,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.759418, 37.399029],
         orgeo: 24134,
-        endReg: "2022-11-11 21:00"
+        endReg: "2022-11-11 21:00",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20221113_1',
@@ -8506,7 +8787,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.880688, 37.661163],
         orgeo: 24136,
-        endReg: "2022-11-18 21:00"
+        endReg: "2022-11-18 21:00",
+        start: "MSK_AUTUMN"
     },
     {
         id: 'MSK_20221120_1',
@@ -8613,7 +8895,8 @@ let mskEvents2025 = [
         fmt: "московский нанорогейн 2022. 9 этап",
         coord: [55.738644, 37.346798],
         orgeo: 24142,
-        endReg: "2022-12-02 21:00"
+        endReg: "2022-12-02 21:00",
+        o_gps: 14678
     },
     {
         id: 'MSK_20221208_1',
@@ -8644,7 +8927,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.88076, 37.481022],
         orgeo: 25246,
-        endReg: "2022-12-09 21:00"
+        endReg: "2022-12-09 21:00",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20221210_3',
@@ -8654,6 +8938,16 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.713936, 37.550739],
         orgeo: 25278,
+        endReg: "2022-12-05 16:00"
+    },
+    {
+        id: 'MSK_20221210_4',
+        date: "2022-12-10",
+        name: "Московский рогейн - заявка на мастер-классы",
+        place: "Лужники",
+        type: "ROGAINE",
+        coord: [55.713936, 37.550739],
+        orgeo: 25279,
         endReg: "2022-12-05 16:00"
     },
     {
@@ -8706,7 +9000,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.852657, 37.474792],
         orgeo: 25249,
-        endReg: "2022-12-16 23:00"
+        endReg: "2022-12-16 23:00",
+        start: "MSK_SNOW_TRAIL"
     },
     {
         id: 'MSK_20221217_2',
@@ -8780,7 +9075,8 @@ let mskEvents2025 = [
         coord: [55.769451, 37.934933],
         orgeo: 25710,
         endReg: "2023-01-01 22:00",
-        bulletin: "https://orgeo.ru/files/event/file/25710_91672e83f3.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/25710_91672e83f3.pdf",
+        o_gps: 14784
     },
     {
         id: 'MSK_20230114_1',
@@ -8802,7 +9098,8 @@ let mskEvents2025 = [
         coord: [55.842342, 37.31469],
         orgeo: 25918,
         endReg: "2023-01-13 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/25918_425d9c0b97.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/25918_425d9c0b97.pdf",
+        o_gps: 14831
     },
     {
         id: 'MSK_20230115_1',
@@ -8846,7 +9143,8 @@ let mskEvents2025 = [
         place: "Ивантеевка",
         type: "ROGAINE",
         coord: [55.99017, 37.932125],
-        orgeo: 26295
+        orgeo: 26295,
+        o_gps: 14946
     },
     {
         id: 'MSK_20230205_1',
@@ -8858,7 +9156,8 @@ let mskEvents2025 = [
         fmt: '1.5, 3',
         coord: [55.612499, 37.562122],
         orgeo: 26340,
-        endReg: "2023-02-04 21:00"
+        endReg: "2023-02-04 21:00",
+        o_gps: 14965
     },
     {
         id: 'MSK_20230211_1',
@@ -8869,6 +9168,7 @@ let mskEvents2025 = [
         coord: [55.786667, 37.946087],
         orgeo: 25928,
         endReg: "2023-02-10 21:00",
+        start: "MSK_WINTER",
         bulletin: "https://orgeo.ru/files/event/file/25928_2ee06ff14c.pdf"
     },
     {
@@ -8889,7 +9189,8 @@ let mskEvents2025 = [
         name: "Лыжный рогейн «Скалба 2023»",
         place: "Пушкинский",
         type: "ROGAINE",
-        orgeo: 26567
+        orgeo: 26567,
+        o_gps: 15021
     },
     {
         id: 'MSK_20230218_1',
@@ -8964,6 +9265,7 @@ let mskEvents2025 = [
         coord: [55.769451, 37.934933],
         orgeo: 26701,
         endReg: "2023-02-22 21:00",
+        start: "MSK_WINTER",
         bulletin: "https://orgeo.ru/files/event/file/26701_eb77fd7d20.pdf"
     },
     {
@@ -8987,6 +9289,7 @@ let mskEvents2025 = [
         coord: [55.785049, 37.940483],
         orgeo: 26703,
         endReg: "2023-02-24 21:00",
+        start: "MSK_WINTER",
         bulletin: "https://orgeo.ru/files/event/file/26703_8ff0d57b69.pdf"
     },
     {
@@ -9022,7 +9325,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.599743, 37.545246],
         orgeo: 26943,
-        endReg: "2023-03-03 21:00"
+        endReg: "2023-03-03 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20230305_1',
@@ -9066,7 +9370,9 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.63464, 37.591171],
         orgeo: 26971,
-        endReg: "2023-03-10 21:00"
+        endReg: "2023-03-10 21:00",
+        start: "MSK_SPRING",
+        o_gps: 15218
     },
     {
         id: 'MSK_20230312_1',
@@ -9101,7 +9407,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.733768, 37.822792],
         orgeo: 26973,
-        endReg: "2023-03-17 21:00"
+        endReg: "2023-03-17 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20230319_1',
@@ -9135,7 +9442,8 @@ let mskEvents2025 = [
         orgeo: 27158,
         orgeo_live: true,
         endReg: "2023-03-24 15:00",
-        bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        o_gps: 15306
     },
     {
         id: 'MSK_20230325_2',
@@ -9145,7 +9453,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.649681, 37.58662],
         orgeo: 26975,
-        endReg: "2023-03-24 21:00"
+        endReg: "2023-03-24 21:00",
+        start: "MSK_SPRING"
     },
     {
         id: 'MSK_20230326_1',
@@ -9196,7 +9505,13 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.663952, 37.589336],
         orgeo: 26978,
-        endReg: "2023-04-01 21:00"
+        endReg: "2023-04-01 21:00",
+        start: "MSK_SPRING",
+        o_gps: {
+            '1': 15456,
+            '2': 15457,
+            '3': 15458
+        }
     },
     {
         id: 'MSK_20230403_1',
@@ -9249,7 +9564,9 @@ let mskEvents2025 = [
         coord: [55.761864, 37.824715],
         orgeo: 26979,
         endReg: "2023-04-07 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/26979_6182fde26d.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/26979_6182fde26d.pdf",
+        o_gps: 15577
     },
     {
         id: 'MSK_20230409_1',
@@ -9325,7 +9642,15 @@ let mskEvents2025 = [
         coord: [55.664692, 37.847237],
         orgeo: 27631,
         endReg: "2023-04-14 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/27631_b55fc2280c.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/27631_b55fc2280c.pdf",
+        o_gps: {
+            '1': 15602,
+            '2': 15603,
+            '3': 15605,
+            '4': 15606,
+            '5': 15607,
+            '6': 15608
+        }
     },
     {
         id: 'MSK_20230416_1',
@@ -9397,7 +9722,8 @@ let mskEvents2025 = [
         coord: [55.813316, 37.54213],
         orgeo: 28185,
         endReg: "2023-05-05 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/28185_c7413a8f62.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/28185_c7413a8f62.pdf",
+        o_gps: 15958
     },
     {
         id: 'MSK_20230507_1',
@@ -9424,7 +9750,9 @@ let mskEvents2025 = [
         coord: [55.777576, 37.435444],
         orgeo: 27685,
         endReg: "2023-05-06 21:35",
-        bulletin: "https://orgeo.ru/files/event/file/27685_f6e7292ed7.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/27685_f6e7292ed7.pdf",
+        o_gps: 16052
     },
     {
         id: 'MSK_20230508_1',
@@ -9533,7 +9861,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [57.577301, 34.499428],
         orgeo: 28384,
-        endReg: "2023-05-25 00:00"
+        endReg: "2023-05-25 00:00",
+        o_gps: 16221
     },
     {
         id: 'MSK_20230603_1',
@@ -9544,7 +9873,9 @@ let mskEvents2025 = [
         coord: [55.708786, 37.487411],
         orgeo: 28034,
         endReg: "2023-06-02 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/28034_2b3d6608c0.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/28034_2b3d6608c0.pdf",
+        o_gps: 18406
     },
     {
         id: 'MSK_20230604_1',
@@ -9580,6 +9911,7 @@ let mskEvents2025 = [
         coord: [55.695, 37.84407],
         orgeo: 28036,
         endReg: "2023-06-09 21:00",
+        start: "MSK_SPRING",
         bulletin: "https://orgeo.ru/files/event/file/28036_1e777a4fcc.pdf"
     },
     {
@@ -9603,7 +9935,8 @@ let mskEvents2025 = [
         fmt: "рогейн большая битца",
         coord: [55.612499, 37.562122],
         orgeo: 28372,
-        endReg: "2023-06-11 21:30"
+        endReg: "2023-06-11 21:30",
+        o_gps: 16448
     },
     {
         id: 'MSK_20230613_1',
@@ -9693,6 +10026,7 @@ let mskEvents2025 = [
         coord: [55.713074, 37.582798],
         orgeo: 28889,
         endReg: "2023-06-27 23:55",
+        start: "MSK_SUMMER",
         bulletin: "https://orgeo.ru/files/event/file/28889_08d6faf9df.pdf"
     },
     {
@@ -9704,6 +10038,7 @@ let mskEvents2025 = [
         coord: [55.73325, 37.606968],
         orgeo: 28890,
         endReg: "2023-06-28 23:55",
+        start: "MSK_SUMMER",
         bulletin: "https://orgeo.ru/files/event/file/28890_fd06ea4472.pdf"
     },
     {
@@ -9957,6 +10292,7 @@ let mskEvents2025 = [
         coord: [55.777924, 37.438782],
         orgeo: 28903,
         endReg: "2023-08-10 23:55",
+        start: "MSK_SUMMER",
         bulletin: "https://orgeo.ru/files/event/file/28903_c6ddc92656.pdf"
     },
     {
@@ -9982,7 +10318,9 @@ let mskEvents2025 = [
         coord: [55.610622, 37.560593],
         orgeo: 28187,
         endReg: "2023-08-12 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/28187_93550c975c.pdf"
+        start: "MSK_NANO_ROGAINE",
+        bulletin: "https://orgeo.ru/files/event/file/28187_93550c975c.pdf",
+        o_gps: 16979
     },
     {
         id: 'MSK_20230826_1',
@@ -9993,6 +10331,7 @@ let mskEvents2025 = [
         coord: [55.769451, 37.934933],
         orgeo: 29880,
         endReg: "2023-08-25 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/29880_9da50b2069.pdf"
     },
     {
@@ -10031,6 +10370,7 @@ let mskEvents2025 = [
         coord: [55.632179, 37.739845],
         orgeo: 29871,
         endReg: "2023-09-01 21:00",
+        start: "MSK_SPRINT_TOUR",
         bulletin: "https://orgeo.ru/files/event/file/29871_5a815c4c11.pdf"
     },
     {
@@ -10042,6 +10382,7 @@ let mskEvents2025 = [
         coord: [55.632179, 37.739845],
         orgeo: 29881,
         endReg: "2023-09-01 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/29881_32b7109932.pdf"
     },
     {
@@ -10260,7 +10601,8 @@ let mskEvents2025 = [
         type: "ROGAINE",
         coord: [55.567455, 38.875988],
         orgeo: 25479,
-        endReg: "2023-10-12 00:00"
+        endReg: "2023-10-12 00:00",
+        o_gps: 17455
     },
     {
         id: 'MSK_20231015_1',
@@ -10315,6 +10657,7 @@ let mskEvents2025 = [
         coord: [55.821739, 37.565842],
         orgeo: 29886,
         endReg: "2023-10-20 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/29886_fef25dce92.pdf"
     },
     {
@@ -10368,6 +10711,7 @@ let mskEvents2025 = [
         coord: [55.767185, 37.769794],
         orgeo: 29932,
         endReg: "2023-10-27 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/29932_403858df27.pdf"
     },
     {
@@ -10409,7 +10753,8 @@ let mskEvents2025 = [
         maps: ['https://rogaine.ru/results/fc2023/fc2023_map.jpg'],
         fmt: '3 и 6 часов бегом; 4 часа на велосипеде',
         start: 'KMPT_ROGAINE',
-        map: 'ivanteevka_final_rogaine_2023'
+        map: 'ivanteevka_final_rogaine_2023',
+        o_gps: 17741
     },
     {
         id: 'MSK_20231105_2',
@@ -10420,6 +10765,7 @@ let mskEvents2025 = [
         coord: [55.60078, 37.672009],
         orgeo: 30973,
         endReg: "2023-11-04 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/30973_072ec039bc.pdf"
     },
     {
@@ -10477,6 +10823,7 @@ let mskEvents2025 = [
         coord: [55.689663, 37.819153],
         orgeo: 31131,
         endReg: "2023-11-10 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/31131_2abf6d819a.pdf"
     },
     {
@@ -10511,7 +10858,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.417625, 37.419441],
         orgeo: 31416,
-        endReg: "2023-11-08 23:55"
+        endReg: "2023-11-08 23:55",
+        start: "MSK_WEDDING"
     },
     {
         id: 'MSK_20231118_1',
@@ -10544,6 +10892,7 @@ let mskEvents2025 = [
         coord: [55.713074, 37.582798],
         orgeo: 31134,
         endReg: "2023-11-18 19:30",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/31134_6a0743a379.pdf"
     },
     {
@@ -10662,7 +11011,8 @@ let mskEvents2025 = [
         coord: [55.80764, 37.244766],
         orgeo: 28191,
         endReg: "2023-12-01 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/28191_5fda07cbef.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/28191_5fda07cbef.pdf",
+        o_gps: 17913
     },
     {
         id: 'MSK_20231209_1',
@@ -10673,6 +11023,7 @@ let mskEvents2025 = [
         coord: [55.598694, 37.525108],
         orgeo: 31700,
         endReg: "2023-12-08 21:00",
+        start: "MSK_SNOW_TRAIL",
         bulletin: "https://orgeo.ru/files/event/file/31700_f5c0384b4f.pdf"
     },
     {
@@ -10705,6 +11056,7 @@ let mskEvents2025 = [
         coord: [55.855835, 37.480122],
         orgeo: 31703,
         endReg: "2023-12-15 21:00",
+        start: "MSK_SNOW_TRAIL",
         bulletin: "https://orgeo.ru/files/event/file/31703_40e93ea60d.pdf"
     },
     {
@@ -10833,6 +11185,19 @@ let mskEvents2025 = [
         orgeo: 32925
     },
     {
+        id: 'MSK_20240127_2',
+        date: "2024-01-27",
+        name: "Чемпионат и Первенство Москвы по ориентированию на лыжах 2024",
+        start: "MSK",
+        place: "Кучинский лесопарк, северо-восток",
+        type: "SKI",
+        fmt: "лонг",
+        coord: [55.785049, 37.940483],
+        orgeo: 32537,
+        endReg: "2024-01-25 21:00",
+        bulletin: "https://orgeo.ru/files/event/file/32537_789fe8a8ee.pdf"
+    },
+    {
         id: 'MSK_20240128_1',
         date: "2024-01-28",
         name: "Чемпионат и Первенство Москвы по ориентированию на лыжах 2024",
@@ -10855,6 +11220,7 @@ let mskEvents2025 = [
         coord: [55.785049, 37.940483],
         orgeo: 32370,
         endReg: "2024-01-25 21:00",
+        start: "MSK",
         bulletin: "https://orgeo.ru/files/event/file/32370_b96f4cae82.pdf"
     },
     {
@@ -10895,6 +11261,7 @@ let mskEvents2025 = [
         coord: [55.785049, 37.940483],
         orgeo: 31895,
         endReg: "2024-02-10 21:00",
+        start: "MSK_WINTER_NANO_ROGAINE",
         bulletin: "https://orgeo.ru/files/event/file/31895_4702ced208.pdf"
     },
     {
@@ -10968,7 +11335,9 @@ let mskEvents2025 = [
         coord: [55.708786, 37.487411],
         orgeo: 32071,
         endReg: "2024-03-01 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/32071_8156edaa58.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/32071_8156edaa58.pdf",
+        o_gps: 18497
     },
     {
         id: 'MSK_20240303_1',
@@ -11048,7 +11417,9 @@ let mskEvents2025 = [
         coord: [55.653839, 37.751385],
         orgeo: 33831,
         endReg: "2024-03-08 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/33831_1f27df7986.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/33831_1f27df7986.pdf",
+        o_gps: 18559
     },
     {
         id: 'MSK_20240310_1',
@@ -11083,7 +11454,9 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.855835, 37.480122],
         orgeo: 33833,
-        endReg: "2024-03-15 21:30"
+        endReg: "2024-03-15 21:30",
+        start: "MSK_SPRING",
+        o_gps: 18599
     },
     {
         id: 'MSK_20240317_1',
@@ -11107,7 +11480,9 @@ let mskEvents2025 = [
         coord: [55.765598, 37.47916],
         orgeo: 33837,
         endReg: "2024-03-29 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/33837_29c68866b9.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/33837_29c68866b9.pdf",
+        o_gps: 18774
     },
     {
         id: 'MSK_20240331_1',
@@ -11155,7 +11530,9 @@ let mskEvents2025 = [
         coord: [55.638451, 37.735546],
         orgeo: 33839,
         endReg: "2024-04-05 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/33839_cb9a428d25.pdf"
+        start: "MSK_SPRING",
+        bulletin: "https://orgeo.ru/files/event/file/33839_cb9a428d25.pdf",
+        o_gps: 18821
     },
     {
         id: 'MSK_20240407_1',
@@ -11229,7 +11606,9 @@ let mskEvents2025 = [
         coord: [55.779961, 37.361801],
         orgeo: 34347,
         endReg: "2024-04-12 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/34347_b520ba6581.pdf"
+        start: "MSK_NANO_ROGAINE",
+        bulletin: "https://orgeo.ru/files/event/file/34347_b520ba6581.pdf",
+        o_gps: 18881
     },
     {
         id: 'MSK_20240413_4',
@@ -11350,6 +11729,7 @@ let mskEvents2025 = [
         coord: [55.688148, 37.804665],
         orgeo: 35246,
         endReg: "2024-05-02 22:50",
+        start: "MSK",
         bulletin: "https://orgeo.ru/files/event/file/35246_18c3a0f209.pdf"
     },
     {
@@ -11361,6 +11741,7 @@ let mskEvents2025 = [
         coord: [55.63464, 37.591171],
         orgeo: 35217,
         endReg: "2024-05-03 21:00",
+        start: "MSK_SPRING",
         bulletin: "https://orgeo.ru/files/event/file/35217_7072ca1584.pdf"
     },
     {
@@ -11435,6 +11816,7 @@ let mskEvents2025 = [
         coord: [55.771378, 37.414501],
         orgeo: 34934,
         endReg: "2024-05-09 22:00",
+        start: "MSK",
         bulletin: "https://docs.google.com/document/d/1CHRiXYfFX6Jbr6yCBC975qGX7Ytk7le0I5Ht53iS4vA/edit?usp=sharing"
     },
     {
@@ -11536,6 +11918,7 @@ let mskEvents2025 = [
         coord: [55.618904, 37.530724],
         orgeo: 34510,
         endReg: "2024-05-31 21:00",
+        start: "MSK_SPRING",
         bulletin: "https://orgeo.ru/files/event/file/34510_c291fe74ed.pdf"
     },
     {
@@ -11571,6 +11954,7 @@ let mskEvents2025 = [
         coord: [55.695, 37.84407],
         orgeo: 34508,
         endReg: "2024-06-07 21:00",
+        start: "MSK_SPRING",
         bulletin: "https://orgeo.ru/files/event/file/34508_653d748488.pdf"
     },
     {
@@ -11595,7 +11979,8 @@ let mskEvents2025 = [
         coord: [55.624565, 37.89101],
         orgeo: 34459,
         endReg: "2024-06-11 23:20",
-        bulletin: "https://orgeo.ru/files/event/file/34459_0aad840cfc.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/34459_0aad840cfc.pdf",
+        o_gps: 19722
     },
     {
         id: 'MSK_20240613_1',
@@ -11620,7 +12005,9 @@ let mskEvents2025 = [
         orgeo: 36038,
         orgeo_live: true,
         endReg: "2024-06-13 23:55",
-        bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing"
+        start: "O_KUNTSEVO",
+        bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing",
+        o_gps: 19770
     },
     {
         id: 'MSK_20240618_1',
@@ -11769,7 +12156,8 @@ let mskEvents2025 = [
         orgeo: 36136,
         orgeo_live: true,
         endReg: "2024-07-04 23:55",
-        bulletin: "https://docs.google.com/document/d/1A_famVgclsHeOhzlDG65OOMCpgGgvnlNbuMB4ev_FOE/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1A_famVgclsHeOhzlDG65OOMCpgGgvnlNbuMB4ev_FOE/edit?usp=sharing",
+        o_gps: 19974
     },
     {
         id: 'MSK_20240709_1',
@@ -11928,6 +12316,7 @@ let mskEvents2025 = [
         coord: [55.806904, 37.930714],
         orgeo: 36941,
         endReg: "2024-08-02 21:00",
+        start: "MSK_SUMMER",
         bulletin: "https://orgeo.ru/files/event/file/36941_fe14adf89a.pdf"
     },
     {
@@ -12100,6 +12489,7 @@ let mskEvents2025 = [
         coord: [55.893566, 37.460403],
         orgeo: 37183,
         endReg: "2024-08-26 23:55",
+        start: "MSK_KHIMKI",
         bulletin: "https://xn--80adci4aqcng4e.xn--p1ai/%d0%ba%d1%83%d0%b1%d0%be%d0%ba-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%b3-%d1%85%d0%b8%d0%bc%d0%ba%d0%b8/"
     },
     {
@@ -12123,7 +12513,8 @@ let mskEvents2025 = [
         orgeo: 32005,
         orgeo_live: true,
         endReg: "2024-08-28 23:55",
-        bulletin: "https://forestadventure.ru/fa2024-info/"
+        bulletin: "https://forestadventure.ru/fa2024-info/",
+        o_gps: 20319
     },
     {
         id: 'MSK_20240831_3',
@@ -12136,6 +12527,7 @@ let mskEvents2025 = [
         coord: [55.785049, 37.940483],
         orgeo: 37046,
         endReg: "2024-08-30 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/37046_943057f010.pdf"
     },
     {
@@ -12256,6 +12648,7 @@ let mskEvents2025 = [
         coord: [55.773151, 37.81432],
         orgeo: 37048,
         endReg: "2024-09-13 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/37048_113764dda9.pdf"
     },
     {
@@ -12352,7 +12745,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.826248, 37.488056],
         orgeo: 37969,
-        endReg: "2024-09-19 21:00"
+        endReg: "2024-09-19 21:00",
+        start: "MSK"
     },
     {
         id: 'MSK_20240922_1',
@@ -12462,6 +12856,7 @@ let mskEvents2025 = [
         coord: [55.734112, 37.355591],
         orgeo: 38293,
         endReg: "2024-10-03 22:55",
+        start: "MSK",
         bulletin: "http://o-mephi.net/cup/teh/mtbo_2024_long_inf1.pdf"
     },
     {
@@ -12547,7 +12942,8 @@ let mskEvents2025 = [
         coord: [56.232014, 36.824394],
         orgeo: 32561,
         endReg: "2024-10-10 00:00",
-        bulletin: "https://telegra.ph/zm-10-12"
+        bulletin: "https://telegra.ph/zm-10-12",
+        o_gps: 20674
     },
     {
         id: 'MSK_20241013_1',
@@ -12618,6 +13014,7 @@ let mskEvents2025 = [
         coord: [55.821739, 37.565842],
         orgeo: 37284,
         endReg: "2024-10-18 23:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/37284_008f666df8.pdf"
     },
     {
@@ -12705,7 +13102,8 @@ let mskEvents2025 = [
         coord: [56.142078, 37.467937],
         orgeo: 37976,
         orgeo_live: true,
-        endReg: "2024-10-24 21:00"
+        endReg: "2024-10-24 21:00",
+        o_gps: 20959
     },
     {
         id: 'MSK_20241026_4',
@@ -12716,6 +13114,7 @@ let mskEvents2025 = [
         coord: [55.767185, 37.769794],
         orgeo: 37285,
         endReg: "2024-10-25 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://orgeo.ru/files/event/file/37285_5eb93bba0f.pdf"
     },
     {
@@ -12795,7 +13194,9 @@ let mskEvents2025 = [
         coord: [55.664692, 37.847237],
         orgeo: 37319,
         endReg: "2024-11-03 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/37319_2b6fea89db.pdf"
+        start: "MSK_NANO_ROGAINE",
+        bulletin: "https://orgeo.ru/files/event/file/37319_2b6fea89db.pdf",
+        o_gps: 21041
     },
     {
         id: 'MSK_20241106_1',
@@ -12854,6 +13255,7 @@ let mskEvents2025 = [
         coord: [55.689674, 37.77504],
         orgeo: 37356,
         endReg: "2024-11-08 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
     {
@@ -12921,6 +13323,7 @@ let mskEvents2025 = [
         coord: [55.760006, 37.398121],
         orgeo: 37358,
         endReg: "2024-11-15 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
     {
@@ -13001,6 +13404,7 @@ let mskEvents2025 = [
         coord: [55.674133, 37.848701],
         orgeo: 37360,
         endReg: "2024-11-22 21:00",
+        start: "MSK_AUTUMN",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=0#gid=0"
     },
     {
@@ -13184,6 +13588,7 @@ let mskEvents2025 = [
         coord: [55.628941, 37.723629],
         orgeo: 37371,
         endReg: "2024-12-13 21:00",
+        start: "MSK_SNOW_TRAIL",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
     {
@@ -13230,6 +13635,7 @@ let mskEvents2025 = [
         coord: [55.855244, 37.485722],
         orgeo: 37373,
         endReg: "2024-12-20 21:00",
+        start: "MSK_SNOW_TRAIL",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls"
     },
     {

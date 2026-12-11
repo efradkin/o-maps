@@ -140,10 +140,12 @@ let events2018 = [
         type: 'ROGAINE',
         link: 'http://www.multsport.ru/starts/winter-rogaine-18/',
         res: 'http://www.multsport.ru/images/rog1cup18/rezult.htm',
+        split: 'http://www.multsport.ru/images/rog1cup18/split.htm',
         video: 'https://www.youtube.com/watch?v=IugRLdORzek',
         fmt: '4',
         owner: 'MULTSPORT',
-        o_site: '180127'
+        o_site: '180127',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-18/registration.html'
     },
     {
         id: 'SPB_20180128_1',
@@ -338,6 +340,7 @@ let events2018 = [
         fmt: '6',
         owner: 'MULTSPORT',
         o_site: '180303',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2018/registration.html',
         map: 'vuoksa_rogaine_2019'
     },
     {
@@ -809,10 +812,12 @@ let events2018 = [
         type: 'ROGAINE',
         link: 'http://www.multsport.ru/starts/canoe-rogaine-2018/',
         res: 'http://www.multsport.ru/images/rogCanoe18/rezult.htm',
+        split: 'http://www.multsport.ru/images/rogCanoe18/split.htm',
         video: 'https://www.youtube.com/watch?v=upUBuxtv_gI',
         fmt: '16, 8',
         owner: 'MULTSPORT',
         o_site: '18051920',
+        reg: 'http://www.multsport.ru/starts/canoe-rogaine-2018/registration.html',
         map: 'vuoksa_rogaine_2019'
     },
     {
@@ -1371,6 +1376,7 @@ let events2018 = [
         start: 'RRC',
         owner: 'MULTSPORT',
         o_site: '18081112',
+        reg: 'http://www.multsport.ru/starts/bike-rogaine-rus-2018/registration.html',
         link: [
             'http://www.multsport.ru/starts/bike-rogaine-rus-2018/',
             'https://rogaining.ru/news/rrf-news/bike-rrc-2018-results',
@@ -1591,7 +1597,8 @@ let events2018 = [
         fmt: '6',
         video: ['https://www.youtube.com/watch?v=Di07maRmpbk','https://www.youtube.com/watch?v=pyRpyqy0JGQ'],
         owner: 'MULTSPORT',
-        o_site: '18091516'
+        o_site: '18091516',
+        reg: 'http://www.multsport.ru/starts/matrasoff-race-2018/registration.html'
     },
     {
         id: 'SPB_20180916_1',
@@ -2451,7 +2458,8 @@ let events2018 = [
         fmt: 'маркированная трасса',
         coord: [59.604321, 31.194151],
         orgeo: 8075,
-        endReg: '2018-12-07 08:30'
+        endReg: '2018-12-07 08:30',
+        o_gps: 4778
     },
     {
         id: 'SPB_20181215_1',

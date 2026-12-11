@@ -51,6 +51,7 @@ let events2022 = [
         strava: 6532650244,
         owner: 'MULTSPORT',
         o_site: '220116',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-22/regulations.html',
         o_gps: 11886
     },
     {
@@ -249,6 +250,7 @@ let events2022 = [
         ],
         owner: 'MULTSPORT',
         o_site: '220227r',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2022/registration.html',
         map: 'vuoksa_rogaine_2019'
     },
     {
@@ -859,6 +861,7 @@ let events2022 = [
         fmt: '16, 8, 4',
         owner: 'MULTSPORT',
         o_site: '220515r',
+        reg: 'http://www.multsport.ru/starts/canoe-rogaine-2022/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 13004
     },
@@ -1455,7 +1458,8 @@ let events2022 = [
         type: 'ROGAINE',
         coord: [60.590275, 30.229116],
         orgeo: 22473,
-        endReg: '2022-06-10 21:00'
+        endReg: '2022-06-10 21:00',
+        start: 'ROGAINE_110'
     },
     {
         id: 'SPB_20220617_2',
@@ -1608,7 +1612,8 @@ let events2022 = [
         coord: [59.940285, 30.31291],
         orgeo: 19367,
         endReg: '2022-06-22 23:50',
-        start: 'ZM'
+        start: 'ZM',
+        o_gps: 13458
     },
     {
         id: 'SPB_20220626_1',
@@ -1706,7 +1711,8 @@ let events2022 = [
         place: 'ж/д станция Орехово',
         type: 'ROGAINE',
         coord: [60.463142, 30.26553],
-        orgeo: 22154
+        orgeo: 22154,
+        start: 'GORNY_CROSS'
     },
     {
         id: 'SPB_20220723_1',
@@ -1758,7 +1764,8 @@ let events2022 = [
         type: 'ROGAINE',
         coord: [60.297531, 29.317329],
         orgeo: 22989,
-        endReg: '2022-07-22 21:00'
+        endReg: '2022-07-22 21:00',
+        start: 'ROGAINE_110'
     },
     {
         id: 'SPB_20220730_1',
@@ -2583,6 +2590,7 @@ let events2022 = [
         fmt: '4',
         owner: 'MULTSPORT',
         o_site: '221022r',
+        reg: 'http://www.multsport.ru/starts/klo-final-22/registration.html',
         map: 'garbolovo_2022',
         o_gps: 14455
     },

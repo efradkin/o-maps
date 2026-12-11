@@ -215,10 +215,10 @@ let irfEvents = [
         ],
         res: [
             'https://web.archive.org/web/20051027221938/http://www.orion.ee:80/rogain/ERCprotokoll.html',
-            'https://rogaining.org/attachments/article/229/ERC2005%20results.pdf',
-            'https://web.archive.org/web/20060112000424/http://www.orion.ee:80/rogain/ERCtabel.html'
+            'https://rogaining.org/attachments/article/229/ERC2005%20results.pdf'
             // 'http://www.orion.ee/rogain/ERCprotokoll.html' // недоступна
         ],
+        split: 'https://web.archive.org/web/20060112000424/http://www.orion.ee:80/rogain/ERCtabel.html',
         maps: [
             'https://web.archive.org/web/20051028162731id_/http://www.orion.ee:80/rogain/2005037.gif',
             'https://rogaining.ru/routegadget/kartat/4.jpg'
@@ -884,16 +884,16 @@ let irfEvents = [
             // 'http://peakassurance.net/12WRC_2014.html' // недоступна
         ],
         res: [
-            'https://web.archive.org/web/20160502082029id_/http://peakassurance.net/Results_files/12WRC2014%20Official%20Results.pdf',
             'https://web.archive.org/web/20141029032332/http://peakassurance.net:80/Results.html',
             'https://web.archive.org/web/20141009015049/http://peakassurance.net/Results_files/results.htm',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/352-12wrc-2014-south-dakota-final-results-2',
             'https://web.archive.org/web/20220519094735id_/https://www.peakassurance.net/Results_files/12WRC2014%20Provisional%20Results.pdf',
             'https://web.archive.org/web/20161104230027/http://peakassurance.net:80/Results_files/results_1.htm',
             // 'http://peakassurance.net/Results_files/results.htm' // недоступна
-            'https://rogaining.ru/news/rogaine-news/results-events'
+            'https://rogaining.ru/news/rogaine-news/results-events',
+            'https://web.archive.org/web/20160426044353id_/http://peakassurance.net/Results_files/splits_v8.pdf'
         ],
-        split: ['https://web.archive.org/web/20160426044353id_/http://peakassurance.net/Results_files/splits_v8.pdf', 'https://web.archive.org/web/20220519074446id_/https://www.peakassurance.net/Results_files/12WRC2014_Splits.pdf'],
+        split: ['https://web.archive.org/web/20220519074446id_/https://www.peakassurance.net/Results_files/12WRC2014_Splits.pdf', 'https://web.archive.org/web/20160502082029id_/http://peakassurance.net/Results_files/12WRC2014%20Official%20Results.pdf'],
         info: 'Абсолютные победители: Сильвер Энсаар, Райн Энсаар, Тиммо Таммемяе (Эстония). Команд — 180, участников — 383. Медали России — MO: Олег Калинин, Андрей Шведов - 3. WO: Нина Михеева, Марина Галкина - 1. WV: Нина Михеева, Марина Галкина - 1. MUV: Александр Лисененков, Евгений Емельянов - 3.',
         coord: [44.2274, -103.786],
         fmt: '24',
@@ -1110,10 +1110,10 @@ let irfEvents = [
         res: [
             'https://rogaining.org/attachments/article/321/ERC2017%20results%20short.pdf',
             'https://web.archive.org/web/20170516211133id_/http://rogaining.org:80/attachments/article/330/ERC2017%20results%20short.pdf',
-            'https://web.archive.org/web/20170517031027id_/http://rogaining.it:80/images/Meiting/Risultati/classifiche_corrette.pdf'
+            'https://web.archive.org/web/20170517031027id_/http://rogaining.it:80/images/Meiting/Risultati/classifiche_corrette.pdf',
             // 'http://rogaining.org/attachments/article/330/ERC2017%20results%20short.pdf' // недоступна
+            'https://web.archive.org/web/20170519055305id_/http://rogaining.it:80/images/Meiting/Risultati/split.pdf'
         ],
-        split: 'https://web.archive.org/web/20170519055305id_/http://rogaining.it:80/images/Meiting/Risultati/split.pdf',
         bulletin: [
             // 'https://web.archive.org/web/20170506030344id_/http://www.rogaining.it:80/images/BULLETIN_4.pdf'
             'https://web.archive.org/web/20170506030350id_/http://www.rogaining.it:80/images/BULLETIN_5_ultimo.pdf'

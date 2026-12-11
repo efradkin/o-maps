@@ -1718,7 +1718,7 @@ let events2014 = [
         place: 'Пискарёвский парк',
         name: 'Снежная Тропа, 1 этап',
         start: 'SNOW_WAY',
-        reg: 'http://o-reg.spb.ru',
+        reg: 'http://o-reg.spb.ru', // !
         res: 'https://o-site.spb.ru/_races/141123/141123_res.pdf',
         split: 'https://o-site.spb.ru/_races/141123/141123_split_i.htm',
         video: 'https://www.youtube.com/watch?v=Ja4sI7qFx74',

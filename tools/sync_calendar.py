@@ -16,6 +16,10 @@ sync_calendar.py — получение и обновление записей �
             МСК и Самара (только местные), будущие и прошедшие события; собрания, лекции и
             семинары пропускаются; из подраздела Самары — только старты в
             Самарской области (там бывают и соседние регионы);
+            всероссийские старты — по спискам orgeo всей России без отметки
+            «только местные» (no_national), из них только уровень
+            «Всероссийские ФСОР»; они только обновляют записи calendar-fsor.js и
+            calendar-common.js (см. «Всероссийские старты» ниже), новые не создаются;
             Лыжные гонки и лыжероллеры (skiing), только СПб/ЛО: calendar-ski.js,
             type SK_RACE, ссылка в reg, сопоставление также с записями O-Time.
   otime     reg.o-time.ru: календарь будущих соревнований и результаты прошедших;
@@ -60,6 +64,7 @@ sync_results.py -n), а указатель records.json с -n не пересо�
   * fill_ogps.py — --fresh N или --year (только один год: для нескольких лет он
     запускается без --year — полный проход по списку трансляций, и уверенные
     соответствия впишутся в записи любых лет); при --all — без ключей;
+    с -v ему передаётся -v (без него — без построчного списка вписанных o_gps);
   * sync_results.py — --fresh N, --year или --all. Без ключей области
     sync_results.py запускается тоже без них, со своим окном в 45 дней: он
     перечитывает страницы стартов первые 30 дней, пока выкладывают протоколы и
@@ -95,7 +100,7 @@ sync_results.py -n), а указатель records.json с -n не пересо�
      обрабатываемых датах. Записи calendar-fsor.js, calendar-iof.js,
      calendar-irf.js, беговые и лыжные забеги (type RUN, SK_RACE), записи без
      date и «зонтики» длиннее 60 дней так не сопоставляются — только по
-     ссылкам. Если одну запись выбрали два события одного источника, связь не
+     ссылкам (кроме всероссийских стартов, см. ниже). Если одну запись выбрали два события одного источника, связь не
      ставится — в «Проверить вручную», как и «возможные» совпадения.
      Проверка на записях 2025–2026 годов, у которых ссылки уже есть: из
      уверенных совпадений неверных не было, найдено ~80% связей.
@@ -124,10 +129,12 @@ sync_results.py -n), а указатель records.json с -n не пересо�
                 (шаг endreg, как в fill_end_reg.py); срок позже последнего дня
                 старта или разные сроки на разных страницах — в отчёт, не пишется;
       date, endDate  с o-site, иначе с orgeo (если событие orgeo короче
-                SERIES_DAYS и сопоставлено с одной записью; у записи с o_site
+                SERIES_DAYS и сопоставлено с одной записью или с парой записей-
+                «двойников», см. ниже; у записи с o_site
                 — только когда шаг osite тоже идёт); только в
-                calendar-YYYY.js, calendar-early.js и calendar-samara.js; в других
-                файлах (calendar-common.js, calendar-fsor.js, Москва…) даты
+                calendar-YYYY.js, calendar-early.js и calendar-samara.js, а в
+                calendar-fsor.js и calendar-common.js — только с orgeo; в других
+                файлах (Москва, calendar-iof.js…) даты
                 ведутся по своим источникам, и несовпадения выводятся в раздел
                 «Даты не совпадают»;
       coord     с о-сайта («Координаты центра соревнований»); с orgeo —
@@ -174,6 +181,22 @@ sync_results.py -n), а указатель records.json с -n не пересо�
     стоит старт (например, «11 июля 2007» в списке 2010 года), считается
     опечаткой и не используется — в отчёт;
   * id записей не меняются никогда; поле без значения у источника не стирается.
+
+Всероссийские старты (calendar-fsor.js, calendar-common.js). Записи с orgeo обновляются
+по нему, как все (событие загружается по номеру, даже если его нет в списках). Событие
+уровня «Всероссийские ФСОР» из списка всей России ищется только среди записей этих двух
+файлов без orgeo (не дочерних, с parent нет) в обрабатываемых датах:
+  * по полному совпадению даты, названия и места;
+  * иначе по датам и месту: начало и конец отличаются не больше чем на NATIONAL_DAYS
+    дней, есть общее слово места (место записи и место или регион orgeo), вид
+    (лыжи, вело, трейл-о, рогейн) тот же. Названия не сравниваются: «Чемпионат
+    России», «Кубок России», «Всероссийские соревнования» — сплошь служебные слова.
+    Подошла одна запись — она. Подошли несколько «двойников» (те же даты и общее слово
+    места: обычно чемпионат или кубок ФСОР в calendar-fsor.js и всероссийские
+    соревнования в calendar-common.js проходят вместе) — все. Иначе — «Проверить вручную».
+  * у записи этих файлов, уже связанной с событием orgeo, «двойник» без orgeo получает то же
+    событие.
+Не найденное в календаре всероссийское событие не создаётся (с -v — строка в «Не созданы»).
 
 Ненужные старты. Удалённую запись следующий запуск создал бы снова, поэтому
 запись не удаляют, а закомментируют целиком (/* … */ или «//» в каждой строке).
@@ -396,6 +419,11 @@ ORGEO_REGIONS = ['spb', 'lenobl', 'moscow+mosobl', 'samara']
 ORGEO_TYPES = ('orienteering', 'rogaining', 'skiing')
 ORGEO_SKIP_LEVEL = {'Собрания, лекции, коференции'}
 ORGEO_NATIONAL_LEVEL = {'Всероссийские ФСОР'}
+# Всероссийские старты: списки orgeo по всей России без отметки «только местные» (no_national);
+# из них берутся только события уровня ORGEO_NATIONAL_LEVEL. Они сопоставляются с записями
+# NATIONAL_FILES (и записями своего региона, если он СПб/ЛО, МСК/МО или Самара) и не создаются.
+ORGEO_NATIONAL_TYPES = ('orienteering', 'rogaining')
+NATIONAL_FILES = {'calendar-fsor.js', 'calendar-common.js'}
 SEMINAR = re.compile(r'семинар', re.I)
 NATIONAL = re.compile(r'(?:Чемпионат|Кубок|Первенство)[^,.;]*\bРоссии\b|Всероссийск|\bмира\b|\bЕвропы\b', re.I)
 # значок вида на о-сайте (images/format/*.gif) -> type; «multisport» на о-сайте ставят и обычным
@@ -2287,18 +2315,20 @@ def orgeo_list(fetcher, scope, rep):
     events, aliases = {}, {}
     today = dt.date.today()
     jobs = []
-    for sport in ORGEO_TYPES:
-        for reg in (('spb', 'lenobl') if sport == 'skiing' else ORGEO_REGIONS):
-            base = 'type/' + sport + '%s/region/' + reg + '/no_national/true'
-            if scope.kind == 'years':
-                for y in scope.years:
-                    jobs.append((reg, sport, ORGEO + 'event/archive/' + (base % '') + '/date/%d' % y, None))
-                    if y >= today.year:
-                        jobs.append((reg, sport, ORGEO + 'event/index/' + (base % ('/date/%d' % y)), None))
-            else:
-                jobs.append((reg, sport, ORGEO + 'event/index/' + (base % ''), None))
-                jobs.append((reg, sport, ORGEO + 'event/archive/' + (base % ''),
-                             scope.since if scope.kind == 'fresh' else None))
+    lists = [(sport, reg) for sport in ORGEO_TYPES
+             for reg in (('spb', 'lenobl') if sport == 'skiing' else ORGEO_REGIONS)]
+    lists += [(sport, 'russia') for sport in ORGEO_NATIONAL_TYPES]     # вся Россия, всероссийские
+    for sport, reg in lists:
+        base = 'type/' + sport + '%s' + ('' if reg == 'russia' else '/region/' + reg + '/no_national/true')
+        if scope.kind == 'years':
+            for y in scope.years:
+                jobs.append((reg, sport, ORGEO + 'event/archive/' + (base % '') + '/date/%d' % y, None))
+                if y >= today.year:
+                    jobs.append((reg, sport, ORGEO + 'event/index/' + (base % ('/date/%d' % y)), None))
+        else:
+            jobs.append((reg, sport, ORGEO + 'event/index/' + (base % ''), None))
+            jobs.append((reg, sport, ORGEO + 'event/archive/' + (base % ''),
+                         scope.since if scope.kind == 'fresh' else None))
     prog = OG.Progress(len(jobs))
     for k, (reg, sport, base, stop) in enumerate(jobs, 1):
         p = 1
@@ -2311,19 +2341,26 @@ def orgeo_list(fetcher, scope, rep):
                 break
             dates = []
             for eid, level, alias, a, place, dtext in ORGEO_ITEM.findall(s):
+                dd = parse_orgeo_dates(dtext)
+                if dd:
+                    dates.append(dd[1])
+                level = html.unescape(level)
+                if reg == 'russia' and level not in ORGEO_NATIONAL_LEVEL:
+                    continue            # список всей России: только всероссийские старты
                 ev = events.get(eid) or events.setdefault(eid, OrgeoEvent(eid, html.unescape(alias)))
                 aliases[ev.alias] = eid
                 ev.lists.add(reg)
                 ev.sports.add(sport)
-                ev.level = html.unescape(level)
+                ev.level = level
                 name = re.sub(r'<b class="visible-xs-inline".*?</span>', '', a, flags=re.S)
                 ev.name = ev.name or clean(name)
                 ev.place = ev.place or orgeo_place(clean(place))
-                ev.region = 'MSK' if reg.startswith('moscow') else 'SAMARA' if reg == 'samara' else 'SPB'
-                dd = parse_orgeo_dates(dtext)
+                if reg == 'russia':
+                    ev.region = ev.region or 'NATIONAL'
+                else:
+                    ev.region = 'MSK' if reg.startswith('moscow') else 'SAMARA' if reg == 'samara' else 'SPB'
                 if dd:
                     ev.d0, ev.d1 = dd
-                    dates.append(dd[1])
             summ = re.search(r'Элементы \d+—(\d+) из (\d+)', s)
             if not summ or int(summ.group(1)) >= int(summ.group(2)):
                 break
@@ -2487,6 +2524,66 @@ def word_pool(cal, region, scope):
     return out
 
 
+def national_pool(cal, scope):
+    """Записи всероссийских стартов (NATIONAL_FILES), которые можно сопоставлять по словам."""
+    return [r for r in cal.recs
+            if r.cf.name in NATIONAL_FILES and r.d0 and (r.d1 - r.d0).days <= UMBRELLA_DAYS
+            and scope.hits(r.d0, r.d1) and not (r.types() & NOAUTO_TYPES)]
+
+
+NATIONAL_KINDS = {'SKI', 'VELO', 'TRAIL_O', 'ROGAINE'}   # виды, которые должны совпасть у события и записи
+NATIONAL_DAYS = 2           # даты начала и конца события и записи расходятся не больше чем на столько дней
+
+
+def place_toks(*texts):
+    return OG.toks(' '.join(x for x in texts if isinstance(x, str)))
+
+
+def national_fits(ev, r):
+    """Подходит ли запись r всероссийскому событию ev без ссылки: даты почти те же, общее слово места
+    (с регионом orgeo), вид (лыжи, вело, трейл-о, рогейн) тот же. Названия не сравниваются: «Чемпионат
+    России», «Кубок России», «Всероссийские соревнования» — сплошь служебные слова."""
+    if not (r.d0 and ev.d0) or r.get('parent') or record_orgeo_refs(r):
+        return False
+    if abs((r.d0 - ev.d0).days) > NATIONAL_DAYS or abs((r.d1 - ev.d1).days) > NATIONAL_DAYS:
+        return False
+    if not place_toks(ev.place, ev.addr) & place_toks(r.get('place')):
+        return False
+    return (r.types() & NATIONAL_KINDS) == ({ev.typ} & NATIONAL_KINDS)
+
+
+def twins(recs):
+    """Записи одного старта в двух файлах (чемпионат ФСОР и всероссийские соревнования вместе):
+    те же даты и общее слово места."""
+    r0 = recs[0]
+    return all((r.d0, r.d1) == (r0.d0, r0.d1) and place_toks(r.get('place')) & place_toks(r0.get('place'))
+               for r in recs[1:])
+
+
+def national_match(pool, ev):
+    """-> (уверенные записи, описание сомнительных или None) для всероссийского события ev."""
+    hits = [r for r in pool if national_fits(ev, r)]
+    if not hits:
+        return [], None
+    if len(hits) == 1 or twins(hits):
+        return hits, None
+    return [], '; '.join('%s %s..%s «%s»' % (r.id, r.d0, r.d1, r.get('name')) for r in hits[:4])
+
+
+def national_twins(pool, recs, ev):
+    """Записи без orgeo — «двойники» записей recs, уже связанных с всероссийским событием ev."""
+    out = []
+    for r in recs:
+        if r.cf.name not in NATIONAL_FILES or not r.d0:
+            continue
+        for t in pool:
+            if (t not in recs and t not in out and not t.get('parent') and not record_orgeo_refs(t)
+                    and twins([r, t])
+                    and (t.types() & NATIONAL_KINDS) == (r.types() & NATIONAL_KINDS)):
+                out.append(t)
+    return out
+
+
 def link_osite(cal, events, orgeo_events, rep, scope):
     """Сопоставить события o-site с записями; создать новые записи."""
     back = defaultdict(set)          # o_site -> события orgeo, ведущие на эту страницу
@@ -2607,6 +2704,7 @@ def link_orgeo(cal, events, rep, scope):
         if r.get('o_site'):
             by_osite[r.get('o_site')].append(r)
     pools = {x: word_pool(cal, x, scope) for x in ('SPB', 'MSK', 'SAMARA')}
+    pools['NATIONAL'] = national_pool(cal, scope)
     claims = defaultdict(list)
     for ev in events.values():
         if not ev.page or 'skiing' in ev.sports:
@@ -2623,6 +2721,8 @@ def link_orgeo(cal, events, rep, scope):
                     'reg' if any(orgeo_ref(u) in ev.refs for u in aslist(r.get('reg')) if isinstance(u, str))
                     else 'link')
             ev.recs = direct
+            for t in national_twins(pools['NATIONAL'], direct, ev):     # вторая запись того же старта
+                claims[t].append((ev, 'те же даты и место, что у %s' % ', '.join(r.id for r in direct)))
             continue
         if not (ev.d0 and scope.hits(ev.d0, ev.d1)):
             continue
@@ -2644,12 +2744,18 @@ def link_orgeo(cal, events, rep, scope):
             rep.manual('orgeo %s «%s» ведёт на о-сайт %s, записей с этим o_site в даты события: %d (%s)' % (
                 ev.id, ev.name, ', '.join(ev.osite_refs), len(cross), ', '.join(r.id for r in cross)))
             continue
+        national = ev.region == 'NATIONAL'
         area = ev.area or ev.region
-        if area not in pools:
+        if national:            # всероссийский старт: только записи NATIONAL_FILES
+            cands = pools['NATIONAL']
+        elif area in pools:
+            cands = None
+        else:
             continue
         # Полное совпадение дат, названия и места — однозначно тот же старт,
         # даже если в orgeo уже записан другой ID Orgeo.
-        exact = exact_orgeo_matches(ev, cal.recs, area)
+        exact = (exact_orgeo_matches(ev, [r for r in cands if not record_orgeo_refs(r)]) if national
+                 else exact_orgeo_matches(ev, cal.recs, area))
         if len(exact) == 1:
             claims[exact[0]].append((ev, 'точное совпадение даты, названия и места'))
             continue
@@ -2657,6 +2763,15 @@ def link_orgeo(cal, events, rep, scope):
             rep.manual('orgeo %s «%s»: несколько записей с полностью совпадающими датами, названием и местом: %s' % (
                 ev.id, ev.name, ', '.join(r.id for r in exact)))
             ev.recs.append(None)      # не создавать ещё одну запись при нескольких старых дублях
+            continue
+        if national:
+            sure, doubt = national_match(cands, ev)
+            for r in sure:
+                claims[r].append((ev, 'по датам и месту'))
+            if doubt:
+                ev.recs.append(None)        # не «записи нет»: записи есть, но какая — неясно
+                rep.manual('orgeo %s %s «%s» (%s): подходят несколько записей — %s' % (
+                    ev.id, ev.d0, ev.name, ev.place or ev.addr or '?', doubt))
             continue
         pool = [r for r in pools[area]
                 if not record_orgeo_refs(r)]
@@ -2687,6 +2802,11 @@ def link_orgeo(cal, events, rep, scope):
         if ev.level in ORGEO_SKIP_LEVEL or SEMINAR.search(ev.name or ''):
             continue
         tag = 'orgeo %s %s «%s»' % (ev.id, ev.d0, ev.name)
+        if ev.region == 'NATIONAL':     # всероссийские старты только обновляются, новые не создаются
+            if rep.verbose:
+                rep.notnew.append(tag + ': всероссийский старт, записи в календаре нет (%s)' % (
+                    ev.addr or ev.place or '?'))
+            continue
         if re.search(r'отмен', ev.name or '', re.I):
             rep.notnew.append(tag + ': отменён')
             continue
@@ -2769,6 +2889,7 @@ def merge(cal, osite_events, rep, scope):
         if not r.new and not (r.d0 and scope.hits(r.d0, r.d1)):
             continue                    # запись вне обрабатываемых дат (например, другой этап серии)
         own = bool(DATE_FILE.fullmatch(r.cf.name))       # даты перезаписываются
+        own_og = own or r.cf.name in NATIONAL_FILES      # всероссийские старты — даты по orgeo
         og = ogs[0] if len(ogs) == 1 else None
         series = bool(ev and ev.series)
         tag_os = 'o-site'
@@ -2818,7 +2939,8 @@ def merge(cal, osite_events, rep, scope):
             src = None
             if ev and not series:
                 src, tag = (ev.d0, ev.d1), tag_os
-            elif (og and not (ev and series) and len(og.recs) == 1 and (og.d1 - og.d0).days < SERIES_DAYS
+            elif (og and not (ev and series) and (og.d1 - og.d0).days < SERIES_DAYS
+                  and (len(og.recs) == 1 or (own_og and None not in og.recs and twins(og.recs)))
                   and not (r.get('o_site') and not osite_events)):
                 # у записи с o_site даты — с о-сайта; без шага osite (--only orgeo) orgeo их не меняет
                 src, tag = (og.d0, og.d1), tag_og
@@ -2827,7 +2949,7 @@ def merge(cal, osite_events, rep, scope):
                 rep.dates.append('%s: o-site %s — год на странице не указан, дата не меняется' % (
                     r.head(), ev.datetext))
             elif src and src[0] and src != (r.d0, r.d1):
-                if own:
+                if own or (own_og and tag == tag_og):
                     r.set('date', src[0].isoformat(), tag)
                     r.set('endDate', src[1].isoformat() if src[1] != src[0] else None, tag)
                 else:
@@ -5063,6 +5185,8 @@ def main():
                 cmd += ['--fresh', str((dt.date.today() - scope.since).days)]
             elif scope.kind == 'years' and len(scope.years) == 1:
                 cmd += ['--year', str(scope.years[0])]
+            if a.verbose:
+                cmd += ['-v']                   # без -v — без списка вписанных записей
             run_external(cmd, 'GPS-трансляции (fill_ogps.py)')
 
         open_band_owners_added, removed_org_links = cleanup_redundant_links(

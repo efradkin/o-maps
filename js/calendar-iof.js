@@ -2619,7 +2619,7 @@ let iofEvents = [
             // 'https://old.orienteering.sport/wp-content/uploads/2011/06/Bulletin-3.pdf',
             'https://old.orienteering.sport/wp-content/uploads/2011/08/Bulletin-41.pdf'
         ],
-        res: 'https://web.archive.org/web/20200706040305/https://old.orienteering.org/events/?event_id=53',
+        split: 'https://web.archive.org/web/20200706040305/https://old.orienteering.org/events/?event_id=53',
         maps: 'https://web.archive.org/web/20140602110930id_/http://live.woc2011.fr/data/uploads/maps/19082011/FinaleMD.Women.gif',
         photo: [
             'https://commons.wikimedia.org/wiki/Category:World_Orienteering_Championships_2011' // Wikimedia Commons

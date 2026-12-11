@@ -96,6 +96,7 @@ let events2016 = [
         coord: [59.278816, 32.380589],
         start: 'LO_CHAMP',
         orgeo: 2420,
+        // reg: 'https://orgeo.ru',
         endReg: '2016-01-27 23:00',
         res: [
             'https://o-site.spb.ru/_races/16012931/160129_res.htm',

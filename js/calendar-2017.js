@@ -98,7 +98,8 @@ let events2017 = [
         type: 'SKI',
         coord: [59.278816, 32.380589],
         orgeo: 3856,
-        endReg: '2017-01-24 22:00'
+        endReg: '2017-01-24 22:00',
+        start: 'LO_CHAMP'
     },
     {
         id: 'SPB_20170127_1',

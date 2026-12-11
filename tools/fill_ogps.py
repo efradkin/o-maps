@@ -130,6 +130,11 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
   -n, --dry-run   ничего не записывать в calendar-*.js, только показать.
   --zip FILE      упаковать изменённые файлы в архив (внутри — каталог js/);
                   при -n и при отсутствии изменений архив не создаётся.
+  -v, --verbose   вписанные записи построчно («+ id: o_gps», «= id: o_gps уже есть»),
+                  а с --apply — и список «Уверенные соответствия». Без -v при
+                  записи в файлы печатается только число вписанных записей по
+                  файлам (в режиме отчёта, без --apply, список соответствий
+                  печатается всегда — это и есть отчёт).
   --out [FILE]    дублировать отчёт (всё, что выводится в консоль, кроме строки
                   прогресса и служебных сообщений) в файл FILE, UTF-8; без
                   имени — fill_ogps_out.txt в текущем каталоге. Файл
@@ -172,6 +177,15 @@ def duration(seconds):
         return f'{s // 60} мин {s % 60:02d} с'
     return f'{s // 3600} ч {s % 3600 // 60:02d} мин'
 
+def term_columns():
+    """Ширина консоли, в которую пишет прогресс (stderr). shutil.get_terminal_size() смотрит на stdout,
+    а у скрипта, запущенного из sync_calendar.py, stdout — канал (для --out), и тогда он даёт 80."""
+    try:
+        return os.get_terminal_size(sys.stderr.fileno()).columns
+    except (OSError, ValueError, AttributeError):
+        return shutil.get_terminal_size().columns
+
+
 class Progress:
     """Прогресс-бар в одной строке stderr; выключен, если stderr — не консоль."""
 
@@ -193,7 +207,7 @@ class Progress:
                 f' {frac:4.0%}  {note}{"  " if note else ""}прошло {duration(elapsed)}')
         if 0 < done < self.total:
             line += f', осталось ~{duration(elapsed / done * (self.total - done))}'
-        line = line[:shutil.get_terminal_size().columns - 1]   # длиннее окна — строка перенесётся и \r не сработает
+        line = line[:term_columns() - 1]   # длиннее окна — строка перенесётся и \r не сработает
         pad = max(0, self.width - len(line))                    # стереть хвост более длинной прежней строки
         self.width = len(line)
         sys.stderr.write('\r' + line + ' ' * pad)
@@ -348,11 +362,14 @@ def fmt_value(v, ind, nl):
     lines = [f"{ind}    '{k}': {x}" for k, x in v.items()]
     return '{' + nl + (',' + nl).join(lines) + nl + ind + '}'
 
+VERBOSE = False         # -v: вписанные записи построчно
+
+
 def process(path, mapping, done, year=None):
     s, enc = read(path)
     nl = '\r\n' if '\r\n' in s else '\n'
     objs, code = scan(s)
-    edits = []
+    edits, added = [], 0
     for a, b in objs:
         body = s[a:b + 1]
         m = re.search(r"""\bid\s*:\s*['"]([^'"]+)['"]""", body)
@@ -367,9 +384,13 @@ def process(path, mapping, done, year=None):
             print(f'  ! {rid}: запись встречается повторно ({os.path.basename(path)}), пропуск'); continue
         done.add(rid)
         if re.search(r'\bo_gps\s*:', ''.join(ch for ch, k in zip(body, code[a:b + 1]) if k)):
-            print(f'  = {rid}: o_gps уже есть'); continue
+            if VERBOSE:
+                print(f'  = {rid}: o_gps уже есть')
+            continue
         if locked(body):
-            print(f'  = {rid}: o_gps зафиксировано в lock'); continue
+            if VERBOSE:
+                print(f'  = {rid}: o_gps зафиксировано в lock')
+            continue
         ls = s.rfind('\n', 0, a + m.start()) + 1
         ind = re.match(r'[ \t]*', s[ls:]).group(0)
         p = b - 1
@@ -383,19 +404,22 @@ def process(path, mapping, done, year=None):
             edits.append((lb, prop + nl))
         else:
             edits.append((b, nl + prop + nl))
-        print(f'  + {rid}: {json.dumps(mapping[rid], ensure_ascii=False)}')
+        added += 1
+        if VERBOSE:
+            print(f'  + {rid}: {json.dumps(mapping[rid], ensure_ascii=False)}')
     if not edits:
         return None
     for pos, t in sorted(edits, key=lambda e: e[0], reverse=True):
         s = s[:pos] + t + s[pos:]
-    return s, enc
+    return s, enc, added
 
 def apply_mapping(src, mapping, dry, zip_path, year=None):
     done, changed = set(), []
     for path in calendar_files(src):
         r = process(path, mapping, done, year)
         if r:
-            print(f'    ↑ {os.path.basename(path)}')
+            print(f'    ↑ {os.path.basename(path)}' if VERBOSE else
+                  f'  {os.path.basename(path)}: o_gps вписан, записей: {r[2]}')
             changed.append(path)
             if not dry:
                 open(path, 'wb').write(r[0].encode(r[1]))
@@ -747,12 +771,12 @@ def spb_missing(nospb, recs, pool):
             d += dt.timedelta(days=1)
     return out, on_day
 
-def report(sure, check, byid):
+def report(sure, check, byid, brief=False):
     def head(rid):
         r = byid[rid]
         return f"{rid} {r['date']}{'..' + r['endDate'] if r.get('endDate') and r['endDate'] != r['date'] else ''} — {r.get('name', '')} | {r.get('place', '')} [{r['file']}]"
-    print(f'\n== Уверенные соответствия ({len(sure)} записей) ==')
-    for rid in sorted(sure, key=lambda i: (byid[i]['date'], i)):
+    print(f'\n== Уверенные соответствия ({len(sure)} записей) ==' + (' (список — с -v)' if brief and sure else ''))
+    for rid in sorted(sure, key=lambda i: (byid[i]['date'], i)) if not brief else []:
         print(head(rid))
         for e in sure[rid]:
             print(f"    {e['id']:6} {e['date']}  {e['name']}")
@@ -792,9 +816,12 @@ def main():
     ap.add_argument('--src', default='js', help='каталог с calendar-*.js (по умолчанию js)')
     ap.add_argument('-n', '--dry-run', action='store_true', help='ничего не менять в файлах')
     ap.add_argument('--zip', help='упаковать изменённые файлы в архив')
+    ap.add_argument('-v', '--verbose', action='store_true', help='вписанные записи построчно')
     ap.add_argument('--out', nargs='?', const='fill_ogps_out.txt', metavar='FILE',
                     help='дублировать отчёт в файл (UTF-8), по умолчанию fill_ogps_out.txt')
     a = ap.parse_args()
+    global VERBOSE
+    VERBOSE = a.verbose
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, 'reconfigure'):
             stream.reconfigure(errors='replace')            # кириллица и псевдографика в консоли Windows
@@ -837,7 +864,7 @@ def main():
               'список сохранится в кэш' + (' (сейчас кэш отключён: --no-cache)' if a.no_cache else ''),
               file=sys.stderr)
     sure, check, byid, nospb = discover(recs, used, pool, broadcasts, a.year)
-    report(sure, check, byid)
+    report(sure, check, byid, brief=a.apply and not a.verbose)
     report_spb(*spb_missing(nospb, recs, pool))
     mapping = {rid: build_value(byid[rid], evs) for rid, evs in sure.items()}
     if a.save:

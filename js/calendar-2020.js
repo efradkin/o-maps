@@ -86,7 +86,8 @@ let events2020 = [
         video: ['https://www.youtube.com/watch?v=qMmQMfFs87o','https://www.youtube.com/watch?v=aBaXJnM_CNM'],
         fmt: '4',
         owner: 'MULTSPORT',
-        o_site: '200119'
+        o_site: '200119',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-20/registration.html'
     },
     {
         id: 'SPB_20200119_2',
@@ -361,7 +362,8 @@ let events2020 = [
         video: 'https://www.youtube.com/watch?v=6uMl1mDAcH0',
         fmt: '6',
         owner: 'MULTSPORT',
-        o_site: '200229r'
+        o_site: '200229r',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2020/registration.html'
     },
     {
         id: 'SPB_20200301_1',
@@ -534,6 +536,15 @@ let events2020 = [
         endReg: '2020-04-09 21:30'
     },
     {
+        id: 'SPB_20200410_4',
+        date: '2020-04-10',
+        name: 'Тренировочный полигон. Юкки',
+        place: 'Юкки',
+        coord: [60.112347, 30.30233],
+        orgeo: 12549,
+        endReg: '2020-03-31 14:00'
+    },
+    {
         id: 'SPB_20200411_1',
         date: '2020-04-11',
         name: 'Онлайн-старт по трейл-ориентированию',
@@ -555,7 +566,8 @@ let events2020 = [
         place: 'ЗЕЛЕНОЕ озеро',
         type: 'ROGAINE',
         coord: [58.777988, 29.910791],
-        orgeo: 11795
+        orgeo: 11795,
+        start: 'LM'
     },
     {
         id: 'SPB_20200418_1',

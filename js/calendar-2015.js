@@ -909,6 +909,7 @@ let events2015 = [
         coord: [59.304283, 32.222488],
         name: 'Соревнования памяти Юрия Березюка',
         orgeo: 1755,
+        // reg: 'https://orgeo.ru',
         endReg: '2015-05-28 23:50',
         res: 'https://o-site.spb.ru/_races/150530_Bud/150530_res.htm',
         split: 'https://o-site.spb.ru/_races/150530_Bud/150530_split.htm',

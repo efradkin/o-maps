@@ -149,7 +149,8 @@ let events2019 = [
         video: 'https://www.youtube.com/watch?v=x6ZLxdS5nEY',
         fmt: '4',
         owner: 'MULTSPORT',
-        o_site: '190126r'
+        o_site: '190126r',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-19/registration.html'
     },
     {
         id: 'SPB_20190210_1',
@@ -232,7 +233,8 @@ let events2019 = [
         video: 'https://www.youtube.com/watch?v=vHAx6Vjk7GE',
         fmt: '6',
         owner: 'MULTSPORT',
-        o_site: '190302'
+        o_site: '190302',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2019/registration.html'
     },
     {
         id: 'SPB_20190302_2',
@@ -866,6 +868,7 @@ let events2019 = [
         start: 'RRC',
         owner: 'MULTSPORT',
         o_site: '19051819',
+        reg: 'http://www.multsport.ru/starts/canoe-rogaine-2019/registration.html',
         map: 'vuoksa_rogaine_2019',
         res: ['http://www.multsport.ru/images/rogCanoe19/rezult.htm', 'http://www.multsport.ru/starts/canoe-rogaine-2019/results.html'],
         split: 'http://www.multsport.ru/images/rogCanoe19/split.htm',
@@ -1652,6 +1655,7 @@ let events2019 = [
         fmt: '8',
         owner: 'MULTSPORT',
         o_site: '19092122',
+        reg: 'http://www.multsport.ru/starts/matrasoff-race-2019/registration.html',
         map: 'losevo_rogaine_2024'
     },
     {
@@ -1953,7 +1957,9 @@ let events2019 = [
         place: 'Токсово, Изумрудное оз',
         coord: [60.146965, 30.486351],
         orgeo: 10295,
-        endReg: '2019-10-10 12:00'
+        endReg: '2019-10-10 12:00',
+        start: 'KUZMOLOVSKY_STARTS',
+        reskeep: 220
     },
     {
         id: 'SPB_20191011_1',

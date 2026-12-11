@@ -107,6 +107,7 @@ let events2021 = [
         fmt: '4',
         owner: 'MULTSPORT',
         o_site: '210117',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-21/registration.html',
         o_gps: 8859
     },
     {
@@ -198,7 +199,8 @@ let events2021 = [
         fmt: 'маркированная трасса',
         coord: [60.113289, 30.516993],
         orgeo: 15096,
-        endReg: '2021-02-04 23:55'
+        endReg: '2021-02-04 23:55',
+        start: 'VSEV_VESTI'
     },
     {
         id: 'SPB_20210207_1',
@@ -343,6 +345,7 @@ let events2021 = [
         fmt: '6, 3',
         owner: 'MULTSPORT',
         o_site: '210228r',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2021/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 9061
     },
@@ -421,6 +424,15 @@ let events2021 = [
         map: 'orekhovo_nyrkovo_winter_2012'
     },
     {
+        id: 'SPB_20210306_2',
+        date: '2021-03-06',
+        endDate: '2021-03-07',
+        name: 'Санкт-Петербургские студенческие соревнования по спортивному ориентированию',
+        place: 'пос. Орехово',
+        type: 'SKI',
+        o_site: '210307'
+    },
+    {
         id: 'SPB_20210308_1',
         date: '2021-03-08',
         place: 'Сосновка',
@@ -484,6 +496,7 @@ let events2021 = [
         coord: [60.165051, 30.554522],
         orgeo: 16101,
         endReg: '2021-04-02 23:55',
+        start: 'VSEVOLOZHSK_WAY',
         type: 'TRAIL_O'
     },
     {
@@ -1029,6 +1042,7 @@ let events2021 = [
         fmt: '16, 8',
         owner: 'MULTSPORT',
         o_site: '210515r',
+        reg: 'http://www.multsport.ru/starts/canoe-rogaine-2021/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 9902
     },
@@ -1452,7 +1466,8 @@ let events2021 = [
         type: 'ROGAINE',
         coord: [60.358219, 29.740866],
         orgeo: 17079,
-        endReg: '2021-06-11 23:55'
+        endReg: '2021-06-11 23:55',
+        start: 'ROGAINE_110'
     },
     {
         id: 'SPB_20210614_2',
@@ -1822,6 +1837,7 @@ let events2021 = [
         fmt: '8, 4',
         owner: 'MULTSPORT',
         o_site: '210829',
+        reg: 'http://www.multsport.ru/starts/veloizol21/registration.html',
         o_gps: 10818
     },
     {
@@ -1984,6 +2000,7 @@ let events2021 = [
         fmt: 'классика',
         coord: [60.605316, 30.100992],
         orgeo: 18340,
+        start: 'LO_CHAMP',
         orgeo_live: true
     },
     {

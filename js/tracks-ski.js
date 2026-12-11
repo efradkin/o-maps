@@ -225,7 +225,7 @@ let skiTracks = [
     {
         name: 'Кавголово, УТЦ',
         link: ['https://vk.com/utclesgaft', 'https://kavgolovo.center/translation/', 'https://www.skisport.ru/forum/spb-faq/93360/', 'https://www.skisport.ru/forum/spb-faq/74903/', 'https://www.skisport.ru/forum/cross-country-routes/83370/'],
-        info: 'Учебно тренировочный центр. Самая цивильная спортивная трасса области. В т.ч. круглогодичная крытая лыжная трасса ("труба"). Освещенка, туннель...',
+        info: 'Учебно тренировочный центр. Самая цивильная освещённая спортивная трасса области. В т.ч. круглогодичная крытая лыжная трасса ("труба").',
         gpx: {
             'Основной':'tracks/ski/utc_ski_omaps.gpx',
             'Все петли':'tracks/ski/utts_ski_omaps.gpx'

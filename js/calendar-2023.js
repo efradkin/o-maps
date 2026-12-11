@@ -352,6 +352,7 @@ let events2023 = [
         place: 'Лемболово, ДОЛ Пионер',
         name: 'Февральская лыжня',
         type: 'SKI',
+        coord: [60.402588, 30.329487],
         photo: 'http://vk.com/album-154221178_291503790',
         info: 'Региональные и межмуниципальные соревнования «Февральская лыжня» Программа: 25 февраля (суббота) — «Лыжная гонка‐спринт»; 26 февраля (воскресенье) — «Лыжная гонка‐многодневная» — задержанный старт (гонка преследования) по результатам пролога 25 февраля.',
         strava: [8618271672,8624967044],
@@ -476,6 +477,7 @@ let events2023 = [
         video: ['https://www.youtube.com/watch?v=mt81oMGUZqU','https://www.youtube.com/watch?v=ZJQpTh3C26U'],
         owner: 'MULTSPORT',
         o_site: '230311',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2023/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 15220
     },
@@ -576,7 +578,8 @@ let events2023 = [
         place: 'Новоорловский парк',
         coord: [60.046753, 30.270803],
         orgeo: 27708,
-        endReg: '2023-03-31 22:00'
+        endReg: '2023-03-31 22:00',
+        start: 'PERSPEKTIVA'
     },
     {
         id: 'SPB_20230402_1',
@@ -1203,6 +1206,7 @@ let events2023 = [
         info: 'Всероссийские соревнования по рогейну на байдарках. Весенний водный рогейн 2023. Разрешено участие на SUP, байдарках, каяках.',
         owner: 'MULTSPORT',
         o_site: '230520r',
+        reg: 'http://www.multsport.ru/starts/canoe-rogaine-2023/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 16170
     },
@@ -1319,7 +1323,7 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230528/230528-RES1.pdf',
             'https://o-site.spb.ru/_races/230528/230528_res.htm'
         ],
-        split: ['https://o-site.spb.ru/_races/230528/230527_split.htm', 'http://orgeo.ru/live/#/29049/2'],
+        split: ['https://o-site.spb.ru/_races/230528/230527_split.htm', 'https://orgeo.ru/live/#/29049/2'],
         o_site: '230528',
         orgeo: 29049,
         orgeo_live: true,
@@ -1691,7 +1695,8 @@ let events2023 = [
         o_gps: 16691,
         video: 'https://www.youtube.com/watch?v=gjmh05_h6qw',
         owner: 'MULTSPORT',
-        o_site: '230617r'
+        o_site: '230617r',
+        reg: 'http://www.multsport.ru/starts/klo-kolt-23/registration.html'
     },
     {
         id: 'SPB_20230708_1',
@@ -2171,6 +2176,7 @@ let events2023 = [
         orgeo: 29512,
         orgeo_live: true,
         endReg: '2023-09-07 23:55',
+        owner: 'EGRV_SRG',
         bulletin: 'https://orgeo.ru/files/event/file/29512_6502b35d3b.pdf'
     },
     {
@@ -2240,6 +2246,7 @@ let events2023 = [
         fmt: '8, 4',
         owner: 'MULTSPORT',
         o_site: '230917v',
+        reg: 'http://www.multsport.ru/starts/veloizol23/registration.html',
         o_gps: 17288
     },
     {
@@ -2601,6 +2608,8 @@ let events2023 = [
         id: 'SPB_20231014_1',
         date: '2023-10-14',
         place: 'Выборг',
+        fmt: 'лонг',
+        coord: [60.013542, 30.415421],
         name: 'Золотая осень',
         orgeo: 28922,
         orgeo_live: true,
@@ -2975,7 +2984,8 @@ let events2023 = [
         coord: [60.179482, 30.557199],
         orgeo: 31551,
         orgeo_live: true,
-        bulletin: 'https://orgeo.ru/files/event/file/31551_0fa4a005f5.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/31551_0fa4a005f5.pdf',
+        o_gps: 17716
     },
     {
         id: 'SPB_20231104_1',

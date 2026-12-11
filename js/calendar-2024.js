@@ -121,6 +121,7 @@ let events2024 = [
         fmt: '4',
         owner: 'MULTSPORT',
         o_site: '240114r',
+        reg: 'http://www.multsport.ru/starts/winter-rogaine-24/registration.html',
         o_gps: 18172
     },
     {
@@ -239,8 +240,10 @@ let events2024 = [
         date: '2024-02-03',
         endDate: '2024-02-04',
         place: 'Токсово (ВИФК)',
+        fmt: 'спринт, классика',
         name: 'Февральская Лыжня',
         type: 'SKI',
+        coord: [60.18121, 30.556511],
         orgeo: 33335,
         orgeo_live: true,
         o_reg: [1585, 1586],
@@ -401,6 +404,7 @@ let events2024 = [
         coord: [60.008266, 30.32148],
         orgeo: 33766,
         endReg: '2024-02-23 21:00',
+        start: 'CONTROLNY_START',
         bulletin: 'https://orgeo.ru/files/event/file/33766_2989e6fb62.pdf'
     },
     {
@@ -537,6 +541,7 @@ let events2024 = [
         fmt: '6, 3',
         owner: 'MULTSPORT',
         o_site: '240317r',
+        reg: 'http://www.multsport.ru/starts/ice-trail-2024/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 18612
     },
@@ -1255,6 +1260,7 @@ let events2024 = [
         link: 'http://www.multsport.ru/starts/canoe-rogaine-2024/',
         owner: 'MULTSPORT',
         o_site: '240518r',
+        reg: 'http://www.multsport.ru/starts/canoe-rogaine-2024/registration.html',
         map: 'vuoksa_rogaine_2019',
         o_gps: 19509
     },
@@ -1888,6 +1894,7 @@ let events2024 = [
         link: 'http://www.multsport.ru/starts/klo-med-24/',
         owner: 'MULTSPORT',
         o_site: '240714r',
+        reg: 'http://www.multsport.ru/starts/klo-med-24/registration.html',
         map: 'mednoe_rogaine_2024',
         o_gps: 20047
     },
@@ -1978,6 +1985,7 @@ let events2024 = [
         info: 'Старт является 4-м этапом Кубка Ленинградской области по рогейну',
         owner: 'MULTSPORT',
         o_site: '240810r',
+        reg: 'http://www.multsport.ru/starts/klo-los-24/registration.html',
         map: 'losevo_rogaine_2024',
         o_gps: 20191
     },
@@ -2460,6 +2468,7 @@ let events2024 = [
         fmt: '8, 4',
         owner: 'MULTSPORT',
         o_site: '240929r',
+        reg: 'http://www.multsport.ru/starts/veloizol24/registration.html',
         o_gps: 20680
     },
     {
@@ -2834,6 +2843,7 @@ let events2024 = [
         res: 'https://vk.com/multsport?w=wall-8292013_9612',
         owner: 'MULTSPORT',
         o_site: '241020r',
+        reg: 'http://www.multsport.ru/starts/klo-final-24/registration.html',
         o_gps: 20892,
         map: 'shapki_KLO_2024'
     },
