@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-11T09:22:28+00:00",
+  "generated": "2026-12-11T16:22:36+00:00",
   "events": 7129,
   "size": 11850505,
-  "sha256": "827dedb1bbb949a07d76c1fd7fe79c5cc3ca6b1b8faaf120057465d3a25c97e7",
+  "sha256": "2152eb1a196b755cf1dc82335859967f9bfe8066149851ff6d8c17ccc51301db",
   "url": "spb.json",
   "datasets": [
     {
@@ -12,13 +12,13 @@
       "url": "spb.json",
       "events": 7129,
       "size": 11850505,
-      "sha256": "827dedb1bbb949a07d76c1fd7fe79c5cc3ca6b1b8faaf120057465d3a25c97e7"
+      "sha256": "2152eb1a196b755cf1dc82335859967f9bfe8066149851ff6d8c17ccc51301db"
     }
   ],
   "app": {
-    "versionCode": 8,
-    "versionName": "0.7.8",
-    "url": "https://o-maps.spb.ru/app/calendar/o-maps-calendar-0.7.8.apk",
-    "notes": "Галочки «важные», «локальные», «мои»"
+    "versionCode": 9,
+    "versionName": "0.9",
+    "url": "https://o-maps.spb.ru/app/calendar/o-maps-calendar-0.9.apk",
+    "notes": "Ссылки на O-Time и Orgeo Live"
   }
 }
