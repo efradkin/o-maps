@@ -17581,8 +17581,13 @@ let commonEvents = [
         place: 'Семинский перевал, Алтай',
         name: 'Всероссийские соревнования',
         info: 'Личные соревнования. Группы: МЖ-14, 17.',
+        orgeo: 'seminsky2026',
+        endReg: '2026-12-07 23:55',
+        bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        orgeo_live: true,
         type: 'SKI',
         fmt: 'спринт, классика, лонг',
+        coord: [51.037628, 85.594643],
         owner: 'FSOR'
     },
     {
@@ -17592,8 +17597,13 @@ let commonEvents = [
         place: 'Семинский перевал, Алтай',
         name: 'Всероссийские соревнования',
         info: 'Личные соревнования. Группы: МЖ-14, 17.',
+        orgeo: 'seminsky2026',
+        endReg: '2026-12-07 23:55',
+        bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        orgeo_live: true,
         type: 'SKI',
         fmt: 'классика, общий старт, многодневная, эстафета 2х, лонг',
+        coord: [51.037628, 85.594643],
         owner: 'FSOR'
     },
     {

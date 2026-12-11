@@ -4291,6 +4291,7 @@ let mskEvents2026 = [
         place: "Усадьба Михалково",
         orgeo: 57236,
         reg: "https://buyrun.ru/event/165",
+        res: "https://malahit-sprint.ru/events/start-2026-12-10-nochnoj-sprint-usadba-mihalkovo",
         type: "ORIENT",
         fmt: "ночная кросс-классика",
         coord: [55.842426, 37.520948],

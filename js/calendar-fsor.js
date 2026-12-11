@@ -17488,8 +17488,13 @@ let fsorEvents = [
         endDate: '2026-12-15',
         place: 'Алтай, Семинский перевал',
         name: 'Кубок России',
+        orgeo: 'seminsky2026',
+        endReg: '2026-12-07 23:55',
+        bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        orgeo_live: true,
         type: 'SKI',
         fmt: 'эстафета 2х, классика, марафон',
+        coord: [51.037628, 85.594643],
         start: 'RUS_CUP'
     },
     {
@@ -17498,8 +17503,13 @@ let fsorEvents = [
         endDate: '2026-12-23',
         place: 'Алтай, Семинский перевал',
         name: 'Чемпионат России',
+        orgeo: 'seminsky2026',
+        endReg: '2026-12-07 23:55',
+        bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        orgeo_live: true,
         type: 'SKI',
         fmt: 'масстарт, многодневная, эстафета 2х, классика, лонг-масстарт',
+        coord: [51.037628, 85.594643],
         start: 'SKI_RUS'
     },
     {
