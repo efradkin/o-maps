@@ -227,6 +227,24 @@ function processTrackLoadQueue() {
     }
 }
 
+// Выделить трек так же, как щелчок по нему: жирная линия (stroke-width 7) без
+// прозрачности. Прежний выделенный трек возвращается к обычной толщине, как в
+// обработчике click. Наведение и уход мыши выделение не снимают (см. mouseout).
+function selectTrackLayer(layer) {
+    if (!layer || typeof layer.setStyle !== 'function') {
+        return;
+    }
+    document.querySelectorAll('path.leaflet-interactive').forEach(function (pathElement) {
+        if (pathElement.getAttribute('stroke-width') === '7') {
+            pathElement.setAttribute('stroke-width', 3);
+        }
+    });
+    layer.setStyle({weight: 7, opacity: 1});
+    if (typeof layer.bringToFront === 'function') {
+        layer.bringToFront();
+    }
+}
+
 function locateTrack(t) {
     const path = getFirstTrack(t);
     if (!path) {
@@ -234,6 +252,7 @@ function locateTrack(t) {
     }
     if (t.layer) {
         map.fitBounds(t.layer.getBounds());
+        selectTrackLayer(t.layer);
         return;
     }
 
@@ -303,6 +322,7 @@ function loadTrack(t, path) {
                 if (trackLocatePaths.has(path)) {
                     trackLocatePaths.delete(path);
                     map.fitBounds(gpxLayer.getBounds());
+                    selectTrackLayer(gpxLayer);
                 }
 
                 gpxLayer.on('mouseover', function (e) {
@@ -332,9 +352,11 @@ function loadTrack(t, path) {
                     target.setAttribute('stroke-width', width === '6' || width === '3' ? 7 : 6);
                 });
 
+                // трек из адреса (?track=, ?onlytrack= — и переход из поиска): показать и выделить
                 if (!trackUrlLocated && isTrackForParam(t, TRACK_NAME_PARAM)) {
                     trackUrlLocated = true;
                     map.fitBounds(gpxLayer.getBounds());
+                    selectTrackLayer(gpxLayer);
                 }
             }
             finishRequest();
