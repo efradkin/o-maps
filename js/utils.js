@@ -1883,7 +1883,7 @@ function hideMap(map, url, isHidden, name, year) {
     map.eachLayer(function(layer){
         if (isHidden) {
             if (layer._url && layer._url.includes(OLIVE_IMAGE_URL) &&
-                (layer.options.alt === name) && (layer._popup._content.includes(`(${year})`))) {
+                (layer.options.alt === name) && layer.mapPopupHtml && layer.mapPopupHtml().includes(`(${year})`)) {
                 layer.removeFrom(map);
                 layer.hiddenMap = true;
                 hideMapOutline(layer);

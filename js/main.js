@@ -1959,9 +1959,13 @@ function buildMap(m) {
         m.area = getMapArea(latLngs);
     }
 
-    // map popup
-    const popup = buildMapPopup(m);
-    imgLayer.bindPopup(popup, {maxWidth: popupWidth});
+    // map popup: строится при первом открытии, а не сразу. Попап ищет старты
+    // карты (findEventsForMap), и для всех карт разом это секунды загрузки -
+    // особенно на страницах без карты (map.html, event.html, таблицы), где
+    // loadMaps() строит все карты сразу.
+    let popupHtml = null;
+    imgLayer.mapPopupHtml = () => popupHtml ?? (popupHtml = buildMapPopup(m));
+    imgLayer.bindPopup(() => imgLayer.mapPopupHtml(), {maxWidth: popupWidth});
     imgLayer.on('mouseover', function (e) {
         if (!editMode && enablePopup) {
             this.openPopup();
