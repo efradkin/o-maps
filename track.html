@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/font-awesome.min.css">
     <link rel="stylesheet" href="css/main.css?v=36"/>
     <link rel="stylesheet" href="css/theme.css?v=36"/>
+    <link rel="stylesheet" href="css/track-profile.css?v=1"/>
     <script src="js/theme-toggle.js?v=81"></script>
 
     <meta property="og:title" content="Маршрут на O-Maps">
@@ -61,6 +62,7 @@
                     <div class="col-md-9">
                         <br />
                         <p id="track_info"></p>
+                        <div id="track_profile" class="track-profile track-profile--page" style="display: none"></div>
                         <p><span id="track_owner" class="value_place">Владельцы: <span/></span></p>
                         <p><span id="track_starts" class="value_place"><b>Старты на маршруте:</b><br /> <span/></span></p>
                         <p id="track_no_starts" style="display: none">Стартов на этом маршруте в календаре O-Maps пока нет.</p>
@@ -252,6 +254,7 @@
     <script>
         writeWelcomeButton();
     </script>
+    <script src="js/track-profile.js?v=1"></script>
     <script src="js/track-info.js?v=81"></script>
 
     <script src="js/ext/bootstrap.min.js"></script>

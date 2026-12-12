@@ -272,6 +272,65 @@ function locateTrack(t) {
     processTrackLoadQueue();
 }
 
+// Параметры слоя GPX маршрута: цвет по виду (на карте лыжных трасс - по
+// ski_kind), своя панель на карте лыжных трасс. Общие для основного трека
+// и вариантов, которые показывает профиль рельефа (track-profile.js).
+function getTrackLayerOptions(t) {
+    const skiPage = typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE;
+    const skiKindColors = {
+        SKATE_ROUTE: '#0004ff',
+        CLASSIC_ROUTE: '#1797ff',
+        FICKLE_ROUTE: '#6244ad',
+        FURROW: '#2e8c9d',
+        WALKWAY: '#205050'
+    };
+    const typeColor = t.type ? color[t.type[0]] : 'brown';
+    return {
+        async: true,
+        display_wpt: false,
+        color: (skiPage && t.ski_kind) ? (skiKindColors[t.ski_kind] || typeColor) : typeColor,
+        pane: skiPage ? 'skiTracksPane' : 'overlayPane',
+        opacity: .7,
+        weight: 3
+    };
+}
+
+// Попап, рельеф и подсветка загруженного слоя трека t - и основного, и
+// варианта из вкладки профиля рельефа (track-profile.js).
+function setupTrackLayer(t, gpxLayer) {
+    gpxLayer.bindPopup(buildTrackPopup(t, gpxLayer), {maxWidth: popupWidth});
+    if (typeof attachTrackProfilePopup === 'function') {
+        attachTrackProfilePopup(t, gpxLayer);
+    }
+
+    gpxLayer.on('mouseover', function (e) {
+        if (e.target._trackVariantHidden) return;
+        let target = e.originalEvent.target;
+        let width = target.getAttribute('stroke-width');
+        if (width !== '7') {
+            e.target.setStyle({weight: 6, opacity: 1});
+        }
+    });
+    gpxLayer.on('mouseout', function (e) {
+        if (e.target._trackVariantHidden) return;
+        let target = e.originalEvent.target;
+        let width = target.getAttribute('stroke-width');
+        if (width !== '7') {
+            e.target.setStyle({weight: 3, opacity: .7});
+        }
+    });
+    gpxLayer.on('click', function (e) {
+        let target = e.originalEvent.target;
+        document.querySelectorAll("path.leaflet-interactive").forEach(function (pathElement) {
+            if (pathElement !== target && pathElement.getAttribute('stroke-width') === '7') {
+                pathElement.setAttribute('stroke-width', 3);
+            }
+        });
+        let width = target.getAttribute('stroke-width');
+        target.setAttribute('stroke-width', width === '6' || width === '3' ? 7 : 6);
+    });
+}
+
 function loadTrack(t, path) {
     let requestFinished = false;
     let layerAdded = false;
@@ -288,69 +347,19 @@ function loadTrack(t, path) {
     };
 
     try {
-        const skiKindColors = {
-            SKATE_ROUTE: '#0004ff',
-            CLASSIC_ROUTE: '#1797ff',
-            FICKLE_ROUTE: '#6244ad',
-            FURROW: '#2e8c9d',
-            WALKWAY: '#205050'
-        };
-        const trackColor = (typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE && t.ski_kind)
-            ? (skiKindColors[t.ski_kind] || (t.type ? color[t.type[0]] : 'brown'))
-            : (t.type ? color[t.type[0]] : 'brown');
-
-        const gpxLayer = new L.GPX(path, {
-            async: true,
-            display_wpt: false,
-            color: trackColor,
-            pane: (typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE) ? 'skiTracksPane' : 'overlayPane',
-            opacity: .7,
-            weight: 3
-        });
+        const gpxLayer = new L.GPX(path, getTrackLayerOptions(t));
 
         gpxLayer.on('loaded', function () {
             if (!layerAdded) {
                 layerAdded = true;
                 trackLoadedPaths.add(path);
-                const popupText = buildTrackPopup(t, gpxLayer);
-                gpxLayer.bindPopup(popupText, {maxWidth: popupWidth});
-                if (typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE &&
-                    typeof attachSkiTrackProfilePopup === 'function') {
-                    attachSkiTrackProfilePopup(t, gpxLayer);
-                }
+                setupTrackLayer(t, gpxLayer);
                 allocateMap(t, gpxLayer);
                 if (trackLocatePaths.has(path)) {
                     trackLocatePaths.delete(path);
                     map.fitBounds(gpxLayer.getBounds());
                     selectTrackLayer(gpxLayer);
                 }
-
-                gpxLayer.on('mouseover', function (e) {
-                    if (e.target._skiProfileVariantHidden) return;
-                    let target = e.originalEvent.target;
-                    let width = target.getAttribute('stroke-width');
-                    if (width !== '7') {
-                        e.target.setStyle({weight: 6, opacity: 1});
-                    }
-                });
-                gpxLayer.on('mouseout', function (e) {
-                    if (e.target._skiProfileVariantHidden) return;
-                    let target = e.originalEvent.target;
-                    let width = target.getAttribute('stroke-width');
-                    if (width !== '7') {
-                        e.target.setStyle({weight: 3, opacity: .7});
-                    }
-                });
-                gpxLayer.on('click', function (e) {
-                    let target = e.originalEvent.target;
-                    document.querySelectorAll("path.leaflet-interactive").forEach(function (pathElement) {
-                        if (pathElement !== target && pathElement.getAttribute('stroke-width') === '7') {
-                            pathElement.setAttribute('stroke-width', 3);
-                        }
-                    });
-                    let width = target.getAttribute('stroke-width');
-                    target.setAttribute('stroke-width', width === '6' || width === '3' ? 7 : 6);
-                });
 
                 // трек из адреса (?track=, ?onlytrack= — и переход из поиска): показать и выделить
                 if (!trackUrlLocated && isTrackForParam(t, TRACK_NAME_PARAM)) {

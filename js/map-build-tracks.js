@@ -156,6 +156,22 @@ function processTrackMap(m, layer, group) {
     layer.addTo(group);
 }
 
+// Слой варианта маршрута (другой GPX из вкладки профиля рельефа,
+// track-profile.js) - в те же группы, что и основной трек.
+function addTrackVariantLayer(m, layer) {
+    const groups = {RUN: runGroup, VELO: veloGroup, WATER: waterGroup, SKI: skiGroup, WALK: walkGroup};
+    let added = false;
+    for (const type of asList(m.type)) {
+        if (groups[type]) {
+            layer.addTo(groups[type]);
+            added = true;
+        }
+    }
+    if (!added && map) {
+        layer.addTo(map);
+    }
+}
+
 function isMapAcceptable(m) {
     return m.type && m.type.includes('ROGAINE') && !m.hidden;
 }

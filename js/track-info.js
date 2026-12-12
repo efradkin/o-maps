@@ -7,7 +7,7 @@
  * любого GPX маршрута (isTrackForParam).
  *
  * Показывает: название, виды, картинку, описание и сведения маршрута,
- * ссылки на GPX, и все старты календаря на маршруте (поле track), от новых
+ * ссылки на GPX, рельеф (track-profile.js, если есть профиль) и все старты календаря на маршруте (поле track), от новых
  * к старым, — в том же виде, что старты на map.html.
  */
 
@@ -57,6 +57,9 @@ function renderTrackInfo(t) {
     document.querySelector('#track_logo img').src = trackPicture(t);
 
     document.getElementById('track_info').innerHTML = buildTrackPageInfo(t, id, mapUrl);
+
+    // рельеф - если для GPX маршрута есть файл профиля
+    showTrackPageProfile(t);
 
     // владельцы
     if (t.owner) {
@@ -133,6 +136,22 @@ function buildTrackPageInfo(t, id, mapUrl) {
     const pageUrl = location.origin + location.pathname + '?track=' + encodeURIComponent(id);
     info += `<br />Поделиться <a href="${pageUrl}">ссылкой</a> на маршрут: <a href="#" onclick="copyToClipboard(${jsArg(pageUrl)}); return false;"><img src="./images/copy.png" alt="Copy" title="Copy" style="margin-bottom: -3px;" /></a>`;
     return info;
+}
+
+// Блок «Рельеф» (track-profile.js), как в попапе трассы на карте лыжных трасс.
+// Показывается, только если профиль первого GPX загрузился.
+function showTrackPageProfile(t) {
+    if (typeof initTrackProfile !== 'function') return;
+    const sources = getTrackProfileSources(t);
+    const url = sources.length && getTrackProfileUrl(sources[0].path);
+    if (!url) return;
+    fetchTrackProfile(url)
+        .then(() => {
+            const container = document.getElementById('track_profile');
+            container.style.display = 'block';
+            initTrackProfile(container, t);
+        })
+        .catch(() => {}); // профиля нет - блока нет
 }
 
 // Длина: из поля length (км) или по первому GPX.
