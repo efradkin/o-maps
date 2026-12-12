@@ -242,7 +242,8 @@
                 // console.log(t.region)
                 name = regions[t.region].name + ', ' + name;
             }
-            result += '<b><a href="' + trackLink(getFirstTrack(t), true) + '">' + name + '<a/></b>';
+            result += '<b><a href="' + trackLink(getFirstTrack(t), true) + '">' + name + '</a></b>';
+            result += buildTrackInfo(getTrackId(t));
             return result;
         }
 

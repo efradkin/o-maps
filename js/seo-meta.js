@@ -7,12 +7,14 @@
  * "Страница является копией. Канонический вариант не выбран пользователем".
  *
  * Своё содержимое есть только у двух видов адресов:
- *   map-info.html?map=X и map-info-kkm.html?map=X — страница одной карты;
+ *   map.html?map=X и map-kkm.html?map=X — страница одной карты;
  *   start.html?start=X и start-details.html?start=X — страница многодневки
  *     или серии стартов (starts.js), компактная и подробная;
  *   sheet-all.html?author=X — сводная таблица карт одного автора;
  *   event.html?id=X — страница одного события календаря (title и
- *     description ставит сам js/event.js).
+ *     description ставит сам js/event.js);
+ *   track.html?track=X — страница одного маршрута (title и
+ *     description ставит сам js/track-info.js).
  * Всё остальное (фильтрация, центрирование общей карты, режимы показа) —
  * варианты одной и той же страницы.
  *
@@ -21,7 +23,7 @@
  *      - значимый параметр этой страницы есть -> canonical на адрес с ним
  *        (технические и фильтрующие параметры отбрасываются);
  *      - значимого нет -> canonical на страницу без параметров.
- *   2) title/description для map-info*.html — на DOMContentLoaded, через
+ *   2) title/description для map.html и map-kkm.html — на DOMContentLoaded, через
  *      getMapForName(). Если функции нет или карта не найдена, страница
  *      остаётся как есть.
  *
@@ -34,12 +36,13 @@
     // Параметры, задающие самостоятельную страницу, по именам файлов.
     // Страницы, которых здесь нет, канонизируются на адрес без параметров.
     var SIGNIFICANT_BY_PAGE = {
-        'map-info.html': ['map'],
-        'map-info-kkm.html': ['map'],
+        'map.html': ['map'],
+        'map-kkm.html': ['map'],
         'start.html': ['start'],
         'start-details.html': ['start'],
         'sheet-all.html': ['author'],
-        'event.html': ['id']
+        'event.html': ['id'],
+        'track.html': ['track']
     };
 
     // Страница автора: канонической считается сводная таблица по всем
@@ -47,7 +50,7 @@
     var AUTHOR_PAGE = 'sheet-all.html';
 
     // Страницы, где имеет смысл подставлять название карты в title.
-    var MAP_INFO_PAGES = ['map-info.html', 'map-info-kkm.html'];
+    var MAP_INFO_PAGES = ['map.html', 'map-kkm.html'];
 
     var SUFFIX = ' — O-Maps';
 
@@ -163,17 +166,17 @@
     }
 
     // getMapForName() ищет карту по вхождению имени в url, поэтому
-    // map-info.html?map=kuznechnoe показывает карту kuznechnoe_city и т.п.
+    // map.html?map=kuznechnoe показывает карту kuznechnoe_city и т.п.
     // Canonical ведёт на адрес с полным именем найденной карты, а для карт
-    // KKM на map-info.html - на map-info-kkm.html, куда страница сама
-    // переходит (условие то же, что в map-info.html).
+    // KKM на map.html - на map-kkm.html, куда страница сама
+    // переходит (условие то же, что в map.html).
     function applyMapCanonical(name, map) {
         if (!map.url || typeof extractFileName !== 'function') return;
         var real = extractFileName(map.url);
         if (!real) return;
         var page = pageName();
-        if (page === 'map-info.html' && ('KKM' === map.start || map.url.indexOf('KKM') !== -1)) {
-            page = 'map-info-kkm.html';
+        if (page === 'map.html' && ('KKM' === map.start || map.url.indexOf('KKM') !== -1)) {
+            page = 'map-kkm.html';
         }
         if (real !== name || page !== pageName()) {
             setCanonical(window.location.origin + '/' + page + '?map=' + encodeURIComponent(real));

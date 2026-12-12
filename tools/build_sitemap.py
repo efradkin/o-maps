@@ -13,7 +13,7 @@ build_sitemap.py — генерирует sitemap.xml и robots.txt в корн�
   * event.html?id=<КОД> для каждого события календаря: коды берутся из
     поля id записей в файлах js/calendar-*.js, которые подключает
     event.html (закомментированные записи не учитываются).
-  * map-info.html?map=<ИМЯ> и map-info-kkm.html?map=<ИМЯ> для карт,
+  * map.html?map=<ИМЯ> и map-kkm.html?map=<ИМЯ> для карт,
     которые реально подключены на страницах информации о карте;
   * sheet-all.html?author=<КОД> для авторов из js/authors.js,
     упомянутых в каталоге карт.
@@ -61,8 +61,8 @@ SCAN_DIRS = ["", "help", "integration", "history"]
 # Служебные страницы и шаблоны, которым нужен параметр (без него пустые).
 EXCLUDE = {
     "theme-preview.html",
-    "map-info.html",
-    "map-info-kkm.html",
+    "map.html",
+    "map-kkm.html",
     "start.html",
     "start-details.html",
     "event.html",
@@ -75,7 +75,7 @@ EVENT_PAGE = "event.html"
 # Символы, которые encodeURIComponent() не кодирует (как eventPageUrl() в utils.js).
 EVENT_ID_SAFE = "-_.!~*'()"
 # Канонические страницы отдельных карт и авторов (js/seo-meta.js).
-MAP_INFO_PAGES = ("map-info.html", "map-info-kkm.html")
+MAP_INFO_PAGES = ("map.html", "map-kkm.html")
 AUTHOR_PAGE = "sheet-all.html"
 
 DISALLOW = [
@@ -100,7 +100,7 @@ CLEAN_PARAMS = [
     "tab",
 ]
 # map, start, author и id в Clean-param не добавляются: это адреса
-# самостоятельных страниц (map-info*.html, start.html, start-details.html,
+# самостоятельных страниц (map.html, map-kkm.html, start.html, start-details.html,
 # sheet-all.html, event.html) — см. SIGNIFICANT_BY_PAGE в js/seo-meta.js.
 START_RE = re.compile(r"start\.html\?start=([A-Za-z0-9_]+)")
 NOINDEX_RE = re.compile(
@@ -322,7 +322,7 @@ def map_records(text):
 
 
 def collect_map_and_author_urls(src):
-    """Только реальные карты, подключённые к map-info*.html, и авторы этих карт."""
+    """Только реальные карты, подключённые к map.html и map-kkm.html, и авторы этих карт."""
     sources = set()
     for page in MAP_INFO_PAGES:
         path = os.path.join(src, page)

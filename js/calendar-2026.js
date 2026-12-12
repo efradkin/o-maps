@@ -4550,6 +4550,7 @@ let events2026 = [
         coord: [60.232857, 29.660374],
         orgeo: 57369,
         orgeo_live: true,
+        res: 'https://t.me/whitenightesspb/990',
         endReg: '2026-12-11 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf',
         map: 'pukhtolova_gora_2023',

@@ -277,7 +277,7 @@
             `;
             row = row.replace('#map_img_src', mapImageUrl(m));
             row = row.replace('#map_href', m.link);
-            row = row.replace('#map_link', 'map-info.html?map=' + getMapName(m));
+            row = row.replace('#map_link', 'map.html?map=' + getMapName(m));
             //row = row.replace('#map_month', date.getMonth() + 1);
             const mapTitle = `${strt.short}: ${startYear(m, events) ?? year(m)} - ${m.name}`;
             row = row.replaceAll('#map_title', mapTitle);

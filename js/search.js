@@ -342,7 +342,7 @@
         const caption = [name, mapYears(rec)].filter(Boolean).join(', ');
         const region = mapRegion(rec);
         return `<div class="start-map-box search-map-box">` +
-            `<a href="map-info.html?map=${encodeURIComponent(key)}">` +
+            `<a href="map.html?map=${encodeURIComponent(key)}">` +
             `<img src="${esc(img)}" alt="${esc(caption)}" title="${esc(caption + (region ? ' · ' + region : ''))}" loading="lazy" /></a>` +
             `<div class="start-map-box-description">${hl(name)}${mapYears(rec) ? ', ' + mapYears(rec) : ''}</div>` +
             (region ? `<div class="search-meta">${esc(region)}</div>` : '') +
@@ -354,7 +354,7 @@
         const extra = [mapRegion(rec), typesHtml(types)].filter(Boolean);
         return `<li class="search-map">` +
             `<span class="search-date">${esc(mapYears(rec)) || '—'}</span> ` +
-            `<a href="map-info.html?map=${encodeURIComponent(key)}">${hl(name)}</a>` +
+            `<a href="map.html?map=${encodeURIComponent(key)}">${hl(name)}</a>` +
             (extra.length ? ` <span class="search-meta">· ${extra.join(' · ')}</span>` : '') +
             `</li>`;
     }

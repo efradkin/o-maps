@@ -3,7 +3,7 @@
 install_seo_meta.py — подключает js/seo-meta.js во все страницы сайта.
 
 Тег вставляется последней строкой перед </body> — там, где уже подключены
-utils.js и файлы данных (main.js, sheet.js, map-info.js и т. п.), то есть
+utils.js и файлы данных (main.js, sheet.js, map.js и т. п.), то есть
 к моменту DOMContentLoaded getMapForName() и authors уже доступны.
 
 Обрабатываются *.html в корне, help/ и integration/ (без рекурсии).

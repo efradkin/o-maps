@@ -115,7 +115,7 @@ def main():
             href = re.search(r'href="([^"]+)"', a.group(1))
             if not href:
                 continue
-            key = re.search(r'(?:event\.html\?id=|map-info\.html\?map=)([^"&#]+)', href.group(1))
+            key = re.search(r'(?:event\.html\?id=|(?<![\w-])map\.html\?map=)([^"&#]+)', href.group(1))
             if not key or key.group(1) not in link_points:
                 continue
             pid = link_points[key.group(1)]

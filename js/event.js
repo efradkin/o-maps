@@ -11,7 +11,7 @@
  * ведёт в московский календарь и на moscow.html и т.д.
  *
  * Показывается то же, что в карточке календаря, но крупно и с подписями:
- *   шапка — логотип (как на map-info), дата, место, вид и формат, серия, статус
+ *   шапка — логотип (как на map.html), дата, место, вид и формат, серия, статус
  *           (через N дней / идёт / состоялось / отменено), срок приёма
  *           заявок (endReg) с бейджем «осталось …», кнопки действий
  *           (регистрация, сайт, в свой календарь .ics, «мой старт», поделиться);
@@ -289,6 +289,7 @@
         }
         if (evt.track) {
             links.push(`<a href="${getEventTrackUrl(evt)}" title="Трек на O-Maps">🚸</a>`);
+            links.push(`<a href="${trackInfoUrl(asList(evt.track)[0])}" title="Маршрут и все старты на нём">🔗</a>`);
         }
         return links.join(' ');
     }
@@ -328,7 +329,7 @@
         return 'до ' + when + badge(icon + endRegLeftText(st.left), cls + ' end-reg');
     }
 
-    // Шапка - как на map-info: логотип слева (col-md-3), сведения справа.
+    // Шапка - как на map.html: логотип слева (col-md-3), сведения справа.
     function buildHero(evt, ctx) {
         const logos = logoList(evt);
 
@@ -567,7 +568,7 @@
                 return { body: infoRow('', htmlEscape(name)), preview: null };
             }
             const page = mapPageFor(m, ctx.mapPage);
-            const infoHref = 'map-info.html?map=' + encodeURIComponent(name);
+            const infoHref = 'map.html?map=' + encodeURIComponent(name);
             const preview = (!isMapHidden(m) && m.url) ? { href: infoHref, m: m } : null;
             let html = infoRow('', `<a href="${infoHref}" target="_self">${stripTags(mapTitle(m, false, false))}</a> ` +
                 `<a href="${page}?calendar&map=${encodeURIComponent(name)}" title="Карта на O-Maps">🗺️</a>` +

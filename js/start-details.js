@@ -8,7 +8,7 @@
  * оформленные последовательностью секций в стиле справки (help-body section):
  *   «События» - по секции на каждую запись календаря со всей информацией о ней;
  *   «Карты»   - по секции на карту: превью (ссылка на полноразмер) и описание,
- *               как на map-info.html, но без вкладок;
+ *               как на map.html, но без вкладок;
  *   «Плакаты» - плакаты карт (поле poster), крупным превью; вкладка видна,
  *               только если у карт списка есть ссылки на плакаты;
  *   «Документы» - записи historyDocs (history-docs.js) с этим стартом;
@@ -133,9 +133,9 @@ function mapSectionId(mapName) {
     return 'map_' + mapName;
 }
 
-// Ссылка на карту: на её секцию на этой странице, если она тут есть, иначе на map-info.
+// Ссылка на карту: на её секцию на этой странице, если она тут есть, иначе на map.html.
 function startDetailsMapHref(mapName) {
-    return startDetailsMapNames.has(mapName) ? '#' + mapSectionId(mapName) : 'map-info.html?map=' + mapName;
+    return startDetailsMapNames.has(mapName) ? '#' + mapSectionId(mapName) : 'map.html?map=' + mapName;
 }
 
 function startDetailsEventId(evt, idx) {
@@ -339,7 +339,7 @@ function renderStartEvents() {
 
 function buildStartMapSection(m) {
     const name = getMapName(m);
-    const events = findEventsForMap(m, true); // как на map-info: все старты на карте
+    const events = findEventsForMap(m, true); // как на map.html: все старты на карте
 
     let html = '';
     const hidden = isMapHidden(m);
@@ -349,7 +349,7 @@ function buildStartMapSection(m) {
     }
 
     const types = getTypesList(m);
-    html += `<h3>🗺️ <a href="map-info.html?map=${name}">${startMapTitle(m, events)}</a>` +
+    html += `<h3>🗺️ <a href="map.html?map=${name}">${startMapTitle(m, events)}</a>` +
         (types ? ` <small class="start-map-types">${types}</small>` : '') + `</h3>`;
 
     let info = m.info ?? '';

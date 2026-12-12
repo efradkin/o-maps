@@ -372,11 +372,11 @@ function buildInfo(m, cal, events) {
                     if (count > 1) {
                         maps += ', ';
                     }
-                    maps += `<a href="map-info.html?map=${m}">[${count++}]</a>`;
+                    maps += `<a href="map.html?map=${m}">[${count++}]</a>`;
                 }
                 result += ` Карты: ${maps}.`;
             } else {
-                result += ` Карту можно посмотреть <a href="map-info.html?map=${map}">тут</a>.`;
+                result += ` Карту можно посмотреть <a href="map.html?map=${map}">тут</a>.`;
             }
         }
         result += buildPublish(m);

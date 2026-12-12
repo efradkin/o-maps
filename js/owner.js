@@ -102,9 +102,9 @@
             const name = getMapName(m);
             const title = htmlEscape(`${year(m) ?? ''} - ${m.name}`.replace(/^ - /, ''));
             const img = isMapHidden(m) || !m.url ? '' :
-                `<a href="map-info.html?map=${encodeURIComponent(name)}" target="_self"><img src="${htmlEscape(mapImageUrl(m))}" title="${title}" loading="lazy" /></a>`;
+                `<a href="map.html?map=${encodeURIComponent(name)}" target="_self"><img src="${htmlEscape(mapImageUrl(m))}" title="${title}" loading="lazy" /></a>`;
             return `<div class="row"><div class="start-map-box align-items-center d-flex justify-content-center"><div>${img}` +
-                `<div class="start-map-box-description"><a href="map-info.html?map=${encodeURIComponent(name)}" target="_self">${title}</a></div></div></div></div>`;
+                `<div class="start-map-box-description"><a href="map.html?map=${encodeURIComponent(name)}" target="_self">${title}</a></div></div></div></div>`;
         }).join('');
         return infoSection('ow_maps', maps.length > 1 ? `Карты (${maps.length})` : 'Карта', `<div class="start-maps-wrapper">${tiles}</div>`);
     }

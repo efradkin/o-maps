@@ -719,24 +719,7 @@ function buildTrackPopup(t, gpxLayer) {
     result += '<div class="popup-header popup-right-header">' + markir + typesList + '</div>';
 
     // картинка
-    let pic;
-    const logos = logoList(t);
-    if (t.logo) {
-        pic = './logo/' + t.logo;
-    } else if (t.pic) {
-        pic = t.pic;
-    } else if (logos.length > 0) {
-        pic = './logo/' + logos[0];
-    } else if (t.pics) {
-        let number = 1;
-        if (t.pics.length > 2) {
-            number = t.pics[2];
-        }
-        pic = `./tracks/${t.pics[0]}/pic_${number}.webp`;
-    } else {
-        pic = './logo/o-maps.webp';
-    }
-    result += '<img src="' + pic + '" alt="Лого" class="popup-logo" /><div class="popup-text">';
+    result += '<img src="' + trackPicture(t) + '" alt="Лого" class="popup-logo" /><div class="popup-text">';
 
     // имя, ссылка, год и длина трека
     result += '<b>';
@@ -749,6 +732,9 @@ function buildTrackPopup(t, gpxLayer) {
         let len = gpxLayer._humanLen(gpxLayer.len);
         result += ' (' + len + ')';
     }
+    // ссылка на страничку маршрута
+    const trackId = getTrackId(t);
+    result += buildTrackInfo(trackId);
     result += '</b> ';
     result += buildTrackDownloadLinks(t);
     result += '<hr />';
@@ -801,6 +787,9 @@ function buildTrackPopup(t, gpxLayer) {
     if (info) {
         result += info;
     }
+
+    // последние гонки на маршруте (поле track в календаре)
+    result += buildTrackEventsDescription(trackId, findEventsForTrack(t), info);
 
     let trackLinkUrl = trackLink(firstTrack, false);
     let copyCick = 'onclick="copyToClipboard(\'' + trackLinkUrl + '\'); return false;"';
@@ -2435,11 +2424,25 @@ function buildMapEventsDescription(m, events) {
             }
         }
         if (idx > 4) {
-            const mapInfoLink = './map-info.html?map=' + extractFileName(m.url);
+            const mapInfoLink = './map.html?map=' + extractFileName(m.url);
             result += `...${buildOneLink(mapInfoLink, "полный список стартов.")} <br />`;
         }
     }
     return result;
+}
+
+// Последние 3 старта маршрута для его попапа, как у карты (buildMapEventsDescription).
+function buildTrackEventsDescription(trackId, events, before) {
+    if (!events || !events.length) {
+        return '';
+    }
+    let result = before ? '<br />' : '';
+    result += '<b>Старты на маршруте:</b><br />';
+    const lines = events.slice(0, 3).map(e => buildEventDescription(e));
+    if (events.length > 3) {
+        lines.push('...' + buildOneLink(trackInfoUrl(trackId), 'полный список стартов.'));
+    }
+    return result + lines.join('<br />');
 }
 
 function buildEventDescription(e, withPlanner) {

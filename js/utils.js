@@ -1124,7 +1124,8 @@ function mapLink(url, m) { // m - for region
         }
     }
     let pathname = location.pathname;
-    if ((pathname.includes('map-info') || pathname.includes('maps-on-store')) && !region) {
+    const pageFile = pathname.substring(pathname.lastIndexOf('/') + 1);
+    if ((pageFile === 'map.html' || pageFile === 'map-kkm.html' || pathname.includes('maps-on-store')) && !region) {
         region = 'spb';
     }
     else if (pathname.includes('sheet-orders')) {
@@ -1176,6 +1177,86 @@ function isTrackForParam(t, param) {
 function getEventTrackUrl(event) {
     const page = asList(event.type).includes('SK_RACE') ? 'ski-tracks.html' : 'tracks.html';
     return `${page}?track=${encodeURIComponent(event.track)}&calendar`;
+}
+
+// Картинка маршрута для попапа и страницы маршрута: лого, своя картинка,
+// лого серии, первая из картинок маршрута или лого O-Maps.
+function trackPicture(t) {
+    const logos = logoList(t);
+    if (t.logo) {
+        return './logo/' + t.logo;
+    } else if (t.pic) {
+        return t.pic;
+    } else if (logos.length > 0) {
+        return './logo/' + logos[0];
+    } else if (t.pics) {
+        const number = t.pics.length > 2 ? t.pics[2] : 1;
+        return `./tracks/${t.pics[0]}/pic_${number}.webp`;
+    }
+    return './logo/o-maps.webp';
+}
+
+// Маршрут (из tracks.js, tracks-run.js, tracks-ski.js) по его ID - как
+// параметр track. Ищется среди oTracks (main.js) или всех загруженных списков.
+function getTrackForId(id) {
+    if (!id) {
+        return null;
+    }
+    let list = (typeof oTracks !== 'undefined' && oTracks.length) ? oTracks : [
+        ...(typeof runTracks !== 'undefined' ? runTracks : []),
+        ...(typeof skiTracks !== 'undefined' ? skiTracks : []),
+        ...(typeof tracks !== 'undefined' ? tracks : []),
+    ];
+    return list.find(t => isTrackForParam(t, id)) ?? null;
+}
+
+// ID маршрута для ссылок: по его первому GPX.
+function getTrackId(t) {
+    const first = getFirstTrack(t);
+    return typeof first === 'string' ? gpxTrackId(first) : '';
+}
+
+// Страница маршрута со всеми его гонками.
+function trackInfoUrl(id) {
+    return 'track.html?track=' + encodeURIComponent(id);
+}
+
+// Значок-ссылка на страницу маршрута (как buildMapInfo для карт).
+function buildTrackInfo(id) {
+    if (!id) {
+        return '';
+    }
+    return ` <a class="map-info-link" href="${trackInfoUrl(id)}" title="Информация о маршруте">🔗</a>`;
+}
+
+// Все события календаря, проходившие на маршруте t (поле track), - от новых
+// к старым. Берутся из oEvents страницы. Совпадение - как в isTrackForParam:
+// ID любого GPX маршрута (или имя файла целиком).
+let TRACK_EVENTS_INDEX = null; // ID -> события, строится один раз
+function findEventsForTrack(t) {
+    if (!t || !t.gpx || typeof oEvents === 'undefined') {
+        return [];
+    }
+    if (!TRACK_EVENTS_INDEX) {
+        TRACK_EVENTS_INDEX = new Map();
+        for (const e of oEvents) {
+            for (const id of asList(e.track)) {
+                if (!TRACK_EVENTS_INDEX.has(id)) TRACK_EVENTS_INDEX.set(id, []);
+                TRACK_EVENTS_INDEX.get(id).push(e);
+            }
+        }
+    }
+    const result = new Set();
+    const paths = isObject(t.gpx) ? Object.values(t.gpx) : [t.gpx];
+    for (const p of paths) {
+        if (typeof p !== 'string') continue;
+        for (const id of [gpxTrackId(p), extractFileName(p)]) {
+            (TRACK_EVENTS_INDEX.get(id) ?? []).forEach(e => result.add(e));
+        }
+    }
+    const list = [...result];
+    sortEvents(list);
+    return list;
 }
 
 function buildEventTrackLink(event, content) {
@@ -3542,12 +3623,12 @@ function createPlaceMiniMap(el, logPrefix) {
 }
 
 function buildMapInfo(url) {
-    const mapInfoLink = './map-info.html?map=' + extractFileName(url);
+    const mapInfoLink = './map.html?map=' + extractFileName(url);
     return ` <a class="map-info-link" href="${mapInfoLink}" title="Информация о карте">🔗</a>`;
 }
 
 // Ссылки на результаты карты m (поле results) и её страницу на O-Site (o_site) -
-// продолжение описания карты на map-info.html и start-details.html.
+// продолжение описания карты на map.html и start-details.html.
 function buildMapResultsLinks(m) {
     let html = '';
     if (m.results) {
@@ -4186,7 +4267,7 @@ function initHistoryPlacesMap(places, options = {}) {
             rows.push(`<li><a href="${root}event.html?id=${encodeURIComponent(id)}">${year ?? '—'}</a> ${icons}${htmlEscape(name)}</li>`);
         }
         for (const [file, year, name] of p.maps || []) {
-            rows.push(`<li><a href="${root}map-info.html?map=${encodeURIComponent(file)}">карта${year ? ' ' + year : ''}</a> ${htmlEscape(name)}</li>`);
+            rows.push(`<li><a href="${root}map.html?map=${encodeURIComponent(file)}">карта${year ? ' ' + year : ''}</a> ${htmlEscape(name)}</li>`);
         }
         const mentions = mentionsOf(p).map(m => `<a href="#${m.id}" target="_self">${htmlEscape(m.label)}</a>`);
         const links = [`<a href="${root}${p.page || 'all'}.html?x=${p.coord[0]}&y=${p.coord[1]}&zoom=13">🗺️ Карты района на O-Maps</a>`];

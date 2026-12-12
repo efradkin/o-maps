@@ -88,7 +88,7 @@ for (const s of sections) {
     const href = (attrs.match(/href="([^"]+)"/) || [])[1] || '';
     let kind, key;
     if ((key = (href.match(/event\.html\?id=([^"&#]+)/) || [])[1])) kind = 'event';
-    else if ((key = (href.match(/map-info\.html\?map=([^"&#]+)/) || [])[1])) kind = 'map';
+    else if ((key = (href.match(/(?<![\w-])map\.html\?map=([^"&#]+)/) || [])[1])) kind = 'map';
     else if ((key = (href.match(/poi\.html\?poi=([^"&#]+)/) || [])[1])) kind = 'poi';
     else continue;
     const where = caps.some(([b, e]) => a.index >= b && a.index < e) ? 'caption' : facts.some(([b, e]) => a.index >= b && a.index < e) ? 'facts' : 'text';
