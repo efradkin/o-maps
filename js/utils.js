@@ -1202,12 +1202,22 @@ function getTrackForId(id) {
     if (!id) {
         return null;
     }
-    let list = (typeof oTracks !== 'undefined' && oTracks.length) ? oTracks : [
+    return getAllTracks().find(t => isTrackForParam(t, id)) ?? null;
+}
+
+// Все маршруты страницы: oTracks (main.js) или все загруженные списки.
+function getAllTracks() {
+    return (typeof oTracks !== 'undefined' && oTracks.length) ? oTracks : [
         ...(typeof runTracks !== 'undefined' ? runTracks : []),
         ...(typeof skiTracks !== 'undefined' ? skiTracks : []),
         ...(typeof tracks !== 'undefined' ? tracks : []),
     ];
-    return list.find(t => isTrackForParam(t, id)) ?? null;
+}
+
+// Маршруты с полем sneg (страница трассы на sneg.today). Значение не
+// уникально: у одного парка или базы бывает несколько трасс.
+function getTracksForSneg(sneg) {
+    return sneg ? getAllTracks().filter(t => t.sneg && String(t.sneg) === sneg) : [];
 }
 
 // ID маршрута для ссылок: по его первому GPX.

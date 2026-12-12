@@ -6,22 +6,51 @@
  * на ski-tracks.html и tracks.html и поле track в календаре. Подходит ID
  * любого GPX маршрута (isTrackForParam).
  *
+ * track.html?sneg=<значение> — то же по полю sneg (трасса на sneg.today).
+ * Значение не уникально: если трасс с ним несколько, страница показывает их
+ * список со ссылками на страницы трасс.
+ *
  * Показывает: название, виды, картинку, описание и сведения маршрута,
  * ссылки на GPX, рельеф (track-profile.js, если есть профиль) и все старты календаря на маршруте (поле track), от новых
  * к старым, — в том же виде, что старты на map.html.
  */
 
 const trackParam = TRACK_NAME_PARAM;
-const track = getTrackForId(trackParam);
+const snegParam = trackParam ? null : urlParams.get('sneg');
+const snegTracks = getTracksForSneg(snegParam);
+const track = snegParam ? (snegTracks.length === 1 ? snegTracks[0] : null) : getTrackForId(trackParam);
 
-if (!track) {
+if (track) {
+    renderTrackInfo(track);
+} else if (snegTracks.length > 1) {
+    renderSnegTracks(snegParam, snegTracks);
+} else {
+    const what = snegParam
+        ? `Маршрута с sneg.today <b>${htmlEscape(snegParam)}</b>`
+        : `Маршрута <b>${htmlEscape(trackParam ?? '')}</b>`;
     document.getElementById('track_name').innerText = 'Маршрут не найден';
     document.getElementById('track_info').innerHTML =
-        `Маршрута <b>${htmlEscape(trackParam ?? '')}</b> на O-Maps нет. ` +
-        'Посмотрите <a href="sheet-tracks.html">таблицу маршрутов</a>.';
+        what + ' на O-Maps нет. Посмотрите <a href="sheet-tracks.html">таблицу маршрутов</a>.';
     document.querySelector('#track_logo .col-md-3').style.display = 'none';
-} else {
-    renderTrackInfo(track);
+}
+
+// Несколько трасс с одним sneg: список со ссылками на их страницы.
+function renderSnegTracks(sneg, list) {
+    const title = `Трассы ${sneg}`;
+    document.getElementById('track_name').innerText = title;
+    document.getElementById('track_title').href = `https://sneg.today/tracks/${encodeURIComponent(sneg)}`;
+    document.title = title + ' — маршруты на O-Maps';
+    document.querySelector('#track_logo img').src = trackPicture(list[0]);
+    const items = list.map(t => {
+        const id = getTrackId(t);
+        const types = getTypesList(t, true);
+        const info = t.info ? ` <span class="search-meta">${t.info}</span>` : '';
+        return `<li><b><a href="${trackInfoUrl(id)}" target="_self">${t.name}</a></b>` +
+            (types ? ' ' + types : '') + info + '</li>';
+    }).join('');
+    document.getElementById('track_info').innerHTML =
+        `Состояние трасс на <a href="https://sneg.today/tracks/${encodeURIComponent(sneg)}"><b>❄️ sneg.today</b></a>. ` +
+        `На O-Maps ${list.length} ${list.length < 5 ? 'трассы' : 'трасс'} с этой страницей sneg.today:<ol>${items}</ol>`;
 }
 
 function renderTrackInfo(t) {

@@ -13,7 +13,7 @@
  *   sheet-all.html?author=X — сводная таблица карт одного автора;
  *   event.html?id=X — страница одного события календаря (title и
  *     description ставит сам js/event.js);
- *   track.html?track=X — страница одного маршрута (title и
+ *   track.html?track=X (или ?sneg=X) — страница одного маршрута (title и
  *     description ставит сам js/track-info.js).
  * Всё остальное (фильтрация, центрирование общей карты, режимы показа) —
  * варианты одной и той же страницы.
@@ -42,7 +42,7 @@
         'start-details.html': ['start'],
         'sheet-all.html': ['author'],
         'event.html': ['id'],
-        'track.html': ['track']
+        'track.html': ['track', 'sneg']
     };
 
     // Страница автора: канонической считается сводная таблица по всем
