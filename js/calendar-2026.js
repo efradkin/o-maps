@@ -4549,9 +4549,11 @@ let events2026 = [
         place: 'Пухтолова гора',
         coord: [60.232857, 29.660374],
         orgeo: 57369,
+        orgeo_live: true,
         endReg: '2026-12-11 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf',
-        map: 'pukhtolova_gora_2023'
+        map: 'pukhtolova_gora_2023',
+        o_gps: 26411
     },
     {
         id: 'SPB_20261213_1',
@@ -4565,7 +4567,8 @@ let events2026 = [
         endReg: '2026-12-10',
         coord: [60.005233, 30.316654],
         bulletin: 'https://o-site.spb.ru/_races/261213_st/261213_info2.pdf',
-        map: 'udelny_2022'
+        map: 'udelny_2022',
+        o_gps: 26413
     },
     {
         id: 'SPB_20261220_1',
