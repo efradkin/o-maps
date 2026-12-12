@@ -92,6 +92,11 @@ if (typesList) {
     document.getElementById('types_list').innerHTML = typesList;
 }
 
+// с параметром events-table - вместо страницы простая таблица стартов на карте
+if (HAS_EVENTS_TABLE_PARAM) {
+    renderEventsTable(events.filter(e => e !== m));
+}
+
 function putValue(el, value) {
     if (value) {
         let span = document.querySelector(el + ' span');

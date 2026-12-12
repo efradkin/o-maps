@@ -489,6 +489,8 @@ const HAS_ONLY_WO_AUTHOR_PARAM = urlParams.has('only-wo-author');
 const HAS_ONLY_WO_FULL_PARAM = urlParams.has('only-wo-full');
 const HAS_RESTRICTED_PARAM = urlParams.has('restricted');
 const HAS_TRACKS_PARAM = urlParams.has('tracks');
+// map.html и track.html: вместо страницы - простая таблица стартов (renderEventsTable)
+const HAS_EVENTS_TABLE_PARAM = urlParams.has('events-table');
 const X_PARAM = urlParams.get('x');
 const Y_PARAM = urlParams.get('y');
 const ZOOM_PARAM = urlParams.get('zoom');
@@ -3434,6 +3436,50 @@ function buildEventInfo(evt) {
 }
 
 // Адрес страницы одного события календаря (event.html). evt - событие или его id.
+// Простая таблица стартов вместо страницы (параметр events-table на map.html и
+// track.html): № п/п, дата, название со ссылкой на страницу события. Больше на
+// странице ничего нет - ни меню, ни кнопок, ни стилей сайта. Строится после
+// полной загрузки, чтобы скрипты страницы ничего не добавили поверх.
+function renderEventsTable(events) {
+    const plainDate = d => { // 2026-03-01 -> 01.03.2026
+        const m = String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);
+        return m ? `${m[3]}.${m[2]}.${m[1]}` : String(d);
+    };
+    let rows = events.map((e, i) => {
+        let name = htmlEscape(e.name);
+        if (e.cancelled) name += ' (ОТМЕНА!)';
+        if (e.id) name = `<a href="${eventPageUrl(e)}">${name}</a>`;
+        let date = e.date ? plainDate(e.date) : (e.year ?? '');
+        if (e.date && e.endDate) date += ' – ' + plainDate(e.endDate);
+        return `<tr><td>${i + 1}</td><td>${date}</td><td>${name}</td></tr>`;
+    }).join('');
+    if (!rows) {
+        rows = '<tr><td colspan="3">Стартов в календаре O-Maps нет.</td></tr>';
+    }
+    const html = '<table class="events-table">' +
+        '<caption></caption>' +
+        '<thead><tr><th>№</th><th>Дата</th><th>Название</th></tr></thead>' +
+        `<tbody>${rows}</tbody></table>`;
+    const show = () => {
+        document.querySelectorAll('link[rel="stylesheet"], style').forEach(el => el.remove());
+        const style = document.createElement('style');
+        style.textContent = 'body{margin:8px;font-family:sans-serif;font-size:14px}' +
+            '.events-table{border-collapse:collapse}' +
+            '.events-table caption{text-align:left;font-weight:bold;padding:4px 0}' +
+            '.events-table th,.events-table td{border:1px solid #ccc;padding:2px 6px;text-align:left;vertical-align:top}';
+        document.head.appendChild(style);
+        document.documentElement.removeAttribute('data-theme');
+        document.body.className = '';
+        document.body.removeAttribute('style');
+        document.body.innerHTML = html;
+        // подпись - заголовок страницы без « — O-Maps» (title к этому моменту уже
+        // поставили track-info.js или seo-meta.js)
+        document.querySelector('.events-table caption').textContent = document.title.replace(/ — .*$/, '');
+    };
+    if (document.readyState === 'complete') show();
+    else window.addEventListener('load', show);
+}
+
 function eventPageUrl(evt) {
     return 'event.html?id=' + encodeURIComponent(evt?.id ?? evt);
 }
@@ -4187,9 +4233,11 @@ class PeekWidget {
     }
 }
 
-setTimeout(function() {
-    new PeekWidget(typeof PEEK_WIDGET_OPTIONS !== 'undefined' ? PEEK_WIDGET_OPTIONS : {});
-}, 1000);
+if (!HAS_EVENTS_TABLE_PARAM) { // в простой таблице стартов (renderEventsTable) - без виджета
+    setTimeout(function() {
+        new PeekWidget(typeof PEEK_WIDGET_OPTIONS !== 'undefined' ? PEEK_WIDGET_OPTIONS : {});
+    }, 1000);
+}
 
 /*   КАРТА МЕСТ ИСТОРИЧЕСКОЙ СТАТЬИ   */
 

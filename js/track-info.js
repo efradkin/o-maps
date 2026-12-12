@@ -6,6 +6,9 @@
  * на ski-tracks.html и tracks.html и поле track в календаре. Подходит ID
  * любого GPX маршрута (isTrackForParam).
  *
+ * С параметром events-table (track.html?track=<ID>&events-table) вместо страницы - простая
+ * таблица стартов: № п/п, дата, название (renderEventsTable в utils.js).
+ *
  * track.html?sneg=<значение> — то же по полю sneg (трасса на sneg.today).
  * Значение не уникально: если трасс с ним несколько, страница показывает их
  * список со ссылками на страницы трасс.
@@ -86,6 +89,12 @@ function renderTrackInfo(t) {
     document.querySelector('#track_logo img').src = trackPicture(t);
 
     document.getElementById('track_info').innerHTML = buildTrackPageInfo(t, id, mapUrl);
+
+    // старты; с параметром events-table - вместо страницы простая таблица стартов
+    if (HAS_EVENTS_TABLE_PARAM) {
+        renderEventsTable(events);
+        return;
+    }
 
     // рельеф - если для GPX маршрута есть файл профиля
     showTrackPageProfile(t);

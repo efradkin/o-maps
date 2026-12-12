@@ -178,6 +178,9 @@ function openWelcome() {
 }
 
 function openWelcomeIfRequired() {
+    if (typeof HAS_EVENTS_TABLE_PARAM !== 'undefined' && HAS_EVENTS_TABLE_PARAM) {
+        return; // простая таблица стартов (renderEventsTable) - без приветствия
+    }
     const time = new Date().getTime();
     const welcomeOpenedTime = localStorage.getItem(WELCOME_OPENED_TIME_KEY);
     if ((!prtnrOpenedTime || dateDiff(Number(prtnrOpenedTime), time) > 30) &&
