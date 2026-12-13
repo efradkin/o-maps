@@ -7382,7 +7382,13 @@ let samaraEvents2026 = [
         orgeo: 57310,
         orgeo_live: true,
         endReg: '2026-12-11 23:55',
-        start: '?'
+        start: '?',
+        o_gps: {
+            '1': 26416,
+            '2': 26417,
+            '3': 26419,
+            '4': 26421
+        }
     }
 
 ];  
