@@ -1421,3 +1421,43 @@ body.ski-bodi {
     white-space: nowrap;
 }
 
+
+/* Звезда «мой старт» в первой колонке календаря (calendar.js, toggleMyStar).
+   Пустая ☆ — серая, закрашенная ★ — оранжевая, как значок .my-cp. */
+.o-main-table .my-star {
+    background: none;
+    border: 0;
+    padding: 0 2px;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1;
+    vertical-align: middle;
+    color: #9aa39c;
+    cursor: pointer;
+    font-weight: normal;
+}
+.o-main-table .my-star:hover {
+    color: #FF671F;
+}
+.o-main-table .my-star.on {
+    color: #FF671F;
+}
+body.ski-bodi .o-main-table .my-star.on,
+body.ski-bodi .o-main-table .my-star:hover {
+    color: #0A7CFF;
+}
+/* Звезда стоит первой в ячейке номера: не даём ей переноситься на отдельную строку. */
+.o-main-table td:has(> .my-star) {
+    white-space: nowrap;
+}
+/* Кнопка «Мой старт» на странице события (event.js): включённая — оранжевая,
+   как звезда в календаре. */
+#ev_my[aria-pressed="true"] {
+    color: #FF671F;
+    border-color: #FF671F;
+    background-color: rgba(255, 103, 31, .08);
+}
+#ev_my[aria-pressed="true"]:hover {
+    color: #fff;
+    background-color: #FF671F;
+}

@@ -731,10 +731,28 @@
     height: auto !important;
   }
 
-  .om-mobile-enhanced .calendar-body .my-checkbox {
-    width: 18px !important;
-    height: 18px !important;
-    accent-color: var(--om-green);
+  /* Звезда «мой старт» в углу карточки: крупнее, чтобы легко попасть пальцем.
+     Первая ячейка красит текст в серый — закрашенной звезде возвращаем оранжевый. */
+  .om-mobile-enhanced .calendar-body .my-star {
+    font-size: 22px !important;
+    padding: 2px 0 0 4px !important;
+    line-height: 1 !important;
+  }
+
+  /* В строке звезда стоит первой (слева от номера, как на десктопе). В карточке
+     угол узкий, поэтому там номер остаётся сверху, а звезда — под ним. */
+  .om-mobile-enhanced .calendar-body .o-main-table tbody > tr.om-event-row > td:nth-child(1):has(> .my-star) {
+    display: flex !important;
+    flex-direction: column-reverse !important;
+    align-items: flex-end !important;
+  }
+
+  .om-mobile-enhanced .calendar-body .o-main-table tbody > tr.om-event-row > td:nth-child(1) .my-star.on {
+    color: #FF671F !important;
+  }
+
+  .om-mobile-enhanced .calendar-body.ski-bodi .o-main-table tbody > tr.om-event-row > td:nth-child(1) .my-star.on {
+    color: #0A7CFF !important;
   }
 
   .om-mobile-enhanced .calendar-body .om-mobile-empty {

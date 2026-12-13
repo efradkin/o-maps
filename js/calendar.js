@@ -38,17 +38,9 @@ const localMode = (typeof LOCAL_EVENTS !== 'undefined') ? eventsParamMode('local
 if (localMode) {
     document.getElementById('only-local').checked = true;
 }
-let myEdit = false;
-let myedt = localStorage.getItem('myEdit');
-if (myedt != null) {
-    myEdit = (myedt === 'true');
-}
-if (myEdit) {
-    document.getElementById('edit-my-done-button').style.display = 'inline';
-} else {
-    document.getElementById('edit-my-button').style.display = 'inline';
-}
-
+// Свои старты отмечаются звездой ☆/★ в первой колонке строки, одним щелчком,
+// как в Android-приложении. Прежний режим правки (✏️ + чекбоксы) больше не нужен:
+// кнопки ✏️/✔️ в HTML остаются скрытыми (style="display: none").
 let myEvents = [];
 const me = localStorage.getItem('myEvents');
 if (me) {
@@ -62,20 +54,24 @@ function switchMy(checked) {
     location.reload();
 }
 
-function saveMy() {
-    const checkboxes = document.querySelectorAll(`input.my-checkbox:checked`);
-    const checkedIds = Array.from(checkboxes).map(checkbox => checkbox.id);
-    localStorage.setItem('myEvents', checkedIds.join(','));
-}
-
-function editMy() {
-    localStorage.setItem('myEdit', 'true');
-    location.reload();
-}
-
-function myEditDone() {
-    localStorage.setItem('myEdit', 'false');
-    location.reload();
+// Щелчок по звезде: добавить старт в «мои» или убрать его. Страница не перезагружается.
+function toggleMyStar(button) {
+    const id = button.dataset.id;
+    const i = myEvents.indexOf(id);
+    if (i >= 0) {
+        myEvents.splice(i, 1);
+    } else {
+        myEvents.push(id);
+    }
+    try {
+        localStorage.setItem('myEvents', myEvents.join(','));
+    } catch (e) { /* приватный режим — просто не запоминаем */ }
+    const on = i < 0;
+    button.classList.toggle('on', on);
+    button.textContent = on ? '★' : '☆';
+    button.title = on ? 'Мой старт (убрать)' : 'Отметить как мой старт';
+    button.setAttribute('aria-pressed', String(on));
+    button.closest('tr')?.classList.toggle('my-event', on);
 }
 
 // Фильтрация массива. Оставляем только эвенты, соответствующие критерию запроса (есди он задан).
@@ -423,23 +419,19 @@ function buildNumber(event, i) {
     if (event.closed) {
         icon += '&nbsp;<span title="Закрытый старт">🔒</span>';
     }
-    let checkbox = '', myEvent = '', isMyEvent = false;
+    let star = '', myEvent = '';
     if (event.id) {
-        if (myEdit) {
-            const checked = myEvents.includes(event.id) ? ' checked' : '';
-            checkbox = `<input class="my-checkbox" type="checkbox" id="${event.id}" name="only-my" ${checked} onclick="saveMy();" />&nbsp;`;
-        } else {
-            isMyEvent = myEvents.includes(event.id);
-        }
+        const on = myEvents.includes(event.id);
+        star = `<button type="button" class="my-star${on ? ' on' : ''}" data-id="${event.id}"` +
+            ` title="${on ? 'Мой старт (убрать)' : 'Отметить как мой старт'}" aria-pressed="${on}"` +
+            ` onclick="toggleMyStar(this)">${on ? '★' : '☆'}</button>&nbsp;`;
     }
-    if (HAS_ME_PARAM && (event.strava || event.me)) {
-        isMyEvent = true;
-    }
-    if (isMyEvent) {
+    // Старты владельца (strava/me) по-прежнему помечаются значком, если они не отмечены звездой.
+    if (HAS_ME_PARAM && (event.strava || event.me) && !(event.id && myEvents.includes(event.id))) {
         const mySign = (onlyOneSport ? '⛷' : '◪');
         myEvent = `&nbsp;<span class="my-cp">${mySign}</span>`;
     }
-    return `${i + 1}${icon}${myEvent}${checkbox}`;
+    return `${star}${i + 1}${icon}${myEvent}`;
 }
 
 function selectEventMonth(month) {
