@@ -731,20 +731,45 @@
     height: auto !important;
   }
 
-  /* Звезда «мой старт» в углу карточки: крупнее, чтобы легко попасть пальцем.
-     Первая ячейка красит текст в серый — закрашенной звезде возвращаем оранжевый. */
-  .om-mobile-enhanced .calendar-body .my-star {
-    font-size: 22px !important;
-    padding: 2px 0 0 4px !important;
+  /* Звезда «мой старт» в углу карточки — как в приложении: крупная контурная
+     звезда без рамки и фона, справа от названия. Сброс оформления кнопки
+     с !important, чтобы ни браузер, ни тема не рисовали вокруг неё рамку. */
+  .om-mobile-enhanced .calendar-body .o-main-table .my-star {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    background: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    outline: none;
+    border-radius: 0 !important;
+    margin: 2px 0 0 0 !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    font-size: 28px !important;
+    font-weight: 400 !important;
     line-height: 1 !important;
+    color: #a3aca5 !important;
+    -webkit-tap-highlight-color: transparent;
   }
 
   /* В строке звезда стоит первой (слева от номера, как на десктопе). В карточке
-     угол узкий, поэтому там номер остаётся сверху, а звезда — под ним. */
+     угол узкий, поэтому там номер остаётся сверху мелко, а звезда — под ним.
+     Цветную полосу слева у этой ячейки (десктопная) в карточке не рисуем. */
   .om-mobile-enhanced .calendar-body .o-main-table tbody > tr.om-event-row > td:nth-child(1):has(> .my-star) {
     display: flex !important;
     flex-direction: column-reverse !important;
-    align-items: flex-end !important;
+    align-items: center !important;
+    border: 0 !important;
+    background: none !important;
+    box-shadow: none !important;
+    top: 6px !important;
+    right: 8px !important;
+  }
+
+  /* Название не должно заходить под звезду. */
+  .om-mobile-enhanced .calendar-body .o-main-table tbody > tr.om-event-row:has(> td:nth-child(1) > .my-star) > td:nth-child(3) {
+    padding-right: 34px !important;
   }
 
   .om-mobile-enhanced .calendar-body .o-main-table tbody > tr.om-event-row > td:nth-child(1) .my-star.on {
