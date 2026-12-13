@@ -3408,6 +3408,8 @@ function buildEventReports(evt, withGPS) {
     if (withGPS) {
         result += buildGpsLinks(evt, 'o-gps.gif');
     }
+    // Свои фото старта (поле foto) - значок foto.png, открывает слайдшоу.
+    result += buildEventFotoLink(evt);
     if (evt.photo) {
         let img = 'photo-camera.png';
         if (evt.photo.includes('sport-images.ru')) {
@@ -3428,6 +3430,41 @@ function buildEventReports(evt, withGPS) {
         result += ' ' + buildLink(strava, '<img class="media-link" src="./images/strava_32.gif" alt="Strava">', 'Strava', true);
     }
     return result;
+}
+
+// Свои фото старта: поле foto = N (число) значит, что в foto/calendar/<id>/
+// лежат pic_1.webp … pic_N.webp. Возвращает адреса картинок (или пустой список).
+function getEventFotoUrls(evt) {
+    const n = Number(evt?.foto);
+    if (!evt?.id || !Number.isInteger(n) || n <= 0) return [];
+    const urls = [];
+    for (let i = 1; i <= n; i++) {
+        urls.push(`foto/calendar/${evt.id}/pic_${i}.webp`);
+    }
+    return urls;
+}
+
+// Значок images/foto.png для календаря и других списков событий. Клик открывает
+// слайдшоу (js/slideshow.js), если оно есть на странице, иначе ведёт на
+// страницу события, где фото открываются сами (event.html?id=…#foto).
+function buildEventFotoLink(evt) {
+    const n = getEventFotoUrls(evt).length;
+    if (!n) return '';
+    return ` <a href="${eventPageUrl(evt)}#foto" class="foto-link" title="Фотографии"` +
+        ` data-foto-id="${htmlEscape(evt.id)}" data-foto-count="${n}" onclick="return openEventFotos(this)">` +
+        `<img class="media-link" src="./images/foto.png" alt="Фото"></a>`;
+}
+
+// Открывает фото старта в слайдшоу. link - элемент с data-foto-id и
+// data-foto-count. Возвращает false, если слайдшоу открыто (ссылка не
+// срабатывает), и true, если слайдшоу на странице нет (идём по ссылке).
+function openEventFotos(link, start) {
+    const urls = getEventFotoUrls({ id: link.dataset.fotoId, foto: link.dataset.fotoCount });
+    if (!urls.length || typeof openModal !== 'function' || !document.getElementById('slideshow-modal')) {
+        return true;
+    }
+    openModal(start || 0, urls);
+    return false;
 }
 
 function buildEventInfo(evt) {

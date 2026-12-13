@@ -4570,6 +4570,9 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/261213_st/261213_info2.pdf',
         res: ['https://o-site.spb.ru/_races/261213_st/Res_PreO_Sprint_131226.pdf', 'https://o-site.spb.ru/_races/261213_st/261213_labirint.pdf'],
         split: 'https://o-site.spb.ru/_races/261213_st/split.html',
+        publish: 'https://vk.ru/album-230167293_315186833',
+        //foto: 10,
+        planner: 'VSLV_S',
         map: 'udelny_2022',
         o_gps: [26413,26414,26415]
     },

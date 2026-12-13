@@ -484,7 +484,7 @@
             }
             html += infoRow('GPS-трансляция', items.join(', '));
         }
-        html += infoRow('Фото', linkChipsHtml(evt.photo, 'photo'));
+        html += infoRow('Фото', buildFotoStripHtml(evt) + linkChipsHtml(evt.photo, 'photo'));
         html += infoRow('Видео', linkChipsHtml(evt.video, 'video'));
         html += infoRow('Карты с дистанциями', linkChipsHtml(evt.publish, 'photo'));
         if (HAS_ME_PARAM && (evt.me || evt.strava)) {
@@ -895,6 +895,39 @@
         document.head.appendChild(script);
     }
 
+    // --- свои фото старта (поле foto) ----------------------------------------------
+
+    // Сколько миниатюр показывать в ленте; остальные - ссылкой «ещё фото».
+    const FOTO_STRIP_MAX = 6;
+
+    // Лента миниатюр pic_1 … pic_N (getEventFotoUrls в utils.js). Клик открывает
+    // слайдшоу (js/slideshow.js) с этого фото; без слайдшоу ссылка ведёт на картинку.
+    function buildFotoStripHtml(evt) {
+        const urls = getEventFotoUrls(evt);
+        if (!urls.length) return '';
+        const n = urls.length;
+        const data = `data-foto-id="${htmlEscape(evt.id)}" data-foto-count="${n}"`;
+        const thumbs = urls.slice(0, FOTO_STRIP_MAX).map((u, i) =>
+            `<a href="${htmlEscape(u)}" class="ev-foto-thumb" ${data} onclick="return openEventFotos(this, ${i})"` +
+            ` title="Фото ${i + 1}"><img src="${htmlEscape(u)}" alt="Фото ${i + 1}" loading="lazy"></a>`).join('');
+        const more = n > FOTO_STRIP_MAX
+            ? `<a href="${htmlEscape(urls[FOTO_STRIP_MAX])}" class="ev-foto-more" ${data}` +
+              ` onclick="return openEventFotos(this, ${FOTO_STRIP_MAX})">ещё фото</a>`
+            : '';
+        return `<div id="foto" class="ev-foto-strip">${thumbs}${more}</div>`;
+    }
+
+    // event.html?id=…#foto (значок foto.png со страниц без слайдшоу, лента Android-
+    // приложения) - сразу открыть фото. slideshow.js подключён в конце страницы,
+    // поэтому ждём загрузки.
+    function openFotoFromHash() {
+        if (location.hash !== '#foto') return;
+        window.addEventListener('load', () => {
+            const first = document.querySelector('#foto .ev-foto-thumb');
+            if (first) openEventFotos(first, 0);
+        });
+    }
+
     // --- событие не найдено -----------------------------------------------------------
 
     function renderNotFound() {
@@ -963,6 +996,7 @@
         document.getElementById('event_sections').innerHTML = html;
 
         bindHeroActions(evt);
+        openFotoFromHash();
         initPlaceMap(evt, ctx);
         applyMeta(evt, ctx);
     }

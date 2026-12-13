@@ -738,6 +738,14 @@ function buildLinks(evt) {
     for (const [label, url] of gpsEntries(evt)) {
         add({ kind: 'gps', label, url, icon: gpsIcon(url) });
     }
+    // Свои фото старта (поле foto = число фото в foto/calendar/<id>/): ссылка на
+    // страницу события, которая с #foto сразу открывает слайдшоу (js/event.js).
+    if (evt.id && Number.isInteger(evt.foto) && evt.foto > 0) {
+        add({
+            kind: 'photo', label: 'Фото O-Maps',
+            url: nameUrl(evt) + '#foto', icon: 'foto.png',
+        });
+    }
     for (const ph of asArray(evt.photo)) {
         add({
             kind: 'photo', label: 'Фото', url: ph,

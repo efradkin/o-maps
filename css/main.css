@@ -1461,3 +1461,33 @@ body.ski-bodi .o-main-table .my-star:hover {
     color: #fff;
     background-color: #FF671F;
 }
+/* Свои фото старта (поле foto): значок images/foto.png в календаре
+   (buildEventFotoLink, js/utils.js) и лента миниатюр на странице события
+   (event.js). Клик открывает слайдшоу (js/slideshow.js, css/slideshow.css). */
+.ev-foto-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 6px 0;
+}
+.ev-foto-strip .ev-foto-thumb img {
+    display: block;
+    height: 80px;
+    width: auto;
+    max-width: 140px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 0, 0, .15);
+}
+.ev-foto-strip .ev-foto-thumb:hover img {
+    border-color: #FF671F;
+}
+.ev-foto-strip .ev-foto-more {
+    white-space: nowrap;
+    padding: 0 6px;
+}
+/* Слайдшоу поверх плавающей шапки календаря (999998) и виджетов (999999). */
+#slideshow-modal {
+    z-index: 1000001;
+}
