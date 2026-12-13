@@ -7380,6 +7380,7 @@ let samaraEvents2026 = [
         place: '1 этап ССТ',
         coord: [53.488274, 49.847813],
         orgeo: 57310,
+        orgeo_live: true,
         endReg: '2026-12-11 23:55',
         start: '?'
     }

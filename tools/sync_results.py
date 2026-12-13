@@ -37,7 +37,8 @@ sync_results.py — ссылки на результаты и сплиты в з
    появилась, страница больше не перечитывается. Ссылка появляется у нас вслед
    за появлением трансляции на orgeo.
    День привязывается к записи по дате из программы, без неё — по дате
-   обновления результатов. Перекачиваются первые 30 дней после старта.
+   обновления результатов. Перекачиваются первые 30 дней после старта (первые
+   3 дня — при каждом запуске, потом раз в сутки).
 
 Хранилище (external/results, каталог /external уже в .gitignore)
 ----------------------------------------------------------------
@@ -206,9 +207,17 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   * orgeo_live — у записи есть Live-трансляция orgeo (см. п. 5 выше), и у
     будущих стартов тоже, ещё без результатов: true, если Live есть у всех
     событий поля orgeo (сайт строит ссылку orgeo.ru/live/#/<номер или
-    псевдоним> по полю orgeo); иначе номер или массив номеров событий (событие
-    лежит ссылкой в reg/link или Live только у части событий). Решается по хранилищу, поэтому работает и с --offline. Поле
-    только ставится, но не снимается; «// !» и «// orgeo_live: true» соблюдаются.
+    псевдоним> по полю orgeo; Live открывается и по псевдониму); иначе номер
+    (псевдоним) или массив событий (событие лежит ссылкой в reg/link или Live
+    только у части событий). Решается по хранилищу, поэтому работает и с
+    --offline. Поле только ставится, но не снимается; из прежнего массива
+    уходят только события, на которые запись больше не ссылается (например,
+    неверно узнанный номер псевдонима). «// !» и «// orgeo_live: true» соблюдаются.
+    Номер события по псевдониму (он нужен для JSON и Excel трансляции) берётся
+    из ссылок «Заявиться», «Участники» или логотипа события на его странице;
+    страницы, где он был узнан прежним способом («самый частый номер на
+    странице»), перечитываются один раз; если номер изменился, файлы старого
+    номера отвязываются от записей (строка в «Проверить вручную»).
   * Локальные пути в запись не пишутся — они в records.json. Если файл с
     сайта потом исчез (404), локальная копия и её вид остаются, а ссылка
     попадает в отчёт с пометкой «локальная копия есть».
@@ -248,8 +257,9 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   --offline         без сети: только то, что уже есть в хранилище и индексе
                     (например, после правки правил или overrides)
   Повторные запросы. По умолчанию скачанные файлы не перекачиваются, а
-  страница соревнования перечитывается раз в сутки первые 30 дней после старта
-  (пока выкладывают протоколы и сплиты), потом — ещё одно, итоговое чтение, и
+  страница соревнования перечитывается при каждом запуске в день старта и ещё
+  2 дня (HOT_EVENT_DAYS: протоколы и сплиты выкладывают в течение дня), потом
+  раз в сутки до 30 дней после старта, потом — ещё одно, итоговое чтение, и
   больше она не запрашивается. Это можно сдвинуть в обе стороны:
   --refresh         заново запросить всё: страницы и файлы области
   --no-refresh      ничего уже прочитанного не перечитывать, даже страницы
@@ -366,6 +376,7 @@ PAGE_TTL_FRESH, ERROR_TTL = 1, 7     # дней
 LIVE_AHEAD_DAYS = 14            # будущие старты ближе этого: страница orgeo (вкладка Live) — раз в сутки,
 LIVE_FAR_TTL = 7                # дальше — раз в столько дней; после появления Live не перечитывается
 FRESH_EVENT_DAYS = 30           # столько дней после старта на странице ещё появляются протоколы
+HOT_EVENT_DAYS = 3              # день старта и ещё 2 дня: страницы и онлайн-результаты — при каждом запуске
 
 # сюда не ходим: по содержимому не понять, сплиты это или результаты
 SOCIAL = ('vk.com', 'vk.ru', 'vkvideo.ru', 't.me', 'telegram.me', 'youtube.com', 'youtu.be',
@@ -1413,6 +1424,10 @@ def pair_key(url):
 ORGEO_ID = re.compile(r'orgeo\.ru/(?:event/(?:view/)?|live/#/|online/finish/|event/export\?event_id=)(\d+)', re.I)
 ORGEO_EVENT = 'https://orgeo.ru/event/%s'
 ORGEO_LIVE_LINK = re.compile(r'/live/#/[\w-]+', re.I)     # вкладка «Live» на странице события
+# номер самого события на его странице: «Заявиться», «Участники», логотип события (как в sync_calendar.py);
+# на странице бывают ссылки и на другие события, поэтому «самый частый номер» — только запасной вариант
+ORGEO_OWN_ID = re.compile(r'/claim/create/event_id/(\d+)|/event/participants/(\d+)|files/event/logo/(\d+)_', re.I)
+ORGEO_ID_VERSION = 2            # страницы, где номер узнан прежним способом, перечитываются один раз
 ORGEO_PAGE_ID = re.compile(r'(?:live/#/|event_id=|event/(?:info|participants|registration|startlist|results|'
                            r'distances|protocols)/)(\d+)', re.I)
 
@@ -1875,7 +1890,7 @@ class Job:
     def need_page(self, url, last_day):
         """Перечитать ли страницу. last_day — последний день стартов страницы (или None).
         Пока со старта не прошло FRESH_EVENT_DAYS, протоколы и сплиты на странице ещё
-        появляются — она перечитывается раз в сутки. После этого страница читается ещё один,
+        появляются — она перечитывается раз в сутки, а первые HOT_EVENT_DAYS дней — при каждом запуске. После этого страница читается ещё один,
         последний раз (если прошлое чтение было раньше) и дальше не запрашивается вовсе —
         только с --refresh."""
         if self.net.offline:
@@ -1890,6 +1905,8 @@ class Job:
             return self.a.retry_errors or age >= ERROR_TTL
         if self.a.no_refresh or last_day is None:
             return False
+        if self.today < last_day + dt.timedelta(days=HOT_EVENT_DAYS):
+            return True                     # первые дни: протоколы и сплиты выкладывают в течение дня
         closes = last_day + dt.timedelta(days=FRESH_EVENT_DAYS)
         try:
             read = dt.date.fromisoformat(p.get('checked'))
@@ -2571,7 +2588,7 @@ class Job:
 
     def orgeo_due(self, key, day):
         """Перекачивать ли файл orgeo: как страницы соревнований — первые FRESH_EVENT_DAYS дней после
-        старта раз в сутки, потом последний раз, дальше никогда (кроме --refresh)."""
+        старта раз в сутки (первые HOT_EVENT_DAYS дней — при каждом запуске), потом последний раз, дальше никогда (кроме --refresh)."""
         e = self.store.files.get(key)
         if e is None or self.a.refresh:
             return True
@@ -2582,6 +2599,8 @@ class Job:
             return True
         if self.a.no_refresh or day is None:
             return False
+        if self.today < day + dt.timedelta(days=HOT_EVENT_DAYS):
+            return True                     # первые дни — при каждом запуске
         closes = day + dt.timedelta(days=FRESH_EVENT_DAYS)
         try:
             read = dt.date.fromisoformat(e.get('checked'))
@@ -2606,8 +2625,12 @@ class Job:
             u = ORGEO_EVENT % n
             if u not in pages and any(id(r) in soon for r in recs):
                 ahead[u] = min(r.d0 for r in recs if id(r) in soon)
-        todo = [u for u, d in pages.items() if self.need_page(u, d)] + \
-            [u for u, d in ahead.items() if self.need_live_page(u, d)]
+        def stale_id(u):                # псевдоним, номер которого узнан прежним способом
+            p = self.store.pages.get(ukey(u))
+            return (not self.net.offline and p is not None and not p.get('error')
+                    and p.get('idv') != ORGEO_ID_VERSION and not u.rstrip('/').rsplit('/', 1)[-1].isdigit())
+        todo = [u for u, d in pages.items() if self.need_page(u, d) or stale_id(u)] + \
+            [u for u, d in ahead.items() if self.need_live_page(u, d) or stale_id(u)]
         label = self.step('orgeo: страницы событий', len(todo))
         if todo:
             prog = OG.Progress(len(todo))
@@ -2618,10 +2641,12 @@ class Job:
                     return u, dict(url=u, checked=self.today.isoformat(), status=r.status,
                                    error=r.error or 'HTTP %s' % r.status)
                 text = decode(r.data, r.charset)
+                own = ORGEO_OWN_ID.search(text)
                 found = ORGEO_PAGE_ID.findall(text)
-                num = max(set(found), key=found.count) if found else None
+                num = (next(g for g in own.groups() if g) if own else
+                       max(set(found), key=found.count) if found else None)
                 return u, dict(url=u, checked=self.today.isoformat(), program=orgeo_program(text), event=num,
-                               live=bool(ORGEO_LIVE_LINK.search(text)))
+                               idv=ORGEO_ID_VERSION, live=bool(ORGEO_LIVE_LINK.search(text)))
             with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
                 for k, (u, p) in enumerate(pool.map(page, todo), 1):
                     old = self.store.pages.get(ukey(u), {})
@@ -2631,6 +2656,15 @@ class Job:
                         p['event'] = old['event']
                     if p.get('error') and old.get('live'):
                         p['live'] = old['live']
+                    if (p.get('event') and old.get('event') and str(p['event']) != str(old['event'])
+                            and not str(u).rstrip('/').rsplit('/', 1)[-1].isdigit()):
+                        # псевдоним: номер был узнан неверно — дни чужого события больше не относятся к записям
+                        for e in self.store.files.values():
+                            if e.get('fmt') == 'orgeo-json' and str(e.get('orgeo')) == str(old['event']) \
+                                    and e.get('assigned'):
+                                e['assigned'] = []
+                        Report.add(self.rep.manual, 'orgeo: номер события %s был %s, теперь %s — файлы %s '
+                                   'отвязаны от записей' % (u, old['event'], p['event'], old['event']))
                     self.store.pages[ukey(u)] = p
                     self.store.dirty += 1
                     prog.update(k, label)
@@ -2808,25 +2842,30 @@ class Job:
         """orgeo_live — у записи есть Live-трансляция orgeo: на странице события есть вкладка «Live»
         (orgeo.ru/live/#/…; у будущих стартов — как только она появилась, ещё без результатов) или
         JSON дня с финишировавшими участниками отнесён к записи. true — если Live есть у всех событий
-        поля orgeo записи (сайт строит ссылку orgeo.ru/live/#/<номер или псевдоним> по полю orgeo),
-        иначе номер или массив номеров (событие лежит ссылкой в reg/link или Live только у части
-        событий). Новых запросов нет: по страницам и файлам, прочитанным в этом и прошлых запусках.
-        Поле только ставится и дополняется, не снимается; «// !» и закомментированное значение
-        соблюдаются."""
+        поля orgeo записи (сайт строит ссылку orgeo.ru/live/#/<номер или псевдоним> по полю orgeo;
+        Live открывается и по псевдониму, номер для этого не нужен), иначе номер (псевдоним) или массив
+        (событие лежит ссылкой в reg/link или Live только у части событий). Новых запросов нет: по
+        страницам и файлам, прочитанным в этом и прошлых запусках. Поле только ставится и дополняется,
+        не снимается; «// !» и закомментированное значение соблюдаются."""
         def num(ref):                   # номер события: у псевдонима — со страницы события
             ref = str(ref).strip()
             if ref.isdigit():
                 return ref
             ev = self.store.pages.get(ukey(ORGEO_EVENT % ref), {}).get('event')
             return str(ev) if ev else None
-        live = {}                       # id(запись) -> {номер события}
+        live = {}                       # id(запись) -> {событие: номер или псевдоним, как в записи}
+        refs_of = {}                    # id(запись) -> {номер события: ссылка записи на него}
         recs = self.recs + [r for r in self.upcoming if r not in self.recs]
         mine = set(map(id, recs))
         for ref, group in self.orgeo_groups().items():
-            if self.store.pages.get(ukey(ORGEO_EVENT % ref), {}).get('live') and num(ref):
+            n = num(ref)
+            for r in group:
+                if id(r) in mine and n:
+                    refs_of.setdefault(id(r), {})[n] = str(ref)
+            if self.store.pages.get(ukey(ORGEO_EVENT % ref), {}).get('live'):
                 for r in group:
                     if id(r) in mine:
-                        live.setdefault(id(r), set()).add(num(ref))
+                        live.setdefault(id(r), set()).add(str(ref))
         by_id = {}
         for r in recs:
             if r.id:
@@ -2835,21 +2874,32 @@ class Job:
             if e.get('fmt') == 'orgeo-json' and e.get('path') and e.get('rows'):
                 for rid in e.get('assigned') or []:
                     for r in by_id.get(rid, []):
-                        live.setdefault(id(r), set()).add(str(e['orgeo']))
+                        ref = refs_of.get(id(r), {}).get(str(e['orgeo']))
+                        if ref:                 # только события, на которые запись ссылается сейчас
+                            live.setdefault(id(r), set()).add(ref)
         n = 0
         self.live_recs = []
+        key = lambda x: (0, int(x)) if str(x).isdigit() else (1, str(x))
         for r in recs:
             if id(r) not in live:
                 continue
-            own = {num(x) for x in SC.orgeo_refs_value(r.get('orgeo'))} - {None}
+            own = {str(x) for x in SC.orgeo_refs_value(r.get('orgeo'))}
             cur = r.get(F_LIVE)
-            have = set(own) if cur is True else {str(x) for x in SC.aslist(cur) if str(x).isdigit()}
-            nums = have | live[id(r)]
-            val = True if own and nums == own else \
-                (int(min(nums)) if len(nums) == 1 else sorted(map(int, nums)))
+            have = set(own) if cur is True else {str(x) for x in SC.aslist(cur)} if cur else set()
+            mine_refs = refs_of.get(id(r), {})
+            # прежние значения — только события, на которые запись ссылается сейчас (неверно узнанный
+            # раньше номер псевдонима уходит)
+            have = {x for x in have if x in own or x in mine_refs.values() or num(x) in mine_refs}
+            refs = have | live[id(r)]
+            own_nums = {num(o) for o in own} - {None}
+            if own and own <= refs and all(num(x) in own_nums for x in refs - own):
+                val = True
+            else:
+                vals = [int(x) if x.isdigit() else x for x in sorted(refs, key=key)]
+                val = vals[0] if len(vals) == 1 else vals
             if val == cur or (cur is True and val is True):
                 continue
-            if r.set(F_LIVE, val, 'orgeo: Live-трансляция (%s)' % ', '.join(sorted(live[id(r)]))):
+            if r.set(F_LIVE, val, 'orgeo: Live-трансляция (%s)' % ', '.join(sorted(live[id(r)], key=key))):
                 n += 1
                 self.live_recs.append(r)
             elif any(x[0] == F_LIVE for x in r.blocked):

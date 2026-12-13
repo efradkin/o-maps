@@ -4344,6 +4344,7 @@ let mskEvents2026 = [
         type: "ROGAINE",
         coord: [55.566906, 37.363575],
         orgeo: 56917,
+        orgeo_live: true,
         endReg: "2026-12-11 23:55"
     },
     {

@@ -4568,8 +4568,10 @@ let events2026 = [
         endReg: '2026-12-10',
         coord: [60.005233, 30.316654],
         bulletin: 'https://o-site.spb.ru/_races/261213_st/261213_info2.pdf',
+        res: 'https://o-site.spb.ru/_races/261213_st/Res_PreO_Sprint_131226.pdf',
+        split: 'https://o-site.spb.ru/_races/261213_st/split.html',
         map: 'udelny_2022',
-        o_gps: 26413
+        o_gps: [26413,26414,26415]
     },
     {
         id: 'SPB_20261220_1',
