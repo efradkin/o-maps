@@ -1726,7 +1726,8 @@ let events2026 = [
         reskeep: 889,
         strava: 18583470137,
         me: 'OPEN',
-        map: 'park_pobedy_2025'
+        map: 'park_pobedy_2025',
+        foto: 9
     },
     {
         id: 'SPB_20260520_1',
@@ -1753,7 +1754,8 @@ let events2026 = [
         res: ['https://o-site.spb.ru/_races/260523/260523_offrez.pdf', 'https://o-site.spb.ru/_races/260523/260523_rez.html'],
         split: 'https://o-site.spb.ru/_races/260523/260523_split.html',
         map: 'pushkin_babolovsky_2019',
-        owner: 'EGRV_EGR'
+        owner: 'EGRV_EGR',
+        foto: 7
     },
     {
         id: 'SPB_20260523_6',
@@ -1862,7 +1864,8 @@ let events2026 = [
         strava: 18626675383,
         me: 'APRO',
         fmt: 'ночное',
-        map: 'orekhovo_borkovo_2024'
+        map: 'orekhovo_borkovo_2024',
+        foto: 10
     },
     {
         id: 'SPB_20260523_10',
@@ -2023,7 +2026,8 @@ let events2026 = [
         strava: 18728228058,
         me: 'М45',
         publish: 'https://vk.com/album-230167293_313693628',
-        map: 'yuzhno_promorsky_2026'
+        map: 'yuzhno_promorsky_2026',
+        foto: 16
     },
     {
         id: 'SPB_20260531_2',
@@ -2138,7 +2142,8 @@ let events2026 = [
         reskeep: 897,
         planner: 'KSHN_D',
         strava: 18822018885,
-        me: 'М50'
+        me: 'М50',
+        foto: 6
     },
     {
         id: 'SPB_20260608_1',
@@ -2393,7 +2398,8 @@ let events2026 = [
         publish: 'https://t.me/openband_orient/2701',
         planner: 'MSTPNV',
         strava: 19184621385,
-        me: 'М40'
+        me: 'М40',
+        foto: 10
     },
     {
         id: 'SPB_20260706_1',
@@ -2450,7 +2456,8 @@ let events2026 = [
         owner: 'DLITELNY',
         me: 'А',
         strava: 19268258785,
-        map: 'lembolovo_2024'
+        map: 'lembolovo_2024',
+        foto: 15
     },
     {
         id: 'SPB_20260712_1',
@@ -2467,7 +2474,8 @@ let events2026 = [
         owner: 'DLITELNY',
         me: 'А',
         strava: 19281681099,
-        map: 'lembolovo_2024'
+        map: 'lembolovo_2024',
+        foto: 8
     },
     {
         id: 'SPB_20260712_2',
@@ -2548,7 +2556,8 @@ let events2026 = [
         owner: 'DLITELNY',
         map: 'sosnovka_2024',
         strava: '19409929568',
-        me: 'А'
+        me: 'А',
+        foto: 8
     },
     {
         id: 'SPB_20260723_1',

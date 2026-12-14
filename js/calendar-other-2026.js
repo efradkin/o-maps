@@ -68,7 +68,8 @@ let otherEvents2026 = [
     maps: [
         'https://runc.run/uploads/page_section_card_files/16062026_WN_Route_422_ru.png',
         'https://runc.run/uploads/page_section_card_files/180626_WNM2026_Route_10km_ru.png'
-    ]
+    ],
+    foto: 23
 },
 {
     id: 'OTHER_20260809_1',

@@ -16406,7 +16406,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         strava: 19002085164,
-        me: 'М50'
+        me: 'М50',
+        foto: 2
     },
     {
         id: 'SPB_20260617_1',
@@ -16464,7 +16465,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         strava: 18984998518,
-        me: 'М50'
+        me: 'М50',
+        foto: 3
     },
     {
         id: 'SPB_20260619_1',
@@ -16491,7 +16493,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         strava: 18991752756,
-        me: 'М50'
+        me: 'М50',
+        foto: 14
     },
     {
         id: 'SPB_20260620_1',
@@ -16622,7 +16625,8 @@ let commonEvents = [
         publish: 'https://vk.com/album-142737358_311427986',
         start: 'MMS',
         region: 'SPB',
-        planner: 'ILVS'
+        planner: 'ILVS',
+        foto: 17
     },
     {
         id: 'SPB_20260627_3',
@@ -16653,7 +16657,8 @@ let commonEvents = [
         publish: 'https://vk.com/album-142737358_311427986',
         planner: 'ILVS',
         start: 'MMS',
-        region: 'SPB'
+        region: 'SPB',
+        foto: 6
     },
     {
         id: 'SPB_20260628_2',
@@ -16686,7 +16691,8 @@ let commonEvents = [
         map: 'mms_2026_06_28',
         publish: 'https://vk.com/album-142737358_311427986',
         start: 'MMS',
-        region: 'SPB'
+        region: 'SPB',
+        foto: 1
     },
     {
         id: 'MAJOR_20260702_1',
