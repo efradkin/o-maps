@@ -4068,7 +4068,8 @@ let events2026 = [
         o_gps: [26232,26257],
         owner: 'DLITELNY',
         map: 'losevo_2022',
-        reskeep: 948
+        reskeep: 948,
+        foto: 6
     },
     {
         id: 'SPB_20261101_2',
@@ -4116,7 +4117,8 @@ let events2026 = [
         strava: 20854831427,
         me: 'М50',
         o_gps: 26262,
-        reskeep: 949
+        reskeep: 949,
+        foto: 8
     },
     {
         id: 'SPB_20261107_1',
@@ -4138,7 +4140,8 @@ let events2026 = [
         o_gps: 26279,
         me: '2ч',
         strava: 20892940158,
-        start: 'GORNY_CROSS'
+        start: 'GORNY_CROSS',
+        foto: 3
     },
     {
         id: 'SPB_20261107_2',
@@ -4261,7 +4264,8 @@ let events2026 = [
         o_gps: 26318,
         reskeep: 954,
         me: 'MA',
-        strava: 20995410300
+        strava: 20995410300,
+        foto: 5
     },
     {
         id: 'SPB_20261115_3',
@@ -4328,7 +4332,8 @@ let events2026 = [
         strava: 21068348008,
         bulletin: 'https://o-site.spb.ru/_races/261121_WN/261121_WN.pdf',
         split: 'https://o-site.spb.ru/_races/261121_WN/261121_split.html',
-        map: 'sestroretsk_tamozhennaya_doroga_2021'
+        map: 'sestroretsk_tamozhennaya_doroga_2021',
+        foto: 9
     },
     {
         id: 'SPB_20261121_3',
@@ -4363,7 +4368,8 @@ let events2026 = [
         map: 'sosnovka_2024',
         reskeep: 956,
         me: 'Фит-сл',
-        strava: 21081259559
+        strava: 21081259559,
+        foto: 10
     },
     {
         id: 'SPB_20261128_1',
