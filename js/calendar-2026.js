@@ -2563,7 +2563,8 @@ let events2026 = [
         strava: 19435169467,
         me: '51+',
         owner: 'FRUNZ_SPORT',
-        o_gps: 25660
+        o_gps: 25660,
+        foto: 11
     },
     {
         id: 'SPB_20260725_2',
@@ -2729,7 +2730,8 @@ let events2026 = [
         map: 'vyborg_saymenskie_dachi_2013',
         owner: 'VYBORG',
         strava: 19652564288,
-        me: 'А'
+        me: 'А',
+        foto: 15
     },
     {
         id: 'SPB_20260809_1',
@@ -2948,7 +2950,8 @@ let events2026 = [
         map: 'aleksandrijsky_2010',
         owner: 'SUBBOTNIK',
         strava: 19947066756,
-        me: 'М'
+        me: 'М',
+        foto: 12
     },
     {
         id: 'SPB_20260830_1',
@@ -2991,7 +2994,8 @@ let events2026 = [
         owner: 'FENIX',
         map: 'vjun_2026',
         strava: 20044898955,
-        me: 'MA'
+        me: 'MA',
+        foto: 8
     },
     {
         id: 'SPB_20260905_2',
@@ -3035,7 +3039,8 @@ let events2026 = [
         strava: 20060095934,
         me: 'М50',
         start: 'SPB_AUTUMN',
-        map: 'petjajarvy_2024'
+        map: 'petjajarvy_2024',
+        foto: 3
     },
     {
         id: 'SPB_20260910_1',
@@ -3249,7 +3254,8 @@ let events2026 = [
         publish: 'https://t.me/c/3634322394/3/180',
         planner: 'RDNV_I',
         info: 'Перенос даты! Старт бесплатный. Детские группы + OPEN. Награждение 17.10.',
-        owner: 'FENIX'
+        owner: 'FENIX',
+        foto: 11
     },
     {
         id: 'SPB_20260919_4',
@@ -3288,7 +3294,8 @@ let events2026 = [
         planner: 'SMNV_M',
         strava: 20350299128,
         me: 'М50',
-        map: 'yappilya_2024'
+        map: 'yappilya_2024',
+        foto: 8
     },
     {
         id: 'SPB_20260927_2',
@@ -3342,7 +3349,8 @@ let events2026 = [
         info: 'Новая карта. <a href="https://vk.ru/@-92124592-2-etap-sprint-tour-spb-osen-2026-30092026-analiz-distancii">Разбор дистанций</a>.',
         map: 'komendantsky_metro_2026',
         strava: 20394236904,
-        me: 'М'
+        me: 'М',
+        foto: 11
     },
     {
         id: 'SPB_20260930_2',
@@ -3560,7 +3568,8 @@ let events2026 = [
         video: ['https://youtu.be/xlM_hHw8tvM','https://vkvideo.ru/video-238805001_456239044'],
         reskeep: [938,939],
         owner: 'VYBORG',
-        map: ['vyborg_annenskie_2017','kkp_goritsa_2016_06_18']
+        map: ['vyborg_annenskie_2017','kkp_goritsa_2016_06_18'],
+        foto: 22
     },
     {
         id: 'SPB_20261010_4',
@@ -3710,7 +3719,8 @@ let events2026 = [
         o_gps: 26133,
         strava: 20620170601,
         me: 'М50',
-        map: 'ilinsky_garden_2026'
+        map: 'ilinsky_garden_2026',
+        foto: 10
     },
     {
         id: 'SPB_20261018_2',
@@ -3776,7 +3786,8 @@ let events2026 = [
         o_gps: 26141,
         me: 'М45',
         strava: 20633567530,
-        bulletin: 'https://o-site.spb.ru/_races/261018_LO/261018_info1.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/261018_LO/261018_info1.pdf',
+        foto: 14
     },
     {
         id: 'SPB_20261018_3',
@@ -4045,7 +4056,8 @@ let events2026 = [
         owner: 'WN',
         reskeep: 947,
         me: 'MA',
-        strava: 20807619697
+        strava: 20807619697,
+        foto: 4
     },
     {
         id: 'SPB_20261101_1',
