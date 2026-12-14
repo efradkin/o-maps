@@ -2558,7 +2558,7 @@ function validateEvent(evt) {
                 }
                 break;
             case MEDIA_EVENTS_CALENDAR_PARAM_VALUE:
-                if (!evt.photo && !evt.video) {
+                if (!evt.photo && !evt.foto && !evt.video) {
                     return false;
                 }
                 break;
