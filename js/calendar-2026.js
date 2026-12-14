@@ -4554,7 +4554,8 @@ let events2026 = [
         endReg: '2026-12-11 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf',
         map: 'pukhtolova_gora_2023',
-        o_gps: 26411
+        o_gps: 26411,
+        foto: 5
     },
     {
         id: 'SPB_20261213_1',
