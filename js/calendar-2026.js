@@ -4554,6 +4554,8 @@ let events2026 = [
         endReg: '2026-12-11 21:00',
         bulletin: 'https://orgeo.ru/files/event/file/57369_e46c5e4a38.pdf',
         map: 'pukhtolova_gora_2023',
+        strava: 21318410145,
+        me: 'МА',
         o_gps: 26411,
         foto: 5
     },
@@ -4569,13 +4571,20 @@ let events2026 = [
         endReg: '2026-12-10',
         coord: [60.005233, 30.316654],
         bulletin: 'https://o-site.spb.ru/_races/261213_st/261213_info2.pdf',
-        res: ['https://o-site.spb.ru/_races/261213_st/Res_PreO_Sprint_131226.pdf', 'https://o-site.spb.ru/_races/261213_st/261213_labirint.pdf'],
+        res: [
+            'https://o-site.spb.ru/_races/261213_st/Res_PreO_Sprint_131226.pdf',
+            'https://o-site.spb.ru/_races/261213_st/261213_labirint.pdf',
+            'https://o-site.spb.ru/_races/261213_st/261213_resof.pdf'
+        ],
         split: 'https://o-site.spb.ru/_races/261213_st/split.html',
         publish: 'https://vk.ru/album-230167293_315186833',
         //foto: 10,
         planner: 'VSLV_S',
         map: 'udelny_2022',
-        o_gps: [26413,26414,26415]
+        o_gps: [26413,26414,26415],
+        strava: 21328963449,
+        me: 'М45',
+        reskeep: 959
     },
     {
         id: 'SPB_20261220_1',
