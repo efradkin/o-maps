@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T15:22:44+00:00",
+  "generated": "2026-12-14T12:16:45+00:00",
   "events": 7131,
-  "size": 11886939,
-  "sha256": "dc2952360ef138a632a18f2865313e2f159e9c09d03c4b86253051ec540e3251",
+  "size": 11889068,
+  "sha256": "02eaf4b4a3175070d50ea2bd1f18fb66013fe74b5bbfd29c91c57417c3bfb7b1",
   "url": "spb.json",
   "datasets": [
     {
@@ -11,8 +11,8 @@
       "title": "Санкт-Петербург",
       "url": "spb.json",
       "events": 7131,
-      "size": 11886939,
-      "sha256": "dc2952360ef138a632a18f2865313e2f159e9c09d03c4b86253051ec540e3251"
+      "size": 11889068,
+      "sha256": "02eaf4b4a3175070d50ea2bd1f18fb66013fe74b5bbfd29c91c57417c3bfb7b1"
     }
   ],
   "app": {

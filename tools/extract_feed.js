@@ -742,8 +742,8 @@ function buildLinks(evt) {
     // страницу события, которая с #foto сразу открывает слайдшоу (js/event.js).
     if (evt.id && Number.isInteger(evt.foto) && evt.foto > 0) {
         add({
-            kind: 'photo', label: 'Фото O-Maps',
-            url: nameUrl(evt) + '#foto', icon: 'foto.png',
+            kind: 'photo', label: 'Фото O-Maps (' + evt.foto + ')',
+            url: nameUrl(evt) + '#foto', glyph: '🖼️',
         });
     }
     for (const ph of asArray(evt.photo)) {
