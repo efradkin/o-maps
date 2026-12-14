@@ -4412,7 +4412,8 @@ let events2026 = [
         endReg: '2026-11-26 15:00',
         me: 'MA',
         strava: 21157922825,
-        reskeep: 957
+        reskeep: 957,
+        foto: 5
     },
     {
         id: 'SPB_20261128_4',
@@ -4557,7 +4558,7 @@ let events2026 = [
         strava: 21318410145,
         me: 'МА',
         o_gps: 26411,
-        foto: 5
+        foto: 4
     },
     {
         id: 'SPB_20261213_1',
@@ -4578,7 +4579,7 @@ let events2026 = [
         ],
         split: 'https://o-site.spb.ru/_races/261213_st/split.html',
         publish: 'https://vk.ru/album-230167293_315186833',
-        //foto: 10,
+        foto: 11,
         planner: 'VSLV_S',
         map: 'udelny_2022',
         o_gps: [26413,26414,26415],

@@ -2390,7 +2390,8 @@ let events2019 = [
         map: 'lembolovo_2024',
         maps: [
             'https://o-site.spb.ru/_races/191124_MaTreshka/191124_map.jpg'
-        ]
+        ],
+        foto: 8
     },
     {
         id: 'SPB_20191130_1',
@@ -2415,7 +2416,8 @@ let events2019 = [
             'https://o-site.spb.ru/_races/191130_NatAlka/distB-2.pdf',
             'https://o-site.spb.ru/_races/191130_NatAlka/distC.pdf',
             'https://o-site.spb.ru/_races/191130_NatAlka/distD-1.pdf'
-        ]
+        ],
+        foto: 3
     },
     {
         id: 'SPB_20191201_1',
@@ -2491,7 +2493,8 @@ let events2019 = [
         split: 'http://o-site.spb.ru/_races/2018WN/191214_split.htm',
         strava: 2932167797,
         reskeep: 291,
-        map: 'orovo_2019'
+        map: 'orovo_2019',
+        foto: 1
     },
     {
         id: 'SPB_20191214_3',
@@ -2520,7 +2523,8 @@ let events2019 = [
         reskeep: 290,
         strava: 2934300689,
         map: 'pushkin_nizhny_2019',
-        o_gps: 6847
+        o_gps: 6847,
+        foto: 8
     },
     {
         id: 'SPB_20191222_1',

@@ -74,7 +74,8 @@ let events2020 = [
         start: 'KBN',
         reskeep: 299,
         strava: 3022109211,
-        map: 'toksovo_okhta_park_2008'
+        map: 'toksovo_okhta_park_2008',
+        foto: 7
     },
     {
         id: 'SPB_20200119_1',
@@ -106,7 +107,8 @@ let events2020 = [
         o_gps: 7020,
         maps: [
             'https://o-site.spb.ru/_races/200119_MT/200119_map.jpg'
-        ]
+        ],
+        foto: 1
     },
     {
         id: 'SPB_20200119_3',
@@ -160,7 +162,8 @@ let events2020 = [
         reskeep: 301,
         strava: 3045063542,
         map: 'pavlovsk_2012',
-        o_gps: 7049
+        o_gps: 7049,
+        foto: 6
     },
     {
         id: 'SPB_20200126_2',
