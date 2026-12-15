@@ -127,7 +127,9 @@ function loadMaps() {
                 continue;
             }
         }
-        if (!TYPE_PARAM || (m.type && m.type.includes(TYPE_PARAM)) || (TYPE_PARAM === 'FOREST' && !m.type)) {
+        // у страницы со своим фильтром (pageMapFilter, «Карта карт») type значит своё - там и проверяется
+        if (!TYPE_PARAM || typeof pageMapFilter === 'function' ||
+            (m.type && m.type.includes(TYPE_PARAM)) || (TYPE_PARAM === 'FOREST' && !m.type)) {
             loadMap(m);
         }
     }

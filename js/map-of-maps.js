@@ -2,9 +2,9 @@
  * «Карта карт» (map-of-maps.html): карты O-Maps и карты, трансляции из других источников.
  *
  * Страница построена на общей основе карт сайта (map-build.js + main.js), как all.html:
- *   - карты all.html (oMaps страницы) показываются полноценно — картинками, штатно (слой maps);
+ *   - карты all.html (oMaps страницы) показываются полноценно — картинками, штатно (слой omaps);
  *   - карты стартов (momStartMaps страницы: maps-starts-*.js со starts.html, которых нет на
- *     all.html) — маркерами omaps, карточка — обычная карточка карты (buildMapPopup);
+ *     all.html) — маркерами starts, карточка — обычная карточка карты (buildMapPopup);
  *   - ostuff — карты O-Stuff (maps.o-stuff.net) из js/map-of-maps-ostuff.js (oStuffMaps, его
  *     обновляет tools/update_ostuff.py); карта без привязки — в месте старта календаря с её
  *     номером в поле o_stuff;
@@ -25,8 +25,12 @@
  *     стартов (серий), владельцев, начальников дистанций («чегар» — все карты Чегаровских).
  *   галочки «Ориент»/«Рогейн» — первые слои переключателя (localStorage REGION_KEY + '.kinds',
  *     рогейн по умолчанию выключен). Группы карт сайта (город, лес, …) в переключатель не попадают.
- *   включённые источники хранятся в localStorage (REGION_KEY + '.src'), как и «Ориент»/«Рогейн».
- * Параметры адреса: q (текст фильтра).
+ *   включённые источники хранятся в localStorage (REGION_KEY + '.sources'), как и «Ориент»/«Рогейн».
+ * Параметры адреса: q (текст фильтра);
+ *   type=ORIENT,ROGAINE — какие из галочек «Ориент»/«Рогейн» включены;
+ *   source=omaps,starts,ostuff,ogps,rg,livelox — какие источники включены.
+ *   type и source задают галочки слоёв, но в браузере не сохраняются: пока параметр есть в адресе,
+ *   клики по этим галочкам меняют параметр в адресе, а не localStorage.
  */
 let pageOverlayContents;
 let pageMapFilter;
@@ -40,8 +44,8 @@ let momTimelineSwitch;
     // maps — карты-картинки O-Maps (oMaps страницы), остальные — маркеры.
     // header и logo — для карточки в стиле карточки карты O-Maps.
     const SOURCES = [
-        {key: 'maps', title: 'Карты O-Maps', color: '#2e7d32', icon: 'favicon.png', hint: 'карты O-Maps (как на all.html)'},
-        {key: 'omaps', title: 'Карты стартов', color: '#2e7d32', icon: 'favicon.png', hint: 'карты стартов O-Maps (как на starts.html)'},
+        {key: 'omaps', title: 'Карты O-Maps', color: '#2e7d32', icon: 'favicon.png', hint: 'карты O-Maps (как на all.html)'},
+        {key: 'starts', title: 'Карты стартов', color: '#2e7d32', icon: 'favicon.png', hint: 'карты стартов O-Maps (как на starts.html)'},
         {key: 'ostuff', title: 'O-Stuff', color: '#ef6c00', icon: 'images/o-stuff.webp', hint: 'архив карт maps.o-stuff.net',
             header: 'O-STUFF', logo: 'logo/o-stuff.webp'},   // logo — по умолчанию, если у старта/организатора нет своего
         {key: 'ogps', title: 'O-GPS-Center', color: '#1565c0', icon: 'images/o-gps.gif', hint: 'события календаря O-Maps с трансляцией O-GPS-Center',
@@ -52,7 +56,7 @@ let momTimelineSwitch;
             header: 'LIVELOX', logo: 'logo/livelox.webp'},
     ];
     const SRC = Object.fromEntries(SOURCES.map(s => [s.key, s]));
-    const MARKER_SOURCES = SOURCES.filter(s => s.key !== 'maps');
+    const MARKER_SOURCES = SOURCES.filter(s => s.key !== 'omaps');
 
     const OSTUFF_MAP_URL = 'https://maps.o-stuff.net/ru/show_map.php?map=';
     const DEFAULT_VIEW = {center: [57.5, 38], zoom: 5};
@@ -248,26 +252,41 @@ let momTimelineSwitch;
     // галочки «Ориент» и «Рогейн»: localStorage REGION_KEY + '.kinds' ('orient,rogaine')
     const KINDS_KEY = (typeof REGION_KEY !== 'undefined' ? REGION_KEY : 'map-of-maps') + '.kinds';
     const savedKinds = localStorage.getItem(KINDS_KEY);
-    // включённые источники: localStorage REGION_KEY + '.src' ('maps,omaps,ostuff,…')
-    const SRC_KEY = (typeof REGION_KEY !== 'undefined' ? REGION_KEY : 'map-of-maps') + '.src';
+    // включённые источники: localStorage REGION_KEY + '.sources' ('omaps,starts,ostuff,…');
+    // старый ключ '.src' (с прежними именами maps/omaps) не читается
+    const SRC_KEY = (typeof REGION_KEY !== 'undefined' ? REGION_KEY : 'map-of-maps') + '.sources';
     const savedSrc = localStorage.getItem(SRC_KEY);
+    // параметры адреса type и source (см. шапку): пустой или нераспознанный — как будто его нет
+    const listParam = name => (params.get(name) || '').split(',').map(v => v.trim().toLowerCase()).filter(Boolean);
+    const SOURCE_ALIASES = {'o-maps': 'omaps', 'o-stuff': 'ostuff', 'o-gps': 'ogps', 'o-gps-center': 'ogps', 'routegadget': 'rg'};
+    const urlKinds = listParam('type').filter(v => v === 'orient' || v === 'rogaine');
+    const urlSrc = listParam('source').map(v => SOURCE_ALIASES[v] ?? v).filter(k => SRC[k]);
+    // NONE / none — все галочки группы выключены (так пишет адрес, если выключить всё)
+    const kindsFromUrl = urlKinds.length > 0 || listParam('type').includes('none');
+    const srcFromUrl = urlSrc.length > 0 || listParam('source').includes('none');
     const state = {
-        src: new Set(savedSrc != null ? savedSrc.split(',').filter(k => SRC[k]) : SOURCES.map(s => s.key)),
+        src: new Set(srcFromUrl ? urlSrc : savedSrc != null ? savedSrc.split(',').filter(k => SRC[k]) : SOURCES.map(s => s.key)),
         from: Math.min(from0, to0),
         to: Math.max(from0, to0),
         q: params.get('q') ?? '',
-        orient: savedKinds == null || savedKinds.split(',').includes('orient'),
-        rogaine: savedKinds != null && savedKinds.split(',').includes('rogaine'),   // по умолчанию выключен
+        orient: kindsFromUrl ? urlKinds.includes('orient') : savedKinds == null || savedKinds.split(',').includes('orient'),
+        // по умолчанию выключен
+        rogaine: kindsFromUrl ? urlKinds.includes('rogaine') : savedKinds != null && savedKinds.split(',').includes('rogaine'),
     };
     const kindPasses = rog => rog ? state.rogaine : state.orient;
 
     function writeState() {
         localStorage.setItem(storeKey(), `${state.from},${state.to}`);
-        localStorage.setItem(KINDS_KEY, [state.orient && 'orient', state.rogaine && 'rogaine'].filter(Boolean).join(','));
+        const kinds = [state.orient && 'orient', state.rogaine && 'rogaine'].filter(Boolean);
+        const srcList = SOURCES.map(s => s.key).filter(k => state.src.has(k));
         const p = new URLSearchParams(location.search);
-        localStorage.setItem(SRC_KEY, [...state.src].join(','));
         for (const k of ['src', 'from', 'to', 'q', 'view', 'kind']) p.delete(k);
         if (state.q.trim()) p.set('q', state.q.trim());
+        // заданное адресом (type, source) остаётся в адресе и в браузере не запоминается
+        if (kindsFromUrl) p.set('type', kinds.join(',').toUpperCase() || 'NONE');
+        else localStorage.setItem(KINDS_KEY, kinds.join(','));
+        if (srcFromUrl) p.set('source', srcList.join(',') || 'none');
+        else localStorage.setItem(SRC_KEY, srcList.join(','));
         const s = p.toString().replaceAll('%2C', ',');
         history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash);
     }
@@ -344,7 +363,7 @@ let momTimelineSwitch;
         return !words.length || words.every(w => mapText(m).includes(w));
     }
 
-    pageMapFilter = m => state.src.has('maps') && mapPasses(m);
+    pageMapFilter = m => state.src.has('omaps') && mapPasses(m);
 
     // --- слои маркеров в переключателе слоёв ------------------------------------------------
     // Слой источника пустой: он только хранит галочку. Маркеры всех источников - в одном
@@ -420,7 +439,7 @@ let momTimelineSwitch;
             bySrc[r.src] = (bySrc[r.src] ?? 0) + 1;
             if (state.src.has(r.src)) shown.push(r);
         }
-        bySrc.maps = typeof oMaps !== 'undefined' ? oMaps.filter(m => mapPasses(m, words)).length : 0;
+        bySrc.omaps = typeof oMaps !== 'undefined' ? oMaps.filter(m => mapPasses(m, words)).length : 0;
         if (cluster) {
             // только разница: убрать ставшие скрытыми и добавить ставшие видимыми,
             // остальные маркеры остаются на карте (без мигания всего слоя)
@@ -649,7 +668,7 @@ let momTimelineSwitch;
             if (!name || seen.has(name) || !Array.isArray(m.bounds) || m.bounds.length < 3) continue;
             seen.add(name);
             const b = m.bounds;
-            records.push({src: 'omaps', lat: (b[0][0] + b[2][0]) / 2, lon: (b[0][1] + b[1][1]) / 2,
+            records.push({src: 'starts', lat: (b[0][0] + b[2][0]) / 2, lon: (b[0][1] + b[1][1]) / 2,
                 year: mapYear(m), text: mapText(m), rog: mapIsRogaine(m), map: m});
         }
 
