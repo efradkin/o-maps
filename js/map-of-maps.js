@@ -903,6 +903,42 @@ let momTimelineSwitch;
         }
     }
 
+    // --- рамки карт трансляций O-GPS (решение Triton) --------------------------------------
+    // Пока открыта карточка маркера O-GPS, на карте — четырёхугольники карт его трансляций по углам
+    // из oGpsBroadcasts (четвёртый угол — по трём, как у L.imageOverlay.rotated).
+    const OGPS_FRAME_STYLE = {color: SRC.ogps.color, weight: 4, opacity: 0.9, fillColor: SRC.ogps.color, fillOpacity: 0.15, interactive: false};
+    let ogpsFrames = null;
+    function ogpsRecIds(rec) {
+        if (rec.og) return rec.og.map(b => b[0]);
+        const ids = new Set();
+        ogpsIds(rec.evt?.o_gps, ids);
+        for (const b of rec.extraOg ?? []) ids.add(b[0]);
+        return [...ids];
+    }
+    function showOgpsFrames(rec) {
+        hideOgpsFrames();
+        const seen = new Set();
+        const polys = [];
+        for (const id of ogpsRecIds(rec)) {
+            const c = ogpsBroadcast(id)?.[1];
+            if (!Array.isArray(c) || c.length < 3) continue;
+            const [tl, tr, bl] = c;
+            const key = JSON.stringify(c);
+            if (seen.has(key)) continue;
+            seen.add(key);
+            const br = [tr[0] + bl[0] - tl[0], tr[1] + bl[1] - tl[1]];
+            // заливка — только у первой: у группы рамки почти совпадают, и заливки складывались бы в сплошную
+            polys.push(L.polygon([tl, tr, br, bl], polys.length ? {...OGPS_FRAME_STYLE, fill: false} : OGPS_FRAME_STYLE));
+        }
+        if (polys.length) ogpsFrames = L.layerGroup(polys).addTo(map);
+    }
+    function hideOgpsFrames() {
+        if (ogpsFrames) {
+            ogpsFrames.remove();
+            ogpsFrames = null;
+        }
+    }
+
     // --- запуск: после main.js -----------------------------------------------------------
 
     initMapOfMaps = function () {
@@ -944,6 +980,10 @@ let momTimelineSwitch;
         for (const rec of records) {
             rec.marker = L.marker([rec.lat, rec.lon], {icon: icons[rec.src], src: rec.src, title: SRC[rec.src].title});
             rec.marker.bindPopup(() => cardHtml(rec), {maxWidth: typeof popupWidth !== 'undefined' ? popupWidth : 400, className: 'mom-popup'});
+            if (rec.src === 'ogps') {
+                rec.marker.on('popupopen', () => showOgpsFrames(rec));
+                rec.marker.on('popupclose', hideOgpsFrames);
+            }
         }
         cluster = L.markerClusterGroup({
             chunkedLoading: true,
