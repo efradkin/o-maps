@@ -110,7 +110,7 @@ let momTimelineSwitch;
     // Несколько — карусель, как у карточки карты O-Maps.
     function serviceCard(rec, title, info, logos = []) {
         const s = SRC[rec.src];
-        let html = `<div class="popup-header popup-left-header">${esc(s.header)}</div>`;
+        let html = `<div class="popup-header popup-left-header">O-MAPS, ${esc(s.header)}</div>`;
         html += `<div class="popup-header popup-right-header">${rec.rog ? 'РОГЕЙН' : 'ОРИЕНТ'}</div>`;
         // свои логотипы и логотипы по названию; нет ни тех, ни других — логотип сервиса
         const own = [...new Set([...logos, ...nameLogos(rec)])];
@@ -302,6 +302,16 @@ let momTimelineSwitch;
         ogById ??= new Map((typeof oGpsBroadcasts !== 'undefined' ? oGpsBroadcasts : []).map(b => [b[0], b]));
         return ogById.get(id);
     };
+    // центр карты первой трансляции из значения o_gps, у которой в oGpsBroadcasts есть углы
+    function ogpsPoint(v) {
+        const ids = new Set();
+        ogpsIds(v, ids);
+        for (const id of ids) {
+            const b = ogpsBroadcast(id)?.[1];
+            if (Array.isArray(b) && b.length >= 3) return [(b[1][0] + b[2][0]) / 2, (b[1][1] + b[2][1]) / 2];
+        }
+        return null;
+    }
     // номер трансляции из адреса …/viewer/event/N/ или из самого номера
     const ogpsId = u => Number((/\/event\/(\d+)/.exec(u) || /^\s*(\d+)\s*$/.exec(u) || [])[1]) || 0;
     // Порядок строк (решение Triton): O-GPS-Center (head — готовая строка ссылок), Участники, Карта, Дистанции.
@@ -790,9 +800,11 @@ let momTimelineSwitch;
             for (const [src, field] of Object.entries(SOURCE_FIELDS)) {
                 if (!hasGpsValue(e[field])) continue;
                 if (p === undefined) p = eventPoint(e);
-                if (!p) continue;
+                // O-GPS — в центре карты трансляции (место старта бывает далеко от карты), иначе — точка старта
+                const q = src === 'ogps' ? ogpsPoint(e.o_gps) || p : p;
+                if (!q) continue;
                 const date = eventDate(e);
-                records.push({src, lat: p[0], lon: p[1], year: yearOf(date), date, rog: evtRog(e), text: evtText(e), evt: e});
+                records.push({src, lat: q[0], lon: q[1], year: yearOf(date), date, rog: evtRog(e), text: evtText(e), evt: e});
             }
         }
 
@@ -803,7 +815,7 @@ let momTimelineSwitch;
             for (const [src, field] of Object.entries(SOURCE_FIELDS)) {
                 if (!hasGpsValue(m[field])) continue;
                 const key = src + '|' + JSON.stringify(m[field]);
-                const p = center(m.bounds);
+                const p = (src === 'ogps' && ogpsPoint(m.o_gps)) || center(m.bounds);
                 if (covered.has(key) || !p) continue;
                 covered.add(key);
                 const year = mapYear(m);
