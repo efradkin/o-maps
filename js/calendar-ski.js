@@ -9391,6 +9391,19 @@ let skiEvents = [
         link: 'https://t.me/utc_kavgolovo'
     },
     {
+        id: 'SKI_20261230_2',
+        date: '2026-12-30',
+        name: 'Региональные соревнования "Открытие сезона" (СВ)',
+        place: 'УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 свободный',
+        coord: [60.179197, 30.538292],
+        track: 'utc_ski',
+        o_time: 26686,
+        owner: 'FLG_SPB',
+        price: 1
+    },
+    {
         id: 'SKI_20261231_1',
         date: '2026-12-31',
         name: 'Новогодняя Лахта Марафон',
@@ -10029,6 +10042,19 @@ let skiEvents = [
         price: 1
     },
     {
+        id: 'SKI_20270223_3',
+        date: '2027-02-23',
+        name: 'Региональные соревнования памяти ЗТР СССР А.А.Дмитриева (КЛ)',
+        place: 'Парголово, стадион СШОР по ЛВС',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 классика',
+        coord: [60.075835, 30.276602],
+        track: 'pargolovo_ski_2026',
+        o_time: 27166,
+        owner: 'FLG_SPB',
+        price: 1
+    },
+    {
         id: 'SKI_20270227_RL1',
         date: '2027-02-27',
         name: 'Сахалинский марафон',
@@ -10487,6 +10513,19 @@ let skiEvents = [
         link: 'https://russialoppet.ru/events/kandalaksha-pz-2027.html',
         russialoppet: true,
         region: 'MURMANSK',
+        price: 1
+    },
+    {
+        id: 'SKI_20270404_1',
+        date: '2027-04-04',
+        name: 'Региональные соревнования "Закрытие сезона" (СВ)',
+        place: 'Токсово, УТЦ Кавголово',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1, 0.5 свободный',
+        coord: [60.177384, 30.536378],
+        track: 'utc_ski',
+        o_time: 27167,
+        owner: 'FLG_SPB',
         price: 1
     },
     {

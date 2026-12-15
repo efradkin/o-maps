@@ -4604,7 +4604,8 @@ let events2026 = [
         res: [
             'https://o-site.spb.ru/_races/261213_st/Res_PreO_Sprint_131226.pdf',
             'https://o-site.spb.ru/_races/261213_st/261213_labirint.pdf',
-            'https://o-site.spb.ru/_races/261213_st/261213_resof.pdf'
+            'https://o-site.spb.ru/_races/261213_st/261213_resof.pdf',
+            'https://o-site.spb.ru/_races/261213_st/261213_res_of.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/261213_st/split.html',
         publish: 'https://vk.ru/album-230167293_315186833',

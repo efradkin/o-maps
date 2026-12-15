@@ -130,7 +130,7 @@ let events2027 = [
         coord: [60.460461, 30.292744],
         orgeo: 56720,
         endReg: '2027-02-20 19:00',
-        bulletin: 'https://orgeo.ru/files/event/file/56720_24c5fae7c4.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/56720_1bb0d824f1.pdf'
     },
     {
         id: 'SPB_20270227_1',
