@@ -223,6 +223,12 @@ function isMapAcceptable(m) {
 }
 
 function buildContextmenuItems() {
+    const items = buildDefaultContextmenuItems();
+    // своё меню страницы (map-of-maps.html), объявляется до map-build.js
+    return typeof pageContextmenuItems === 'function' ? pageContextmenuItems(items) : items;
+}
+
+function buildDefaultContextmenuItems() {
     return [{
         text: 'О проекте',
         icon: 'images/information.png',

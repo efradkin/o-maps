@@ -9,12 +9,14 @@ update_ogps.py — собирает GPS-трансляции O-GPS-Center (https
 Углы — привязка картинки карты, как поле bounds у карт O-Maps: три угла
 [[широта, долгота] левого верхнего, правого верхнего, левого нижнего] (для
 L.imageOverlay.rotated); null — страница трансляции ещё не открывалась, false —
-карты (привязки) у трансляции нет. Карта — адрес файла картинки карты на
-O-GPS-Center от корня сайта ('/newmaps/map_22490_….jpeg', полный адрес —
-https://viewer.o-gps-center.ru + он); у нескольких трансляций одного старта
+карты (привязки) у трансляции нет. Карта — имя файла картинки карты на
+O-GPS-Center ('map_22490_….jpeg', полный адрес —
+https://viewer.o-gps-center.ru/newmaps/ + имя; все картинки лежат в /newmaps/,
+а если когда-нибудь встретится другая папка, в поле будет путь от корня сайта,
+начиная с '/'); у нескольких трансляций одного старта
 (группы, дни) файл обычно один и тот же, по нему страница собирает их в один
 маркер; '' — карты нет, null — страница ещё не открывалась. Дистанция — так же
-адрес картинки карты с дистанцией (course.url, '/newmaps/course_<номер>_….png'),
+имя картинки карты с дистанцией (course.url, 'course_<номер>_….png'),
 если к трансляции её приложили ('' — нет); обычно она того же размера, что и
 карта, и ложится на те же углы (если в course.mapping нет сдвига и масштаба).
 Дата — 'ГГГГ-ММ-ДД', время — 'ЧЧ:ММ' (по часовому поясу трансляции).
@@ -124,6 +126,15 @@ def parse_list_page(page):
     return items, max(pages or [0])
 
 
+IMAGE_DIR = '/newmaps/'
+
+
+def short_image(url):
+    """'/newmaps/map_1_….jpeg' -> 'map_1_….jpeg'; путь из другой папки остаётся как есть."""
+    url = (url or '').strip()
+    return url[len(IMAGE_DIR):] if url.startswith(IMAGE_DIR) else url
+
+
 def parse_event_page(page):
     """Страница трансляции -> (углы [[широта, долгота] ×3] или None, адрес файла карты или '',
     адрес карты с дистанцией или '').
@@ -132,7 +143,7 @@ def parse_event_page(page):
         return None
     def image_url(block):       # viewer.map.url / viewer.course.url — картинки карты и дистанции
         m = re.search(r"\b" + block + r"\s*:\s*\{[^{}]*?\burl\s*:\s*'([^']+)'", page)
-        return m.group(1).strip() if m else ''
+        return short_image(m.group(1)) if m else ''
     image, course = image_url('map'), image_url('course')
     pts = []        # углы картинки: левый верхний, правый верхний, правый нижний, левый нижний
     try:
@@ -198,6 +209,9 @@ def read_data(path=None):
                 continue
             if isinstance(row, list) and row and isinstance(row[0], int):
                 row = (row + [None, '', '', '', None, None])[:len(FIELDS)]
+                for k in (MAP, COURSE):         # старый формат: путь с /newmaps/
+                    if isinstance(row[k], str):
+                        row[k] = short_image(row[k])
                 rows[row[0]] = row
     return rows, full
 
@@ -209,7 +223,7 @@ def write_data(rows, full, dry):
         '// [' + ', '.join(FIELDS) + ']',
         '// углы — как bounds карт O-Maps: [левый верхний, правый верхний, левый нижний] [широта, долгота];',
         '// null — страница трансляции ещё не открывалась, false — карты нет;',
-        "// карта, дистанция — файлы картинок карты и карты с дистанцией на https://viewer.o-gps-center.ru",
+        "// карта, дистанция — имена картинок карты и карты с дистанцией в https://viewer.o-gps-center.ru/newmaps/",
         "// ('' — нет, null — не проверялось)",
         FULL_MARK + (full or ''),
         'const oGpsBroadcasts = [',
