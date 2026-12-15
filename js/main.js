@@ -1098,9 +1098,13 @@ if (mapElement) {
             let value = searchBox.getValue();
             if (value != "") {
                 let results = searchMaps(value).slice(0, 10);
-                searchItems = results.map(m => ({kind: 'map', m: m}));
+                // свои записи страницы (map-of-maps.html): pageSearchItems(value) -> [{html, locate}]
+                let pageItems = typeof pageSearchItems === 'function' ? pageSearchItems(value).slice(0, 10) : [];
+                searchItems = results.map(m => ({kind: 'map', m: m}))
+                    .concat(pageItems.map(it => ({kind: 'page', it: it})));
                 searchBox.setItems(results.map(m =>
-                    '<span class="om-search-dot om-search-dot-map"></span>' + mapTitle(m, false, true)));
+                    '<span class="om-search-dot om-search-dot-map"></span>' + mapTitle(m, false, true))
+                    .concat(pageItems.map(it => it.html)));
                 fitSearchList();
                 geoSuggest(value, appendPlaces);
             } else {
@@ -1164,14 +1168,19 @@ if (mapElement) {
 
             if (item && item.kind === 'place') {
                 locatePlace(item.p);
+            } else if (item && item.kind === 'page') {
+                item.it.locate();
             } else if (item) {
                 locateMap(item.m);
             } else if (value) {
                 // Enter без выбора из списка: координаты или карта, как раньше;
                 // если карт не нашлось — первое найденное место
                 let m = searchMap(value);
+                let pageItem = searchItems.find(it => it.kind === 'page');
                 if (m) {
                     locateMap(m);
+                } else if (pageItem) {
+                    pageItem.it.locate();
                 } else if (!parseCoordinates(unifyString(value))) {
                     let place = searchItems.find(it => it.kind === 'place');
                     if (place) {
@@ -2018,8 +2027,14 @@ function syncMaps() {
 
     let shownMaps = [];
     let hiddenMaps = [];
+    // со своим фильтром страницы (pageMapFilter) уже показанная карта может перестать
+    // подходить - её надо снять, а не пропустить
+    const pageFilter = typeof pageMapFilter === 'function';
     for (const m of oMaps) {
-        if (m.groups && m.layer && isMapAcceptable(m)) {
+        const acceptable = m.groups && m.layer && isMapAcceptable(m);
+        if (pageFilter && m.groups && m.layer && !acceptable) {
+            hiddenMaps.push(m);
+        } else if (acceptable) {
             if (isMapInActiveLayers(m, activeLayerIds)) {
                 shownMaps.push(m);
             } else {

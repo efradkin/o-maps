@@ -74,6 +74,7 @@ const GLOBAL_MENU_ITEMS = [
             {
                 title: 'Все вместе',
                 menuItems: [
+                    { title: '🌍 Карта карт', page: 'map-of-maps' },
                     { title: '🗺️ Карты на карте', page: 'all' },
                     { title: '📑 Таблица карт', page: 'sheet-all' },
                     { title: '🔢 Статистика', page: 'charts-all' },

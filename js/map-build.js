@@ -118,7 +118,7 @@ if (mapElement) {
 }
 
 function buildOverlayMapsContents() {
-    return {
+    const contents = {
         "Город": cityGroup,
         "Парки": parkGroup,
         "Лес": forestGroup,
@@ -137,6 +137,9 @@ function buildOverlayMapsContents() {
         "<span class='layer-separator' id='poi-group-check'>POI</span>": poiLayer,
         "<span class='layer-separator'>ООПТ</span>": ooptLayer
     };
+    // Страница может поправить набор слоёв (map-of-maps.html: без десятилетий, со своими
+    // слоями): pageOverlayContents(contents) объявляется на странице до map-build.js.
+    return typeof pageOverlayContents === 'function' ? pageOverlayContents(contents) : contents;
 }
 
 // Все карты (ориент, рогейн, необычные) раскладываются одинаково: в группы
@@ -212,6 +215,10 @@ function ageGroupForMap(m) {
 }
 
 function isMapAcceptable(m) {
+    // свой фильтр страницы (map-of-maps.html: годы и текст), объявляется до map-build.js
+    if (typeof pageMapFilter === 'function' && !pageMapFilter(m)) {
+        return false;
+    }
     return isOrientMap(m) || isRogaine(m) || isFun(m);
 }
 

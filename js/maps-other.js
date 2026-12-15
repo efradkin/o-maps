@@ -1954,7 +1954,7 @@ let otherMaps = [
     },
     {
         name: 'Uplistsikhe',
-        year: 2026,
+        date: '2026-11-04',
         region: 'GEORGIA',
         bounds: [[41.9791293, 44.2051435], [41.9778691, 44.2195415], [41.9671806, 44.2032981]],
         about: 'https://so-club.org/en/sioweek_2026_en/',
@@ -1962,7 +1962,7 @@ let otherMaps = [
         info: 'Sakartvelo International O-Week 2026, Day 1, Middle',
         url: './maps/other/uplistsikhe_2026.webp',
         link: './original_maps/other/uplistsikhe_2026_omaps.gif',
-        livelox: 'https://www.livelox.com/Events/Show/196401/III-Sakartvelo-International-O-Week-Day-1-Uplistsikhe-Middle'
+        livelox: 196401
     },
     {
         name: 'Sameba',
@@ -1974,6 +1974,6 @@ let otherMaps = [
         logo: 'sacartvelo.webp',
         url: './maps/other/sameba_2026_11_05.webp',
         link: './original_maps/other/sameba_2026_11_05_omaps.gif',
-        livelox: 'https://www.livelox.com/Events/Show/207963/SIO-Week-2026-Day-2-Sameba'
+        livelox: 207963
     }
 ];
