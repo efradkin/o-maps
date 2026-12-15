@@ -4509,7 +4509,8 @@ let events2026 = [
         endReg: '2026-12-04 20:00',
         bulletin: 'https://o-site.spb.ru/_races/261205_WN/261205_info.pdf',
         res: 'https://t.me/whitenightesspb/975',
-        map: 'orovo_2019'
+        map: 'orovo_2019',
+        foto: 3
     },
 /*
     {
