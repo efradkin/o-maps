@@ -17395,7 +17395,8 @@ let commonEvents = [
             'https://vk.ru/album-230167293_314459034'
         ],
         map: ['sestroretsk_dubkovskoe_2026','zelenogorsk_chernye_2023','zelenogorsk_schuchye_2026'],
-        region: 'SPB'
+        region: 'SPB',
+        foto: 9
     },
     {
         id: 'MAJOR_20260911_1',

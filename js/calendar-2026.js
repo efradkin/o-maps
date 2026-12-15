@@ -3896,7 +3896,8 @@ let events2026 = [
         coord: [60.196722, 29.158649],
         map: 'yappilya_2024',
         owner: 'NW',
-        o_gps: 26247
+        o_gps: 26247,
+        foto: 21
     },
     {
         id: 'SPB_20261024_2',
