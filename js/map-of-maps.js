@@ -8,7 +8,11 @@
  *   - ostuff — карты O-Stuff (maps.o-stuff.net) из js/map-of-maps-ostuff.js (oStuffMaps, его
  *     обновляет tools/update_ostuff.py); карта без привязки — в месте старта календаря с её
  *     номером в поле o_stuff;
- *   - ogps, rg, livelox — старты календаря страницы (oEvents) с O-GPS-Center, RouteGadget, Livelox.
+ *   - ogps, rg, livelox — старты календаря страницы (oEvents) с O-GPS-Center, RouteGadget, Livelox;
+ *     в ogps ещё и все остальные трансляции O-GPS-Center из js/map-of-maps-ogps.js (oGpsBroadcasts,
+ *     его обновляет tools/update_ogps.py): кроме указанных в o_gps стартов и карт O-Maps (и трансляций
+ *     с той же картой в тот же день), тестов, копий и моделей; трансляции одного дня с одной картой —
+ *     один маркер.
  *   Все маркеры строятся в браузере при загрузке: новые карты и старты видны сразу.
  *
  * Файл подключается ДО map-build.js: объявляет pageOverlayContents (слои маркеров в штатном
@@ -48,7 +52,7 @@ let momTimelineSwitch;
         {key: 'starts', title: 'Карты стартов', color: '#2e7d32', icon: 'favicon.png', hint: 'карты стартов O-Maps (как на starts.html)'},
         {key: 'ostuff', title: 'O-Stuff', color: '#ef6c00', icon: 'images/o-stuff.webp', hint: 'архив карт maps.o-stuff.net',
             header: 'O-STUFF', logo: 'logo/o-stuff.webp'},   // logo — по умолчанию, если у старта/организатора нет своего
-        {key: 'ogps', title: 'O-GPS-Center', color: '#1565c0', icon: 'images/o-gps.gif', hint: 'события календаря O-Maps с трансляцией O-GPS-Center',
+        {key: 'ogps', title: 'O-GPS-Center', color: '#1565c0', icon: 'images/o-gps.gif', hint: 'GPS-трансляции O-GPS-Center (и старты календаря O-Maps с ними)',
             header: 'O-GPS-CENTER', logo: 'logo/o-gps-ad.gif'},
         {key: 'rg', title: 'RouteGadget', color: '#8e24aa', icon: 'images/rg2.webp', hint: 'события календаря O-Maps с RouteGadget',
             header: 'ROUTEGADGET', logo: 'logo/rg2.gif'},
@@ -59,6 +63,8 @@ let momTimelineSwitch;
     const MARKER_SOURCES = SOURCES.filter(s => s.key !== 'omaps');
 
     const OSTUFF_MAP_URL = 'https://maps.o-stuff.net/ru/show_map.php?map=';
+    const OGPS_MEMBERS_URL = 'https://o-gps-center.ru/manage2/events/view/';
+    const OGPS_SITE = 'https://viewer.o-gps-center.ru';   // + адрес файла карты из oGpsBroadcasts
     const DEFAULT_VIEW = {center: [57.5, 38], zoom: 5};
     const DEFAULT_FROM = 2010;
     const THIS_YEAR = new Date().getFullYear();
@@ -153,6 +159,31 @@ let momTimelineSwitch;
             const own = organizerLogo(org);
             if (own && !logos.length) logos.push(own);
             return serviceCard(rec, head, info, logos);
+        }
+        if (rec.og) {
+            // трансляции O-GPS-Center без старта в календаре: одна или несколько (один день, одна карта)
+            const og = rec.og;
+            const url = id => O_GPS_CENTER_PREFIX + id + '/';
+            const head = cardTitle(og[0][4] || 'Трансляция ' + og[0][0], rec.year,
+                ` <a class="map-info-link" href="${esc(url(og[0][0]))}" target="_blank" rel="noopener" title="Трансляция на O-GPS-Center">🔗</a>`);
+            info += dateLine(rec.date, '');   // время начала трансляции не показываем (решение Triton)
+            // карта (у группы — общая) и карты с дистанцией (у каждой трансляции своя)
+            const courses = og.filter(b => b[6]);
+            if (og[0][5] || courses.length) {
+                const links = og[0][5] ? [ext(OGPS_SITE + og[0][5], 'тут')] : [];
+                if (og.length === 1 && courses.length) links.push(ext(OGPS_SITE + courses[0][6], 'с дистанцией'));
+                info += `Карта - ${links.join(', ')}.<br />`.replace('Карта - .<br />', '');
+                if (og.length > 1 && courses.length) {
+                    info += `Дистанции - ${courses.map(b => ext(OGPS_SITE + b[6], b[4] || String(b[0]))).join(', ')}.<br />`;
+                }
+            }
+            if (og.length === 1) {
+                info += `Участники - ${ext(OGPS_MEMBERS_URL + og[0][0], 'тут')}.<br />`;
+                info += `${esc(SRC.ogps.title)} - ${ext(url(og[0][0]), 'тут')}.`;
+            } else {
+                info += `${esc(SRC.ogps.title)} - ${og.map(b => ext(url(b[0]), b[4] || String(b[0]))).join(', ')}.`;
+            }
+            return serviceCard(rec, head, info);
         }
         // трансляция старта календаря или карты O-Maps (rec.isMap)
         // 🔗 в заголовке карты — её страница (map.html), нижняя строка — карта на общей карте (all.html)
@@ -550,7 +581,8 @@ let momTimelineSwitch;
         }
         return found.map(rec => {
             const title = rec.map ? stripTags(String(rec.map.name ?? getMapName(rec.map))) :
-                rec.os ? rec.os[4] || ('Карта ' + rec.os[0]) : stripTags(String(rec.evt.name ?? getMapName(rec.evt)));
+                rec.os ? rec.os[4] || ('Карта ' + rec.os[0]) :
+                rec.og ? rec.og[0][4] || ('Трансляция ' + rec.og[0][0]) : stripTags(String(rec.evt.name ?? getMapName(rec.evt)));
             const when = rec.map ? (rec.year || '') : ddmmyyyy(rec.date);
             return {
                 html: `<img src="${SRC[rec.src].icon}" alt="" class="mom-src-img"> ${esc(title)}` +
@@ -649,6 +681,46 @@ let momTimelineSwitch;
         // карта есть в календаре, но ещё не в oStuffMaps — по старту
         for (const [id, evt] of ostuffEvent) {
             if (!known.has(id)) addOstuff([id, null, null, '', stripTags(String(evt.name ?? '')), '', '', '', stripTags(String(evt.place ?? '')), '', ''], evt);
+        }
+
+        // трансляции O-GPS-Center (oGpsBroadcasts), которых нет в o_gps стартов и карт O-Maps
+        const used = new Set();
+        for (const v of [...events.values(), ...mapByName.values()].map(x => x.o_gps)) ogpsIds(v, used);
+        const ogRows = typeof oGpsBroadcasts !== 'undefined' ? oGpsBroadcasts : [];
+        // трансляции одного дня с одной картой — один старт: если хоть одна из них уже у старта
+        // (или карты) O-Maps, то и остальные не показываются
+        const groupKey = b => b[5] ? `${b[2]}|${b[5]}` : `#${b[0]}`;
+        const usedGroups = new Set(ogRows.filter(b => used.has(b[0])).map(groupKey));
+        const groups = new Map();
+        for (const b of ogRows) {
+            if (!center(b[1]) || used.has(b[0]) || OGPS_SKIP_RE.test(b[4])) continue;
+            const key = groupKey(b);
+            if (usedGroups.has(key)) continue;
+            if (!groups.has(key)) groups.set(key, []);
+            groups.get(key).push(b);
+        }
+        for (const og of groups.values()) {
+            og.sort((a, b) => (a[3] || '').localeCompare(b[3] || '') || a[0] - b[0]);
+            const date = og[0][2] || '';
+            const names = og.map(b => b[4]).join(' ');
+            const [lat, lon] = center(og[0][1]);   // углы — как bounds карт O-Maps
+            records.push({src: 'ogps', lat, lon, year: yearOf(date), date,
+                rog: ROGAINE_WORD_RE.test(names), text: lower([...og.map(b => b[0]), names].join(' ')), og});
+        }
+    }
+
+    // не показывать: тесты, копии, модели; спортивная радиопеленгация («Охота на лис», частоты)
+    const OGPS_SKIP_RE = /тест|копия|модел|\b(test|copy|model)|охот\S* на лис|радиопеленг|\d\s*мгц/i;
+
+    // номера трансляций в значении o_gps (число, строка, адрес …/event/N/, массив, объект) -> в set
+    function ogpsIds(v, set) {
+        if (v == null || v === '') return;
+        if (Array.isArray(v)) v.forEach(x => ogpsIds(x, set));
+        else if (typeof v === 'object') Object.values(v).forEach(x => ogpsIds(x, set));
+        else {
+            const s = String(v);
+            const m = /\/event\/(\d+)/.exec(s) || /^\s*(\d+)\s*$/.exec(s);
+            if (m) set.add(Number(m[1]));
         }
     }
 

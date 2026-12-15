@@ -22,8 +22,9 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
    коммитится: после применения данные живут в самих calendar-*.js.
 
 2. Поиск новых трансляций (без --matches).
-   Скачивает список трансляций с o-gps-center.ru (только страницы списка),
-   отбрасывает трансляции, уже указанные в каком-либо o_gps (в том числе
+   Берёт список трансляций o-gps-center.ru из js/map-of-maps-ogps.js
+   (oGpsBroadcasts; его собирает tools/update_ogps.py — сам этот скрипт сайт
+   не открывает), отбрасывает трансляции, уже указанные в каком-либо o_gps (в том числе
    закомментированном), и для остальных ищет записи календаря без o_gps:
    дата трансляции попадает в даты записи (±1 день — только в отчёт) и в
    названии трансляции есть значимые слова из названия или места записи.
@@ -89,13 +90,14 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
    трансляция, возможно, относится к одной из них, а названия просто не
    совпали. Это подсказка для ручной проверки, в файлы ничего не пишется.
 
-   Кэш списка трансляций. Вес слова считается по всему списку трансляций,
-   а на одной-двух страницах (--fresh) он неточен. Поэтому скачанный список
-   сохраняется в файл (по умолчанию fill_ogps_cache.json рядом со скриптом;
-   его стоит добавить в .gitignore): полный проход без --year и --fresh
-   заменяет кэш целиком, частичный — дополняет. Веса слов и проверка
-   одноимённых стартов в соседние дни берутся по кэшу вместе со скачанным.
-   Если полного прохода ещё не было, скрипт об этом предупреждает.
+   Список трансляций. Вес слова считается по всему списку трансляций, поэтому
+   нужен полный список: js/map-of-maps-ogps.js после хотя бы одного полного
+   прохода update_ogps.py (первый запуск или --full; дата — в строке
+   «// полный список:» файла). Если полного прохода ещё не было, скрипт об
+   этом предупреждает. Свежие трансляции попадают в файл при обычном запуске
+   update_ogps.py; для fill_ogps.py хватает быстрого: update_ogps.py --fast
+   (только список, секунды). sync_calendar.py так и делает перед шагом ogps.
+   Файл старого кэша tools/fill_ogps_cache.json больше не нужен.
 
 Общие правила:
   * правка на месте в каталоге --src; записи, у которых o_gps уже есть, не
@@ -111,21 +113,16 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
   --matches FILE  режим 1: применить карту соответствий FILE.
   --apply         режим 2: вписать уверенные соответствия в файлы
                   (без него — только отчёт).
-  --year YYYY     только записи этого года (по полю date); в режиме 2 ещё и
-                  скачиваются только страницы списка с трансляциями этого
-                  года (список идёт от новых к старым), поэтому поиск быстрее.
-                  Без --year и --fresh скачивается весь список (~700 страниц,
-                  несколько минут).
+  --year YYYY     только записи этого года (по полю date); в режиме 2 — и
+                  только трансляции этого года.
   --fresh [N]     режим 2: только трансляции за последние N дней (по
                   умолчанию 7; дата трансляции не раньше сегодня минус N,
-                  будущие тоже входят) — скачиваются лишь первые страницы
-                  списка, обычно одна-две. Записи календаря — любых лет.
+                  будущие тоже входят). Записи календаря — любых лет.
                   Вместе с --year — пересечение обоих условий.
   --save FILE     режим 2: записать уверенные соответствия в FILE в формате
                   карты (для правки и применения через --matches).
-  --cache FILE    режим 2: файл кэша списка трансляций (по умолчанию
-                  fill_ogps_cache.json рядом со скриптом).
-  --no-cache      режим 2: не читать и не записывать кэш.
+  --ogps FILE     режим 2: файл трансляций (по умолчанию js/map-of-maps-ogps.js
+                  в корне репозитория рядом с tools/, а не в --src).
   --src DIR       каталог с calendar-*.js (по умолчанию js).
   -n, --dry-run   ничего не записывать в calendar-*.js, только показать.
   --zip FILE      упаковать изменённые файлы в архив (внутри — каталог js/);
@@ -141,16 +138,10 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
                   перезаписывается. Работает в обоих режимах.
   -h, --help      справка.
 
-Пока скачивается список трансляций, в консоли одной строкой показывается
-прогресс (как в check_upload.py):
-  [██████████░░░░░░░░░░░░░░░░░░░░] 240/700  34%  трансляций: 4810  прошло 40 с, осталось ~1 мин 17 с
-С --year и --fresh число страниц заранее неизвестно, и прогресс считается
-в днях: сколько дней от самой новой трансляции до границы уже пройдено.
-Строки прогресса нет, если вывод перенаправлен в файл.
-
 Примеры (из корня репозитория):
   python tools/fill_ogps.py --matches ogps_matches.json -n
   python tools/fill_ogps.py --matches ogps_matches.json [--zip ogps.zip]
+  python tools/update_ogps.py --fast                   # сначала — свежий список трансляций
   python tools/fill_ogps.py --year 2026                 # отчёт о новых трансляциях
   python tools/fill_ogps.py --year 2026 --apply -n      # что будет вписано
   python tools/fill_ogps.py --year 2026 --apply         # вписать уверенные
@@ -159,11 +150,10 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
   python tools/fill_ogps.py --fresh 3 --apply           # за 3 дня, вписать уверенные
   python tools/fill_ogps.py --year 2026 --out           # отчёт и в консоль, и в fill_ogps_out.txt
 """
-import argparse, concurrent.futures as cf, datetime as dt, html, json, math, os, re, shutil, subprocess, sys, time, urllib.request, zipfile
+import argparse, datetime as dt, json, math, os, re, shutil, sys, time, zipfile
 from collections import Counter, defaultdict
 
-VIEWER = 'https://o-gps-center.ru/viewer/'
-CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fill_ogps_cache.json')
+OGPS_DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'js', 'map-of-maps-ogps.js')
 BAR_WIDTH = 30
 
 # ---------------------------------------------------------------- прогресс (как в check_upload.py)
@@ -435,84 +425,12 @@ def apply_mapping(src, mapping, dry, zip_path, year=None):
 
 # ---------------------------------------------------------------- список трансляций
 
-ITEM = re.compile(r'<a href="//viewer\.o-gps-center\.ru/viewer/event/(\d+)/">(.*?)</a>\s*</h2>\s*'
-                  r'<div class="complementaries_informations">\s*(\d{4}-\d\d-\d\d)', re.S)
-
-def get_page(p):
-    for attempt in range(4):
-        try:
-            req = urllib.request.Request(f'{VIEWER}?page={p}', headers={'User-Agent': 'Mozilla/5.0 (o-maps fill_ogps)'})
-            return urllib.request.urlopen(req, timeout=40).read().decode('utf-8', 'replace')
-        except Exception as e:
-            err = e
-            time.sleep(2 + 3 * attempt)
-    raise SystemExit(f'не удалось скачать страницу {p}: {err}')
-
-def parse_page(s):
-    items = [dict(id=int(i), name=html.unescape(re.sub(r'\s+', ' ', t)).strip(), date=d) for i, t, d in ITEM.findall(s)]
-    if s.count('box_article') != len(items):
-        print(f'  ! на странице разобрано {len(items)} из {s.count("box_article")} трансляций', file=sys.stderr)
-    return items
-
-def fetch_broadcasts(lo=None, threads=6):
-    """Трансляции со страниц списка: ({id: трансляция}, весь ли список скачан).
-    Список отсортирован от новых к старым; с lo ('ГГГГ-ММ-ДД') скачиваются страницы,
-    пока на очередной порции не останутся только трансляции старше lo."""
-    first = get_page(1)
-    last = max([int(x) for x in re.findall(r'\?page=(\d+)', first)] or [1])
-    items = parse_page(first)
-    if lo:                                   # прогресс в днях: от самой новой трансляции до lo
-        newest = D(max([x['date'] for x in items] or [lo]))
-        progress = Progress((newest - D(lo)).days, fmt=lambda d, t: f'{d}/{t} дн.')
-        left = lambda: (newest - D(min(x['date'] for x in items))).days if items else 0
-    else:
-        progress = Progress(last)
-        left = lambda: p - 1
-    p = 2
-    progress.update(left(), f'страниц: 1, трансляций: {len(items)}')
-    complete = True
-    with cf.ThreadPoolExecutor(threads) as ex:
-        while p <= last:
-            batch = list(range(p, min(last, p + threads - 1) + 1))
-            pages = list(ex.map(get_page, batch))
-            got = [x for s in pages for x in parse_page(s)]
-            items += got
-            p = batch[-1] + 1
-            progress.update(left(), f'страниц: {p - 1}, трансляций: {len(items)}')
-            if lo and got and max(x['date'] for x in got) < lo:
-                complete = p > last
-                break
-    progress.update(progress.total, f'страниц: {p - 1}, трансляций: {len(items)}')
-    return {x['id']: x for x in items}, complete
-
-def load_cache(path):
-    """(дата последнего полного прохода или None, {id: трансляция}) из файла кэша."""
-    try:
-        d = json.load(open(path, encoding='utf-8'))
-        return d.get('full'), {int(k): dict(id=int(k), date=v[0], name=v[1]) for k, v in d['items'].items()}
-    except FileNotFoundError:
-        return None, {}
-    except (ValueError, KeyError, TypeError, IndexError, AttributeError) as e:
-        print(f'  ! кэш {path} не прочитан ({e}), будет записан заново', file=sys.stderr)
-        return None, {}
-
-def save_cache(path, full, items):
-    """Кэш: по трансляции в строке, от новых к старым."""
-    rows = [f'  {json.dumps(str(i))}: {json.dumps([x["date"], x["name"]], ensure_ascii=False)}'
-            for i, x in sorted(items.items(), reverse=True)]
-    text = '{\n "full": ' + json.dumps(full) + ',\n "items": {\n' + ',\n'.join(rows) + '\n }\n}\n'
-    tmp = path + '.tmp'
-    open(tmp, 'w', encoding='utf-8', newline='\n').write(text)
-    os.replace(tmp, path)
-
-def warn_if_not_ignored(path):
-    """Напоминание, если git не игнорирует файл кэша (он не нужен в репозитории и на сайте)."""
-    try:
-        r = subprocess.run(['git', 'check-ignore', '-q', path], capture_output=True)
-    except OSError:
-        return                                          # git не установлен
-    if r.returncode == 1:
-        print(f'  ! {os.path.relpath(path)} не в .gitignore — кэш не нужен в репозитории', file=sys.stderr)
+def load_broadcasts(path):
+    """({id: трансляция}, дата последнего полного прохода update_ogps.py или None) из js/map-of-maps-ogps.js."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import update_ogps
+    rows, full = update_ogps.read_data(path)
+    return {i: dict(id=i, date=r[update_ogps.DATE], name=r[update_ogps.NAME]) for i, r in rows.items()}, full
 
 # ---------------------------------------------------------------- сопоставление
 
@@ -811,8 +729,7 @@ def main():
     ap.add_argument('--fresh', nargs='?', type=int, const=7, metavar='N',
                     help='режим поиска: только трансляции за последние N дней (по умолчанию 7)')
     ap.add_argument('--save', help='режим поиска: записать уверенные соответствия в JSON-карту')
-    ap.add_argument('--cache', default=CACHE, help='файл кэша списка трансляций')
-    ap.add_argument('--no-cache', action='store_true', help='не читать и не записывать кэш')
+    ap.add_argument('--ogps', default=OGPS_DATA, help='файл трансляций (js/map-of-maps-ogps.js, его собирает update_ogps.py)')
     ap.add_argument('--src', default='js', help='каталог с calendar-*.js (по умолчанию js)')
     ap.add_argument('-n', '--dry-run', action='store_true', help='ничего не менять в файлах')
     ap.add_argument('--zip', help='упаковать изменённые файлы в архив')
@@ -844,25 +761,24 @@ def main():
           f'трансляций уже в o_gps: {len(used)}', file=sys.stderr)
     since = (dt.date.today() - dt.timedelta(days=a.fresh)).isoformat() if a.fresh is not None else None
     lo = max(filter(None, [f'{a.year}-01-01' if a.year else None, since]), default=None)
-    full_at, cached = (None, {}) if a.no_cache else load_cache(a.cache)
-    fetched, complete = fetch_broadcasts(lo)
-    if complete:                             # весь список: кэш заменяется целиком
-        pool, full_at = dict(fetched), dt.date.today().isoformat()
-    else:
-        pool = {**cached, **fetched}
-    if not a.no_cache:
-        save_cache(a.cache, full_at, pool)
-        warn_if_not_ignored(a.cache)
-    broadcasts = {i: x for i, x in fetched.items()
-                  if (not a.year or x['date'][:4] == a.year) and (not since or x['date'] >= since)}
+    pool, full_at = load_broadcasts(a.ogps)
+    if not pool:
+        raise SystemExit(f'нет трансляций в {os.path.relpath(a.ogps)}: сначала запустите python tools/update_ogps.py')
+    updated = dt.datetime.fromtimestamp(os.path.getmtime(a.ogps))
+    broadcasts = {i: x for i, x in pool.items()
+                  if (not a.year or x['date'][:4] == a.year) and (not since or x['date'] >= since)
+                  and (not lo or x['date'] >= lo)}
     span = ' за ' + a.year if a.year else ''
     span += f' с {since}' if since else ''
-    print(f'Трансляций в списке{span}: {len(broadcasts)}; для весов слов: {len(pool)}', file=sys.stderr)
+    print(f'Трансляций{span}: {len(broadcasts)}; для весов слов: {len(pool)} '
+          f'({os.path.basename(a.ogps)} от {updated:%d.%m.%Y %H:%M})', file=sys.stderr)
     if not full_at:
-        print('  ! полного прохода по списку ещё не было: веса слов посчитаны по части списка, '
-              'и уверенных соответствий может быть меньше. Запустите один раз без --year и --fresh — '
-              'список сохранится в кэш' + (' (сейчас кэш отключён: --no-cache)' if a.no_cache else ''),
+        print('  ! полного прохода update_ogps.py по списку ещё не было: веса слов посчитаны по части списка, '
+              'и уверенных соответствий может быть меньше. Запустите один раз python tools/update_ogps.py --full --fast',
               file=sys.stderr)
+    if dt.datetime.now() - updated > dt.timedelta(days=1):
+        print('  ! список трансляций старше суток: новых трансляций в нём нет. '
+              'Обновите: python tools/update_ogps.py --fast', file=sys.stderr)
     sure, check, byid, nospb = discover(recs, used, pool, broadcasts, a.year)
     report(sure, check, byid, brief=a.apply and not a.verbose)
     report_spb(*spb_missing(nospb, recs, pool))

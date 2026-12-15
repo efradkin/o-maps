@@ -40,7 +40,11 @@ sync_calendar.py — получение и обновление записей �
             (и новые записи). Хранилище — в корне сайта над --src (--root).
             Долгий шаг; отключается --skip results;
   ogps      fill_ogps.py --apply — ссылки на GPS-трансляции o-gps-center.ru;
-            внешний скрипт, идёт после шагов сайтов, чтобы видеть новые записи;
+            внешний скрипт, идёт после шагов сайтов, чтобы видеть новые записи.
+            Перед ним — update_ogps.py --fast: свежий список трансляций в
+            js/map-of-maps-ogps.js (только страницы списка, секунды; файл
+            обновляется и с -n — это общий список, как хранилище
+            sync_results.py);
   tracks    fill_ski_tracks.py — поле track (ID лыжной трассы из
             js/tracks-ski.js) у записей calendar-ski.js, где его ещё нет:
             по словарю мест, coord и названию трассы; внешний скрипт, идёт
@@ -5188,6 +5192,8 @@ def main():
                 cmd += ['--keep-records']       # records.json — по записанному календарю
             run_external(cmd, 'Результаты и сплиты (sync_results.py)')
         if 'ogps' in steps:
+            run_external([py, os.path.join(TOOLS, 'update_ogps.py'), '--fast'],
+                         'Список GPS-трансляций (update_ogps.py --fast)')
             cmd = [py, os.path.join(TOOLS, 'fill_ogps.py'), '--src', work, '--apply']
             if scope.kind == 'fresh':
                 cmd += ['--fresh', str((dt.date.today() - scope.since).days)]
