@@ -26,6 +26,15 @@ let otherMaps = [
         author: ['SCHGLV_A'],
         region: 'ALTAI'
     },
+    {
+        name: 'Семинский перевал',
+        date: '2026-12-14',
+        url: './maps/other/seminsky_2026_12_14.webp',
+        link: './original_maps/other/seminsky_2026_12_14_omaps.webp',
+        bounds: [[51.0490835, 85.5836678], [51.0476266, 85.6068850], [51.0262537, 85.5800200]],
+        type: ['WINTER'],
+        region: 'ALTAI'
+    },
     // --- Архангельск ---
     {
         name: 'Малые Карелы',

@@ -17623,7 +17623,9 @@ let commonEvents = [
         type: 'SKI',
         fmt: 'спринт, классика, лонг',
         coord: [51.037628, 85.594643],
-        owner: 'FSOR'
+        publish: ['https://t.me/thebestmapmaker/710','https://t.me/thebestmapmaker/716'],
+        owner: 'FSOR',
+        map: 'seminsky_2026_12_14'
     },
     {
         id: 'MAJOR_20261217_2',
