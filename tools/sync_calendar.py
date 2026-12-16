@@ -3512,7 +3512,9 @@ OTIME_TAG_RULES = (
 # Для VK/Telegram учитывается конкретная страница, для сайтов — весь домен.
 OTIME_OWNER_LINKS = {
     'MULTSPORT': (('vk.com', '/multsport'), ('t.me', '/mult_sport')),
-    'MASS_SPORT': (('mass-sport.ru', '/news/mass-events'), ('vk.com', '/mass_sport')),
+    'MASS_SPORT': (('mass-sport.ru', '/news/mass-events'), ('vk.com', '/mass_sport'),
+                   ('new.mass-sport.ru', '/sorevnovaniya'), ('vk.ru', '/masssport_event'),
+                   ('vk.com', '/masssport_event')),
     'GARBOLOVO': (('vk.com', '/sport_v_garbolovo'),
                   ('trassa.garbolovo.info', '/'), ('t.me', '/nashatrassa')),
     'KLLG': (('kllg.su', '/'), ('vk.com', '/club_llg')),
