@@ -4382,7 +4382,11 @@ let events2026 = [
         coord: [60.029278, 30.353764],
         endReg: '2026-11-19',
         bulletin: 'https://o-site.spb.ru/_races/261122_st/261122_info-2.pdf',
-        res: ['https://o-site.spb.ru/_races/261122_st/261122_resof_ST.pdf', 'https://o-site.spb.ru/_races/261122_st/261122_res_lab.pdf'],
+        res: [
+            'https://o-site.spb.ru/_races/261122_st/261122_resof_ST.pdf',
+            'https://o-site.spb.ru/_races/261122_st/261122_res_lab.pdf',
+            'https://o-site.spb.ru/_races/261122_st/261122_resof-ST.pdf'
+        ],
         split: 'https://o-site.spb.ru/_races/261122_st/split.html',
         photo: ['https://barabonov.ru/disk/22-11-2026-podborka','https://vk.ru/album-230167293_315001277','https://disk.yandex.ru/d/iWSYPc_NLD-V8Q'],
         publish: 'https://vk.ru/album-230167293_315001277',
@@ -4605,7 +4609,8 @@ let events2026 = [
             'https://o-site.spb.ru/_races/261213_st/Res_PreO_Sprint_131226.pdf',
             'https://o-site.spb.ru/_races/261213_st/261213_labirint.pdf',
             'https://o-site.spb.ru/_races/261213_st/261213_resof.pdf',
-            'https://o-site.spb.ru/_races/261213_st/261213_res_of.pdf'
+            'https://o-site.spb.ru/_races/261213_st/261213_res_of.pdf',
+            'https://o-site.spb.ru/_races/261213_st/261213_resof_ST.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/261213_st/split.html',
         publish: 'https://vk.ru/album-230167293_315186833',
@@ -4616,6 +4621,16 @@ let events2026 = [
         strava: 21328963449,
         me: 'М45',
         reskeep: 959
+    },
+    {
+        id: 'SPB_20261219_1',
+        date: '2026-12-19',
+        name: 'Районные соревнования по спортивному ориентированию в условиях закрытого помещения',
+        place: 'ГБОУ Школа №691',
+        fmt: 'спринт',
+        coord: [59.917217, 30.444628],
+        orgeo: 57557,
+        endReg: '2026-12-18 18:00'
     },
     {
         id: 'SPB_20261220_1',

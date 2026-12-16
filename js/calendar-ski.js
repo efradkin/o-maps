@@ -9401,7 +9401,8 @@ let skiEvents = [
         track: 'utc_ski',
         o_time: 26686,
         owner: 'FLG_SPB',
-        price: 1
+        price: 1,
+        endReg: '2026-12-28'
     },
     {
         id: 'SKI_20261231_1',
@@ -10052,7 +10053,8 @@ let skiEvents = [
         track: 'pargolovo_ski_2026',
         o_time: 27166,
         owner: 'FLG_SPB',
-        price: 1
+        price: 1,
+        endReg: '2027-02-21'
     },
     {
         id: 'SKI_20270223_4',
@@ -10552,7 +10554,8 @@ let skiEvents = [
         track: 'utc_ski',
         o_time: 27167,
         owner: 'FLG_SPB',
-        price: 1
+        price: 1,
+        endReg: '2027-04-02'
     },
     {
         id: 'SKI_20270411_RL1',
