@@ -698,7 +698,7 @@ let otherMaps = [
         me: '+'
     },
     {
-        name: 'Гронозаводск',
+        name: 'Горнозаводск',
         year: 2026,
         url: './maps/other/gornozavodsk_ski_2026_12_05.webp',
         link: './original_maps/other/gornozavodsk_ski_2026_12_05_omaps.webp',
@@ -707,7 +707,7 @@ let otherMaps = [
         type: 'WINTER'
     },
     {
-        name: 'Гронозаводск',
+        name: 'Горнозаводск',
         year: 2016,
         url: './maps/other/gornozavodsk_ski_2016_01_23.webp',
         link: './original_maps/other/gornozavodsk_ski_2016_01_23_omaps.webp',
