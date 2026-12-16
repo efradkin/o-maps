@@ -9343,7 +9343,7 @@ let skiEvents = [
         coord: [60.462416, 30.29462],
         track: 'orekhovo_12_ski_2026',
         o_time: 26666,
-        link: 'https://sportdrivecompany.ru/lyzhnaya-gonka-pervyj-sneg-2024/',
+        link: ['https://sportdrivecompany.ru/lyzhnaya-gonka-pervyj-sneg-2024/', 'https://sportdrivecompany.ru/lyzhnaia-gonka-pervyi-sneg-2026'],
         endReg: '2026-12-24',
         start: 'SPORTDRIVE',
         price: 1
