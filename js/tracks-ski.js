@@ -4863,6 +4863,136 @@ let skiTracks = [
         info: 'Круг 5km с перевала Уреньга.',
         gpx: 'tracks/ski/urenga_ski_omaps.gpx',
         type: ['SKI']
+    },
+    {
+        name: 'Böckstein, Böcksteiner Loipe',
+        sneg: 'bockstein',
+        source: 'stremglav',
+        length: 5,
+        region: 'AUSTRIA',
+        info: 'Бад-Гастайн, высота 1100 м. Основной круг 5 км, освещённый вечерний круг Böckstein Flutlichtloipe 1,5 км.',
+        link: 'https://365austria.com/listing/langlaufen-in-bad-gastein-die-boecksteiner-loipe/',
+        gpx: 'tracks/ski/bockstein_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
+    },
+    {
+        name: 'Чунли (Чжанцзякоу), Гуяншу',
+        source: 'stremglav',
+        region: 'CHINA',
+        info: 'Национальный центр лыжных гонок в Гуяншу, где проходили лыжные гонки Олимпийских игр 2022 года.',
+        gpx: 'tracks/ski/chongli_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
+    },
+    {
+        name: 'Чанчунь, парк Цзинъюэтань',
+        sneg: 'Jingyuetan',
+        source: 'stremglav',
+        region: 'CHINA',
+        info: 'Главный центр беговых лыж в Китае: лесной парк Цзинъюэтань, здесь проходит марафон Vasaloppet China (Worldloppet). Трасса идёт через сосновый лес и вдоль озера, работает с конца ноября – начала декабря до середины марта. Снега мало, поэтому трассу делают из искусственного снега с конца октября. Есть прокат, вакс-кабины, раздевалки, кафе. Вход — недорогой билет в парк. Доехать из центра Чанчуня можно на метро (линия 3) или автобусе.',
+        link: 'https://www.vasaloppetchina.com/',
+        gpx: 'tracks/ski/jingyuetan_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
+    },
+    {
+        name: 'Ябули',
+        source: 'stremglav',
+        region: 'CHINA',
+        info: 'Горнолыжный и лыжный курорт Ябули в провинции Хэйлунцзян, место лыжных гонок зимних Азиатских игр 2025 года.',
+        gpx: 'tracks/ski/yabuli_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
+    },
+    {
+        name: 'Ангарск, 189-й квартал',
+        source: 'stremglav',
+        region: 'IRKUTSK',
+        gpx: 'tracks/ski/angarsk_189_kvartal_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Болхов',
+        source: 'stremglav',
+        region: 'ORLOV',
+        gpx: 'tracks/ski/bolhov_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Боровский парк',
+        sneg: 'borovski-park',
+        source: 'stremglav',
+        region: 'MSK',
+        info: 'Зимой 2026/27 обещано открытие трассы 2 км с оснежением и освещением. Построен стартовый блок: раздевалка, туалеты, прокат, буфет, медкабинет.',
+        gpx: 'tracks/ski/borovski_park_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Верх-Тула',
+        sneg: 'verh-tula',
+        source: 'stremglav',
+        region: 'NSK',
+        info: 'Муниципальная лыжная трасса (МАУ «Верх-Тула Спорт») с тёплой раздевалкой и гардеробом. Готовятся круги 1 км и 2,5 км. Работает кафе, есть прокат. База открыта со среды по воскресенье с 10:00 до 18:00, если мороз не сильнее −25°.',
+        gpx: 'tracks/ski/verh_tula_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
+    },
+    {
+        name: 'Динамо',
+        source: 'stremglav',
+        region: 'SAMARA',
+        info: 'Лыжная база «Динамо» в Красноглинском районе, рядом с «Чайкой». Часть трасс общая.',
+        gpx: 'tracks/ski/dinamo_samara_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
+    },
+    {
+        name: 'Масленка',
+        source: 'stremglav',
+        region: 'VLADIMIR',
+        gpx: 'tracks/ski/maslenka_vladimir_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Орлёнок',
+        source: 'stremglav',
+        region: 'VOLOGDA',
+        gpx: 'tracks/ski/orlenok_vologda_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Саянск, горнолыжка',
+        source: 'stremglav',
+        region: 'IRKUTSK',
+        gpx: 'tracks/ski/sayansk_gornolyzhka_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Семёнково',
+        source: 'stremglav',
+        region: 'VOLOGDA',
+        gpx: 'tracks/ski/semenkovo_vologda_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Щиброво, Чечерка',
+        sneg: 'checherka',
+        source: 'stremglav',
+        region: 'MSK',
+        info: 'Лыжня вдоль реки Чечёрка. Круги 3,5 и 7 км, рельеф равнинный, прогулочный. Тёплая раздевалка, биотуалет, бесплатный прокат лыж (по документу). Лыжню обновляют ежедневно.',
+        gpx: 'tracks/ski/checherka_ski_omaps.gpx',
+        type: ['SKI']
+    },
+    {
+        name: 'Щучинск, НЦЛС',
+        sneg: 'schuchinsk',
+        source: 'stremglav',
+        region: 'KAZAKHSTAN',
+        info: 'Национальный центр лыжного спорта. Трассы международного уровня: качественная подготовка, освещение, стрельбище, стадион, трамплин, рельефная лыжероллерная трасса (вход 1500 тенге в сутки). Гостиница, кафе, столовая, бассейн, спортзалы. Во время соревнований трасса может быть закрыта для свободного катания. Тел. +7 (71636) 7-92-93.',
+        gpx: 'tracks/ski/schuchinsk_ski_omaps.gpx',
+        ski_kind: 'SKATE_ROUTE',
+        type: ['SKI']
     }
 ,
     {
@@ -7554,6 +7684,7 @@ let skiTracks = [
     },
     {
         name: 'Чайка',
+        sneg: 'chaikasamara',
         region: 'SAMARA',
         source: 'skisport',
         length: 12.0,
@@ -7570,9 +7701,11 @@ let skiTracks = [
     },
     {
         name: 'Черемушки',
+        sneg: 'cheremag',
         region: 'MAGADAN',
         source: 'skisport',
         length: 5.1,
+        info: 'Лыжный стадион им. Елены Вяльбе в мкр. Снежная долина. Круг 5 км, зимой трасса целиком освещена. Лыжероллерная трасса 1,4 км. Есть тяжёлый ратрак. В 2026 году привезли снежные пушки. Парковка бесплатная, общедоступной раздевалки пока нет.',
         gpx: 'tracks/ski/cheremushki_1_ski_omaps.gpx',
         ski_kind: 'SKATE_ROUTE',
         type: ['SKI']
