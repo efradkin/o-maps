@@ -17261,7 +17261,7 @@ let fsorEvents = [
         id: 'MAJOR_20260716_1',
         date: '2026-07-16',
         endDate: '2026-07-20',
-        place: 'Аскат, Алтай',
+        place: 'Аскат',
         name: 'Первенство России',
         info: 'Личные соревнования. Группы: МЖ-14, 16, 18, 20, 23.',
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
@@ -17272,7 +17272,9 @@ let fsorEvents = [
         endReg: '2026-07-12 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51099_98eea239a7.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51099',
-        o_gps: 25626
+        o_gps: 25626,
+        publish: ['https://t.me/thebestmapmaker/629','https://t.me/thebestmapmaker/631','https://t.me/thebestmapmaker/633'],
+        map: 'askat_2026'
     },
     {
         id: 'MAJOR_20260806_2',

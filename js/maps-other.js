@@ -37,6 +37,16 @@ let otherMaps = [
         owner: 'SFSO_ALTAI',
         region: 'ALTAI'
     },
+    {
+        name: 'Аскат',
+        year: 2026,
+        url: './maps/other/askat_2026.webp',
+        link: ['./original_maps/other/askat_2026_07_17_omaps.webp','./original_maps/other/askat_2026_07_18_omaps.webp','./original_maps/other/askat_2026_07_19_omaps.webp'],
+        bounds: [[51.5547411, 85.8793545], [51.5527131, 85.9160900], [51.5289043, 85.8757925]],
+        author: ['PSTVTV','ZKN_V','PZDV_S'],
+        owner: 'SFSO_ALTAI',
+        region: 'ALTAI'
+    },
     // --- Архангельск ---
     {
         name: 'Малые Карелы',
