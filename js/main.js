@@ -825,8 +825,11 @@ if (mapElement) {
     if (MAP_NAME_PARAM) {
         let m = getMapForName(MAP_NAME_PARAM);
         if (m) {
-            // включить слои, без которых syncMaps() эту карту не покажет
-            if (isRogaine(m)) {
+            // включить слои, без которых syncMaps() эту карту не покажет.
+            // На лыжных трассах в «Картах» и зимние (isMapAcceptable), а в oMaps
+            // других карт там нет - слой «Карты» включаем всегда.
+            const skiPage = typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE;
+            if (isRogaine(m) || skiPage) {
                 if (typeof rogaineGroup !== 'undefined') {
                     activateLayer(rogaineGroup);
                 }
