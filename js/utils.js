@@ -41,7 +41,7 @@ const SERVICES = [
     { re: /livelox\.com/i, label: 'Livelox', img: 'images/livelox.webp' },
 ];
 
-const OLIVE_IMAGE_URL = './maps/olive.png';
+const HIDDEN_IMAGE_URL = './maps/hidden.png';     // скрытые (hidden) карты
 const EMPTY_IMAGE_URL = './maps/empty.png';
 
 const regions = {
@@ -1894,13 +1894,13 @@ function upZindex(ovrl) {
 }
 
 function mapImageUrl(m) {
-    return isMapHidden(m) ? OLIVE_IMAGE_URL : m.url;
+    return isMapHidden(m) ? HIDDEN_IMAGE_URL : m.url;
 }
 
 function hideMap(map, url, isHidden, name, year) {
     map.eachLayer(function(layer){
         if (isHidden) {
-            if (layer._url && layer._url.includes(OLIVE_IMAGE_URL) &&
+            if (layer._url && layer._url.includes(HIDDEN_IMAGE_URL) &&
                 (layer.options.alt === name) && layer.mapPopupHtml && layer.mapPopupHtml().includes(`(${year})`)) {
                 layer.removeFrom(map);
                 layer.hiddenMap = true;
@@ -4445,7 +4445,7 @@ function initHistoryPlacesMap(places, options = {}) {
         if (!p.overlay) return null;
         if (!overlays.has(p.id)) {
             const [file, url, corners, hidden] = p.overlay;
-            const src = root + (hidden ? OLIVE_IMAGE_URL : url).replace(/^\.\//, '');
+            const src = root + (hidden ? HIDDEN_IMAGE_URL : url).replace(/^\.\//, '');
             const ll = corners.map(c => L.latLng(c));
             const layer = ll.length >= 3
                 ? L.imageOverlay.rotated(src, ll[0], ll[1], ll[2], {opacity: 1, alt: file})
