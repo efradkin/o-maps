@@ -33,6 +33,8 @@ let otherMaps = [
         link: './original_maps/other/seminsky_2026_12_14_omaps.webp',
         bounds: [[51.0490835, 85.5836678], [51.0476266, 85.6068850], [51.0262537, 85.5800200]],
         type: ['WINTER'],
+        author: 'PSTVTV',
+        owner: 'SFSO_ALTAI',
         region: 'ALTAI'
     },
     // --- Архангельск ---

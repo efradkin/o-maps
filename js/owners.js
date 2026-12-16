@@ -275,6 +275,10 @@ let owners = {
         name: '<a href="https://www.fso-sk.ru/">Федерация спортивного ориентирования Ставропольского края</a>',
         logo: 'len_obl.gif'
     },
+    SFSO_ALTAI: {
+        name: '<a href="https://vk.ru/orienteering04">Федерация спортивного ориентирования республики Алтай</a>',
+        logo: 'altai.webp'
+    },
     STAVROPOL_IKAR: {
         title: '<a href="https://o-ikar.com">Клуб активного отдыха, спорта и путешествий ИКАР</a>',
         name: '<a href="https://o-ikar.com">Клуб активного отдыха, спорта и путешествий ИКАР</a> (СКНП ФСО СК), Дегтярев Дмитрий Михайлович (+7 915 260 36 52).',
