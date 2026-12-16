@@ -551,6 +551,8 @@ const isMobile = regex.test(navigator.userAgent) ||
 
 function loadAllCalendars() {
     return [
+        // общий календарь (js/calendar-common.js): всероссийские и прочие старты с картами
+        ...(typeof commonEvents !== 'undefined' && Array.isArray(commonEvents) ? commonEvents : []),
         ...(typeof samaraEvents2026 !== 'undefined' && Array.isArray(samaraEvents2026) ? samaraEvents2026 : []),
         ...(typeof mskEvents2026 !== 'undefined' && Array.isArray(mskEvents2026) ? mskEvents2026 : []),
         ...(typeof mskEvents2025 !== 'undefined' && Array.isArray(mskEvents2025) ? mskEvents2025 : []),
