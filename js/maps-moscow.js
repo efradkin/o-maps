@@ -4260,14 +4260,16 @@ let moscowMaps = [
         link: './original_maps/moscow/lr/miitovskaja_2001_omaps.jpg',
         bounds: [[55.8774776, 37.0802307], [55.8744441, 37.1076107], [55.8622839, 37.0721197]],
         author: 'OGRZKV',
-        owner: 'NLTV_D'
+        owner: 'OGRZKV'
     },
     {
         name: 'Миитовская',
-        year: 2021,
+        year: 2016,
         url: './maps/moscow/miitovskaja_2021.webp',
         link: './original_maps/moscow/lr/miitovskaja_2021_omaps.jpg',
-        bounds: [[55.8772127, 37.0770121], [55.875359, 37.1004009], [55.8596105, 37.0715618]]
+        bounds: [[55.8772127, 37.0770121], [55.875359, 37.1004009], [55.8596105, 37.0715618]],
+        author: 'OGRZKV',
+        owner: 'OGRZKV'
     },
     {
         name: 'Алтуфьево, Хлебниковский лесопарк',

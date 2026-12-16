@@ -489,6 +489,7 @@ let owners = {
     NLTV_D: {
         name: 'По вопросам использования карты обращайтесь к Дмитрию Налётову - +79166509491 (WhatsApp. Telegram), dmitry@sportident.ru.'
     },
+    OGRZKV: { name: 'Огрызков Алексей' },
     OKHTNKV: {
         name: 'Охотников С.В.'
     },
