@@ -11,7 +11,7 @@ let otherMaps = [
         bounds: [[53.4550425, 83.0844498], [53.4497269, 83.3706093], [53.3375359, 83.0794716]],
         type: ['ROGAINE'],
         author: ['SCHGLV_A'],
-        region: 'ALTAI'
+        region: 'ALTAYSKI_KRAI'
     },
     {
         name: 'Косиха',
@@ -24,7 +24,7 @@ let otherMaps = [
         bounds: [[53.4230367, 84.3806648], [53.4292762, 84.6912003], [53.2926178, 84.3897629]],
         type: ['ROGAINE'],
         author: ['SCHGLV_A'],
-        region: 'ALTAI'
+        region: 'ALTAYSKI_KRAI'
     },
     {
         name: 'Семинский перевал',

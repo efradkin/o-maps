@@ -17643,7 +17643,7 @@ let fsorEvents = [
         id: 'MAJOR_20261210_1',
         date: '2026-12-10',
         endDate: '2026-12-15',
-        place: 'Алтай, Семинский перевал',
+        place: 'Семинский перевал',
         name: 'Кубок России',
         orgeo: 'seminsky2026',
         endReg: '2026-12-07 23:55',
@@ -17652,13 +17652,15 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 2х, классика, марафон',
         coord: [51.037628, 85.594643],
-        start: 'RUS_CUP'
+        start: 'RUS_CUP',
+        map: 'seminsky_2026_12_14',
+        region: 'ALTAI'
     },
     {
         id: 'MAJOR_20261217_1',
         date: '2026-12-17',
         endDate: '2026-12-23',
-        place: 'Алтай, Семинский перевал',
+        place: 'Семинский перевал',
         name: 'Чемпионат России',
         orgeo: 'seminsky2026',
         endReg: '2026-12-07 23:55',
@@ -17667,7 +17669,9 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'масстарт, многодневная, эстафета 2х, классика, лонг-масстарт',
         coord: [51.037628, 85.594643],
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        map: 'seminsky_2026_12_14',
+        region: 'ALTAI'
     },
     {
         id: 'MAJOR_20270103_1',

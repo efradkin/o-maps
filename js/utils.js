@@ -49,8 +49,12 @@ const regions = {
         name: 'Австрия'
     },
     ALTAI: {
+        name: 'Алтай',
+        logo: 'altai.webp'
+    },
+    ALTAYSKI_KRAI: {
         name: 'Алтайский край',
-        logo: 'altai.gif'
+        logo: 'altaysky_krai.gif'
     },
     AMUR: {
         name: 'Амурская обл'
@@ -2485,8 +2489,11 @@ function findEventsForMap(m, withMap, start) {
     if (EVENTS_FOR_MAPS_CACHE[cacheKey]) {
         result = [...EVENTS_FOR_MAPS_CACHE[cacheKey]];
     } else {
-        if (typeof oEvents !== 'undefined') {
-            result = mapName ? oEvents.filter(e => {
+        // mapEvents - свои события для карт у страницы (ski-tracks.html), иначе oEvents
+        const events = typeof mapEvents !== 'undefined' ? mapEvents
+            : (typeof oEvents !== 'undefined' ? oEvents : undefined);
+        if (events) {
+            result = mapName ? events.filter(e => {
                 if (start && !checkStartMap(start, e)) { // точное совпадение кода, не подстрока
                     return false;
                 }

@@ -17613,7 +17613,7 @@ let commonEvents = [
         id: 'MAJOR_20261210_2',
         date: '2026-12-10',
         endDate: '2026-12-15',
-        place: 'Семинский перевал, Алтай',
+        place: 'Семинский перевал',
         name: 'Всероссийские соревнования',
         info: 'Личные соревнования. Группы: МЖ-14, 17.',
         orgeo: 'seminsky2026',
@@ -17625,13 +17625,14 @@ let commonEvents = [
         coord: [51.037628, 85.594643],
         publish: ['https://t.me/thebestmapmaker/710','https://t.me/thebestmapmaker/716'],
         owner: 'FSOR',
-        map: 'seminsky_2026_12_14'
+        map: 'seminsky_2026_12_14',
+        region: 'ALTAI'
     },
     {
         id: 'MAJOR_20261217_2',
         date: '2026-12-17',
         endDate: '2026-12-23',
-        place: 'Семинский перевал, Алтай',
+        place: 'Семинский перевал',
         name: 'Всероссийские соревнования',
         info: 'Личные соревнования. Группы: МЖ-14, 17.',
         orgeo: 'seminsky2026',
@@ -17641,7 +17642,9 @@ let commonEvents = [
         type: 'SKI',
         fmt: 'классика, общий старт, многодневная, эстафета 2х, лонг',
         coord: [51.037628, 85.594643],
-        owner: 'FSOR'
+        owner: 'FSOR',
+        map: 'seminsky_2026_12_14',
+        region: 'ALTAI'
     },
     {
         id: 'MAJOR_20261224_1',
