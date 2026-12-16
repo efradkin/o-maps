@@ -772,7 +772,7 @@ let owners = {
         logo: 'demino.gif'
     },
     MASS_SPORT: {
-        name: '<a href="https://mass-sport.ru/">Масс-спорт</a> (<a href="https://vk.ru/mass_sport">ВК</a>)',
+        name: '<a href="https://mass-sport.ru/">Масс-спорт</a> (<a href="https://vk.ru/mass_sport">ВК</a>, <a href="https://new.mass-sport.ru/sorevnovaniya/">старты</a>)',
         logo: 'mass-sport.webp'
     },
     FLG_SPB: {

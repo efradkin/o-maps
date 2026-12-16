@@ -17592,7 +17592,9 @@ let commonEvents = [
         owner: 'FSOR',
         orgeo: 55018,
         orgeo_live: true,
-        endReg: '2026-12-02 08:00'
+        endReg: '2026-12-02 08:00',
+        publish: 'https://t.me/o_perm/2232',
+        map: 'gornozavodsk_ski_2026_12_05'
     },
     {
         id: 'MAJOR_20261210_2',

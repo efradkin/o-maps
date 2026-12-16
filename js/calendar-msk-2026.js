@@ -4354,6 +4354,7 @@ let mskEvents2026 = [
         place: "Головинский канал",
         orgeo: 57434,
         reg: "https://buyrun.ru/event/166",
+        res: "https://malahit-sprint.ru/live/start-2026-12-17-nochnoj-sprint-golovinskij-kanal",
         type: "ORIENT",
         fmt: "ночной спринт",
         coord: [55.845124, 37.507398],

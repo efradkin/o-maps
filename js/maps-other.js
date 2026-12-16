@@ -697,6 +697,25 @@ let otherMaps = [
         region: 'PERM',
         me: '+'
     },
+    {
+        name: 'Гронозаводск',
+        year: 2026,
+        url: './maps/other/gornozavodsk_ski_2026_12_05.webp',
+        link: './original_maps/other/gornozavodsk_ski_2026_12_05_omaps.webp',
+        bounds: [[58.3480194, 58.3773136], [58.3438078, 58.4101009], [58.3365097, 58.3711338]],
+        region: 'PERM',
+        type: 'WINTER'
+    },
+    {
+        name: 'Гронозаводск',
+        year: 2016,
+        url: './maps/other/gornozavodsk_ski_2016_01_23.webp',
+        link: './original_maps/other/gornozavodsk_ski_2016_01_23_omaps.webp',
+        bounds: [[58.3455646, 58.3752966], [58.3433574, 58.3920765], [58.3291875, 58.3677435]],
+        region: 'PERM',
+        o_gps: 855,
+        type: 'WINTER'
+    },
     // --- Ростов ---
     {
         name: 'Калитвенская',
