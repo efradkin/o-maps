@@ -127,6 +127,16 @@
     <script src="js/maps-rogaine-beketov.js?v=85"></script>
     <script src="js/maps-rogaine-kkm.js?v=85"></script>
     <script src="js/maps-rogaine-rfar.js?v=85"></script>
+    <script src="js/maps-special.js?v=85"></script>
+    <script src="js/maps-fun.js?v=85"></script>
+    <script src="js/maps-forest-toksovo.js?v=85"></script>
+    <script src="js/maps-moscow.js?v=85"></script>
+    <script src="js/maps-ryazan.js?v=85"></script>
+    <script src="js/maps-samara.js?v=85"></script>
+    <script src="js/maps-bash.js?v=85"></script>
+    <script src="js/maps-pskov.js?v=85"></script>
+    <script src="js/maps-other.js?v=85"></script>
+    <script src="js/maps-nn.js?v=85"></script>
 
     <script src="js/tracks-run.js?v=85"></script>
     <script src="js/tracks-ski.js?v=85"></script>
@@ -152,11 +162,30 @@
         let loadImagesRequired = true;
         let loadTracksRequired = true;
 
-        let oMaps = [
+        // Слой «Карты»: карты с типом ROGAINE или WINTER (один или вместе с другими).
+        // Сначала рогейны, потом зимние: зимние грузятся позже и лежат сверху.
+        // Карта с обоими типами считается зимней.
+        const isWinterType = m => !isEmpty(m.type) && m.type.includes('WINTER');
+        const isRogaineType = m => !isEmpty(m.type) && m.type.includes('ROGAINE');
+        const skiPageMaps = [
             ...rogaineRfarMaps,
             ...rogaineBeketovMaps,
             ...rogaineKkmMaps,
             ...rogaineMaps,
+            ...specialMaps,
+            ...funMaps,
+            ...toksovoMaps,
+            ...moscowMaps,
+            ...ryazanMaps,
+            ...samaraMaps,
+            ...bashMaps,
+            ...pskovMaps,
+            ...otherMaps,
+            ...nnMaps,
+        ];
+        let oMaps = [
+            ...skiPageMaps.filter(m => isRogaineType(m) && !isWinterType(m)),
+            ...skiPageMaps.filter(m => isWinterType(m)),
         ];
 
         const oEvents = [

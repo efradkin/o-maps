@@ -143,7 +143,7 @@ function allocateMap(m, layer) {
     } else {
         // карты: как и на остальных страницах, в группу не кладутся —
         // показ и отсечение делает syncMaps() по id группы
-        if (m.type && m.type.includes('ROGAINE')) {
+        if (isMapAcceptable(m)) {
             pushAgeFreeGroupToMap(m, rogaineGroup);
         } else {
             //processTrackMap(m, layer, mapsGroup);
@@ -172,9 +172,22 @@ function addTrackVariantLayer(m, layer) {
     }
 }
 
-function isMapAcceptable(m) {
-    return m.type && m.type.includes('ROGAINE') && !m.hidden;
+function isSkiTracksPage() {
+    return typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE;
 }
+
+// Слой «Карты»: рогейны; на странице лыжных трасс ещё и зимние карты
+// (тип ROGAINE или WINTER, один или с другими)
+function isMapAcceptable(m) {
+    return m.type && (m.type.includes('ROGAINE') || (isSkiTracksPage() && m.type.includes('WINTER'))) && !m.hidden;
+}
+
+// Только для лыжных трасс: порядок карт без своего zindex (см. applyMapStyles
+// в main.js) - зимние (и рогейн+зима) поверх рогейнов, как бы ни догружались картинки.
+// Не выше 1: первый подъём кликом (upZindex, maxZindex = 2) должен быть выше всех.
+const pageMapZIndex = isSkiTracksPage() ? function (m) {
+    return m.type && m.type.includes('WINTER') ? 1 : 0;
+} : undefined;
 
 function buildContextmenuItems() {
     return [{

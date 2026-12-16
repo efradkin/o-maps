@@ -2190,6 +2190,13 @@ function applyMapStyles(m) {
         if (el) {
             if (m.zindex) {
                 el.style.zIndex = m.zindex;
+            } else if (typeof pageMapZIndex === 'function') {
+                // свой порядок карт страницы (map-build-tracks.js); ставим один раз
+                // на элемент, чтобы не сбросить подъём карты кликом (upZindex)
+                if (!el.dataset.pageZ) {
+                    el.dataset.pageZ = '1';
+                    el.style.zIndex = pageMapZIndex(m);
+                }
             } else if (isRogaine(m) && el.style.zIndex === '') {
                 // рогейн-подложки — под ориент-картами (как раньше делал
                 // allocateMap), пока их не подняли кликом или списком карт
