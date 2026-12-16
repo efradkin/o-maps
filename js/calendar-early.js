@@ -3733,6 +3733,15 @@ let eventsEarly = [
         start: 'MB'
     },
     {
+        id: 'SPB_20021213_1',
+        date: '2002-12-13',
+        place: 'Павловск',
+        name: 'Снежная тропа',
+        maps: './original_maps/starts/other/pavlovsk_2002_12_13_omaps.webp',
+        map: 'pavlovsk_2012',
+        start: 'SNOW_WAY'
+    },
+    {
         id: 'SPB_20030220_1',
         date: '2003-02-17',
         endDate: '2003-02-23',
@@ -3750,6 +3759,15 @@ let eventsEarly = [
         start: 'SNOW_WAY',
         map: 'elagin_2000',
         maps: './original_maps/starts/other/elagin_2003_01_19_omaps.webp'
+    },
+    {
+        id: 'SPB_20030313_1',
+        date: '2003-03-13',
+        place: 'Удельный парк',
+        name: 'Снежная тропа',
+        start: 'SNOW_WAY',
+        map: 'udelny_1987',
+        maps: './original_maps/starts/other/udelny_2003_03_13_omaps.webp'
     },
     {
         id: 'SPB_20030614_1',
