@@ -127,6 +127,15 @@ let rules = [
         url: './rules/iof_isinom_2026_6.7.3_omaps.pdf',
         link: ['./rules/iof_isinom_2026_6.7.3_omaps.ocd','./rules/iof_isinom_2026_6.7.3_omaps.omap'],
         owner: 'IOF',
+        outdated: true,
+        lng: 'en'
+    },
+    {
+        name: 'International Specification for Indoor Orienteering Maps (ISInOM)',
+        year: 2027,
+        url: './rules/iof_isinom_2027_omaps.pdf',
+        link: ['./rules/iof_isinom_2027_course_settings_omaps.ocd','./rules/iof_isinom_2027_symbols_omaps.ocd','./rules/iof_isinom_2027_symbols_omaps.omap','./rules/iof_isinom_2027_purple_pen_symbols_omaps.xml'],
+        owner: 'IOF',
         lng: 'en'
     },
     {
