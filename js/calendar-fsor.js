@@ -499,6 +499,7 @@ let fsorEvents = [
         ],
         coord: [58.38333, 58.31667],
         start: ['SKI_USSR_1989','SKI_USSR'],
+        region: 'PERM',
         planner: ['MTN_Y','SVIR_A'],
         map: 'lubenets_winter_1989'
     },
@@ -2069,7 +2070,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'общий старт, спринт, лонг',
         coord: [58.38333, 58.31667],
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20080125_1',
@@ -7231,7 +7233,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, общий старт, классика, эстафета 3х, марафон',
         coord: [58.38333, 58.31667],
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20180316_2',
@@ -7243,7 +7246,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, общий старт',
         res: 'https://rufso.ru/wp-content/uploads/2018/03/ЧР-Лыжная-гонка-классика-общий-старт.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20180317_1',
@@ -7255,7 +7259,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'https://rufso.ru/wp-content/uploads/2018/03/ЧР-Лыжная-гонка-классика.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20180318_1',
@@ -7267,7 +7272,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://rufso.ru/wp-content/uploads/2018/03/ЧР-Лыжная-гонка-эстафета-3-человека.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20180319_1',
@@ -7279,7 +7285,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         res: 'https://rufso.ru/wp-content/uploads/2018/03/ЧР-Лыжная-гонка-марафон.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'SPB_20180316_1',
@@ -10275,10 +10282,12 @@ let fsorEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
+        region: 'PERM',
         orgeo: 'gornaz',
         orgeo_live: true,
         endReg: '2020-12-09 13:00',
-        res: 'https://rufso.orgeo.ru/event/results/gornaz'
+        res: 'https://rufso.orgeo.ru/event/results/gornaz',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20201212_1',
@@ -10321,10 +10330,12 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 14299,
         orgeo_live: true,
         endReg: '2020-12-15 20:00',
-        res: 'https://rufso.orgeo.ru/event/results/14299'
+        res: 'https://rufso.orgeo.ru/event/results/14299',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20201217_1',
@@ -10336,7 +10347,8 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная, эстафета 2х',
         coord: [58.38333, 58.31667],
         photo: 'https://vk.com/album-365697_275305335',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20201217_2',
@@ -10348,7 +10360,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг, общий старт',
         res: 'https://rufso.ru/wp-content/uploads/2020/12/Протокол-ЧР-ЛГ-лонг-общий-старт.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20201218_1',
@@ -10360,7 +10373,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'https://rufso.ru/wp-content/uploads/2020/12/Протокол-ЧР-ЛГ-классика.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20201220_1',
@@ -10372,7 +10386,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'многодневная',
         res: 'https://rufso.ru/wp-content/uploads/2020/12/Протокол-ЧР-ЛГ-многодневная.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20201221_1',
@@ -10384,7 +10399,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 2х',
         res: 'https://rufso.ru/wp-content/uploads/2020/12/Протокол-ЧР-ЛГ-эстафета-2-человека.pdf',
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20210103_1',
@@ -10397,9 +10413,11 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, классика, общий старт, эстафета 2х',
         coord: [58.334614, 58.386513],
         start: 'RUS_CUP',
+        region: 'PERM',
         orgeo: 14469,
         orgeo_live: true,
-        endReg: '2021-01-02 10:00'
+        endReg: '2021-01-02 10:00',
+        map: ['gornozavodsk_ski_2016_01_23','gornozavodsk_ski_2026_12_05']
     },
     {
         id: 'MAJOR_20210104_1',
@@ -14020,9 +14038,11 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
+        region: 'PERM',
         orgeo: 30659,
         orgeo_live: true,
-        endReg: '2023-11-28 06:00'
+        endReg: '2023-11-28 06:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20231201_1',
@@ -14065,10 +14085,12 @@ let fsorEvents = [
         fmt: 'классика, общий старт, многодневная',
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 31032,
         orgeo_live: true,
         endReg: '2023-12-07 07:00',
-        o_gps: 17941
+        o_gps: 17941,
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20231214_1',
@@ -14084,7 +14106,8 @@ let fsorEvents = [
         bulletin: 'https://orgeo.ru/files/event/file/31033_39eecb1261.pdf',
         res: 'http://azvs-krsk.ru/assets/img/downloadFile/%D0%A7%D0%A0_%D0%BB%D1%8B%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0_%D0%93%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA_17.12.2023.pdf',
         coord: [58.38333, 58.31667],
-        start: 'SKI_RUS'
+        start: 'SKI_RUS',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20231214_2',
@@ -15509,10 +15532,12 @@ let fsorEvents = [
         fmt: 'классика, общий старт, многодневная, лонг',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
+        region: 'PERM',
         orgeo: 37081,
         orgeo_live: true,
         endReg: '2024-12-04 08:00',
-        video: 'https://t.me/lamporient/5671'
+        video: 'https://t.me/lamporient/5671',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20241206_1',
@@ -16632,13 +16657,15 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 2х',
         coord: [58.333916, 58.38448],
         start: 'RUS_CUP',
+        region: 'PERM',
         orgeo: 45896,
         orgeo_live: true,
         endReg: '2025-12-03 08:00',
         video: [
             'https://t.me/lamporient/8555',
             'https://vkvideo.ru/video-143199645_456239239'
-        ]
+        ],
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20251216_1',
@@ -16718,6 +16745,7 @@ let fsorEvents = [
         fmt: 'маркир, эстафета, комбинация, лонг, классика',
         coord: [58.334393, 58.384819],
         start: 'RUS_CUP',
+        region: 'PERM',
         maps: [
             'https://static.tildacdn.pub/tild3763-3164-4630-a632-373933323335/_.jpg',
             'https://static.tildacdn.pub/tild3739-6132-4666-b461-353937393232/_.jpg',
@@ -16736,7 +16764,8 @@ let fsorEvents = [
             'https://static.tildacdn.pub/tild3831-3638-4336-a465-373237316365/__17.jpg',
             'https://static.tildacdn.pub/tild6636-6434-4161-b934-653963623563/__14.jpg'
         ],
-        endReg: '2026-01-02 08:00'
+        endReg: '2026-01-02 08:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20260115_1',
@@ -17729,6 +17758,7 @@ let fsorEvents = [
         fmt: 'спринт, многодневная, эстафета 2х, марафон',
         coord: [58.369076, 58.305309],
         start: 'SKI_RUS',
+        region: 'PERM',
         endReg: '2027-02-15 08:00'
     },
     {
@@ -17919,6 +17949,7 @@ let fsorEvents = [
         info: 'Личные соревнования. Группы: МЖ-Элита.',
         type: 'SKI',
         fmt: 'классика, лонг, эстафета 2х',
-        start: 'RUS_CUP'
+        start: 'RUS_CUP',
+        region: 'PERM'
     }
 ];

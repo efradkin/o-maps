@@ -9804,6 +9804,19 @@ let skiEvents = [
         price: 1
     },
     {
+        id: 'SKI_20270206_1',
+        date: '2027-02-06',
+        name: 'Региональные соревнования «Кубок Пушкинского района по лыжным гонкам»',
+        place: 'Пушкин, Отдельный парк',
+        type: 'SK_RACE',
+        fmt: '10, 5, 3, 1',
+        coord: [59.71136, 30.420088],
+        track: 'pushkin_otdelny_ski_2026',
+        o_time: 27174,
+        link: 'https://vk.com/cfkcsnews',
+        price: 0
+    },
+    {
         id: 'SKI_20270207_RL1',
         date: '2027-02-07',
         name: 'Московский лыжный марафон',
@@ -9817,6 +9830,19 @@ let skiEvents = [
         russialoppet: true,
         region: 'MSK',
         price: 1
+    },
+    {
+        id: 'SKI_20270207_2',
+        date: '2027-02-07',
+        name: 'Региональные соревнования «Кубок Пушкинского района по лыжным гонкам» (Командный спринт)',
+        place: 'Пушкин, Отдельный парк',
+        type: 'SK_RACE',
+        fmt: 'эстафета 2х3х0.5км, эстафета 2х3х1.4км, эстафета 2х3х1.6км',
+        coord: [59.71136, 30.420088],
+        track: 'pushkin_otdelny_ski_2026',
+        o_time: 27175,
+        link: 'https://vk.com/cfkcsnews',
+        price: 0
     },
     {
         id: 'SKI_20270213_RL1',

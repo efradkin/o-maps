@@ -5180,9 +5180,11 @@ let commonEvents = [
         fmt: 'классика, спринт',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 7709,
         endReg: '2018-11-20 05:00',
-        o_stuff: [2773, 2774, 2775]
+        o_stuff: [2773, 2774, 2775],
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20181206_1',
@@ -6362,8 +6364,10 @@ let commonEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 10422,
-        endReg: '2019-11-27 10:00'
+        endReg: '2019-11-27 10:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20191205_1',
@@ -7166,9 +7170,11 @@ let commonEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 'uu2020',
         orgeo_live: true,
-        endReg: '2020-11-25 09:00'
+        endReg: '2020-11-25 09:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20201130_1',
@@ -7206,10 +7212,12 @@ let commonEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 'gornaz',
         orgeo_live: true,
         endReg: '2020-12-09 13:00',
-        res: 'https://rufso.orgeo.ru/event/results/gornaz'
+        res: 'https://rufso.orgeo.ru/event/results/gornaz',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20201225_1',
@@ -7242,9 +7250,11 @@ let commonEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, классика, общий старт, спринт',
         coord: [58.334614, 58.386513],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 14469,
         orgeo_live: true,
-        endReg: '2021-01-02 10:00'
+        endReg: '2021-01-02 10:00',
+        map: ['gornozavodsk_ski_2016_01_23','gornozavodsk_ski_2026_12_05']
     },
     {
         id: 'MAJOR_20210103_3',
@@ -8568,6 +8578,7 @@ let commonEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 18568,
         orgeo_live: true,
         endReg: '2021-11-30 08:00',
@@ -8576,7 +8587,8 @@ let commonEvents = [
             '04-М17': 11654,
             '04-Ж20': 11657,
             '04-Ж17': 11658
-        }
+        },
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'SPB_20211214_1',
@@ -10016,8 +10028,10 @@ let commonEvents = [
         fmt: 'лонг, спринт, классика',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 23845,
-        endReg: '2022-11-30 08:00'
+        endReg: '2022-11-30 08:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20221208_2',
@@ -11790,9 +11804,11 @@ let commonEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 30659,
         orgeo_live: true,
-        endReg: '2023-11-28 06:00'
+        endReg: '2023-11-28 06:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20231208_2',
@@ -11805,9 +11821,11 @@ let commonEvents = [
         fmt: 'классика, общий старт, многодневная',
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 31032,
         orgeo_live: true,
-        endReg: '2023-12-07 07:00'
+        endReg: '2023-12-07 07:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20231213_1',
@@ -11820,10 +11838,12 @@ let commonEvents = [
         fmt: 'спринт, лонг, многодневная, классика',
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 31033,
         orgeo_live: true,
         endReg: '2023-12-07 08:00',
-        res: 'https://rufso.orgeo.ru/event/results/31033'
+        res: 'https://rufso.orgeo.ru/event/results/31033',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20231222_1',
@@ -13699,13 +13719,15 @@ let commonEvents = [
         fmt: 'классика, общий старт, многодневная, лонг',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 37081,
         orgeo_live: true,
         endReg: '2024-12-04 08:00',
         o_gps: {
             '07-М': 21231,
             '08-М': 21249
-        }
+        },
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20241212_2',
@@ -15612,10 +15634,12 @@ let commonEvents = [
         fmt: 'классика, лонг, спринт',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 45896,
         orgeo_live: true,
         endReg: '2025-12-03 08:00',
-        o_gps: 23956
+        o_gps: 23956,
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20251211_1',
@@ -15708,9 +15732,11 @@ let commonEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, эстафета 3х, лонг, общий старт, классика',
         coord: [58.334393, 58.384819],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 46961,
         orgeo_live: true,
-        endReg: '2026-01-02 08:00'
+        endReg: '2026-01-02 08:00',
+        map: 'gornozavodsk_ski_2016_01_23'
     },
     {
         id: 'MAJOR_20260103_3',
@@ -17590,6 +17616,7 @@ let commonEvents = [
         fmt: 'классика, лонг, спринт',
         coord: [58.333916, 58.38448],
         owner: 'FSOR',
+        region: 'PERM',
         orgeo: 55018,
         orgeo_live: true,
         endReg: '2026-12-02 08:00',
@@ -18568,7 +18595,8 @@ let commonEvents = [
         info: 'Личные соревнования. Группы: МЖ-14, 17.',
         type: 'SKI',
         fmt: 'классика, лонг, спринт',
-        owner: 'FSOR'
+        owner: 'FSOR',
+        region: 'PERM'
     },
     {
         id: 'MAJOR_20271209_1',

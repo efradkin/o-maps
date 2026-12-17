@@ -4473,6 +4473,7 @@ let events2026 = [
         endReg: '2026-11-28 21:00',
         bulletin: 'https://o-site.spb.ru/_races/261129_bn/261129_info.pdf',
         split: 'https://o-site.spb.ru/_races/261129_bn/261129_res.html',
+        video: 'https://www.youtube.com/watch?v=d41MHWT8wiI',
         map: 'kavgolovo_old_ski_track_2023',
         owner: 'WN',
         reskeep: 958,
