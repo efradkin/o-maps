@@ -4619,6 +4619,7 @@ let events2026 = [
         planner: 'VSLV_S',
         map: 'udelny_2022',
         o_gps: [26413,26414,26415],
+        photo: 'https://vk.ru/album-230167293_315186833',
         strava: 21328963449,
         me: 'М45',
         reskeep: 959
@@ -4651,7 +4652,7 @@ let events2026 = [
         date: '2026-12-20',
         name: 'XIII Кубок Весты №4, П-во Приозерска',
         place: 'Приозерск, КЦ "Карнавал"',
-        link: 'https://vk.ru/wall-30365190_9863',
+        link: 'https://vk.ru/wall-30365190_9876',
         fmt: 'ночное',
         owner: 'VESTA_PRIOZERSK',
         map: 'priozersk_karnaval_2023'
