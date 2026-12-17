@@ -4415,8 +4415,12 @@ let mskEvents2026 = [
         date: "2026-12-24",
         name: "Открытая тренировка",
         place: "Усадьба Трубецких",
+        orgeo: 57603,
         type: "ORIENT",
+        fmt: "ночной спринт",
         coord: [55.728356, 37.576236],
+        bulletin: "https://docs.google.com/document/d/1CkXkcDbav9vY_1CK7kezmHfZndhWbQer9FPRSd15Db4/edit?usp=sharing",
+        reg: "https://buyrun.ru/event/180",
         owner: "MLKHT"
     },
     {
