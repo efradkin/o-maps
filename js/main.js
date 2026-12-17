@@ -1627,29 +1627,48 @@ if (mapElement) {
 async function loadPOI() {
     if (typeof poi != 'undefined' && typeof poiLayer != 'undefined') {
         for (const p of poi) {
-            p.poi = true;
-            if (!p.image && p.logo) {
-                p.image = `./logo/${p.logo}`;
-            }
-            const iconProps = {
-                iconUrl: p.image, //shadowUrl: './images/event_cp.webp',
-                //iconSize: [38, 95], // size of the icon
-                //shadowSize: [50, 64], // size of the shadow
-                iconAnchor: [40, 40], // point of the icon which corresponds to marker's location
-                //shadowAnchor: [4, 62], // the same for the shadow
-                popupAnchor: [0, -40] // point from which the popup should open relative to the iconAnchor
-            };
-            if (!iconProps.iconUrl) {
-                iconProps.iconUrl = './logo/o-maps.webp';
-                iconProps.iconSize = [75, 75];
-            }
-            Object.assign(iconProps, p);
-            const icon = L.icon(iconProps);
-            const m = getMapForName(p.map);
-            const popup = buildEventPopup(p, m);
-            createMarker(p.coord, icon, popup, poiLayer);
+            // Маленькие лыжные точки (с category) - только для ski-tracks.html.
+            if (p.category) continue;
+            const marker = buildPoiMarker(p);
+            if (marker) marker.addTo(poiLayer);
         }
     }
+}
+
+// Маркер точки из poi.js (логотип + попап как у события).
+// Используется слоем POI (loadPOI) и лыжным слоем POI на ski-tracks.html
+// (записи с type: 'POI_SKI', см. initSkiPOI в tracks-ski-page.js).
+function buildPoiMarker(p) {
+    if (!p || !p.coord) return null;
+    p.poi = true;
+    if (!p.image && p.logo) {
+        p.image = `./logo/${p.logo}`;
+    }
+    const iconProps = {
+        iconUrl: p.image, //shadowUrl: './images/event_cp.webp',
+        //iconSize: [38, 95], // size of the icon
+        //shadowSize: [50, 64], // size of the shadow
+        iconAnchor: [40, 40], // point of the icon which corresponds to marker's location
+        //shadowAnchor: [4, 62], // the same for the shadow
+        popupAnchor: [0, -40] // point from which the popup should open relative to the iconAnchor
+    };
+    if (!iconProps.iconUrl) {
+        iconProps.iconUrl = './logo/o-maps.webp';
+        iconProps.iconSize = [50, 50];
+    }
+    Object.assign(iconProps, p);
+    // Точка привязки - центр логотипа, попап - над его верхним краем.
+    if (Array.isArray(iconProps.iconSize) && !p.iconAnchor) {
+        const [w, h] = iconProps.iconSize;
+        iconProps.iconAnchor = [Math.round(w / 2), Math.round(h / 2)];
+        if (!p.popupAnchor) iconProps.popupAnchor = [0, -Math.round(h / 2)];
+    }
+    const icon = L.icon(iconProps);
+    const m = getMapForName(p.map);
+    const popup = buildEventPopup(p, m);
+    const marker = L.marker([p.coord[0], p.coord[1]], {icon: icon});
+    marker.bindPopup(popup, {maxWidth: popupWidth});
+    return marker;
 }
 
 async function loadCalendar() {
@@ -2570,6 +2589,9 @@ function buildEventPopup(evt, m) {
         }
         info += place;
     }
+    if (evt.contacts) {
+        info += 'Контакты: ' + evt.contacts + '<br />';
+    }
 
     // формат
     if (evt.fmt) {
@@ -2580,6 +2602,11 @@ function buildEventPopup(evt, m) {
     }
     if (evt.couches) {
         info += '<br />Тренеры:' + buildCouches(evt);;
+    }
+
+    // Дополнение точки POI (poi.js, поле additional) - в конце описания.
+    if (evt.additional) {
+        info += (info ? '<br />' : '') + evt.additional;
     }
     if (info) {
         result += info + '<br />';

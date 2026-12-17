@@ -3780,6 +3780,8 @@ function buildEventType(evt, withFmt) {
     let result = '';
     if (!onlyOneSport) {
         const type = getEventType(evt);
+        // Точки из poi.js: type 'POI_SKI' - лыжное место, а не лыжное ориентирование.
+        if (evt.poi && type === 'POI_SKI') return 'Лыжи';
         switch (type) {
             case 'RUN':
                 result = 'Бег'; break;

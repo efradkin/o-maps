@@ -22,6 +22,11 @@ function getSkiTrackStyle(track) {
 
 // POI заранее собираются Python-скриптом из OSM в data/ski-poi.geojson.
 // Браузер больше не обращается к Overpass: он только показывает объекты в окне карты.
+// Кроме того, слой POI показывает записи из js/poi.js с type: 'POI_SKI'
+// (свои точки, которые вносятся вручную):
+//  - без поля category - «большая» точка O-Maps: логотип и попап, как на других картах;
+//  - с полем category (ski_parking, ski_rental и т.п., как в geojson) - обычный
+//    маленький значок, наравне с точками из ski-poi.geojson.
 function initSkiPOI(map) {
     if (!map || typeof skiPoiLayer === 'undefined' || map._skiPoiInitialized) return;
 
@@ -34,8 +39,55 @@ function initSkiPOI(map) {
     const minZoom = 10;
     const markersById = new Map();
     let features = null;
+    let smallFeatures = null;
     let loading = false;
     let refreshTimer;
+    let manualLayer = null;
+
+    // Свои точки из poi.js (type: 'POI_SKI') - отдельной группой, без кластеров
+    // и без ограничения по зуму. Видны, даже если geojson не загрузился.
+    function getManualLayer() {
+        if (manualLayer) return manualLayer;
+        manualLayer = L.layerGroup([]);
+        if (typeof poi !== 'undefined' && typeof buildPoiMarker === 'function') {
+            for (const p of poi) {
+                if (!isSkiPoi(p) || p.category) continue;
+                const marker = buildPoiMarker(p);
+                if (marker) manualLayer.addLayer(marker);
+            }
+        }
+        return manualLayer;
+    }
+
+    function isSkiPoi(p) {
+        return p && p.coord && asList(p.type).includes('POI_SKI');
+    }
+
+    // Маленькие свои точки из poi.js (с category) - в формате объектов geojson.
+    function getSmallFeatures() {
+        if (smallFeatures) return smallFeatures;
+        smallFeatures = [];
+        if (typeof poi === 'undefined') return smallFeatures;
+        for (const p of poi) {
+            if (!isSkiPoi(p) || !p.category) continue;
+            const website = asList(p.link).find(l => typeof l === 'string');
+            smallFeatures.push({
+                type: 'Feature',
+                id: 'poi/' + p.id,
+                geometry: {type: 'Point', coordinates: [p.coord[1], p.coord[0]]},
+                properties: {
+                    name: p.name || '',
+                    category: p.category,
+                    place: p.place || '',
+                    contacts_html: p.contacts || '',  // из poi.js, HTML разрешён
+                    additional_html: p.additional || '',  // из poi.js, HTML разрешён
+                    info_html: p.info || '',  // текст из poi.js, HTML разрешён
+                    tags: website ? {website: website} : {}
+                }
+            });
+        }
+        return smallFeatures;
+    }
 
     function escapeHtml(value) {
         return String(value ?? '').replace(/[&<>"']/g, ch => ({
@@ -58,6 +110,7 @@ function initSkiPOI(map) {
             case 'ski_first_aid': return ['🩹', 'Пункт первой помощи'];
             case 'ski_parking': return ['🅿️', 'Парковка у лыжного объекта'];
             case 'ski_toilet': return ['🚻', 'Туалет у лыжного объекта'];
+            case 'ski_changing_room': return ['👕', 'Раздевалка'];
             case 'mountain_rescue': return ['🚨', 'Горная спасательная служба'];
             case 'avalanche_transceiver': return ['📡', 'Пункт проверки лавинного датчика'];
             default: return ['🎿', 'Лыжная инфраструктура'];
@@ -90,6 +143,8 @@ function initSkiPOI(map) {
         const details = [
             '<b>' + escapeHtml(properties.name || category) + '</b>',
             escapeHtml(category),
+            properties.place ? 'Место: ' + escapeHtml(properties.place) : '',
+            properties.contacts_html ? 'Контакты: ' + properties.contacts_html : '',
             properties.ski_repair ? 'Ремонт лыж' : '',
             properties.parking_distance_m != null
                 ? 'В ' + escapeHtml(properties.parking_distance_m) + ' м от ' +
@@ -98,10 +153,12 @@ function initSkiPOI(map) {
                 ? 'В ' + escapeHtml(properties.toilet_distance_m) + ' м от ' +
                     escapeHtml(properties.toilet_anchor_name || 'лыжного объекта') : '',
             tags.description ? escapeHtml(tags.description) : '',
+            properties.info_html || '',
             website && /^https?:\/\//i.test(website)
                 ? '<a href="' + escapeHtml(website) + '" target="_blank" rel="noopener">Сайт</a>' : '',
             osmUrl
-                ? '<a href="' + escapeHtml(osmUrl) + '" target="_blank" rel="noopener">Объект в OpenStreetMap</a>' : ''
+                ? '<a href="' + escapeHtml(osmUrl) + '" target="_blank" rel="noopener">Объект в OpenStreetMap</a>' : '',
+            properties.additional_html || ''
         ].filter(Boolean).join('<br>');
         marker.bindPopup(details);
         return marker;
@@ -129,14 +186,14 @@ function initSkiPOI(map) {
     }
 
     function refreshVisibleMarkers() {
-        if (!features || !map.hasLayer(skiPoiLayer)) return;
+        if (!map.hasLayer(skiPoiLayer)) return;
         if (map.getZoom() < minZoom) {
             skiPoiLayer.clearLayers();
             return;
         }
         const bounds = map.getBounds();
         skiPoiLayer.clearLayers();
-        for (const feature of features) {
+        for (const feature of getSmallFeatures().concat(features || [])) {
             const coordinates = feature.geometry && feature.geometry.coordinates;
             if (!coordinates || !bounds.contains([coordinates[1], coordinates[0]])) continue;
             const id = feature.id || (feature.properties.osm_type + '/' + feature.properties.osm_id);
@@ -153,20 +210,22 @@ function initSkiPOI(map) {
     function scheduleRefresh() {
         clearTimeout(refreshTimer);
         refreshTimer = setTimeout(() => {
-            if (features) refreshVisibleMarkers();
-            else if (map.hasLayer(skiPoiLayer)) loadData();
+            refreshVisibleMarkers();
+            if (!features && map.hasLayer(skiPoiLayer)) loadData();
         }, 180);
     }
 
     map.on('moveend', scheduleRefresh);
     map.on('overlayadd', event => {
         if (event.layer === skiPoiLayer) {
+            getManualLayer().addTo(map);
             scheduleRefresh();
         }
     });
     map.on('overlayremove', event => {
         if (event.layer === skiPoiLayer) {
             skiPoiLayer.clearLayers();
+            if (manualLayer) map.removeLayer(manualLayer);
         }
     });
 }

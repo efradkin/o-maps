@@ -2,7 +2,7 @@
  * Страница точки интереса (POI): poi.html?poi=POI_ID (поле id записи в poi.js).
  *
  * POI - это клубы, спортшколы и секции (type: 'CLUB'), отмеченные на карте
- * соревнования (type: 'ORIENT') и прочие места (базы отдыха, трассы - без type).
+ * соревнования (type: 'ORIENT'), лыжные базы и трассы (type: 'POI_SKI') и прочие места (без type).
  * Страница сделана по аналогии с event.html и start.html:
  *   шапка   — логотип, вид точки, описание (info), адрес и район, сайт (link)
  *             и дополнительные ссылки (reg), тренеры (couches), ссылка на таблицу
@@ -26,6 +26,7 @@
     const POI_KINDS = {
         CLUB: 'Клуб, спортшкола, секция',
         ORIENT: 'Соревнования',
+        POI_SKI: 'Лыжная база, трасса',
     };
 
     function poiLogo(p) {
@@ -47,6 +48,7 @@
         if (p.fmt) html += infoRow('Формат', htmlEscape(p.fmt));
         const place = [p.place, p.district ? DISTRICTS[p.district] : null].filter(Boolean).join(', ');
         html += infoRow('Адрес', htmlEscape(place));
+        html += infoRow('Контакты', p.contacts);
         if (p.start && starts[p.start]) {
             html += infoRow('Серия', `<a href="start.html?start=${encodeURIComponent(p.start)}">${stripTags(starts[p.start].name ?? starts[p.start].short)}</a>`);
         }
@@ -56,6 +58,7 @@
             html += infoRow('Страница на O-Site', `<a href="${O_SITE_ADDRESS_PREFIX + encodeURIComponent(p.o_site)}" target="_blank" rel="noopener"><img src="images/o-site.gif" alt="" class="sheet-icon"> ${htmlEscape(p.o_site)}</a>`);
         }
         html += infoRow('Тренеры', buildCouches(p));
+        if (p.additional) html += `<p>${p.additional}</p>`;
         if (p.type === 'CLUB') {
             const district = p.district ? `, <a href="clubs.html?district=${encodeURIComponent(p.district)}">${htmlEscape(DISTRICTS[p.district])}</a>` : '';
             html += infoRow('Все клубы', `<a href="clubs.html">таблица клубов</a>${district}`);
