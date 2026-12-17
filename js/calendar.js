@@ -1,6 +1,6 @@
 const EVENT_MONTH_PARAM = urlParams.get('event-month');
 
-// Галочки «важные» и «локальные» отражают параметры адреса major и local (в браузере не хранятся):
+// Галочки «важные» и «местные» отражают параметры адреса major и local (в браузере не хранятся):
 // параметр без значения, =1 или =true — только такие события, =0 или =false — все, кроме них, нет параметра — все.
 function eventsParamMode(name) {
     return urlParams.has(name) ? !['0', 'false'].includes(urlParams.get(name)) : null;
@@ -30,7 +30,7 @@ if (my != null) {
 if (onlyMy) {
     document.getElementById('only-my').checked = 'checked';
 }
-// «Локальные» — события региона календаря: поле region записи совпадает с REGION_KEY страницы
+// «местные» — события региона календаря: поле region записи совпадает с REGION_KEY страницы
 // или запись взята из файлов регионального календаря (страница перечисляет их в наборе LOCAL_EVENTS);
 // дочерняя запись (parent) локальна, если локален её родитель. Без LOCAL_EVENTS (лыжный календарь)
 // фильтра нет.

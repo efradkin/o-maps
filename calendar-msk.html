@@ -75,7 +75,7 @@
             <label for="only-major">важные &nbsp;</label>
 
             <input type="checkbox" id="only-local" name="only-local" onclick="switchEventsParam('local', this.checked);" />
-            <label for="only-local">локальные &nbsp;</label>
+            <label for="only-local">местные &nbsp;</label>
 
             <input type="checkbox" id="only-my" name="only-my" onclick="switchMy(this.checked);" />
             <label for="only-my">мои</label>
@@ -133,7 +133,7 @@
             ...moscowMaps
         ];
 
-        // Локальные события (галочка «локальные», js/calendar.js): файлы календаря Москвы
+        // местные события (галочка «местные», js/calendar.js): файлы календаря Москвы
         // calendar-msk-*.js; кроме них — записи с region: 'MSK'.
         const LOCAL_EVENTS = new Set([...mskEvents2025, ...mskEvents2026, ...mskEventsOther]);
 

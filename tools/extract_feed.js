@@ -106,14 +106,14 @@ const MAP_FILES = pageScripts.filter(f => /^maps-.+\.js$/.test(f));
 const oMapsMatch = /let oMaps = \[([\s\S]*?)\];/.exec(calendarHtml);
 if (!oMapsMatch) throw new Error('в calendar.html не найден список let oMaps = [...]');
 
-// «Локальные» старты (галочка «локальные» в calendar.js): region записи совпадает
+// «местные» старты (галочка «местные» в calendar.js): region записи совпадает
 // с REGION_KEY страницы или запись взята из файлов регионального календаря —
 // набор LOCAL_EVENTS, который страница собирает из своих массивов (для СПб —
 // allYearsEvents и otherEvents2026). Оба выражения берутся из calendar.html как есть.
 const regionKeyMatch = /const REGION_KEY = '([^']+)'/.exec(calendarHtml);
 const localEventsMatch = /const LOCAL_EVENTS = (new Set\([\s\S]*?\));/.exec(calendarHtml);
 if (!regionKeyMatch || !localEventsMatch) {
-    throw new Error('в calendar.html не найдены REGION_KEY и LOCAL_EVENTS — по ним считаются «локальные» старты');
+    throw new Error('в calendar.html не найдены REGION_KEY и LOCAL_EVENTS — по ним считаются «местные» старты');
 }
 const allYearsDecl = calendarHtml.includes('const allYearsEvents = [')
     ? extractLiteral(calendarHtml, 'const allYearsEvents = [', '[', ']') + ';\n'
@@ -843,7 +843,7 @@ for (const key of Object.keys(buckets)) {
             color: colorClass(evt),
             badge: badge(evt),
             major: isMajor(evt),
-            // «Локальный» старт региона календаря — галочка «локальные» на сайте.
+            // «местный» старт региона календаря — галочка «местные» на сайте.
             local: isLocal(evt),
             cancelled: Boolean(evt.cancelled),
             closed: evt.price === -1,

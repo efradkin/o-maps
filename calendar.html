@@ -118,7 +118,7 @@
             <label for="only-major">важные &nbsp;</label>
 
             <input type="checkbox" id="only-local" name="only-local" onclick="switchEventsParam('local', this.checked);" />
-            <label for="only-local">локальные &nbsp;</label>
+            <label for="only-local">местные &nbsp;</label>
 
             <input type="checkbox" id="only-my" name="only-my" onclick="switchMy(this.checked);" />
             <label for="only-my">мои</label>
@@ -296,7 +296,7 @@
             ...events2004,
             ...eventsEarly
         ];
-        // Локальные события (галочка «локальные», js/calendar.js): файлы календаря СПб —
+        // Локальные события (галочка «местные», js/calendar.js): файлы календаря СПб —
         // calendar-YYYY.js, calendar-early.js, calendar-other-2026.js; кроме них — записи с region: 'SPB'.
         const LOCAL_EVENTS = new Set([...allYearsEvents, ...otherEvents2026]);
         switch (y) {
