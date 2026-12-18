@@ -2441,6 +2441,43 @@ a.leaflet-control-slider-toggle {
     .end-reg-urgent { animation: none; }
 }
 
+/* Число участников (поля starters / finishers): «👥 212» (стартовало) после ссылок
+   результатов (buildEventParticipants в js/utils.js); подсказка - title.
+   Не ссылка: без подчёркивания, приглушённый цвет. */
+.ev-participants {
+    white-space: nowrap;
+    font-size: .9em;
+    opacity: .75;
+    cursor: help;
+}
+/* Список по стартам на event.html и start-details.html. */
+.ev-participants-list {
+    margin-bottom: 0;
+}
+/* Вкладка «Участники» страницы старта (js/start-participants.js). */
+.start-participants-chart {
+    position: relative;
+    height: 360px;
+    max-width: 1100px;
+}
+.start-participants-key {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin-left: 6px;
+    vertical-align: -1px;
+}
+.start-participants-table {
+    width: auto;
+    margin-top: 1rem;
+}
+.start-participants-table td, .start-participants-table th {
+    padding: 2px 10px;
+}
+.start-participants-table td.num, .start-participants-table th.num {
+    text-align: right;
+}
+
 /* ------------------------------------------------------------------ [20]
    ВЫСОТА ТАБЛИЧНЫХ СТРАНИЦ И ВЕРХНЯЯ НАВИГАЦИЯ
 

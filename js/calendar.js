@@ -308,7 +308,8 @@ function renderMapsTable() {
         td(evt, row, buildEventPlace(evt));
         td(evt, row, buildEventType(evt, true));
         if (!onlyOneSport) {
-            td(evt, row, buildEventResults(evt));
+            // результаты и число участников (starters / finishers)
+            td(evt, row, buildEventResults(evt) + buildEventParticipants(evt));
             td(evt, row, buildEventReports(evt, true));
             td(evt, row, buildEventInfo(evt));
         }

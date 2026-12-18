@@ -451,9 +451,26 @@
 
     // --- секции ---------------------------------------------------------------------
 
-    function buildResultsSection(evt) {
+    // Число участников (поля starters / finishers): по строке на старт. У общей
+    // записи многодневки без своих чисел - числа её записей дней (поле parent).
+    function buildParticipantsHtml(evt, ctx) {
+        if (hasEventParticipants(evt)) return buildEventParticipantsDetails(evt);
+        const stages = ctx.all.filter(e => e.parent && e.parent === evt.id && hasEventParticipants(e)).sort(compareEvents);
+        if (!stages.length) return '';
+        const items = [];
+        for (const st of stages) {
+            for (const r of eventParticipantsRows(st)) {
+                const label = htmlEscape(participantsKeyLabel(r.key ?? r.date) || stripTags(st.name));
+                items.push(`<li><a href="${eventPageUrl(st)}" target="_self">${label}</a> — ${describeParticipants(r)}</li>`);
+            }
+        }
+        return '<span class="text-muted">по записям дней</span><ul class="ev-participants-list">' + items.join('') + '</ul>';
+    }
+
+    function buildResultsSection(evt, ctx) {
         let html = infoRow('Результаты', linkChipsHtml(getEventResultLinks(evt), 'res'));
         html += infoRow('Сплиты', linkChipsHtml(evt.split, 'split'));
+        html += infoRow('Участники', buildParticipantsHtml(evt, ctx));
         const live = getEventOrgeoLiveLinks(evt);
         html += infoRow('Live-трансляция', live.map((u, i) =>
             linkChipHtml({ href: u, label: 'Orgeo Live' + (live.length > 1 ? ' ' + (i + 1) : ''), img: 'images/orgeo_live.webp' })).join(', '));
@@ -540,7 +557,8 @@
                 ? `<b>${e.name}${e.cancelled ? ' (ОТМЕНА!)' : ''}</b>` + buildEventSiteIcons(e)
                 : buildEventPageTitle(e);
             const text = `${shortDate(e, false)} — ` + eventLogoIcon(e) + eventTitle +
-                (e.place && e.place !== root.place ? ` (${htmlEscape(e.place)})` : '');
+                (e.place && e.place !== root.place ? ` (${htmlEscape(e.place)})` : '') +
+                buildEventParticipants(e);
             return text;
         };
         const html = `<ul><li>${item(root)}<ul>` + stages.map(e => `<li>${item(e)}</li>`).join('') + '</ul></li></ul>';
@@ -983,7 +1001,7 @@
         buildHero(evt, ctx);
 
         // Для прошедших событий важнее результаты, для будущих - подробности.
-        const results = buildResultsSection(evt);
+        const results = buildResultsSection(evt, ctx);
         const details = buildDetailsSection(evt);
         const html = (ctx.status.past ? results + details : details + results) +
             buildProgramSection(evt, ctx) +

@@ -679,6 +679,18 @@
     white-space: nowrap !important;
   }
 
+  /* Число участников «👥 212» (buildEventParticipants): в одном ряду
+     с кнопками результатов, той же высоты, но без рамки — не ссылка. */
+  .om-mobile-enhanced .calendar-body .o-main-table tbody > tr:not(:has(> td.month-row)) > td:nth-child(6) .ev-participants {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 33px !important;
+    padding: 0 4px !important;
+    color: var(--om-muted) !important;
+    font-size: 13px !important;
+    opacity: 1 !important;
+  }
+
   /* Последняя штатная ячейка "Прочее / info" — самостоятельная строка
      на всю ширину карточки. Здесь не рисуем дополнительную плашку вокруг
      текста: комментарии, пути участников, планировщик и т.п. читаются как
