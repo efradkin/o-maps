@@ -631,7 +631,8 @@
 
                 const codes = Array.isArray(e.start) ? e.start : [e.start];
                 for (const code of codes) {
-                    if (!code || starts[code].hidden || excluded.has(code)) continue;
+                    /* '?' — старт неизвестен */
+                    if (!code || code === '?' || starts[code].hidden || excluded.has(code)) continue;
 
                     let row = byCode.get(code);
                     if (!row) {
