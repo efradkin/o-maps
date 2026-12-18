@@ -252,6 +252,7 @@ let mskEvents2026 = [
         fmt: "ЛГ-спринт",
         coord: [55.738855, 37.394],
         orgeo: "winter26",
+        orgeo_live: true,
         endReg: '2026-02-05 23:55',
         bulletin: 'https://docs.google.com/document/d/1ReqFJA8otxejMYvulrm0R8c9HzVSKDu5dHiiIXsJrAY/edit?tab=t.0',
         map: '20210531_872'

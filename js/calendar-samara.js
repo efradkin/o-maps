@@ -6364,6 +6364,7 @@ let samaraEvents2026 = [
         name: 'Многодневка ЛУКА — 2025',
         link: 'https://o-63.ru/data/2025/mnogodnevka-luka-2025/',
         orgeo: 'luka_samara2025',
+        orgeo_live: true,
         endReg: '2025-08-20 09:00',
         bulletin: 'https://orgeo.ru/files/event/file/45100_3fff59afc1.pdf',
         res: 'https://o-63.ru/rezultaty/',

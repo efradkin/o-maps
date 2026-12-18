@@ -139,6 +139,7 @@ let events2025 = [
             'https://o-site.spb.ru/_races/25011719/250119_result.pdf'
         ],
         orgeo: 'lo_budogosh_2025',
+        orgeo_live: true,
         endReg: '2025-01-15 13:00',
         coord: [59.278465, 32.380748],
         map: 'budogosch_svetloe_winter_2024'
@@ -155,6 +156,7 @@ let events2025 = [
         o_site: '250119_chemp',
         coord: [60.463142, 30.26553],
         orgeo: 40659,
+        orgeo_live: true,
         o_reg: [1649, 1648],
         bulletin: 'https://o-site.spb.ru/_races/250119_chemp/25011819_info3.pdf',
         res: ['https://o-site.spb.ru/_races/250119_chemp/250118_of_res.pdf', 'https://o-site.spb.ru/_races/250119_chemp/250119_of_res.pdf'],
@@ -368,6 +370,7 @@ let events2025 = [
         coord: [59.898834, 31.001806],
         type: 'SKI',
         orgeo: 'kirovsk_ski_o_os',
+        orgeo_live: true,
         endReg: '2025-02-21 09:30',
         bulletin: 'https://orgeo.ru/files/event/file/41145_e68b3bc0f6.pdf',
         res: ['https://o-site.spb.ru/_races/250223/250223_prot.zip', 'https://o-site.spb.ru/_races/250223/250223_res.pdf'],
@@ -693,6 +696,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/250412_ohat/250412_info.pdf',
         split: 'https://o-site.spb.ru/_races/250412_ohat/250412_res.htm',
         orgeo: 'ohta_middle',
+        orgeo_live: true,
         endReg: '2025-04-11 20:00',
         o_gps: 22150,
         owner: 'WN',
@@ -712,6 +716,7 @@ let events2025 = [
         res: ['https://o-site.spb.ru/_races/250412/250412_offrez.pdf', 'https://o-site.spb.ru/_races/250412/250412_rez.htm'],
         split: 'https://o-site.spb.ru/_races/250412/250412_split.htm',
         orgeo: 'krosprint',
+        orgeo_live: true,
         endReg: '2025-04-09 23:55',
         o_gps: {
             'М20/21': 22143,
@@ -939,6 +944,7 @@ let events2025 = [
         fmt: 'спринт',
         coord: [59.441673, 32.011719],
         orgeo: 'sprint_27042025',
+        orgeo_live: true,
         endReg: '2025-04-25 19:00',
         map: 'kirishi_assol_2024',
         owner: 'MLV_AL'
@@ -1132,6 +1138,7 @@ let events2025 = [
         coord: [59.196136, 32.510841],
         name: 'ЧиП Киришского р-на',
         orgeo: 'klassika_08052025',
+        orgeo_live: true,
         endReg: '2025-05-07 14:50',
         map: 'red_hill_2023',
         owner: 'MLV_AL'
@@ -2299,6 +2306,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/250830_bn/250830_info.pdf',
         split: 'https://o-site.spb.ru/_races/250830_bn/250830_res.htm',
         orgeo: 'vaskelovo_middle',
+        orgeo_live: true,
         endReg: '2025-08-29 20:00',
         reskeep: 786,
         owner: 'WN',
@@ -2366,6 +2374,7 @@ let events2025 = [
         coord: [59.885128, 30.99832],
         o_site: 'lo_kirovsk_2025',
         orgeo: 'sprint_kirovsk_070925',
+        orgeo_live: true,
         endReg: '2025-09-04',
         res: [
             'https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_off_perv.pdf',
@@ -2832,6 +2841,7 @@ let events2025 = [
         res: 'https://o-site.spb.ru/_races/250928_MY/250928_resof.pdf',
         split: 'https://o-site.spb.ru/_races/250928_MY/250928_split.htm',
         orgeo: 46727,
+        orgeo_live: true,
         o_reg: 1696,
         reskeep: 800,
         gps: {
@@ -2953,6 +2963,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251011/251011_info.pdf',
         res: 'https://o-site.spb.ru/_races/251011/251011_offrezPech.pdf',
         orgeo: 'legendaoseni25',
+        orgeo_live: true,
         endReg: '2025-10-09 00:00',
         map: 'polyustrovsky_2022'
     },
@@ -2965,6 +2976,7 @@ let events2025 = [
         coord: [59.997494, 30.357475],
         link: 'https://vk.com/wall-114454934_869',
         orgeo: 'finalfoto25',
+        orgeo_live: true,
         endReg: '2025-10-11 00:00',
         photo: 'https://vk.com/album-26721608_308922347',
         map: 'gimnazia_74_2024',
@@ -3076,6 +3088,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251011/251011_info.pdf',
         res: 'https://o-site.spb.ru/_races/251011/251011_offrezPech.pdf',
         orgeo: 'legendaoseni25',
+        orgeo_live: true,
         endReg: '2025-10-09 00:00',
         map: 'polyustrovsky_2022'
     },
@@ -3258,6 +3271,7 @@ let events2025 = [
         name: 'Длительная серия, осень №2',
         link: 'https://t.me/dlitelnyy/340',
         orgeo: 47226,
+        orgeo_live: true,
         endReg: '2025-10-21 20:00',
         o_gps: 23736,
         owner: 'DLITELNY',
@@ -3332,6 +3346,7 @@ let events2025 = [
         coord: [60.161919, 30.194355],
         name: 'ЧиП Сертолово',
         orgeo: 47035,
+        orgeo_live: true,
         endReg: '2025-10-23 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/47035_8b1d73ad7f.pdf',
         map: 'new_sertolovo_2022'
@@ -3482,6 +3497,7 @@ let events2025 = [
         name: 'XI Традиционные соревнования памяти Ю.А. Березюка',
         link: 'https://vk.ru/wall-116730504_215',
         orgeo: 'berezuk_2025',
+        orgeo_live: true,
         endReg: '2025-11-02 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/46529_5272234dd8.pdf',
         photo: [
@@ -3743,6 +3759,7 @@ let events2025 = [
         ],
         split: 'https://o-site.spb.ru/_races/251129/251129_split.htm',
         orgeo: 'dm25',
+        orgeo_live: true,
         endReg: '2025-11-26 00:00',
         o_gps: {
             'Все КП': 23921,
@@ -3925,6 +3942,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251207_bn/251207_info.pdf',
         split: 'https://o-site.spb.ru/_races/251207_bn/251207_res.htm',
         orgeo: 'kavgolovo_middle_2025',
+        orgeo_live: true,
         endReg: '2025-12-06 20:00',
         map: 'kavgolovo_old_ski_track_2023',
         owner: 'WN',
@@ -3967,6 +3985,7 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251213_bn/251213_info.pdf',
         split: 'https://o-site.spb.ru/_races/251213_bn/251213_res.htm',
         orgeo: 'mistolovo',
+        orgeo_live: true,
         endReg: '2025-12-12 20:00',
         o_gps: 23960,
         map: 'mistolovo_2021',

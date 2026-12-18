@@ -3458,6 +3458,7 @@ let events2023 = [
         type: 'SKI',
         coord: [59.898834, 31.001806],
         orgeo: 'kirovsk_3012',
+        orgeo_live: true,
         endReg: '2023-12-28 23:00',
         owner: 'SFSO_LO',
         o_site: '231230',

@@ -15727,7 +15727,7 @@ let fsorEvents = [
         coord: [55.329231, 62.672791],
         owner: 'FSOR',
         orgeo: 'kurgan2025',
-        orgeo_live: 38992,
+        orgeo_live: true,
         endReg: '2025-02-07 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/40084_ff410d7dba.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kurgan2025',
@@ -16023,6 +16023,7 @@ let fsorEvents = [
         coord: [56.228409, 43.374485],
         owner: 'FSOR',
         orgeo: 'prdz25',
+        orgeo_live: true,
         endReg: '2025-04-24 23:30',
         bulletin: 'https://orgeo.ru/files/event/file/38801_e21406d2d3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz25',
@@ -16088,7 +16089,8 @@ let fsorEvents = [
         fmt: 'эстафета 2х, эстафета 3х, эстафета 4х',
         coord: [56.340424, 41.221184],
         start: 'RUS_CUP',
-        orgeo: 'kovrov2025'
+        orgeo: 'kovrov2025',
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20250626_1',
@@ -17068,6 +17070,7 @@ let fsorEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'pervenstvo2026',
+        orgeo_live: true,
         endReg: '2026-04-29 16:00',
         res: 'https://rufso.orgeo.ru/event/results/pervenstvo2026',
         o_gps: {
@@ -17081,6 +17084,7 @@ let fsorEvents = [
         endDate: '2026-05-18',
         place: 'Иркутск',
         orgeo: 51213,
+        orgeo_live: true,
         name: 'Чемпионат России',
         bulletin: 'https://orgeo.ru/files/event/file/51213_8f4a2cb333.pdf',
         fmt: 'спринт, спринт-масстарт, эстафета 2х, эстафета 4х',

@@ -3104,6 +3104,7 @@ let events2024 = [
         fmt: 'спринт',
         coord: [59.970383, 30.431116],
         orgeo: 'dm24',
+        orgeo_live: true,
         endReg: '2024-11-21 12:00',
         o_site: '241123',
         bulletin: 'https://o-site.spb.ru/_races/241123/241123_ib2.pdf',

@@ -13904,6 +13904,7 @@ let commonEvents = [
         coord: [56.401413, 65.32579],
         owner: 'FSOR',
         orgeo: 'tyumen_2025',
+        orgeo_live: true,
         endReg: '2025-01-20 22:00',
         o_gps: {
             '25-М': 21472,
@@ -14094,6 +14095,7 @@ let commonEvents = [
         coord: [61.659691, 50.783203],
         owner: 'FSOR',
         orgeo: 41308,
+        orgeo_live: true,
         endReg: '2025-03-22 12:00',
         res: [
             'https://rufso.orgeo.ru/event/results/41308',
@@ -14116,6 +14118,7 @@ let commonEvents = [
         coord: [44.559349, 38.080021],
         owner: 'FSOR',
         orgeo: 'blacksea2025',
+        orgeo_live: true,
         endReg: '2025-03-24 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/40192_35782dc911.pdf',
         o_gps: {
@@ -14451,7 +14454,8 @@ let commonEvents = [
         fmt: 'эстафета 2х, эстафета 3х, эстафета 4х, лонг, выбор, классика',
         coord: [56.340424, 41.221184],
         owner: 'FSOR',
-        orgeo: 'kovrov2025'
+        orgeo: 'kovrov2025',
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20250601_1',
@@ -14463,7 +14467,8 @@ let commonEvents = [
         fmt: 'эстафета 2х, эстафета 3х, эстафета 4х, лонг, выбор, классика',
         coord: [56.340424, 41.221184],
         owner: 'FSOR',
-        orgeo: 'kovrov2025'
+        orgeo: 'kovrov2025',
+        orgeo_live: true
     },
     {
         id: 'MAJOR_20250610_1',
@@ -15087,6 +15092,7 @@ let commonEvents = [
         coord: [55.74139, 49.178967],
         owner: 'FSOR',
         orgeo: 'russia_orienteering_championship_2025_kazan',
+        orgeo_live: true,
         endReg: '2025-08-03 22:00',
         res: 'https://rufso.orgeo.ru/event/results/russia_orienteering_championship_2025_kazan'
     },
@@ -15601,6 +15607,7 @@ let commonEvents = [
         coord: [56.109978, 40.334423],
         owner: 'FSOR',
         orgeo: 47257,
+        orgeo_live: true,
         video: 'https://t.me/lamporient/8254',
         o_stuff: [7652, 7653, 7654]
     },
@@ -15924,6 +15931,7 @@ let commonEvents = [
         coord: [64.461647, 40.945629],
         owner: 'FSOR',
         orgeo: 'whitegames2026',
+        orgeo_live: true,
         endReg: '2026-03-02 22:00'
     },
     {
@@ -15975,6 +15983,7 @@ let commonEvents = [
         coord: [44.0617171, 43.1031847], // !
         start: 'PASTUKHOVA',
         orgeo: 'pastuhova2026',
+        orgeo_live: true,
         link: 'https://www.fso-sk.ru/sport/pastuhova_2026.html',
         publish: 'https://www.fso-sk.ru/sport/pastuhova_2026.html',
         endReg: '2026-03-20 18:10',
@@ -16244,6 +16253,7 @@ let commonEvents = [
         coord: [52.263466, 104.263321],
         owner: 'FSOR',
         orgeo: 51213,
+        orgeo_live: true,
         endReg: '2026-05-07 16:00',
         bulletin: 'https://orgeo.ru/files/event/file/51213_8f4a2cb333.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51213'
@@ -16339,6 +16349,7 @@ let commonEvents = [
         coord: [55.77158, 42.482113],
         owner: 'FSOR',
         orgeo: 'vazimut2026',
+        orgeo_live: true,
         endReg: '2026-06-08 09:30',
         bulletin: 'https://orgeo.ru/files/event/file/50011_8fa364fdcc.pdf',
         res: [
@@ -17084,6 +17095,7 @@ let commonEvents = [
         coord: [54.513927, 82.421333],
         owner: 'FSOR',
         orgeo: 'volna2026',
+        orgeo_live: true,
         endReg: '2026-08-10 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/52349_e8ee35ae3b.pdf'
     },
@@ -17252,6 +17264,7 @@ let commonEvents = [
         coord: [55.926567, 49.204975],
         owner: 'FSOR',
         orgeo: 'pfo_kazan_2026',
+        orgeo_live: true,
         endReg: '2026-08-24 08:00',
         bulletin: 'https://orgeo.ru/files/event/file/53857_32b664c5bc.pdf'
     },
@@ -17483,6 +17496,7 @@ let commonEvents = [
         coord: [48.33408, 134.923386],
         owner: 'FSOR',
         orgeo: 54437,
+        orgeo_live: true,
         endReg: '2026-09-24 07:00',
         res: 'https://rufso.orgeo.ru/event/results/54437'
     },
@@ -17535,6 +17549,7 @@ let commonEvents = [
         coord: [57.145901, 65.522331],
         owner: 'FSOR',
         orgeo: 'tyumen_zolotaya_osen',
+        orgeo_live: true,
         endReg: '2026-10-05 23:00',
         video: 'https://t.me/lamporient/10876'
     },
