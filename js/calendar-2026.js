@@ -1103,7 +1103,8 @@ let events2026 = [
         reskeep: 880,
         map: 'egorovoy_2026',
         strava: [18120682961,18121144687],
-        me: 'М'
+        me: 'М',
+        foto: 5
     },
     {
         id: 'SPB_20260418',
@@ -1163,7 +1164,8 @@ let events2026 = [
         endReg: '2026-04-15 20:00',
         strava: 18155162974,
         map: 'nevsky_2024',
-        me: 'М'
+        me: 'М',
+        foto: 13
     },
     {
         id: 'SPB_20260418_4',
@@ -1193,7 +1195,8 @@ let events2026 = [
         strava: 18170060238,
         reskeep: 876,
         map: 'lembolovo_2024',
-        me: 'МА'
+        me: 'МА',
+        foto: 4
     },
     {
         id: 'SPB_20260419_2',
@@ -1224,7 +1227,8 @@ let events2026 = [
         fmt: 'спринт',
         coord: [59.956898, 30.428465],
         map: 'school_532_2023',
-        me: 'М'
+        me: 'М',
+        foto: 4
     },
     {
         id: 'SPB_20260423_1',
@@ -1266,7 +1270,8 @@ let events2026 = [
         publish: 'https://vk.com/album-230167293_313366249',
         strava: 18250178408,
         me: 'М50',
-        owner: 'SFSO_SPB'
+        owner: 'SFSO_SPB',
+        foto: 17
     },
     {
         id: 'SPB_20260425_2',
@@ -1453,7 +1458,8 @@ let events2026 = [
         coord: [60.139446, 28.104589],
         map: 'pukhtolova_gora_2025',
         strava: 18357096800,
-        me: 'МВ'
+        me: 'МВ',
+        foto: 4
     },
     {
         id: 'SPB_20260507_1',
@@ -1533,7 +1539,8 @@ let events2026 = [
         map: 'krivko_2025',
         planner: 'SHEIN',
         owner: 'KUZMOLOVO',
-        coord: [60.588548, 30.227715]
+        coord: [60.588548, 30.227715],
+        foto: 19
     },
     {
         id: 'SPB_20260511_1',
@@ -1564,7 +1571,8 @@ let events2026 = [
         coord: [60.289265, 29.3102],
         planner: 'KSHN_D',
         map: 'anyalovo_2023',
-        publish: 'https://vk.com/album-230167293_313515750'
+        publish: 'https://vk.com/album-230167293_313515750',
+        foto: 7
     },
     {
         id: 'SPB_20260516_1',
@@ -1601,7 +1609,8 @@ let events2026 = [
         map: 'ulianovka_2022',
         owner: 'EGRV_EGR',
         strava: 18526784305,
-        me: 'М45'
+        me: 'М45',
+        foto: 7
     },
     {
         id: 'SPB_20260516_2',
@@ -1674,7 +1683,8 @@ let events2026 = [
         map: 'polyustrovsky_2022',
         strava: 18540692740,
         me: 'М50',
-        o_gps: 25117
+        o_gps: 25117,
+        foto: 13
     },
     {
         id: 'SPB_20260517_4',
@@ -1706,7 +1716,8 @@ let events2026 = [
         video: 'https://www.youtube.com/watch?v=QAdzMjcrPpg',
         owner: 'FENIX',
         map: 'yukki_north_2020',
-        me: 'МА'
+        me: 'МА',
+        foto: 8
     },
     {
         id: 'SPB_20260520_2',
