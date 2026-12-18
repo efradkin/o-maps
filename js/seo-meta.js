@@ -15,6 +15,10 @@
  *     description ставит сам js/event.js);
  *   track.html?track=X (или ?sneg=X) — страница одного маршрута (title и
  *     description ставит сам js/track-info.js).
+ *   owner.html?owner=X — страница владельца карт или организатора
+ *     (title и description ставит сам js/owner.js);
+ *   poi.html?poi=X — страница клуба или места (title и description ставит
+ *     сам js/poi-page.js).
  * Всё остальное (фильтрация, центрирование общей карты, режимы показа) —
  * варианты одной и той же страницы.
  *
@@ -42,7 +46,9 @@
         'start-details.html': ['start'],
         'sheet-all.html': ['author'],
         'event.html': ['id'],
-        'track.html': ['track', 'sneg']
+        'track.html': ['track', 'sneg'],
+        'owner.html': ['owner'],
+        'poi.html': ['poi']
     };
 
     // Страница автора: канонической считается сводная таблица по всем

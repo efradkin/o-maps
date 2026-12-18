@@ -66,6 +66,9 @@ EXCLUDE = {
     "start.html",
     "start-details.html",
     "event.html",
+    "track.html",
+    "owner.html",
+    "poi.html",
 }
 
 # Страницы старта: для каждого кода публикуются обе.
@@ -90,18 +93,22 @@ CLEAN_PARAMS = [
     "utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&fbclid",
     # положение карты и режимы показа
     "x&y&zoom&background&mobile&no-buttons&embedded&prtnr",
-    # выделенная карта или трек на общей карте (canonical — без параметров)
-    "track&onlytrack&onlymap",
+    # выделенная карта или трек на общей карте (canonical — без параметров);
+    # track здесь нет: track.html?track=X — самостоятельная страница
+    "onlytrack&onlymap",
     # фильтры: своего адреса в поиске у них нет
     "type&track-type&track-month&event-month&restricted&tracks&retro&ocad&orders&order-status",
     "wo-author&only-wo-author&only-wo-full&all-years&year&startYear&calendar&event-type",
-    "owner&planner&region&poi&oopt&me&only-me&q",
+    # owner и poi здесь нет: owner.html?owner=X и poi.html?poi=X —
+    # самостоятельные страницы (Clean-param действует на весь сайт)
+    "planner&region&oopt&me&only-me&q",
     # открытая вкладка страницы старта (start.html, start-details.html)
     "tab",
 ]
-# map, start, author и id в Clean-param не добавляются: это адреса
-# самостоятельных страниц (map.html, map-kkm.html, start.html, start-details.html,
-# sheet-all.html, event.html) — см. SIGNIFICANT_BY_PAGE в js/seo-meta.js.
+# map, start, author, id, track, sneg, owner и poi в Clean-param не добавляются:
+# это адреса самостоятельных страниц (map.html, map-kkm.html, start.html,
+# start-details.html, sheet-all.html, event.html, track.html, owner.html,
+# poi.html) — см. SIGNIFICANT_BY_PAGE в js/seo-meta.js.
 START_RE = re.compile(r"start\.html\?start=([A-Za-z0-9_]+)")
 NOINDEX_RE = re.compile(
     r"<meta[^>]+name\s*=\s*[\"']robots[\"'][^>]*content\s*=\s*[\"'][^\"']*noindex",
