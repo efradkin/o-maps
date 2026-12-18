@@ -2529,7 +2529,6 @@ function buildEventDescription(e, withPlanner) {
         info += ' ' + buildOSiteInfo(e);
     }
     info += ' ' + buildEventResults(e);
-    info += buildEventParticipants(e); // число участников: «👥 212» (стартовало)
     info += ' ' + buildGpsLinks(e, 'o-gps.gif', null, true);
     info += ' ' + buildPublish(e, '🗺️');
     info += buildEventExternalMaps(e); // внешние файлы карт (поле maps)
@@ -2541,6 +2540,7 @@ function buildEventDescription(e, withPlanner) {
             info += ', начдист: ' + plannersInfo;
         }
     }
+    info += buildEventParticipants(e); // число участников «👥 212» (стартовало) - всегда последним
 
     return info;
 }
