@@ -192,6 +192,8 @@ let events2004 = [
         start: 'SPB_CHAMP',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/040815/ChempSPbMTBO-klas2.htm',
+        starters: 32,
+        finishers: 31,
         fmt: 'заданное направление, классическая дистанция',
         o_site: '040815'
     },
@@ -323,6 +325,8 @@ let events2004 = [
         place: 'Голубая Дача',
         name: 'Кубок Стоматолога',
         res: 'https://o-site.spb.ru/_races/041030/041030_results.htm',
+        starters: 14,
+        finishers: 14,
         info: 'Кросс 3-5 км (не стандартный круг, а проще)+ориентирование в заданном направлении (спринт 6км ). Группа Ж -дистанция короче Начало старта в 12.00. Старт раздельный',
         o_site: '041030',
         map: 'golubaya_dacha_1998'

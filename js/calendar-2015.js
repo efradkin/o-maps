@@ -23,6 +23,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15010910/2015010910_sum.htm'
         ],
         split: ['https://o-site.spb.ru/_races/15010910/20150109_spl.htm', 'https://o-site.spb.ru/_races/15010910/20150110_spl.htm'],
+        starters: {'2015-01-09': 238, '2015-01-10': 227},
+        finishers: {'2015-01-09': 238, '2015-01-10': 226},
         owner: 'NW',
         o_site: '15010910',
         bulletin: 'https://o-site.spb.ru/_races/15010910/15010910_byl2.htm'
@@ -36,6 +38,8 @@ let events2015 = [
         reg: 'http://www.multsport.ru/starts/christmas-rogaine-2015/registration.html',
         res: 'https://o-site.spb.ru/_races/150111/150111_res.htm',
         split: 'https://o-site.spb.ru/_races/150111/150111_split.htm',
+        starters: 65,
+        finishers: 61,
         fmt: '5, 3',
         owner: 'MULTSPORT',
         o_site: '150111'
@@ -49,6 +53,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/150117/150117_res.pdf',
         split: 'https://o-site.spb.ru/_races/150117/150117_split.htm',
+        starters: 68,
+        finishers: 68,
         fmt: '6, 5, 3',
         start: 'GORNY_CROSS',
         o_site: '150117',
@@ -63,6 +69,8 @@ let events2015 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/15011718/150117_res.html',
         split: ['https://o-site.spb.ru/_races/15011718/150117_res1.html', 'https://o-site.spb.ru/_races/15011718/150118_res1.html'],
+        starters: {'2015-01-17': 169, '2015-01-18': 313},
+        finishers: {'2015-01-17': 169, '2015-01-18': 266},
         start: 'VSEV_VESTI',
         o_site: '15011718'
     },
@@ -74,6 +82,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: ['https://o-site.spb.ru/_races/150124-25/150124_res.pdf', 'https://o-site.spb.ru/_races/150124-25/150125_res.pdf'],
         split: 'https://o-site.spb.ru/_races/150124-25/150125_split.htm',
+        starters: 208,
+        finishers: 165,
         o_site: '150124-25',
         bulletin: 'https://o-site.spb.ru/_races/150124-25/150125_info4MT.htm',
         maps: [
@@ -90,6 +100,8 @@ let events2015 = [
         o_reg: 445,
         res: 'https://o-site.spb.ru/_races/150201/150201_res.htm',
         split: 'https://o-site.spb.ru/_races/150201/150201_split.htm',
+        starters: 188,
+        finishers: 178,
         o_site: '150201',
         bulletin: 'https://o-site.spb.ru/_races/150201/150201_info3.pdf',
         maps: [
@@ -110,6 +122,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/150207/150207_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/150207/150207_split.htm',
+        starters: 271,
+        finishers: 244,
         fmt: 'маркированная дистанция с проколами',
         start: 'VOLKOV_A',
         o_site: '150207',
@@ -130,6 +144,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: ['https://o-site.spb.ru/_races/150208/150208_res2.pdf', 'https://o-site.spb.ru/_races/150208/150208_res.htm'],
         split: 'https://o-site.spb.ru/_races/150208/150208_split.htm',
+        starters: 289,
+        finishers: 264,
         o_site: '150208',
         bulletin: 'https://o-site.spb.ru/_races/150208/150208_info2.pdf'
     },
@@ -163,6 +179,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15021315_LO/150214_split.htm',
             'https://o-site.spb.ru/_races/15021315_LO/150215_split.htm'
         ],
+        starters: {'2015-02-13': 64, '2015-02-14': 97, '2015-02-15': 92},
+        finishers: {'2015-02-13': 61, '2015-02-14': 94, '2015-02-15': 89},
         o_site: '15021315_LO',
         orgeo: 1469,
         bulletin: 'https://o-site.spb.ru/_races/15021315_LO/15021315_info.pdf',
@@ -177,6 +195,8 @@ let events2015 = [
         start: 'SPB_CHAMP',
         res: ['http://markir.spb.ru/results/skio140215nyr.htm', 'http://markir.spb.ru/results/skio140215nyr_k.pdf'],
         split: 'https://o-site.spb.ru/_races/150214/150214_split.htm',
+        starters: 147,
+        finishers: 146,
         info: 'Традиционный старт "Новогодняя эстафета", в рамках которой проводится Чемпионат и первенство СПб на лыжах (эстафета на маркированной трассе).',
         o_site: '150214'
     },
@@ -189,6 +209,8 @@ let events2015 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/150215/150215_res2.pdf',
         split: 'https://o-site.spb.ru/_races/150215/150215_split.htm',
+        starters: 283,
+        finishers: 272,
         o_site: '150215',
         maps: [
             'https://o-site.spb.ru/_races/150215/150215_dist_DE.pdf',
@@ -206,6 +228,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru',
         res: ['https://o-site.spb.ru/_races/150221/150221-2_res.pdf', 'https://o-site.spb.ru/_races/150221/150221_res.htm'],
         split: 'https://o-site.spb.ru/_races/150221/150221_split.htm',
+        starters: 255,
+        finishers: 246,
         o_site: '150221',
         bulletin: 'https://o-site.spb.ru/_races/150221/15022123_info3.htm',
         map: 'zelenogorsk_chernye_winter'
@@ -220,6 +244,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru',
         res: ['https://o-site.spb.ru/_races/150223/150223-2_res.pdf', 'https://o-site.spb.ru/_races/150223/150223_res.htm'],
         split: 'https://o-site.spb.ru/_races/150223/150223_split.htm',
+        starters: 310,
+        finishers: 277,
         o_site: '150223',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#207',
         o_gps: {
@@ -236,6 +262,8 @@ let events2015 = [
         place: 'Семиозерье',
         type: 'ROGAINE',
         res: 'http://www.100x24.ru/2015/results/100x24_20150301.htm',
+        starters: 104,
+        finishers: 104,
         o_site: '150301r',
         start: '100x24',
         maps: [
@@ -274,6 +302,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/150309_St/150309_res_stud.xls'
         ],
         split: 'https://o-site.spb.ru/_races/150309_St/150309_split.htm',
+        starters: 164,
+        finishers: 148,
         o_site: '150309_St',
         bulletin: 'https://o-site.spb.ru/_races/150309_St/150309_info3.htm',
         map: 'zelenogorsk_chernye_winter'
@@ -286,6 +316,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/WNC2015/150309_res_.htm',
         split: 'http://o-site.spb.ru/_races/WNC2015/150309_split_.htm',
+        starters: 283,
+        finishers: 258,
         o_site: 'WNC2015',
         map: 'orovo_2019'
     },
@@ -307,6 +339,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/WNC2015/150315_res.htm',
         split: 'http://o-site.spb.ru/_races/WNC2015/150315_split.htm',
+        starters: 307,
+        finishers: 289,
         o_site: 'WNC2015',
         map: 'toksovo_okhta_park_2008'
     },
@@ -357,6 +391,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/150404_Str/150404_res.htm',
         split: 'https://o-site.spb.ru/_races/150404_Str/150404_resAB.htm',
+        starters: 106,
+        finishers: 103,
         o_site: '150404_Str',
         bulletin: 'https://o-site.spb.ru/_races/150404_Str/150404_info.htm',
         map: 'nevsky_2007'
@@ -401,6 +437,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/WNC2015/150411_res.htm',
         split: 'http://o-site.spb.ru/_races/WNC2015/150411_split.htm',
+        starters: 264,
+        finishers: 239,
         o_site: 'WNC2015'
     },
     {
@@ -436,6 +474,8 @@ let events2015 = [
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
         split: 'https://o-site.spb.ru/_races/150409/150416_res.htm',
+        starters: 70,
+        finishers: 47,
         map: 'pastorskoe_mednoe_2009'
     },
     {
@@ -463,6 +503,8 @@ let events2015 = [
         name: 'Спортивное ориентирование - в школу, Пушкинский р-н',
         res: ['https://o-site.spb.ru/_races/150422/150422_res_lab.htm', 'https://o-site.spb.ru/_races/150422/150422_res_.htm'],
         split: 'https://o-site.spb.ru/_races/150422/150422_split_.htm',
+        starters: 500,
+        finishers: 360,
         photo: 'https://o-site.spb.ru/_races/150422/150422_res_foto.htm',
         video: 'https://www.youtube.com/watch?v=bYdFw1LQXkE',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
@@ -489,7 +531,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150423_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150423_res.htm',
+        starters: 71,
+        finishers: 60
     },
     {
         id: 'SPB_20150426_1',
@@ -500,6 +544,8 @@ let events2015 = [
         o_reg: 468,
         res: ['https://o-site.spb.ru/_races/15042526_sb/15042526_res.zip', 'https://o-site.spb.ru/_races/15042526_sb/150426_res.htm'],
         split: 'https://o-site.spb.ru/_races/15042526_sb/150426_split.htm',
+        starters: 722,
+        finishers: 662,
         photo: 'https://o-site.spb.ru/_races/15042526_sb/ https://yadi.sk/d/X2q92aRUgGVm9',
         info: 'ТРАДИЦИОННЫЕ СОРЕВНОВАНИЯ «СОСНОВОБОРСКИЕ ДЮНЫ - 2015» Многоэтапный кубок ЛО-СПб по спортивному ориентированию бегом,1 этап.',
         o_site: '15042526_sb',
@@ -512,6 +558,8 @@ let events2015 = [
         place: 'Тарасовская',
         res: 'https://o-site.spb.ru/_races/150419_SD/150430_res.htm',
         split: 'https://o-site.spb.ru/_races/150419_SD/150430_split.htm',
+        starters: 183,
+        finishers: 166,
         info: 'По дистанциям: - группы МЖ до 9, МЖ до 11, МЖ до 13 - Заданное направление с ниткой. - МЖ до 15 -- МЖ до 17 - заданное, классика Соревнования состоятся в районе ж.д. ст. Тарасовская',
         o_site: '150419_SD',
         owner: 'ANCHKV',
@@ -526,6 +574,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/150501R/150501R_res.pdf',
         split: 'https://o-site.spb.ru/_races/150501R/150501R_split.htm',
+        starters: 88,
+        finishers: 88,
         fmt: '5(4), 2',
         o_site: '150501R',
         bulletin: 'https://o-site.spb.ru/_races/150501R/150501R_info.pdf',
@@ -550,6 +600,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15050103_LO/150502_split.htm',
             'https://o-site.spb.ru/_races/15050103_LO/150503_split.htm'
         ],
+        starters: {'2015-05-01': 276, '2015-05-02': 411, '2015-05-03': 409},
+        finishers: {'2015-05-01': 260, '2015-05-02': 365, '2015-05-03': 389},
         info: 'Открытый Чемпионат Ленинградской области по спортивному ориентированию Открытое Первенство Ленинградской области по спортивному ориентированию Открытые соревнования «Маёвка 2015»',
         o_site: '15050103_LO',
         bulletin: 'https://o-site.spb.ru/_races/15050103_LO/15050103_info2.pdf'
@@ -562,6 +614,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/150502_zerkal/150502_res.htm',
         split: 'https://o-site.spb.ru/_races/150502_zerkal/150502_split.htm',
+        starters: 200,
+        finishers: 189,
         info: 'Тренировочные соревнования.',
         o_site: '150502_zerkal',
         bulletin: 'https://o-site.spb.ru/_races/150502_zerkal/150502_info3.htm'
@@ -602,6 +656,8 @@ let events2015 = [
         o_reg: 478,
         res: ['https://o-site.spb.ru/_races/150504/150504_res_signed.pdf', 'https://o-site.spb.ru/_races/150504/150504_res_lab.htm'],
         split: 'https://o-site.spb.ru/_races/150504/150504_split.htm',
+        starters: 458,
+        finishers: 391,
         photo: 'https://o-site.spb.ru/_races/150504/150504_res_foto.htm',
         info: 'Соревнования организует ФСО СПб в рамках праздника, приуроченного 70-летию Победы, организуемого "Комитетом по молодёжной политике и взаимодействию с общественными организациями Санкт-Петербурга" В спортивной части программы праздника: - городской спринт (по карте 2015г, автор Виктор Добрецов), - ориентирование в лабиринте, - военно-патриотический квест.',
         o_site: '150504',
@@ -629,6 +685,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/150509/150509_res_r.htm',
         split: 'https://o-site.spb.ru/_races/150509/150509_split.htm',
+        starters: 291,
+        finishers: 243,
         info: 'Открытые городские соревнования "День Победы" - открытие летнего ссезона. На соревнованиях возможно выполнение массовых разрядов.',
         o_site: '150509',
         bulletin: 'https://o-site.spb.ru/_races/150509/150509_info.htm',
@@ -652,6 +710,8 @@ let events2015 = [
         name: 'Яркий Кубок 2015, 1 этап',
         o_site: '2015CupYM',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/150510_split.htm',
+        starters: 428,
+        finishers: 400,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#212',
         start: 'YM_CUP'
     },
@@ -673,6 +733,8 @@ let events2015 = [
         name: 'Яркий Кубок 2015, 2 этап',
         res: 'https://o-site.spb.ru/_races/2015CupYM/150511_res_official.pdf',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/150511_split.htm',
+        starters: 437,
+        finishers: 409,
         o_site: '2015CupYM',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#213',
         start: 'YM_CUP'
@@ -696,6 +758,8 @@ let events2015 = [
         name: 'Спортивное ориентирование - в школу, (Центральный р-н)',
         res: ['https://o-site.spb.ru/_races/150514/150514_res_lab.htm', 'https://o-site.spb.ru/_races/150514/150514_res.htm'],
         split: 'https://o-site.spb.ru/_races/150514/150514_split.htm',
+        starters: 166,
+        finishers: 136,
         photo: 'https://o-site.spb.ru/_races/150514/150514_res_foto.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
         o_site: '150514',
@@ -710,7 +774,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150514_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150514_res.htm',
+        starters: 111,
+        finishers: 107
     },
     {
         id: 'SPB_20150515_1',
@@ -720,6 +786,8 @@ let events2015 = [
         o_reg: 489,
         res: 'https://o-site.spb.ru/_races/150515/150515_res.htm',
         split: 'https://o-site.spb.ru/_races/150515/150515_split.htm',
+        starters: 131,
+        finishers: 91,
         o_site: '150515'
     },
     {
@@ -741,6 +809,8 @@ let events2015 = [
         o_reg: 487,
         res: 'https://o-site.spb.ru/_races/150516/150516_itogrez.pdf',
         split: 'https://o-site.spb.ru/_races/150516/150516_split.htm',
+        starters: 641,
+        finishers: 573,
         video: 'https://www.youtube.com/watch?v=_d2QYPpX-W0',
         o_site: '150516',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#214',
@@ -762,6 +832,8 @@ let events2015 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/150516v/ResultList.htm',
         split: 'https://o-site.spb.ru/_races/150516v/ResultList1.htm',
+        starters: 37,
+        finishers: 37,
         info: 'Открытый Чемпионат и первенство Ленинградской области по ориентированию на велосипедах. Спринт.',
         o_site: '150516v',
         bulletin: 'https://o-site.spb.ru/_races/150516v/150516v_info.html',
@@ -775,7 +847,9 @@ let events2015 = [
         owner: 'SFSO_LO',
         o_site: '150517_LO',
         bulletin: 'https://o-site.spb.ru/_races/150517_LO/150517_LO_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150517_LO/150517_LO_split.htm'
+        split: 'https://o-site.spb.ru/_races/150517_LO/150517_LO_split.htm',
+        starters: 395,
+        finishers: 312
     },
     {
         id: 'SPB_20150517_2',
@@ -788,6 +862,8 @@ let events2015 = [
         o_site: '150517_RA_SPb',
         bulletin: 'https://o-site.spb.ru/_races/150517_RA_SPb/150517_infoRA.htm',
         split: 'https://o-site.spb.ru/_races/150517_RA_SPb/20150517_split.htm',
+        starters: 2355,
+        finishers: 2355,
         map: 'piskarevsky_2012'
     },
     {
@@ -797,6 +873,8 @@ let events2015 = [
         name: 'Спортивное ориентирование - в школу, Калининский р-н',
         res: ['https://o-site.spb.ru/_races/150520/150520_res_lab.htm', 'https://o-site.spb.ru/_races/150520/150520_res.htm'],
         split: 'https://o-site.spb.ru/_races/150520/150520_split.htm',
+        starters: 233,
+        finishers: 120,
         photo: 'https://o-site.spb.ru/_races/150520/150520_res_foto.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
         o_site: '150520',
@@ -822,7 +900,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150521_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150521_res.htm',
+        starters: 46,
+        finishers: 38
     },
     {
         id: 'SPB_20150523_1',
@@ -843,6 +923,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15052324/150523_night_split.htm',
             'https://o-site.spb.ru/_races/15052324/150524_split.htm'
         ],
+        starters: 528,
+        finishers: 447,
         video: ['https://www.youtube.com/watch?v=rwDALxi7LAA','https://www.youtube.com/watch?v=Jss4k8Z8Tls'],
         owner: ['VYBORG','NW'],
         o_site: '15052324'
@@ -900,7 +982,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150528_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150528_res.htm',
+        starters: 106,
+        finishers: 95
     },
     {
         id: 'SPB_20150530_1',
@@ -913,6 +997,8 @@ let events2015 = [
         endReg: '2015-05-28 23:50',
         res: 'https://o-site.spb.ru/_races/150530_Bud/150530_res.htm',
         split: 'https://o-site.spb.ru/_races/150530_Bud/150530_split.htm',
+        starters: 58,
+        finishers: 58,
         o_site: '150530_Bud',
         bulletin: 'https://o-site.spb.ru/_races/150530_Bud/150530_info.pdf',
         owner: 'EGRV_SRG'
@@ -927,6 +1013,8 @@ let events2015 = [
         o_reg: 493,
         res: 'https://o-site.spb.ru/_races/150530/150530_prot.pdf',
         split: 'http://100x24.ru/2015/results/20150530_split.htm',
+        starters: 75,
+        finishers: 68,
         o_site: '150530',
         bulletin: 'https://o-site.spb.ru/_races/150530/150530_info2.htm'
     },
@@ -947,6 +1035,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/WNC2015/150530_res.htm',
         split: 'http://o-site.spb.ru/_races/WNC2015/150530_split.htm',
+        starters: 238,
+        finishers: 187,
         o_site: 'WNC2015',
         map: 'oselki_2015'
     },
@@ -965,6 +1055,8 @@ let events2015 = [
         ],
         res: 'https://kandid.ru/?p=5_2015',
         split: 'https://kandid.ru/vmb2015s.html',
+        starters: 155,
+        finishers: 155,
         photo: [
             'https://kandid.ru/?p=4_25',
             'https://vk.com/album-29327859_210617349'
@@ -979,6 +1071,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/150531_Az/150531_res.htm',
         split: 'https://o-site.spb.ru/_races/150531_Az/150531_split.htm',
+        starters: 264,
+        finishers: 246,
         o_site: '150531_Az',
         bulletin: 'https://o-site.spb.ru/_races/150531_Az/150531_info.htm',
         owner: 'AZIMUT',
@@ -1003,7 +1097,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150604_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150604_res.htm',
+        starters: 78,
+        finishers: 72
     },
     {
         id: 'SPB_20150606_1',
@@ -1014,6 +1110,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/150606GK/150606R_res.pdf',
         split: 'https://o-site.spb.ru/_races/150606GK/150606R_split.htm',
+        starters: 50,
+        finishers: 50,
         fmt: '24, 6',
         start: 'GORNY_CROSS',
         o_site: '150606GK',
@@ -1030,6 +1128,8 @@ let events2015 = [
         },
         res: 'https://o-site.spb.ru/_races/150606/150606_res_correct.htm',
         split: 'https://o-site.spb.ru/_races/150606/150606_splits.htm',
+        starters: 334,
+        finishers: 296,
         o_site: '150606',
         bulletin: 'https://o-site.spb.ru/_races/150606/150606_info3.pdf'
     },
@@ -1040,6 +1140,8 @@ let events2015 = [
         name: 'Чемпионат и Первенство СПб, лонг',
         res: ['https://o-site.spb.ru/_races/150607/150607_offical_res.pdf', 'https://o-site.spb.ru/_races/150607/150607_res.htm'],
         split: 'https://o-site.spb.ru/_races/150607/150607_split.htm',
+        starters: 639,
+        finishers: 591,
         o_site: '150607',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#215',
         o_gps: {
@@ -1081,6 +1183,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15061215_NA/150614_split_G.htm',
             'https://o-site.spb.ru/_races/15061215_NA/150614_split_Ut.htm'
         ],
+        starters: {'2015-06-12': 755, '2015-06-13': 785},
+        finishers: {'2015-06-12': 676, '2015-06-13': 706},
         start: 'NA',
         o_site: '15061215_NA',
         bulletin: 'https://o-site.spb.ru/_races/15061215_NA/15061214_info1_.htm',
@@ -1103,6 +1207,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15061621/150620_split.htm',
             'https://o-site.spb.ru/_races/15061621/150621_split.htm'
         ],
+        starters: {'2015-06-16': 836, '2015-06-18': 837, '2015-06-19': 864, '2015-06-20': 1020, '2015-06-21': 939},
+        finishers: {'2015-06-16': 787, '2015-06-18': 776, '2015-06-19': 863, '2015-06-20': 952, '2015-06-21': 858},
         start: ['WN','YM'],
         o_site: '15061621',
         bulletin: 'https://o-site.spb.ru/_races/15061621/15061621_info.pdf',
@@ -1117,6 +1223,8 @@ let events2015 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/150620v/ResultList.htm',
         split: 'https://o-site.spb.ru/_races/150620v/ResultList1.htm',
+        starters: 76,
+        finishers: 76,
         info: 'Открытый Чемпионат и первенство Ленинградской области по ориентированию на велосипедах. Классика.',
         o_site: '150620v'
     },
@@ -1136,6 +1244,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/WNC2015/150704_res.htm',
         split: 'http://o-site.spb.ru/_races/WNC2015/150704_split.htm',
+        starters: 109,
+        finishers: 87,
         o_site: 'WNC2015',
         map: 'garbolovo_sirkkajarvi'
     },
@@ -1155,6 +1265,8 @@ let events2015 = [
         name: 'Яркий Кубок 2015, 3 этап',
         o_site: '2015CupYM',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/150705_split.htm',
+        starters: 263,
+        finishers: 251,
         start: 'YM_CUP'
     },
     {
@@ -1169,6 +1281,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15071112/150712_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/15071112/150711_split.htm', 'https://o-site.spb.ru/_races/15071112/150712_split.htm'],
+        starters: {'2015-07-11': 226, '2015-07-12': 222},
+        finishers: {'2015-07-11': 221, '2015-07-12': 208},
         map: 'smoljanoe_2015',
         owner: 'WN',
         o_site: '15071112',
@@ -1181,6 +1295,8 @@ let events2015 = [
         place: 'Верхне-Черкасово',
         res: 'https://o-site.spb.ru/_races/150718/150718_res.htm',
         split: 'https://o-site.spb.ru/_races/150718/150718_split.htm',
+        starters: 30,
+        finishers: 28,
         owner: 'VYBORG',
         o_site: '150718',
         bulletin: 'https://o-site.spb.ru/_races/150718/150718_info.pdf',
@@ -1194,6 +1310,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/150725_tr/150725_res.htm',
         split: 'https://o-site.spb.ru/_races/150725_tr/150725_split.htm',
+        starters: 28,
+        finishers: 24,
         owner: 'VYBORG',
         o_site: '150725_tr',
         bulletin: 'https://o-site.spb.ru/_races/150725_tr/150725_info.pdf',
@@ -1209,6 +1327,8 @@ let events2015 = [
         reg: 'http://www.x-race.info/calendar/54796/request/',
         res: ['https://o-site.spb.ru/_races/150726/150726_res.htm', 'https://o-site.spb.ru/_races/150726/150726_res_abs.htm'],
         split: 'https://o-site.spb.ru/_races/150726/150726_split.htm',
+        starters: 103,
+        finishers: 102,
         o_site: '150726',
         bulletin: 'http://www.multsport.ru/images/rog2cupVs/2Cup_Vsevolozhsk_district_Rogaining.pdf'
     },
@@ -1276,6 +1396,8 @@ let events2015 = [
         o_site: '150809_110',
         bulletin: 'https://o-site.spb.ru/_races/150809_110/150809_info2.pdf',
         split: 'https://o-site.spb.ru/_races/150809_110/150809_res.htm',
+        starters: 131,
+        finishers: 127,
         map: 'lembolovo_2024'
     },
     {
@@ -1285,6 +1407,8 @@ let events2015 = [
         name: 'Яркий Кубок 2015, 4 этап',
         o_site: '2015CupYM',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/150815_split.htm',
+        starters: 287,
+        finishers: 258,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#216',
         start: 'YM_CUP',
         map: 'vorobjevo_2024'
@@ -1298,6 +1422,8 @@ let events2015 = [
         reg: 'http://www.o-reg.spb.ru/',
         res: 'http://100x24.ru/2015/results/20150816_res.htm',
         split: 'http://100x24.ru/2015/results/20150816_split.htm',
+        starters: 34,
+        finishers: 34,
         bulletin: 'http://100x24.ru/2015/docs/20150816_bull.htm',
         o_site: '150816_velo',
         start: '100x24',
@@ -1312,6 +1438,8 @@ let events2015 = [
         name: 'Яркий Кубок 2015, 5 этап',
         o_site: '2015CupYM',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/150816_split.htm',
+        starters: 266,
+        finishers: 250,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#217',
         start: 'YM_CUP',
         map: 'vorobjevo_2024'
@@ -1357,6 +1485,8 @@ let events2015 = [
         name: 'Яркий Кубок 2015, 6 этап',
         o_site: '2015CupYM',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/150830_split.htm',
+        starters: 396,
+        finishers: 363,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#218',
         start: 'YM_CUP'
     },
@@ -1379,7 +1509,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150903_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150903_res.htm',
+        starters: 80,
+        finishers: 68
     },
     {
         id: 'SPB_20150905_1',
@@ -1404,6 +1536,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/150906/150906_resCh.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/150906/150906_split.htm',
+        starters: 716,
+        finishers: 619,
         o_gps: {
             'МЭ': 657,
             'ЖЭ': 658
@@ -1432,6 +1566,8 @@ let events2015 = [
         start: 'SCHOOL',
         res: ['https://o-site.spb.ru/_races/150909/150909_res_lab.htm', 'https://o-site.spb.ru/_races/150909/150909_res.htm'],
         split: 'https://o-site.spb.ru/_races/150909/150909_split.htm',
+        starters: 454,
+        finishers: 221,
         photo: 'https://o-site.spb.ru/_races/150909/150909_res_foto.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
         o_site: '150909'
@@ -1466,6 +1602,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/150912R/150912R_res.pdf',
         split: 'https://o-site.spb.ru/_races/150912R/150912R_split.htm',
+        starters: 89,
+        finishers: 89,
         fmt: '5(4), 2',
         start: 'GORNY_CROSS',
         o_site: '150912R',
@@ -1480,6 +1618,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: ['https://o-site.spb.ru/_races/15091213/20150912_rez.htm', 'https://o-site.spb.ru/_races/15091213/20150913_rez.htm'],
         split: 'https://o-site.spb.ru/_races/15091213/20150913_split.htm',
+        starters: 683,
+        finishers: 630,
         o_site: '15091213',
         bulletin: 'https://o-site.spb.ru/_races/15091213/15091213_info.pdf'
     },
@@ -1525,6 +1665,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/150919_velo/20150919_res.htm',
         split: 'https://o-site.spb.ru/_races/150919_velo/20150919_split.htm',
+        starters: 61,
+        finishers: 53,
         o_site: '150919_velo',
         bulletin: 'https://o-site.spb.ru/_races/150919_velo/150919_info-2.pdf',
         map: 'krasna_gorka_velo_2022'
@@ -1550,6 +1692,8 @@ let events2015 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2015-2/bal-2015.png'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2015-2/bal2015_s.htm',
+        starters: 163,
+        finishers: 163,
         bulletin: 'https://www.bikeadventure.ru/upload/files/arhiv-2015-2/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20BikeAdventureLite%202015.docx',
     },
     {
@@ -1560,6 +1704,8 @@ let events2015 = [
         name: 'Классика Белых Ночей',
         res: 'https://o-site.spb.ru/_races/150920T/150920_res.htm',
         split: 'https://o-site.spb.ru/_races/150920T/150920_split.htm',
+        starters: 454,
+        finishers: 387,
         owner: 'WN',
         o_site: '150920T',
         bulletin: 'https://o-site.spb.ru/_races/150920T/150920_info.pdf'
@@ -1573,6 +1719,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: ['https://o-site.spb.ru/_races/15091920_slep/150919_res.htm', 'https://o-site.spb.ru/_races/15091920_slep/150920_res.htm'],
         split: 'https://o-site.spb.ru/_races/15091920_slep/150920_split.htm',
+        starters: 128,
+        finishers: 120,
         info: 'Проводятся личные соревнования в заданном направлении. 19 сентября 2015 г. - спринт (до 25 мин.) 20 сентября 2015 г. - классика (35 -60 мин.)',
         o_site: '15091920_slep',
         bulletin: 'https://o-site.spb.ru/_races/15091920_slep/150919_info3.htm',
@@ -1610,7 +1758,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/150924_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/150924_res.htm',
+        starters: 51,
+        finishers: 38
     },
     {
         id: 'SPB_20150925_1',
@@ -1620,6 +1770,8 @@ let events2015 = [
         place: 'Зеркальный',
         res: 'https://o-site.spb.ru/_races/150925-27/150926_res.htm',
         split: 'https://o-site.spb.ru/_races/150925-27/150926_split.htm',
+        starters: 271,
+        finishers: 237,
         o_site: '150925-27',
         bulletin: 'https://o-site.spb.ru/_races/150925-27/ZERK_info1.pdf',
         map: 'zerkalny_2002'
@@ -1659,6 +1811,8 @@ let events2015 = [
         ],
         res: 'https://kandid.ru/?p=5_2015a',
         split: 'https://kandid.ru/omb2015s.html',
+        starters: 200,
+        finishers: 200,
         photo: [
             'https://kandid.ru/?p=4_26',
             'https://vk.com/album-29327859_219717743'
@@ -1672,6 +1826,8 @@ let events2015 = [
         name: 'Марафон на холмах Яппиля',
         res: 'https://o-site.spb.ru/_races/150927/150927_res.htm',
         split: 'https://o-site.spb.ru/_races/150927/150927_split.htm',
+        starters: 592,
+        finishers: 494,
         o_site: '150927',
         o_gps: {
             'М': 703,
@@ -1697,6 +1853,8 @@ let events2015 = [
         name: 'Спортивное ориентирование - в школу, Калининский р-н',
         res: ['https://o-site.spb.ru/_races/150930/150930_res_lab.htm', 'https://o-site.spb.ru/_races/150930/150930_res.htm'],
         split: 'https://o-site.spb.ru/_races/150930/150930_split.htm',
+        starters: 256,
+        finishers: 188,
         photo: 'https://o-site.spb.ru/_races/150930/150930_res_foto.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
         o_site: '150930',
@@ -1711,7 +1869,9 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf',
-        split: 'https://o-site.spb.ru/_races/150409/151001_res.htm'
+        split: 'https://o-site.spb.ru/_races/150409/151001_res.htm',
+        starters: 36,
+        finishers: 30
     },
 /*
     {
@@ -1736,6 +1896,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/151003/151003chemp.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/151003/151003_split.htm',
+        starters: 424,
+        finishers: 383,
         o_site: '151003',
         bulletin: 'https://o-site.spb.ru/_races/151003/151003_info3.pdf',
         reskeep: 233
@@ -1748,6 +1910,8 @@ let events2015 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/151004/151004_res_champ.pdf', 'https://o-site.spb.ru/_races/151004/151004_res_perv.pdf'],
         split: 'https://o-site.spb.ru/_races/151004/151004_split.htm',
+        starters: 920,
+        finishers: 852,
         o_site: '151004',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#219',
         bulletin: 'https://o-site.spb.ru/_races/151004/151004_info2.pdf',
@@ -1764,6 +1928,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/151007/151007_res_lab.htm'
         ],
         split: 'https://o-site.spb.ru/_races/151007/151007_split.htm',
+        starters: 340,
+        finishers: 197,
         photo: 'https://o-site.spb.ru/_races/151007/151007_res_foto.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
         o_site: '151007',
@@ -1788,6 +1954,8 @@ let events2015 = [
         name: 'Мемориал Анатолия Окинчица',
         res: 'http://www.touristclub.ru/files/Results2015.htm',
         split: 'http://www.touristclub.ru/files/SPLITS2015.htm',
+        starters: 1009,
+        finishers: 822,
         info: '44-е НОЧНЫЕ СОРЕВНОВАНИЯ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ ТУРИСТОВ САНКТ-ПЕТЕРБУРГА И ЛЕНИНГРАДСКОЙ ОБЛАСТИ ПАМЯТИ АНАТОЛИЯ ОКИНЧИЦА',
         start: 'OKINCHITSA',
         o_site: '15101011'
@@ -1810,6 +1978,8 @@ let events2015 = [
         place: 'Осиновая роща',
         res: 'https://o-site.spb.ru/_races/151014_PPKI/151014_rezPPK.htm',
         split: 'https://o-site.spb.ru/_races/151014_PPKI/151014_splitPPK.htm',
+        starters: 109,
+        finishers: 82,
         o_site: '151014_PPKI',
         bulletin: 'https://o-site.spb.ru/_races/151014_PPKI/151014_infoSPK.html',
         map: 'osinovaja_roscha_2013'
@@ -1831,6 +2001,8 @@ let events2015 = [
         place: 'Гвардейское',
         res: 'https://o-site.spb.ru/_races/151017/151017_ZO_res.htm',
         split: 'https://o-site.spb.ru/_races/151017/151017_ZO_split.htm',
+        starters: 119,
+        finishers: 86,
         owner: 'VYBORG',
         o_site: '151017',
         bulletin: 'https://o-site.spb.ru/_races/151017/151017_info2.pdf',
@@ -1877,6 +2049,8 @@ let events2015 = [
         name: 'Открытое пер-во СДЮСШОР Курортного района, посв.памяти З.В.Пятаковой',
         res: 'https://o-site.spb.ru/_races/151018/151018_res.htm',
         split: 'https://o-site.spb.ru/_races/151018/151018_split.htm',
+        starters: 120,
+        finishers: 120,
         fmt: 'выбор 25 мин. с первым заданным КП.',
         o_site: '151018',
         map: 'pesochnaya_2005'
@@ -1887,6 +2061,8 @@ let events2015 = [
         name: 'Соревнования памяти Димы Лисового',
         res: 'https://o-site.spb.ru/_races/151018_S/151018_res.htm',
         split: 'https://o-site.spb.ru/_races/151018_S/151018_split.htm',
+        starters: 103,
+        finishers: 75,
         o_site: '151018_S'
     },
     {
@@ -1896,6 +2072,8 @@ let events2015 = [
         place: 'Первомайское',
         o_site: '2015CupYM',
         split: 'http://www.o-site.spb.ru/_races/2015CupYM/151018_split.htm',
+        starters: 488,
+        finishers: 441,
         start: 'YM_CUP',
         map: 'pervomayskoe_2021'
     },
@@ -1906,6 +2084,8 @@ let events2015 = [
         name: 'Спортивное ориентирование - в школу, Красногвардейский р-н',
         res: ['https://o-site.spb.ru/_races/151021/151021_res_lab.htm', 'https://o-site.spb.ru/_races/151021/151021_res.htm'],
         split: 'https://o-site.spb.ru/_races/151021/151021_split.htm',
+        starters: 308,
+        finishers: 207,
         photo: 'https://o-site.spb.ru/_races/151021/151021_res_foto.xls',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга и ОАО "Фацер"',
         o_site: '151021',
@@ -1920,6 +2100,8 @@ let events2015 = [
         start: 'KUZMOLOVSKY_STARTS',
         res: 'https://o-site.spb.ru/_races/150409/151022_split.htm',
         split: 'https://o-site.spb.ru/_races/150409/151022_res.htm',
+        starters: 40,
+        finishers: 26,
         o_site: '150409',
         bulletin: 'https://o-site.spb.ru/_races/150409/151022_info.pdf'
     },
@@ -1931,6 +2113,8 @@ let events2015 = [
         name: 'Осенние скалы',
         res: 'https://o-site.spb.ru/_races/15102425/15102425_res_official_no_stamp.zip',
         split: ['https://o-site.spb.ru/_races/15102425/151024_split.htm', 'https://o-site.spb.ru/_races/15102425/151025_split.htm'],
+        starters: {'2015-10-24': 299, '2015-10-25': 638},
+        finishers: {'2015-10-24': 267, '2015-10-25': 601},
         video: 'https://www.youtube.com/watch?v=gugzOn5M-08',
         o_site: '15102425',
         bulletin: 'https://o-site.spb.ru/_races/15102425/15102425_info.pdf'
@@ -1964,6 +2148,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: ['https://o-site.spb.ru/_races/150510/151101_res.htm', 'https://o-site.spb.ru/_races/150510/2015VR_rating3.pdf'],
         split: 'https://o-site.spb.ru/_races/150510/151101_split.htm',
+        starters: 178,
+        finishers: 173,
         o_site: '150510'
     },
     {
@@ -1974,6 +2160,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/151104_OM/151104_res.htm',
         split: 'https://o-site.spb.ru/_races/151104_OM/151104_split.htm',
+        starters: 442,
+        finishers: 395,
         info: 'Традиционные праздничные ноябрьские соревнования на удлинённой дистанции',
         o_site: '151104_OM',
         bulletin: 'https://o-site.spb.ru/_races/151104_OM/151104_info.htm',
@@ -1987,6 +2175,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/151107wn/151107_res.htm',
         split: 'http://o-site.spb.ru/_races/151107wn/151107_split.htm',
+        starters: 94,
+        finishers: 89,
         o_site: '151107wn',
         map: 'orovo_2019'
     },
@@ -1997,6 +2187,8 @@ let events2015 = [
         place: 'Яппиля',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/151107/151107_res.htm',
+        starters: 56,
+        finishers: 56,
         o_site: '151107',
         bulletin: 'https://o-site.spb.ru/_races/151107/151212_info.pdf'
     },
@@ -2020,6 +2212,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: ['https://o-site.spb.ru/_races/151114R/151114R_res.pdf', 'https://o-site.spb.ru/_races/151114R/151114R_res.zip'],
         split: 'https://o-site.spb.ru/_races/151114R/151114R_split.htm',
+        starters: 20,
+        finishers: 20,
         fmt: '7(6), 3',
         link: 'http://gornycross.narod.ru',
         start: 'GORNY_CROSS',
@@ -2034,6 +2228,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/151107wn/151114_res.htm',
         split: 'http://o-site.spb.ru/_races/151107wn/151114_split.htm',
+        starters: 81,
+        finishers: 68,
         o_site: '151107wn'
     },
     {
@@ -2042,6 +2238,8 @@ let events2015 = [
         place: 'Токсово',
         name: 'Маркир-110%',
         res: 'https://o-site.spb.ru/_races/151115/151115_rezshtr.htm',
+        starters: 462,
+        finishers: 390,
         start: 'MARKIR_110',
         o_site: '151115',
         bulletin: 'https://o-site.spb.ru/_races/151115/151115_info.pdf',
@@ -2110,6 +2308,8 @@ let events2015 = [
         name: 'День Матери',
         res: ['https://o-site.spb.ru/_races/151128/151128_res_.htm', 'https://o-site.spb.ru/_races/151128/151128_res.pdf'],
         split: 'https://o-site.spb.ru/_races/151128/151128_split_.htm',
+        starters: 218,
+        finishers: 194,
         info: 'Участники: 1. МЖ 10 – «мальчики/девочки 2005 г.р. и младше»; 2. МЖ 12 –«мальчики/ девочки 2003-2004 г.р.; 3. МЖ 14 – «юноши/девушки 2001-2002 г.р.»; 4. МЖ 16 – «юноши/девушки 1999-2000 г.р.» 5. МЖ Взрослые – «родители» 6. Семейный зачёт (семейные старты)',
         o_site: '151128',
         bulletin: 'https://o-site.spb.ru/_races/151128/151128_info3.pdf',
@@ -2131,6 +2331,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/151107wn/151128_res.htm',
         split: 'http://o-site.spb.ru/_races/151107wn/151128_split.htm',
+        starters: 145,
+        finishers: 130,
         o_site: '151107wn',
         map: 'ilychevo_2016'
     },
@@ -2151,6 +2353,8 @@ let events2015 = [
         name: 'Ориентир НатАлка',
         res: 'https://o-site.spb.ru/_races/151205/151205_res.htm',
         split: 'https://o-site.spb.ru/_races/151205/151205_split.htm',
+        starters: 209,
+        finishers: 95,
         info: 'Серия тренировочных стартов, проводимых КСО "Азимут".',
         o_site: '151205',
         bulletin: 'https://o-site.spb.ru/_races/151205/151205_info.htm',
@@ -2171,6 +2375,8 @@ let events2015 = [
         o_reg: 546,
         res: ['https://o-site.spb.ru/_races/151206_ST/151206_res.htm', 'https://o-site.spb.ru/_races/151206_ST/151206_itogrez.pdf'],
         split: 'https://o-site.spb.ru/_races/151206_ST/151206_split.htm',
+        starters: 1055,
+        finishers: 968,
         bulletin: 'https://o-site.spb.ru/_races/151206_ST/151206_info3.pdf',
         video: ['http://www.northernwind.spb.ru/online/video/','https://www.youtube.com/watch?v=bdkxYzB_1qI','https://www.youtube.com/watch?v=jA06apPgSf8'],
         o_site: '151206_ST',
@@ -2184,6 +2390,8 @@ let events2015 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/151107/TANR12122015r.htm',
         split: 'https://o-site.spb.ru/_races/151107/TANR12122015s.htm',
+        starters: 87,
+        finishers: 87,
         o_site: '151107',
         bulletin: 'https://o-site.spb.ru/_races/151107/151212_info.pdf'
     },
@@ -2195,6 +2403,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/151107wn/151212_res.htm',
         split: 'http://o-site.spb.ru/_races/151107wn/151212_split.htm',
+        starters: 123,
+        finishers: 108,
         o_site: '151107wn',
         map: 'garbolovo_sirkkajarvi'
     },
@@ -2208,6 +2418,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/150223_VT/151213_res.htm',
         split: 'https://o-site.spb.ru/_races/150223_VT/151213_split.htm',
+        starters: 307,
+        finishers: 277,
         bulletin: 'https://o-site.spb.ru/_races/150223_VT/151213_info.pdf',
         info: '5 этап многоэтапных соревнований Всеволожского района по спортивному ориентированию',
         o_site: '150223_VT',
@@ -2224,6 +2436,8 @@ let events2015 = [
         o_reg: 550,
         res: 'https://o-site.spb.ru/_races/151213/151213_res.htm',
         split: 'https://o-site.spb.ru/_races/151213/151213_split.htm',
+        starters: 129,
+        finishers: 129,
         info: 'Тренировочный старт в формате спринт-рогейна',
         o_site: '151213'
     },
@@ -2235,6 +2449,8 @@ let events2015 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/151107wn/151219_res.htm',
         split: 'http://o-site.spb.ru/_races/151107wn/151219_split.htm',
+        starters: 58,
+        finishers: 53,
         o_site: '151107wn',
         map: 'lehtusi_valkijarvi_2016'
     },
@@ -2268,6 +2484,8 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/151220_PDM/151220_res.htm',
         split: 'https://o-site.spb.ru/_races/151220_PDM/151220_split.htm',
+        starters: 241,
+        finishers: 211,
         photo: 'https://o-site.spb.ru/_races/151220_PDM/151220_priz_foto.JPG',
         o_site: '151220_PDM',
         map: 'vsevolozhsk_rumbolovo_2014'

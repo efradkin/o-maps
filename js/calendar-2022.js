@@ -12,6 +12,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/090122_RS/20220109_RS_result.htm'
         ],
         split: ['https://o-site.spb.ru/_races/090122_RS/20220108_RS_split.htm', 'https://o-site.spb.ru/_races/090122_RS/20220109_RS_split.htm'],
+        starters: {'2022-01-08': 257, '2022-01-09': 259},
+        finishers: {'2022-01-08': 247, '2022-01-09': 259},
         bulletin: 'https://o-site.spb.ru/_races/090122_RS/20220108-09_rozhd_start_info1.pdf',
         info: 'Рождественские старты (Мичуринское)',
         owner: 'NW',
@@ -132,6 +134,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/210206/res2.pdf'
         ],
         split: ['https://o-site.spb.ru/_races/210206/220206_split_STUD.htm', 'https://o-site.spb.ru/_races/210206/split1.htm'],
+        starters: {'2022-02-05': 82, '2022-02-06': 75},
+        finishers: {'2022-02-05': 78, '2022-02-06': 74},
         o_site: '210206',
         bulletin: 'https://o-site.spb.ru/_races/210206/info.pdf',
         map: 'lembolovo_winter_2019'
@@ -179,6 +183,8 @@ let events2022 = [
         orgeo: 20143,
         endReg: '2022-02-11 16:00',
         split: 'https://o-site.spb.ru/_races/220213/220213_split.htm',
+        starters: 159,
+        finishers: 148,
         o_site: '220213',
         map: 'shapki_winter_2019'
     },
@@ -191,6 +197,8 @@ let events2022 = [
         type: 'SKI',
         fmt: 'маркированная дистанция, спринт, классика',
         coord: [60.24202, 29.133184],
+        starters: {'2022-02-13': 203, '2022-02-19': 174, '2022-02-20': 179},
+        finishers: {'2022-02-13': 162, '2022-02-19': 151, '2022-02-20': 165},
         orgeo: 20522,
         orgeo_live: true,
         map: 'zerkalny_tarasovskoe_winter_2023'
@@ -204,6 +212,8 @@ let events2022 = [
         strava: 6705021289,
         res: 'https://o-site.spb.ru/_races/220219/220219_rez.htm',
         split: 'https://o-site.spb.ru/_races/220219/220219_split.htm',
+        starters: 240,
+        finishers: 177,
         o_site: '220219',
         bulletin: 'https://o-site.spb.ru/_races/220219/220219_IB2.pdf',
         map: 'pushkin_nizhny_2019'
@@ -229,6 +239,8 @@ let events2022 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/220223/220223_res.htm', 'https://o-site.spb.ru/_races/220223/res-2.pdf'],
         split: 'https://o-site.spb.ru/_races/220223/220223_split.htm',
+        starters: 199,
+        finishers: 198,
         info: 'Официальный старт СФСО СПб с присвоением разрядов',
         o_site: '220223',
         bulletin: 'https://o-site.spb.ru/_races/220223/info-2.pdf',
@@ -312,6 +324,8 @@ let events2022 = [
         orgeo: 20912,
         endReg: '2022-03-12 01:55',
         res: 'https://o-site.spb.ru/_races/220313/220313ResultList.htm',
+        starters: 187,
+        finishers: 176,
         start: 'VSEV_VESTI',
         o_site: '220313',
         bulletin: 'https://o-site.spb.ru/_races/220313/220313_info.pdf',
@@ -364,6 +378,8 @@ let events2022 = [
         date: '2022-04-09',
         place: 'Осиновая Роща',
         split: 'https://o-site.spb.ru/_races/220604_PMC/220409_split.htm',
+        starters: 137,
+        finishers: 118,
         name: 'Перспектива Middle Cup #1',
         start: 'PERSPEKTIVA',
         strava: 6953487767,
@@ -395,6 +411,8 @@ let events2022 = [
         strava: 6959261318,
         res: 'https://o-site.spb.ru/_races/220410s/220410_ofres.pdf',
         split: 'https://o-site.spb.ru/_races/220410s/220410_split.htm',
+        starters: 254,
+        finishers: 219,
         bulletin: 'https://o-site.spb.ru/_races/220410s/220410_info2.pdf',
         o_site: '220410s',
         map: 'polyustrovsky_2022',
@@ -414,6 +432,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/220410/220410_splits.htm',
             'https://o-site.spb.ru/_races/220410/220410_splitr.htm'
         ],
+        starters: 478,
+        finishers: 440,
         o_site: '220410'
     },
     {
@@ -436,6 +456,8 @@ let events2022 = [
         start: 'PERSPEKTIVA',
         o_site: '220604_PMC',
         split: 'https://o-site.spb.ru/_races/220604_PMC/220416_split.htm',
+        starters: 119,
+        finishers: 111,
         o_gps: 12576
     },
     {
@@ -462,6 +484,8 @@ let events2022 = [
         start: 'PERSPEKTIVA',
         o_site: '220604_PMC',
         split: 'https://o-site.spb.ru/_races/220604_PMC/220419_split.htm',
+        starters: 93,
+        finishers: 79,
         o_gps: 12620
     },
     {
@@ -515,6 +539,8 @@ let events2022 = [
         date: '2022-04-23',
         place: 'Голубая Дача',
         split: 'http://o-site.spb.ru/_races/2022BN/220423_split.htm',
+        starters: 69,
+        finishers: 61,
         name: 'Кубок Белых Ночей #5',
         start: 'KBN',
         map: 'orovo_2019',
@@ -567,7 +593,9 @@ let events2022 = [
         name: 'Перспектива Middle Cup',
         start: 'PERSPEKTIVA',
         o_site: '220604_PMC',
-        split: 'https://o-site.spb.ru/_races/220604_PMC/220426_split.htm'
+        split: 'https://o-site.spb.ru/_races/220604_PMC/220426_split.htm',
+        starters: 59,
+        finishers: 52
     },
     {
         id: 'SPB_20220427_1',
@@ -587,6 +615,8 @@ let events2022 = [
         date: '2022-04-30',
         place: 'Петяярви',
         split: 'http://o-site.spb.ru/_races/2022BN/220430_split.htm',
+        starters: 78,
+        finishers: 73,
         name: 'Кубок Белых Ночей #6',
         start: 'KBN',
         map: 'petjajarvy_2024',
@@ -602,7 +632,9 @@ let events2022 = [
         reskeep: 531,
         map: 'enkolovo_2021',
         endReg: '2022-04-29 17:00',
-        split: 'https://o-site.spb.ru/_races/2022TT/220430TT_split.htm'
+        split: 'https://o-site.spb.ru/_races/2022TT/220430TT_split.htm',
+        starters: 80,
+        finishers: 53
     },
     {
         id: 'SPB_20220430_3',
@@ -638,6 +670,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/220403/220502_Split.htm',
             'https://o-site.spb.ru/_races/220403/220503_Split.htm'
         ],
+        starters: {'2022-05-01': 348, '2022-05-02': 415, '2022-05-03': 253},
+        finishers: {'2022-05-01': 319, '2022-05-02': 370, '2022-05-03': 222},
         bulletin: 'https://o-site.spb.ru/_races/220403/22050103_info12.pdf',
         o_site: '220403',
         map: 'enkolovo_2021',
@@ -653,6 +687,8 @@ let events2022 = [
         date: '2022-05-01',
         place: 'Пухтолова Гора',
         split: 'http://o-site.spb.ru/_races/2022BN/220501_split.htm',
+        starters: 173,
+        finishers: 163,
         name: 'Кубок Белых Ночей #7',
         start: 'KBN',
         strava: 7069852592,
@@ -665,6 +701,8 @@ let events2022 = [
         date: '2022-05-03',
         place: 'Воейково',
         split: 'http://o-site.spb.ru/_races/2022BN/220503_split.htm',
+        starters: 70,
+        finishers: 63,
         name: 'Кубок Белых Ночей #8',
         start: 'KBN',
         strava: 7080257862,
@@ -688,6 +726,8 @@ let events2022 = [
         date: '2022-05-06',
         place: 'Покровский о-в',
         coord: [59.918789, 30.294752],
+        starters: 72,
+        finishers: 67,
         orgeo: 22083,
         orgeo_live: true,
         name: 'White Nights Sprint #1 (Дом-утюг спринт)',
@@ -705,6 +745,8 @@ let events2022 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2022BN/220507_res.htm',
         split: 'http://o-site.spb.ru/_races/2022BN/220507_split.htm',
+        starters: 131,
+        finishers: 120,
         o_site: '2022BN',
         o_gps: 12927,
         map: 'orovo_2019'
@@ -720,6 +762,8 @@ let events2022 = [
         endReg: '2022-05-07 21:00',
         bulletin: 'https://o-site.spb.ru/_races/220508_110/220508_110_1.pdf',
         split: 'https://o-site.spb.ru/_races/220508_110/220508_res.htm',
+        starters: 78,
+        finishers: 78,
         strava: 7107906115,
         start: 'ROGAINE_110',
         o_site: '220508_110',
@@ -733,6 +777,8 @@ let events2022 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2022BN/220508_res.htm',
         split: 'http://o-site.spb.ru/_races/2022BN/220508_split.htm',
+        starters: 212,
+        finishers: 195,
         o_site: '2022BN'
     },
     {
@@ -747,6 +793,8 @@ let events2022 = [
         o_reg: 1417,
         res: ['https://o-site.spb.ru/_races/220509/Res_090522.htm', 'https://o-site.spb.ru/_races/220509/220509_resof.pdf'],
         split: 'https://o-site.spb.ru/_races/220509/Split_090522.htm',
+        starters: 547,
+        finishers: 492,
         info: 'Официальный старт, включённый в календарь физкультурно-спортивных мероприятий Санкт-Петербурга, с выполнением массовых разрядов',
         strava: 7112699577,
         o_site: '220509',
@@ -768,6 +816,8 @@ let events2022 = [
         o_site: '220510_mtbo',
         bulletin: 'https://o-site.spb.ru/_races/220510_mtbo/220910_mtbo.pdf',
         split: 'https://o-site.spb.ru/_races/220510_mtbo/2022_05_10_splits.htm',
+        starters: 94,
+        finishers: 77,
         map: 'tarkhovka_velo_2023'
     },
     {
@@ -775,6 +825,8 @@ let events2022 = [
         date: '2022-05-10',
         place: 'Линдуловская роща',
         split: 'https://o-site.spb.ru/_races/220604_PMC/220510_split.htm',
+        starters: 109,
+        finishers: 95,
         name: 'Перспектива Middle Cup #5',
         start: 'PERSPEKTIVA',
         strava: 7118086822,
@@ -790,6 +842,8 @@ let events2022 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2022BN/220510_res.htm',
         split: 'http://o-site.spb.ru/_races/2022BN/220510_split.htm',
+        starters: 110,
+        finishers: 110,
         o_site: '2022BN',
         map: 'zaporozhskoe_2020'
     },
@@ -802,6 +856,8 @@ let events2022 = [
         o_reg: 1424,
         res: 'https://o-site.spb.ru/_races/220511_MTBO/220511_res.htm',
         split: 'https://o-site.spb.ru/_races/220511_MTBO/220511_spl.htm',
+        starters: 70,
+        finishers: 66,
         o_site: '220511_MTBO',
         bulletin: 'https://o-site.spb.ru/_races/220511_MTBO/220511_bull1.pdf',
         map: 'osinovaja_roscha_velo_2020'
@@ -827,6 +883,8 @@ let events2022 = [
         o_site: '220514',
         bulletin: 'https://o-site.spb.ru/_races/220514/Tech_info_140522_1.pdf',
         split: 'https://o-site.spb.ru/_races/220514/0.htm',
+        starters: 258,
+        finishers: 221,
         map: 'orekhovo_2024'
     },
     {
@@ -870,6 +928,8 @@ let events2022 = [
         date: '2022-05-14',
         place: 'Стеклянный',
         split: 'http://o-site.spb.ru/_races/2022BN/220514_split.htm',
+        starters: 107,
+        finishers: 102,
         name: 'Кубок Белых Ночей #12',
         start: 'KBN',
         strava: 7140324760,
@@ -886,6 +946,8 @@ let events2022 = [
         o_reg: 1428,
         res: 'https://o-site.spb.ru/_races/220515_MTBO/220515_rez.htm',
         split: 'https://o-site.spb.ru/_races/220515_MTBO/220515_split.htm',
+        starters: 92,
+        finishers: 82,
         o_site: '220515_MTBO',
         bulletin: 'https://o-site.spb.ru/_races/220515_MTBO/220515_info.pdf'
     },
@@ -897,6 +959,8 @@ let events2022 = [
         o_reg: 1414,
         res: ['https://o-site.spb.ru/_races/220515/220515_rezpred.htm', 'https://o-site.spb.ru/_races/220515/220515_offrez.PDF'],
         split: 'https://o-site.spb.ru/_races/220515/220515_splithtm.htm',
+        starters: 291,
+        finishers: 261,
         bulletin: 'https://o-site.spb.ru/_races/220515/220515_IB2.pdf',
         photo: 'http://vk.com/album-9087078_284089250',
         map: 'pavlovsk_mariental_2022',
@@ -914,6 +978,8 @@ let events2022 = [
         o_reg: 1434,
         res: 'https://o-site.spb.ru/_races/220515_AZ/220515_res_PD.htm',
         split: 'https://o-site.spb.ru/_races/220515_AZ/220515_split_PD.htm',
+        starters: 269,
+        finishers: 253,
         o_site: '220515_AZ',
         bulletin: 'https://o-site.spb.ru/_races/220515_AZ/Info_150522.pdf',
         map: 'orekhovo_2024',
@@ -945,7 +1011,9 @@ let events2022 = [
         name: 'Перспектива Middle Cup',
         start: 'PERSPEKTIVA',
         o_site: '220604_PMC',
-        split: 'https://o-site.spb.ru/_races/220604_PMC/220517_split.htm'
+        split: 'https://o-site.spb.ru/_races/220604_PMC/220517_split.htm',
+        starters: 80,
+        finishers: 64
     },
     {
         id: 'SPB_20220518_1',
@@ -1108,7 +1176,9 @@ let events2022 = [
         name: 'Перспектива Middle Cup',
         start: 'PERSPEKTIVA',
         o_site: '220604_PMC',
-        split: 'https://o-site.spb.ru/_races/220604_PMC/220524_split.htm'
+        split: 'https://o-site.spb.ru/_races/220604_PMC/220524_split.htm',
+        starters: 23,
+        finishers: 22
     },
     {
         id: 'SPB_20220526_1',
@@ -1138,6 +1208,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/220528_relay/220528_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/220528_relay/220528_split.htm',
+        starters: 490,
+        finishers: 443,
         info: 'Уважаемые участники, по техническим причинам заявка на Чемпионат и Первенство Санкт-Петербурга в дисциплине кросс-эстафета–3 человека будет открыта во вторник (24 мая)',
         o_site: '220528_relay',
         bulletin: 'https://o-site.spb.ru/_races/220528_relay/info2_220528relay_.pdf',
@@ -1267,6 +1339,8 @@ let events2022 = [
         o_reg: 1432,
         res: ['https://o-site.spb.ru/_races/220529_long/220529_results.htm', 'https://o-site.spb.ru/_races/220529_long/220529_res_of1.pdf'],
         split: 'https://o-site.spb.ru/_races/220529_long/220529_splits.htm',
+        starters: 632,
+        finishers: 537,
         strava: 7220886070,
         o_site: '220529_long',
         bulletin: 'https://o-site.spb.ru/_races/220529_long/220529_info2.pdf',
@@ -1307,6 +1381,8 @@ let events2022 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/2022GK/220604R_res.pdf',
         split: 'https://o-site.spb.ru/_races/2022GK/220604R_split.htm',
+        starters: 76,
+        finishers: 74,
         video: 'https://www.youtube.com/watch?v=SmX3TFrHv08',
         fmt: '24, 8, 3',
         coord: [61.142269, 29.834038],
@@ -1323,13 +1399,17 @@ let events2022 = [
         name: 'Кубок Белых Ночей 2021/22, 13 этап',
         start: 'KBN',
         o_site: '2022BN',
-        split: 'http://o-site.spb.ru/_races/2022BN/220604_split.htm'
+        split: 'http://o-site.spb.ru/_races/2022BN/220604_split.htm',
+        starters: 84,
+        finishers: 71
     },
     {
         id: 'SPB_20220605_1',
         date: '2022-06-05',
         place: 'Мичуринское',
         split: 'http://o-site.spb.ru/_races/2022BN/220605_split.htm',
+        starters: 165,
+        finishers: 155,
         name: 'Кубок Белых Ночей #14',
         start: 'KBN',
         strava: 7258858400,
@@ -1366,6 +1446,8 @@ let events2022 = [
             'http://o-site.spb.ru/_races/220606-12/220612_uts_split.htm',
             'http://o-site.spb.ru/_races/220606-12/220612_uts_split_nitka_zz.htm'
         ],
+        starters: {'2022-06-06': 21, '2022-06-07': 132, '2022-06-08': 221, '2022-06-09': 398},
+        finishers: {'2022-06-06': 21, '2022-06-07': 132, '2022-06-08': 221, '2022-06-09': 398},
         info: 'Учебно-тренирововчный сбор ККП 2022 Пн 06.06 Результаты Сплиты Вт 07.06 Результаты Сплиты Ср 08.06 Результаты Сплиты Чт 09.06 Результаты Сплиты Пт 10.06 Результаты A, B, C, D, Кор A, Кор B Сплиты A, B, C, D, Кор A, Кор B Результаты Зеленый Змей, Нитка Сплиты Зеленый Змей, Нитка Сб 11.06 Результаты A, B, C, D, Кор A, Кор B Сплиты A, B, C, D, Кор A, Кор B Результаты Зеленый Змей, Нитка Сплиты Зеленый Змей, Нитка Вс 12.06 Результаты A, B, C, D, Кор A, Кор B Сплиты A, B, C, D, Кор A, Кор B Результаты Зеленый Змей, Нитка Сплиты Зеленый Змей, Нитка',
         video: [
             'https://www.youtube.com/watch?v=8QNlmlvIm_M',
@@ -1400,6 +1482,8 @@ let events2022 = [
         start: 'KKP',
         o_site: '220613-16_KKP',
         split: 'http://o-site.spb.ru/_races/220613-16_KKP/220611_Piramida_split.htm',
+        starters: 187,
+        finishers: 184,
         map: 'kkp_paltsevo_2022_06_11_piramida',
         o_gps: {
             'М': 13330,
@@ -1447,6 +1531,8 @@ let events2022 = [
         o_site: '220613-16_KKP',
         res: 'http://o-site.spb.ru/_races/220613-16_KKP/220612_Kamenukola_result.htm',
         split: 'http://o-site.spb.ru/_races/220613-16_KKP/220612_Kamenukola_split.htm',
+        starters: 215,
+        finishers: 215,
         map: ['kkp_paltsevo_2022_06_11_piramida','kkp_paltsevo_2022_06_12'],
         video: 'https://www.youtube.com/watch?v=TeqilOEgG74'
     },
@@ -1498,6 +1584,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/22062023/220622L_poluf_split.htm',
             'https://o-site.spb.ru/_races/22062023/220622L_final_split.htm'
         ],
+        starters: 367,
+        finishers: 333,
         start: 'YM',
         o_site: '22062023',
         orgeo: 22030,
@@ -1624,6 +1712,8 @@ let events2022 = [
         type: 'VELO',
         res: ['https://o-site.spb.ru/_races/220626_mtbo/220626_rez.htm', 'https://o-site.spb.ru/_races/220626_mtbo/220626_of_res.pdf'],
         split: 'https://o-site.spb.ru/_races/220626_mtbo/220626_split.htm',
+        starters: 81,
+        finishers: 74,
         info: 'Проезд к месту парковки СТРОГО по ул.Заречной!',
         video: 'https://www.youtube.com/watch?v=KCsbmMaJDPE',
         o_site: '220626_mtbo',
@@ -1638,6 +1728,8 @@ let events2022 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/2022_GK_89/220702R_res.pdf',
         split: 'https://o-site.spb.ru/_races/2022_GK_89/220702R_split.htm',
+        starters: 19,
+        finishers: 19,
         info: 'Рогейн "Слет семи городов" (ГК89, этап кубка "Горный кросс-2022") состоится 1-3 июля 2022 г. в замечательном г. Себеже Псковской области, краю заповедного леса и системы озер "из варяг в греки".',
         fmt: '24, 12, 8, 6, 3',
         start: 'GORNY_CROSS',
@@ -1662,6 +1754,8 @@ let events2022 = [
     {
         id: 'SPB_20220703_1',
         split: 'https://o-site.spb.ru/_races/2022TT/220703YC_split.htm',
+        starters: 111,
+        finishers: 93,
         date: '2022-07-03',
         name: 'Техника и Тактика'
     },
@@ -1673,6 +1767,8 @@ let events2022 = [
         name: 'Летнее Первенство Белых Ночей',
         o_reg: [1451, 1452],
         res: ['https://o-site.spb.ru/_races/220709_bn/220709_res.htm', 'https://o-site.spb.ru/_races/220709_bn/220710_res.htm'],
+        starters: {'2022-07-09': 126, '2022-07-10': 124},
+        finishers: {'2022-07-09': 115, '2022-07-10': 121},
         map: 'vorobjevo_2024',
         owner: 'WN',
         o_site: '220709_bn',
@@ -1728,6 +1824,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/2022TT/220724_split.htm',
             'https://o-site.spb.ru/_races/2022TT/220723_solo_split.htm'
         ],
+        starters: 118,
+        finishers: 108,
         start: 'YM_CUP',
         map: 'losevo_2022'
     },
@@ -1780,6 +1878,8 @@ let events2022 = [
         o_site: '22073031',
         bulletin: 'https://o-site.spb.ru/_races/22073031/22073031_info.pdf',
         split: ['https://o-site.spb.ru/_races/22073031/220730_split.htm', 'https://o-site.spb.ru/_races/22073031/220731_split.htm'],
+        starters: {'2022-07-30': 95, '2022-07-31': 104},
+        finishers: {'2022-07-30': 78, '2022-07-31': 102},
         map: 'kuznechnoe_suuri_2019'
     },
     {
@@ -1793,7 +1893,9 @@ let events2022 = [
         reskeep: 550,
         map: 'baryshevo_2015',
         endReg: '2022-07-29 20:00',
-        split: 'http://o-site.spb.ru/_races/2022BN/220730_split.htm'
+        split: 'http://o-site.spb.ru/_races/2022BN/220730_split.htm',
+        starters: 66,
+        finishers: 66
     },
     {
         id: 'SPB_20220730_3',
@@ -1820,7 +1922,9 @@ let events2022 = [
         reskeep: 553,
         map: 'smoljanoe_2015',
         endReg: '2022-07-29 20:00',
-        split: 'http://o-site.spb.ru/_races/2022BN/220731_split.htm'
+        split: 'http://o-site.spb.ru/_races/2022BN/220731_split.htm',
+        starters: 117,
+        finishers: 113
     },
     {
         id: 'SPB_20220806_1',
@@ -1834,6 +1938,8 @@ let events2022 = [
         endReg: '2022-08-05 23:55',
         res: ['https://o-site.spb.ru/_races/2022BN/220806_res.htm', 'https://o-site.spb.ru/_races/2022BN/220807_res.htm'],
         split: ['https://o-site.spb.ru/_races/2022BN/220806_split.htm', 'https://o-site.spb.ru/_races/2022BN/220807_split.htm'],
+        starters: {'2022-08-06': 102, '2022-08-07': 115},
+        finishers: {'2022-08-06': 101, '2022-08-07': 106},
         map: 'tikhoe_2024',
         o_site: '2022BN',
         endDate: '2022-08-07',
@@ -1858,6 +1964,8 @@ let events2022 = [
         o_site: '220820ZZ',
         bulletin: 'https://o-site.spb.ru/_races/220820ZZ/220820_info2.pdf',
         split: 'https://o-site.spb.ru/_races/220820ZZ/220820_split_predv.htm',
+        starters: 173,
+        finishers: 173,
         o_gps: 16563,
         map: 'gs_2022_08_20',
         planner: 'PRVSKY'
@@ -1895,6 +2003,8 @@ let events2022 = [
         type: 'VELO',
         res: ['https://o-site.spb.ru/_races/210822_MTBO/220821_rez.htm', 'https://o-site.spb.ru/_races/210822_MTBO/220821_prot.pdf'],
         split: 'https://o-site.spb.ru/_races/210822_MTBO/220821_split.htm',
+        starters: 103,
+        finishers: 99,
         o_site: '210822_MTBO',
         bulletin: 'https://o-site.spb.ru/_races/210822_MTBO/220821_info2.pdf',
         map: 'voejkovo_velo'
@@ -1988,6 +2098,8 @@ let events2022 = [
         date: '2022-09-10',
         place: 'Болотная станция',
         split: 'http://o-site.spb.ru/_races/2023_bn/220910_split.htm',
+        starters: 109,
+        finishers: 106,
         name: 'Кубок Белых Ночей #1',
         start: 'KBN',
         strava: 7784420974,
@@ -2023,6 +2135,8 @@ let events2022 = [
         orgeo: 23987,
         bulletin: 'https://o-site.spb.ru/_races/220911TT/220911TT_info.pdf',
         split: 'https://o-site.spb.ru/_races/220911TT/220911TT_split.htm',
+        starters: 119,
+        finishers: 84,
         start: 'YM',
         map: 'vsevolozhsk_zhdanovskie_oz_2014',
         endReg: '2022-09-10 15:00'
@@ -2061,7 +2175,9 @@ let events2022 = [
         start: 'VSEV_VESTI',
         o_site: '220917',
         bulletin: 'https://o-site.spb.ru/_races/220917/220917_info1.pdf',
-        split: 'https://o-site.spb.ru/_races/220917/220917_split.htm'
+        split: 'https://o-site.spb.ru/_races/220917/220917_split.htm',
+        starters: 124,
+        finishers: 103
     },
     {
         id: 'SPB_20220917_3',
@@ -2081,6 +2197,8 @@ let events2022 = [
         res: ['https://orgeo.ru/live/#/24205', 'https://o-site.spb.ru/_races/220918/220918_res.pdf'],
         orgeo_live: 24205,
         split: 'https://o-site.spb.ru/_races/220918/220918_split.htm',
+        starters: 531,
+        finishers: 448,
         strava: 7828461049,
         o_site: '220918',
         bulletin: 'https://o-site.spb.ru/_races/220918/220918_info-2.pdf',
@@ -2104,6 +2222,8 @@ let events2022 = [
         orgeo: 23195,
         orgeo_live: true,
         endReg: '2022-09-16 18:00',
+        starters: 67,
+        finishers: 49,
         owner: 'EGRV_SRG',
         map: 'budogosch_2015'
     },
@@ -2153,6 +2273,8 @@ let events2022 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/220924GK/220924R_res.pdf',
         split: 'https://o-site.spb.ru/_races/220924GK/220924R_split.htm',
+        starters: 64,
+        finishers: 64,
         fmt: '5(4), 2',
         coord: [60.198723, 29.526632],
         start: 'GORNY_CROSS',
@@ -2188,6 +2310,8 @@ let events2022 = [
         bulletin: 'https://o-site.spb.ru/_races/220924_kolpino/Informatsionny_byulleten_3.pdf',
         res: ['https://o-site.spb.ru/_races/220924_kolpino/220924_res.htm', 'https://o-site.spb.ru/_races/220924_kolpino/220924_rez_lab.htm'],
         split: 'https://o-site.spb.ru/_races/220924_kolpino/220924_splits.htm',
+        starters: 279,
+        finishers: 219,
         map: 'kolpino_chuhonka_2020',
         o_gps: 14189
     },
@@ -2245,6 +2369,8 @@ let events2022 = [
         place: 'чухонка',
         fmt: 'спринт',
         coord: [59.735348, 30.594612],
+        starters: 278,
+        finishers: 219,
         orgeo: 24330,
         orgeo_live: true
     },
@@ -2260,6 +2386,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/220925/220925_res2.htm'
         ],
         split: 'https://o-site.spb.ru/_races/220925/220925_split2.htm',
+        starters: 598,
+        finishers: 539,
         photo: 'http://disk.yandex.ru/d/p_S-LrobJUwbDw',
         video: [
             'https://www.youtube.com/watch?v=9exCYNfbY4M',
@@ -2281,6 +2409,8 @@ let events2022 = [
         orgeo: 23201,
         orgeo_live: true,
         endReg: '2022-09-23 22:00',
+        starters: 54,
+        finishers: 51,
         map: 'budogosch_92km_2022'
     },
     {
@@ -2336,6 +2466,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/221001_MTBO/221001_ResultList.htm'
         ],
         split: 'https://o-site.spb.ru/_races/221001_MTBO/221001_SplitList.htm',
+        starters: 73,
+        finishers: 61,
         o_site: '221001_MTBO',
         bulletin: 'https://o-site.spb.ru/_races/221001_MTBO/221001_info1.pdf'
     },
@@ -2388,7 +2520,9 @@ let events2022 = [
         coord: [59.278816, 32.380589],
         orgeo: 23197,
         orgeo_live: true,
-        endReg: '2022-09-30 20:00'
+        endReg: '2022-09-30 20:00',
+        starters: 49,
+        finishers: 40
     },
     {
         id: 'SPB_20221002_1',
@@ -2400,6 +2534,8 @@ let events2022 = [
         orgeo_live: 24205,
         res: ['https://orgeo.ru/live/#/24205', 'https://o-site.spb.ru/_races/221002/221002_of_res.pdf'],
         split: 'https://o-site.spb.ru/_races/221002/20221002split.htm',
+        starters: 832,
+        finishers: 788,
         info: 'Карта подготовлена в 2022 году в рамках проекта «Школа молодого картографа», реализуемого СФСО Санкт-Петербурга с использованием гранта Президента РФ на развитие гражданского общества, предоставленного Фондом президентских грантов. При подготовке карты использовались материалы лазерного сканирования, выполненные компанией ООО «Аэрострим». Картографические работы профинансированы фондом Андрея Фершалова.',
         strava: 7898462924,
         o_site: '221002',
@@ -2444,7 +2580,9 @@ let events2022 = [
         coord: [59.940285, 30.31291],
         orgeo: 23011,
         orgeo_live: true,
-        endReg: '2022-10-02 23:55'
+        endReg: '2022-10-02 23:55',
+        starters: {'2022-10-07': 550, '2022-10-08': 820, '2022-10-09': 493},
+        finishers: {'2022-10-07': 535, '2022-10-08': 792, '2022-10-09': 441}
     },
     {
         id: 'SPB_20221008_1',
@@ -2456,6 +2594,8 @@ let events2022 = [
         start: 'OKINCHITSA',
         o_site: '221008_MO',
         split: 'https://o-site.spb.ru/_races/221008_MO/results_okinchits_22.htm',
+        starters: 618,
+        finishers: 571,
         map: 'losevo_2022'
     },
     {
@@ -2503,6 +2643,8 @@ let events2022 = [
         o_site: '220505',
         bulletin: 'https://o-site.spb.ru/_races/220505/221013_info.pdf',
         split: 'https://o-site.spb.ru/_races/220505/221013_split.htm',
+        starters: 57,
+        finishers: 46,
         map: 'kavgolovo_2004'
     },
     {
@@ -2518,6 +2660,8 @@ let events2022 = [
         ],
         orgeo_live: 24205,
         split: 'https://o-site.spb.ru/_races/221015/split1.htm',
+        starters: 483,
+        finishers: 437,
         strava: 7966287997,
         owner: 'VYBORG',
         o_site: '221015',
@@ -2577,6 +2721,8 @@ let events2022 = [
         orgeo_live: 24205,
         res: ['https://orgeo.ru/live/#/24205', 'https://o-site.spb.ru/_races/221016/221016_reslo_of.pdf'],
         split: 'https://o-site.spb.ru/_races/221016/split2.htm',
+        starters: 465,
+        finishers: 408,
         o_site: '221016',
         bulletin: 'https://o-site.spb.ru/_races/221016/221016-info.pdf'
     },
@@ -2615,6 +2761,8 @@ let events2022 = [
         date: '2022-10-22',
         place: 'Раздолье',
         split: 'http://o-site.spb.ru/_races/2023_bn/221022_split.htm',
+        starters: 123,
+        finishers: 119,
         name: 'Кубок Белых Ночей #2',
         start: 'KBN',
         strava: 8002067117,
@@ -2655,6 +2803,8 @@ let events2022 = [
         fmt: 'кросс-классика',
         res: ['http://sportident.online/ol/?id=946', 'https://o-site.spb.ru/_races/221023/221023_chemp_LO_Predv_result3.htm'],
         split: 'https://o-site.spb.ru/_races/221023/221023_chemp_LO_split3.htm',
+        starters: 549,
+        finishers: 510,
         info: 'Чемпионат и Первенство Ленинградской области Соревнования на призы клуба Норд Вест',
         video: 'https://www.youtube.com/watch?v=RG9FN0K312E',
         strava: 8006125990,
@@ -2721,6 +2871,8 @@ let events2022 = [
         o_site: '2023_bn',
         bulletin: 'https://o-site.spb.ru/_races/2023_bn/221210_info.pdf',
         split: 'http://o-site.spb.ru/_races/2023_bn/221029_split.htm',
+        starters: 170,
+        finishers: 140,
         o_gps: 14508
     },
     {
@@ -2733,6 +2885,8 @@ let events2022 = [
         endReg: '2022-10-28 21:00',
         res: 'https://o-site.spb.ru/_races/221030/221030_res.htm',
         split: 'https://o-site.spb.ru/_races/221030/221030_split.htm',
+        starters: 162,
+        finishers: 147,
         owner: 'SFSO_LO',
         o_site: '221030',
         bulletin: 'https://o-site.spb.ru/_races/221030/221030_info2.pdf',
@@ -2773,6 +2927,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/221103/221102_split.htm',
             'https://o-site.spb.ru/_races/221103/221103_split.htm'
         ],
+        starters: {'2022-10-31': 58, '2022-11-02': 130, '2022-11-03': 99},
+        finishers: {'2022-10-31': 45, '2022-11-02': 118, '2022-11-03': 93},
         map: 'toksovo_hepojarvI_south_1992'
     },
     {
@@ -2827,6 +2983,8 @@ let events2022 = [
         o_site: '221105_p',
         bulletin: 'https://o-site.spb.ru/_races/221105_p/221105_info.pdf',
         split: 'https://o-site.spb.ru/_races/221105_p/221105_split.htm',
+        starters: 111,
+        finishers: 111,
         map: 'toksovo_malinovaya_gora_2018',
         maps: [
             'https://o-site.spb.ru/_races/221105_p/221105_distA.pdf',
@@ -2843,6 +3001,8 @@ let events2022 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2023_bn/221105_res.htm',
         split: 'http://o-site.spb.ru/_races/2023_bn/221105_split.htm',
+        starters: 71,
+        finishers: 63,
         o_site: '2023_bn',
         bulletin: 'https://o-site.spb.ru/_races/2023_bn/221210_info.pdf',
         map: 'pervomayskoe_2021'
@@ -2861,6 +3021,8 @@ let events2022 = [
         o_site: '221106_100kp',
         bulletin: 'https://o-site.spb.ru/_races/221106_100kp/221106_info1.pdf',
         split: 'https://o-site.spb.ru/_races/221106_100kp/221106_100_split.htm',
+        starters: 172,
+        finishers: 172,
         map: 'toksovo_malinovaya_gora_2018',
         o_gps: 14577
     },
@@ -2881,6 +3043,8 @@ let events2022 = [
         name: 'Кубок СПАСКа по спортивному ориентированию',
         place: 'Центральный',
         fmt: 'спринт',
+        starters: {'2022-11-07': 142, '2022-11-08': 251},
+        finishers: {'2022-11-07': 114, '2022-11-08': 204},
         orgeo: 25043,
         orgeo_live: true
     },
@@ -2893,6 +3057,8 @@ let events2022 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/221112R/221112R_res.pdf',
         split: 'https://o-site.spb.ru/_races/221112R/221112R_split.htm',
+        starters: 107,
+        finishers: 107,
         fmt: '6(5), 2',
         coord: [60.463142, 30.26553],
         strava: 8105669651,
@@ -2925,6 +3091,8 @@ let events2022 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2023_bn/221112_res.htm',
         split: 'http://o-site.spb.ru/_races/2023_bn/221112_split.htm',
+        starters: 73,
+        finishers: 68,
         o_site: '2023_bn',
         bulletin: 'https://o-site.spb.ru/_races/2023_bn/221210_info.pdf'
     },
@@ -2959,6 +3127,8 @@ let events2022 = [
         date: '2022-11-19',
         place: 'Озерки',
         split: 'http://o-site.spb.ru/_races/2023_bn/221119_split.htm',
+        starters: 98,
+        finishers: 92,
         name: 'Кубок Белых Ночей #7',
         start: 'KBN',
         map: 'ozerki_2022',
@@ -2988,6 +3158,8 @@ let events2022 = [
         endReg: '2022-11-18 09:00',
         res: 'https://o-site.spb.ru/_races/221122/221120_res.htm',
         split: 'https://o-site.spb.ru/_races/221122/221120_split.htm',
+        starters: 232,
+        finishers: 232,
         strava: 8143177853,
         o_site: '221122',
         bulletin: 'https://o-site.spb.ru/_races/221122/221120_info.pdf',
@@ -3021,6 +3193,8 @@ let events2022 = [
         o_reg: 1483,
         res: 'https://o-site.spb.ru/_races/2022_Orientir/Res_221126.htm',
         split: 'https://o-site.spb.ru/_races/2022_Orientir/SPLIT_221126.htm',
+        starters: 204,
+        finishers: 97,
         photo: 'http://photos.app.goo.gl/1PwQzd72cB7LXKCb6',
         info: 'Традиционный тренировочный старт, проводимый КСО "Азимут"',
         strava: 8169719874,
@@ -3043,6 +3217,8 @@ let events2022 = [
         orgeo_live: 24205,
         res: ['https://orgeo.ru/live/#/24205/1', 'https://o-site.spb.ru/_races/221127/221127_resof.pdf'],
         split: 'https://o-site.spb.ru/_races/221127/221127_split.htm',
+        starters: 1469,
+        finishers: 1346,
         info: 'Городские соревнования по спортивному ориентированию «Снежная тропа» и физкультурное мероприятие «Многоэтапные городские соревнования по спортивному ориентированию «Снежная тропа».',
         o_site: '221127',
         bulletin: 'https://o-site.spb.ru/_races/221127/221127_inf2.pdf',
@@ -3073,6 +3249,8 @@ let events2022 = [
         date: '2022-12-04',
         place: 'Петяярви',
         split: 'http://o-site.spb.ru/_races/2023_bn/221204_split.htm',
+        starters: 178,
+        finishers: 163,
         name: 'Кубок Белых Ночей #8',
         start: 'KBN',
         map: 'petjajarvy_2024',
@@ -3089,6 +3267,8 @@ let events2022 = [
         o_reg: 1487,
         res: 'https://o-site.spb.ru/_races/2023_bn/221210_res.htm',
         split: 'https://o-site.spb.ru/_races/2023_bn/221210_split.htm',
+        starters: 71,
+        finishers: 54,
         o_site: '2023_bn',
         bulletin: 'https://o-site.spb.ru/_races/2023_bn/221210_info.pdf',
         map: 'pervomayskoe_2021'
@@ -3103,6 +3283,8 @@ let events2022 = [
         orgeo_live: 24205,
         res: ['https://orgeo.ru/live/#/24205', 'https://o-site.spb.ru/_races/221211/221211_ofres_2.pdf'],
         split: 'https://o-site.spb.ru/_races/221211/221211split.htm',
+        starters: 1243,
+        finishers: 1117,
         info: 'Городские соревнования по спортивному ориентированию «Снежная тропа» и физкультурное мероприятие «Многоэтапные городские соревнования по спортивному ориентированию «Снежная тропа».',
         o_site: '221211',
         bulletin: 'https://o-site.spb.ru/_races/221211/221211_info2.pdf',
@@ -3123,6 +3305,8 @@ let events2022 = [
         o_reg: 1489,
         res: 'https://o-site.spb.ru/_races/220702/221218_res.htm',
         split: 'https://o-site.spb.ru/_races/220702/221218_split.htm',
+        starters: 112,
+        finishers: 103,
         o_site: '220702',
         bulletin: 'https://o-site.spb.ru/_races/220702/2212182_info.pdf',
         reskeep: 581,
@@ -3137,6 +3321,8 @@ let events2022 = [
         o_reg: 1488,
         res: 'https://o-site.spb.ru/_races/221225_os/221225_ResultList.htm',
         split: 'https://o-site.spb.ru/_races/221225_os/221225_SplitList.htm',
+        starters: 163,
+        finishers: 163,
         o_site: '221225_os',
         bulletin: 'https://o-site.spb.ru/_races/221225_os/221225_info3_1.pdf',
         o_gps: 14744

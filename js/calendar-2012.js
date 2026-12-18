@@ -7,6 +7,8 @@ let events2012 = [
         name: 'Зимний УТС в «Мечте»',
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/12010309/120107_res.html', 'https://o-site.spb.ru/_races/12010309/120108_res.htm'],
+        starters: 224,
+        finishers: 197,
         video: 'https://www.youtube.com/watch?v=GS7svQdT-DE',
         info: 'Сбор в Мичуринском 03-09.01.2012 г. Кубок Ленинградской области по спортивному ориентированию на лыжах. Кубок «Центра «Ладога»',
         o_site: '12010309',
@@ -20,6 +22,8 @@ let events2012 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/120115/120115_RES.htm',
         split: 'https://o-site.spb.ru/_races/120115/120115_SPLIT.htm',
+        starters: 267,
+        finishers: 240,
         video: 'https://www.youtube.com/watch?v=nFDmj7o-u0A',
         start: 'VSEV_VESTI',
         o_site: '120115'
@@ -33,6 +37,8 @@ let events2012 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/120121/120121_res.xls',
         split: 'https://o-site.spb.ru/_races/120121/120121_split.htm',
+        starters: 76,
+        finishers: 76,
         start: 'GORNY_CROSS',
         o_site: '120121'
     },
@@ -44,6 +50,8 @@ let events2012 = [
         type: 'SKI',
         place: 'Кузьмоловский',
         res: 'https://o-site.spb.ru/_races/12012122/120122_res.htm',
+        starters: 130,
+        finishers: 114,
         owner: 'SFSO_LO',
         o_site: '12012122',
         bulletin: 'https://o-site.spb.ru/_races/12012122/12012122_info.pdf'
@@ -56,6 +64,8 @@ let events2012 = [
         start: 'SNOW_WAY',
         res: ['https://o-site.spb.ru/_races/120122/120122_res.htm', 'https://o-site.spb.ru/_races/120122/120122_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120122/120122_split.htm',
+        starters: 776,
+        finishers: 775,
         o_site: '120122',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#94',
         bulletin: 'https://o-site.spb.ru/_races/120122/120122_info3.htm',
@@ -70,6 +80,8 @@ let events2012 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/120129/120129_res.pdf',
         split: 'https://o-site.spb.ru/_races/120129/120129_split.htm',
+        starters: 299,
+        finishers: 274,
         o_site: '120129',
         bulletin: 'https://o-site.spb.ru/_races/120129/120129_info3.htm'
     },
@@ -117,6 +129,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/12020910/120210_res.pdf'
         ],
         split: ['https://o-site.spb.ru/_races/12020910/120209_split.htm', 'https://o-site.spb.ru/_races/12020910/120210_split.htm'],
+        starters: {'2012-02-09': 105, '2012-02-10': 106},
+        finishers: {'2012-02-09': 83, '2012-02-10': 93},
         info: 'Вторая зимняя Универсиада Санкт-Петербурга по спортивному ориентированию на лыжах. Допускаются только команды ВУЗов (полные и неполные). Максимальные составы 5 М + 5 Ж.',
         o_site: '12020910',
         bulletin: 'https://o-site.spb.ru/_races/12020910/12020910_info3.htm',
@@ -133,6 +147,8 @@ let events2012 = [
         publish: 'https://o-site.spb.ru/race.php?id=120211',
         res: 'https://o-site.spb.ru/_races/120211/120211_res.htm',
         split: 'https://o-site.spb.ru/_races/120211/120211_split.htm',
+        starters: 229,
+        finishers: 139,
         info: 'ОТКРЫТОЕ ПЕРВЕНСТВО НЕВСКОГО РАЙОНА САНКТ-ПЕТЕРБУРГА СРЕДИ ОБУЧАЮЩИХСЯ по СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ В УСЛОВИЯХ ЗАКРЫТОГО ПОМЕЩЕНИЯ',
         o_site: '120211',
         bulletin: 'https://o-site.spb.ru/_races/120211/120211_info.htm'
@@ -145,6 +161,8 @@ let events2012 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/120212/120212_res.htm',
         split: 'https://o-site.spb.ru/_races/120212/120212_split.htm',
+        starters: 134,
+        finishers: 122,
         o_site: '120212',
         bulletin: 'https://o-site.spb.ru/_races/120212/20120212_info.htm',
         map: 'toksovo_vifk_winter_2023'
@@ -162,6 +180,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/120219/120219_res_1p.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/120219/120219_split.htm',
+        starters: 286,
+        finishers: 272,
         o_site: '120219',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#95',
         bulletin: 'https://o-site.spb.ru/_races/120219/120219_info2.htm'
@@ -187,6 +207,8 @@ let events2012 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/120226_1/120226_RES.htm', 'https://o-site.spb.ru/_races/120226_1/120226_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120226_1/120226_SPLIT.htm',
+        starters: 233,
+        finishers: 221,
         o_site: '120226_1',
         bulletin: 'https://o-site.spb.ru/_races/120226_1/120226_info3.htm',
         maps: [
@@ -203,6 +225,8 @@ let events2012 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/120308/120308_res.htm', 'https://o-site.spb.ru/_races/120308/120308_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120308/120308_split.htm',
+        starters: 255,
+        finishers: 223,
         o_site: '120308',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#96',
         bulletin: 'https://o-site.spb.ru/_races/120308/120308_info3_1.htm'
@@ -240,6 +264,8 @@ let events2012 = [
             'https://100x24.ru/results.htm'
         ],
         split: 'https://100x24.ru/2012/results/100x24_2012_split_24h.htm',
+        starters: 39,
+        finishers: 39,
         maps: ['https://100x24.ru/2012/maps/100x24_2012.gif'],
         // photo: 'https://picasaweb.google.com/apatenkov/100x242012' // недоступна
         coord: [60.383, 30.218]
@@ -253,6 +279,8 @@ let events2012 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/120310/120310_RES.htm', 'https://o-site.spb.ru/_races/120310/120310_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120310/120310_SPLIT.htm',
+        starters: 273,
+        finishers: 258,
         o_site: '120310',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#97',
         bulletin: 'https://o-site.spb.ru/_races/120310/120310_info3.htm'
@@ -286,6 +314,8 @@ let events2012 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/120318/120318_res.htm', 'https://o-site.spb.ru/_races/120318/120318_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120318/120318_split.htm',
+        starters: 259,
+        finishers: 233,
         photo: 'https://www.markir.spb.ru/photos/2012/2012.htm',
         video: 'https://www.youtube.com/watch?v=nYf_-WZoB1U',
         o_site: '120318',
@@ -302,6 +332,8 @@ let events2012 = [
         name: 'Ориентир-1',
         res: 'http://o-site.spb.ru/_races/120325_Or/120325_res_.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120325_split_.htm',
+        starters: 100,
+        finishers: 85,
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -345,6 +377,8 @@ let events2012 = [
         place: 'Кузьмоловский',
         res: 'https://o-site.spb.ru/_races/120408_tropa/120408_res.htm',
         split: 'https://o-site.spb.ru/_races/120408_tropa/120408_split.htm',
+        starters: 230,
+        finishers: 215,
         info: 'ПОДРОБНАЯ ИНФОРМАЦИЯ О ВРЕМЕНИ И МЕСТЕ ПРОВЕДЕНИЯ ПОЯВИТСЯ В ЧЕТВЕРГ. ЗАЯВКИ БУДУТ ПРИНИМАТЬСЯ ДО 24:00 ПЯТНИЦЫ 06 АПРЕЛЯ.',
         o_site: '120408_tropa',
         bulletin: 'https://o-site.spb.ru/_races/120408_tropa/120408_info.pdf'
@@ -365,6 +399,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120419_res.htm',
+        starters: 93,
+        finishers: 89,
         start: 'CUP_110'
     },
     {
@@ -397,6 +433,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/12042122/120422_summ.htm'
         ],
         split: ['https://o-site.spb.ru/_races/12042122/120421_split.htm', 'https://o-site.spb.ru/_races/12042122/120422_split1.htm'],
+        starters: {'2012-04-21': 480, '2012-04-22': 819},
+        finishers: {'2012-04-21': 437, '2012-04-22': 707},
         o_site: '12042122',
         rg: {
             '21': 'https://o-site.spb.ru/cgi-bin/rg2.php#99',
@@ -445,6 +483,8 @@ let events2012 = [
             'http://moscompass.ru/news/2012/20120430split_fin.htm',
             'http://moscompass.ru/news/2012/20120501split_Cve.htm'
         ],
+        starters: {'2012-04-29': 587, '2012-04-30': 302, '2012-05-01': 729},
+        finishers: {'2012-04-29': 534, '2012-04-30': 292, '2012-05-01': 729},
         video: 'https://www.youtube.com/watch?v=OCvA6n1Spoc',
         info: 'КАРТЫ ДЛЯ СОРЕВНОВАНИЙ ПОДГОТОВЛЕНЫ В 2011 г. Членам многодетных семей и малообеспеченным гражданам при предъявлении соответствующих документов предоставляется скидка на стартовый взнос в размере 50%.',
         o_site: '12042901',
@@ -463,6 +503,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 1 этап',
         res: 'https://o-site.spb.ru/_races/2012CupYM/120506_res_official.pdf',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120506_split.htm',
+        starters: 521,
+        finishers: 464,
         o_site: '2012CupYM',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#105',
         start: 'YM_CUP',
@@ -475,6 +517,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 2 этап',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120507_split.htm',
+        starters: 489,
+        finishers: 453,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#106',
         start: 'YM_CUP'
     },
@@ -503,6 +547,8 @@ let events2012 = [
         name: 'Соревнования, посвящённые Дню Победы',
         res: 'https://o-site.spb.ru/_races/120509_Az/120509_res_.htm',
         split: 'https://o-site.spb.ru/_races/120509_Az/120509_split_.htm',
+        starters: 329,
+        finishers: 299,
         o_site: '120509_Az',
         bulletin: 'https://o-site.spb.ru/_races/120509_Az/120509_info.htm',
         owner: 'AZIMUT'
@@ -535,6 +581,8 @@ let events2012 = [
         name: 'Памяти друзей',
         res: 'https://o-site.spb.ru/_races/120513_Az/120513_res.htm',
         split: 'https://o-site.spb.ru/_races/120513_Az/120513_split.htm',
+        starters: 345,
+        finishers: 320,
         o_site: '120513_Az',
         bulletin: 'https://o-site.spb.ru/_races/120513_Az/120513_info.htm',
         map: 'lembolovo_2002',
@@ -546,6 +594,8 @@ let events2012 = [
         name: 'Ориентир-3',
         res: 'http://o-site.spb.ru/_races/120325_Or/120516_res.xls',
         split: 'http://o-site.spb.ru/_races/120325_Or/120516_split.htm',
+        starters: 17,
+        finishers: 17,
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -573,6 +623,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120517_res.htm',
+        starters: 119,
+        finishers: 111,
         start: 'CUP_110'
     },
     {
@@ -582,6 +634,8 @@ let events2012 = [
         name: 'Первенство г. Выборга',
         res: 'https://o-site.spb.ru/_races/120519/120519_res.pdf',
         split: 'https://o-site.spb.ru/_races/120519/120519_split.htm',
+        starters: 158,
+        finishers: 130,
         video: 'https://www.youtube.com/watch?v=jgAHPeAbOeg',
         owner: 'VYBORG',
         o_site: '120519'
@@ -636,6 +690,8 @@ let events2012 = [
         name: 'Российский Азимут ЛО',
         res: ['https://o-site.spb.ru/_races/2012_RA-LO/120520-lo_res.zip', 'https://o-site.spb.ru/_races/2012_RA-LO/120520-lo_res_official.pdf'],
         split: 'https://o-site.spb.ru/_races/2012_RA-LO/120520-lo-split.htm',
+        starters: 604,
+        finishers: 604,
         video: 'https://www.youtube.com/watch?v=CMSe0LC4dG8',
         owner: 'SFSO_LO',
         o_site: '2012_RA-LO',
@@ -648,6 +704,8 @@ let events2012 = [
         name: 'Российский Азимут СПб',
         res: 'https://o-site.spb.ru/_races/120520/120520_fam.htm',
         split: 'https://o-site.spb.ru/_races/120520/120520_split.htm',
+        starters: 101,
+        finishers: 101,
         owner: 'SFSO_SPB',
         o_site: '120520',
         bulletin: 'https://o-site.spb.ru/_races/120520/120520_info1.htm',
@@ -659,6 +717,8 @@ let events2012 = [
         name: 'Ориентир-4',
         res: 'http://o-site.spb.ru/_races/120325_Or/120523_res.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120523_split.htm',
+        starters: 96,
+        finishers: 68,
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -670,6 +730,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120524_res.htm',
+        starters: 102,
+        finishers: 97,
         start: 'CUP_110'
     },
     {
@@ -690,6 +752,8 @@ let events2012 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/12052627/12052627_res.pdf',
         split: 'https://o-site.spb.ru/_races/12052627/12052627_split-after-correction.htm',
+        starters: 100,
+        finishers: 100,
         info: 'Чемпионат Санкт-Петербурга по рогейну/Горный Кросс - 30',
         start: 'GORNY_CROSS',
         o_site: '12052627',
@@ -703,6 +767,8 @@ let events2012 = [
         place: 'Пухтола гора',
         res: ['https://o-site.spb.ru/_races/120527/120527_res.htm', 'https://o-site.spb.ru/_races/120527/120527_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120527/120527_split.htm',
+        starters: 494,
+        finishers: 457,
         o_site: '120527',
         bulletin: 'https://o-site.spb.ru/_races/120527/120527_info3.htm',
         map: 'pukhtolova_gora_2009'
@@ -713,6 +779,8 @@ let events2012 = [
         name: 'Ориентир-5',
         res: 'http://o-site.spb.ru/_races/120325_Or/120530_res.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120530_split.htm',
+        starters: 31,
+        finishers: 27,
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
         start: 'ORIENTIR'
@@ -724,6 +792,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120531_res.htm',
+        starters: 110,
+        finishers: 93,
         start: 'CUP_110'
     },
     {
@@ -753,6 +823,8 @@ let events2012 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/120603/120603_res.htm', 'https://o-site.spb.ru/_races/120603/120603_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120603/120603_split.htm',
+        starters: 540,
+        finishers: 498,
         o_site: '120603',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#107',
         bulletin: 'https://o-site.spb.ru/_races/120603/120603_info2.pdf',
@@ -765,6 +837,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120607_res.htm',
+        starters: 116,
+        finishers: 105,
         start: 'CUP_110'
     },
     {
@@ -775,6 +849,8 @@ let events2012 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/120610/120610_res.htm', 'https://o-site.spb.ru/_races/120610/120610_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120610/120610_split.htm',
+        starters: 714,
+        finishers: 653,
         o_site: '120610',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#109',
         bulletin: 'https://o-site.spb.ru/_races/120610/120610_info3.pdf',
@@ -805,6 +881,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/12061517_NA/120617_res_ut.htm'
         ],
         split: ['https://o-site.spb.ru/_races/12061517_NA/120615_split.htm', 'https://o-site.spb.ru/_races/12061517_NA/120616_split.htm'],
+        starters: {'2012-06-15': 696, '2012-06-16': 786},
+        finishers: {'2012-06-15': 641, '2012-06-16': 734},
         info: 'XXII многодневные соревнования «Невский Азимут»',
         start: 'NA',
         o_site: '12061517_NA',
@@ -826,6 +904,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/12061924/fest-5day.htm',
             'https://o-site.spb.ru/_races/12061924/fest-6day.htm'
         ],
+        starters: {'2012-06-19': 1025, '2012-06-20': 1051, '2012-06-21': 1012, '2012-06-22': 1142, '2012-06-23': 1328, '2012-06-24': 1125},
+        finishers: {'2012-06-19': 957, '2012-06-20': 963, '2012-06-21': 936, '2012-06-22': 1080, '2012-06-23': 1172, '2012-06-24': 1070},
         start: ['WN','YM'],
         o_site: '12061924',
         rg: {
@@ -899,6 +979,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 3 этап',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120715_split.htm',
+        starters: 173,
+        finishers: 165,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#116',
         start: 'YM_CUP',
         map: 'voejkovo_2009'
@@ -973,6 +1055,8 @@ let events2012 = [
         type: 'MULTI',
         res: 'https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip',
         split: ['https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip', 'https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_split.zip'],
+        starters: 35,
+        finishers: 35,
         photo: 'http://o-site.spb.ru/gallery.php?id=gallery_TOT2012_IS',
         info: 'Старейшая мультиспортивная гонка в России: в 2012-м году исполнится 10 лет со дня первого Три-О-Тлона, состоявшегося в августе 2002-го года. Классическая мультигонка по набору дисциплин: треккинг, велоориентирование, байдарка, верёвочные этапы. Нас поддерживают: Альпина Спортивная Линия Red Fox & Inov8 Яркий Мир SkiTent Спортсистем Альпиндустрия Эксперты Приключений Информационная поддержка: O-site x-race.info adventureraces.ru carabin.ru',
         o_site: 'tri-o-tlon-2012',
@@ -986,6 +1070,8 @@ let events2012 = [
         start: 'ORIENTIR',
         res: 'http://o-site.spb.ru/_races/120325_Or/120805_res.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120805_split.htm',
+        starters: 122,
+        finishers: 103,
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
     },
@@ -996,6 +1082,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 4 этап',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120811_split.htm',
+        starters: 313,
+        finishers: 303,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#118',
         start: 'YM_CUP'
     },
@@ -1006,6 +1094,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 5 этап',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120812_split.htm',
+        starters: 332,
+        finishers: 321,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#119',
         start: 'YM_CUP'
     },
@@ -1016,6 +1106,8 @@ let events2012 = [
         start: 'ORIENTIR',
         res: 'http://o-site.spb.ru/_races/120325_Or/120819_res.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120819_split.htm',
+        starters: 109,
+        finishers: 73,
         o_site: '120325_Or',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#120',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
@@ -1058,6 +1150,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 6 этап',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120901_split.htm',
+        starters: 310,
+        finishers: 296,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#122',
         start: 'YM_CUP',
         map: 'pastorskoe_mednoe_2009'
@@ -1069,6 +1163,8 @@ let events2012 = [
         name: 'Кубок Яркого Мира 2012, 7 этап',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/120902_split.htm',
+        starters: 356,
+        finishers: 329,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#123',
         start: 'YM_CUP',
         map: 'pastorskoe_mednoe_2009'
@@ -1079,6 +1175,8 @@ let events2012 = [
         name: 'Ориентир-8',
         res: 'http://o-site.spb.ru/_races/120325_Or/120905_res.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120905_split.htm',
+        starters: 280,
+        finishers: 182,
         start: 'ORIENTIR',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
@@ -1099,6 +1197,8 @@ let events2012 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/120909/120909_res_all.htm', 'https://o-site.spb.ru/_races/120909/120909_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120909/120909_split_all.htm',
+        starters: 553,
+        finishers: 480,
         o_site: '120909',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#124',
         bulletin: 'https://o-site.spb.ru/_races/120909/120909_info4.htm',
@@ -1110,6 +1210,8 @@ let events2012 = [
         name: 'Ориентир-9',
         res: 'http://o-site.spb.ru/_races/120325_Or/120912_res.htm',
         split: 'http://o-site.spb.ru/_races/120325_Or/120912_split.htm',
+        starters: 49,
+        finishers: 13,
         start: 'ORIENTIR',
         o_site: '120325_Or',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm'
@@ -1121,6 +1223,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120913_res.htm',
+        starters: 69,
+        finishers: 66,
         start: 'CUP_110'
     },
     {
@@ -1130,6 +1234,8 @@ let events2012 = [
         name: 'Золотые кольца',
         res: 'https://o-site.spb.ru/_races/120915_ZK/120915_res.htm',
         split: 'https://o-site.spb.ru/_races/120915_ZK/120915_split.htm',
+        starters: 26,
+        finishers: 26,
         info: 'Золотые кольца (Свадебные). Традиционные командные соревнования семейных пар и пар по интересам.',
         start: 'WEDDING',
         o_site: '120915_ZK',
@@ -1149,6 +1255,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/120915/120915_res_sprint.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/120915/120915_split_sprint.htm',
+        starters: 40,
+        finishers: 37,
         o_site: '120915',
         rg: {
             'спринт': 'https://o-site.spb.ru/cgi-bin/rg2.php#125',
@@ -1174,6 +1282,8 @@ let events2012 = [
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/120916_Az/120916_res.htm',
         split: 'https://o-site.spb.ru/_races/120916_Az/120916_split.htm',
+        starters: 363,
+        finishers: 327,
         logo: 'azimut.gif',
         o_site: '120916_Az',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#127',
@@ -1195,6 +1305,8 @@ let events2012 = [
         date: '2012-09-19',
         place: 'ул Сикейроса',
         split: 'http://o-site.spb.ru/_races/121013/120919_split.htm',
+        starters: 130,
+        finishers: 120,
         name: 'Sprint Tour Spb',
         start: 'SPRINT_TOUR',
         map: 'school_101_2011'
@@ -1206,6 +1318,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120920_res.htm',
+        starters: 88,
+        finishers: 81,
         start: 'CUP_110'
     },
     {
@@ -1232,6 +1346,8 @@ let events2012 = [
         place: 'шк №156',
         res: 'https://o-site.spb.ru/_races/120922/120922_res.htm',
         split: 'https://o-site.spb.ru/_races/120922/120922_split.htm',
+        starters: 113,
+        finishers: 110,
         o_site: '120922',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#128',
         bulletin: 'https://o-site.spb.ru/_races/120922/120922_info2.htm',
@@ -1244,6 +1360,8 @@ let events2012 = [
         name: 'Классика Белых Ночей',
         res: 'https://o-site.spb.ru/_races/120923/120923_res.htm',
         split: 'https://o-site.spb.ru/_races/120923/120923_split.htm',
+        starters: 422,
+        finishers: 372,
         owner: 'WN',
         o_site: '120923',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#129',
@@ -1255,6 +1373,8 @@ let events2012 = [
         name: 'Sprint Tour SPb, 2 этап',
         res: 'http://o-site.spb.ru/_races/121013/120926_res.htm',
         split: 'http://o-site.spb.ru/_races/121013/120926_split.htm',
+        starters: 62,
+        finishers: 61,
         o_site: '121013',
         start: 'SPRINT_TOUR'
     },
@@ -1273,6 +1393,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/120927_res.htm',
+        starters: 63,
+        finishers: 60,
         start: 'CUP_110'
     },
     {
@@ -1295,6 +1417,8 @@ let events2012 = [
         start: 'LO_CHAMP',
         res: ['https://o-site.spb.ru/_races/12092829/120929_res.pdf', 'https://o-site.spb.ru/_races/12092829/120930_res.pdf'],
         split: ['https://o-site.spb.ru/_races/12092829/120929_split1.htm', 'https://o-site.spb.ru/_races/12092829/120930_split.htm'],
+        starters: {'2012-09-29': 170, '2012-09-30': 245},
+        finishers: {'2012-09-29': 166, '2012-09-30': 212},
         o_site: '12092829',
         bulletin: 'https://o-site.spb.ru/_races/12092829/12092930_info.pdf',
         map: 'orekhovo_rakitinskoe_2004'
@@ -1316,6 +1440,8 @@ let events2012 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2012-2/bal12.png'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2012-2/bal2012s.html',
+        starters: 130,
+        finishers: 126,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=2',
     },
     {
@@ -1338,6 +1464,8 @@ let events2012 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/120930/120930_res.htm', 'https://o-site.spb.ru/_races/120930/120930_rez.pdf'],
         split: 'https://o-site.spb.ru/_races/120930/120930_split.htm',
+        starters: 483,
+        finishers: 429,
         o_site: '120930',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#130',
         o_gps: {
@@ -1353,6 +1481,8 @@ let events2012 = [
         name: 'Sprint Tour SPb, 3 этап',
         res: 'http://o-site.spb.ru/_races/121013/121003_res.htm',
         split: 'http://o-site.spb.ru/_races/121013/121003_split.htm',
+        starters: 94,
+        finishers: 80,
         o_site: '121013',
         start: 'SPRINT_TOUR'
     },
@@ -1363,6 +1493,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/121004_res.htm',
+        starters: 61,
+        finishers: 47,
         start: 'CUP_110'
     },
     {
@@ -1396,6 +1528,8 @@ let events2012 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/121007/121007_prot.pdf',
         split: 'https://o-site.spb.ru/_races/121007/121007_split.htm',
+        starters: 681,
+        finishers: 643,
         video: 'http://youtu.be/o9hg5vGSgjI',
         o_site: '121007',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#131',
@@ -1409,6 +1543,8 @@ let events2012 = [
         name: 'Кубок школьного двора',
         res: 'https://o-site.spb.ru/_races/121011/121011_res.htm',
         split: 'https://o-site.spb.ru/_races/121011/121011_split.htm',
+        starters: 240,
+        finishers: 141,
         o_site: '121011',
         bulletin: 'https://o-site.spb.ru/_races/121011/121011_info.htm',
         maps: [
@@ -1422,6 +1558,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/121011_res.htm',
+        starters: 88,
+        finishers: 75,
         start: 'CUP_110'
     },
     {
@@ -1431,6 +1569,8 @@ let events2012 = [
         place: 'Токсово',
         res: 'https://o-site.spb.ru/_races/121012/121012_res.htm',
         split: 'https://o-site.spb.ru/_races/121012/121012_split.htm',
+        starters: 31,
+        finishers: 31,
         o_site: '121012',
         bulletin: 'https://o-site.spb.ru/_races/121012/121012_info.pdf'
     },
@@ -1442,6 +1582,8 @@ let events2012 = [
         link: 'https://swann74.livejournal.com/49881.html',
         res: 'http://o-site.spb.ru/_races/121013/121013_res.htm',
         split: 'http://o-site.spb.ru/_races/121013/121013_split.xls',
+        starters: 94,
+        finishers: 94,
         start: 'SPRINT_TOUR',
         o_site: '121013'
     },
@@ -1453,6 +1595,8 @@ let events2012 = [
         name: 'Ночные соревнования памяти А.Окинчица',
         res: 'https://o-site.spb.ru/_races/121013_Ok/121014_res.htm',
         split: 'https://o-site.spb.ru/_races/121013_Ok/121014_split.htm',
+        starters: 1055,
+        finishers: 862,
         info: 'XLI НОЧНЫЕ СОРЕВНОВАНИЯ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ ТУРИСТОВ САНКТ-ПЕТЕРБУРГА И ЛЕНИНГРАДСКОЙ ОБЛАСТИ ПАМЯТИ АНАТОЛИЯ ОКИНЧИЦА',
         start: 'OKINCHITSA',
         o_site: '121013_Ok',
@@ -1466,6 +1610,8 @@ let events2012 = [
         name: 'Первенство учащихся Калининского района по парковому ориентированию',
         res: 'https://o-site.spb.ru/_races/121017/121017_res.htm',
         split: 'https://o-site.spb.ru/_races/121017/121017_split.htm',
+        starters: 222,
+        finishers: 222,
         info: 'Старт соревнований открытый – с 14.15 до 16.30 ориентирование по выбору. Дополнительно введена группа (OPEN) для участников не вошедших в положение. Для данных соревнований нарисована новая карта парка Академика Сахарова.',
         o_site: '121017',
         map: 'sakharova_2015'
@@ -1477,6 +1623,8 @@ let events2012 = [
         o_site: '121025',
         bulletin: 'https://o-site.spb.ru/_races/121025/121025_info.pdf',
         split: 'http://o-site.spb.ru/_races/121025/121018_res.htm',
+        starters: 53,
+        finishers: 43,
         start: 'CUP_110'
     },
     {
@@ -1488,6 +1636,8 @@ let events2012 = [
         link: 'https://swann74.livejournal.com/50643.html',
         res: ['https://o-site.spb.ru/_races/12102021/121020_res.htm', 'https://o-site.spb.ru/_races/12102021/121021_res.htm'],
         split: ['https://o-site.spb.ru/_races/12102021/121020_split.htm', 'https://o-site.spb.ru/_races/12102021/121021_split.htm'],
+        starters: {'2012-10-20': 240, '2012-10-21': 641},
+        finishers: {'2012-10-20': 212, '2012-10-21': 573},
         video: 'https://www.youtube.com/watch?v=ONRgfh2ptn0',
         owner: 'VYBORG',
         o_site: '12102021',
@@ -1518,6 +1668,8 @@ let events2012 = [
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/121027_Az/121027_res.htm',
         split: 'https://o-site.spb.ru/_races/121027_Az/121027_split.htm',
+        starters: 196,
+        finishers: 167,
         o_site: '121027_Az',
         bulletin: 'https://o-site.spb.ru/_races/121027_Az/121027_info2.htm',
         start: 'SPB_AUTUMN'
@@ -1529,6 +1681,8 @@ let events2012 = [
         name: 'ХЭЛОУИН',
         res: 'https://o-site.spb.ru/_races/121027/121027_res.htm',
         split: 'https://o-site.spb.ru/_races/121027/121027_split.htm',
+        starters: 67,
+        finishers: 57,
         info: 'Цели и задачи: поднятие креативности у судей и участников, создание положительного настроя на восстановительный период после тяжёлого летнего сезона, борьба с тёмными силами, суевериями и мракобесиями, за спортивный образ жизни в ночных условиях.',
         o_site: '121027',
         bulletin: 'https://o-site.spb.ru/_races/121027/121027_info2.htm',
@@ -1542,6 +1696,8 @@ let events2012 = [
         start: 'YM_CUP',
         o_site: '2012CupYM',
         split: 'http://www.o-site.spb.ru/_races/2012CupYM/121028_split.htm',
+        starters: 468,
+        finishers: 424,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#135',
         map: 'pervomayskoe_2021'
     },
@@ -1593,6 +1749,8 @@ let events2012 = [
         reg: 'http://o-reg.spb.ru',
         res: 'https://o-site.spb.ru/_races/121103_Az/121103_res.htm',
         split: 'https://o-site.spb.ru/_races/121103_Az/121103_split.htm',
+        starters: 156,
+        finishers: 123,
         info: 'Традиционный осенний старт КСО "Азимут" на удлинённой дистанции',
         o_site: '121103_Az',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#136',
@@ -1608,6 +1766,8 @@ let events2012 = [
         start: 'LO_CHAMP',
         res: 'https://o-site.spb.ru/_races/12110405/12110405_res_official.zip',
         split: ['https://o-site.spb.ru/_races/12110405/121104_split.htm', 'https://o-site.spb.ru/_races/12110405/121105_split.htm'],
+        starters: {'2012-11-04': 241, '2012-11-05': 369},
+        finishers: {'2012-11-04': 165, '2012-11-05': 327},
         o_site: '12110405',
         bulletin: 'https://o-site.spb.ru/_races/12110405/12110405_info.htm'
     },
@@ -1639,6 +1799,8 @@ let events2012 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/121110_MTBO/121110_res.htm',
         split: 'https://o-site.spb.ru/_races/121110_MTBO/121110_split.htm',
+        starters: 18,
+        finishers: 17,
         o_site: '121110_MTBO',
         map: 'lembolovo_russia_2007'
     },
@@ -1650,6 +1812,8 @@ let events2012 = [
         start: 'SNOW_WAY',
         res: 'http://o-site.spb.ru/_races/121118_tropa/121118_res_2.pdf',
         split: 'http://o-site.spb.ru/_races/121118_tropa/121118_SPLIT.htm',
+        starters: 1393,
+        finishers: 1392,
         o_site: '121118_tropa',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#137',
         bulletin: 'https://o-site.spb.ru/_races/121118_tropa/130317_info_3.html',
@@ -1664,6 +1828,8 @@ let events2012 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/121124/121124_res.zip',
         split: 'https://o-site.spb.ru/_races/121124/121124_split.htm',
+        starters: 119,
+        finishers: 119,
         start: 'GORNY_CROSS',
         o_site: '121124',
         bulletin: 'https://o-site.spb.ru/_races/121124/121124_info3.pdf'
@@ -1675,6 +1841,8 @@ let events2012 = [
         name: 'Ориентир НатАлка',
         res: 'https://o-site.spb.ru/_races/120325_Or/121125_res_.htm',
         split: 'https://o-site.spb.ru/_races/120325_Or/121125_split_.htm',
+        starters: 234,
+        finishers: 130,
         o_site: '120325_Or',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#138',
         bulletin: 'https://o-site.spb.ru/_races/120325_Or/121125_info.htm',
@@ -1706,6 +1874,8 @@ let events2012 = [
         start: 'SNOW_WAY',
         res: 'http://o-site.spb.ru/_races/121118_tropa/121209_res2.pdf',
         split: 'http://o-site.spb.ru/_races/121118_tropa/121209_split.htm',
+        starters: 1127,
+        finishers: 981,
         o_site: '121118_tropa',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#139',
         o_gps: 15,
@@ -1718,6 +1888,8 @@ let events2012 = [
         place: 'Юкки, ул Школьная, 14',
         name: 'Юкковский Лабиринт',
         res: 'https://o-site.spb.ru/_races/121215/121215_res.htm',
+        starters: 81,
+        finishers: 81,
         info: 'Соревнования по ориентированию в закрытом помещении. Группы: 8,10,12,14, OPEN',
         o_site: '121215',
         bulletin: 'https://o-site.spb.ru/_races/121215/121215_info.htm'
@@ -1731,6 +1903,8 @@ let events2012 = [
         publish: 'https://o-site.spb.ru/race.php?id=121216_2',
         res: 'https://o-site.spb.ru/_races/121216_2/121216_res.htm',
         split: 'https://o-site.spb.ru/_races/121216_2/121216_split.htm',
+        starters: 198,
+        finishers: 195,
         o_site: '121216_2',
         bulletin: 'https://o-site.spb.ru/_races/121216_2/20121216%20info_2.htm',
         maps: [
@@ -1745,6 +1919,8 @@ let events2012 = [
         start: 'VSEVOLOZHSK_WAY',
         res: 'http://www.o-site.spb.ru/_races/130407/121216_res.htm',
         split: 'http://www.o-site.spb.ru/_races/130407/121216_split.htm',
+        starters: 87,
+        finishers: 87,
         o_site: '130407',
         map: 'nevskaya_dubrovka_2003'
     },
@@ -1776,6 +1952,8 @@ let events2012 = [
         o_site: '121223_DMP',
         bulletin: 'https://o-site.spb.ru/_races/121223_DMP/121223_info.pdf',
         split: 'https://o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm',
+        starters: 81,
+        finishers: 74,
         map: 'vsevolozhsk_rumbolovo_2014'
     }
 ];

@@ -188,6 +188,8 @@ let events2005 = [
         name: 'Открытие сезона МТБ-О',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/050423/velootkr2005.htm',
+        starters: 27,
+        finishers: 27,
         o_site: '050423',
         map: 'udelny_2004'
     },
@@ -219,6 +221,8 @@ let events2005 = [
         name: 'МТБ-О Парк Тур, 1 этап',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/050430_MTB/FINISHvelo30_04_05.htm',
+        starters: 23,
+        finishers: 21,
         o_site: '050430_MTB',
         map: 'polezhaevsky_2001'
     },
@@ -279,6 +283,8 @@ let events2005 = [
         name: 'МТБ-О Парк Тур, 2 этап',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/050509/pt2.htm',
+        starters: 38,
+        finishers: 35,
         o_site: '050509',
         map: 'shuvalovsky_park_velo_2021'
     },
@@ -310,6 +316,8 @@ let events2005 = [
         name: 'Кубок СПб по МТБ-О',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/050515_MTB/MTBOSPbClCup.htm',
+        starters: 41,
+        finishers: 38,
         o_site: '050515_MTB'
     },
     {
@@ -449,6 +457,8 @@ let events2005 = [
         name: 'Чемпионат и первенство MTBO SPb Club',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/050702/Results.htm',
+        starters: 34,
+        finishers: 34,
         o_site: '050702'
     },
     {
@@ -540,6 +550,8 @@ let events2005 = [
         place: 'Лемболово',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/050821mtb/050821mtb_res.htm',
+        starters: 69,
+        finishers: 65,
         o_site: '050821mtb',
         map: 'lembolovo_russia_2007'
     },
@@ -665,6 +677,8 @@ let events2005 = [
         name: 'МТБО Закрытие сезона 2005',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/051002_MTB/Zakritie2005rez.htm',
+        starters: 31,
+        finishers: 28,
         o_site: '051002_MTB'
     },
     {

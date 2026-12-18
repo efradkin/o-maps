@@ -2596,6 +2596,8 @@ let fsorEvents = [
         name: 'Кубок России по ориентированию бегом, Приозерск',
         res: ['https://o-site.spb.ru/_races/10070305/100703_res.pdf', 'https://o-site.spb.ru/_races/10070305/100704_res.pdf'],
         split: ['https://o-site.spb.ru/_races/10070305/100703_split.htm', 'https://o-site.spb.ru/_races/10070305/100704_split.htm'],
+        starters: {'2010-07-03': 73, '2010-07-04': 76},
+        finishers: {'2010-07-03': 65, '2010-07-04': 67},
         info: '3 июля - Спринт (Приозерск) 4 июля - Классика (Кузнечное) 5 июля - Кросс (Кузнечное)',
         o_site: '10070305',
         rg: {
@@ -2708,6 +2710,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/10091015/100912_split.htm',
             'https://o-site.spb.ru/_races/10091015/100913_split.htm'
         ],
+        starters: {'2010-09-10': 89, '2010-09-12': 91, '2010-09-13': 78},
+        finishers: {'2010-09-10': 84, '2010-09-12': 86, '2010-09-13': 62},
         info: 'КУБОК РОССИИ по спортивному ориентированию на велосипедах ПЕРВЕНСТВО РОССИИ по спортивному ориентированию на велосипедах (юноши, девушки до 18 лет) RUSSIAN MBO CUP RUSSIAN YOUTH MBO CHAMPIONCHIP PRE EUROPEAN MBO CHAMPIONSHIP-2011 OPEN EVENTS Leningrad Region, Orekhovo, 10-15. 09. 2010',
         o_site: '10091015',
         bulletin: 'https://o-site.spb.ru/_races/10091015/100910_info1.pdf',
@@ -2993,6 +2997,8 @@ let fsorEvents = [
             'https://moscompass.ru/news/2011/MSI-2011_komandnie.xls'
         ],
         split: ['https://moscompass.ru/news/2011/20110612gl-spl.htm', 'https://moscompass.ru/news/2011/20110613gl-spl.htm'],
+        starters: {'2011-06-12': 63, '2011-06-13': 66},
+        finishers: {'2011-06-12': 54, '2011-06-13': 59},
         coord: [60.7105, 28.74978],
         start: 'RUS',
         region: 'SPB',
@@ -3010,6 +3016,8 @@ let fsorEvents = [
         type: 'VELO',
         res: ['https://o-site.spb.ru/_races/110627-0703/20110628-0702_res.zip', 'https://o-site.spb.ru/_races/110627-0703/110629_res_velo.htm'],
         split: 'https://o-site.spb.ru/_races/110627-0703/110629_split_velo.htm',
+        starters: 139,
+        finishers: 132,
         info: 'КУБОК РОССИИ по спортивному ориентированию на велосипедах ПЕРВЕНСТВО РОССИИ по спортивному ориентированию на велосипедах (юноши, девушки до 18 лет) ВСЕРОССИЙСКИЕ соревнования по ориентированию на велосипедах (юноши, девушки до 15 лет)',
         o_site: '110627-0703',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#82',
@@ -7104,6 +7112,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/180212/2estafeta_res.rar'
         ],
         split: 'https://o-site.spb.ru/_races/180212/180215_spl.htm',
+        starters: 326,
+        finishers: 320,
         link: 'https://vk.com/pervenstvo_ski2018',
         photo: 'https://vk.com/albums-158477483',
         video: [
@@ -8528,6 +8538,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/190510Luga/190511_spl.htm',
             'https://o-site.spb.ru/_races/190510Luga/190512_spl.htm'
         ],
+        starters: {'2019-05-10': 841, '2019-05-11': 841, '2019-05-12': 823},
+        finishers: {'2019-05-10': 822, '2019-05-11': 813, '2019-05-12': 787},
         video: [
             'http://www.northernwind.spb.ru/videosplit/2019/pr_luga/day1/',
             'http://www.northernwind.spb.ru/videosplit/2019/pr_luga/day2/',
@@ -8566,6 +8578,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/190524chRF/190525_split.htm',
             'https://o-site.spb.ru/_races/190524chRF/19052526_split.htm'
         ],
+        starters: {'2019-05-24': 176, '2019-05-25': 227, '2019-05-26': 212},
+        finishers: {'2019-05-24': 163, '2019-05-25': 180, '2019-05-26': 203},
         o_stuff: [2962, 2959],
         o_gps: {
             '24-М': 5759,
@@ -8640,6 +8654,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/19062830_velo/20190630_velo_rez.htm'
         ],
         split: ['https://o-site.spb.ru/_races/19062830_velo/190628_velo_split.htm', 'https://o-site.spb.ru/_races/19062830_velo/20190629_velo_split.htm'],
+        starters: {'2019-06-28': 228, '2019-06-29': 224},
+        finishers: {'2019-06-28': 217, '2019-06-29': 205},
         owner: 'SFSO_LO',
         o_site: '19062830_velo',
         region: 'SPB',
@@ -9819,6 +9835,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/20092428/20200926_spl.htm',
             'https://o-site.spb.ru/_races/20092428/20200927_spl.htm'
         ],
+        starters: {'2020-09-25': 109, '2020-09-26': 124, '2020-09-27': 122},
+        finishers: {'2020-09-25': 104, '2020-09-26': 123, '2020-09-27': 110},
         o_site: '20092428',
         fmt: 'спринт',
         map: ['vyborg_annenskie_2017','vyborg_center_2020_09_26','batarejnaya_gora_2020'],
@@ -10905,6 +10923,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/210531/210530_spl_champ.htm',
             'https://o-site.spb.ru/_races/210531/210531_spl_champ.htm'
         ],
+        starters: {'2021-05-29': 117, '2021-05-30': 121, '2021-05-31': 114},
+        finishers: {'2021-05-29': 109, '2021-05-30': 117, '2021-05-31': 104},
         photo: [
             'http://drive.google.com/drive/folders/1MhItem9JxiW66WFgqt7XQmOqRzjx68an',
             'https://vk.com/album-112435328_279562824',
@@ -12960,6 +12980,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/230213/230211_split_oblast.htm',
             'https://o-site.spb.ru/_races/230213/230212_split_combi.htm'
         ],
+        starters: {'2023-02-10': 430, '2023-02-12': 431},
+        finishers: {'2023-02-10': 426, '2023-02-12': 416},
         photo: 'http://vk.com/album-30365190_291308622',
         video: 'https://www.youtube.com/watch?v=46IuiG56HUc',
         o_site: '230213',
@@ -14708,6 +14730,8 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
+        starters: {'2024-05-17': 157, '2024-05-19': 148},
+        finishers: {'2024-05-17': 153, '2024-05-19': 139},
         photo: 'http://disk.yandex.ru/d/gauoPfUSaHxVlQ',
         info: '16-20 мая 2024 года в Санкт-Петербурге пройдёт Чемпионат России по спортивному ориентированию (спринтерские дисциплины). Проводящая организация: Федерация спортивного ориентирования Санкт-Петербурга. Программа: 16.05 (четверг) — день приезда. Работа комиссии по допуску участников с 13:00 до 17:00. Совещание представителей команд в 18:00. («Галерея 2/17» , 2-я линия Васильевского острова, д.17). 17.05 (пятница) — кросс-эстафета-4 человека (0830081811Я) 18.05 (суббота) — кросс-спринт (0830011811Я) 19.05 (воскресенье) — кросс-спринт-общий старт (0830091811Я) 20.05 (понедельник) — день отъезда',
         video: [

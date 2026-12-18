@@ -30,7 +30,9 @@ let events2009 = [
         start: 'VSEV_VESTI',
         o_site: '090118_vesti',
         bulletin: 'https://o-site.spb.ru/_races/090118_vesti/090118_info2.htm',
-        split: 'https://o-site.spb.ru/_races/090118_vesti/090118_res.htm'
+        split: 'https://o-site.spb.ru/_races/090118_vesti/090118_res.htm',
+        starters: 177,
+        finishers: 158
     },
     {
         id: 'SPB_20090118_2',
@@ -39,6 +41,8 @@ let events2009 = [
         name: 'Открытое зимнее первенство памяти В. Н. Богданова',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/090118/090118_res.htm',
+        starters: 83,
+        finishers: 75,
         o_site: '090118',
         bulletin: 'https://o-site.spb.ru/_races/090118/090118_infob.htm'
     },
@@ -69,6 +73,8 @@ let events2009 = [
             'https://o-site.spb.ru/_races/090129/090201_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/090129/Kirishi_split.zip',
+        starters: {'2009-01-29': 173, '2009-01-30': 180, '2009-01-31': 184, '2009-02-01': 140},
+        finishers: {'2009-01-29': 161, '2009-01-30': 173, '2009-01-31': 163, '2009-02-01': 139},
         info: 'Всероссийские соревнования ветеранов Чемпионат и первенство СЗФО Чемпионат и первенство Ленинградской области Кубок профкома ООО «ПО Киришинефтеоргсинтез» МЖ-30-75 Всероссийские соревнования ветеранов МЖ-14,17,20,Э Чемпионат и первенство СЗФО МЖ-10,12,14,17,Э,35,45,55 Чемпионат и первенство Ленинградской области',
         o_site: '090129',
         bulletin: 'https://o-site.spb.ru/_races/090129/kirishi_veterany.pdf'
@@ -123,6 +129,8 @@ let events2009 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/080208/090208_res.htm', 'https://o-site.spb.ru/_races/080208/090208_res.zip'],
         split: 'https://o-site.spb.ru/_races/080208/090208_split.htm',
+        starters: 302,
+        finishers: 265,
         o_site: '080208',
         bulletin: 'http://www.o-site.spb.ru/_races/080207/090207_info2.htm'
     },
@@ -135,6 +143,8 @@ let events2009 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/09021415/090214_res.htm', 'https://o-site.spb.ru/_races/09021415/090215_res.htm'],
         split: 'https://o-site.spb.ru/_races/09021415/090215_split.htm',
+        starters: 65,
+        finishers: 65,
         o_site: '09021415',
         bulletin: 'https://o-site.spb.ru/_races/09021415/09021415_info.htm'
     },
@@ -179,6 +189,8 @@ let events2009 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/09022223/09022223_res.rar',
         split: ['https://o-site.spb.ru/_races/09022223/090222_split.htm', 'https://o-site.spb.ru/_races/09022223/090223_split.htm'],
+        starters: {'2009-02-22': 146, '2009-02-23': 185},
+        finishers: {'2009-02-22': 136, '2009-02-23': 172},
         info: 'Первенство Ленинградской области среди обучающихся в МОУ ДОД ЛО',
         o_site: '09022223'
     },
@@ -190,6 +202,8 @@ let events2009 = [
         start: 'VSEVOLOZHSK_WAY',
         o_site: '081223',
         split: 'https://o-site.spb.ru/_races/081223/090223_res.htm',
+        starters: 74,
+        finishers: 60,
         map: 'rakhja_south_2007'
     },
     {
@@ -227,6 +241,8 @@ let events2009 = [
         start: 'VSEVOLOZHSK_WAY',
         res: 'https://o-site.spb.ru/_races/090308/090308_res.zip',
         split: 'https://o-site.spb.ru/_races/090308/090308_res.zip',
+        starters: 74,
+        finishers: 72,
         o_site: '090308'
     },
     {
@@ -260,6 +276,8 @@ let events2009 = [
         start: 'SNOW_WAY',
         res: ['https://o-site.spb.ru/_races/090315/090315_res.pdf', 'https://o-site.spb.ru/_races/090315/tropa2009_summa.zip'],
         split: 'https://o-site.spb.ru/_races/090315/090315_splits.htm',
+        starters: 954,
+        finishers: 872,
         o_site: '090315',
         map: '2x2_2008_05_02'
     },
@@ -280,7 +298,9 @@ let events2009 = [
         start: 'CUP_110',
         o_site: '0906cup110',
         bulletin: 'https://o-site.spb.ru/_races/0906cup110/090604_info.htm',
-        split: 'http://www.o-site.spb.ru/_races/0906cup110/090409_res.htm'
+        split: 'http://www.o-site.spb.ru/_races/0906cup110/090409_res.htm',
+        starters: 63,
+        finishers: 62
     },
     {
         id: 'SPB_20090411_1',
@@ -291,6 +311,8 @@ let events2009 = [
         place: 'Сосновый бор',
         res: ['https://o-site.spb.ru/_races/09041112/090411_res.htm', 'https://o-site.spb.ru/_races/09041112/090412_res.htm'],
         split: ['https://o-site.spb.ru/_races/09041112/090411_split.htm', 'https://o-site.spb.ru/_races/09041112/090412_split.htm'],
+        starters: {'2009-04-11': 520, '2009-04-12': 675},
+        finishers: {'2009-04-11': 444, '2009-04-12': 591},
         info: 'ТРАДИЦИОННЫЕ СОРЕВНОВАНИЯ «СОСНОВОБОРСКИЕ ДЮНЫ 2009» по спортивному ориентированию бегом, а также Кубок Ленинградской области, 1,2 этапы, а также Кубок «Центра «Ладога» среди обучающихся в ОУ, 2 этап',
         o_site: '09041112'
     },
@@ -301,7 +323,9 @@ let events2009 = [
         start: 'CUP_110',
         o_site: '0906cup110',
         bulletin: 'https://o-site.spb.ru/_races/0906cup110/090604_info.htm',
-        split: 'http://www.o-site.spb.ru/_races/0906cup110/090416_res.htm'
+        split: 'http://www.o-site.spb.ru/_races/0906cup110/090416_res.htm',
+        starters: 80,
+        finishers: 63
     },
     {
         id: 'SPB_20090419_1',
@@ -310,6 +334,8 @@ let events2009 = [
         name: 'Открытые соревнования туристов Всеволожского ДДЮТ',
         res: 'https://o-site.spb.ru/_races/090419/090419_res.htm',
         split: 'https://o-site.spb.ru/_races/090419/090419_split.htm',
+        starters: 221,
+        finishers: 221,
         info: 'Открытые соревнования туристов Всеволожского ДДЮТ по спортивному ориентированию',
         o_site: '090419',
         bulletin: 'https://o-site.spb.ru/_races/090419/090419_info.htm',
@@ -321,6 +347,8 @@ let events2009 = [
         place: 'Сосновка',
         name: 'Sprint Tour SPb, 1 этап',
         res: 'https://o-site.spb.ru/_races/090519/090421_res.htm',
+        starters: 87,
+        finishers: 87,
         start: 'SPRINT_TOUR',
         o_site: '090519',
         bulletin: 'https://o-site.spb.ru/_races/090519/090519_info.htm',
@@ -333,7 +361,9 @@ let events2009 = [
         start: 'CUP_110',
         o_site: '0906cup110',
         bulletin: 'https://o-site.spb.ru/_races/0906cup110/090604_info.htm',
-        split: 'http://www.o-site.spb.ru/_races/0906cup110/090423_res.htm'
+        split: 'http://www.o-site.spb.ru/_races/0906cup110/090423_res.htm',
+        starters: 88,
+        finishers: 85
     },
     {
         id: 'SPB_20090425_1',
@@ -342,6 +372,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 1 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090425_split.htm',
+        starters: 333,
+        finishers: 306,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#14',
         start: 'YM_CUP',
         map: 'voejkovo_2009'
@@ -353,6 +385,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 2 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090426_split.htm',
+        starters: 605,
+        finishers: 567,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#13',
         start: 'YM_CUP',
         map: 'voejkovo_2009'
@@ -390,6 +424,8 @@ let events2009 = [
             'https://o-site.spb.ru/_races/090509/090509cup_ind.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/090509/090509_split.htm',
+        starters: 559,
+        finishers: 503,
         o_site: '090509',
         bulletin: 'https://o-site.spb.ru/_races/090509/090509_info.htm',
         owner: 'AZIMUT'
@@ -413,6 +449,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 3 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090510_split.htm',
+        starters: 458,
+        finishers: 439,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#15',
         start: 'YM_CUP'
     },
@@ -424,6 +462,8 @@ let events2009 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/090511/090511_res.htm',
         split: 'https://o-site.spb.ru/_races/090511/090511_split.htm',
+        starters: 50,
+        finishers: 42,
         info: 'Открытое первенство СДЮСШОР Курортного р-на им. В. Коренькова по вело-ориентированию (Открытие Сезона)',
         fmt: 'заданное направление (средняя дистанция)',
         o_site: '090511',
@@ -449,6 +489,8 @@ let events2009 = [
         o_site: '090519',
         bulletin: 'https://o-site.spb.ru/_races/090519/090519_info.htm',
         split: 'https://o-site.spb.ru/_races/090519/090512_res.htm',
+        starters: 98,
+        finishers: 93,
         map: 'sosnovka_2004'
     },
     {
@@ -458,7 +500,9 @@ let events2009 = [
         start: 'CUP_110',
         o_site: '0906cup110',
         bulletin: 'https://o-site.spb.ru/_races/0906cup110/090604_info.htm',
-        split: 'https://o-site.spb.ru/_races/0906cup110/090514_res.htm'
+        split: 'https://o-site.spb.ru/_races/0906cup110/090514_res.htm',
+        starters: 74,
+        finishers: 70
     },
     {
         id: 'SPB_20090516_1',
@@ -478,6 +522,8 @@ let events2009 = [
         name: 'Памяти друзей',
         res: 'https://o-site.spb.ru/_races/090516/090516_res.htm',
         split: 'https://o-site.spb.ru/_races/090516/090516_split.htm',
+        starters: 87,
+        finishers: 81,
         o_site: '090516',
         bulletin: 'https://o-site.spb.ru/_races/090516/090516_info.htm',
         map: 'lembolovo_2002',
@@ -514,6 +560,8 @@ let events2009 = [
         o_site: '090519',
         bulletin: 'https://o-site.spb.ru/_races/090519/090519_info.htm',
         split: 'https://o-site.spb.ru/_races/090519/090519_res.htm',
+        starters: 73,
+        finishers: 71,
         map: 'nevsky_2007'
     },
     {
@@ -537,6 +585,8 @@ let events2009 = [
             'https://o-site.spb.ru/_races/09052324/KO_res.zip'
         ],
         split: ['https://o-site.spb.ru/_races/09052324/090523_SPLIT.htm', 'https://o-site.spb.ru/_races/09052324/090524_split.zip'],
+        starters: {'2009-05-23': 404, '2009-05-24': 588},
+        finishers: {'2009-05-23': 358, '2009-05-24': 525},
         o_site: '09052324',
         bulletin: 'https://o-site.spb.ru/_races/09052324/090523_info3.htm'
     },
@@ -561,6 +611,8 @@ let events2009 = [
         ],
         rg: 'https://rogaine.ru/routegadget/rg2/#31',
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2009-1/ba2009s.html',
+        starters: 164,
+        finishers: 164,
         photo: [
             'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=14',
             'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=10'
@@ -595,6 +647,8 @@ let events2009 = [
         type: 'ROGAINE',
         res: 'http://gornycross.narod.ru/RRC09-rez.htm',
         split: 'https://o-site.spb.ru/_races/090530_rog/090531_res.htm',
+        starters: 167,
+        finishers: 159,
         info: '6-й Чемпионат России по рогейну. Форматы: 24 часа (Ч-т России), 6 и 3 часа. Победители: Абс.: Евгений Домбровский, Олег Калинин («Омега-НН») — 244. Команд — 112, участников — 230.',
         start: 'RRC',
         o_site: '090530_rog',
@@ -639,6 +693,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 4 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090530_split.htm',
+        starters: 363,
+        finishers: 314,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#17',
         start: 'YM_CUP'
     },
@@ -649,6 +705,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 5 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090531_split.htm',
+        starters: 333,
+        finishers: 310,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#18',
         start: 'YM_CUP'
     },
@@ -660,6 +718,8 @@ let events2009 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/090603/090603_res.htm',
         split: 'https://o-site.spb.ru/_races/090603/090603_split.htm',
+        starters: 366,
+        finishers: 323,
         photo: 'http://www.photo.yarkiymir.ru/albums/87/156/page-0/',
         o_site: '090603',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#20',
@@ -700,6 +760,8 @@ let events2009 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/090606/090606_res.htm',
         split: 'https://o-site.spb.ru/_races/090606/090606_split.htm',
+        starters: 115,
+        finishers: 110,
         photo: 'http://www.photo.yarkiymir.ru/albums/87/180/page-0/',
         o_site: '090606',
         bulletin: 'https://o-site.spb.ru/_races/090606/090606_info3.htm',
@@ -725,6 +787,8 @@ let events2009 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/090607/090607_res.htm',
         split: 'https://o-site.spb.ru/_races/090607/090607_split.htm',
+        starters: 503,
+        finishers: 458,
         photo: 'http://www.photo.yarkiymir.ru/albums/87/181/page-0/',
         o_site: '090607',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#21',
@@ -766,6 +830,8 @@ let events2009 = [
             'https://o-site.spb.ru/_races/09061214/090613_split.htm',
             'https://o-site.spb.ru/_races/09061214/090614_split.htm'
         ],
+        starters: {'2009-06-12': 283, '2009-06-13': 301, '2009-06-14': 294},
+        finishers: {'2009-06-12': 239, '2009-06-13': 260, '2009-06-14': 254},
         info: 'Открытое первенство СДЮСШОР Курортного района, Открытое первенство КСО «Азимут»',
         logo: 'azimut.gif',
         o_site: '09061214',
@@ -796,6 +862,8 @@ let events2009 = [
             'http://www.o-site.spb.ru/_races/09061621/090620_split.htm',
             'http://www.o-site.spb.ru/_races/09061621/090621_split.htm'
         ],
+        starters: {'2009-06-16': 1005, '2009-06-17': 994, '2009-06-18': 951, '2009-06-19': 1131, '2009-06-20': 1260, '2009-06-21': 1210},
+        finishers: {'2009-06-16': 943, '2009-06-17': 944, '2009-06-18': 893, '2009-06-19': 1062, '2009-06-20': 1160, '2009-06-21': 1142},
         info: 'day_1 16.06 сплиты day_2 17.06 сплиты day_3 18.06 сплиты day_4 19.06 сплиты day_5 20.06 сплиты day_6 21.06 сплиты',
         o_site: '09061621',
         map: ['wn_2009_06_19', 'wn_2009_06_20', 'wn_2009_06_21'],
@@ -842,6 +910,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 6 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090705_split.htm',
+        starters: 187,
+        finishers: 173,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#22',
         start: 'YM_CUP'
     },
@@ -861,6 +931,8 @@ let events2009 = [
         name: 'Открытое п-во ОК судостроения',
         res: 'https://o-site.spb.ru/_races/090712_Az/090712_res.htm',
         split: 'https://o-site.spb.ru/_races/090712_Az/090712_split.htm',
+        starters: 73,
+        finishers: 57,
         o_site: '090712_Az'
     },
     {
@@ -955,6 +1027,8 @@ let events2009 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/090822/090822_res.htm',
         split: 'https://o-site.spb.ru/_races/090822/090822_splits.htm',
+        starters: 39,
+        finishers: 39,
         o_site: '090822'
     },
     {
@@ -982,6 +1056,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 7 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090905_split.htm',
+        starters: 295,
+        finishers: 281,
         start: 'YM_CUP'
     },
     {
@@ -991,6 +1067,8 @@ let events2009 = [
         name: 'Кубок Яркого Мира 2009, 8 этап',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/090906_split.htm',
+        starters: 352,
+        finishers: 331,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#23',
         start: 'YM_CUP'
     },
@@ -1010,6 +1088,8 @@ let events2009 = [
         name: 'Первенство клуба «Азимут»',
         res: 'https://o-site.spb.ru/_races/090912_az/090912_res.htm',
         split: 'https://o-site.spb.ru/_races/090912_az/090912_split.htm',
+        starters: 193,
+        finishers: 176,
         info: 'М/Ж 10, 12, 14, 16, 18, 20, 21, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80.',
         logo: 'azimut.gif',
         o_site: '090912_az',
@@ -1024,6 +1104,8 @@ let events2009 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/090913/090913_res.pdf', 'https://o-site.spb.ru/_races/090913/090913_raiting.zip'],
         split: 'https://o-site.spb.ru/_races/090913/090913_split.htm',
+        starters: 593,
+        finishers: 550,
         o_site: '090913',
         bulletin: 'https://o-site.spb.ru/_races/090913/090913_info2.htm',
         reskeep: 242,
@@ -1037,6 +1119,8 @@ let events2009 = [
         o_site: '091126',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
         split: 'http://www.o-site.spb.ru/_races/091126/090917_res.htm',
+        starters: 75,
+        finishers: 75,
         start: 'CUP_110'
     },
     {
@@ -1061,6 +1145,8 @@ let events2009 = [
         name: 'Золотые Кольца',
         res: 'https://o-site.spb.ru/_races/090919/090919_res.htm',
         split: 'https://o-site.spb.ru/_races/090919/090919_split.htm',
+        starters: 45,
+        finishers: 45,
         start: 'WEDDING',
         o_site: '090919'
     },
@@ -1083,6 +1169,8 @@ let events2009 = [
         o_site: '091126',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
         split: 'http://www.o-site.spb.ru/_races/091126/090924_res.htm',
+        starters: 67,
+        finishers: 59,
         start: 'CUP_110'
     },
     {
@@ -1092,6 +1180,8 @@ let events2009 = [
         place: 'Зеркальный',
         name: 'Старты в «Зеркальном»',
         res: ['https://o-site.spb.ru/_races/09092528/090926_res.htm', 'https://o-site.spb.ru/_races/09092528/090927_res.htm'],
+        starters: {'2009-09-26': 321, '2009-09-27': 478},
+        finishers: {'2009-09-26': 277, '2009-09-27': 421},
         o_site: '09092528',
         bulletin: 'https://o-site.spb.ru/_races/09092528/09092627_info2.htm'
     },
@@ -1125,6 +1215,8 @@ let events2009 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/090927kk/090927_res.htm',
         split: 'https://o-site.spb.ru/_races/090927kk/090927_Split.htm',
+        starters: 25,
+        finishers: 25,
         info: 'Кросс-кантрийная велосипедная гонка по пересеченной местности на кругу 6 км.',
         o_site: '090927kk',
         bulletin: 'https://o-site.spb.ru/_races/090927kk/090927kk_i.htm',
@@ -1141,6 +1233,8 @@ let events2009 = [
         o_site: '091126',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
         split: 'http://www.o-site.spb.ru/_races/091126/091001_res.htm',
+        starters: 60,
+        finishers: 50,
         start: 'CUP_110',
         map: 'osinovaja_roscha_1999'
     },
@@ -1151,6 +1245,8 @@ let events2009 = [
         name: '50-летие секции ориентирования «ЭКРАН»',
         res: 'https://o-site.spb.ru/_races/091003/091003_res.htm',
         split: 'https://o-site.spb.ru/_races/091003/091003_split.htm',
+        starters: 80,
+        finishers: 77,
         info: 'Открытые соревнования на первенство спортивного клуба "Экран", посвященные 50-летию секции спортивного ориентирования',
         o_site: '091003',
         bulletin: 'https://o-site.spb.ru/_races/091003/091003_info.htm',
@@ -1163,6 +1259,8 @@ let events2009 = [
         name: 'Пер-во клуба NordWest',
         res: 'https://o-site.spb.ru/_races/091003_nw/091003_res.htm',
         split: 'https://o-site.spb.ru/_races/091003_nw/091003_split.htm',
+        starters: 87,
+        finishers: 75,
         o_site: '091003_nw',
         bulletin: 'https://o-site.spb.ru/_races/091003_nw/091003_info.htm',
         owner: 'NW'
@@ -1181,6 +1279,8 @@ let events2009 = [
             'https://o-site.spb.ru/_races/091004/091004_raiting.zip'
         ],
         split: 'https://o-site.spb.ru/_races/091004/091004_res.zip',
+        starters: 641,
+        finishers: 541,
         photo: 'http://www.photo.yarkiymir.ru/albums/120/1657/',
         o_site: '091004',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#24',
@@ -1195,6 +1295,8 @@ let events2009 = [
         o_site: '091126',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
         split: 'http://www.o-site.spb.ru/_races/091126/091008_res.htm',
+        starters: 100,
+        finishers: 80,
         start: 'CUP_110'
     },
     {
@@ -1205,6 +1307,8 @@ let events2009 = [
         name: 'XXXVIII Соревнования по ночному ориентированию памяти А. Окинчица',
         res: 'https://o-site.spb.ru/_races/091010/091010_res.htm',
         split: ['https://o-site.spb.ru/_races/091010/091010_split.htm', 'https://o-site.spb.ru/_races/091010/091010_split.zip'],
+        starters: 1083,
+        finishers: 826,
         start: 'OKINCHITSA',
         o_site: '091010',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#25'
@@ -1218,6 +1322,8 @@ let events2009 = [
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#27',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
         split: 'http://www.o-site.spb.ru/_races/091126/091015_res.htm',
+        starters: 47,
+        finishers: 40,
         start: 'CUP_110'
     },
     {
@@ -1238,6 +1344,8 @@ let events2009 = [
         start: 'LO_CHAMP',
         res: 'https://o-site.spb.ru/_races/09101718/09101718.rar',
         split: 'https://o-site.spb.ru/_races/09101718/091017.htm',
+        starters: 349,
+        finishers: 322,
         info: 'Чемпионат и Первенство ЛО, посвященный 40-летию ориентирования в области',
         o_site: '09101718',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#28',
@@ -1252,6 +1360,8 @@ let events2009 = [
         name: 'Петербургская осень',
         res: ['https://o-site.spb.ru/_races/091018_az/091018_res.htm', 'https://o-site.spb.ru/_races/091018_az/091018_res.xls'],
         split: 'https://o-site.spb.ru/_races/091018_az/091018_split.htm',
+        starters: 245,
+        finishers: 189,
         info: 'Закрытие летнего сезона СДЮСШОР Курортного р-на и КСО Азимут',
         o_site: '091018_az',
         bulletin: 'https://o-site.spb.ru/_races/091018_az/091018_info2.htm',
@@ -1267,6 +1377,8 @@ let events2009 = [
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#29',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
         split: 'http://www.o-site.spb.ru/_races/091126/091022_res.htm',
+        starters: 59,
+        finishers: 50,
         start: 'CUP_110'
     },
     {
@@ -1277,6 +1389,8 @@ let events2009 = [
         name: 'Золотая Осень',
         res: ['https://o-site.spb.ru/_races/09102425/091024_res.htm', 'https://o-site.spb.ru/_races/09102425/091025_res.htm'],
         split: ['https://o-site.spb.ru/_races/09102425/091024_split.htm', 'https://o-site.spb.ru/_races/09102425/091025_split.htm'],
+        starters: {'2009-10-24': 134, '2009-10-25': 41},
+        finishers: {'2009-10-24': 115, '2009-10-25': 40},
         info: 'Юбилейные, 40-е по счёту соревнования',
         owner: 'VYBORG',
         o_site: '09102425',
@@ -1296,6 +1410,8 @@ let events2009 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2009-2/map_bal_09.gif'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2009-2/bal2009.html',
+        starters: 113,
+        finishers: 113,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=8',
     },
     {
@@ -1316,6 +1432,8 @@ let events2009 = [
         name: 'Ночные Эстафеты',
         res: 'https://o-site.spb.ru/_races/091031/091031_res.htm',
         split: 'https://o-site.spb.ru/_races/091031/091031_split.htm',
+        starters: 97,
+        finishers: 95,
         o_site: '091031',
         bulletin: 'https://o-site.spb.ru/_races/091031/091031_info2.htm',
         map: 'pesochnaya_2005'
@@ -1328,6 +1446,8 @@ let events2009 = [
         start: 'YM_CUP',
         o_site: '09cupYM',
         split: 'http://www.o-site.spb.ru/_races/09cupYM/091101_split.htm',
+        starters: 325,
+        finishers: 289,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#31'
     },
     {
@@ -1338,6 +1458,8 @@ let events2009 = [
         place: 'Мичуринское',
         res: ['https://o-site.spb.ru/_races/09110108/091104_res.htm', 'https://o-site.spb.ru/_races/09110108/091105_res.htm'],
         split: ['https://o-site.spb.ru/_races/09110108/091104_split.htm', 'https://o-site.spb.ru/_races/09110108/091105_split.htm'],
+        starters: {'2009-11-04': 57, '2009-11-05': 29},
+        finishers: {'2009-11-04': 57, '2009-11-05': 29},
         o_site: '09110108',
         bulletin: 'https://o-site.spb.ru/_races/09110108/09110108_info.htm'
     },
@@ -1349,6 +1471,8 @@ let events2009 = [
         place: 'Цвелодубово',
         res: 'https://o-site.spb.ru/_races/091108/091104_res.htm',
         split: 'https://o-site.spb.ru/_races/091108/091104_split.htm',
+        starters: 246,
+        finishers: 224,
         o_site: '091108',
         bulletin: 'https://o-site.spb.ru/_races/091108/091104_info.htm'
     },
@@ -1359,6 +1483,8 @@ let events2009 = [
         name: 'Осенний марафон',
         res: 'https://o-site.spb.ru/_races/091104_az/091104_res.htm',
         split: 'https://o-site.spb.ru/_races/091104_az/091104_split.htm',
+        starters: 180,
+        finishers: 144,
         info: 'Традиционные праздничные ноябрьские соревнования',
         o_site: '091104_az',
         bulletin: 'https://o-site.spb.ru/_races/091104_az/091104_info2.htm',
@@ -1383,6 +1509,8 @@ let events2009 = [
         name: 'Спринт на Щучьем',
         res: 'https://o-site.spb.ru/_races/091108_az/091108_res.htm',
         split: 'https://o-site.spb.ru/_races/091108_az/091108_split.htm',
+        starters: 71,
+        finishers: 66,
         info: 'Тренировочный старт СДЮСШОР Курортного р-на и КСО Азимут',
         o_site: '091108_az',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#32',
@@ -1413,6 +1541,8 @@ let events2009 = [
         place: 'Кузьмоловский',
         fmt: 'маркир',
         res: 'https://o-site.spb.ru/_races/091122_mark/091122_res.htm',
+        starters: 155,
+        finishers: 155,
         start: 'MARKIR_110',
         o_site: '091122_mark',
         bulletin: 'https://o-site.spb.ru/_races/091122_mark/091122_info.htm',
@@ -1428,7 +1558,9 @@ let events2009 = [
         start: 'CUP_110',
         o_site: '091126',
         bulletin: 'https://o-site.spb.ru/_races/091126/091126_info.htm',
-        split: 'https://o-site.spb.ru/_races/091126/091126_res.htm'
+        split: 'https://o-site.spb.ru/_races/091126/091126_res.htm',
+        starters: 19,
+        finishers: 7
     },
     {
         id: 'SPB_20091128_1',
@@ -1439,6 +1571,8 @@ let events2009 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/091128/091128_res.htm',
         split: 'https://o-site.spb.ru/_races/091128/091128_split.htm',
+        starters: 113,
+        finishers: 113,
         info: 'Рогейн в форматах 3 и 8 часов',
         fmt: '8, 3',
         start: 'GORNY_CROSS',
@@ -1467,7 +1601,9 @@ let events2009 = [
         start: 'VSEVOLOZHSK_WAY',
         o_site: '100411_tropa',
         bulletin: 'https://o-site.spb.ru/_races/100411_tropa/100411_info.htm',
-        split: 'http://www.o-site.spb.ru/_races/100411_tropa/091129_res1.htm'
+        split: 'http://www.o-site.spb.ru/_races/100411_tropa/091129_res1.htm',
+        starters: 148,
+        finishers: 127
     },
     {
         id: 'SPB_20091206_1',
@@ -1477,6 +1613,8 @@ let events2009 = [
         start: 'SNOW_WAY',
         res: 'https://o-site.spb.ru/_races/091122/091206_res.pdf',
         split: 'https://o-site.spb.ru/_races/091122/091206_split.htm',
+        starters: 1232,
+        finishers: 1045,
         o_site: '091122',
         bulletin: 'https://o-site.spb.ru/_races/091122/091206_info2.htm',
         map: 'piskarevsky_1996'
@@ -1489,6 +1627,8 @@ let events2009 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/091213/091213_res.htm', 'https://o-site.spb.ru/_races/091213/091213_res.pdf'],
         split: 'https://o-site.spb.ru/_races/091213/091213_split.htm',
+        starters: 267,
+        finishers: 254,
         o_site: '091213',
         bulletin: 'https://o-site.spb.ru/_races/091213/091213_info2.htm',
         maps: [
@@ -1502,7 +1642,9 @@ let events2009 = [
         start: 'VSEVOLOZHSK_WAY',
         o_site: '100411_tropa',
         bulletin: 'https://o-site.spb.ru/_races/100411_tropa/100411_info.htm',
-        split: 'http://www.o-site.spb.ru/_races/100411_tropa/091213_res.htm'
+        split: 'http://www.o-site.spb.ru/_races/100411_tropa/091213_res.htm',
+        starters: 177,
+        finishers: 161
     },
     {
         id: 'SPB_20091220_1',
@@ -1512,6 +1654,8 @@ let events2009 = [
         type: 'SKI',
         res: ['http://www.o-site.spb.ru/_races/091220/091220_res.htm', 'http://o-site.spb.ru/_races/091220/091220_res.pdf'],
         split: 'http://o-site.spb.ru/_races/091220/091220_split.htm',
+        starters: 289,
+        finishers: 273,
         publish: 'https://o-site.spb.ru/race.php?id=091220',
         o_site: '091220',
         bulletin: 'https://o-site.spb.ru/_races/091220/091220_info2.htm',
@@ -1538,6 +1682,8 @@ let events2009 = [
         name: 'Новогодняя Эстафета',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/09122627/091227_res.htm',
+        starters: 118,
+        finishers: 118,
         info: 'Традиционные соревнования по зимнему лыжному ориентированию на маркированной трассе со штрафными кругами',
         o_site: '09122627',
         map: 'toksovo_malinovaya_gora_1997'
