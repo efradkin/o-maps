@@ -475,6 +475,8 @@ let events2017 = [
         place: 'Песочная, Комарово',
         o_site: '170326_VK',
         split: ['http://o-site.spb.ru/_races/170326_VK/170326_res.htm', 'https://o-site.spb.ru/_races/170326_VK/170408_Res.htm'],
+        starters: {'2017-03-25 170326_res': 152, '2017-03-25 170408_Res': 99},
+        finishers: {'2017-03-25 170326_res': 144, '2017-03-25 170408_Res': 89},
         map: 'pesochnaya_2005'
     },
     {
@@ -497,6 +499,8 @@ let events2017 = [
         name: 'Весенние капели, 1 этап',
         o_site: '170326_VK',
         split: ['http://o-site.spb.ru/_races/170326_VK/170326_res.htm', 'https://o-site.spb.ru/_races/170326_VK/170408_Res.htm'],
+        starters: {'2017-03-25 170326_res': 152, '2017-03-25 170408_Res': 99},
+        finishers: {'2017-03-25 170326_res': 144, '2017-03-25 170408_Res': 89},
         map: 'pesochnaya_2005'
     },
     {
@@ -522,7 +526,9 @@ let events2017 = [
             'http://o-site.spb.ru/_races/170326_VK/170402_res_.htm',
             'http://o-site.spb.ru/_races/170326_VK/170326_res.htm',
             'https://o-site.spb.ru/_races/170326_VK/170408_Res.htm'
-        ]
+        ],
+        starters: {'2017-04-02 170326_res': 152, '2017-04-02 170402_res_': 121, '2017-04-02 170408_Res': 99},
+        finishers: {'2017-04-02 170326_res': 144, '2017-04-02 170402_res_': 115, '2017-04-02 170408_Res': 89}
     },
     {
         id: 'SPB_20170408_2',
@@ -1398,8 +1404,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17060911/170611_split_g.htm',
             'https://o-site.spb.ru/_races/17060911/170611_split_ut.htm'
         ],
-        starters: 428,
-        finishers: 381,
+        starters: {'2017-06-09': 428, '2017-06-10 170610_split_': 385, '2017-06-10 170610_split_kids': 185, '2017-06-11 170611_split_g': 200, '2017-06-11 170611_split_ut': 358},
+        finishers: {'2017-06-09': 381, '2017-06-10 170610_split_': 331, '2017-06-10 170610_split_kids': 175, '2017-06-11 170611_split_g': 188, '2017-06-11 170611_split_ut': 300},
         video: 'https://www.youtube.com/watch?v=J9Ubz-neCK8',
         start: 'NA',
         o_site: '17060911',
@@ -1469,8 +1475,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17061218/170616_split.htm',
             'https://o-site.spb.ru/_races/17061218/170617_split.htm'
         ],
-        starters: {'2017-06-13': 416, '2017-06-14': 427, '2017-06-16': 322, '2017-06-17': 380},
-        finishers: {'2017-06-13': 385, '2017-06-14': 427, '2017-06-16': 299, '2017-06-17': 323},
+        starters: {'2017-06-12 170612S_split': 112, '2017-06-12 170612V_split': 58, '2017-06-13': 416, '2017-06-14': 427, '2017-06-16': 322, '2017-06-17': 380},
+        finishers: {'2017-06-12 170612S_split': 111, '2017-06-12 170612V_split': 56, '2017-06-13': 385, '2017-06-14': 427, '2017-06-16': 299, '2017-06-17': 323},
         start: 'YM',
         o_site: '17061218',
         bulletin: 'https://o-site.spb.ru/_races/17061218/17061218_info.pdf',
@@ -1787,6 +1793,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170903/170903_res_10.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170903/170903_split_V.htm', 'https://o-site.spb.ru/_races/170903/170903_split_10.htm'],
+        starters: {'2017-09-03 170903_split_10': 48, '2017-09-03 170903_split_V': 676},
+        finishers: {'2017-09-03 170903_split_10': 43, '2017-09-03 170903_split_V': 593},
         o_site: '170903',
         o_gps: 2767,
         bulletin: 'https://o-site.spb.ru/_races/170903/170903_info3.htm'
@@ -2048,6 +2056,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170924/170924_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/170924/170924_split.htm',
+        starters: 848,
+        finishers: 758,
         video: 'http://northernwind.spb.ru/videosplit/2018/chspb_marathon',
         o_site: '170924',
         orgeo: 5260,
@@ -2641,6 +2651,8 @@ let events2017 = [
         o_reg: 818,
         res: ['https://o-site.spb.ru/_races/171126/171126_res.htm', 'https://o-site.spb.ru/_races/171126/171126_res2.pdf'],
         split: 'https://o-site.spb.ru/_races/171126/171126_split.htm',
+        starters: 1164,
+        finishers: 1039,
         photo: 'https://o-site.spb.ru/_races/171126/171126_photos.rar',
         bulletin: 'https://o-site.spb.ru/_races/171126/171126_info1-3.pdf',
         o_site: '171126',
@@ -2746,6 +2758,8 @@ let events2017 = [
         coord: [59.997898, 30.405464],
         res: ['https://o-site.spb.ru/_races/171217/171217_res.htm', 'https://o-site.spb.ru/_races/171217/171217_res.pdf'],
         split: 'https://o-site.spb.ru/_races/171217/171217_split.htm',
+        starters: 1062,
+        finishers: 915,
         info: 'размещаются в средней общеобразовательной школе № 473 Калининского района по адресу: ул. Верности, д. 28, корп.',
         bulletin: 'https://o-site.spb.ru/_races/171217/171217_info1-3.pdf',
         o_site: '171217',

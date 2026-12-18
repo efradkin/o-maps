@@ -742,6 +742,8 @@ let events2007 = [
             'https://o-site.spb.ru/_races/070610_Spb2/0706spb2_results.zip'
         ],
         split: ['https://o-site.spb.ru/_races/070610_Spb2/070612_splits.htm', 'https://o-site.spb.ru/_races/070610_Spb2/0706spb2_results.zip'],
+        starters: 356,
+        finishers: 285,
         info: 'Самая молодая из Питерских многодневок. Программа: 10 июня - Вечерний Тренировочный полигон. 11 июня - Две спринтерские дистанции (з.н. и выбор). 11 июня - Вечером суперспринтерские OFFroad эстафеты и дискотека. 12 июня - Классическая дистанция и Награждение. Специальные дистанции для детей от 3 до 7 лет. Каждый может выиграть ДжекПот - денежный приз за абсолютное первенство в своей возрастной группе!',
         o_site: '070610_Spb2'
     },
@@ -879,6 +881,8 @@ let events2007 = [
         name: '4-ый этап Кубка Яркого Мира',
         res: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
         split: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
+        starters: 177,
+        finishers: 167,
         start: 'YM_CUP',
         o_site: '070804',
         bulletin: 'https://o-site.spb.ru/_races/070804/07080405_info.htm',
@@ -891,6 +895,8 @@ let events2007 = [
         name: '5-ый этап Кубка Яркого Мира',
         res: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
         split: 'https://o-site.spb.ru/_races/070804/07080405_res.zip',
+        starters: 177,
+        finishers: 167,
         start: 'YM_CUP',
         o_site: '070805',
         bulletin: 'https://o-site.spb.ru/_races/070804/07080405_info.htm',
@@ -1033,6 +1039,8 @@ let events2007 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/070915/070915_res.zip',
         split: 'https://o-site.spb.ru/_races/070915/070915_res.zip',
+        starters: {'2007-09-15 сплит_азим': 38, '2007-09-15 сплит_вет': 115},
+        finishers: {'2007-09-15 сплит_азим': 34, '2007-09-15 сплит_вет': 108},
         o_site: '070915'
     },
     {

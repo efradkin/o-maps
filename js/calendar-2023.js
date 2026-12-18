@@ -305,6 +305,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230219/230212_res_sprint.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/230219/230219_split.htm',
+        starters: 252,
+        finishers: 221,
         video: 'https://www.youtube.com/watch?v=cO2KgOjGuS4',
         o_site: '230219',
         map: 'zerkalny_2002',
@@ -437,8 +439,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/23030405/230305_split_class.htm',
             'https://o-site.spb.ru/_races/23030405/230305_split_estaf.htm'
         ],
-        starters: 287,
-        finishers: 259,
+        starters: {'2023-03-04': 287, '2023-03-05 230305_split_class': 40, '2023-03-05 230305_split_estaf': 246},
+        finishers: {'2023-03-04': 259, '2023-03-05 230305_split_class': 38, '2023-03-05 230305_split_estaf': 239},
         strava: 8657127604,
         o_site: '23030405',
         endDate: '2023-03-05',
@@ -472,6 +474,8 @@ let events2023 = [
         coord: [60.03701, 30.312908],
         res: ['https://orgeo.ru/live/#/24205', 'https://o-site.spb.ru/_races/230308_st/230308_res_of.pdf'],
         split: 'https://o-site.spb.ru/_races/230308_st/230308_split.htm',
+        starters: 1268,
+        finishers: 1158,
         o_site: '230308_st',
         orgeo: 24205,
         orgeo_live: true,
@@ -743,6 +747,8 @@ let events2023 = [
         o_reg: 1508,
         res: ['https://orgeo.ru/live/#/28147', 'https://o-site.spb.ru/_races/230416/230416_of_res3.pdf'],
         split: 'https://o-site.spb.ru/_races/230416/230416_split.htm',
+        starters: 450,
+        finishers: 427,
         info: 'Открытие летнего сезона Федерации спортивного ориентирования Санкт-Петербурга. Официальный старт с присвоением разрядов',
         o_site: '230416',
         bulletin: 'https://o-site.spb.ru/_races/230416/230416_info3.pdf',
@@ -812,6 +818,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230423/230423_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/230423/230422_split.htm', 'https://o-site.spb.ru/_races/230423/230423_split.htm'],
+        starters: {'2023-04-22': 598, '2023-04-23': 921},
+        finishers: {'2023-04-22': 571, '2023-04-23': 876},
         info: 'Внимание! Изменилось место проведения!',
         video: [
             'https://www.youtube.com/watch?v=lfOejh6_0dQ',
@@ -947,6 +955,8 @@ let events2023 = [
         name: 'Яркий Кубок',
         res: ['https://o-site.spb.ru/_races/230501/230501_res_official.pdf', 'https://o-site.spb.ru/_races/230501/230501_res_predv.htm'],
         split: 'https://o-site.spb.ru/_races/230501/230501_split.htm',
+        starters: 219,
+        finishers: 197,
         info: 'Официальные соревнования с выполнением разрядов.',
         o_site: '230501',
         orgeo: 28287,
@@ -1067,6 +1077,8 @@ let events2023 = [
         o_reg: 1523,
         res: ['https://o-site.spb.ru/_races/230509/Res_230509.htm', 'https://o-site.spb.ru/_races/230509/Res_of_230509.pdf'],
         split: 'https://o-site.spb.ru/_races/230509/Split_230509.htm',
+        starters: 477,
+        finishers: 441,
         video: 'https://www.youtube.com/watch?v=3tC8yAoq-2Y',
         o_site: '230509',
         bulletin: 'https://o-site.spb.ru/_races/230509/Info_230509.pdf',
@@ -1156,6 +1168,8 @@ let events2023 = [
         bulletin: 'https://o-site.spb.ru/_races/230513/230514_IB.pdf',
         res: ['https://o-site.spb.ru/_races/230513/230514_off_rez.pdf', 'https://o-site.spb.ru/_races/230513/230514_pred_rez.htm'],
         split: 'https://o-site.spb.ru/_races/230513/220424_split.htm',
+        starters: 480,
+        finishers: 328,
         map: 'pushkin_babolovsky_2019',
         o_gps: 16113,
         owner: 'EGRV_EGR'
@@ -1263,6 +1277,8 @@ let events2023 = [
         bulletin: ['https://o-site.spb.ru/_races/230520_kolpino/Info1.pdf','http://o-site.spb.ru/_races/230520_kolpino/Tehinfo.pdf'],
         res: 'https://o-site.spb.ru/_races/230520_kolpino/230520_rez.htm',
         split: 'https://o-site.spb.ru/_races/230520_kolpino/230520_split.htm',
+        starters: 169,
+        finishers: 146,
         map: 'kolpino_chuhonka_2020'
     },
     {
@@ -1783,6 +1799,8 @@ let events2023 = [
         o_site: 'br_2023',
         bulletin: 'https://o-site.spb.ru/_races/br_2023/230709_info.pdf',
         split: ['https://o-site.spb.ru/_races/br_2023/230709_orient.htm', 'https://o-site.spb.ru/_races/br_2023/230709_rogaine.htm'],
+        starters: {'2023-07-09 230709_orient': 66, '2023-07-09 230709_rogaine': 94},
+        finishers: {'2023-07-09 230709_orient': 58, '2023-07-09 230709_rogaine': 94},
         o_gps: {
             'Средняя': 16752,
             'Рогейн': 16755
@@ -2313,6 +2331,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230916_zg_relay/res2.htm'
         ],
         split: ['https://o-site.spb.ru/_races/230916_zg_relay/split2.htm', 'https://o-site.spb.ru/_races/230916_zg_relay/split1.htm'],
+        starters: {'2023-09-16 split1': 134, '2023-09-16 split2': 104},
+        finishers: {'2023-09-16 split1': 132, '2023-09-16 split2': 95},
         photo: 'http://vk.com/album-220245153_299049860',
         info: 'Новая клубная эстафета «Змей Горыныч» Организаторы эстафеты: клуб "Кузьмолово" и АНО "ОПОРА СО СПб и ЛО "Импульс"". Мероприятие проходит при поддержке Движения Первых и СФСО Санкт-Петербурга.',
         o_site: '230916_zg_relay',
@@ -2362,6 +2382,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm',
             'https://o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm'
         ],
+        starters: {'2023-09-16 230916_split_open': 52, '2023-09-16 Split_16.09.23': 52, '2023-09-17 230917_split_open': 51, '2023-09-17 Split_17.09.23': 44},
+        finishers: {'2023-09-16 230916_split_open': 29, '2023-09-16 Split_16.09.23': 38, '2023-09-17 230917_split_open': 42, '2023-09-17 Split_17.09.23': 37},
         o_site: '230916_gl',
         bulletin: 'https://o-site.spb.ru/_races/230916_gl/Info_16170923_gl.pdf'
     },
@@ -2446,8 +2468,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230925/230923_split.htm',
             'https://o-site.spb.ru/_races/230925/230925_split.htm'
         ],
-        starters: {'2023-09-23': 234, '2023-09-25': 177},
-        finishers: {'2023-09-23': 218, '2023-09-25': 158},
+        starters: {'2023-09-22': 193, '2023-09-23': 234, '2023-09-25': 177},
+        finishers: {'2023-09-22': 150, '2023-09-23': 218, '2023-09-25': 158},
         info: '25 сентября - спринт. Старт в 10.30',
         o_site: '230925',
         o_gps: {
@@ -2485,6 +2507,8 @@ let events2023 = [
         name: 'Золотые кольца',
         res: 'https://o-site.spb.ru/_races/230923/20230923SV_results.pdf',
         split: ['https://o-site.spb.ru/_races/230923/230923SV_split.htm', 'https://o-site.spb.ru/_races/230923/230923TT_split.htm'],
+        starters: {'2023-09-23 230923SV_split': 56, '2023-09-23 230923TT_split': 34},
+        finishers: {'2023-09-23 230923SV_split': 56, '2023-09-23 230923TT_split': 24},
         info: 'Традиционные соревнования семейных пар - командные соревнования с раздельным выбором После них - тренировка "Техника и Тактика".',
         start: 'WEDDING',
         o_site: '230923',
@@ -2601,6 +2625,8 @@ let events2023 = [
         o_reg: 1553,
         res: ['https://orgeo.ru/live/#/30917', 'https://o-site.spb.ru/_races/231001/231001-resof.pdf'],
         split: 'https://o-site.spb.ru/_races/231001/231001_split.htm',
+        starters: 894,
+        finishers: 829,
         o_gps: 17437,
         info: 'Проходит при поддержке: ДОЛ "Зарница", ГУП "Горэлектротранс"',
         o_site: '231001',
@@ -3089,6 +3115,8 @@ let events2023 = [
         o_reg: 1568,
         res: ['https://o-site.spb.ru/_races/231029/Res1_231029.htm', 'https://o-site.spb.ru/_races/231029/Res_of_231029.pdf'],
         split: 'https://o-site.spb.ru/_races/231029/Split1_231029.htm',
+        starters: 443,
+        finishers: 407,
         info: 'Официальный старт, включённый в календарь физкультурно-спортивных мероприятий Санкт-Петербурга, с выполнением массовых разрядов',
         strava: 10124307608,
         o_site: '231029',
@@ -3146,6 +3174,8 @@ let events2023 = [
         o_reg: 1570,
         res: ['https://o-site.spb.ru/_races/231104_OM/Res_OM_231104.htm', 'https://o-site.spb.ru/_races/231104_OM/Res_of_231104.pdf'],
         split: 'https://o-site.spb.ru/_races/231104_OM/Split_OM_231104.htm',
+        starters: 240,
+        finishers: 195,
         info: 'Традиционные праздничные соревнования КСО "Азимут"',
         strava: 10157953030,
         video: ['https://www.youtube.com/watch?v=4-RZFClk0FY','https://www.youtube.com/watch?v=oUmx_E2DtAA'],
@@ -3271,6 +3301,8 @@ let events2023 = [
         bulletin: 'https://o-site.spb.ru/_races/231112_LO/231112_info-2.pdf',
         res: ['https://o-site.spb.ru/_races/231112_LO/231112_res.pdf', 'https://o-site.spb.ru/_races/231112_LO/231112_res.htm'],
         split: 'https://o-site.spb.ru/_races/231112_LO/231112_split.htm',
+        starters: 424,
+        finishers: 376,
         strava: 10204714151,
         reskeep: 627,
         map: 'petjajarvy_2024',
@@ -3457,6 +3489,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/231126_st/231126_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/231126_st/231126_split.htm',
+        starters: 1557,
+        finishers: 1245,
         photo: 'http://vk.com/album-154221178_299675518',
         info: '26 ноября в парке Сосновка (Санкт-Петербург) пройдут соревнования "Снежная тропа" в дисциплине "кросс-выбор" (с первым заданным КП).',
         video: ['http://tvspb.ru/programs/stories/3199531','https://www.youtube.com/watch?v=swrcvd4uRvo'],
@@ -3542,6 +3576,8 @@ let events2023 = [
         endReg: '2023-12-11 16:00',
         res: ['https://o-site.spb.ru/_races/231212_labirint/231212_rez.htm', 'https://o-site.spb.ru/_races/231212_labirint/231212_ofrez.pdf'],
         split: 'https://o-site.spb.ru/_races/231212_labirint/231212_split.htm',
+        starters: 203,
+        finishers: 120,
         info: 'Физкультурноe мероприятие «Соревнования Колпинского района Санкт-Петербурга по спортивному ориентированию (лабиринт), посвященные Дню Героев Отечества» К участию в Мероприятии допускаются сборные команды образовательных организаций, учреждений дополнительного образования детей, туристских и спортивных клубов Колпинского района Санкт-Петербурга. Число участников от одной организации не ограничено.',
         o_site: '231212_labirint',
         bulletin: 'https://o-site.spb.ru/_races/231212_labirint/231212_inf_bul.pdf'
@@ -3603,6 +3639,8 @@ let events2023 = [
         bulletin: 'https://o-site.spb.ru/_races/231224_OS/231224_info2.pdf',
         res: ['https://o-site.spb.ru/_races/231224_OS/231224_ofres.pdf', 'https://o-site.spb.ru/_races/231224_OS/231224_res.htm'],
         split: 'https://o-site.spb.ru/_races/231224_OS/231224_split.htm',
+        starters: 225,
+        finishers: 213,
         o_gps: 17963
     },
     {

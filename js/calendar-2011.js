@@ -533,6 +533,8 @@ let events2011 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2011-1/ba2011s.html',
             'https://www.bikeadventure.ru/upload/files/arhiv-2011-1/ba2011i.html'
         ],
+        starters: 130,
+        finishers: 130,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=5',
     },
     {
@@ -1273,6 +1275,8 @@ let events2011 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2011-2/bal2011s.html',
             'https://www.bikeadventure.ru/upload/files/arhiv-2011-2/bal2011i.html'
         ],
+        starters: 150,
+        finishers: 150,
     },
     {
         id: 'SPB_20111002_1',

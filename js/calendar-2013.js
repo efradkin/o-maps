@@ -1088,7 +1088,9 @@ let events2013 = [
         start: 'CUP_110',
         o_site: '130606',
         bulletin: 'https://o-site.spb.ru/_races/130606/130606_info.pdf',
-        split: ['http://www.o-site.spb.ru/_races/130606/130418_res.htm', 'https://o-site.spb.ru/_races/130606/130606_res.htm']
+        split: ['http://www.o-site.spb.ru/_races/130606/130418_res.htm', 'https://o-site.spb.ru/_races/130606/130606_res.htm'],
+        starters: {'2013-06-06 130418_res': 93, '2013-06-06 130606_res': 59},
+        finishers: {'2013-06-06 130418_res': 84, '2013-06-06 130606_res': 51}
     },
     {
         id: 'SPB_20130608_1',
