@@ -9,6 +9,8 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # Предел всей выкладки, минут (по умолчанию и максимум у GitHub — 360).
+    timeout-minutes: 360
 
     steps:
       - name: Get latest code
@@ -35,6 +37,9 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./
           server-dir: /public_html/
+          # Таймаут одной операции FTP, мс (по умолчанию 30000). Большие выкладки
+          # (тысячи файлов, например data/results) обрывались по таймауту.
+          timeout: 600000
           exclude: |
             **/.git*
             **/.git*/**
