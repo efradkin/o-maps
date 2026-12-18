@@ -27,8 +27,30 @@ sync_results.py — ссылки на результаты и сплиты в з
    live/#/41230/2, или по псевдониму: event/blacksea2025) скачивает
    онлайн-результаты каждого дня — JSON трансляции (результаты и сплиты) и
    Excel-выгрузку — в external/results/orgeo.ru/<номер события>/<день>_<дата>.json
-   и .xlsx (дата — из программы на странице события; если её там нет, имя без
-   даты). В календарь ссылки orgeo не пишутся: страница события и так в записи.
+   и .xlsx или .csv (дата — из программы на странице события; если её там нет, имя без
+   даты).
+   JSON дня — ПОЛНЫЙ протокол (с 18.12.2026). Ответ
+   online/finish/<N>?s=<день>&d=top_mans&api=json — это «лучшие»: в каждой группе
+   не больше 16 участников (так orgeo строит общую страницу Live). Отдельной
+   пометки о неполноте в нём нет, признак — только "dist": "top_mans" и
+   "finish" в виде {группа: [участники]}. Поэтому top_mans нужен лишь для списка
+   групп, а все участники со сплитами (поле spl) берутся запросом
+   online/finish/<N>?s=<день>&d=<группа>&dist_names=["Г1","Г2",…]&api=json (так
+   Live загружает страницу группы); ответ: "dist": "<первая группа>", "finish":
+   [все участники перечисленных групп]. Длинный список групп делится на части
+   (ORGEO_FULL_QUERY), части склеиваются в один JSON. Файл сохраняется под
+   прежним адресом top_mans в описи (поле full: true), формат — "orgeo-json",
+   как раньше. Если полный протокол не получен, файл дня не меняется (ошибка в
+   описи, повтор в следующий раз). Скачанные раньше файлы top_mans перекачиваются
+   один раз (по "dist": "top_mans" в файле), даже у старых событий.
+   Проверено на событии 42437 (13.04.2025): top_mans — 223 участника, полный —
+   327 (OPEN: 16 и 42), как на вкладке «Участники» и в выгрузке.
+   Выгрузка excel_finish у orgeo на деле бывает CSV (cp1251, «;»). Она тоже полная,
+   с колонкой «Сплиты» (как spl), и сохраняется как <день>_<дата>.csv (раньше
+   отбрасывалась как «не Excel»; такие дни перекачиваются один раз,
+   ORGEO_XLS_VERSION). По сравнению с JSON в CSV нет года рождения, кода статуса и
+   времени снятых, зато есть шапка протокола (название, место, дата). Запасная
+   копия на случай, если orgeo изменит запрос полного протокола. В календарь ссылки orgeo не пишутся: страница события и так в записи.
    Если на странице события есть вкладка «Live» (orgeo.ru/live/#/…) или в
    JSON дня есть финишировавшие участники, в запись пишется orgeo_live (см.
    ниже). Для этого страницы событий orgeo читаются и у будущих стартов
@@ -1442,6 +1464,12 @@ def orgeo_refs(url):
     return list(dict.fromkeys(out))
 ORGEO_ONLINE = 'https://orgeo.ru/online/finish/%d?s=%d&d=top_mans&api=json'
 ORGEO_EXCEL = 'https://orgeo.ru/event/export?event_id=%d&sub_id=%d&format=excel_finish'
+# Полный протокол дня: ответ top_mans («лучшие», не больше 16 в группе) даёт только список групп,
+# а все участники со сплитами приходят по запросу групп списком (как во вкладке Live при входе в группу):
+# d=<группа>&dist_names=["Г1","Г2",…] -> "finish": [все участники этих групп], "dist": "<группа из d>".
+ORGEO_FULL = 'https://orgeo.ru/online/finish/%d?s=%d&d=%s&dist_names=%s&api=json'
+ORGEO_XLS_VERSION = 2           # выгрузки, отброшенные прежде как «не Excel» (CSV), перекачиваются один раз
+ORGEO_FULL_QUERY = 3000         # длина закодированного списка групп в одном запросе; больше — несколько запросов
 ORGEO_MAX_DAYS = 10             # без программы события — дни подряд до первого пустого, не больше
 ORGEO_DAY = re.compile(r'(\d{2})\.(\d{2})\.(\d{4})\s*\(\s*[А-Яа-яЁё]{2}\s*\)\s*(?:\d{1,2}:\d{2})?\s*[-–—]\s*(.+)')
 
@@ -1479,6 +1507,50 @@ def orgeo_parse(data):
             days[d] = days.get(d, 0) + 1
     return dict(entries=len(people), finished=len(done), with_splits=sum(1 for p in done if p.get('spl')),
                 relay=bool(obj.get('is_relay')), updated=sorted(days, key=lambda x: -days[x]))
+
+
+def orgeo_dists(data):
+    """Группы в JSON трансляции orgeo (ключи «finish» у top_mans, иначе поле dist участников) по порядку."""
+    try:
+        obj = json.loads(decode(data))
+    except ValueError:
+        return []
+    fin = obj.get('finish') if isinstance(obj, dict) else None
+    if isinstance(fin, dict):
+        return [str(k) for k in fin]
+    if isinstance(fin, list):
+        return list(dict.fromkeys(str(p.get('dist')) for p in fin if isinstance(p, dict) and p.get('dist')))
+    return []
+
+
+def orgeo_is_top(data):
+    """JSON трансляции orgeo — «лучшие» (d=top_mans, не больше 16 в группе), а не полный протокол."""
+    try:
+        obj = json.loads(decode(data))
+    except ValueError:
+        return False
+    return isinstance(obj, dict) and obj.get('dist') == 'top_mans'
+
+
+def orgeo_full_urls(n, s, dists):
+    """Адреса полного протокола дня: группы списком в dist_names, длинный список — частями."""
+    q = lambda x: urllib.parse.quote(x, safe='')
+    parts, cur = [], []
+    for d in dists:
+        if cur and len(q(json.dumps(cur + [d], ensure_ascii=False, separators=(",", ":")))) > ORGEO_FULL_QUERY:
+            parts.append(cur)
+            cur = []
+        cur.append(d)
+    if cur:
+        parts.append(cur)
+    return [ORGEO_FULL % (n, s, q(p[0]), q(json.dumps(p, ensure_ascii=False, separators=(",", ":")))) for p in parts]
+
+
+def orgeo_csv(data):
+    """Выгрузка orgeo в CSV: строки с «;», в шапке таблицы «Группа» и «Результат»."""
+    text = decode(data[:20000])
+    rows = [x for x in text.splitlines()[:40] if x.count(';') >= 5]
+    return len(rows) >= 2 and any(re.search(r'Групп', x) and re.search(r'Результат', x) for x in rows)
 
 
 def url_years(url):
@@ -2597,6 +2669,16 @@ class Job:
                 self.a.retry_errors or days_since(e.get('checked')) >= ERROR_TTL
         if e.get('path') and not self.store.has(e['path']):
             return True
+        if e.get('kind') == 'other' and not e.get('path') and 'не Excel' in str(e.get('why', '')) \
+                and (e.get('xv') or 0) < ORGEO_XLS_VERSION:
+            return True             # CSV-выгрузка раньше не сохранялась — скачать один раз
+        if e.get('fmt') == 'orgeo-json' and e.get('path') and not e.get('full'):
+            try:
+                with open(self.store.abs(e['path']), 'rb') as f:
+                    if orgeo_is_top(f.read()):
+                        return True         # скачан прежде «лучших» (top_mans) — перекачать один раз полностью
+            except OSError:
+                return True
         if self.a.no_refresh or day is None:
             return False
         if self.today < day + dt.timedelta(days=HOT_EVENT_DAYS):
@@ -2696,7 +2778,7 @@ class Job:
                 jurl, xurl = ORGEO_ONLINE % (n, s), ORGEO_EXCEL % (n, s)
                 je = self.store.files.get(ukey(jurl))
                 if self.orgeo_due(ukey(jurl), day):
-                    got = self.net.get(jurl)
+                    got = self.orgeo_get(n, s)
                     out.append((n, s, got))
                     if got.ok:
                         info = orgeo_parse(got.data)
@@ -2728,6 +2810,41 @@ class Job:
             self.orgeo_assign(n, recs, prog_days)
         self.store.save()
 
+    def orgeo_get(self, n, s):
+        """Полный протокол дня s события n: top_mans (список групп), затем все участники групп
+        (orgeo_full_urls). Ответ — под адресом top_mans (ключ описи прежний). Несколько частей
+        склеиваются в один JSON: шапка первой части, «finish» — все участники по порядку. Если полный
+        протокол не получен, ответ — ошибка (top_mans протоколом не сохраняется)."""
+        jurl = ORGEO_ONLINE % (n, s)
+        top = self.net.get(jurl)
+        if not top.ok:
+            return top
+        dists = orgeo_dists(top.data)
+        if not dists:
+            return top                      # участников нет — сохранять нечего, хватит top_mans
+        objs = []
+        for u in orgeo_full_urls(n, s, dists):
+            r = self.net.get(u)
+            if not r.ok:
+                return Resp(jurl, status=r.status, error='полный протокол: %s' % (r.error or 'HTTP %s' % r.status))
+            try:
+                obj = json.loads(decode(r.data))
+            except ValueError:
+                obj = None
+            if not isinstance(obj, dict) or not isinstance(obj.get('finish'), list):
+                return Resp(jurl, error='полный протокол: ответ orgeo не похож на JSON групп')
+            objs.append((obj, r.data))
+        if len(objs) == 1:
+            data = objs[0][1]
+        else:
+            head = objs[0][0]
+            head['finish'] = [p for o, _ in objs for p in o['finish']]
+            data = json.dumps(head, ensure_ascii=False).encode('utf-8')
+        full, short = orgeo_parse(data), orgeo_parse(top.data)
+        if not full or (short and full['entries'] < short['entries']):
+            return Resp(jurl, error='полный протокол: участников меньше, чем в top_mans')
+        return Resp(jurl, status=200, data=data)
+
     def orgeo_keep(self, n, s, r):
         """Ответ orgeo -> файл в хранилище и запись описи. s < 0 — Excel-выгрузка дня -s."""
         excel = s < 0
@@ -2747,14 +2864,15 @@ class Job:
             return
         if excel:
             kind = sniff(r.data)
-            if kind not in ('xlsx', 'ole'):
-                e.update(kind='other', why='выгрузка orgeo — не Excel (%s)' % kind)
+            # «Excel»-выгрузка orgeo бывает и CSV (cp1251, «;»): тоже полный протокол со сплитами
+            ext = {'xlsx': 'xlsx', 'ole': 'xls'}.get(kind) or ('csv' if kind == 'text' and orgeo_csv(r.data) else '')
+            if not ext:
+                e.update(kind='other', why='выгрузка orgeo — не Excel и не CSV (%s)' % kind, xv=ORGEO_XLS_VERSION)
                 self.store.files[k] = e
                 self.store.dirty += 1
                 return
-            v = analyse(r.data, 'x.' + ('xlsx' if kind == 'xlsx' else 'xls'))
-            e.update(kind=v['kind'], fmt=v['fmt'], conf=v['conf'], why=v['why'], rows=v['n'],
-                     ext='xlsx' if kind == 'xlsx' else 'xls')
+            v = analyse(r.data, 'x.' + ext)
+            e.update(kind=v['kind'], fmt=v['fmt'], conf=v['conf'], why=v['why'], rows=v['n'], ext=ext)
         else:
             info = orgeo_parse(r.data)
             if info is None:
@@ -2767,9 +2885,12 @@ class Job:
                 self.store.files[k] = e
                 self.store.dirty += 1
                 return
+            full = not orgeo_is_top(r.data)
             e.update(kind='mixed' if info['with_splits'] else 'res', fmt='orgeo-json', conf='high', ext='json',
-                     why='orgeo: участников %d, финишировали %d, со сплитами %d%s' % (
+                     why='orgeo: %s, участников %d, финишировали %d, со сплитами %d%s' % (
+                         'полный протокол' if full else 'только лучшие (top_mans)',
                          info['entries'], info['finished'], info['with_splits'], ', эстафета' if info['relay'] else ''),
+                     full=full,
                      rows=info['finished'], relay=info['relay'], updated=info['updated'],
                      with_splits=info['with_splits'])
         sha = hashlib.sha256(r.data).hexdigest()
