@@ -12,11 +12,15 @@ let events2027 = [
         id: 'SPB_20270110_1',
         date: '2027-01-10',
         place: 'Кировск',
+        orgeo: 57639,
+        orgeo_live: true,
         name: 'Рождественские старты, ЧиП ЛО',
         start: 'LO_CHAMP',
         type: 'SKI',
         fmt: 'спринт',
-        owner: 'SFSO_SPB'
+        coord: [59.899872, 31.009554],
+        owner: 'SFSO_SPB',
+        endReg: '2027-01-07 23:55'
     },
     {
         id: 'SPB_20270116_1',
