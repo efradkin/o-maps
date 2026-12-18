@@ -1,0 +1,161 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20230819_1",
+"date":"2023-08-19",
+"endDate":"2023-08-20",
+"name":"HARD ADVENTURE RACE",
+"res":[
+{"source":"http://hardrogaine.ru/HARD_ADVENTURE_RACE_results.htm","local":"hardrogaine.ru/HARD_ADVENTURE_RACE_results.htm","sha256":"f877604785fe10e7","parser":"sfr","converter":2,"software":"SFR","title":"HARD ROGAINE | ROCK и HARD ADVENTURE RACE, 19-20.08.2023. Протокол результатов.",
+"classes":[
+{"name":"6ч Вело Ж","results":[
+{"last":"Бессонова","first":"Юлия","team":"лично","bib":"236","status":"OK","place":1,"time":21634},
+{"last":"Золотых","first":"Екатерина","team":"GoldTeam","bib":"218","status":"OK","place":2,"time":20836,"invalid":"место 2 при результате лучше, чем у предыдущего"},
+{"last":"Кононова","first":"Ульяна","team":"Relax","bib":"219","status":"OK","place":3,"time":22015},
+{"last":"Милейко","first":"Жанна","team":"лично","bib":"217","status":"OK","place":4,"time":20906,"invalid":"место 4 при результате лучше, чем у предыдущего"}
+]},
+{"name":"6ч Вело М","results":[
+{"last":"Горев","first":"Кирилл","team":"Спортивная Линия","bib":"235","status":"OK","place":1,"time":21475},
+{"last":"Соломка","first":"Михаил","team":"лично","bib":"225","status":"OK","place":2,"time":21244,"invalid":"место 2 при результате лучше, чем у предыдущего"},
+{"last":"Дворкин","first":"Александр","team":"лично","bib":"223","status":"OK","place":3,"time":21302},
+{"last":"Беляев","first":"СЕРГЕЙ","team":"Топ-пойнт","bib":"270","status":"OK","place":4,"time":21453},
+{"last":"Дешко","first":"Валерий","team":"Азимут","bib":"232","status":"OK","place":5,"time":21147,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Дементьев","first":"Павел","team":"Ёжики","bib":"111","status":"OK","place":6,"time":21061,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"Германенко","first":"Денис","team":"лично","bib":"228","status":"OK","place":7,"time":21430},
+{"last":"Золотых","first":"Андрей","team":"GoldTeam","bib":"231","status":"OK","place":8,"time":20977,"invalid":"место 8 при результате лучше, чем у предыдущего"},
+{"last":"Балясников","first":"Евгений","team":"ЖЭС-64","bib":"233","status":"OK","place":9,"time":21223},
+{"last":"Алексеев","first":"Андрей","team":"ЖЭС-64","bib":"234","status":"OK","place":10,"time":21375},
+{"last":"Койбагаров","first":"Фёдор","team":"лично","bib":"224","status":"OK","place":11,"time":21088,"invalid":"место 11 при результате лучше, чем у предыдущего"},
+{"last":"Плясов","first":"Александр","team":"лично","bib":"229","status":"OK","place":12,"time":21274},
+{"last":"Корепанов","first":"АНДРЕЙ","team":"лично","bib":"274","status":"OK","place":13,"time":21347},
+{"last":"Тякин","first":"Руслан","team":"Dикие","bib":"230","status":"OK","place":14,"time":19395,"invalid":"место 14 при результате лучше, чем у предыдущего"},
+{"last":"Утехин","first":"Николай","team":"лично","bib":"220","status":"OK","place":15,"time":20922},
+{"last":"Воронин","first":"Павел","team":"лично","bib":"222","status":"OK","place":16,"time":21199},
+{"last":"Поповецкий","first":"Максим","team":"лично","bib":"221","status":"OK","place":17,"time":21970},
+{"last":"Федоров","first":"Сергей","team":"лично","bib":"227","status":"OK","place":18,"time":20973,"invalid":"место 18 при результате лучше, чем у предыдущего"},
+{"last":"Голяшов","first":"Виктор","team":"лично","bib":"226","status":"OK","place":19,"time":18129,"invalid":"место 19 при результате лучше, чем у предыдущего"}
+]},
+{"name":"6ч Вело МЖ","results":[
+{"last":"Илларионова Екатерина","first":"Полубояринов Антон","team":"БЭСкарго","bib":"241","status":"OK","place":1,"time":21374},
+{"last":"Варфоломеев Сергей","first":"Хантулева Ольга","team":"ЛСУ","bib":"243","status":"OK","place":2,"time":21814},
+{"last":"Умницына Елена","first":"Умницын Михаил","team":"Вместе 20","bib":"242","status":"OK","place":3,"time":21776,"invalid":"место 3 при результате лучше, чем у предыдущего"},
+{"last":"Прохорова Екатерина","first":"Рогушкин Кирилл","team":"лично","bib":"238","status":"OK","place":4,"time":21506,"invalid":"место 4 при результате лучше, чем у предыдущего"},
+{"last":"Иванов Юрий","first":"Иванова Ирина","team":"Банда в баффах","bib":"240","status":"OK","place":5,"time":21253,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Захаров Валерий","first":"Кузнецова Мария","team":"GaryTreker","bib":"239","status":"OK","place":6,"time":21525},
+{"last":"Рождественский Павел","first":"Рождественская Екатерина","team":"лично","bib":"237","status":"DNS"}
+]},
+{"name":"8ч Бег Ж","results":[
+{"last":"Белоусова","first":"ЕЛЕНА","team":"лично","bib":"269","status":"OK","place":1,"time":28335},
+{"last":"Магина","first":"Александра","team":"Dикие","bib":"247","status":"OK","place":2,"time":28583},
+{"last":"Дмитренко","first":"Надежда","team":"НВ","bib":"248","status":"OK","place":3,"time":28539,"invalid":"место 3 при результате лучше, чем у предыдущего"},
+{"last":"Орлова","first":"Елена","team":"лично","bib":"244","status":"OK","place":4,"time":27992,"invalid":"место 4 при результате лучше, чем у предыдущего"},
+{"last":"Кизиляева","first":"Екатерина","team":"ШСК ГБОУ школы 98","bib":"250","status":"OK","place":5,"time":28212},
+{"last":"Кирсанова","first":"Юлия","team":"лично","bib":"246","status":"OK","place":6,"time":27850,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"Зрянина","first":"Надежда","team":"лично","bib":"245","status":"OK","place":7,"time":27854},
+{"last":"Носырева","first":"Александра","team":"Отряд","bib":"249","status":"OK","place":8,"time":28755}
+]},
+{"name":"8ч Бег М","results":[
+{"last":"Малышев","first":"Владислав","team":"Hard Run Club","bib":"255","status":"OK","place":1,"time":27306},
+{"last":"Якушев","first":"АНТОН","team":"лично","bib":"275","status":"OK","place":2,"time":28812},
+{"last":"Кожинов","first":"Антон","team":"лично","bib":"251","status":"OK","place":3,"time":29139},
+{"last":"Кутищев","first":"АЛЕКСАНДР","team":"лично","bib":"272","status":"OK","place":4,"time":29074,"invalid":"место 4 при результате лучше, чем у предыдущего"},
+{"last":"Новиков","first":"ПАВЕЛ","team":"лично","bib":"273","status":"OK","place":5,"time":28602,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Елисеев","first":"Алексей","team":"Dикие","bib":"254","status":"OK","place":6,"time":28490,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"Пономарев","first":"Артем","team":"Dикие","bib":"252","status":"OK","place":7,"time":28573},
+{"last":"Чернета","first":"Евгений","team":"Dикие","bib":"253","status":"OK","place":8,"time":28577},
+{"last":"Русаков","first":"Сергей","team":"Азимут","bib":"256","status":"OK","place":9,"time":28195,"invalid":"место 9 при результате лучше, чем у предыдущего"},
+{"last":"Николаев","first":"Михаил","team":"Пешеход","bib":"258","status":"OK","place":10,"time":25922,"invalid":"место 10 при результате лучше, чем у предыдущего"},
+{"last":"Головин","first":"Дмитрий","team":"ИП Головин","bib":"257","status":"OK","place":11,"time":28754}
+]},
+{"name":"8ч Бег МЖ","results":[
+{"last":"Иванова Марина","first":"Махов Александр","team":"Come on swimrun","bib":"261","status":"OK","place":1,"time":28790},
+{"last":"Славинский Валерий","first":"Олифир Маргарита","team":"SATUREAL","bib":"263","status":"OK","place":2,"time":28379,"invalid":"место 2 при результате лучше, чем у предыдущего"},
+{"last":"Маликов Игорь","first":"Воронюк Марина","team":"White Wolves","bib":"265","status":"OK","place":3,"time":27703,"invalid":"место 3 при результате лучше, чем у предыдущего"},
+{"last":"Самойленко Елена","first":"Подъяпольский Вячеслав","team":"TravelRun","bib":"264","status":"OK","place":4,"time":27701,"invalid":"место 4 при результате лучше, чем у предыдущего"},
+{"last":"Данилова Алена","first":"Харитонов Андрей","team":"Москва СЗАО, лично","bib":"260","status":"OK","place":5,"time":28212},
+{"last":"Дворщенко Святослав","first":"Николаева Алина","team":"Отряд","bib":"267","status":"OK","place":6,"time":27124,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"Назарова Татьяна","first":"Леднев Андрей","team":"Северный отряд","bib":"268","status":"OK","place":7,"time":27376},
+{"last":"Катина Людмила","first":"Тараненко Юрий","team":"лично","bib":"259","status":"OK","place":8,"time":24834,"invalid":"место 8 при результате лучше, чем у предыдущего"},
+{"last":"Каштанов Максим","first":"Каштанова Анна","team":"ptz, Петрозаводск","bib":"262","status":"OK","place":9,"time":16758,"invalid":"место 9 при результате лучше, чем у предыдущего"},
+{"last":"Еловских Татьяна","first":"Пудрань Павел","team":"Отряд","bib":"266","status":"OK","place":10,"time":27929}
+]},
+{"name":"HAR | Light Ж","results":[
+{"last":"Пилосьян","first":"Ирина","team":"лично","bib":"201","status":"OK","place":1,"time":26830},
+{"last":"Судакова","first":"Анна","team":"О-соло-вевшая","bib":"202","status":"OK","place":2,"time":26846}
+]},
+{"name":"HAR | Light М","results":[
+{"last":"Кулыгин","first":"Александр","team":"White Wolves","bib":"208","status":"OK","place":1,"time":32340},
+{"last":"Глебов Сергей","first":"Шелковников Денис","team":"Alko-Stop","bib":"206","status":"OK","place":2,"time":32106,"invalid":"место 2 при результате лучше, чем у предыдущего"},
+{"last":"Пономарев","first":"Алексей","team":"лично","bib":"205","status":"OK","place":3,"time":33171},
+{"last":"Таширев","first":"Денис","team":"лично","bib":"204","status":"OK","place":4,"time":32704,"invalid":"место 4 при результате лучше, чем у предыдущего"},
+{"last":"Степанов","first":"Иван","team":"лично","bib":"203","status":"OK","place":5,"time":31173,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Рекунов","first":"Алексей","team":"Paparun","bib":"207","status":"OK","place":6,"time":31661},
+{"last":"Коваленко","first":"НИКОЛАЙ","team":"лично","bib":"271","status":"OK","place":7,"time":29872,"invalid":"место 7 при результате лучше, чем у предыдущего"},
+{"last":"Мясников","first":"Александр","team":"лично","bib":"106","status":"OK","place":8,"time":27908,"invalid":"место 8 при результате лучше, чем у предыдущего"}
+]},
+{"name":"HAR | Light МЖ","results":[
+{"last":"Иванов Олег","first":"Яснева Ольга","team":"OxyGen","bib":"212","status":"OK","place":1,"time":32298},
+{"last":"Муравник Екатерина","first":"Муравник Дмитрий","team":"Лемур","bib":"214","status":"OK","place":2,"time":31933,"invalid":"место 2 при результате лучше, чем у предыдущего"},
+{"last":"Попов Антон","first":"Умницына Ирина","team":"Акуна матата","bib":"213","status":"OK","place":3,"time":32729},
+{"last":"Максимов Антон","first":"Дульнева Ольга","team":"Нарасслабоне","bib":"215","status":"OK","place":4,"time":31186,"invalid":"место 4 при результате лучше, чем у предыдущего"},
+{"last":"Кафтанников Николай","first":"Матвеева Мария","team":"Пончики 3х9, Москва ЮЗАО","bib":"216","status":"OK","place":5,"time":31070,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Ершов Александр","first":"Барч Мария","team":"lazy monkeys","bib":"211","status":"OK","place":6,"time":29799,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"Рейх Елизавета","first":"Цивенко Леонид","team":"лично","bib":"210","status":"OK","place":7,"time":19800,"invalid":"место 7 при результате лучше, чем у предыдущего"}
+]},
+{"name":"HAR Ж","results":[
+{"last":"Мироновская","first":"Мария","team":"лично","bib":"1022","status":"OK","place":1,"time":85365},
+{"last":"Тихомирова","first":"Юлия","team":"лично","bib":"1021","status":"OK","place":1,"time":85366},
+{"last":"Марченко","first":"Мария","team":"лично","bib":"1011","status":"MP"},
+{"last":"Елисеева","first":"Юлия","team":"лично","bib":"1012","status":"MP"},
+{"last":"Бармина","first":"Ольга","team":"ComeOnSWIMRUN","bib":"1031","status":"MP"},
+{"last":"Кравцова","first":"Александра","team":"ComeOnSWIMRUN","bib":"1032","status":"MP"}
+]},
+{"name":"HAR М","results":[
+{"last":"Клепча","first":"ПАВЕЛ","team":"О-Псков","bib":"1162","status":"OK","place":1,"time":72655},
+{"last":"Клепча","first":"Игорь","team":"О-Псков","bib":"1161","status":"OK","place":1,"time":72658},
+{"last":"Кутищев","first":"Андрей","team":"Ничего лишнего/Katusha","bib":"1152","status":"OK","place":2,"time":83744},
+{"last":"Киселёв","first":"Александр","team":"Ничего лишнего/Katusha","bib":"1151","status":"OK","place":2,"time":83746},
+{"last":"Беспалов","first":"Сергей","team":"лично","bib":"1051","status":"OK","place":3,"time":84990},
+{"last":"Баронас","first":"Игорь","team":"лично","bib":"1052","status":"OK","place":3,"time":84990},
+{"last":"Короленко","first":"Сергей","team":"ИТМОнстры","bib":"1122","status":"OK","place":4,"time":85647},
+{"last":"Савченко","first":"Владимир","team":"ИТМОнстры","bib":"1121","status":"OK","place":4,"time":85654},
+{"last":"Потатосов","first":"Василий","team":"КамПот","bib":"1132","status":"OK","place":5,"time":85641,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Камушкин","first":"Дмитрий","team":"КамПот","bib":"1131","status":"OK","place":5,"time":85643},
+{"last":"Башмаков","first":"Павел","team":"DimTeam","bib":"1091","status":"OK","place":6,"time":84642,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"Тимофеев","first":"Дмитрий","team":"DimTeam","bib":"1092","status":"OK","place":6,"time":84644},
+{"last":"Поляков","first":"Александр","team":"лично","bib":"1072","status":"OK","place":7,"time":84848},
+{"last":"Бабошин","first":"Сергей","team":"лично","bib":"1071","status":"OK","place":7,"time":84852},
+{"last":"Кондидатов","first":"Ярослав","team":"Red&Black Tower’s","bib":"1101","status":"OK","place":8,"time":79093,"invalid":"место 8 при результате лучше, чем у предыдущего"},
+{"last":"Пащенко","first":"Петр","team":"Red&Black Tower’s","bib":"1102","status":"OK","place":8,"time":79094},
+{"last":"Грабко","first":"Илья","team":"лично","bib":"1081","status":"OK","place":9,"time":82758},
+{"last":"Волков","first":"Николай","team":"лично","bib":"1082","status":"OK","place":9,"time":82758},
+{"last":"Мухин-Грозовский","first":"Дмитрий","team":"Улитки на стрекозе","bib":"1181","status":"MP"},
+{"last":"Белавин","first":"Олег","team":"Улитки на стрекозе","bib":"1182","status":"MP"},
+{"last":"Солодейников","first":"Федор","team":"лично","bib":"1041","status":"MP"},
+{"last":"Кириллов","first":"Илья","team":"лично","bib":"1042","status":"MP"},
+{"last":"Афанасьев","first":"Иван","team":"Механики","bib":"1141","status":"DNS"},
+{"last":"Фёдоров","first":"Андрей","team":"Механики","bib":"1142","status":"DNS"},
+{"last":"Григорьев","first":"Алексей","team":"Тюбик","bib":"1171","status":"DNS"},
+{"last":"Кончаев","first":"Борис","team":"Тюбик","bib":"1172","status":"DNS"}
+]},
+{"name":"HAR МЖ","results":[
+{"last":"Монахов","first":"Антон","team":"Продолбаем всё!","bib":"1251","status":"OK","place":1,"time":84315},
+{"last":"Пильщикова","first":"Надежда","team":"Продолбаем всё!","bib":"1252","status":"OK","place":1,"time":84315},
+{"last":"Северюхина","first":"Оксана","team":"Вулкан пыхтит","bib":"1241","status":"OK","place":2,"time":84536},
+{"last":"Гладилин","first":"Петр","team":"Вулкан пыхтит","bib":"1242","status":"OK","place":2,"time":84536},
+{"last":"Яровая","first":"Мария","team":"лично","bib":"1201","status":"OK","place":3,"time":81960,"invalid":"место 3 при результате лучше, чем у предыдущего"},
+{"last":"Красильников","first":"Сергей","team":"лично","bib":"1202","status":"OK","place":3,"time":81963},
+{"last":"Казиев","first":"Данила","team":"лично","bib":"1191","status":"OK","place":4,"time":84819},
+{"last":"Дудина","first":"Ольга","team":"лично","bib":"1192","status":"OK","place":4,"time":84832},
+{"last":"Артамошин","first":"Григорий","team":"Спиногрыз","bib":"1261","status":"OK","place":5,"time":73381,"invalid":"место 5 при результате лучше, чем у предыдущего"},
+{"last":"Курчакова","first":"Елена","team":"Спиногрыз","bib":"1262","status":"OK","place":5,"time":73393},
+{"last":"Подобед","first":"Кирилл","team":"лично","bib":"1211","status":"MP"},
+{"last":"Михалевская","first":"Маргарита","team":"лично","bib":"1212","status":"MP"},
+{"last":"Ушанова","first":"Алёна","team":"Азимутоход","bib":"1231","status":"MP"},
+{"last":"Ушанов","first":"Вадим","team":"Азимутоход","bib":"1232","status":"MP"},
+{"last":"Иванов","first":"Виталий","team":"ComeOnSWIMRUN","bib":"1221","status":"MP"},
+{"last":"Колесникова","first":"Регина","team":"ComeOnSWIMRUN","bib":"1222","status":"MP"}
+]}
+]}
+]
+}

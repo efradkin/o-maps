@@ -1,0 +1,54 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20050702_1",
+"date":"2005-07-02",
+"name":"Чемпионат и первенство MTBO SPb Club",
+"res":[
+{"date":"2005-07-02","source":"https://o-site.spb.ru/_races/050702/Results.htm","local":"o-site.spb.ru/_races/050702/Results.htm","date_from":"запись","sha256":"39a63bbccf7d630e","parser":"winorient","converter":2,"software":"WinOrient","title":"Соревнования по велоориентированию (MTB-O) \"Чемпионат и первенство MTBO SPb Club\" эстафеты 2 июля 2005г пос. Токсово, ВИФК ПРОТОКОЛ РЕЗУЛЬТАТОВ ЭСТАФЕТЫ",
+"classes":[
+{"name":"М","results":[
+{"name":"Логвинчук Александр","team":"MTBO Club","rank":"МС","bib":"1006","status":"OK","time":3265,"leg":1,"team_time":3265,"team_place":1},
+{"name":"Будкин Алексей","team":"Балтийский берег","rank":"МС","bib":"2006","status":"OK","time":2709,"leg":2,"team_time":5974,"team_place":1},
+{"name":"Аверин Андрей","team":"Гольфстрим","rank":"МС","bib":"1002","status":"OK","time":3060,"leg":1,"team_time":3060,"team_place":2},
+{"name":"Кононов Иван","team":"Гольфстрим","rank":"МС","bib":"2002","status":"OK","time":3116,"leg":2,"team_time":6176,"team_place":2},
+{"name":"Колобов Андрей","team":"Команда № 1","bib":"1001","status":"OK","time":3004,"leg":1,"team_time":3004,"team_place":3},
+{"name":"Федоров Тарас","team":"Команда № 1","bib":"2001","status":"OK","time":3997,"leg":2,"team_time":7001,"team_place":3},
+{"name":"Чернев Александр","team":"NW+СПбГУ","rank":"I","bib":"1003","status":"OK","time":3587,"leg":1,"team_time":3587,"team_place":4},
+{"name":"Колтунов Владимир","team":"NW+СПбГУ","rank":"I","bib":"2003","status":"OK","time":4868,"leg":2,"team_time":8455,"team_place":4},
+{"name":"Пасечник Владимир","team":"Ижора","bib":"1007","status":"OK","time":4307,"leg":1,"team_time":4307,"team_place":5},
+{"name":"Пасечник Сергей","team":"Ижора","rank":"КМС","bib":"2007","status":"OK","time":4228,"leg":2,"team_time":8535,"team_place":5},
+{"name":"Едемский Андрей","team":"Сестрорецк MTB","rank":"КМС","bib":"1005","status":"OK","time":3719,"leg":1,"team_time":3719,"team_place":6},
+{"name":"Власов Евгений","team":"Сестрорецк MTB","rank":"КМС","bib":"2005","status":"OK","time":5289,"leg":2,"team_time":9008,"team_place":6},
+{"name":"Горев Антон","team":"Кузьмолово - 2","bib":"1010","status":"OK","time":6339,"leg":1,"team_time":6339,"team_place":7},
+{"name":"Житенев Иван","team":"Кузьмолово - 2","bib":"2010","status":"OK","time":4195,"leg":2,"team_time":10534,"team_place":7},
+{"name":"Бытенский Александр","team":"ОСКО","rank":"I","bib":"1004","status":"OK","time":5285,"leg":1,"team_time":5285,"team_place":8},
+{"name":"Богданов Денис","team":"ОСКО","rank":"I","bib":"2004","status":"OK","time":5612,"leg":2,"team_time":10897,"team_place":8}
+]},
+{"name":"Ж","results":[
+{"name":"Дворко Надежда","team":"Балтийский берег - 1","rank":"МС","bib":"1051","status":"OK","time":3296,"leg":1,"team_time":3296,"team_place":1},
+{"name":"Горбунцова Наталья","team":"Балтийский берег - 1","rank":"МС","bib":"2051","status":"OK","time":2896,"leg":2,"team_time":6192,"team_place":1},
+{"name":"Петсон Валентина","team":"Задумчивые","bib":"1052","status":"OK","time":4019,"leg":1,"team_time":4019,"team_place":2},
+{"name":"Кобцева Елена","team":"Задумчивые","bib":"2052","status":"OK","time":4163,"leg":2,"team_time":8182,"team_place":2},
+{"name":"Фершалова Карина","team":"Балтийский берег - 2","rank":"МС","bib":"1054","status":"OK","time":4742,"leg":1,"team_time":4742,"team_place":3},
+{"name":"Фершалова Яна","team":"Балтийский берег - 2","rank":"МС","bib":"2054","status":"OK","time":3522,"leg":2,"team_time":8264,"team_place":3},
+{"name":"Пожидаева Оксана","team":"А медиа","bib":"1082","status":"OK","time":7515,"leg":1,"team_time":7515,"team_place":4},
+{"name":"Николаева Светлана","team":"А медиа","bib":"2082","status":"OK","time":4773,"leg":2,"team_time":12288,"team_place":4}
+]},
+{"name":"14","results":[
+{"name":"Полубабина Анна","team":"Ку 2","bib":"1091","status":"OK","time":5064,"leg":1,"team_time":5064,"team_place":1},
+{"name":"Курицын Артем","team":"Ку 2","bib":"2091","status":"OK","time":4527,"leg":2,"team_time":9591,"team_place":1}
+]},
+{"name":"МЖ","results":[
+{"name":"Илларионова Екатерина","team":"Кузьмолово - 1","rank":"КМС","bib":"1083","status":"OK","time":2905,"leg":1,"team_time":2905,"team_place":1},
+{"name":"Горев Кирилл","team":"Кузьмолово - 1","rank":"МС","bib":"2083","status":"OK","time":3711,"leg":2,"team_time":6616,"team_place":1},
+{"name":"Ширвинский Владимир","team":"MTBO Club","bib":"1053","status":"OK","time":4899,"leg":1,"team_time":4899,"team_place":2},
+{"name":"Муравник Екатерина","team":"Велопитер","bib":"2053","status":"OK","time":3107,"leg":2,"team_time":8006,"team_place":2},
+{"name":"Смирнов Виктор","team":"Off Road","rank":"КМС","bib":"1084","status":"OK","time":3360,"leg":1,"team_time":3360,"team_place":3},
+{"name":"Смурова Татьяна","team":"Off Road","rank":"КМС","bib":"2084","status":"OK","time":6444,"leg":2,"team_time":9804,"team_place":3},
+{"name":"Курицын Михаил","team":"Ку 1","bib":"1081","status":"OK","time":4499,"leg":3,"team_time":4499,"team_place":3},
+{"name":"Бессонова Юлия","team":"Ку 1","bib":"2081","status":"OK","time":3740,"leg":4,"team_time":8239,"team_place":3}
+]}
+]}
+]
+}

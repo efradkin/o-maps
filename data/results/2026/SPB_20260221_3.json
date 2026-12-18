@@ -1,0 +1,179 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20260221_3",
+"date":"2026-02-21",
+"name":"Веселый Ветер",
+"res":[
+{"date":"2026-02-21","source":"https://o-site.spb.ru/_races/260221/260221_rez.htm","local":"o-site.spb.ru/_races/260221/260221_rez.htm","date_from":"запись","sha256":"c2eec7d2b004aae9","parser":"sfr","converter":2,"software":"SFR","title":"Веселый ветер 2026. Кросс - спринт (0830011811Я), 21.02.2026. Протокол результатов.",
+"classes":[
+{"name":"Ж10","results":[
+{"name":"Яковлева Мария","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"135","rank":"3ю","status":"OK","place":1,"time":726},
+{"name":"Габитова Сати","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"134","status":"OK","place":2,"time":934},
+{"name":"Фомина Ольга","year":2016,"team":"Полярная Звезда ЦС Приморско","bib":"239","rank":"3ю","status":"OK","place":3,"time":1989},
+{"name":"Ахромова Ника","year":2016,"team":"ЦФиЗ Красногвардейского района","bib":"254","status":"OK","place":4,"time":2324},
+{"name":"Тимофеева София","year":2017,"team":"р-н Пушкинский, лично","bib":"248","status":"MP"},
+{"name":"Михайлова Светлана","team":"Ветер странствий","bib":"271","status":"MP"},
+{"name":"Попова Теона","team":"Ветер странствий","bib":"275","status":"MP"}
+]},
+{"name":"Ж12","results":[
+{"name":"Корж Василиса","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"126","rank":"1ю","status":"OK","place":1,"time":1269},
+{"name":"Шишкина Дарья","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"127","rank":"1р","status":"OK","place":2,"time":1412},
+{"name":"Броновицкая София","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"124","rank":"1р","status":"OK","place":3,"time":1419},
+{"name":"Максимова Мария","year":2015,"team":"р-н Калининский, лично","bib":"241","status":"OK","place":4,"time":2999},
+{"name":"Булыгина Анна","team":"Ветер странствий","bib":"273","status":"MP"},
+{"name":"Дикова Елизавета","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"125","rank":"3ю","status":"MP"},
+{"name":"Белозерова Дарья","year":2014,"team":"Ветер странствий","bib":"167","status":"MP"},
+{"name":"Мейлерт Мила","year":2014,"team":"Ветер странствий","bib":"168","status":"MP"}
+]},
+{"name":"Ж14","results":[
+{"name":"Яковлева Екатерина","year":2013,"team":"FOREST TEAM Санкт-Петербург","bib":"118","rank":"1р","status":"OK","place":1,"time":1713},
+{"name":"Егорова Татьяна","year":2012,"team":"FOREST TEAM Санкт-Петербург","bib":"115","rank":"1р","status":"OK","place":2,"time":1903},
+{"name":"Гайдукова Софья","year":2013,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"222","rank":"1ю","status":"OK","place":3,"time":2091},
+{"name":"Новикова Анастасия","year":2012,"team":"Ветер странствий","bib":"164","status":"MP"}
+]},
+{"name":"Ж16","results":[
+{"name":"Шишкина Кристина","year":2011,"team":"FOREST TEAM Санкт-Петербург","bib":"109","rank":"1р","status":"OK","place":1,"time":1387},
+{"name":"Мартынова Нина","year":2011,"team":"FOREST TEAM Санкт-Петербург","bib":"108","rank":"1р","status":"OK","place":2,"time":1687},
+{"name":"Баций Дарья","year":2011,"team":"ДДТ Олимп/лицей 101","bib":"205","status":"OK","place":3,"time":1881},
+{"name":"Габитова Агния","year":2011,"team":"FOREST TEAM Санкт-Петербург","bib":"107","rank":"2р","status":"OK","place":4,"time":1944},
+{"name":"Голоденко Ульяна","year":2011,"team":"ДДТ Павловский 'Карабин'","bib":"207","status":"OK","place":5,"time":2591},
+{"name":"Белозерова Анна","year":2011,"team":"Ветер странствий","bib":"162","status":"MP"}
+]},
+{"name":"Ж18","results":[
+{"name":"Шмедык Вероника","team":"Пушкин","bib":"261","status":"OK","place":1,"time":1789},
+{"name":"Левашова Алена","team":"Пушкин","bib":"260","status":"OK","place":2,"time":2079}
+]},
+{"name":"Ж21","results":[
+{"name":"Панева Анастасия","year":1982,"team":"р-н Калининский, лично","bib":"240","status":"OK","place":1,"time":1955},
+{"name":"Орлова Елена","year":1974,"team":"OLD SCHOOL, Санкт-Петербург","bib":"148","status":"OK","place":2,"time":2231},
+{"name":"Виноградова Екатерина","year":1987,"team":"Ижора ДТДиМ","bib":"214","status":"OK","place":3,"time":2345},
+{"name":"Габитова Анастасия","year":1989,"team":"FOREST TEAM Санкт-Петербург","bib":"104","status":"OK","place":4,"time":2871},
+{"name":"Ранфиусова Мария","year":1982,"team":"Полярная Звезда ЦС Приморско","bib":"231","rank":"3р","status":"OK","place":5,"time":2983}
+]},
+{"name":"Ж45","results":[
+{"name":"Фомина Наталья","year":1984,"team":"Полярная Звезда ЦС Приморско","bib":"232","rank":"3р","status":"OK","place":1,"time":3028}
+]},
+{"name":"Ж55","results":[
+{"name":"Беланова Екатерина","year":1969,"team":"ЦФиЗ Красногвардейского района","bib":"251","rank":"1р","status":"OK","place":1,"time":2186},
+{"name":"Кондрашкина Лидия","year":1962,"team":"Азимут","bib":"156","rank":"кмс","status":"OK","place":2,"time":2551},
+{"name":"Макеева Надежда","year":1963,"team":"Полярная Звезда ЦС Приморско","bib":"229","rank":"мс","status":"OK","place":3,"time":2623},
+{"name":"Алексеева Марина","year":1962,"team":"Ижора ДТДиМ","bib":"212","status":"OK","place":4,"time":2980}
+]},
+{"name":"Ж8","results":[
+{"name":"Габитова Тея","team":"FOREST TEAM Санкт-Петербург","bib":"270","status":"OK","place":1,"time":795},
+{"name":"Ключникова Анна","year":2018,"team":"FOREST TEAM Санкт-Петербург","bib":"144","status":"OK","place":2,"time":1873},
+{"name":"Медведева Таисия","year":2019,"team":"Ветер странствий","bib":"257","status":"MP"}
+]},
+{"name":"М10","results":[
+{"name":"Шмедык Николай","team":"Пушкин","bib":"266","status":"OK","place":1,"time":932},
+{"name":"Зарубайло Павел","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"137","status":"OK","place":2,"time":1001},
+{"name":"Приходько Владислав","year":2016,"team":"(ТСК Перевал) ГБОУ Школа№527-1","bib":"101","status":"OK","place":3,"time":1027},
+{"name":"Шишкин Михаил","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"143","status":"OK","place":4,"time":1124},
+{"name":"Кузьмин Константин","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"139","status":"OK","place":5,"time":1129},
+{"name":"Лысенко Иван","year":2016,"team":"Ветер странствий","bib":"171","status":"OK","place":6,"time":1190},
+{"name":"Колесов Владимир","year":2016,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"226","status":"OK","place":7,"time":1219},
+{"name":"Черевков Демид","year":2016,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"227","status":"OK","place":8,"time":1241},
+{"name":"Новиков Алексей","year":2016,"team":"МБУ 'ЦФКиС 'Заневский'","bib":"217","rank":"3ю","status":"OK","place":9,"time":1450},
+{"name":"Карлов Семен","year":2016,"team":"Ветер странствий","bib":"172","status":"OK","place":10,"time":1669},
+{"name":"Михайлов Илья","year":2017,"team":"Школа 464","bib":"256","status":"OK","place":11,"time":1716},
+{"name":"Митенков Валерий","year":1937,"team":"Азимут","bib":"154","rank":"мс","status":"OK","place":12,"time":3648},
+{"name":"Антонов Глеб","year":2016,"team":"ДДТ Павловский 'Карабин'","bib":"209","status":"MP"},
+{"name":"Панков Николай","year":2017,"team":"ДДТ Павловский 'Карабин'","bib":"210","status":"MP"},
+{"name":"Корниенко Павел","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"138","status":"MP"}
+]},
+{"name":"М12","results":[
+{"name":"Малышев Гордей","year":2014,"team":"Ижора ДТДиМ","bib":"215","rank":"2р","status":"OK","place":1,"time":1013},
+{"name":"Никонов Тимофей","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"131","rank":"1р","status":"OK","place":2,"time":1020},
+{"name":"Виноградов Виктор","year":2015,"team":"Ижора ДТДиМ","bib":"216","rank":"1ю","status":"OK","place":3,"time":1025},
+{"name":"Скрипко Павел","year":2015,"team":"Школа 464","bib":"255","status":"OK","place":4,"time":1211},
+{"name":"Воробьёв Иван","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"128","rank":"1ю","status":"OK","place":5,"time":1329},
+{"name":"Гагарин Алексей","year":2015,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"224","rank":"3ю","status":"OK","place":6,"time":1451},
+{"name":"Адкин Иван","year":2015,"team":"FOREST TEAM Санкт-Петербург","bib":"132","rank":"3ю","status":"OK","place":7,"time":1572},
+{"name":"Ключников Андрей","year":2015,"team":"FOREST TEAM Санкт-Петербург","bib":"133","rank":"3ю","status":"OK","place":8,"time":1877},
+{"name":"Федорончук Владимир","year":2014,"team":"р-н Пушкинский, лично","bib":"247","rank":"3ю","status":"OK","place":9,"time":1974},
+{"name":"Горшов Макар","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"129","status":"OK","place":10,"time":2002},
+{"name":"Турыбрин Максим","year":2014,"team":"р-н Московский, лично","bib":"245","rank":"2ю","status":"OK","place":11,"time":2134},
+{"name":"Рубцов Леонид","year":2015,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"225","status":"OK","place":12,"time":3257},
+{"name":"Грибанов Фёдор","year":2015,"team":"ДДТ Павловский 'Карабин'","bib":"208","status":"OK","place":13,"time":4198},
+{"name":"Мальцев Гриша","year":2014,"team":"Ветер странствий","bib":"169","status":"MP"},
+{"name":"Тагиев Тимур","year":2015,"team":"Ветер странствий","bib":"170","status":"MP"}
+]},
+{"name":"М14","results":[
+{"name":"Лантухов Алексей","team":"Пушкин","bib":"259","status":"OK","place":1,"time":1368},
+{"name":"Артемьев Макар","year":2013,"team":"FOREST TEAM Санкт-Петербург","bib":"119","rank":"3р","status":"OK","place":2,"time":1431},
+{"name":"Ульянов Максим","year":2012,"team":"FOREST TEAM Санкт-Петербург","bib":"117","rank":"2р","status":"OK","place":3,"time":1513},
+{"name":"Новиков Георгий","year":2013,"team":"FOREST TEAM Санкт-Петербург","bib":"123","rank":"1р","status":"OK","place":4,"time":1541},
+{"name":"Недоростков Андрей","year":2012,"team":"FOREST TEAM Санкт-Петербург","bib":"116","status":"OK","place":5,"time":1903},
+{"name":"Мартынов Георгий","year":2013,"team":"FOREST TEAM Санкт-Петербург","bib":"122","rank":"2р","status":"OK","place":6,"time":2232},
+{"name":"Зарубайло Владислав","year":2013,"team":"FOREST TEAM Санкт-Петербург","bib":"121","rank":"3ю","status":"OK","place":7,"time":2301},
+{"name":"Дынга Иван","year":2012,"team":"Ветер странствий","bib":"163","status":"OK","place":8,"time":2371},
+{"name":"Цегельнюк Юрий","year":2012,"team":"Ветер странствий","bib":"165","status":"OK","place":9,"time":3033},
+{"name":"Варшавский Максим","year":2013,"team":"Полярная Звезда ЦС Приморско","bib":"235","rank":"3ю","status":"OK","place":10,"time":3764},
+{"name":"Воронько Илья","year":2012,"team":"ГБОУ Кадетская школа","bib":"201","status":"MP"},
+{"name":"Барабанов Иван","year":2013,"team":"FOREST TEAM Санкт-Петербург","bib":"120","status":"MP"}
+]},
+{"name":"М16","results":[
+{"name":"Алексеев Роман","team":"Пушкин","bib":"263","status":"OK","place":1,"time":1467},
+{"name":"Червоткин Илья","team":"Пушкин","bib":"262","status":"OK","place":2,"time":1618},
+{"name":"Шастун Михаил","year":2010,"team":"FOREST TEAM Санкт-Петербург","bib":"106","rank":"2р","status":"OK","place":3,"time":1715},
+{"name":"Шапкин Алексей","year":2011,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"221","rank":"3р","status":"OK","place":4,"time":1734},
+{"name":"Шапкин Александр","year":2011,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"220","rank":"1р","status":"OK","place":5,"time":1782},
+{"name":"Барковский Артемий","year":2011,"team":"ГБОУ Кадетская школа","bib":"199","status":"OK","place":6,"time":2008},
+{"name":"Николаенков Тимофей","year":2011,"team":"FOREST TEAM Санкт-Петербург","bib":"112","rank":"1ю","status":"OK","place":7,"time":2029},
+{"name":"Беланов Максим","year":2011,"team":"ЦФиЗ Красногвардейского района","bib":"253","rank":"3р","status":"OK","place":8,"time":2602},
+{"name":"Моисеев Петр","year":2010,"team":"р-н Пушкинский, лично","bib":"246","rank":"3р","status":"OK","place":9,"time":3043},
+{"name":"Смотров Эмиль","year":2011,"team":"FOREST TEAM Санкт-Петербург","bib":"114","rank":"1ю","status":"MP"},
+{"name":"Малиновский Матвей","year":2010,"team":"Ветер странствий","bib":"160","status":"MP"}
+]},
+{"name":"М21","results":[
+{"name":"Мельников Поликарп","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"180","rank":"3р","status":"OK","place":1,"time":1479},
+{"name":"Гузар Иван","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"174","rank":"3р","status":"OK","place":2,"time":1545},
+{"name":"Слепухин Виктор","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"186","rank":"3р","status":"OK","place":3,"time":1681},
+{"name":"Ахметов Денис","year":1995,"team":"р-н Московский, лично","bib":"244","status":"OK","place":4,"time":1701},
+{"name":"Кутищев Андрей","year":1989,"team":"Ничего лишнего","bib":"228","status":"OK","place":5,"time":1709},
+{"name":"Леонтьев Никита","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"178","rank":"3р","status":"OK","place":6,"time":1713},
+{"name":"Светланов Константин","year":1984,"team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"218","rank":"1р","status":"OK","place":7,"time":1794},
+{"name":"Малышев Иван","year":1983,"team":"Ижора ДТДиМ","bib":"213","status":"OK","place":8,"time":1854},
+{"name":"Блинов Ярослав","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"173","rank":"3р","status":"OK","place":9,"time":1897},
+{"name":"Набатов Егор","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"181","rank":"3р","status":"OK","place":10,"time":2011},
+{"name":"Ахметов Рустам","year":1993,"team":"р-н Московский, лично","bib":"242","status":"OK","place":11,"time":2085},
+{"name":"Красилов Алексей","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"176","rank":"3р","status":"OK","place":12,"time":2164},
+{"name":"Ищенко Алексей","year":1985,"team":"ГБОУ Кадетская школа","bib":"198","status":"OK","place":13,"time":2206},
+{"name":"Кучугура Кирилл","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"177","rank":"3р","status":"OK","place":14,"time":2281},
+{"name":"Полянецев Михаил","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"184","rank":"3р","status":"OK","place":15,"time":2505},
+{"name":"Литовкин Савелий","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"179","rank":"3р","status":"OK","place":16,"time":2558},
+{"name":"Никоноров Виталий","year":1983,"team":"Гатчинский р-н, лично","bib":"197","status":"OK","place":17,"time":2650},
+{"name":"Новоселов Вячеслав","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"182","rank":"3р","status":"MP"},
+{"name":"Сергеев Даниил","year":2007,"team":"ВКА им. А. Ф. Можайского","bib":"185","rank":"3р","status":"MP"},
+{"name":"Забазурин Артем","year":2006,"team":"ВМИ","bib":"189","status":"MP"},
+{"name":"Ковальчук Михаил","year":2006,"team":"ВМИ","bib":"191","status":"MP"}
+]},
+{"name":"М45","results":[
+{"name":"Шмедык Евгений","team":"Пушкин","bib":"265","status":"OK","place":1,"time":1750},
+{"name":"Фрадкин Евгений","year":1974,"team":"O-maps","bib":"149","status":"OK","place":2,"time":1772},
+{"name":"Артемьев Александр","year":1972,"team":"FOREST TEAM Санкт-Петербург","bib":"102","rank":"мс","status":"OK","place":3,"time":1795},
+{"name":"Корж Кирилл","team":"FOREST TEAM Санкт-Петербург","bib":"267","status":"OK","place":4,"time":2068},
+{"name":"Габитов Рафик","year":1981,"team":"FOREST TEAM Санкт-Петербург","bib":"103","status":"OK","place":5,"time":3215}
+]},
+{"name":"М55","results":[
+{"name":"Митенков Андрей","year":1962,"team":"Азимут","bib":"157","rank":"2ю","status":"OK","place":1,"time":1825}
+]},
+{"name":"М65","results":[
+{"name":"Кондрашкин Игорь","year":1960,"team":"Азимут","bib":"155","rank":"мс","status":"OK","place":1,"time":3647}
+]},
+{"name":"М75","results":[
+{"name":"Дорошенко Виталий","team":"Лично","bib":"269","status":"OK","place":1,"time":4644}
+]},
+{"name":"М8","results":[
+{"name":"Яковлев Александр","team":"FOREST TEAM Санкт-Петербург","bib":"268","status":"OK","place":1,"time":710},
+{"name":"Кузьмин Никита","year":2019,"team":"FOREST TEAM Санкт-Петербург","bib":"145","status":"OK","place":2,"time":740}
+]},
+{"name":"С","results":[
+{"name":"Соловьёва Алла","year":1979,"team":"Полярная Звезда ЦС Приморско","bib":"230","rank":"3р","status":"OK","place":1,"time":1729},
+{"name":"Соловьев Кирилл","year":2015,"team":"Полярная Звезда ЦС Приморско","bib":"238","rank":"3ю","status":"OK","place":2,"time":1923},
+{"name":"Ранфиусов Макар","year":2015,"team":"Полярная Звезда ЦС Приморско","bib":"237","rank":"3ю","status":"OK","place":3,"time":2056}
+]}
+]}
+]
+}

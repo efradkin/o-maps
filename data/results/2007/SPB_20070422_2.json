@@ -1,0 +1,89 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20070422_2",
+"date":"2007-04-22",
+"name":"MTBO SPb Cup #1",
+"split":[
+{"date":"2007-04-22","source":"https://o-site.spb.ru/_races/070422v/070422v_Rs.htm","local":"o-site.spb.ru/_races/070422v/070422v_Rs.htm","date_from":"запись","sha256":"90def2ef1f4d738c","parser":"winorient","converter":2,"software":"WinOrient","title":"MTBO SPb Cup #1 по вело-О 22 апреля 2007г., пос.Солнечное",
+"classes":[
+{"name":"М","controls":[null,null,null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Будкин Алексей","year":1983,"team":"Балтийский Берег","bib":"22","rank":"МС","status":"OK","place":1,"time":1286,"splits":[134,294,360,496,668,796,907,968,999,1186,1239]},
+{"name":"Баженов Андрей","year":1987,"bib":"27","rank":"МС","status":"OK","place":2,"time":1327,"splits":[135,299,369,519,698,818,938,1002,1033,1223,1273]},
+{"name":"Колобов Андрей","bib":"32","rank":"МС","status":"OK","place":3,"time":1346,"splits":[184,353,423,571,763,884,986,1047,1075,1245,1293]},
+{"name":"Кононов Иван","year":1973,"team":"Гольфстрим","bib":"24","rank":"МС","status":"OK","place":4,"time":1367,"splits":[149,316,387,541,733,849,968,1039,1070,1262,1310]},
+{"name":"Едемский Андрей","year":1981,"team":"Яркий Мир","bib":"21","rank":"КМС","status":"OK","place":5,"time":1368,"splits":[154,350,417,555,733,865,983,1046,1078,1265,1316]},
+{"name":"Шелехин Анатолий","year":1967,"bib":"34","rank":"МС","status":"OK","place":6,"time":1390,"splits":[151,334,404,560,766,895,1009,1080,1108,1294,1344]},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"31","rank":"МС","status":"OK","place":7,"time":1402,"splits":[169,344,420,585,778,907,1019,1087,1117,1299,1349]},
+{"name":"Белов Сергей","year":1978,"bib":"33","rank":"КМС","status":"OK","place":8,"time":1406,"splits":[152,342,413,565,769,897,1022,1090,1121,1302,1354]},
+{"name":"Колтунов Владимир","year":1974,"team":"MTBO SPb Club","bib":"30","rank":"КМС","status":"OK","place":9,"time":1428,"splits":[163,332,404,556,747,890,1004,1077,1107,1304,1352]},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"23","rank":"МС","status":"OK","place":10,"time":1434,"splits":[166,350,422,572,766,898,1023,1092,1127,1326,1378]},
+{"name":"Желомонов Денис","bib":"18","rank":"КМС","status":"OK","place":11,"time":1469,"splits":[157,333,404,558,781,901,1028,1096,1131,1367,1420]},
+{"name":"Желомонов Антон","bib":"19","rank":"МС","status":"OK","place":12,"time":1493,"splits":[147,363,433,573,785,900,1112,1174,1206,1389,1440]},
+{"name":"Ширвинский Владимир","year":1964,"bib":"12","rank":"II","status":"OK","place":13,"time":1538,"splits":[177,360,439,610,815,958,1110,1186,1220,1428,1484]},
+{"name":"Куокканен Андрей","team":"Яркий Мир","bib":"15","rank":"КМС","status":"OK","place":14,"time":1576,"splits":[177,360,469,631,888,1024,1156,1228,1263,1462,1517]},
+{"name":"Павлов Алексей","year":1977,"bib":"26","rank":"КМС","status":"OK","place":15,"time":1598,"splits":[198,374,449,612,819,990,1149,1226,1259,1483,1537]},
+{"name":"Минов Андрей","year":1988,"team":"Кировск ЛО","bib":"28","rank":"КМС","status":"OK","place":16,"time":1634,"splits":[151,317,390,536,752,1095,1202,1270,1302,1488,1540]},
+{"name":"Горбунцов Борис","year":1983,"team":"Балтийский Берег","bib":"29","rank":"I","status":"OK","place":17,"time":1650,"splits":[175,358,433,622,877,1016,1153,1225,1261,1470,1588]},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"17","rank":"КМС","status":"OK","place":18,"time":1755,"splits":[43398,43596,43676,43872,44135,44291,44441,44524,44561,44797,44860],"invalid":"время на КП 44860 с больше результата 1755 с"},
+{"name":"Муравник Дмитрий","year":1972,"bib":"16","rank":"II","status":"OK","place":19,"time":1796,"splits":[211,430,518,711,961,1112,1263,1343,1381,1662,1728]},
+{"name":"Гордеев Дмитрий","bib":"11","status":"OK","place":20,"time":1955,"punches":[[null,182],[null,416],[null,493],[null,658],[null,882],[null,1316]],"invalid":"ячеек 6, КП 11, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Либов Никита","year":1992,"bib":"9","status":"OK","place":21,"time":1994,"splits":[288,538,625,812,1133,1297,1484,1567,1602,1875,1928]},
+{"name":"Рекант Павел","year":1970,"bib":"14","status":"NR","punches":[[null,295],[null,715],[null,794],[null,962],[null,1321],[null,1476]],"invalid":"ячеек 6, КП 11, кодов КП в ячейках нет — к КП не привязать"}
+]},
+{"name":"Ж","controls":[null,null,null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Горбунцова Наталья","year":1983,"team":"Балтийский Берег","bib":"5","rank":"МС","status":"OK","place":1,"time":1589,"splits":[170,356,435,620,836,1010,1147,1225,1259,1473,1532]},
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"2","rank":"КМС","status":"OK","place":2,"time":1618,"splits":[196,372,449,611,831,974,1160,1228,1259,1493,1552]},
+{"name":"Антипова Надежда","team":"Гольфстрим","bib":"1","rank":"КМС","status":"OK","place":3,"time":1842,"splits":[213,448,533,740,967,1136,1310,1405,1443,1711,1780]},
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"7","rank":"II","status":"OK","place":4,"time":1922,"splits":[300,498,581,794,1020,1213,1381,1471,1507,1758,1820]},
+{"name":"Куокканен Екатерина","team":"Яркий Мир","bib":"3","rank":"КМС","status":"OK","place":5,"time":1989,"splits":[207,422,504,699,1148,1313,1480,1563,1610,1854,1918]},
+{"name":"Гришина Валентина","year":1988,"team":"Кировск ЛО","bib":"8","rank":"КМС","status":"OK","place":6,"time":2065,"splits":[245,460,544,742,1199,1360,1535,1622,1658,1933,1994]},
+{"name":"Муравник Екатерина","year":1975,"bib":"4","rank":"I","status":"OK","place":7,"time":2105,"splits":[260,525,626,896,1170,1366,1571,1671,1710,1960,2032]}
+]},
+{"name":"МЖ-14","controls":[null,null,null,null,null,null,null],"results":[
+{"name":"Муравник Елизавета","year":1994,"bib":"100","rank":"IIю","status":"OK","place":1,"time":2780,"splits":[248,611,1048,1515,1980,2291,2670]}
+]}
+]}
+],
+"res":[
+{"date":"2007-04-22","source":"https://o-site.spb.ru/_races/070422v/070422v_R.htm","local":"o-site.spb.ru/_races/070422v/070422v_R.htm","date_from":"запись","sha256":"c656f1144ad420e9","parser":"winorient","converter":2,"software":"WinOrient","title":"MTBO SPb Cup #1 по вело-О 22 апреля 2007г., пос.Солнечное",
+"classes":[
+{"name":"М","results":[
+{"name":"Будкин Алексей","year":1983,"team":"Балтийский Берег","bib":"22","rank":"МС","status":"OK","place":1,"time":1286},
+{"name":"Баженов Андрей","year":1987,"bib":"27","rank":"МС","status":"OK","place":2,"time":1327},
+{"name":"Колобов Андрей","bib":"32","rank":"МС","status":"OK","place":3,"time":1346},
+{"name":"Кононов Иван","year":1973,"team":"Гольфстрим","bib":"24","rank":"МС","status":"OK","place":4,"time":1367},
+{"name":"Едемский Андрей","year":1981,"team":"Яркий Мир","bib":"21","rank":"КМС","status":"OK","place":5,"time":1368},
+{"name":"Шелехин Анатолий","year":1967,"bib":"34","rank":"МС","status":"OK","place":6,"time":1390},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"31","rank":"МС","status":"OK","place":7,"time":1402},
+{"name":"Белов Сергей","year":1978,"bib":"33","rank":"КМС","status":"OK","place":8,"time":1406},
+{"name":"Колтунов Владимир","year":1974,"team":"MTBO SPb Club","bib":"30","rank":"КМС","status":"OK","place":9,"time":1428},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"23","rank":"МС","status":"OK","place":10,"time":1434},
+{"name":"Желомонов Денис","bib":"18","rank":"КМС","status":"OK","place":11,"time":1469},
+{"name":"Желомонов Антон","bib":"19","rank":"МС","status":"OK","place":12,"time":1493},
+{"name":"Ширвинский Владимир","year":1964,"bib":"12","rank":"II","status":"OK","place":13,"time":1538},
+{"name":"Куокканен Андрей","team":"Яркий Мир","bib":"15","rank":"КМС","status":"OK","place":14,"time":1576},
+{"name":"Павлов Алексей","year":1977,"bib":"26","rank":"КМС","status":"OK","place":15,"time":1598},
+{"name":"Минов Андрей","year":1988,"team":"Кировск ЛО","bib":"28","rank":"КМС","status":"OK","place":16,"time":1634},
+{"name":"Горбунцов Борис","year":1983,"team":"Балтийский Берег","bib":"29","rank":"I","status":"OK","place":17,"time":1650},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"17","rank":"КМС","status":"OK","place":18,"time":1755},
+{"name":"Муравник Дмитрий","year":1972,"bib":"16","rank":"II","status":"OK","place":19,"time":1796},
+{"name":"Гордеев Дмитрий","bib":"11","status":"OK","place":20,"time":1955},
+{"name":"Либов Никита","year":1992,"bib":"9","status":"OK","place":21,"time":1994},
+{"name":"Рекант Павел","year":1970,"bib":"14","status":"NR"}
+]},
+{"name":"Ж","results":[
+{"name":"Горбунцова Наталья","year":1983,"team":"Балтийский Берег","bib":"5","rank":"МС","status":"OK","place":1,"time":1589},
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"2","rank":"КМС","status":"OK","place":2,"time":1618},
+{"name":"Антипова Надежда","team":"Гольфстрим","bib":"1","rank":"КМС","status":"OK","place":3,"time":1842},
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"7","rank":"II","status":"OK","place":4,"time":1922},
+{"name":"Куокканен Екатерина","team":"Яркий Мир","bib":"3","rank":"КМС","status":"OK","place":5,"time":1989},
+{"name":"Гришина Валентина","year":1988,"team":"Кировск ЛО","bib":"8","rank":"КМС","status":"OK","place":6,"time":2065},
+{"name":"Муравник Екатерина","year":1975,"bib":"4","rank":"I","status":"OK","place":7,"time":2105}
+]},
+{"name":"МЖ-14","results":[
+{"name":"Муравник Елизавета","year":1994,"bib":"100","rank":"IIю","status":"OK","place":1,"time":2780}
+]}
+]}
+]
+}

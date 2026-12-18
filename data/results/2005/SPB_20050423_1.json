@@ -1,0 +1,43 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20050423_1",
+"date":"2005-04-23",
+"name":"Открытие сезона МТБ-О",
+"res":[
+{"date":"2005-04-23","source":"https://o-site.spb.ru/_races/050423/velootkr2005.htm","local":"o-site.spb.ru/_races/050423/velootkr2005.htm","date_from":"запись","sha256":"4561d5c6fb44637c","parser":"winorient","converter":2,"software":"WinOrient","title":"Открытие сезона Санкт-Петербурга по велоориентированию 23 апреля 2005 года Удельный парк",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"Колобов Андрей","team":"лично","bib":"38","rank":"МС","status":"OK","place":1,"time":2170},
+{"name":"Бондаренко Игорь","year":1968,"team":"СПб MTBO-club","bib":"30","rank":"МС","status":"OK","place":2,"time":2211},
+{"name":"Шелехин Анатолий","year":1967,"team":"СПб MTBO-club","bib":"36","rank":"МС","status":"OK","place":3,"time":2423},
+{"name":"Аверин Андрей","year":1978,"team":"Гольфстрим","bib":"18","rank":"МС","status":"OK","place":4,"time":2519},
+{"name":"Здебловский Алексей","year":1973,"team":"СПб MTBO-club","bib":"27","rank":"МС","status":"OK","place":5,"time":2527},
+{"name":"Смирнов Виктор","team":"СПбГУНИПТ","bib":"13","rank":"КМС","status":"OK","place":6,"time":2714},
+{"name":"Колтунов Владимир","year":1974,"team":"лично","bib":"40","rank":"I","status":"OK","place":7,"time":2803},
+{"name":"Антипов Максим","year":1975,"team":"Гольфстрим","bib":"19","rank":"МС","status":"OK","place":8,"time":2817},
+{"name":"Сугак Юрий","bib":"26","rank":"МС","status":"OK","place":9,"time":2874},
+{"name":"Лосев Сергей","team":"лично","bib":"22","rank":"КМС","status":"OK","place":10,"time":2877},
+{"name":"Горбунцов Борис","year":1983,"team":"Балтийский берег Ф","bib":"29","rank":"I","status":"OK","place":11,"time":3100},
+{"name":"Ельцов Федор","team":"лично","bib":"37","status":"OK","place":12,"time":3179},
+{"name":"Ширвинский Владимир","team":"лично","bib":"15","status":"OK","place":13,"time":3267},
+{"name":"Пустовалов Константин","year":1983,"team":"лично","bib":"34","status":"OK","place":13,"time":3267},
+{"name":"Фершалов Андрей","team":"Балтийский берег Ф","bib":"28","rank":"МС","status":"OK","place":15,"time":3358},
+{"name":"Петров Николай","team":"СПбГУНИПТ","bib":"17","rank":"I","status":"OK","place":16,"time":3395},
+{"name":"Марков Сергей","team":"лично","bib":"39","rank":"III","status":"OK","place":17,"time":3813},
+{"name":"Пташинский Любомир","year":1973,"team":"лично","bib":"35","status":"OK","place":18,"time":3883},
+{"name":"Панкратьев Борис","team":"лично","bib":"41","status":"OK","place":19,"time":4560},
+{"name":"Переверзин Андрей","team":"лично","bib":"31","status":"OK","place":20,"time":4909},
+{"name":"Лапшин Александр","team":"Яркий Мир","bib":"33","status":"OK","place":21,"time":5170}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Горбунцова Наталья","year":1983,"team":"Балтийский берег Ф","bib":"2","rank":"МС","status":"OK","place":1,"time":1727},
+{"name":"Теперева Алла","team":"Кузьмолово ОК","bib":"5","rank":"КМС","status":"OK","place":2,"time":1930},
+{"name":"Лосева Юлия","team":"лично","bib":"7","rank":"КМС","status":"OK","place":3,"time":1938},
+{"name":"Дворко Надежда","team":"АВС ЦФК Москов. р-на","bib":"4","rank":"МС","status":"OK","place":4,"time":2286},
+{"name":"Илларионова Екатерина","year":1983,"team":"СПб MTBO-club","bib":"10","rank":"КМС","status":"OK","place":5,"time":2409},
+{"name":"Петсон Валентина","team":"Балтийский берег Ф","bib":"1","rank":"I","status":"OK","place":6,"time":2585}
+]}
+]}
+]
+}

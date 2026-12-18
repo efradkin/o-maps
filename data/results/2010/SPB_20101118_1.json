@@ -1,0 +1,55 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20101118_1",
+"date":"2010-11-18",
+"name":"Осенний Кубок команды 110%",
+"split":[
+{"date":"2010-11-18","source":"https://o-site.spb.ru/_races/101118/101118_split.htm","local":"o-site.spb.ru/_races/101118/101118_split.htm","date_from":"запись","sha256":"9b6d29f451aaed11","parser":"winorient","converter":2,"software":"WinOrient","title":"Осенний Кубок Команды 110% 18 ноября 2010 г., Кузьмолово ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"A","results":[
+{"name":"Цветков Дмитрий","team":"Яркий Мир","bib":"10","status":"OK","place":1,"time":1604,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Киргетов Михил","team":"лично","bib":"20","status":"OK","place":2,"time":2208,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Тупурия Гия","team":"Кузьмолово 110%","bib":"8","status":"OK","place":3,"time":2322,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Родионов Богдан","year":1996,"team":"Охта","bib":"1","status":"OK","place":4,"time":2409,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Петров Вадим","team":"Охта","bib":"14","status":"OK","place":5,"time":2474,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Русаков Сергей","team":"Азимут","bib":"4","status":"OK","place":6,"time":2516,"punches":[[110,0],[40,null],[32,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Буймов Михаил","team":"Кузьмолово 110%","bib":"7","status":"OK","place":7,"time":2584,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Кудрявцев Илья","team":"Кузьмолово 110%","bib":"11","status":"OK","place":8,"time":2763,"punches":[[110,0],[40,null],[32,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Баркалов Валерий","team":"Кузьмолово 110%","bib":"32","status":"OK","place":9,"time":2906,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Серебряницкий Константин","team":"Кузьмолово 110%","bib":"9","status":"OK","place":10,"time":3108,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Баркалова Александра","team":"Кузьмолово 110%","bib":"33","status":"OK","place":11,"time":3112,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Куковенко Алексей","team":"лично","bib":"34","status":"OK","place":12,"time":3234,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null]]},
+{"name":"Дешко Валерий","team":"Азимут","bib":"19","status":"OK","place":13,"time":3328,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Артамошин Григорий","team":"лично","bib":"30","status":"OK","place":14,"time":3416,"punches":[[110,0],[40,null],[32,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Локтионова Анна","team":"Кузьмолово 110%","bib":"31","status":"OK","place":15,"time":4033,"punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[34,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Головин Андрей","team":"z-team","bib":"13","status":"NR","punches":[[110,0],[40,null],[32,null],[44,null],[110,null]]},
+{"name":"Бородулина Ольга","team":"Кузьмолово 110%","bib":"35","status":"NR","punches":[[110,0],[40,null],[32,null],[33,null],[44,null],[31,null],[51,null],[52,null],[48,null],[50,null],[31,null],[47,null],[100,null],[110,null]]},
+{"name":"Колтунов Владимир","team":"лично","bib":"36","status":"NR","punches":[[110,0],[40,null],[52,null],[32,null],[33,null],[44,null],[48,null],[47,null],[50,null],[31,null],[34,null],[51,null],[100,null],[110,null]]}
+]},
+{"name":"B","results":[
+{"name":"Куприянов Андрей","team":"лично","bib":"29","status":"OK","place":1,"time":3727,"punches":[[110,0],[40,null],[52,null],[32,null],[33,null],[44,null],[48,null],[47,null],[50,null],[31,null],[34,null],[51,null],[100,null],[110,null]]},
+{"name":"Тылгас Мария","team":"Охта","bib":"16","status":"OK","place":2,"time":5111,"punches":[[110,0],[40,null],[52,null],[32,null],[44,null],[48,null],[47,null],[50,null],[31,null],[34,null],[51,null],[100,null],[110,null]]},
+{"name":"Коржвина Анна","team":"Охта","bib":"15","status":"OK","place":3,"time":5330,"punches":[[110,0],[40,null],[52,null],[32,null],[33,null],[44,null],[48,null],[47,null],[50,null],[31,null],[34,null],[51,null],[100,null],[110,null]]},
+{"name":"Писаренко Елена","team":"Охта","bib":"17","status":"OK","place":4,"time":5345,"punches":[[110,0],[40,null],[52,null],[32,null],[33,null],[44,null],[48,null],[47,null],[50,null],[31,null],[34,null],[51,null],[100,null],[110,null]]},
+{"name":"Минина Нина","team":"Азимут","bib":"3","status":"NR","punches":[[110,0],[40,null],[52,null],[32,null],[33,null],[44,null],[48,null],[47,null],[50,null],[31,null],[34,null],[51,null],[110,null]]}
+]},
+{"name":"C","results":[
+{"name":"Волькенштейн Федор","team":"Азимут","bib":"2","status":"OK","place":1,"time":2630,"punches":[[110,0],[40,null],[48,null],[32,null],[50,null],[31,null],[34,null],[47,null],[51,null],[100,null],[110,null]]},
+{"name":"Кудрявцев Николай","team":"Кузьмолово 110%","bib":"12","status":"OK","place":2,"time":2809,"punches":[[110,0],[40,null],[48,null],[32,null],[50,null],[31,null],[34,null],[47,null],[51,null],[100,null],[110,null]]},
+{"name":"Томашевская Вероника","team":"Полярная звезда","bib":"5","status":"OK","place":3,"time":3212,"punches":[[110,0],[40,null],[48,null],[32,null],[50,null],[31,null],[31,null],[34,null],[47,null],[51,null],[51,null],[100,null],[110,null]]},
+{"name":"Анисимов Даниил","team":"Охта","bib":"18","status":"NR","punches":[[40,0],[48,49489],[32,49815],[50,50346],[31,50591],[34,50801],[47,51490],[51,52024],[100,52227],[110,52346]]}
+]},
+{"name":"D","results":[
+{"name":"Максимычев Женя","team":"Балтийский берег","bib":"23","status":"OK","place":1,"time":1648,"punches":[[110,0],[40,null],[51,null],[34,null],[34,null],[47,null],[100,null],[110,null]]},
+{"name":"Тупурия Света","team":"Кузьмолово 110%","bib":"21","status":"OK","place":2,"time":2652,"punches":[[110,0],[40,null],[51,null],[34,null],[47,null],[100,null],[110,null]]},
+{"name":"Максимычева Вера","team":"Балтийский берег","bib":"24","status":"OK","place":3,"time":2738,"punches":[[110,0],[40,null],[51,null],[34,null],[47,null],[100,null],[110,null]]},
+{"name":"Костылева Даша","team":"Кузьмолово 110%","bib":"22","status":"OK","place":4,"time":2774,"punches":[[110,0],[40,null],[51,null],[34,null],[47,null],[100,null],[110,null]]},
+{"name":"Чипило Александр","team":"Кузьмолово 110%","bib":"26","status":"OK","place":5,"time":2804,"punches":[[110,0],[40,null],[51,null],[34,null],[47,null],[100,null],[110,null]]},
+{"name":"Семенко Евгений","team":"Кузьмолово 110%","bib":"27","status":"OK","place":5,"time":2804,"punches":[[110,0],[40,null],[51,null],[34,null],[47,null],[100,null],[110,null]]},
+{"name":"Ведерников Костя","team":"Кузьмолово 110%","bib":"25","status":"NR","punches":[[110,0],[40,null],[51,null],[34,null],[47,null],[110,null]]},
+{"name":"Шумилов Владимир","team":"Кузьмолово 110%","bib":"28","status":"NR","punches":[[110,0],[40,38099],[51,44180],[34,44826],[100,45879],[110,46003]]}
+]}
+]}
+]
+}

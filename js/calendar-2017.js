@@ -11,6 +11,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170107_08/170108_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170107_08/170107_spl.htm', 'https://o-site.spb.ru/_races/170107_08/170108_spl.htm'],
+        starters: {'2017-01-07': 203, '2017-01-08': 218},
+        finishers: {'2017-01-07': 202, '2017-01-08': 189},
         info: 'В связи с отсутствием достаточного снежного покрова соревнования в 2017 году проводятся БЕГОМ.',
         owner: 'NW',
         o_site: '170107_08',
@@ -55,7 +57,9 @@ let events2017 = [
         reg: 'http://o-reg.spb.ru/',
         o_site: '170114_tren',
         bulletin: 'https://o-site.spb.ru/_races/170114_tren/170114_info.pdf',
-        split: 'https://o-site.spb.ru/_races/170114_tren/170114_res.htm'
+        split: 'https://o-site.spb.ru/_races/170114_tren/170114_res.htm',
+        starters: 52,
+        finishers: 46
     },
     {
         id: 'SPB_20170115_1',
@@ -65,6 +69,8 @@ let events2017 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/170115/170115_res.pdf', 'https://o-site.spb.ru/_races/170115/170115_res.htm'],
         split: 'https://o-site.spb.ru/_races/170115/170115_split.htm',
+        starters: 375,
+        finishers: 356,
         info: '15 января база "ПАН" Спринт',
         o_site: '170115',
         bulletin: 'https://o-site.spb.ru/_races/170115/170115_inf3.doc'
@@ -85,6 +91,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170121-22_SP/170122_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170121-22_SP/170121_split.htm', 'https://o-site.spb.ru/_races/170121-22_SP/170122_split.htm'],
+        starters: {'2017-01-21': 244, '2017-01-22': 339},
+        finishers: {'2017-01-21': 232, '2017-01-22': 292},
         o_site: '170121-22_SP',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#233',
         bulletin: 'https://o-site.spb.ru/_races/170121-22_SP/170121-22_info2.pdf'
@@ -121,6 +129,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17012729/170128_spl.htm',
             'https://o-site.spb.ru/_races/17012729/170129_spl.htm'
         ],
+        starters: {'2017-01-27': 134, '2017-01-28': 165, '2017-01-29': 160},
+        finishers: {'2017-01-27': 130, '2017-01-28': 154, '2017-01-29': 151},
         o_site: '17012729',
         orgeo: 3855,
         bulletin: 'https://o-site.spb.ru/_races/17012729/17012729_info2.pdf',
@@ -136,6 +146,8 @@ let events2017 = [
         o_reg: 681,
         res: 'https://o-site.spb.ru/_races/170128_Sh/170128_res.htm',
         split: 'https://o-site.spb.ru/_races/170128_Sh/170128_split.htm',
+        starters: 46,
+        finishers: 45,
         o_site: '170128_Sh',
         bulletin: 'https://o-site.spb.ru/_races/170128_Sh/170128_info.htm',
         map: 'toksovo_vifk_winter_2023'
@@ -148,6 +160,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170205_res_.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170205_split_.htm',
+        starters: 266,
+        finishers: 242,
         o_site: '2017WN',
         map: 'orovo_2019'
     },
@@ -160,6 +174,8 @@ let events2017 = [
         fmt: 'маркир',
         res: ['https://o-site.spb.ru/_races/170211/170211_res.htm', 'https://o-site.spb.ru/_races/170211/170211_res1.pdf'],
         split: 'https://o-site.spb.ru/_races/170211/170211_split.htm',
+        starters: 247,
+        finishers: 230,
         info: '11.02.2017 в ЗЦ "Зеркальный" на полигоне за магазином и железной дорогой будут проведены соревнования "Мемориал А.Волкова" в дисциплине "лыжная гонка-маркированная трасса" по группам М10, Ж10, М12, Ж12, М14, Ж14, М17, Ж17, М21, Ж21, М40, Ж40, М50, Ж50, М60, Ж60, М70, Ж70, М80, Ж80',
         o_site: '170211',
         bulletin: 'https://o-site.spb.ru/_races/170211/170211_info3.pdf',
@@ -180,6 +196,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170212_res_.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170212_split_.htm',
+        starters: 197,
+        finishers: 187,
         o_site: '2017WN'
     },
     {
@@ -189,6 +207,8 @@ let events2017 = [
         name: 'ТМ в Зеркальном',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/170203-13/170212_res.htm',
+        starters: 177,
+        finishers: 166,
         info: 'С 03 по 13 февраля 2017 г. в ЗЦ "Зеркальный" пройдет традиционная смена детских коллективов по спортивному ориентированию и спортивному туризму Санкт-Петербурга.',
         o_site: '170203-13'
     },
@@ -201,6 +221,8 @@ let events2017 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/170218/170218_res.htm', 'https://o-site.spb.ru/_races/170218/170218_res.pdf'],
         split: 'https://o-site.spb.ru/_races/170218/170218_split.htm',
+        starters: 207,
+        finishers: 189,
         o_site: '170218',
         o_gps: {
             'М': 1798,
@@ -217,6 +239,8 @@ let events2017 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/170219/170219_res.htm', 'https://o-site.spb.ru/_races/170219/170219_res.pdf'],
         split: 'https://o-site.spb.ru/_races/170219/170219_split.htm',
+        starters: 308,
+        finishers: 295,
         o_site: '170219',
         bulletin: 'https://o-site.spb.ru/_races/170219/170219_info3b.pdf'
     },
@@ -228,6 +252,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170219_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170219_split.htm',
+        starters: 201,
+        finishers: 179,
         o_site: '2017WN',
         o_gps: 1804,
         map: 'toksovo_okhta_park_2008'
@@ -242,6 +268,8 @@ let events2017 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/170223_ch/170223_res.htm', 'https://o-site.spb.ru/_races/170223_ch/20170223_RES.pdf'],
         split: 'https://o-site.spb.ru/_races/170223_ch/170223_split.htm',
+        starters: 329,
+        finishers: 298,
         info: 'Дистанция: маркированная трасса (прокол в карте)',
         o_site: '170223_ch',
         maps: [
@@ -266,6 +294,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170224_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170224_split.htm',
+        starters: 169,
+        finishers: 145,
         o_site: '2017WN',
         o_gps: 1819,
         map: 'garbolovo_vuoly_2008'
@@ -280,6 +310,8 @@ let events2017 = [
         o_reg: 696,
         res: ['https://o-site.spb.ru/_races/170225_VUZ/170225_res.htm', 'https://o-site.spb.ru/_races/170225_VUZ/170225_res_pred.pdf'],
         split: 'https://o-site.spb.ru/_races/170225_VUZ/170225_split.htm',
+        starters: 156,
+        finishers: 149,
         o_site: '170225_VUZ',
         bulletin: 'https://o-site.spb.ru/_races/170225_VUZ/17022_%20info3.pdf'
     },
@@ -292,6 +324,8 @@ let events2017 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/170226_ch/170226_res.htm', 'https://o-site.spb.ru/_races/170226_ch/170226_res1.pdf'],
         split: 'https://o-site.spb.ru/_races/170226_ch/170226_split.htm',
+        starters: 330,
+        finishers: 313,
         o_site: '170226_ch'
     },
     {
@@ -315,6 +349,8 @@ let events2017 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/170305/170305_res.htm', 'https://o-site.spb.ru/_races/170305/170305_res.pdf'],
         split: 'https://o-site.spb.ru/_races/170305/170305_split.htm',
+        starters: 337,
+        finishers: 303,
         o_site: '170305',
         bulletin: 'https://o-site.spb.ru/_races/170305/170305_info3.pdf'
     },
@@ -326,6 +362,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170305_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170305_split.htm',
+        starters: 262,
+        finishers: 235,
         o_site: '2017WN',
         o_gps: 1854,
         map: 'sestroretsk_tamozhennaya_doroga_2021'
@@ -356,6 +394,8 @@ let events2017 = [
         reg: 'http://o-reg.spb.ru/',
         res: ['https://o-site.spb.ru/_races/17031112/17031112_sum.htm', 'https://o-site.spb.ru/_races/17031112/170312_rez.htm'],
         split: 'https://o-site.spb.ru/_races/17031112/170312_spl.htm',
+        starters: 113,
+        finishers: 102,
         start: 'VSEV_VESTI',
         o_site: '17031112',
         bulletin: 'https://o-site.spb.ru/_races/17031112/17031112_info.pdf'
@@ -367,6 +407,8 @@ let events2017 = [
         name: 'Весёлый Ветер',
         o_reg: 706,
         res: 'https://o-site.spb.ru/_races/170312/170312_res.htm',
+        starters: 283,
+        finishers: 236,
         photo: 'http://vk.com/album-9087078_242268462',
         o_site: '170312',
         map: 'pushkin_nizhny_2019',
@@ -381,6 +423,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170312_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170312_split.htm',
+        starters: 362,
+        finishers: 321,
         o_site: '2017WN',
         map: 'toksovo_malinovaya_gora_2013'
     },
@@ -392,6 +436,8 @@ let events2017 = [
         reg: 'http://sportident.ru/entry/event_info.php?id=2026',
         res: ['https://o-site.spb.ru/_races/17031719/170318-19_summ.htm', 'https://o-site.spb.ru/_races/17031719/170319_rezSC.htm'],
         split: 'https://o-site.spb.ru/_races/17031719/170319_splitSC.htm',
+        starters: 111,
+        finishers: 95,
         o_site: '17031719',
         bulletin: 'https://o-site.spb.ru/_races/17031719/17031719_info.pdf'
     },
@@ -403,6 +449,8 @@ let events2017 = [
         o_reg: 710,
         res: 'https://o-site.spb.ru/_races/170319_FoxTeam/170319_rezFT.htm',
         split: 'https://o-site.spb.ru/_races/170319_FoxTeam/170319_splitsFT.htm',
+        starters: 82,
+        finishers: 72,
         o_site: '170319_FoxTeam',
         bulletin: 'https://o-site.spb.ru/_races/170319_FoxTeam/170319_ft_info2.pdf',
         map: 'ilychevo_2016'
@@ -415,6 +463,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170319_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170319_split.htm',
+        starters: 208,
+        finishers: 190,
         o_site: '2017WN',
         map: 'orovo_2019'
     },
@@ -435,6 +485,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170325_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170325_split.htm',
+        starters: 149,
+        finishers: 140,
         o_site: '2017WN',
         map: 'voejkovo_2009'
     },
@@ -455,6 +507,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170402_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170402_split.htm',
+        starters: 101,
+        finishers: 91,
         o_site: '2017WN',
         map: 'garbolovo_sirkkajarvi'
     },
@@ -487,6 +541,8 @@ let events2017 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/170223_VT/170409_rez.htm',
         split: 'https://o-site.spb.ru/_races/170223_VT/170409_spl.htm',
+        starters: 376,
+        finishers: 376,
         o_site: '170223_VT',
         bulletin: 'https://o-site.spb.ru/_races/170223_VT/170409_info.pdf',
         map: 'sosnovka_2014'
@@ -499,6 +555,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170409_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170409_split.htm',
+        starters: 194,
+        finishers: 176,
         o_site: '2017WN'
     },
     {
@@ -532,7 +590,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170413_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170413_res.htm',
+        starters: 9,
+        finishers: 9
     },
     {
         id: 'SPB_20170414_1',
@@ -547,6 +607,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170314-15/170415_split_utro.htm',
             'https://o-site.spb.ru/_races/170314-15/170415_split_day.htm'
         ],
+        starters: 32,
+        finishers: 32,
         info: 'Спринты от команды FoxTeam',
         o_site: '170314-15',
         bulletin: 'https://o-site.spb.ru/_races/170314-15/170414-info.pdf'
@@ -559,6 +621,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170416_rez_MT.htm',
         split: 'http://o-site.spb.ru/_races/170416/170416_split_MT.htm',
+        starters: 175,
+        finishers: 158,
         o_site: '170416',
         o_gps: 2064,
         map: 'toksovo_okhta_park_2008'
@@ -570,6 +634,8 @@ let events2017 = [
         name: 'Спортивное ориентирование - в школу, Пушкинский р-н',
         res: ['https://o-site.spb.ru/_races/170419/170419_res_lab.htm', 'https://o-site.spb.ru/_races/170419/170419_res.htm'],
         split: 'https://o-site.spb.ru/_races/170419/170419_split.htm',
+        starters: 723,
+        finishers: 496,
         photo: 'https://o-site.spb.ru/_races/170419/170419_res_foto.htm',
         video: 'https://www.youtube.com/watch?v=-lFWcywDf5Q',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
@@ -594,7 +660,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170420_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170420_res.htm',
+        starters: 16,
+        finishers: 15
     },
     {
         id: 'SPB_20170422_1',
@@ -619,6 +687,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170423/170423_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170423/170422_splits.htm', 'https://o-site.spb.ru/_races/170423/170423_splits.htm'],
+        starters: {'2017-04-22': 360, '2017-04-23': 770},
+        finishers: {'2017-04-22': 325, '2017-04-23': 691},
         info: '22 апреля - Спринт с 15.00 23 апреля - Классика с 12.00',
         publish: 'https://o-site.spb.ru/race.php?id=170423',
         o_site: '170423',
@@ -664,6 +734,8 @@ let events2017 = [
         o_reg: 743,
         res: 'https://o-site.spb.ru/_races/170429_WOr/170429_res.htm',
         split: 'https://o-site.spb.ru/_races/170429_WOr/170429_split.htm',
+        starters: 113,
+        finishers: 91,
         o_site: '170429_WOr',
         bulletin: 'https://o-site.spb.ru/_races/170429_WOr/170429_info.pdf',
         map: 'pastorskoe_mednoe_2009'
@@ -678,6 +750,8 @@ let events2017 = [
         reg: 'http://x-race.info/calendar/92112/request/',
         res: 'https://o-site.spb.ru/_races/170429/170429GK_res.pdf',
         split: 'https://o-site.spb.ru/_races/170429/170429GK_split.htm',
+        starters: 45,
+        finishers: 45,
         start: 'GORNY_CROSS',
         o_site: '170429',
         bulletin: 'http://x-race.info/calendar/92112/gornyy-kross-55-'
@@ -694,6 +768,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170430-0501_gdtu/170501_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170430-0501_gdtu/170430_split.htm', 'https://o-site.spb.ru/_races/170430-0501_gdtu/170501_split.htm'],
+        starters: {'2017-04-30': 240, '2017-05-01': 171},
+        finishers: {'2017-04-30': 232, '2017-05-01': 170},
         info: '30 апреля - кросс классика, 01 мая - кросс спринт.',
         o_site: '170430-0501_gdtu',
         bulletin: 'https://o-site.spb.ru/_races/170430-0501_gdtu/170430_info1-3_polyany_3.pdf',
@@ -729,6 +805,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170430_rez_MT.pdf',
         split: 'http://o-site.spb.ru/_races/170416/170430_split_MT.htm',
+        starters: 183,
+        finishers: 174,
         o_site: '170416'
     },
     {
@@ -758,6 +836,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170501_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170501_split.htm',
+        starters: 307,
+        finishers: 290,
         o_site: '2017WN'
     },
     {
@@ -768,6 +848,8 @@ let events2017 = [
         start: 'SCHOOL',
         res: ['https://o-site.spb.ru/_races/170503/170503_res_lab.htm', 'https://o-site.spb.ru/_races/170503/170503_res.htm'],
         split: 'https://o-site.spb.ru/_races/170503/170503_split.htm',
+        starters: 229,
+        finishers: 169,
         photo: 'https://o-site.spb.ru/_races/170503/170503_res_foto.xls',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '170503',
@@ -782,6 +864,8 @@ let events2017 = [
         reg: 'http://sport-orient.ru/products/sorevnovaniya-po-rogeynu/kvr-2017-vtoroy-etap',
         res: 'https://o-site.spb.ru/_races/170506/170506_res.htm',
         split: 'https://o-site.spb.ru/_races/170506/170506_split.htm',
+        starters: 82,
+        finishers: 82,
         o_site: '170506',
         bulletin: 'https://o-site.spb.ru/_races/170506/170506_info.pdf',
         map: 'voejkovo_2014'
@@ -793,6 +877,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170506_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170506_split.htm',
+        starters: 161,
+        finishers: 139,
         o_site: '2017WN',
         map: ['krasnaja_gorka_2016','toksovo_malinovaya_gora_2013','garbolovo_sirkkajarvi']
     },
@@ -815,6 +901,8 @@ let events2017 = [
         o_reg: 747,
         res: 'https://o-site.spb.ru/_races/170507FT/170507_res.htm',
         split: 'https://o-site.spb.ru/_races/170507FT/170507_split.htm',
+        starters: 113,
+        finishers: 99,
         o_site: '170507FT',
         bulletin: 'https://o-site.spb.ru/_races/170507FT/170507_info.pdf'
     },
@@ -825,6 +913,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 1 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170508_split.htm',
+        starters: 338,
+        finishers: 314,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#234',
         start: 'YM_CUP',
         o_gps: 2230,
@@ -838,6 +928,8 @@ let events2017 = [
         o_reg: 749,
         res: 'https://o-site.spb.ru/_races/170509/170509_res.htm',
         split: 'https://o-site.spb.ru/_races/170509/170509_split.htm',
+        starters: 212,
+        finishers: 182,
         o_site: '170509',
         bulletin: 'https://o-site.spb.ru/_races/170509/170509_info.htm',
         map: 'orekhovo_rakitinskoe_2004',
@@ -851,6 +943,8 @@ let events2017 = [
         o_reg: 738,
         res: 'https://o-site.spb.ru/_races/170426_CA/170510_res.htm',
         split: 'https://o-site.spb.ru/_races/170426_CA/170510_split.htm',
+        starters: 219,
+        finishers: 129,
         video: 'https://www.youtube.com/watch?v=92OJ2UKCfsw',
         o_site: '170426_CA',
         bulletin: 'https://o-site.spb.ru/_races/170426_CA/170426_info.htm',
@@ -876,6 +970,8 @@ let events2017 = [
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
         split: 'https://o-site.spb.ru/_races/2017_KS/170511_res.htm',
+        starters: 52,
+        finishers: 46,
         map: 'oselki_2015'
     },
     {
@@ -886,6 +982,8 @@ let events2017 = [
         start: 'LO_CHAMP',
         res: 'https://o-site.spb.ru/_races/17042901/17051314_res_official.zip',
         split: ['https://o-site.spb.ru/_races/17042901/170513_split.htm', 'https://o-site.spb.ru/_races/17042901/170514_split.htm'],
+        starters: {'2017-05-13': 424, '2017-05-14': 719},
+        finishers: {'2017-05-13': 380, '2017-05-14': 642},
         o_site: '17042901',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#235',
         o_gps: {
@@ -909,6 +1007,8 @@ let events2017 = [
         ],
         res: 'https://kandid.ru/?p=5_2017',
         split: 'https://kandid.ru/vmb2017s.htm',
+        starters: 237,
+        finishers: 237,
         photo: 'https://vk.com/album-29327859_244490626',
         bulletin: 'https://kandid.ru/oldrules/vmb2017.pdf',
     },
@@ -919,6 +1019,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 2 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170514_split.htm',
+        starters: 719,
+        finishers: 642,
         start: 'YM_CUP'
     },
     {
@@ -928,6 +1030,8 @@ let events2017 = [
         name: 'Спортивное ориентирование - в школу, Калининский р-он',
         res: ['https://o-site.spb.ru/_races/170517/170517_res_lab.htm', 'https://o-site.spb.ru/_races/170517/170517_res.htm'],
         split: 'https://o-site.spb.ru/_races/170517/170517_split.htm',
+        starters: 343,
+        finishers: 222,
         photo: 'https://o-site.spb.ru/_races/170517/170517_res_foto.htm',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '170517',
@@ -974,6 +1078,8 @@ let events2017 = [
         o_site: '170520_SPb',
         bulletin: 'https://o-site.spb.ru/_races/170520_SPb/170508_info1.pdf',
         split: 'https://o-site.spb.ru/_races/170520_SPb/170520_res.htm',
+        starters: 2014,
+        finishers: 1291,
         map: '300_let_spb_2022'
     },
     {
@@ -1006,6 +1112,8 @@ let events2017 = [
         o_reg: 754,
         res: 'https://o-site.spb.ru/_races/170520_Az/170521_res.htm',
         split: 'https://o-site.spb.ru/_races/170520_Az/170521_split.htm',
+        starters: 126,
+        finishers: 114,
         o_site: '170520_Az',
         bulletin: 'https://o-site.spb.ru/_races/170520_Az/170521_info3.htm',
         owner: 'AZIMUT'
@@ -1018,6 +1126,8 @@ let events2017 = [
         o_reg: 753,
         res: ['https://o-site.spb.ru/_races/170521/170521_rez_RA.htm', 'https://o-site.spb.ru/_races/170521/170521_rez_nov.pdf'],
         split: 'https://o-site.spb.ru/_races/170521/170521_split_RA.htm',
+        starters: 366,
+        finishers: 332,
         owner: 'SFSO_LO',
         o_site: '170521',
         o_gps: {
@@ -1036,6 +1146,8 @@ let events2017 = [
         type: 'VELO',
         res: ['https://o-site.spb.ru/_races/170521_velo/170521_rez.htm', 'https://o-site.spb.ru/_races/170521_velo/170521_res.pdf'],
         split: 'https://o-site.spb.ru/_races/170521_velo/170521_splits.htm',
+        starters: 83,
+        finishers: 77,
         o_site: '170521_velo',
         bulletin: 'https://o-site.spb.ru/_races/170521_velo/170521_info1.htm',
         map: 'sestroretsk_detskie_djuny_velo_2025'
@@ -1047,6 +1159,8 @@ let events2017 = [
         name: 'Всемирный День Ориентирования',
         res: 'https://o-site.spb.ru/_races/170524/170524_res.htm',
         split: 'https://o-site.spb.ru/_races/170524/170524_split.htm',
+        starters: 445,
+        finishers: 405,
         o_site: '170524',
         bulletin: 'https://o-site.spb.ru/_races/170524/170524_info2.pdf',
         map: 'politekh_2022'
@@ -1080,6 +1194,8 @@ let events2017 = [
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
         split: 'https://o-site.spb.ru/_races/2017_KS/170525_res.htm',
+        starters: 63,
+        finishers: 61,
         map: 'toksovo_okhta_park_2008'
     },
     {
@@ -1091,6 +1207,8 @@ let events2017 = [
         reg: 'http://sportident.ru/entry/event_info.php?id=2029',
         res: 'http://spbof.ru/ru/docs/finish/61-leto/1518-rezultaty-sprint',
         split: 'http://www.o-site.spb.ru/_races/170427-28_VT/170527_split_VT.htm',
+        starters: 684,
+        finishers: 566,
         o_site: '170527',
         bulletin: 'https://o-site.spb.ru/_races/170527/17052728_info.pdf',
         reskeep: 255
@@ -1113,6 +1231,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170427-28_VT/170528_split_night.htm',
             'https://o-site.spb.ru/_races/170427-28_VT/170528_split_day.htm'
         ],
+        starters: 612,
+        finishers: 566,
         video: [
             'https://www.youtube.com/watch?v=1KuUhE1SI3Y',
             'https://www.youtube.com/watch?v=_pwtEzlTaQY',
@@ -1143,6 +1263,8 @@ let events2017 = [
         start: 'GORNY_CROSS',
         res: 'https://o-site.spb.ru/_races/170527R/170527R_res.pdf',
         split: 'https://o-site.spb.ru/_races/170527R/170527R_split.htm',
+        starters: 37,
+        finishers: 37,
         fmt: '24, 6(5)',
         o_site: '170527R',
         type: 'ROGAINE',
@@ -1170,6 +1292,8 @@ let events2017 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/ba2017-2.png'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm',
+        starters: 120,
+        finishers: 120,
         bulletin: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017_polojenie.pdf',
     },
     {
@@ -1181,6 +1305,8 @@ let events2017 = [
         reg: 'http://sportident.ru/entry/event_info.php?id=2029',
         res: 'http://spbof.ru/ru/docs/finish/61-leto/1520-rezultaty-klassika',
         split: 'http://www.o-site.spb.ru/_races/170427-28_VT/170528_split_day.htm',
+        starters: 702,
+        finishers: 639,
         o_site: '170528',
         bulletin: 'http://o-site.spb.ru/_races/170527/17052728_info.pdf',
         reskeep: 253,
@@ -1203,7 +1329,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170601_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170601_res.htm',
+        starters: 37,
+        finishers: 31
     },
     {
         id: 'SPB_20170602_1',
@@ -1223,6 +1351,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17060204/170603_split.htm',
             'https://o-site.spb.ru/_races/17060204/170604_split.htm'
         ],
+        starters: {'2017-06-02': 357, '2017-06-03': 568, '2017-06-04': 576},
+        finishers: {'2017-06-02': 318, '2017-06-03': 508, '2017-06-04': 513},
         video: 'https://www.youtube.com/watch?v=7zpDGB2rY9s',
         start: 'WN',
         o_site: '17060204',
@@ -1268,6 +1398,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17060911/170611_split_g.htm',
             'https://o-site.spb.ru/_races/17060911/170611_split_ut.htm'
         ],
+        starters: 428,
+        finishers: 381,
         video: 'https://www.youtube.com/watch?v=J9Ubz-neCK8',
         start: 'NA',
         o_site: '17060911',
@@ -1308,6 +1440,8 @@ let events2017 = [
         start: 'YM',
         o_site: '170612v',
         split: 'http://o-site.spb.ru/_races/17061218/170612V_split.htm',
+        starters: 58,
+        finishers: 56,
         maps: [
             'https://o-site.spb.ru/_races/170612v/170612velo_Petya1.jpg'
         ]
@@ -1335,6 +1469,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17061218/170616_split.htm',
             'https://o-site.spb.ru/_races/17061218/170617_split.htm'
         ],
+        starters: {'2017-06-13': 416, '2017-06-14': 427, '2017-06-16': 322, '2017-06-17': 380},
+        finishers: {'2017-06-13': 385, '2017-06-14': 427, '2017-06-16': 299, '2017-06-17': 323},
         start: 'YM',
         o_site: '17061218',
         bulletin: 'https://o-site.spb.ru/_races/17061218/17061218_info.pdf',
@@ -1347,6 +1483,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 3 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170612S_split.htm',
+        starters: 112,
+        finishers: 111,
         start: 'YM_CUP'
     },
     {
@@ -1372,6 +1510,8 @@ let events2017 = [
         o_reg: 764,
         res: ['https://o-site.spb.ru/_races/170701/170701_res.htm', 'https://o-site.spb.ru/_races/170701/170701_sprint_of.pdf'],
         split: 'https://o-site.spb.ru/_races/170701/170701_split.htm',
+        starters: 68,
+        finishers: 61,
         o_site: '170701',
         bulletin: 'https://o-site.spb.ru/_races/170701/170701_sprint_info2.pdf'
     },
@@ -1394,6 +1534,8 @@ let events2017 = [
         o_reg: 765,
         res: ['https://o-site.spb.ru/_races/170702/170702_res.htm', 'https://o-site.spb.ru/_races/170702/170702_long_of.pdf'],
         split: 'https://o-site.spb.ru/_races/170702/170702_split.htm',
+        starters: 84,
+        finishers: 76,
         o_site: '170702',
         bulletin: 'https://o-site.spb.ru/_races/170702/20170701_long_info2.pdf',
         map: 'voejkovo_velo'
@@ -1405,6 +1547,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 4 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170702_split.htm',
+        starters: 275,
+        finishers: 260,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#236',
         start: 'YM_CUP'
     },
@@ -1417,6 +1561,8 @@ let events2017 = [
         o_reg: 771,
         res: 'https://o-site.spb.ru/_races/170708/results.htm',
         split: 'https://o-site.spb.ru/_races/170708/splits.htm',
+        starters: 82,
+        finishers: 82,
         o_site: '170708',
         bulletin: 'https://o-site.spb.ru/_races/170708/170708_info.pdf'
     },
@@ -1438,6 +1584,8 @@ let events2017 = [
         o_reg: 773,
         res: 'https://o-site.spb.ru/_races/2017_Per/170709_res.htm',
         split: 'https://o-site.spb.ru/_races/2017_Per/170709_split.htm',
+        starters: 130,
+        finishers: 118,
         info: 'Серия из четырёх личных стартов',
         o_site: '2017_Per',
         bulletin: 'https://o-site.spb.ru/_races/2017_Per/170709_info.pdf'
@@ -1451,6 +1599,8 @@ let events2017 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/170715R/170715R_res.pdf',
         split: 'https://o-site.spb.ru/_races/170715R/170715R_split.htm',
+        starters: 145,
+        finishers: 145,
         video: 'https://www.youtube.com/watch?v=YoR_-JyNeZ8',
         fmt: '6(5), 3',
         o_site: '170715R',
@@ -1469,6 +1619,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17072223/170723_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/17072223/170722_split.htm', 'https://o-site.spb.ru/_races/17072223/170723_split.htm'],
+        starters: {'2017-07-22': 292, '2017-07-23': 304},
+        finishers: {'2017-07-22': 245, '2017-07-23': 288},
         owner: 'WN',
         o_site: '17072223'
     },
@@ -1480,6 +1632,8 @@ let events2017 = [
         start: 'PERSPEKTIVA',
         o_reg: 775,
         res: 'https://o-site.spb.ru/_races/170723/170723_res.htm',
+        starters: 66,
+        finishers: 66,
         info: 'Серия из четырёх личных стартов',
         o_site: '170723',
         bulletin: 'https://o-site.spb.ru/_races/170723/170723_info.pdf'
@@ -1493,6 +1647,8 @@ let events2017 = [
         reg: 'http://sportident.ru/entry/event_info.php?id=3389',
         res: 'https://o-site.spb.ru/_races/17072930/17072930_sum.htm',
         split: ['https://o-site.spb.ru/_races/17072930/170729_split.htm', 'https://o-site.spb.ru/_races/17072930/170730_split.htm'],
+        starters: {'2017-07-29': 177, '2017-07-30': 0},
+        finishers: {'2017-07-29': 172, '2017-07-30': 0},
         o_site: '17072930',
         bulletin: 'https://o-site.spb.ru/_races/17072930/17072930_info.pdf'
     },
@@ -1505,6 +1661,8 @@ let events2017 = [
         o_reg: 776,
         res: 'https://o-site.spb.ru/_races/170806_Per/170806_res.htm',
         split: 'https://o-site.spb.ru/_races/170806_Per/170806_split.htm',
+        starters: 129,
+        finishers: 119,
         video: 'https://www.youtube.com/watch?v=3TJU7WWugjI',
         info: 'Серия из четырёх личных стартов',
         o_site: '170806_Per',
@@ -1524,6 +1682,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17081213/170813_res_.htm'
         ],
         split: ['https://o-site.spb.ru/_races/17081213/170812_split_.htm', 'https://o-site.spb.ru/_races/17081213/170813_split_.htm'],
+        starters: {'2017-08-12': 166, '2017-08-13': 160},
+        finishers: {'2017-08-12': 157, '2017-08-13': 156},
         info: 'Двухдневные соревнования. Проводит клуб Белые Ночи.',
         o_site: '17081213',
         map: 'smoljanoe_2015',
@@ -1544,6 +1704,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 5 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170819_split.htm',
+        starters: 226,
+        finishers: 212,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#237',
         start: 'YM_CUP',
         map: 'pervomayskoe_2021'
@@ -1555,6 +1717,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 6 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170820_split.htm',
+        starters: 208,
+        finishers: 198,
         start: 'YM_CUP',
         map: 'pervomayskoe_2021'
     },
@@ -1577,6 +1741,8 @@ let events2017 = [
         o_reg: 782,
         res: 'https://o-site.spb.ru/_races/170826_Per/170826_res.htm',
         split: 'https://o-site.spb.ru/_races/170826_Per/170826_split.htm',
+        starters: 112,
+        finishers: 105,
         info: 'Серия из четырёх личных стартов',
         o_site: '170826_Per',
         bulletin: 'https://o-site.spb.ru/_races/170826_Per/170826_info.pdf',
@@ -1590,6 +1756,8 @@ let events2017 = [
         name: 'Памяти Димы Фатидинова',
         res: 'https://o-site.spb.ru/_races/170827/170827_PDF_rez.htm',
         split: 'https://o-site.spb.ru/_races/170827/170827_PDF_split.htm',
+        starters: 147,
+        finishers: 144,
         info: 'Ежегодные соревнования Памяти Димы Фатидинова',
         o_site: '170827',
         bulletin: 'https://o-site.spb.ru/_races/170827/170827_info1.PDF',
@@ -1602,6 +1770,8 @@ let events2017 = [
         name: 'Яркий Кубок 2017, 7 этап',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/170902_split.htm',
+        starters: 272,
+        finishers: 256,
         start: 'YM_CUP'
     },
     {
@@ -1649,7 +1819,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170907_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170907_res.htm',
+        starters: 61,
+        finishers: 51
     },
     {
         id: 'SPB_20170909_1',
@@ -1680,6 +1852,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170909_res.pdf',
         split: 'http://o-site.spb.ru/_races/170416/170909_split.htm',
+        starters: 119,
+        finishers: 103,
         o_site: '170416'
     },
     {
@@ -1690,6 +1864,8 @@ let events2017 = [
         o_reg: 786,
         res: ['https://o-site.spb.ru/_races/170910_BN/170910_res.pdf', 'https://o-site.spb.ru/_races/170910_BN/170910_res_.htm'],
         split: 'https://o-site.spb.ru/_races/170910_BN/170910_split_.htm',
+        starters: 554,
+        finishers: 506,
         info: '8-е традиционные соревнования на призы компании Триколор ТВ',
         owner: 'WN',
         o_site: '170910_BN',
@@ -1725,7 +1901,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170914_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170914_res.htm',
+        starters: 65,
+        finishers: 56
     },
     {
         id: 'SPB_20170916_1',
@@ -1735,6 +1913,8 @@ let events2017 = [
         type: 'VELO',
         res: 'http://velopiter.spb.ru/club/fest17/mtbo-fin.htm',
         split: 'http://velopiter.spb.ru/club/fest17/mtbo-split.htm',
+        starters: 27,
+        finishers: 18,
         o_site: '170916',
         map: 'poljany_velo_2023'
     },
@@ -1751,6 +1931,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170916_LO/170916_res_Chem.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/170916_LO/170916_split.htm',
+        starters: 280,
+        finishers: 250,
         o_site: '170916_LO',
         bulletin: 'https://o-site.spb.ru/_races/170916_LO/17091617_info2_.pdf'
     },
@@ -1767,6 +1949,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170917_LO/170917_res_Chem.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/170917_LO/170917_split.htm',
+        starters: 787,
+        finishers: 710,
         o_site: '170917_LO',
         bulletin: 'https://o-site.spb.ru/_races/170917_LO/17091617_info2_.pdf',
         o_gps: 2838
@@ -1790,7 +1974,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170921_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170921_res.htm',
+        starters: 61,
+        finishers: 54
     },
     {
         id: 'SPB_20170922_1',
@@ -1804,6 +1990,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170922-25/170925_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170922-25/170923_split.htm', 'https://o-site.spb.ru/_races/170922-25/170925_split.htm'],
+        starters: {'2017-09-23': 203, '2017-09-25': 197},
+        finishers: {'2017-09-23': 176, '2017-09-25': 174},
         info: '22-25 сентября в ЗЦ «Зеркальный» пройдет традиционная осенняя смена юных ориентировщиков города. В программе тренировки на местности и участие в соревнованиях «СТАРТЫ в ЗЕРКАЛЬНОМ» и Первенстве Санкт-Петербурга. Подробности в информационных материалах. Организаторы просят руководителей групп подтвердить количество путевок по тел. 89213182044',
         o_site: '170922-25',
         map: 'zerkalny_2002',
@@ -1824,6 +2012,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170923/170923_kom_res.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/170923/170923_split.htm',
+        starters: 124,
+        finishers: 98,
         o_site: '170923',
         map: 'polyustrovsky_2022'
     },
@@ -1837,6 +2027,8 @@ let events2017 = [
         coord: [59.278816, 32.380589],
         res: 'https://o-site.spb.ru/_races/170923_velo/170923_res_velo.html',
         split: 'https://o-site.spb.ru/_races/170923_velo/170923_split_velo.html',
+        starters: 43,
+        finishers: 31,
         o_site: '170923_velo',
         orgeo: 5076,
         bulletin: 'https://o-site.spb.ru/_races/170923_velo/170923_info_velo.pdf',
@@ -1877,6 +2069,8 @@ let events2017 = [
         start: 'SCHOOL',
         res: ['https://o-site.spb.ru/_races/170926/170926_res_lab.htm', 'https://o-site.spb.ru/_races/170926/170926_res.htm'],
         split: 'https://o-site.spb.ru/_races/170926/170926_split.htm',
+        starters: 479,
+        finishers: 290,
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '170926'
     },
@@ -1887,6 +2081,8 @@ let events2017 = [
         start: 'WEEKLY_ORIENT',
         res: 'http://o-site.spb.ru/_races/2017_W_Or/170926_res.htm',
         split: 'http://o-site.spb.ru/_races/2017_W_Or/170926_split.htm',
+        starters: 13,
+        finishers: 10,
         o_site: '2017_W_Or',
         bulletin: 'https://o-site.spb.ru/_races/2017_W_Or/171223_info.pdf'
     },
@@ -1906,7 +2102,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/170928_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/170928_res.htm',
+        starters: 66,
+        finishers: 55
     },
     {
         id: 'SPB_20170929_1',
@@ -1916,6 +2114,8 @@ let events2017 = [
         o_site: '170929',
         bulletin: 'https://o-site.spb.ru/_races/170929/170929_info.pdf',
         split: 'https://o-site.spb.ru/_races/170929/170929_split.htm',
+        starters: 24,
+        finishers: 20,
         map: 'osinovaja_roscha_2013'
     },
     {
@@ -1963,6 +2163,8 @@ let events2017 = [
         ],
         map: 'orekhovo_vetrennoe_2004',
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-2/BAL2017s.htm',
+        starters: 125,
+        finishers: 125,
         bulletin: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-2/BAL2017_polojenie.pdf',
     },
     {
@@ -1973,6 +2175,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170930_mt_rez.htm',
         split: 'http://o-site.spb.ru/_races/170416/170930_mt_split.htm',
+        starters: 83,
+        finishers: 83,
         o_site: '170416',
         o_gps: {
             'A-pro': 2887,
@@ -1998,6 +2202,8 @@ let events2017 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/171001/171001_res.htm', 'https://o-site.spb.ru/_races/171001/171001_resall.pdf'],
         split: 'https://o-site.spb.ru/_races/171001/171001_split.htm',
+        starters: 670,
+        finishers: 633,
         o_site: '171001',
         reskeep: 232,
         o_gps: {
@@ -2012,6 +2218,8 @@ let events2017 = [
         start: 'WEEKLY_ORIENT',
         res: 'http://o-site.spb.ru/_races/2017_W_Or/171003_res.htm',
         split: 'http://o-site.spb.ru/_races/2017_W_Or/171003_split.htm',
+        starters: 23,
+        finishers: 16,
         o_site: '2017_W_Or',
         bulletin: 'https://o-site.spb.ru/_races/2017_W_Or/171223_info.pdf'
     },
@@ -2022,6 +2230,8 @@ let events2017 = [
         name: 'Спортивное ориентирование - в школу, Фрунзенский р-он',
         res: ['https://o-site.spb.ru/_races/171004/171004_res_lab.htm', 'https://o-site.spb.ru/_races/171004/171004_res.htm'],
         split: 'https://o-site.spb.ru/_races/171004/171004_split.htm',
+        starters: 382,
+        finishers: 295,
         photo: 'http://vk.com/fazer_russia?w=wall-51571395_4148&z=album-51571395_247911082',
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '171004',
@@ -2035,6 +2245,8 @@ let events2017 = [
         name: 'Старт памяти одноклубника Коли Иванова',
         res: 'https://o-site.spb.ru/_races/171004_PPKI/171004_PPKI_rez.htm',
         split: 'https://o-site.spb.ru/_races/171004_PPKI/171004_PPKI_split.htm',
+        starters: 80,
+        finishers: 70,
         o_site: '171004_PPKI',
         bulletin: 'https://o-site.spb.ru/_races/171004_PPKI/171007_info.pdf'
     },
@@ -2046,7 +2258,9 @@ let events2017 = [
         start: 'KUZMOLOVSKY_STARTS',
         o_site: '2017_KS',
         bulletin: 'https://o-site.spb.ru/_races/2017_KS/171005_info.pdf',
-        split: 'https://o-site.spb.ru/_races/2017_KS/171005_res.htm'
+        split: 'https://o-site.spb.ru/_races/2017_KS/171005_res.htm',
+        starters: 66,
+        finishers: 40
     },
     {
         id: 'SPB_20171007_1',
@@ -2055,6 +2269,8 @@ let events2017 = [
         name: 'Парковый спринт Золотая Осень',
         res: 'https://o-site.spb.ru/_races/171007kr/171007_res.htm',
         split: 'https://o-site.spb.ru/_races/171007kr/171007_split.htm',
+        starters: 193,
+        finishers: 160,
         o_site: '171007kr',
         map: 'polyustrovsky_2022'
     },
@@ -2067,6 +2283,8 @@ let events2017 = [
         o_reg: 800,
         res: ['https://o-site.spb.ru/_races/171007_V/171007_res_VUZ.htm', 'https://o-site.spb.ru/_races/171007_V/171007_Vkom.pdf'],
         split: 'https://o-site.spb.ru/_races/171007_V/171007_split_VUZ.htm',
+        starters: 198,
+        finishers: 168,
         o_site: '171007_V',
         bulletin: 'https://o-site.spb.ru/_races/171007_V/171007_info3_VUZ.pdf'
     },
@@ -2079,6 +2297,8 @@ let events2017 = [
         o_reg: 801,
         res: 'https://o-site.spb.ru/_races/171007_D/171007_res_gl.htm',
         split: 'https://o-site.spb.ru/_races/171007_D/171007_split_gl.htm',
+        starters: 41,
+        finishers: 28,
         o_site: '171007_D',
         bulletin: 'https://o-site.spb.ru/_races/171007_D/171007_info3_Gl.pdf'
     },
@@ -2105,6 +2325,8 @@ let events2017 = [
         ],
         res: 'https://kandid.ru/?p=5_2017a',
         split: 'https://kandid.ru/omb2017s.htm',
+        starters: 186,
+        finishers: 186,
         photo: 'https://vk.com/album-29327859_247777412',
         bulletin: 'https://kandid.ru/oldrules/omb2017.pdf',
     },
@@ -2117,6 +2339,8 @@ let events2017 = [
         o_reg: 796,
         res: ['https://o-site.spb.ru/_races/171008/171008_res_.htm', 'https://o-site.spb.ru/_races/171008/171008_res.pdf'],
         split: 'https://o-site.spb.ru/_races/171008/171008_split_.htm',
+        starters: 696,
+        finishers: 651,
         video: 'https://www.youtube.com/watch?v=O-5O-CrlOXw',
         o_site: '171008',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#238',
@@ -2144,6 +2368,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171014_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171014_split.htm',
+        starters: 118,
+        finishers: 110,
         o_site: '2018WN'
     },
     {
@@ -2164,6 +2390,8 @@ let events2017 = [
         o_reg: 802,
         res: 'https://o-site.spb.ru/_races/171014_Az/171015_res__.htm',
         split: 'https://o-site.spb.ru/_races/171014_Az/171015_split__.htm',
+        starters: 415,
+        finishers: 381,
         info: 'Традиционные осенние соревнования КСО "Азимут"',
         o_site: '171014_Az',
         bulletin: 'https://o-site.spb.ru/_races/171014_Az/171015_info3.htm',
@@ -2177,6 +2405,8 @@ let events2017 = [
         name: 'Спортивное ориентирование - в школу, Красногвардейский р-он',
         res: ['https://o-site.spb.ru/_races/171018/171018_res_lab.htm', 'https://o-site.spb.ru/_races/171018/171018_res.htm'],
         split: 'https://o-site.spb.ru/_races/171018/171018_split.htm',
+        starters: 280,
+        finishers: 178,
         info: 'Проект Федерации Спортивного Ориентирования Санкт-Петербурга, направленный на популяризацию спортивного ориентирования среди школьников. Проходит при поддержке: Комитета по молодежной политике и взаимодействию с общественными организациями Санкт-Петербурга, Комитета по образованию Санкт-Петербурга, ОАО "Фацер"',
         o_site: '171018',
         map: 'school_133_2017',
@@ -2198,6 +2428,8 @@ let events2017 = [
         place: 'им Калинина',
         res: ['https://o-site.spb.ru/_races/17102122/171021_res.htm', 'https://o-site.spb.ru/_races/17102122/171022_res.htm'],
         split: ['https://o-site.spb.ru/_races/17102122/171021_split.htm', 'https://o-site.spb.ru/_races/17102122/171022_split.htm'],
+        starters: {'2017-10-21': 245, '2017-10-22': 620},
+        finishers: {'2017-10-21': 196, '2017-10-22': 582},
         bulletin: 'https://o-site.spb.ru/_races/17102122/17102122_info.pdf',
         video: 'https://www.youtube.com/watch?v=kqE3hRdAvww',
         owner: 'VYBORG',
@@ -2213,6 +2445,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171028_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171028_split.htm',
+        starters: 156,
+        finishers: 152,
         o_site: '2018WN',
         map: 'pukhtolova_gora_2023'
     },
@@ -2224,6 +2458,8 @@ let events2017 = [
         photo: 'http://vk.com/club128591100',
         o_site: '2017YC',
         split: 'http://www.o-site.spb.ru/_races/2017YC/171029_split.htm',
+        starters: 208,
+        finishers: 191,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#239',
         start: 'YM_CUP',
         map: 'pervomayskoe_2021'
@@ -2236,6 +2472,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/171029_MT_rez.htm',
         split: 'http://o-site.spb.ru/_races/170416/171029_MT_split.htm',
+        starters: 162,
+        finishers: 126,
         o_site: '170416',
         o_gps: {
             'A-pro': 3037,
@@ -2251,6 +2489,8 @@ let events2017 = [
         place: 'Поляны',
         res: ['https://o-site.spb.ru/_races/171103/171103_res.htm', 'https://o-site.spb.ru/_races/171103/171102_res.htm'],
         split: 'https://o-site.spb.ru/_races/171103/171102_split.htm',
+        starters: {'2017-11-02': 128, '2017-11-03': 121},
+        finishers: {'2017-11-02': 111, '2017-11-03': 120},
         o_site: '171103',
         bulletin: 'https://o-site.spb.ru/_races/171103/171103_info1.pdf'
     },
@@ -2262,6 +2502,8 @@ let events2017 = [
         o_reg: 809,
         res: 'https://o-site.spb.ru/_races/171004_OM/171104_res_.htm',
         split: 'https://o-site.spb.ru/_races/171004_OM/171104_split_.htm',
+        starters: 302,
+        finishers: 277,
         info: 'Традиционные праздничные соревнования КСО "Азимут"',
         o_site: '171004_OM',
         bulletin: 'https://o-site.spb.ru/_races/171004_OM/171104_info.pdf',
@@ -2276,6 +2518,8 @@ let events2017 = [
         reg: 'http://sport-orient.ru/products/sorevnovaniya-po-rogeynu/kvr-2017-vtoroy-etap',
         res: 'https://o-site.spb.ru/_races/171105/171105_res.htm',
         split: 'https://o-site.spb.ru/_races/171105/171105_split.htm',
+        starters: 82,
+        finishers: 82,
         video: 'https://www.youtube.com/watch?v=5S494VBMeFc',
         o_site: '171105',
         bulletin: 'https://o-site.spb.ru/_races/171105/171105_info.pdf'
@@ -2288,6 +2532,8 @@ let events2017 = [
         reg: 'http://sport-orient.ru/products/uncategorized/7-noyabrya-2017',
         res: 'https://o-site.spb.ru/_races/171107/171105_res2.htm',
         split: 'https://o-site.spb.ru/_races/171107/171105_split2.htm',
+        starters: 46,
+        finishers: 28,
         o_site: '171107',
         bulletin: 'https://o-site.spb.ru/_races/171107/171105_info.pdf'
     },
@@ -2299,6 +2545,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171106_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171106_split.htm',
+        starters: 105,
+        finishers: 98,
         o_site: '2018WN'
     },
     {
@@ -2309,6 +2557,8 @@ let events2017 = [
         name: 'МАРКИР-110',
         o_reg: 813,
         res: 'https://o-site.spb.ru/_races/171112_markir/171112_res1.html',
+        starters: 423,
+        finishers: 371,
         start: 'MARKIR_110',
         o_site: '171112_markir',
         bulletin: 'https://o-site.spb.ru/_races/171112_markir/171112_info.pdf',
@@ -2325,6 +2575,8 @@ let events2017 = [
         o_reg: 812,
         res: 'https://o-site.spb.ru/_races/171112/171112_res.htm',
         split: 'https://o-site.spb.ru/_races/171112/171112_split.htm',
+        starters: 262,
+        finishers: 237,
         info: 'ПЕРВЕНСТВО СДЮСШОР КУРОРТНОГО Р-НА САНКТ-ПЕТЕРБУРГА ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ ПАМЯТИ ЗОИ ВИКТОРОВНЫ ПЯТАКОВОЙ',
         o_site: '171112',
         bulletin: 'https://o-site.spb.ru/_races/171112/171112_info3.htm',
@@ -2339,6 +2591,8 @@ let events2017 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/171118R/171118R_res.pdf',
         split: 'https://o-site.spb.ru/_races/171118R/171118R_split.htm',
+        starters: 117,
+        finishers: 117,
         fmt: '7(6), 3',
         o_site: '171118R',
         bulletin: 'https://o-site.spb.ru/_races/171118R/171118R_info.pdf'
@@ -2351,6 +2605,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171118_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171118_split.htm',
+        starters: 194,
+        finishers: 175,
         o_site: '2018WN'
     },
     {
@@ -2361,6 +2617,8 @@ let events2017 = [
         o_reg: 815,
         res: 'https://o-site.spb.ru/_races/2017_Orientir/171125_res.htm',
         split: 'https://o-site.spb.ru/_races/2017_Orientir/171125_split.htm',
+        starters: 276,
+        finishers: 103,
         info: 'Традиционный тренировочный старт, проводимый КСО "Азимут"',
         o_site: '2017_Orientir',
         bulletin: 'https://o-site.spb.ru/_races/2017_Orientir/171125_info2.htm',
@@ -2406,6 +2664,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171202_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171202_split.htm',
+        starters: 161,
+        finishers: 134,
         o_site: '2018WN'
     },
     {
@@ -2416,6 +2676,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'https://o-site.spb.ru/_races/170416/171203_rez.htm',
         split: 'http://o-site.spb.ru/_races/170416/171203_split.htm',
+        starters: 412,
+        finishers: 412,
         publish: 'https://o-site.spb.ru/race.php?id=170416',
         o_site: '170416',
         maps: [
@@ -2434,6 +2696,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171209_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171209_split.htm',
+        starters: 124,
+        finishers: 106,
         o_site: '2018WN',
         map: 'kavgolovo_2017'
     },
@@ -2445,6 +2709,8 @@ let events2017 = [
         place: 'Сосновка',
         res: 'https://o-site.spb.ru/_races/171119_VT/171210_rez.htm',
         split: 'https://o-site.spb.ru/_races/171119_VT/171210_split.htm',
+        starters: 407,
+        finishers: 324,
         bulletin: 'https://o-site.spb.ru/_races/171119_VT/171210_info.pdf',
         o_site: '171119_VT',
         map: 'sosnovka_2014',
@@ -2466,6 +2732,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171216_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171216_split.htm',
+        starters: 99,
+        finishers: 90,
         o_site: '2018WN',
         map: 'orovo_2019'
     },
@@ -2495,6 +2763,8 @@ let events2017 = [
         o_reg: 799,
         res: 'https://o-site.spb.ru/_races/2017_W_Or/171223_res.htm',
         split: 'https://o-site.spb.ru/_races/2017_W_Or/171223_split.htm',
+        starters: 53,
+        finishers: 47,
         o_site: '2017_W_Or',
         bulletin: 'https://o-site.spb.ru/_races/2017_W_Or/171223_info.pdf',
         map: 'voejkovo_2022'
@@ -2518,6 +2788,8 @@ let events2017 = [
         o_reg: 828,
         res: 'https://o-site.spb.ru/_races/171231_/171231_res.htm',
         split: 'https://o-site.spb.ru/_races/171231_/171231_split.htm',
+        starters: 52,
+        finishers: 51,
         o_site: '171231_',
         bulletin: 'https://o-site.spb.ru/_races/171231_/171231_info.pdf'
     }

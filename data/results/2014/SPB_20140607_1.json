@@ -1,0 +1,71 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20140607_1",
+"date":"2014-06-07",
+"name":"Чемпионат и Первенство Санкт-Петербурга по вело-ориентированию, лонг",
+"res":[
+{"date":"2014-06-07","source":"http://100x24.ru/2014/results/20140607.htm","local":"100x24.ru/2014/results/20140607.htm","date_from":"запись","sha256":"6cf003b8901096f8","parser":"winorient","converter":2,"software":"WinOrient","title":"Чемпионат и Первенство Санкт-Петербурга по спортивному ориентированию 2014 года Велокросс-лонг 07 июня 2014 г., ЛО пос. Воейково ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"ЗДЕБЛОВСКИЙ АЛЕКСЕЙ","year":1973,"team":"СПбГУАП","bib":"33","rank":"МС","status":"OK","place":1,"time":5221},
+{"name":"ЛОГВИНЧУК ЕВГЕНИЙ","year":1992,"team":"Гольфстрим СДЮСШОР№2","bib":"31","rank":"МС","status":"OK","place":2,"time":5256},
+{"name":"КОЛТУНОВ ВЛАДИМИР","year":1974,"team":"СПбГУАП","bib":"34","rank":"МС","status":"OK","place":3,"time":5426},
+{"name":"БОНДАРЕНКО ИГОРЬ","year":1968,"team":"Эверест","bib":"32","rank":"МС","status":"OK","place":4,"time":5695},
+{"name":"БЕЛОВ СЕРГЕЙ","year":1978,"team":"СЕВЕРНЫЙ ВЕТЕР","bib":"36","rank":"КМС","status":"OK","place":5,"time":5744},
+{"name":"ЛОГВИНЧУК АЛЕКСАНДР","year":1968,"team":"СПбГУАП","bib":"35","rank":"МС","status":"OK","place":6,"time":6652}
+]},
+{"name":"МО","results":[
+{"name":"ДЕМЕНТЬЕВ ПАВЕЛ","year":1984,"team":"Лично","bib":"43","status":"OK","place":1,"time":5710},
+{"name":"НИКОЛЬСКИЙ АРТЁМ","year":1984,"team":"Эверест","bib":"48","rank":"МС","status":"OK","place":2,"time":5799},
+{"name":"ФИЛИППОВ РОМАН","year":1994,"team":"Ювента-Спб","bib":"52","status":"OK","place":3,"time":6281},
+{"name":"ДВОРКИН АЛЕКСАНДР","year":1972,"team":"ВелоПитер","bib":"42","status":"OK","place":4,"time":6396},
+{"name":"РЫЖОВ АНТОН","year":1987,"team":"ГОИ","bib":"51","status":"OK","place":5,"time":6924},
+{"name":"БЕСПАЛОВ СЕРГЕЙ","year":1981,"team":"Беспалов Сергей","bib":"39","status":"OK","place":6,"time":7255},
+{"name":"КУКОВЕНКО АЛЕКСЕЙ","year":1978,"team":"Грауэр","bib":"45","status":"OK","place":7,"time":7510},
+{"name":"МУРАВНИК ДМИТРИЙ","year":1972,"team":"Лемур","bib":"47","rank":"II","status":"OK","place":8,"time":8679},
+{"name":"РУМЯНЦЕВ ЮРИЙ","year":1963,"team":"РосМодуль","bib":"50","rank":"I","status":"OK","place":9,"time":9203},
+{"name":"ДУБИНИН АРТЕМ","year":1975,"team":"Chevy man","bib":"44","status":"OK","place":10,"time":9213}
+]},
+{"name":"ЖЭ","results":[
+{"name":"ИЛЛАРИОНОВА ЕКАТЕРИНА","year":1983,"team":"Эверест","bib":"1","rank":"МС","status":"OK","place":1,"time":4767},
+{"name":"МУРАВНИК ЕКАТЕРИНА","year":1975,"team":"Лемур","bib":"2","rank":"КМС","status":"OK","place":2,"time":7330}
+]},
+{"name":"ЖО","results":[
+{"name":"САЛИХОВА ДИАНА","year":1984,"team":"100x24.RU","bib":"4","rank":"I","status":"OK","place":1,"time":5648},
+{"name":"ЛИМОНОВА ОЛЬГА","year":1984,"team":"Лично","bib":"3","status":"OK","place":2,"time":6071},
+{"name":"СЕМЕНОВА ЕВГЕНИЯ","year":1982,"team":"лично","bib":"8","status":"OK","place":3,"time":6609},
+{"name":"МИРОНОВСКАЯ МАРИЯ","year":1976,"team":"ВелоПитер","bib":"5","status":"OK","place":4,"time":7014},
+{"name":"ГРАУЭР ЛИДИЯ","year":1979,"team":"Грауэр","bib":"7","status":"OK","place":5,"time":7801},
+{"name":"АПОЛЛОНОВА СВЕТЛАНА","year":1968,"team":"Лично","bib":"6","status":"OK","place":6,"time":9574}
+]},
+{"name":"Мдо21","results":[
+{"name":"РАСТЕБИН АНДРЕЙ","year":1995,"team":"ВИФК","bib":"37","rank":"КМС","status":"OK","place":1,"time":7771},
+{"name":"РОСТОВ РОБЕРТ","year":1996,"team":"Кузьмолово","bib":"49","rank":"КМС","status":"OK","place":2,"time":8554},
+{"name":"БИЛЕЦКИЙ НИКИТА","year":1996,"team":"Кузьмолово","bib":"40","rank":"I","status":"OK","place":3,"time":10036}
+]},
+{"name":"Мдо18","results":[
+{"name":"ШИРЯЕВ АЛЕКСАНДР","year":1998,"team":"калинка-Б","bib":"10","rank":"КМС","status":"OK","place":1,"time":5466},
+{"name":"АНИКИН ОЛЕГ","year":1999,"team":"калинка-Б","bib":"9","rank":"I","status":"OK","place":2,"time":6619},
+{"name":"ХАЛИН ИЛЬЯ","year":1999,"team":"калинка-Б","bib":"13","rank":"IIIю","status":"NR"}
+]},
+{"name":"Мдо15","results":[
+{"name":"ЧЕРНЫШЕВ ГЕОРГИЙ","year":2000,"team":"калинка-Б","bib":"73","rank":"I","status":"OK","place":1,"time":4542},
+{"name":"КАЛИНГ ГЕОРГИЙ","year":2000,"team":"калинка-Б","bib":"76","rank":"IIIю","status":"OK","place":2,"time":6276},
+{"name":"ГОНЧАРОВ БОРИС","year":1998,"team":"калинка-Б","bib":"72","rank":"КМС","status":"OK","place":3,"time":7379}
+]},
+{"name":"Ждо18","results":[
+{"name":"МУРАВНИК МАРИЯ","year":1999,"team":"Балтийский берег-110","bib":"71","rank":"I","status":"OK","place":1,"time":4544}
+]},
+{"name":"Ждо15","results":[
+{"name":"КРУГЛОВА НАСТЯ","year":2001,"team":"Сестрорецк А.С.","bib":"91","rank":"Iю","status":"OK","place":1,"time":4682},
+{"name":"КОЗЛОВ ВЛАД","year":2003,"team":"Сестрорецк А.С.","bib":"93","rank":"IIю","status":"NC","time":4751},
+{"name":"ЛАНДГРАФ ЕКАТЕРИНА","year":2002,"team":"Сестрорецк А.С.","bib":"92","rank":"Iю","status":"OK","place":2,"time":6068}
+]},
+{"name":"Фитнес","results":[
+{"name":"АНИКИН СЕРГЕЙ","year":1972,"team":"калинка-Б","bib":"80","rank":"III","status":"OK","place":1,"time":4057},
+{"name":"БОРОДИН ВИКТОР","year":1952,"team":"калинка-Б","bib":"74","rank":"КМС","status":"OK","place":2,"time":4609}
+]}
+]}
+]
+}

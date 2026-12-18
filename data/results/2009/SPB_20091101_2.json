@@ -1,0 +1,269 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20091101_2",
+"date":"2009-11-01",
+"endDate":"2009-11-08",
+"name":"УТС Кузьмоловской ДЮСШ",
+"split":[
+{"date":"2009-11-04","source":"https://o-site.spb.ru/_races/09110108/091104_split.htm","local":"o-site.spb.ru/_races/09110108/091104_split.htm","date_from":"имя файла","sha256":"6a75ff75f7d0b6f3","parser":"winorient","converter":2,"software":"WinOrient","title":"Соревнования посвященные Дню Народного Единства 04 ноября 2009 г., Мичуринское ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Д12","controls":[33,37,38,45,47],"results":[
+{"name":"Лапшина Елизавета","year":1998,"team":"Балтийский Берег","bib":"9","status":"OK","place":1,"time":1770,"splits":[438,719,892,null,null]},
+{"name":"Рысакова Ирина","year":1998,"team":"Белые НочиКДЮСШ","bib":"3","status":"OK","place":2,"time":1785,"splits":[400,695,852,null,null]},
+{"name":"Овсянникова Софья","team":"Полярная Звезда","bib":"6","status":"OK","place":3,"time":1952,"splits":[523,666,874,null,null]},
+{"name":"Чубей Ольга","year":1997,"team":"Балтийский Берег","bib":"4","status":"OK","place":4,"time":1963,"splits":[492,759,989,null,null]},
+{"name":"Алексеева Ксения","team":"Полярная Звезда","bib":"11","status":"OK","place":5,"time":2028,"splits":[628,904,1082,null,null]},
+{"name":"Панченко Дарья","team":"Полярная Звезда","bib":"7","status":"OK","place":6,"time":2348,"splits":[556,1063,1295,null,null]},
+{"name":"Скобелева Анна","team":"Северный Ветер","bib":"10","status":"OK","place":7,"time":2457,"splits":[538,784,1108,null,null]},
+{"name":"Матвеева Дарья","team":"Северный Ветер","bib":"13","status":"OK","place":8,"time":2458,"splits":[574,852,1240,null,null]},
+{"name":"Васильева Ольга","team":"Полярная Звезда","bib":"1","status":"NR","punches":[[null,441]],"invalid":"ячеек 1, КП 5, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Коржавина Анна","year":1998,"team":"Охта","bib":"2","status":"NR"}
+]},
+{"name":"Д14","controls":[31,46,32,34,37,38,44,45,48,49,47,50],"results":[
+{"name":"Блинова Екатерина","year":1995,"team":"Белые НочиКДЮСШ","bib":"17","status":"OK","place":1,"time":1680,"splits":[58,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Беляйкина Ксения","team":"Кузьмолово110%","bib":"16","status":"OK","place":2,"time":2147,"splits":[91,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Новикова Варвара","team":"Кузьмолово110%","bib":"20","status":"OK","place":3,"time":3087,"splits":[111,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Серебрякова Ксения","team":"Полярная Звезда","bib":"15","status":"NR","punches":[[null,79],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Строгонова Ирина","team":"Полярная Звезда","bib":"18","status":"NR","punches":[[null,155],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Зайцева Регина","team":"Кузьмолово110%","bib":"19","status":"NR","punches":[[null,96],[null,null],[null,null],[null,null],[null,null]],"invalid":"ячеек 5, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Крылова Татьяна","team":"Северный Ветер","bib":"101","status":"NR"}
+]},
+{"name":"Д16","controls":[31,46,32,34,37,38,44,45,48,49,47,50],"results":[
+{"name":"Добровольская Анастасия","team":"Северный Ветер","bib":"27","status":"OK","place":1,"time":1576,"splits":[78,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Хлистун Юлия","year":1994,"team":"Белые НочиКДЮСШ","bib":"25","status":"OK","place":2,"time":1595,"splits":[61,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Рысакова Ксения","year":1994,"team":"Белые НочиКДЮСШ","bib":"23","status":"OK","place":3,"time":1652,"splits":[70,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Фомичева Татьяна","team":"Сертолово","bib":"105","status":"OK","place":4,"time":1854,"splits":[79,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Мироненко Анастасия","team":"Сертолово","bib":"104","status":"OK","place":5,"time":1954,"splits":[67,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Круглова Полина","team":"Северный Ветер","bib":"28","status":"OK","place":6,"time":2547,"splits":[78,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Пыхтунова Надежда","team":"Кузьмолово110%","bib":"21","status":"NR","punches":[[null,101],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Садохина Ксения","year":1994,"team":"Охта","bib":"22","status":"NR","punches":[[null,189],[null,4955]],"invalid":"ячеек 2, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Евсина Ксения","team":"Северный Ветер","bib":"24","status":"NR","punches":[[null,103]],"invalid":"ячеек 1, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Евсина Анастасия","team":"Северный Ветер","bib":"26","status":"NR","punches":[[null,86],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Польникова Ольга","team":"Северный Ветер","bib":"30","status":"NR","punches":[[null,123],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"}
+]},
+{"name":"Д18","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"results":[
+{"name":"Красильникова Дарья","team":"Полярная Звезда","bib":"32","status":"OK","place":1,"time":2362,"splits":[60,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Чепаева Наталья","year":1992,"team":"Белые НочиКДЮСШ","bib":"34","status":"OK","place":2,"time":2603,"splits":[78,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Лебедева Александра","team":"Северный Ветер","bib":"33","status":"OK","place":3,"time":3006,"splits":[88,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Есипенко Татьяна","team":"Полярная Звезда","bib":"35","status":"OK","place":4,"time":5227,"splits":[133,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Савкина Екатерина","team":"Северный Ветер","bib":"36","status":"NR"}
+]},
+{"name":"Д21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"results":[
+{"name":"Глебова Ольга","team":"Северный Ветер","bib":"39","status":"OK","place":1,"time":1953,"splits":[53,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Пукалова Светлана","year":1986,"team":"Охта","bib":"38","status":"OK","place":2,"time":2132,"splits":[112,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Мосьпан Олеся","team":"Сертолово","bib":"109","status":"OK","place":3,"time":2852,"splits":[89,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Иларионова Екатерина","team":"Белые НочиКДЮСШ","bib":"40","status":"OK","place":4,"time":3187,"splits":[94,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Тюленева Екатерина","team":"Кузьмолово110%","bib":"41","status":"OK","place":5,"time":3224,"splits":[80,39918,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"invalid":"время на КП 39918 с больше результата 3224 с"}
+]},
+{"name":"М12","controls":[33,37,38,45,47],"results":[
+{"name":"Панкратов Евгений","year":1997,"team":"Охта","bib":"44","status":"OK","place":1,"time":1526,"splits":[348,772,939,null,null]},
+{"name":"Дунаев Владислав","team":"Сертолово","bib":"103","status":"OK","place":2,"time":1536,"splits":[407,636,809,null,null]},
+{"name":"Неронов Валерий","team":"Северный Ветер","bib":"48","status":"OK","place":3,"time":1761,"splits":[597,816,968,null,null]},
+{"name":"Орлов Сергей","year":1997,"team":"Балтийский Берег","bib":"46","status":"OK","place":4,"time":1789,"splits":[566,768,929,null,null]},
+{"name":"Могильный Илья","year":1997,"team":"Белые НочиКДЮСШ","bib":"45","status":"OK","place":5,"time":1902,"splits":[590,743,932,null,null]},
+{"name":"Смирнов Михаил","year":1998,"team":"Балтийский Берег","bib":"52","status":"OK","place":6,"time":2256,"splits":[736,1179,1367,null,null]},
+{"name":"Костыгов Олег","year":1998,"team":"Охта","bib":"50","status":"OK","place":7,"time":2308,"splits":[859,1051,1294,null,null]},
+{"name":"Иванов Никита","team":"Полярная Звезда","bib":"42","status":"OK","place":8,"time":2491,"splits":[945,1099,1349,null,null]},
+{"name":"Буров Игорь","team":"Северный Ветер","bib":"58","status":"OK","place":9,"time":2573,"splits":[688,967,1357,null,null]},
+{"name":"Захарченко Федор","team":"Северный Ветер","bib":"53","status":"OK","place":10,"time":2624,"splits":[808,1128,1344,null,null]},
+{"name":"Шагин Артем","year":1997,"team":"Балтийский Берег","bib":"47","status":"OK","place":11,"time":2708,"splits":[460,728,952,null,null]},
+{"name":"Савичев Дмитрий","team":"Северный Ветер","bib":"56","status":"OK","place":12,"time":2872,"splits":[668,890,1243,null,null]},
+{"name":"Тюленев Сергей","team":"Кузьмолово110%","bib":"43","status":"NR"},
+{"name":"Курилов Константин","team":"Северный Ветер","bib":"49","status":"NR"},
+{"name":"Кургузкин Виктор","year":1998,"team":"Белые НочиКДЮСШ","bib":"51","status":"NR"},
+{"name":"Гончаров Никита","year":1998,"team":"Белые НочиКДЮСШ","bib":"54","status":"NR","punches":[[null,358]],"invalid":"ячеек 1, КП 5, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Бован Олег","year":1997,"team":"Балтийский Берег","bib":"55","status":"NR","punches":[[null,1320]],"invalid":"ячеек 1, КП 5, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Дмитренко Николай","team":"Северный Ветер","bib":"57","status":"NR","punches":[[null,359]],"invalid":"ячеек 1, КП 5, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Егоров Игорь","team":"Северный Ветер","bib":"59","status":"NR"}
+]},
+{"name":"М14","controls":[31,46,32,34,37,38,44,45,48,49,47,50],"results":[
+{"name":"Шеляпин Вячеслав","year":1995,"team":"Белые НочиКДЮСШ","bib":"69","status":"OK","place":1,"time":1459,"splits":[64,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Серебряницкий Константин","team":"Кузьмолово110%","bib":"62","status":"OK","place":2,"time":1514,"splits":[77,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Кузнецов Михаил","year":1996,"team":"Белые НочиКДЮСШ","bib":"66","status":"OK","place":3,"time":1681,"splits":[65,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Билецкий Никита","team":"Кузьмолово110%","bib":"68","status":"OK","place":4,"time":1824,"splits":[74,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Руденко Дмитрий","team":"Полярная Звезда","bib":"67","status":"OK","place":5,"time":1893,"splits":[89,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Анисимов Олег","team":"Полярная Звезда","bib":"61","status":"OK","place":6,"time":1923,"splits":[91,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Степанов Владислав","year":1995,"team":"Белые НочиКДЮСШ","bib":"71","status":"OK","place":7,"time":2067,"splits":[74,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Ростов Роберт","team":"Кузьмолово110%","bib":"65","status":"OK","place":8,"time":2186,"splits":[87,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Васильев Иван","team":"Сертолово","bib":"106","status":"OK","place":9,"time":2765,"splits":[328,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Ильвес Александр","year":1996,"team":"Белые НочиКДЮСШ","bib":"63","status":"NR","punches":[[null,127],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Красильников Сергей","team":"Полярная Звезда","bib":"64","status":"NR","punches":[[null,84],[null,null],[null,null],[null,null]],"invalid":"ячеек 4, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Першин Максим","team":"Северный Ветер","bib":"70","status":"NR","punches":[[null,190],[null,null],[null,null]],"invalid":"ячеек 3, КП 12, кодов КП в ячейках нет — к КП не привязать"}
+]},
+{"name":"М16","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"results":[
+{"name":"Наумов Дмитрий","year":1994,"team":"Белые НочиКДЮСШ","bib":"78","status":"OK","place":1,"time":2090,"splits":[80,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Малетин Глеб","year":1994,"team":"Кузьмолово110%","bib":"79","status":"OK","place":2,"time":2290,"splits":[57,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Тупурия Гия","year":1993,"team":"Кузьмолово110%","bib":"75","status":"OK","place":3,"time":2305,"splits":[77,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Терентьев Дмитрий","year":1994,"team":"Белые НочиКДЮСШ","bib":"74","status":"OK","place":4,"time":2409,"splits":[57,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Подольский Джон","year":1993,"team":"Кузьмолово110%","bib":"73","status":"OK","place":5,"time":2436,"splits":[67,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]}
+]},
+{"name":"М18","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"results":[
+{"name":"Сомов Никита","year":1992,"team":"Кузьмолово110%","bib":"83","status":"OK","place":1,"time":1911,"splits":[49,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Гончаров Роман","year":1992,"team":"Белые НочиКДЮСШ","bib":"84","status":"OK","place":2,"time":2444,"splits":[65,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Попов Игорь","year":1992,"team":"Белые НочиКДЮСШ","bib":"81","status":"NR","punches":[[null,47],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null]],"invalid":"ячеек 19, КП 20, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Назарычев Велимир","team":"Северный Ветер","bib":"82","status":"NR","punches":[[null,49],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null],[null,null]],"invalid":"ячеек 19, КП 20, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Попов Артем","team":"Северный Ветер","bib":"85","status":"NR"}
+]},
+{"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"results":[
+{"name":"Кирьянов Юрий","year":1988,"team":"Белые НочиКДЮСШ","bib":"93","status":"OK","place":1,"time":1557,"splits":[37,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Куприенко Денис","team":"Лично","bib":"89","status":"OK","place":2,"time":1846,"splits":[48,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Петров Вадим","year":1969,"team":"Охта","bib":"88","status":"OK","place":3,"time":2072,"splits":[66,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"name":"Тучак Вячеслав","year":1990,"team":"Белые НочиКДЮСШ","bib":"92","status":"OK","place":4,"time":2173,"splits":[56,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]}
+]}
+]}
+],
+"res":[
+{"date":"2009-11-04","source":"https://o-site.spb.ru/_races/09110108/091104_res.htm","local":"o-site.spb.ru/_races/09110108/091104_res.htm","date_from":"имя файла","sha256":"4c8edfbba601e562","parser":"winorient","converter":2,"software":"WinOrient","title":"Соревнования посвященные Дню Народного Единства 04 ноября 2009 г., Мичуринское ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Д12","results":[
+{"name":"Лапшина Елизавета","year":1998,"team":"Балтийский Берег","bib":"9","status":"OK","place":1,"time":1770},
+{"name":"Рысакова Ирина","year":1998,"team":"Белые НочиКДЮСШ","bib":"3","status":"OK","place":2,"time":1785},
+{"name":"Овсянникова Софья","team":"Полярная Звезда","bib":"6","status":"OK","place":3,"time":1952},
+{"name":"Чубей Ольга","year":1997,"team":"Балтийский Берег","bib":"4","status":"OK","place":4,"time":1963},
+{"name":"Алексеева Ксения","team":"Полярная Звезда","bib":"11","status":"OK","place":5,"time":2028},
+{"name":"Панченко Дарья","team":"Полярная Звезда","bib":"7","status":"OK","place":6,"time":2348},
+{"name":"Скобелева Анна","team":"Северный Ветер","bib":"10","status":"OK","place":7,"time":2457},
+{"name":"Васильева Ольга","team":"Полярная Звезда","bib":"1","status":"NR"},
+{"name":"Коржавина Анна","year":1998,"team":"Охта","bib":"2","status":"NR"}
+]},
+{"name":"Д14","results":[
+{"name":"Блинова Екатерина","year":1995,"team":"Белые НочиКДЮСШ","bib":"17","status":"OK","place":1,"time":1680},
+{"name":"Беляйкина Ксения","team":"Кузьмолово110%","bib":"16","status":"OK","place":2,"time":2147},
+{"name":"Новикова Варвара","team":"Кузьмолово110%","bib":"20","status":"OK","place":3,"time":3087},
+{"name":"Серебрякова Ксения","team":"Полярная Звезда","bib":"15","status":"NR"},
+{"name":"Строгонова Ирина","team":"Полярная Звезда","bib":"18","status":"NR"},
+{"name":"Зайцева Регина","team":"Кузьмолово110%","bib":"19","status":"NR"},
+{"name":"Крылова Татьяна","team":"Северный Ветер","bib":"101","status":"NR"}
+]},
+{"name":"Д16","results":[
+{"name":"Добровольская Анастасия","team":"Северный Ветер","bib":"27","status":"OK","place":1,"time":1576},
+{"name":"Хлистун Юлия","year":1994,"team":"Белые НочиКДЮСШ","bib":"25","status":"OK","place":2,"time":1595},
+{"name":"Рысакова Ксения","year":1994,"team":"Белые НочиКДЮСШ","bib":"23","status":"OK","place":3,"time":1652},
+{"name":"Фомичева Татьяна","team":"Сертолово","bib":"105","status":"OK","place":4,"time":1854},
+{"name":"Мироненко Анастасия","team":"Сертолово","bib":"104","status":"OK","place":5,"time":1954},
+{"name":"Круглова Полина","team":"Северный Ветер","bib":"28","status":"OK","place":6,"time":2547},
+{"name":"Пыхтунова Надежда","team":"Кузьмолово110%","bib":"21","status":"NR"},
+{"name":"Садохина Ксения","year":1994,"team":"Охта","bib":"22","status":"NR"},
+{"name":"Евсина Ксения","team":"Северный Ветер","bib":"24","status":"NR"},
+{"name":"Евсина Анастасия","team":"Северный Ветер","bib":"26","status":"NR"},
+{"name":"Клименко Александра","year":1993,"team":"Белые НочиКДЮСШ","bib":"29","status":"NR"},
+{"name":"Польникова Ольга","team":"Северный Ветер","bib":"30","status":"NR"}
+]},
+{"name":"Д18","results":[
+{"name":"Красильникова Дарья","team":"Полярная Звезда","bib":"32","status":"OK","place":1,"time":2362},
+{"name":"Лебедева Александра","team":"Северный Ветер","bib":"33","status":"OK","place":2,"time":3006},
+{"name":"Есипенко Татьяна","team":"Полярная Звезда","bib":"35","status":"OK","place":3,"time":5227},
+{"name":"Савкина Екатерина","team":"Северный Ветер","bib":"36","status":"NR"}
+]},
+{"name":"Д21","results":[
+{"name":"Глебова Ольга","team":"Северный Ветер","bib":"39","status":"OK","place":1,"time":1953},
+{"name":"Пукалова Светлана","year":1986,"team":"Охта","bib":"38","status":"OK","place":2,"time":2132},
+{"name":"Мосьпан Олеся","team":"Сертолово","bib":"109","status":"OK","place":3,"time":2852},
+{"name":"Иларионова Екатерина","team":"Белые НочиКДЮСШ","bib":"40","status":"OK","place":4,"time":3187},
+{"name":"Тюленева Екатерина","team":"Кузьмолово110%","bib":"41","status":"OK","place":5,"time":3224}
+]},
+{"name":"М12","results":[
+{"name":"Панкратов Евгений","year":1997,"team":"Охта","bib":"44","status":"OK","place":1,"time":1526},
+{"name":"Дунаев Владислав","team":"Сертолово","bib":"103","status":"OK","place":2,"time":1536},
+{"name":"Неронов Валерий","team":"Северный Ветер","bib":"48","status":"OK","place":3,"time":1761},
+{"name":"Орлов Сергей","year":1997,"team":"Балтийский Берег","bib":"46","status":"OK","place":4,"time":1789},
+{"name":"Могильный Илья","year":1997,"team":"Белые НочиКДЮСШ","bib":"45","status":"OK","place":5,"time":1902},
+{"name":"Смирнов Михаил","year":1998,"team":"Балтийский Берег","bib":"52","status":"OK","place":6,"time":2256},
+{"name":"Костыгов Олег","year":1998,"team":"Охта","bib":"50","status":"OK","place":7,"time":2308},
+{"name":"Иванов Никита","team":"Полярная Звезда","bib":"42","status":"OK","place":8,"time":2491},
+{"name":"Буров Игорь","team":"Северный Ветер","bib":"58","status":"OK","place":9,"time":2573},
+{"name":"Захарченко Федор","team":"Северный Ветер","bib":"53","status":"OK","place":10,"time":2624},
+{"name":"Шагин Артем","year":1997,"team":"Балтийский Берег","bib":"47","status":"OK","place":11,"time":2708},
+{"name":"Савичев Дмитрий","team":"Северный Ветер","bib":"56","status":"OK","place":12,"time":2872},
+{"name":"Тюленев Сергей","team":"Кузьмолово110%","bib":"43","status":"NR"},
+{"name":"Курилов Константин","team":"Северный Ветер","bib":"49","status":"NR"},
+{"name":"Кургузкин Виктор","year":1998,"team":"Белые НочиКДЮСШ","bib":"51","status":"NR"},
+{"name":"Гончаров Никита","year":1998,"team":"Белые НочиКДЮСШ","bib":"54","status":"NR"},
+{"name":"Бован Олег","year":1997,"team":"Балтийский Берег","bib":"55","status":"NR"},
+{"name":"Дмитренко Николай","team":"Северный Ветер","bib":"57","status":"NR"},
+{"name":"Егоров Игорь","team":"Северный Ветер","bib":"59","status":"NR"}
+]},
+{"name":"М14","results":[
+{"name":"Шеляпин Вячеслав","year":1995,"team":"Белые НочиКДЮСШ","bib":"69","status":"OK","place":1,"time":1459},
+{"name":"Серебряницкий Константин","team":"Кузьмолово110%","bib":"62","status":"OK","place":2,"time":1514},
+{"name":"Кузнецов Михаил","year":1996,"team":"Белые НочиКДЮСШ","bib":"66","status":"OK","place":3,"time":1681},
+{"name":"Билецкий Никита","team":"Кузьмолово110%","bib":"68","status":"OK","place":4,"time":1824},
+{"name":"Руденко Дмитрий","team":"Полярная Звезда","bib":"67","status":"OK","place":5,"time":1893},
+{"name":"Анисимов Олег","team":"Полярная Звезда","bib":"61","status":"OK","place":6,"time":1923},
+{"name":"Степанов Владислав","year":1995,"team":"Белые НочиКДЮСШ","bib":"71","status":"OK","place":7,"time":2067},
+{"name":"Ростов Роберт","team":"Кузьмолово110%","bib":"65","status":"OK","place":8,"time":2186},
+{"name":"Васильев Иван","team":"Сертолово","bib":"106","status":"OK","place":9,"time":2765},
+{"name":"Ильвес Александр","year":1996,"team":"Белые НочиКДЮСШ","bib":"63","status":"NR"},
+{"name":"Красильников Сергей","team":"Полярная Звезда","bib":"64","status":"NR"},
+{"name":"Першин Максим","team":"Северный Ветер","bib":"70","status":"NR"}
+]},
+{"name":"М16","results":[
+{"name":"Наумов Дмитрий","year":1994,"team":"Белые НочиКДЮСШ","bib":"78","status":"OK","place":1,"time":2090},
+{"name":"Малетин Глеб","year":1994,"team":"Кузьмолово110%","bib":"79","status":"OK","place":2,"time":2290},
+{"name":"Тупурия Гия","year":1993,"team":"Кузьмолово110%","bib":"75","status":"OK","place":3,"time":2305},
+{"name":"Терентьев Дмитрий","year":1994,"team":"Белые НочиКДЮСШ","bib":"74","status":"OK","place":4,"time":2409},
+{"name":"Подольский Джон","year":1993,"team":"Кузьмолово110%","bib":"73","status":"OK","place":5,"time":2436},
+{"name":"Ульданов Руслан","year":1994,"team":"Белые НочиКДЮСШ","bib":"76","status":"OK","place":6,"time":2603}
+]},
+{"name":"М18","results":[
+{"name":"Сомов Никита","year":1992,"team":"Кузьмолово110%","bib":"83","status":"OK","place":1,"time":1911},
+{"name":"Гончаров Роман","year":1992,"team":"Белые НочиКДЮСШ","bib":"84","status":"OK","place":2,"time":2444},
+{"name":"Попов Игорь","year":1992,"team":"Белые НочиКДЮСШ","bib":"81","status":"NR"},
+{"name":"Назарычев Велимир","team":"Северный Ветер","bib":"82","status":"NR"},
+{"name":"Попов Артем","team":"Северный Ветер","bib":"85","status":"NR"}
+]},
+{"name":"М21","results":[
+{"name":"Кирьянов Юрий","year":1988,"team":"Белые НочиКДЮСШ","bib":"93","status":"OK","place":1,"time":1557},
+{"name":"Куприенко Денис","team":"Лично","bib":"89","status":"OK","place":2,"time":1846},
+{"name":"Петров Вадим","year":1969,"team":"Охта","bib":"88","status":"OK","place":3,"time":2072},
+{"name":"Тучак Вячеслав","year":1990,"team":"Белые НочиКДЮСШ","bib":"92","status":"OK","place":4,"time":2173}
+]}
+]},
+{"date":"2009-11-05","source":"https://o-site.spb.ru/_races/09110108/091105_res.htm","local":"o-site.spb.ru/_races/09110108/091105_res.htm","date_from":"имя файла","sha256":"bcb7229f6bebf91d","parser":"winorient","converter":2,"software":"WinOrient","title":"Ночной спринт 05.11.2009, б.о. Мечта ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Группа №","results":[
+{"name":"Тучак Владислав","team":"БН","bib":"30","status":"NC","time":455},
+{"name":"Кирьянов Юрий","team":"БН","bib":"29","status":"OK","place":1,"time":482},
+{"name":"Сомов Никита","team":"К-110","bib":"1","status":"OK","place":2,"time":565},
+{"name":"Попов Артем","team":"СВ","bib":"23","status":"OK","place":3,"time":569},
+{"name":"Петров Вадим","team":"Охта","bib":"14","status":"OK","place":4,"time":582},
+{"name":"Хлистун Юля","team":"БН","bib":"38","status":"OK","place":5,"time":586},
+{"name":"Десятов Сергей","team":"Серт","bib":"22","status":"OK","place":6,"time":641},
+{"name":"Чепаева Наталья","team":"БН","bib":"37","status":"OK","place":7,"time":653},
+{"name":"Наумов Дмитрий","team":"БН","bib":"31","status":"OK","place":8,"time":687},
+{"name":"Коржавина Анна","team":"Охта","bib":"18","status":"OK","place":9,"time":690},
+{"name":"Малетин Глеб","team":"К-110","bib":"4","status":"OK","place":10,"time":694},
+{"name":"Ульданов Руслан","team":"БН","bib":"32","status":"OK","place":11,"time":695},
+{"name":"Панкратов Евгений","team":"Охта","bib":"15","status":"OK","place":12,"time":748},
+{"name":"Ростов Роберт","team":"К-110","bib":"7","status":"OK","place":13,"time":821},
+{"name":"Клименко Александра","team":"БН","bib":"19","status":"OK","place":14,"time":830},
+{"name":"Буймов Миша","team":"К-110","bib":"5","status":"OK","place":14,"time":830},
+{"name":"Кузнецов Михаил","team":"БН","bib":"36","status":"OK","place":16,"time":837},
+{"name":"Степанов Владислав","team":"БН","bib":"34","status":"OK","place":17,"time":846},
+{"name":"Гончаров Никита","team":"БН","bib":"21","status":"OK","place":18,"time":855},
+{"name":"Тупурия Гия","team":"К-110","bib":"3","status":"OK","place":19,"time":858},
+{"name":"Блинова Катя","team":"БН","bib":"41","status":"OK","place":20,"time":886},
+{"name":"Фомичева Татьяна","team":"Серт","bib":"26","status":"OK","place":21,"time":964},
+{"name":"Тюленев","team":"К-110","bib":"9","status":"OK","place":22,"time":1003},
+{"name":"Терентьев Дмитрий","team":"БН","bib":"33","status":"OK","place":23,"time":1043},
+{"name":"Рысакова Ира","team":"БН","bib":"42","status":"OK","place":24,"time":1224},
+{"name":"Ильвес Саша","team":"БН","bib":"39","status":"OK","place":25,"time":1401},
+{"name":"Васильев Иван","team":"Серт","bib":"27","status":"OK","place":26,"time":1548},
+{"name":"Дунаева Лада","team":"Серт","bib":"28","status":"OK","place":27,"time":1749},
+{"name":"Кургузкин Витя","team":"БН","bib":"40","status":"OK","place":28,"time":1973},
+{"name":"Подольский Джон","team":"К-110","bib":"2","status":"NR"},
+{"name":"Билецкий Никита","team":"К-110","bib":"8","status":"NR"},
+{"name":"Пыхтунова Надя","team":"К-110","bib":"10","status":"NR"},
+{"name":"Новикова Ваввара","team":"К-110","bib":"11","status":"NR"},
+{"name":"Зайцева Регина","team":"К-110","bib":"12","status":"NR"},
+{"name":"Беляйкина Ксения","team":"К-110","bib":"13","status":"NR"},
+{"name":"Костыгов Олег","team":"Охта","bib":"17","status":"NR"},
+{"name":"Гончаров Роман","team":"БН","bib":"20","status":"NR"},
+{"name":"Котвицкий","team":"К-110","bib":"24","status":"NR"},
+{"name":"Богданов","team":"К-110","bib":"25","status":"NR"},
+{"name":"Шеляпин Вячеслав","team":"БН","bib":"35","status":"NR"}
+]}
+]}
+]
+}

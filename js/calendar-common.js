@@ -449,6 +449,8 @@ let commonEvents = [
         name: 'Мемориал Святкина',
         res: ['https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip', 'https://o-site.spb.ru/_races/09062628/090628_res.htm'],
         split: 'https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip',
+        starters: {'2009-06-26': 1555, '2009-06-27': 1852, '2009-06-28': 66},
+        finishers: {'2009-06-26': 1434, '2009-06-27': 1762, '2009-06-28': 49},
         info: '17-й Мемориал Михаила Святкина',
         start: 'MMS',
         region: 'SPB',
@@ -517,6 +519,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/10062527/100627_res.zip'
         ],
         split: 'https://o-site.spb.ru/_races/10062527/MS2010_split.zip',
+        starters: {'2010-06-25': 1805, '2010-06-26': 2139, '2010-06-27': 1947},
+        finishers: {'2010-06-25': 1681, '2010-06-26': 2044, '2010-06-27': 1730},
         start: 'MMS',
         region: 'SPB',
         o_site: '10062527',
@@ -590,6 +594,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/11062126/110626_splitB.htm',
             'https://o-site.spb.ru/_races/11062126/110626_splitA.htm'
         ],
+        starters: {'2011-06-21': 1417, '2011-06-22': 1469, '2011-06-23': 1409, '2011-06-24': 1693, '2011-06-25': 1930},
+        finishers: {'2011-06-21': 1355, '2011-06-22': 1367, '2011-06-23': 1308, '2011-06-24': 1626, '2011-06-25': 1817},
         start: 'MMS',
         region: 'SPB',
         o_site: '11062126',
@@ -681,6 +687,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/120626/120630_split.htm',
             'https://o-site.spb.ru/_races/120626/120701_split.htm'
         ],
+        starters: {'2012-06-26': 746, '2012-06-27': 773, '2012-06-28': 747, '2012-06-30': 1250, '2012-07-01': 1108},
+        finishers: {'2012-06-26': 718, '2012-06-27': 694, '2012-06-28': 681, '2012-06-30': 1126, '2012-07-01': 1023},
         info: 'Ленинградская область, Лемболово, 26 июня – 1 июля 2012 г.',
         start: 'MMS',
         region: 'SPB',
@@ -696,6 +704,8 @@ let commonEvents = [
         place: 'Боровинка, оз Новинское',
         res: 'https://o-site.spb.ru/_races/12070306/KKP2012_res.zip',
         split: 'https://o-site.spb.ru/_races/12070306/KKP2012_res.zip',
+        starters: {'2012-07-03': 460, '2012-07-04': 463, '2012-07-05': 450, '2012-07-06': 448},
+        finishers: {'2012-07-03': 446, '2012-07-04': 429, '2012-07-05': 428, '2012-07-06': 425},
         start: 'KKP',
         region: 'SPB',
         o_site: '12070306',
@@ -1070,6 +1080,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/13062830_MS/130629_split.htm',
             'https://o-site.spb.ru/_races/13062830_MS/130630_split.htm'
         ],
+        starters: {'2013-06-28': 1259, '2013-06-29': 1531, '2013-06-30': 1412},
+        finishers: {'2013-06-28': 1170, '2013-06-29': 1393, '2013-06-30': 1260},
         info: 'Мемориал проводится 28-30 июня 2013 года в Выборгском районе Ленинградской области. ЧиП СЗФО - лично-командные соревнования, группы: МЖ-Элита, МЖ-14, 16, 18, 20.',
         start: 'MMS',
         region: 'SPB',
@@ -1327,6 +1339,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/140125/140126_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/140125/140125_split.htm', 'https://o-site.spb.ru/_races/140125/140126_split.htm'],
+        starters: {'2014-01-25': 312, '2014-01-26': 319},
+        finishers: {'2014-01-25': 285, '2014-01-26': 294},
         info: 'Чемпионат и первенство СЗФО Чемпионат и первенство ЦФО III зимняя всероссийская Универсиада, 2 этап (СЗФО, ЦФО)',
         o_site: '140125',
         bulletin: 'https://o-site.spb.ru/_races/140125/14012527_info2a.pdf',
@@ -1547,6 +1561,8 @@ let commonEvents = [
         name: 'Кубок Карельского перешейка',
         res: ['https://o-site.spb.ru/_races/14062326_KKP/140623_res.htm', 'https://o-site.spb.ru/_races/14062326_KKP/140624_res.htm'],
         split: 'https://o-site.spb.ru/_races/14062326_KKP/140624_split.htm',
+        starters: {'2014-06-23': 1189, '2014-06-24': 1197},
+        finishers: {'2014-06-23': 1063, '2014-06-24': 1132},
         start: 'KKP',
         region: 'SPB',
         o_site: '14062326_KKP',
@@ -1565,6 +1581,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '14062326_KKP',
         split: 'https://o-site.spb.ru/_races/14062326_KKP/140623_split.htm',
+        starters: 1189,
+        finishers: 1063,
         map: 'kkp_gusinaja_2014_06_23',
         o_gps: 214
     },
@@ -1579,6 +1597,8 @@ let commonEvents = [
         o_site: '14062326_KKP',
         res: 'https://o-site.spb.ru/_races/14062326_KKP/140625_res.htm',
         split: 'https://o-site.spb.ru/_races/14062326_KKP/140625_split.htm',
+        starters: 1178,
+        finishers: 1085,
         map: 'kkp_gusinaja_2014_06_25',
         o_gps: {
             'М': 217,
@@ -1596,6 +1616,8 @@ let commonEvents = [
         o_site: '14062326_KKP',
         res: 'https://o-site.spb.ru/_races/14062326_KKP/140626_res.htm',
         split: 'https://o-site.spb.ru/_races/14062326_KKP/140626_split.htm',
+        starters: 1111,
+        finishers: 1035,
         map: 'kkp_goritsa_2014_06_26',
         o_gps: {
             'М': 219,
@@ -1688,6 +1710,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/14062729/140628_split.htm',
             'https://o-site.spb.ru/_races/14062729/140629_split.htm'
         ],
+        starters: {'2014-06-27': 1116, '2014-06-28': 1400, '2014-06-29': 1301},
+        finishers: {'2014-06-27': 1087, '2014-06-28': 1334, '2014-06-29': 1221},
         start: 'MMS',
         region: 'SPB',
         o_site: '14062729',
@@ -2303,6 +2327,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/150621-27/150624_splitKKP.html',
             'https://o-site.spb.ru/_races/150621-27/150625_splitKKP.html'
         ],
+        starters: {'2015-06-22': 1408, '2015-06-23': 1395, '2015-06-24': 1489, '2015-06-25': 1465},
+        finishers: {'2015-06-22': 1408, '2015-06-23': 1395, '2015-06-24': 1370, '2015-06-25': 1364},
         o_gps: {
             'М': 558,
             'Ж': 559,
@@ -2371,6 +2397,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/15062628/150627_SPLIT.htm',
             'https://o-site.spb.ru/_races/15062628/150628_SPLIT.htm'
         ],
+        starters: {'2015-06-26': 1055, '2015-06-27': 1192, '2015-06-28': 1148},
+        finishers: {'2015-06-26': 1008, '2015-06-27': 1129, '2015-06-28': 1032},
         video: 'https://www.youtube.com/watch?v=vGTwNTZuqT4',
         start: 'MMS',
         region: 'SPB',
@@ -3024,6 +3052,8 @@ let commonEvents = [
             'http://moscompass.ru/news/2016/20160623.htm'
         ],
         split: ['http://moscompass.ru/news/2016/20160620spl.htm', 'http://moscompass.ru/news/2016/20160621spl.htm'],
+        starters: {'2016-06-20': 2200, '2016-06-21': 2289, '2016-06-23': 1894},
+        finishers: {'2016-06-20': 2036, '2016-06-21': 2143, '2016-06-23': 1697},
         o_gps: {
             'М': 1217,
             'Ж': 1218,
@@ -3059,6 +3089,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/20160624/160625_split.htm',
             'https://o-site.spb.ru/_races/20160624/160626_split.htm'
         ],
+        starters: 1266,
+        finishers: 1069,
         video: [
             'https://www.youtube.com/watch?v=83b-nz750Ho',
             'https://www.youtube.com/watch?v=sEFfuhMcC9M'
@@ -3855,6 +3887,8 @@ let commonEvents = [
             'http://moscompass.ru/news/2017/20170620kkpspl.htm',
             'http://moscompass.ru/news/2017/20170621kkpspl.htm'
         ],
+        starters: {'2017-06-19': 1981, '2017-06-20': 1983, '2017-06-21': 1875},
+        finishers: {'2017-06-19': 1866, '2017-06-20': 1832, '2017-06-21': 1746},
         o_gps: {
             'М': 2456,
             'Ж': 2457,
@@ -4614,6 +4648,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/180429/180501_split.htm',
             'https://o-site.spb.ru/_races/180429/180502_split.htm'
         ],
+        starters: {'2018-04-30': 195, '2018-05-01': 487, '2018-05-02': 205},
+        finishers: {'2018-04-30': 172, '2018-05-01': 426, '2018-05-02': 191},
         o_site: '180429',
         orgeo: 6464,
         bulletin: 'https://o-site.spb.ru/_races/180429/1804290502_info_.pdf',
@@ -4708,6 +4744,8 @@ let commonEvents = [
         name: 'Кубок Карельского перешейка',
         reg: 'http://sportident.ru/entry/event_info.php?id=3624',
         res: 'http://moscompass.ru/news/2018/20180618.htm',
+        starters: 1846,
+        finishers: 1702,
         video: [
             'https://www.youtube.com/watch?v=Ct-oMQk6V8I',
             'https://www.youtube.com/watch?v=xMhUrqloaHQ',
@@ -4811,6 +4849,8 @@ let commonEvents = [
         endReg: '2018-06-12 23:55',
         res: ['https://o-site.spb.ru/_races/180622mms/1rez.htm', 'https://o-site.spb.ru/_races/180622mms/res3.htm'],
         split: ['https://o-site.spb.ru/_races/180622mms/1split.htm', 'https://o-site.spb.ru/_races/180622mms/split3.htm'],
+        starters: {'2018-06-22': 1171, '2018-06-24': 1219},
+        finishers: {'2018-06-22': 1110, '2018-06-24': 1165},
         video: 'https://www.youtube.com/watch?v=DmBYqYQ_XwQ',
         start: 'MMS',
         region: 'SPB',
@@ -5756,6 +5796,8 @@ let commonEvents = [
         name: 'Кубок Карельского Перешейка',
         place: 'Каменогорск',
         res: 'https://o-site.spb.ru/_races/190616-21_KKP/20190617_kkp_1_rez.htm',
+        starters: 1718,
+        finishers: 1718,
         video: 'https://www.youtube.com/watch?v=xHGuA_XHXLc',
         start: 'KKP',
         region: 'SPB',
@@ -5774,6 +5816,8 @@ let commonEvents = [
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
         res: ['https://o-site.spb.ru/_races/190616-21_KKP/190617-20_kkp.rar', 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar'],
         split: 'https://o-site.spb.ru/_races/190616-21_KKP/20190617_kkp_1_splits.htm',
+        starters: 1835,
+        finishers: 1718,
         reskeep: 167,
         video: 'http://northernwind.spb.ru/videosplit/2019/kkp/day1',
         o_gps: {
@@ -5793,6 +5837,8 @@ let commonEvents = [
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
         res: ['https://o-site.spb.ru/_races/190616-21_KKP/190618_res.htm', 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar'],
         split: 'https://o-site.spb.ru/_races/190616-21_KKP/190618_split.htm',
+        starters: 1844,
+        finishers: 1687,
         map: 'kkp_prudy_2019_06_18',
         o_gps: {
             'М': 5957,
@@ -5821,6 +5867,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar'
         ],
         split: 'https://o-site.spb.ru/_races/190616-21_KKP/190619_split.htm',
+        starters: 1712,
+        finishers: 1571,
         map: 'kkp_prudy_2019_06_19',
         o_gps: {
             'М': 5964,
@@ -6127,6 +6175,8 @@ let commonEvents = [
             'http://o-site.spb.ru/_races/19080105/r_2fest_spl.htm',
             'http://o-site.spb.ru/_races/19080105/split3.htm'
         ],
+        starters: {'2019-08-02': 1268, '2019-08-03': 848, '2019-08-05': 1193},
+        finishers: {'2019-08-02': 1224, '2019-08-03': 803, '2019-08-05': 1127},
         photo: 'http://vk.com/album-154221178_264969152',
         video: [
             'https://www.youtube.com/watch?v=yPT8N3zEwxs',
@@ -7386,6 +7436,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/21012830/210131_spl.htm',
             'https://o-site.spb.ru/_races/21012830/210131_mass_spl.htm'
         ],
+        starters: 412,
+        finishers: 384,
         o_site: '21012830',
         orgeo: 14523,
         o_gps: {
@@ -9255,6 +9307,8 @@ let commonEvents = [
         name: 'Камни Карельского Перешейка 2022',
         reg: 'http://sportident.online/entry/?id=5132',
         res: 'http://o-site.spb.ru/_races/220613-16_KKP/220611_Piramida_result.htm',
+        starters: 184,
+        finishers: 184,
         info: 'В рамках соревнований "Камни Карельского Перешейка 2022" также состоятся: 11 июня - Трейл «Царь скалы» Сайт трейла 11 июня - Ночная эстафета по ориентированию «Пирамида» Заявка Результаты Сплиты Видеотрансляция ВК 12 июня - Детская эстафета по ориентированию «Каменюкола» Заявка Результаты Сплиты Видеотрансляция ВК',
         video: [
             'https://www.youtube.com/watch?v=jtpjjOZBJpY',
@@ -9274,6 +9328,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '220613-16_KKP',
         split: 'https://o-site.spb.ru/_races/220613-16_KKP/220613_KKP_1split.htm',
+        starters: 2279,
+        finishers: 2166,
         video: [
             'http://vk.com/video-93257360_456239179',
             'https://vkvideo.ru/video-93257360_456239172',
@@ -9301,6 +9357,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '220613-16_KKP',
         split: 'https://o-site.spb.ru/_races/220613-16_KKP/220614_KKP_2split.htm',
+        starters: 2208,
+        finishers: 2051,
         map: 'kkp_paltsevo_2022_06_14',
         o_gps: {
             'М': 13335,
@@ -9330,6 +9388,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '220613-16_KKP',
         split: 'https://o-site.spb.ru/_races/220613-16_KKP/220615_KKP_3split.htm',
+        starters: 1837,
+        finishers: 1716,
         reskeep: 548,
         strava: 7312045246,
         video: [
@@ -9359,6 +9419,8 @@ let commonEvents = [
         o_site: '220613-16_KKP',
         res: 'https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_of.rar',
         split: 'https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_4split.htm',
+        starters: 2119,
+        finishers: 2026,
         map: 'kkp_paltsevo_2022_06_16',
         o_gps: {
             'М': 13340,
@@ -9437,6 +9499,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/22061820/split2.htm',
             'https://o-site.spb.ru/_races/22061820/split0.htm'
         ],
+        starters: {'2022-06-18': 1261, '2022-06-20': 76},
+        finishers: {'2022-06-18': 1131, '2022-06-20': 65},
         strava: [7328784020,7333156174],
         reskeep: [545, 546],
         map: ['mms_2022_06_17','mms_2022_06_18','mms_2022_06_19','mms_2022_06_21'],
@@ -9937,6 +10001,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/221010_vseros/split1.htm',
             'https://o-site.spb.ru/_races/221010_vseros/res3fest.htm'
         ],
+        starters: {'2022-10-07': 550, '2022-10-08': 820, '2022-10-09': 493},
+        finishers: {'2022-10-07': 535, '2022-10-08': 790, '2022-10-09': 441},
         photo: [
             'http://vk.com/album-154221178_287261227',
             'http://vk.com/album-154221178_287261185',
@@ -10699,7 +10765,9 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/230511/230512_split.htm',
             'https://o-site.spb.ru/_races/230511/230513_split.htm',
             'https://o-site.spb.ru/_races/230511/230514_split.htm'
-        ]
+        ],
+        starters: 289,
+        finishers: 281
     },
     {
         id: 'MAJOR_20230525_1',
@@ -11045,6 +11113,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2023/split2.htm',
             'https://o-site.spb.ru/_races/mms2023/split1.htm'
         ],
+        starters: 733,
+        finishers: 673,
         reskeep: [598, 596, 597],
         map: ['mms_2023_06_23','mms_2023_06_24','mms_2023_06_25'],
         planner: 'TSVTKV_D',
@@ -12643,6 +12713,8 @@ let commonEvents = [
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
         res: 'https://o-site.spb.ru/_races/240615-20_KKP/240617_res1.pdf',
+        starters: 2497,
+        finishers: 2304,
         strava: 11675022463,
         reskeep: 657,
         map: 'kkp_novinskoe_2024_06_17',
@@ -12673,6 +12745,8 @@ let commonEvents = [
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
         res: 'https://o-site.spb.ru/_races/240615-20_KKP/240618_res2.pdf',
+        starters: 2453,
+        finishers: 2337,
         strava: 11681133944,
         reskeep: 658,
         map: 'kkp_novinskoe_2024_06_18',
@@ -12725,6 +12799,8 @@ let commonEvents = [
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
         res: 'https://o-site.spb.ru/_races/240615-20_KKP/240620_res4.pdf',
+        starters: 2378,
+        finishers: 2275,
         strava: 11696132252,
         reskeep: 659,
         map: 'kkp_novinskoe_2024_06_20',
@@ -12760,6 +12836,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2024/split1.htm',
             'https://o-site.spb.ru/_races/mms2024/split2.htm'
         ],
+        starters: {'2024-06-21': 734, '2024-06-22': 1293, '2024-06-23': 1201},
+        finishers: {'2024-06-21': 672, '2024-06-22': 1214, '2024-06-23': 1065},
         reskeep: [660, 661, 662],
         map: ['mms_2024_06_22','mms_2024_06_23'],
         planner: ['NKTN_I','ILVS']
@@ -12922,6 +13000,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/bn_2024/split2.htm',
             'https://o-site.spb.ru/_races/bn_2024/split3.htm'
         ],
+        starters: {'2024-06-28': 689, '2024-06-29': 807, '2024-06-30': 816},
+        finishers: {'2024-06-28': 630, '2024-06-29': 742, '2024-06-30': 772},
         video: [
             'https://www.youtube.com/watch?v=cS5LZSSWWho',
             'https://www.youtube.com/watch?v=NtIA9JzaYyA',
@@ -14698,6 +14778,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2025/obl_res.pdf'
         ],
         split: ['https://o-site.spb.ru/_races/mms2025/250621_split.htm', 'https://o-site.spb.ru/_races/mms2025/250622_split.htm'],
+        starters: 943,
+        finishers: 861,
         orgeo: 43134,
         orgeo_live: true,
         endReg: '2025-06-17 08:00',
@@ -17168,6 +17250,8 @@ let commonEvents = [
             'https://rogaining.ru/news/rogaine-news/erc2026-results'
         ],
         split: 'https://www.multsport.ru/images/rogRus26/split.html',
+        starters: 162,
+        finishers: 160,
         owner: 'MULTSPORT',
         map: 'vyborg_rrc_2026',
         o_gps: 25811,
@@ -17392,6 +17476,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/260913_NS/260913_summa.pdf',
             'https://o-site.spb.ru/_races/260913_NS/260910_14_prot_vseros.zip'
         ],
+        starters: {'2026-09-11': 739, '2026-09-12': 1023},
+        finishers: {'2026-09-11': 643, '2026-09-12': 967},
         o_gps: {
             '12-М14':25938,
             '12-Фит':25973,
@@ -17466,6 +17552,8 @@ let commonEvents = [
         bulletin: 'https://o-site.spb.ru/_races/260920/260920_info.pdf',
         res: ['https://o-site.spb.ru/_races/260920/260920_resof_fizk.pdf', 'https://o-site.spb.ru/_races/260920/260920_resof_LO.pdf'],
         split: ['https://o-site.spb.ru/_races/260920/split1.html', 'https://o-site.spb.ru/_races/260920/split2.html'],
+        starters: 448,
+        finishers: 406,
         orgeo: 54773,
         orgeo_live: true,
         endReg: '2026-09-16 23:55',

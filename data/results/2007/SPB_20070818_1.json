@@ -1,0 +1,69 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20070818_1",
+"date":"2007-08-18",
+"name":"Чемпионат СЗФО по вело-О, Middle",
+"split":[
+{"date":"2007-08-18","source":"https://o-site.spb.ru/_races/070818v/070818rs1.htm","local":"o-site.spb.ru/_races/070818v/070818rs1.htm","date_from":"запись","sha256":"63c5109cc8941dae","parser":"winorient","converter":2,"software":"WinOrient","title":"Открытый Чемпионат Северо-Западного Федерального округа по вело-О, Middle 18 августа 2007г., г.Всеволожск",
+"classes":[
+{"name":"МЭ","controls":[null,null,null,null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Минов Андрей","status":"OK","time":1973,"punches":[[null,89],[null,278],[null,434],[null,614],[null,766],[null,925],[null,1065],[null,1221],[null,1382]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Кононов Иван","status":"OK","time":2029,"punches":[[null,106],[null,307],[null,522],[null,586],[null,768],[null,945],[null,1122],[null,1268],[null,1406],[null,1562],[null,1725]],"invalid":"ячеек 11, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Шелехин Анатолий","status":"OK","time":2084,"punches":[[null,97],[null,289],[null,511],[null,694],[null,845],[null,1001],[null,1134],[null,1277],[null,1442]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Логвинчук Александр","status":"OK","time":2108,"punches":[[null,94],[null,322],[null,543],[null,616],[null,791],[null,978],[null,1135],[null,1316],[null,1493],[null,1652],[null,1825]],"invalid":"ячеек 11, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Здебловский Алексей","status":"OK","time":2127,"punches":[[null,90],[null,360],[null,532],[null,715],[null,888],[null,1039],[null,1184],[null,1343],[null,1525]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Литвинов Александр","status":"OK","time":2231,"punches":[[null,201],[null,409],[null,605],[null,804],[null,1003],[null,1173],[null,1316],[null,1458],[null,1629]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Баркалов Андрей","status":"OK","time":2234},
+{"name":"Колтунов Владимир","status":"OK","time":2238,"punches":[[null,108],[null,319],[null,528],[null,700],[null,859],[null,1025],[null,1228],[null,1416],[null,1630]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Литвинов Игорь","status":"OK","time":2335,"punches":[[null,147],[null,373],[null,668],[null,735],[null,956],[null,1143],[null,1313],[null,1497],[null,1676],[null,1842],[null,2013]],"invalid":"ячеек 11, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Иванов Евгений","status":"OK","time":2370,"punches":[[null,154],[null,391],[null,596],[null,802],[null,981],[null,1151],[null,1295],[null,1455],[null,1635]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Гаврилов Игорь","status":"OK","time":2427,"punches":[[null,110],[null,338],[null,566],[null,636],[null,808],[null,1054],[null,1255],[null,1458],[null,1606],[null,1770],[null,2108]],"invalid":"ячеек 11, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Голубев Максим","status":"OK","time":2552,"punches":[[null,140],[null,352],[null,678],[null,754],[null,927],[null,1129],[null,1311],[null,1489],[null,1806],[null,2096]],"invalid":"ячеек 10, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Ширвинский Владимир","status":"OK","time":2765,"splits":[173,429,711,790,1013,1230,1410,1705,1919,2140,2366,2731]},
+{"name":"Муравник Дмитрий","status":"OK","time":2882,"punches":[[null,136],[null,406],[null,755],[null,851],[null,1072],[null,1300],[null,1509],[null,1717],[null,1969],[null,2210],[null,2448]],"invalid":"ячеек 11, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Мишарев Василий","status":"OK","time":3107,"punches":[[null,265],[null,516],[null,743],[null,965],[null,1161],[null,1368],[null,1574],[null,1749],[null,2116]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Никифоров Сергей","status":"OK","time":3171,"punches":[[null,141],[null,457],[null,719],[null,940],[null,1174],[null,1403],[null,1594],[null,1824],[null,2047]],"invalid":"ячеек 9, КП 12, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Михайлов Василий","status":"OK","time":3728,"punches":[[null,150],[null,408],[null,1116],[null,1351],[null,1592],[null,1905],[null,2323],[null,2530],[null,2802],[null,3298]],"invalid":"ячеек 10, КП 12, кодов КП в ячейках нет — к КП не привязать"}
+]}
+]}
+],
+"res":[
+{"date":"2007-08-18","source":"https://o-site.spb.ru/_races/070818v/070818r.htm","local":"o-site.spb.ru/_races/070818v/070818r.htm","date_from":"запись","sha256":"c936090f6a6d51ca","parser":"winorient","converter":2,"software":"WinOrient","title":"Открытый Чемпионат Северо-Западного Федерального округа по вело-О, Middle 18 августа 2007г., г.Всеволожск",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"Минов Андрей","year":1988,"team":"Эверест-Кировск ЛО","bib":"26","rank":"КМС","status":"OK","place":1,"time":1973},
+{"name":"Кононов Иван","year":1973,"team":"Гольфстрим","bib":"25","rank":"МС","status":"OK","place":2,"time":2029},
+{"name":"Шелехин Анатолий","year":1967,"bib":"18","rank":"МС","status":"OK","place":3,"time":2084},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"22","rank":"МС","status":"OK","place":4,"time":2108},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"21","rank":"МС","status":"OK","place":5,"time":2127},
+{"name":"Литвинов Александр","year":1976,"team":"Про-Спорт Гатчина","bib":"16","rank":"КМС","status":"OK","place":6,"time":2231},
+{"name":"Баркалов Андрей","year":1979,"team":"Кузьмолово 110%","bib":"23","rank":"КМС","status":"OK","place":7,"time":2234},
+{"name":"Колтунов Владимир","year":1974,"team":"MTBO SPb Club","bib":"27","rank":"КМС","status":"OK","place":8,"time":2238},
+{"name":"Литвинов Игорь","year":1974,"team":"Про-Спорт Гатчина","bib":"20","rank":"КМС","status":"OK","place":9,"time":2335},
+{"name":"Иванов Евгений","year":1981,"team":"Гольфстрим","bib":"15","rank":"МС","status":"OK","place":10,"time":2370},
+{"name":"Гаврилов Игорь","year":1973,"team":"Про-Спорт Гатчина","bib":"19","rank":"КМС","status":"OK","place":11,"time":2427},
+{"name":"Голубев Максим","year":1976,"team":"110%","bib":"17","status":"OK","place":12,"time":2552},
+{"name":"Ширвинский Владимир","year":1964,"bib":"14","rank":"I","status":"OK","place":13,"time":2765},
+{"name":"Муравник Дмитрий","year":1972,"team":"лично","bib":"11","rank":"I","status":"OK","place":14,"time":2882},
+{"name":"Мишарев Василий","year":1974,"team":"Балтийская Звезда","bib":"13","status":"OK","place":15,"time":3107},
+{"name":"Никифоров Сергей","year":1974,"team":"Про-Спорт Гатчина","bib":"12","status":"OK","place":16,"time":3171},
+{"name":"Михайлов Василий","bib":"24","rank":"МС","status":"OK","place":17,"time":3728}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"9","rank":"I","status":"OK","place":1,"time":2734},
+{"name":"Гришина Валентина","year":1988,"team":"Эверест-Кировск ЛО","bib":"8","rank":"КМС","status":"OK","place":2,"time":2833},
+{"name":"Кононова Екатерина","year":1979,"team":"Гольфстрим","bib":"6","rank":"МС","status":"OK","place":3,"time":2861},
+{"name":"Муравник Екатерина","year":1975,"team":"лично","bib":"5","rank":"КМС","status":"OK","place":4,"time":2880},
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"7","rank":"КМС","status":"OK","place":5,"time":2976}
+]},
+{"name":"МЖН","results":[
+{"name":"Кудряшов Петр","year":1963,"bib":"2","status":"OK","place":1,"time":4505},
+{"name":"Баталов Григорий","year":1977,"bib":"1","status":"NR"}
+]},
+{"name":"МЖ14","results":[
+{"name":"Муравник Мария","year":1999,"team":"лично","bib":"4","rank":"IIIю","status":"OK","place":1,"time":5145}
+]}
+]}
+]
+}

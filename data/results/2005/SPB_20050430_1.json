@@ -1,0 +1,41 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20050430_1",
+"date":"2005-04-30",
+"name":"МТБ-О Парк Тур, 1 этап",
+"res":[
+{"date":"2005-04-30","source":"https://o-site.spb.ru/_races/050430_MTB/FINISHvelo30_04_05.htm","local":"o-site.spb.ru/_races/050430_MTB/FINISHvelo30_04_05.htm","date_from":"запись","sha256":"69255d78ab429d39","parser":"winorient","converter":2,"software":"WinOrient","title":"ПАРК-ТУР 30 апреля Полежаевский парк",
+"classes":[
+{"name":"М","results":[
+{"name":"Будкин Алексей","bib":"13","rank":"МС","status":"OK","place":1,"time":2011},
+{"name":"Шелёхин Анатолий","bib":"7","rank":"МС","status":"OK","place":2,"time":2660},
+{"name":"Здебловский Алексей","year":1973,"team":"СПб МТВО-club","bib":"9","rank":"МС","status":"OK","place":3,"time":2843},
+{"name":"Лосев Сергей","year":1959,"bib":"17","rank":"КМС","status":"OK","place":4,"time":2891},
+{"name":"Колтунов Владимир","year":1974,"bib":"8","rank":"I","status":"OK","place":5,"time":3009},
+{"name":"Логвинчук Александр","year":1968,"team":"СПб МТВО-club","bib":"19","rank":"МС","status":"OK","place":6,"time":3020},
+{"name":"Ельцов Федор","bib":"11","status":"OK","place":7,"time":3101},
+{"name":"Белов Сергей","bib":"55","status":"OK","place":8,"time":3314},
+{"name":"Фёдоров Андрей","year":1986,"bib":"6","status":"OK","place":9,"time":3366},
+{"name":"Аверин Андрей","bib":"2","rank":"МС","status":"OK","place":10,"time":3501},
+{"name":"Ширвинский Владимир","bib":"5","rank":"II","status":"OK","place":11,"time":3706},
+{"name":"Желомонов Антон","bib":"24","rank":"КМС","status":"OK","place":12,"time":4949},
+{"name":"Переверзин Андрей","bib":"18","status":"OK","place":13,"time":5953},
+{"name":"Антипов Максим","year":1975,"bib":"15","rank":"МС","status":"DNF"},
+{"name":"Гербылев Игорь","year":1982,"bib":"22","status":"DNF"}
+]},
+{"name":"Ж","results":[
+{"name":"Горбунцова Наталья","bib":"3","rank":"МС","status":"OK","place":1,"time":2382},
+{"name":"Дворко Надя","bib":"20","status":"OK","place":2,"time":2808},
+{"name":"Лосева Юлия","year":1984,"bib":"16","rank":"КМС","status":"OK","place":3,"time":3123},
+{"name":"Кобцева Елена","bib":"1","rank":"МС","status":"OK","place":4,"time":3339},
+{"name":"Ельцова Ольга","bib":"23","status":"OK","place":5,"time":3504},
+{"name":"Пирожкова Надя","bib":"25","status":"OK","place":6,"time":3547},
+{"name":"Тютина Алина","bib":"21","status":"OK","place":7,"time":4061}
+]},
+{"name":"МЖ14","results":[
+{"name":"Ельцова Елизавета","bib":"14","status":"OK","place":1,"time":2395}
+]}
+]}
+]
+}

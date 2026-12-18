@@ -1,0 +1,30 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20041030_1",
+"date":"2004-10-30",
+"name":"Кубок Стоматолога",
+"res":[
+{"date":"2004-10-30","source":"https://o-site.spb.ru/_races/041030/041030_results.htm","local":"o-site.spb.ru/_races/041030/041030_results.htm","date_from":"запись","sha256":"ff70e76d22388888","parser":"winorient","converter":2,"software":"WinOrient","title":"Кубок стоматолога Вид Кросс+ориентирование 30.10.04 Голубая Дача",
+"classes":[
+{"name":"М","results":[
+{"name":"Колобов Андрей","bib":"3","status":"NC","time":2913},
+{"name":"Кононов Иван","bib":"5","status":"OK","place":1,"time":3158},
+{"name":"Ширвинский Владимир","bib":"11","status":"OK","place":2,"time":3886},
+{"name":"Колтунов Владимир","bib":"4","status":"OK","place":3,"time":4824},
+{"name":"Сладковский Дмитрий","bib":"14","status":"OK","place":4,"time":4972},
+{"name":"Рекант Павел","bib":"10","status":"OK","place":5,"time":5146},
+{"name":"Панкратьев Борис","bib":"7","status":"OK","place":6,"time":5338},
+{"name":"Дудич Александр","bib":"1","status":"OK","place":7,"time":5339},
+{"name":"Евдакимов Андрей","bib":"2","status":"OK","place":8,"time":5355},
+{"name":"Морозов Алексей","bib":"13","status":"OK","place":9,"time":5760},
+{"name":"Максимычев Игорь","bib":"6","status":"OK","place":10,"time":6600},
+{"name":"Титов Леонид","bib":"12","status":"OK","place":11,"time":6720},
+{"name":"Переверзин Андрей","bib":"8","status":"OK","place":12,"time":7601}
+]},
+{"name":"Ж","results":[
+{"name":"Пирожкова Надежда","bib":"9","status":"OK","place":1,"time":4623}
+]}
+]}
+]
+}

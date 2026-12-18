@@ -1,0 +1,99 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20110930_1",
+"date":"2011-09-30",
+"name":"Ночное Первенство СПб по спортивному ориентированию",
+"res":[
+{"date":"2011-09-30","source":"https://o-site.spb.ru/_races/110930/110930_res.htm","local":"o-site.spb.ru/_races/110930/110930_res.htm","date_from":"запись","sha256":"c46a44c467ad44f6","parser":"winorient","converter":2,"software":"WinOrient","title":"Первенство Санкт-Петербурга по ночному ориентированию 30 сентября 2011 г., Токсово ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Ж16","results":[
+{"name":"Тамберг Елизавета","year":1995,"team":"Балтийский берег-Ф","bib":"3","rank":"КМС","status":"OK","place":1,"time":2806},
+{"name":"Блинова Екатерина","year":1995,"team":"Белые ночи В.ДЮСШ-К","bib":"1","rank":"I","status":"OK","place":2,"time":3163},
+{"name":"Писаренко Елена","year":1998,"team":"Охта","bib":"2","rank":"I","status":"OK","place":3,"time":3298}
+]},
+{"name":"Ж18","results":[
+{"name":"Иванова Аня","year":1993,"team":"Университет","bib":"4","rank":"II","status":"OK","place":1,"time":4699}
+]},
+{"name":"Ж20","results":[
+{"name":"Бондарева Нина","year":1991,"team":"Балтийский берег-Ф","bib":"6","rank":"КМС","status":"OK","place":1,"time":5528}
+]},
+{"name":"Ж40","results":[
+{"name":"Макеева Надежда","year":1963,"team":"Полярная звезда","bib":"9","rank":"КМС","status":"OK","place":1,"time":5125}
+]},
+{"name":"Ж50","results":[
+{"name":"Фершалова Виктория","year":1958,"team":"Балтийский берег-Ф","bib":"11","rank":"МС","status":"OK","place":1,"time":4662},
+{"name":"Ломова Ирина","year":1957,"team":"Университет","bib":"10","rank":"МС","status":"OK","place":2,"time":5656}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Хафизова Инга","team":"О-Сестрорецк","bib":"12","status":"OK","place":1,"time":5246},
+{"name":"Локтионова Анна","year":1985,"team":"Кузьмолово 110%","bib":"51","status":"OK","place":2,"time":5417},
+{"name":"Волкова Татьяна","year":1988,"team":"Гольфстрим","bib":"8","rank":"КМС","status":"OK","place":3,"time":5502},
+{"name":"Дмитриева Елена","bib":"201","status":"OK","place":4,"time":7539},
+{"name":"Илюшкина Мария","year":1980,"team":"лично","bib":"7","status":"OK","place":5,"time":7660}
+]},
+{"name":"М16","results":[
+{"name":"Родионов Богдан","year":1996,"team":"Охта","bib":"15","rank":"I","status":"OK","place":1,"time":2868},
+{"name":"Виноградов Никита","year":1995,"team":"NORD WEST","bib":"56","rank":"КМС","status":"OK","place":2,"time":3056},
+{"name":"Панкратов Евгений","year":1997,"team":"Охта","bib":"16","rank":"I","status":"OK","place":3,"time":3247},
+{"name":"Носков Роман","year":1997,"team":"Белые ночи В.ДЮСШ-К","bib":"13","rank":"II","status":"OK","place":4,"time":4192},
+{"name":"Дроздов Никита","year":1995,"team":"NORD WEST","bib":"58","rank":"I","status":"OK","place":5,"time":4284},
+{"name":"Степанов Никита","year":1995,"team":"NORD WEST","bib":"57","rank":"КМС","status":"OK","place":6,"time":4350},
+{"name":"Данчишин Даниил","team":"Охта","bib":"17","rank":"III","status":"NR"}
+]},
+{"name":"М18","results":[
+{"name":"Серебряницкий Константин","year":1995,"team":"Кузьмолово 110%","bib":"61","rank":"КМС","status":"OK","place":1,"time":3246},
+{"name":"Буймов Михаил","year":1994,"team":"Кузьмолово 110%","bib":"60","rank":"КМС","status":"OK","place":2,"time":3356},
+{"name":"Тупурия Гия","year":1993,"team":"Кузьмолово 110%","bib":"62","rank":"КМС","status":"OK","place":3,"time":3537},
+{"name":"Поляков Дмитрий","year":1994,"team":"NORD WEST","bib":"54","rank":"КМС","status":"OK","place":4,"time":5772},
+{"name":"Лаптев Юрий","year":1994,"team":"NORD WEST","bib":"55","rank":"КМС","status":"OK","place":5,"time":6014}
+]},
+{"name":"М40","results":[
+{"name":"Петров Вадим","year":1969,"team":"Охта","bib":"23","rank":"КМС","status":"OK","place":1,"time":3756},
+{"name":"Гуреев Максим","year":1963,"team":"Балтийский берег M.S","bib":"32","status":"OK","place":2,"time":3915},
+{"name":"Пасечник Владимир","year":1969,"team":"ИЖОРА","bib":"26","rank":"I","status":"OK","place":3,"time":4158},
+{"name":"КУЗЬМИН АНДРЕЙ","year":1964,"team":"АЗИМУТ","bib":"24","rank":"КМС","status":"OK","place":4,"time":4272},
+{"name":"Соколов Михаил","year":1973,"team":"лично","bib":"25","rank":"I","status":"OK","place":5,"time":4309},
+{"name":"Пасечник Сергей","year":1967,"team":"ИЖОРА","bib":"27","rank":"КМС","status":"OK","place":6,"time":4444},
+{"name":"Карженков Дмитрий","year":1973,"team":"NORD WEST","bib":"59","rank":"I","status":"OK","place":7,"time":4770},
+{"name":"Волькенштейн Федор","year":1965,"team":"лично","bib":"28","status":"OK","place":8,"time":6255},
+{"name":"Гиль Олег","year":1963,"team":"лично","bib":"31","status":"OK","place":9,"time":6722},
+{"name":"Аверичев Дмитрий","year":1971,"team":"лично","bib":"30","status":"OK","place":10,"time":8233}
+]},
+{"name":"М50","results":[
+{"name":"Дешко Валерий","team":"АЗИМУТ","bib":"101","status":"OK","place":1,"time":2923},
+{"name":"БОНДАРЕВ СЕРГЕЙ","year":1960,"team":"АЗИМУТ","bib":"34","rank":"I","status":"OK","place":2,"time":3185},
+{"name":"Фершалов Андрей","year":1958,"team":"Балтийский берег-Ф","bib":"36","rank":"КМС","status":"OK","place":3,"time":3228},
+{"name":"КОВАЛЕНКО НИКОЛАЙ","year":1954,"team":"АЗИМУТ","bib":"35","rank":"КМС","status":"OK","place":4,"time":3401},
+{"name":"АБОЗОВ АНАТОЛИЙ","year":1953,"team":"АЗИМУТ","bib":"33","rank":"I","status":"OK","place":5,"time":4035}
+]},
+{"name":"М60","results":[
+{"name":"ЛЕСНИКОВ СТАНИСЛАВ","year":1951,"team":"АЗИМУТ","bib":"39","rank":"КМС","status":"OK","place":1,"time":3178},
+{"name":"Кравченко Виктор","year":1944,"team":"Азимут","bib":"40","rank":"КМС","status":"OK","place":2,"time":4487},
+{"name":"АЛЕКСЕЕВ ЮРИЙ","year":1944,"team":"АЗИМУТ","bib":"38","rank":"I","status":"OK","place":3,"time":5413}
+]},
+{"name":"МЭ","results":[
+{"name":"Кирьянов Юрий","year":1988,"team":"Белые ночи В.ДЮСШ-К","bib":"14","rank":"МС","status":"OK","place":1,"time":3938},
+{"name":"Вальковский Владислав","year":1988,"team":"КАЛИНКА","bib":"47","rank":"МС","status":"OK","place":2,"time":4064},
+{"name":"Горохов Сергей","year":1987,"team":"NORD WEST","bib":"53","rank":"МС","status":"OK","place":3,"time":4110},
+{"name":"АГАФОНЦЕВ ЮРИЙ","year":1987,"team":"КАЛИНКА","bib":"18","rank":"МС","status":"OK","place":4,"time":4264},
+{"name":"Киргетов Михаил","team":"лично","bib":"100","status":"OK","place":5,"time":4461},
+{"name":"Конанов Дмитрий","year":1974,"team":"Яркий Мир","bib":"21","rank":"КМС","status":"OK","place":6,"time":4468},
+{"name":"Елизаров Владимир","year":1989,"team":"Калинка","bib":"44","rank":"КМС","status":"OK","place":7,"time":4684},
+{"name":"Курицын Артем","year":1994,"team":"лично","bib":"46","status":"OK","place":8,"time":4733},
+{"name":"Пьянков Даниил","year":1980,"team":"Петродворец","bib":"19","rank":"МС","status":"OK","place":9,"time":4927},
+{"name":"Федосин Антон","year":1979,"team":"Лично","bib":"50","rank":"I","status":"OK","place":10,"time":5381},
+{"name":"Попов Александр","team":"лично","bib":"52","status":"OK","place":11,"time":5468},
+{"name":"Митин Фёдор","year":1990,"team":"Гольфстрим","bib":"49","status":"OK","place":12,"time":5556},
+{"name":"Калягин Дмитрий","year":1981,"team":"Охта","bib":"20","rank":"КМС","status":"OK","place":13,"time":5601},
+{"name":"Бороздин Андрей","year":1987,"team":"Университет","bib":"41","rank":"КМС","status":"OK","place":14,"time":6761},
+{"name":"Буторин Андрей","year":1979,"team":"лично","bib":"22","status":"OK","place":15,"time":7580},
+{"name":"Курицын Михаил","year":1975,"team":"лично","bib":"45","status":"OK","place":16,"time":8136},
+{"name":"Истомин Алексей","bib":"103","status":"OK","place":17,"time":8478},
+{"name":"Куликов Анатолий","year":1992,"team":"Университет","bib":"42","rank":"КМС","status":"NR"},
+{"name":"Павлов Константин","year":1992,"team":"Университет","bib":"43","rank":"II","status":"NR"},
+{"name":"Калайдин Павел","year":1985,"team":"Северный Ветер","bib":"48","rank":"МС","status":"NR"}
+]}
+]}
+]
+}

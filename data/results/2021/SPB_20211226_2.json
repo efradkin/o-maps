@@ -1,0 +1,134 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20211226_2",
+"date":"2021-12-26",
+"name":"Новогодний Маркир на лыжах",
+"res":[
+{"date":"2021-12-26","source":"https://o-site.spb.ru/_races/211226l/211226_res.htm","local":"o-site.spb.ru/_races/211226B/211226_res.htm","date_from":"запись","sha256":"aa509bd476ccd545","parser":"sfr","converter":2,"software":"SFR","title":"Новогодний Маркир - 2022. Маркир, 26.12.2021. Протокол результатов.",
+"classes":[
+{"name":"MA","results":[
+{"name":"ГУСЕВ ИЛЬЯ","team":"КУЗЬМОЛОВО","bib":"162","status":"OK","place":1,"time":2390,"penalty":0},
+{"name":"ЛОГВИНЧУК ЕВГЕНИЙ","team":"ГУАП","bib":"137","status":"OK","place":2,"time":2600,"penalty":0},
+{"name":"ЗАБОЙКИН АНДРЕЙ","team":"Гольфстрим-Z","bib":"134","status":"OK","place":3,"time":2795,"penalty":2},
+{"name":"ГОРЕВ КИРИЛЛ","team":"Спортивная Линия","bib":"304","status":"OK","place":4,"time":2886,"penalty":1},
+{"name":"КАСАТКИН АЛЕКСЕЙ","team":"СДЮСШ ОР№2-Гольфстрим","bib":"186","status":"OK","place":5,"time":2938,"penalty":0},
+{"name":"РУМЯНЦЕВ ЮРИЙ","team":"РосМодуль","bib":"184","status":"OK","place":6,"time":3152,"penalty":0},
+{"name":"ДЕШКО ВАЛЕРИЙ","team":"Азимут","bib":"112","status":"OK","place":7,"time":3378,"penalty":3},
+{"name":"БЕЛОВ МИХАИЛ","team":"Северный ветер СДЮСШОР2","bib":"192","status":"OK","place":8,"time":3399,"penalty":4},
+{"name":"ЛОГВИНЧУК АЛЕКСАНДР","team":"ГУАП","bib":"138","status":"OK","place":9,"time":3478,"penalty":2},
+{"name":"ИВАНОВ ВЛАДИМИР","team":"IVANOV","bib":"104","status":"OK","place":10,"time":3503,"penalty":2},
+{"name":"КОЛТУНОВ ВЛАДИМИР","team":"БЭСкарго","bib":"133","status":"OK","place":11,"time":3526,"penalty":2},
+{"name":"ОСИПОВ АЛЕКСАНДР","team":"Азимут","bib":"116","status":"OK","place":12,"time":3619,"penalty":0},
+{"name":"ВОЛКОВ ПЕТР","team":"Северный ветер СДЮСШОР2","bib":"193","status":"OK","place":13,"time":3726,"penalty":1},
+{"name":"РУСАКОВ СЕРГЕЙ","team":"Азимут","bib":"118","status":"OK","place":14,"time":3770,"penalty":0},
+{"name":"БОРОЗДИН АНДРЕЙ","team":"УНИВЕРСИТЕТ","bib":"204","status":"OK","place":15,"time":4057,"penalty":2},
+{"name":"РУМЯНЦЕВ ДЕНИС","team":"Магистр","bib":"169","status":"OK","place":16,"time":4131,"penalty":0},
+{"name":"КУРИЦЫН МИХАИЛ","team":"Бессонова лично","bib":"132","status":"OK","place":17,"time":4188,"penalty":14},
+{"name":"ФИЛАТОВ ВЛАДИМИР","team":"ФорМуЛа_239","bib":"207","status":"OK","place":18,"time":4559,"penalty":1},
+{"name":"ПАВЛОВ КОНСТАНТИН","team":"УНИВЕРСИТЕТ","bib":"206","status":"OK","place":19,"time":4791,"penalty":0},
+{"name":"ЩЕРБАКОВ Илья","team":"Северный ветер СДЮСШОР2","bib":"197","status":"OK","place":20,"time":4827,"penalty":13},
+{"name":"ВАХИТОВ ИВАН","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"199","status":"OK","place":21,"time":6393,"penalty":16}
+]},
+{"name":"MB","results":[
+{"name":"КУЗНЕЦОВ ЯРОСЛАВ","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"178","status":"OK","place":1,"time":2937,"penalty":3},
+{"name":"ПЬЯНКОВ СЕРГЕЙ","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"179","status":"OK","place":2,"time":2950,"penalty":3},
+{"name":"КОВАЛЕНКО НИКОЛАЙ","team":"Коваленко Никоай","bib":"156","status":"OK","place":3,"time":3160,"penalty":7},
+{"name":"ГУРЕЕВ МАКСИМ","team":"Балтийский-Берег-Mile-Sport","bib":"128","status":"OK","place":4,"time":3173,"penalty":2},
+{"name":"ФРАДКИН ЕВГЕНИЙ","team":"Фрадкины","bib":"208","status":"OK","place":5,"time":3194,"penalty":1},
+{"name":"МАКАРОВ МИХАИЛ","team":"ЦФК С и З Выборгского р-на","bib":"210","status":"OK","place":6,"time":3397,"penalty":0},
+{"name":"КИСЕЛЕВ ИГОРЬ","team":"Азимут","bib":"113","status":"OK","place":7,"time":3556,"penalty":0},
+{"name":"МАТЫГУЛИН МАКСИМ","team":"Петровское","bib":"174","status":"OK","place":8,"time":4218,"penalty":20},
+{"name":"ЕМЕЛЬЯНОВ ЕВГЕНИЙ","team":"emelyanoveg","bib":"101","status":"OK","place":9,"time":4469,"penalty":12},
+{"name":"КУРИЦЫН ОЛЕГ","team":"Бессонова лично","bib":"131","status":"OK","place":10,"time":4745,"penalty":16},
+{"name":"ПАНКОВ ДМИТРИЙ","team":"ИЖОРА ДТДиМ","bib":"145","status":"OK","place":11,"time":6436,"penalty":13}
+]},
+{"name":"MC","results":[
+{"name":"ГРИГОРЬЕВ ЛЕОНИД","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"202","status":"OK","place":1,"time":2306,"penalty":9},
+{"name":"РЕЗЯПКИН АЛЕКСАНДР","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"180","status":"OK","place":2,"time":2342,"penalty":3},
+{"name":"НИКИТИН МИХАИЛ","team":"Азимут","bib":"115","status":"OK","place":3,"time":2927,"penalty":7},
+{"name":"УФНАРОВСКИЙ ПЕТР","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"182","status":"OK","place":4,"time":3181,"penalty":6},
+{"name":"ОСИПЕНКО ФЕДОР","team":"Северный ветер СДЮСШОР2","bib":"195","status":"OK","place":5,"time":3291,"penalty":6}
+]},
+{"name":"MD","results":[
+{"name":"ЗАБОЙКИН АРТЁМ","team":"Гольфстрим-Z","bib":"135","status":"OK","place":1,"time":2167,"penalty":7},
+{"name":"ЛАГУТИН ДМИТРИЙ","team":"Северный ветер СДЮСШОР2","bib":"196","status":"OK","place":2,"time":2255,"penalty":2},
+{"name":"ВЕНЧАКОВ МАКСИМ","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"176","status":"OK","place":3,"time":2396,"penalty":8},
+{"name":"ТУЧИН ГЕОРГИЙ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"126","status":"OK","place":4,"time":3207,"penalty":7},
+{"name":"СОКОЛОВ АЛЕКСЕЙ","team":"Аврора ГБУ СШ Красн-го р-на","bib":"108","status":"OK","place":5,"time":3400,"penalty":6}
+]},
+{"name":"ЖA","results":[
+{"name":"КАРНАУХОВА НАТАЛЬЯ","team":"Петровское","bib":"173","status":"OK","place":1,"time":3877,"penalty":5},
+{"name":"ИВАНОВА АРИНА","team":"IVANOV","bib":"105","status":"OK","place":2,"time":3952,"penalty":0},
+{"name":"ЗАБОЙКИНА ЮЛИЯ","team":"Гольфстрим-Z","bib":"136","status":"OK","place":3,"time":4054,"penalty":2},
+{"name":"БАБАНИНА ИРИНА","team":"IVANOV","bib":"103","status":"OK","place":4,"time":4140,"penalty":4},
+{"name":"ВАСИЛЬЕВА КАТЕРИНА","team":"Азимут","bib":"111","status":"OK","place":5,"time":4811,"penalty":3}
+]},
+{"name":"ЖB","results":[
+{"name":"БЕССОНОВА ЮЛИЯ","team":"Бессонова лично","bib":"130","status":"OK","place":1,"time":3271,"penalty":0},
+{"name":"ВАХИТОВА АННА","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"200","status":"OK","place":2,"time":3352,"penalty":15},
+{"name":"ФЕРШАЛОВА ВИКТОРИЯ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"127","status":"OK","place":3,"time":3511,"penalty":3},
+{"name":"МАКАРОВА АРИНА","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"203","status":"OK","place":4,"time":3736,"penalty":6},
+{"name":"ПОХРЕСНАЯ АЛЕКСАНДРА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"123","status":"OK","place":5,"time":4236,"penalty":14},
+{"name":"ВАХИТОВА ЕКАТЕРИНА","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"201","status":"OK","place":6,"time":4399,"penalty":16},
+{"name":"СМИРНОВА ИРИНА","team":"Экран","bib":"211","status":"OK","place":7,"time":4585,"penalty":2},
+{"name":"ГАЛЬКОВА КСЕНИЯ","team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"187","status":"OK","place":8,"time":5052,"penalty":15},
+{"name":"СТЕПАНЯНЦ ТАТЬЯНА","team":"Азимут","bib":"119","status":"OK","place":9,"time":6161,"penalty":9}
+]},
+{"name":"ЖC","results":[
+{"name":"КОЛТУНОВА АНАСТАСИЯ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"122","status":"OK","place":1,"time":2580,"penalty":2},
+{"name":"ОСИПЕНКО ТИМОФЕЙ","team":"Северный ветер СДЮСШОР2","bib":"194","status":"OK","place":2,"time":3472,"penalty":7},
+{"name":"КУЗНЕЦОВА ЕЛЕНА","team":"Азимут","bib":"114","status":"OK","place":3,"time":4105,"penalty":6},
+{"name":"ЧЕРНОИЗЮМСКАЯ ТАТЬЯНА","team":"Азимут","bib":"120","status":"OK","place":4,"time":4417,"penalty":0},
+{"name":"ПАНКОВА ТАТЬЯНА","team":"ИЖОРА ДТДиМ","bib":"146","status":"OK","place":5,"time":5187,"penalty":9},
+{"name":"КОЗЛОВА АННА","team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"190","status":"OK","place":6,"time":5671,"penalty":10},
+{"name":"КОЗЛОВА МАРИЯ","team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"189","status":"OK","place":7,"time":5672,"penalty":10}
+]},
+{"name":"ЖD","results":[
+{"name":"ЛИХАЧЕВА АННА","team":"СПБ ВЕСТА","bib":"198","status":"OK","place":1,"time":2090,"penalty":4},
+{"name":"ИВАНОВА НИКА","team":"Аврора ГБУ СШ Красн-го р-на","bib":"107","status":"OK","place":2,"time":2297,"penalty":2},
+{"name":"САДЫКОВА ДИАНА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"124","status":"OK","place":3,"time":3262,"penalty":7},
+{"name":"РОМАНОВА НАТАЛЬЯ","team":"Азимут","bib":"117","status":"OK","place":4,"time":5548,"penalty":2}
+]},
+{"name":"МА бег","results":[
+{"name":"БЕЛОВ СЕРГЕЙ","team":"Северный ветер СДЮСШОР2","bib":"303","status":"OK","place":1,"time":2530,"penalty":1},
+{"name":"РОДИОНОВ ИВАН","team":"Аврора ГБУ СШ Красн-го р-на","bib":"311","status":"OK","place":2,"time":2719,"penalty":1},
+{"name":"ФРАДКИН ЕВГЕНИЙ","team":"Фрадкины","bib":"319","status":"OK","place":3,"time":3379,"penalty":1},
+{"name":"СЕМЕНЯКО ДМИТРИЙ","team":"Fox","bib":"314","status":"OK","place":4,"time":3555,"penalty":10},
+{"name":"РЕЗЯПКИН АЛЕКСАНДР","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"310","status":"OK","place":5,"time":4013,"penalty":8},
+{"name":"РУСАКОВ СЕРГЕЙ","team":"Азимут","bib":"312","status":"OK","place":6,"time":4085,"penalty":1},
+{"name":"КОРОТЕЕВ МИХАИЛ","team":"Коротеевы","bib":"306","status":"OK","place":7,"time":4127,"penalty":3},
+{"name":"ИВАНОВ ОЛЕГ","team":"Ivanov","bib":"305","status":"OK","place":8,"time":4176,"penalty":8},
+{"name":"ПИГАРЕВ КОНСТАНТИН","team":"Пигаревы","bib":"307","status":"OK","place":9,"time":6091,"penalty":3}
+]},
+{"name":"МВ бег","results":[
+{"name":"ФИЛИМОНОВ ИВАН","team":"Лично","bib":"318","status":"OK","place":1,"time":2016,"penalty":1},
+{"name":"КОЛЕСОВ НИКОЛАЙ","team":"Аврора ГБУ СШ Красн-го р-на","bib":"328","status":"OK","place":2,"time":3333,"penalty":4},
+{"name":"ШАХИДОВ МАКСИМ","team":"Аврора ГБУ СШ Красн-го р-на","bib":"342","status":"OK","place":3,"time":3350,"penalty":5},
+{"name":"НИКИТИН СЕРГЕЙ","team":"Аврора ГБУ СШ Красн-го р-на","bib":"333","status":"OK","place":4,"time":3367,"penalty":5},
+{"name":"АНИСИМОВ НИКИТА","team":"ЛеСПБ","bib":"301","status":"OK","place":5,"time":3474,"penalty":1},
+{"name":"ТРУСОВ ВЛАДИСЛАВ","team":"ЛеСПБ","bib":"317","status":"OK","place":6,"time":3825,"penalty":7},
+{"name":"БЫКОВ ВСЕВОЛОД","team":"Аврора ГБУ СШ Красн-го р-на","bib":"326","status":"OK","place":7,"time":3883,"penalty":10},
+{"name":"ЧЕРНЯЕВ АЛЕКСЕЙ","team":"Аврора ГБУ СШ Красн-го р-на","bib":"339","status":"OK","place":8,"time":4145,"penalty":10},
+{"name":"ШАДРИН ВЛАДИМИР","team":"Экстремум","bib":"340","status":"OK","place":9,"time":4158,"penalty":1},
+{"name":"ШАХИДОВ ДЕНИС","team":"Аврора ГБУ СШ Красн-го р-на","bib":"341","status":"OK","place":10,"time":4265,"penalty":8},
+{"name":"КОРОТЕЕВ СЕМЁН","team":"Коротеевы","bib":"329","status":"OK","place":11,"time":5887,"penalty":4}
+]},
+{"name":"ЖА бег","results":[
+{"name":"БУРАКОВА СОФЬЯ","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"347","status":"OK","place":1,"time":3902,"penalty":8},
+{"name":"ПИГАРЕВА ГАЛИНА","team":"Пигаревы","bib":"345","status":"OK","place":2,"time":6057,"penalty":2},
+{"name":"АЛЕКСЕЕВА ЕВГЕНИЯ","team":"Алексеева Евгения","bib":"343","status":"OK","place":3,"time":9638,"penalty":14}
+]},
+{"name":"ЖВ бег","results":[
+{"name":"АРХИПОВА АНАСТАСИЯ","team":"СШОР Экран\" (ГЕН,ГЛВ)\"","bib":"348","status":"OK","place":1,"time":2826,"penalty":7},
+{"name":"БУДАНЦЕВА ОЛЬГА","team":"ЦФК С и З Выборгского р-на","bib":"349","status":"OK","place":2,"time":2843,"penalty":6},
+{"name":"ИЛЬЮЩЕНКО НАТАЛИЯ","team":"Азимут","bib":"351","status":"OK","place":3,"time":3372,"penalty":1},
+{"name":"ОВЧИННИКОВА ОЛЕСЯ","team":"ЛеСПБ","bib":"344","status":"OK","place":4,"time":3531,"penalty":2},
+{"name":"ШАДРИНА ЕЛЕНА","team":"Экстремум","bib":"358","status":"OK","place":5,"time":3669,"penalty":1},
+{"name":"БУДАНЦЕВА АННА","team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"350","status":"OK","place":6,"time":4134,"penalty":6},
+{"name":"ЧЕРНЯЕВА Елена","team":"Аврора ГБУ СШ Красн-го р-на","bib":"360","status":"OK","place":7,"time":4730,"penalty":10},
+{"name":"МИЛЛЕР ЛИНА","team":"Коротеевы","bib":"354","status":"OK","place":8,"time":5776,"penalty":2}
+]}
+]}
+]
+}

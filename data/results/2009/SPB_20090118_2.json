@@ -1,0 +1,276 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20090118_2",
+"date":"2009-01-18",
+"name":"Открытое зимнее первенство памяти В. Н. Богданова",
+"res":[
+{"date":"2009-01-18","source":"https://o-site.spb.ru/_races/090118/090118_res.htm","local":"o-site.spb.ru/_races/090118/090118_res.htm","date_from":"запись","sha256":"d23b4a5b1f40c0d1","parser":"winorient","converter":2,"software":"WinOrient","title":"Открытое зимнее первенство Петроградского района по ориентированию на лыжах",
+"classes":[
+{"name":"","results":[
+{"name":"Косарев Василий","year":1997,"team":"Сестрорецк-ВШ","bib":"33","rank":"Iю","status":"OK","place":1,"time":2799}
+]},
+{"name":"","results":[
+{"name":"Абрамов Артём","year":1998,"team":"Сестрорецк-КТС","bib":"54","rank":"IIю","status":"OK","place":2,"time":2844}
+]},
+{"name":"","results":[
+{"name":"Румянцев Кирилл","year":1997,"team":"Сестрорецк Белов","bib":"27","rank":"IIю","status":"OK","place":3,"time":2890}
+]},
+{"name":"","results":[
+{"name":"Журавлёв Валерий","year":1997,"team":"Сестрорецк Белов","bib":"28","rank":"III","status":"OK","place":4,"time":3029}
+]},
+{"name":"","results":[
+{"name":"Иванов Кирилл","year":1997,"team":"Сестрорецк Белов","bib":"26","rank":"III","status":"OK","place":5,"time":3209}
+]},
+{"name":"","results":[
+{"name":"Бескровный Артём","year":1999,"team":"Сестрорецк-КТС","bib":"53","rank":"IIю","status":"OK","place":6,"time":3258}
+]},
+{"name":"","results":[
+{"name":"Балаев Василий","year":2001,"team":"Сестрорецк-ВШ","bib":"48","rank":"IIIю","status":"OK","place":7,"time":3305}
+]},
+{"name":"","results":[
+{"name":"Гурлев Кирилл","year":1999,"team":"Сестрорецк-ВШ","bib":"34","rank":"III","status":"OK","place":8,"time":3392}
+]},
+{"name":"","results":[
+{"name":"Внуков Владимир","year":1999,"team":"Сестрорецк Белов","bib":"88","rank":"IIIю","status":"OK","place":9,"time":3393}
+]},
+{"name":"","results":[
+{"name":"Григорьев Максим","year":1998,"team":"Сестрорецк Белов","bib":"30","rank":"IIю","status":"OK","place":10,"time":3551}
+]},
+{"name":"","results":[
+{"name":"Дорофеев Иван","year":2000,"team":"Сестрорецк-ВШ","bib":"49","rank":"IIIю","status":"OK","place":11,"time":3804}
+]},
+{"name":"","results":[
+{"name":"Егоров Илья","year":1998,"team":"Сестрорецк Белов","bib":"21","status":"OK","place":12,"time":3869}
+]},
+{"name":"","results":[
+{"name":"Золотаренко Артём","year":1998,"team":"Сестрорецк-КТС","bib":"55","rank":"IIю","status":"OK","place":13,"time":3890}
+]},
+{"name":"","results":[
+{"name":"Шашенков Егор","year":1999,"team":"Сестрорецк Белов","bib":"18","status":"OK","place":14,"time":4001}
+]},
+{"name":"","results":[
+{"name":"Витман Егор","year":1999,"team":"Сестрорецк Белов","bib":"22","status":"OK","place":15,"time":4705}
+]},
+{"name":"","results":[
+{"name":"Семенов Николай","year":1999,"team":"Сестрорецк Белов","bib":"89","rank":"IIIю","status":"OK","place":16,"time":4923}
+]},
+{"name":"","results":[
+{"name":"Хотеева Рита","year":1998,"team":"Сестрорецк Белов","bib":"24","rank":"IIю","status":"OK","place":1,"time":3257}
+]},
+{"name":"","results":[
+{"name":"Хафизова Лена","year":1999,"team":"Сестрорецк-ВШ","bib":"47","status":"OK","place":2,"time":3666}
+]},
+{"name":"","results":[
+{"name":"Пименова Надежда","year":1998,"team":"Сестрорецк Белов","bib":"29","rank":"IIIю","status":"OK","place":3,"time":3915}
+]},
+{"name":"","results":[
+{"name":"Залогина Елизавета","year":2000,"team":"Сестрорецк Белов","bib":"19","status":"OK","place":4,"time":4524}
+]},
+{"name":"","results":[
+{"name":"Петрова Маргарита","year":1999,"team":"Сестрорецк Белов","bib":"23","rank":"IIIю","status":"OK","place":5,"time":4766}
+]},
+{"name":"","results":[
+{"name":"Иванова Кристина","year":1998,"team":"лично","bib":"90","status":"OK","place":6,"time":4794}
+]},
+{"name":"","results":[
+{"name":"Чабанова Алина","year":1999,"team":"Сестрорецк Белов","bib":"20","status":"MP"}
+]},
+{"name":"","results":[
+{"name":"Цветкова Кристина","year":1998,"team":"Сестрорецк Белов","bib":"25","rank":"IIIю","status":"MP"}
+]},
+{"name":"","results":[
+{"name":"Софьина Анна","year":1995,"team":"Сестрорецк-ВШ","bib":"37","rank":"IIIю","status":"MP"}
+]},
+{"name":"","results":[
+{"name":"Пятакова Зоя","team":"Сестрорецк-ПС","bib":"82","status":"MP"}
+]},
+{"name":"","results":[
+{"name":"Мыльников Александр","year":1994,"team":"Сестрорецк-ВШ","bib":"38","rank":"I","status":"OK","place":1,"time":2792}
+]},
+{"name":"","results":[
+{"name":"Панфилов Антон","year":1993,"team":"Сестрорецк-ПС","bib":"51","rank":"I","status":"OK","place":2,"time":3281}
+]},
+{"name":"","results":[
+{"name":"Лычагин Максим","year":1994,"team":"Сестрорецк-ВШ","bib":"36","rank":"III","status":"OK","place":3,"time":4642}
+]},
+{"name":"","results":[
+{"name":"Томашов Александр","year":1993,"team":"Сестрорецк-ВШ","bib":"45","rank":"III","status":"OK","place":4,"time":4801}
+]},
+{"name":"","results":[
+{"name":"Мочкин Юрий","year":1992,"team":"Сестрорецк-ВШ","bib":"44","rank":"IIю","status":"NC","time":5829}
+]},
+{"name":"","results":[
+{"name":"Кривобоков Влад","year":1995,"team":"Сестрорецк Белов","bib":"32","rank":"III","status":"OK","place":5,"time":5869}
+]},
+{"name":"","results":[
+{"name":"Павлюк Сергей","year":1996,"team":"Полярная Звезда","bib":"85","status":"OK","place":6,"time":6468}
+]},
+{"name":"","results":[
+{"name":"Морозов Максим","year":1996,"team":"Сестрорецк Белов","bib":"31","rank":"IIю","status":"OK","place":7,"time":8278}
+]},
+{"name":"","results":[
+{"name":"Габин Михаил","year":1996,"team":"Сестрорецк Белов","bib":"84","rank":"II","status":"OK","place":8,"time":8280}
+]},
+{"name":"","results":[
+{"name":"Варганов Николай","year":1996,"team":"Сестрорецк Белов","bib":"83","rank":"IIю","status":"OK","place":9,"time":8340}
+]},
+{"name":"","results":[
+{"name":"Кулинич Екатерина","year":1993,"team":"Сестрорецк-ПС","bib":"50","rank":"I","status":"OK","place":1,"time":3404}
+]},
+{"name":"","results":[
+{"name":"Ломова Ирина","team":"Азимут","bib":"91","status":"NC","time":4433}
+]},
+{"name":"","results":[
+{"name":"Грязневич Елена","year":1956,"team":"Азимут","bib":"4","rank":"КМС","status":"NC","time":5125}
+]},
+{"name":"","results":[
+{"name":"Васильева Валентина","year":1935,"team":"Азимут","bib":"2","rank":"II","status":"NC","time":8774}
+]},
+{"name":"","results":[
+{"name":"Волкова Татьяна","year":1988,"team":"Азимут","bib":"13","rank":"КМС","status":"OK","place":1,"time":3631}
+]},
+{"name":"","results":[
+{"name":"Хафизова Инга","year":1988,"team":"Сестрорецк-ВШ","bib":"46","rank":"МС","status":"OK","place":2,"time":4522}
+]},
+{"name":"","results":[
+{"name":"Соколова Светлана","year":1963,"team":"Азимут","bib":"11","rank":"МС","status":"OK","place":3,"time":5457}
+]},
+{"name":"","results":[
+{"name":"Гурлева Ольга","year":1969,"team":"Сестрорецк-ВШ","bib":"35","rank":"I","status":"OK","place":4,"time":7012}
+]},
+{"name":"","results":[
+{"name":"Вяххи Елена","team":"лично","bib":"72","status":"OK","place":5,"time":7864}
+]},
+{"name":"","results":[
+{"name":"Леонова Юлия","team":"ПКТ","bib":"64","status":"OK","place":6,"time":8386}
+]},
+{"name":"","results":[
+{"name":"Яшукова Наталья","year":1956,"team":"Азимут","bib":"16","rank":"I","status":"OK","place":7,"time":9139}
+]},
+{"name":"","results":[
+{"name":"Волкова Анна","team":"ПКТ","bib":"56","status":"OK","place":8,"time":9574}
+]},
+{"name":"","results":[
+{"name":"Халип Ольга","year":1984,"team":"ПКТ","bib":"57","status":"OK","place":9,"time":13028}
+]},
+{"name":"","results":[
+{"name":"Собенина Евгения","team":"ПКТ школа","bib":"63","status":"OK","place":10,"time":13146}
+]},
+{"name":"","results":[
+{"name":"Фирсова Тамара","year":1967,"team":"Азимут","bib":"14","status":"OK","place":11,"time":14066}
+]},
+{"name":"","results":[
+{"name":"Хайкара Лидия","team":"лично","bib":"71","status":"OK","place":12,"time":14711}
+]},
+{"name":"","results":[
+{"name":"Коршунова Елена","team":"ПКТ","bib":"58","status":"MP"}
+]},
+{"name":"","results":[
+{"name":"Андреева Елена","team":"ПКТ школа","bib":"61","status":"DNF"}
+]},
+{"name":"","results":[
+{"name":"Бугай Татьяна","team":"ПКТ школа","bib":"62","status":"DNS"}
+]},
+{"name":"","results":[
+{"name":"Антипова Надежда","year":1978,"team":"Молодой Боец","bib":"69","rank":"КМС","status":"DNS"}
+]},
+{"name":"","results":[
+{"name":"Бородулин Юрий","year":1959,"team":"Молодой Боец","bib":"68","rank":"МС","status":"OK","place":1,"time":4158}
+]},
+{"name":"","results":[
+{"name":"Шелёхин Анатолий","year":1967,"team":"Молодой Боец","bib":"67","rank":"МС","status":"OK","place":2,"time":4223}
+]},
+{"name":"","results":[
+{"name":"Кравченко Виктор","year":1944,"team":"Азимут","bib":"9","rank":"КМС","status":"OK","place":3,"time":4804}
+]},
+{"name":"","results":[
+{"name":"Рачков Денис","year":1989,"team":"Сестрорецк-ПС","bib":"52","rank":"КМС","status":"OK","place":4,"time":4920}
+]},
+{"name":"","results":[
+{"name":"Дешко Валерий","year":1957,"team":"Азимут","bib":"6","rank":"КМС","status":"OK","place":5,"time":5100}
+]},
+{"name":"","results":[
+{"name":"Казымов Владислав","team":"Рощино","bib":"66","status":"OK","place":6,"time":5340}
+]},
+{"name":"","results":[
+{"name":"Храбрых Иван","team":"лично","bib":"77","status":"OK","place":7,"time":5460}
+]},
+{"name":"","results":[
+{"name":"Гайдамак Михаил","team":"лично","bib":"79","rank":"I","status":"OK","place":8,"time":5521}
+]},
+{"name":"","results":[
+{"name":"Божко Павел","year":1988,"team":"Сестрорецк-ВШ","bib":"39","rank":"КМС","status":"OK","place":9,"time":5529}
+]},
+{"name":"","results":[
+{"name":"Квитковский Антон","year":1990,"team":"Сестрорецк-ВШ","bib":"41","rank":"КМС","status":"OK","place":10,"time":5640}
+]},
+{"name":"","results":[
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"7","rank":"КМС","status":"OK","place":11,"time":5880}
+]},
+{"name":"","results":[
+{"name":"Квитковский Богдан","year":1991,"team":"Сестрорецк-ВШ","bib":"42","rank":"КМС","status":"OK","place":12,"time":5942}
+]},
+{"name":"","results":[
+{"name":"Коваленко Николай","year":1954,"team":"Азимут","bib":"8","rank":"КМС","status":"OK","place":13,"time":6714}
+]},
+{"name":"","results":[
+{"name":"Богданов Антон","year":1969,"team":"Азимут","bib":"1","rank":"II","status":"OK","place":14,"time":6873}
+]},
+{"name":"","results":[
+{"name":"Шумский Александр","team":"ПКТ","bib":"59","rank":"I","status":"OK","place":15,"time":6953}
+]},
+{"name":"","results":[
+{"name":"Новожилов Валерий","team":"Азимут","bib":"15","rank":"КМС","status":"OK","place":16,"time":7052}
+]},
+{"name":"","results":[
+{"name":"Румянцев Юрий","year":1963,"team":"Азимут","bib":"10","rank":"КМС","status":"OK","place":17,"time":7221}
+]},
+{"name":"","results":[
+{"name":"Куковенко Алексей","team":"ПКТ","bib":"65","status":"OK","place":18,"time":7457}
+]},
+{"name":"","results":[
+{"name":"Мочкин Алексей","year":1990,"team":"Сестрорецк-ВШ","bib":"43","rank":"КМС","status":"OK","place":19,"time":7763}
+]},
+{"name":"","results":[
+{"name":"Вишняков Николай","year":1927,"team":"Азимут","bib":"3","rank":"I","status":"OK","place":20,"time":7920}
+]},
+{"name":"","results":[
+{"name":"Кувалдин Эдуард","year":1937,"team":"Азимут","bib":"17","rank":"I","status":"OK","place":21,"time":9490}
+]},
+{"name":"","results":[
+{"name":"Губанов Валерий","year":1939,"team":"Азимут","bib":"5","rank":"I","status":"OK","place":22,"time":9536}
+]},
+{"name":"","results":[
+{"name":"Павлюк Владимир","team":"лично","bib":"76","status":"OK","place":23,"time":10023}
+]},
+{"name":"","results":[
+{"name":"Тарасов Борис","year":1945,"team":"Азимут","bib":"12","rank":"I","status":"OK","place":24,"time":10809}
+]},
+{"name":"","results":[
+{"name":"Тумаркин Яков","team":"лично","bib":"74","status":"OK","place":25,"time":11322}
+]},
+{"name":"","results":[
+{"name":"Волоцкой Дмитрий","team":"ПКТ","bib":"78","status":"OK","place":26,"time":14439}
+]},
+{"name":"","results":[
+{"name":"Иванов Сергей","team":"лично","bib":"75","status":"OK","place":27,"time":14899}
+]},
+{"name":"","results":[
+{"name":"Лесников Станислав","team":"Азимут","bib":"92","rank":"КМС","status":"MP"}
+]},
+{"name":"","results":[
+{"name":"Краснощёков Пётр","team":"ПКТ школа","bib":"60","status":"DNF"}
+]},
+{"name":"","results":[
+{"name":"Шумский Кирилл","year":1990,"team":"Сестрорецк-ВШ","bib":"40","rank":"I","status":"DNS"}
+]},
+{"name":"","results":[
+{"name":"Пушка Дмитрий","team":"лично","bib":"70","status":"DNS"}
+]},
+{"name":"","results":[
+{"name":"Головин Андрей","team":"лично","bib":"73","status":"DNS"}
+]}
+]}
+]
+}

@@ -1,0 +1,59 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20170926_2",
+"date":"2017-09-26",
+"name":"Weekly Orient, 1 этап",
+"split":[
+{"date":"2017-09-26","source":"http://o-site.spb.ru/_races/2017_W_Or/170926_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/170926_split.htm","date_from":"запись","sha256":"6c712863f8b8e74b","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient 1 этап. классика, 8:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ ЖА ЖС МА",
+"classes":[
+{"name":"МА","controls":[31,37,39,49,32,34,35,36,42,41,38,50,44,40,46,39,48,43,37,45,49,100],"results":[
+{"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"СПБПУ Петра Великого","bib":"119","status":"OK","place":1,"time":2646,"splits":[235,353,460,590,656,780,null,1126,1357,1450,1631,1717,1802,1907,1993,2051,2103,2190,2326,2478,2542,2637]},
+{"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","team":"Дефспорт","bib":"122","status":"OK","place":2,"time":3128,"splits":[292,508,675,881,993,1127,1367,1463,1681,1776,1951,2046,2147,2334,2460,2525,2589,2675,2796,2957,3025,3115]},
+{"last":"ФЕДОСИН","first":"АНТОН","team":"Лично","bib":"120","status":"OK","place":3,"time":3375,"splits":[266,446,622,827,905,1039,1296,1403,1895,1980,2162,2258,2361,2518,2612,2688,2754,2843,2964,3188,3262,3365]},
+{"last":"РУСАКОВ","first":"СЕРГЕЙ","team":"Азимут","bib":"114","status":"OK","place":4,"time":3534,"splits":[322,521,684,892,989,1156,1432,1570,1840,1950,2158,2262,2380,2610,2732,2798,2856,2943,3067,3280,3390,3523]},
+{"last":"ДЕШКО","first":"ВАЛЕРИЙ","team":"Азимут","bib":"106","status":"OK","place":5,"time":3938,"splits":[345,552,864,1060,1168,1361,1637,1732,2022,2131,2405,2519,2649,2770,2927,3107,3186,3350,3490,3676,3792,3926]},
+{"last":"КОРОТЧЕНКО","first":"ДЕНИС","team":"лично","bib":"109","status":"MP","splits":[389,626,935,1386,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1534]},
+{"last":"РОСТОВ","first":"РОБЕРТ","team":"КУЗЬМОЛОВО","bib":"113","status":"MP","splits":[271,504,724,934,1034,1225,null,1647,1978,2102,2341,null,null,null,null,null,null,null,null,null,null,2582]},
+{"last":"АВЕРИЧЕВ","first":"ДМИТРИЙ","team":"лично","bib":"101","status":"MP","splits":[456,1294,1737,2775,3011,3321,null,4038,4442,4657,5006,5213,5461,5762,5998,6175,6309,6631,null,null,null,7086]}
+]},
+{"name":"МВ","controls":[44,50,36,42,41,40,46,48,45,33,35,31,51,49,100],"results":[
+{"last":"БАРКАЛОВ","first":"ВАЛЕРИЙ","team":"110%","bib":"102","status":"OK","place":1,"time":3300,"splits":[349,520,610,936,1098,1528,1677,1795,1970,2093,null,2623,2846,3128,3285]},
+{"last":"БОЛДИН","first":"ПАВЕЛ","team":"Болдин Павел","bib":"104","status":"OK","place":2,"time":3648,"splits":[316,431,493,757,897,1247,1367,1461,2213,2360,null,2827,3082,3505,3638]},
+{"last":"КОНДРАШКИН","first":"ВИКТОР","team":"Белые Ночи","bib":"123","status":"OK","place":3,"time":4980,"splits":[419,1271,1508,1914,2145,2662,2858,3049,3272,3458,null,4199,4437,4762,4964]}
+]},
+{"name":"ЖА","controls":[31,37,39,49,32,34,35,36,42,41,38,50,44,40,46,39,48,43,37,45,49,100],"results":[
+{"last":"ПЕТРОВА","first":"АНАСТАСИЯ","team":"Дефспорт","bib":"121","status":"OK","place":1,"time":5262,"splits":[357,691,898,1413,1533,1929,null,2342,2638,2776,3091,3242,3375,3549,3765,3895,3984,4392,4678,4955,5083,5248]}
+]},
+{"name":"ЖС","controls":[49,45,44,31,50,43,48,40,32,51,47,100],"results":[
+{"last":"БЕЛАНОВА","first":"ЕКАТЕРИНА","team":"Экран","bib":"103","status":"OK","place":1,"time":4996,"splits":[200,322,485,554,653,964,1100,2847,3380,3506,3827,4980]}
+]}
+]}
+],
+"res":[
+{"date":"2017-09-26","source":"http://o-site.spb.ru/_races/2017_W_Or/170926_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/170926_res.htm","date_from":"запись","sha256":"da542ef20853ac25","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient 1 этап. классика, 8:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ ЖА ЖС МА",
+"classes":[
+{"name":"МА","results":[
+{"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"СПБПУ Петра Великого","bib":"119","status":"OK","place":1,"time":2646},
+{"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","team":"Дефспорт","bib":"122","status":"OK","place":2,"time":3128},
+{"last":"ФЕДОСИН","first":"АНТОН","team":"Лично","bib":"120","status":"OK","place":3,"time":3375},
+{"last":"РУСАКОВ","first":"СЕРГЕЙ","team":"Азимут","bib":"114","status":"OK","place":4,"time":3534},
+{"last":"ДЕШКО","first":"ВАЛЕРИЙ","team":"Азимут","bib":"106","status":"OK","place":5,"time":3938},
+{"last":"КОРОТЧЕНКО","first":"ДЕНИС","team":"лично","bib":"109","status":"MP"},
+{"last":"РОСТОВ","first":"РОБЕРТ","team":"КУЗЬМОЛОВО","bib":"113","status":"MP"},
+{"last":"АВЕРИЧЕВ","first":"ДМИТРИЙ","team":"лично","bib":"101","status":"MP"}
+]},
+{"name":"МВ","results":[
+{"last":"БАРКАЛОВ","first":"ВАЛЕРИЙ","team":"110%","bib":"102","status":"OK","place":1,"time":3300},
+{"last":"БОЛДИН","first":"ПАВЕЛ","team":"Болдин Павел","bib":"104","status":"OK","place":2,"time":3648},
+{"last":"КОНДРАШКИН","first":"ВИКТОР","team":"Белые Ночи","bib":"123","status":"OK","place":3,"time":4980}
+]},
+{"name":"ЖА","results":[
+{"last":"ПЕТРОВА","first":"АНАСТАСИЯ","team":"Дефспорт","bib":"121","status":"OK","place":1,"time":5262}
+]},
+{"name":"ЖС","results":[
+{"last":"БЕЛАНОВА","first":"ЕКАТЕРИНА","team":"Экран","bib":"103","status":"OK","place":1,"time":4996}
+]}
+]}
+]
+}

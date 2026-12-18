@@ -1,0 +1,113 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20121215_1",
+"date":"2012-12-15",
+"name":"Юкковский Лабиринт",
+"res":[
+{"date":"2012-12-15","source":"https://o-site.spb.ru/_races/121215/121215_res.htm","local":"o-site.spb.ru/_races/121215/121215_res.htm","date_from":"запись","sha256":"d434658c2e3731a8","parser":"sfr","converter":2,"software":"SFR","title":"Юкковский Лабиринт. КОНТРОЛЬНАЯ, 15.12.2012. Протокол результатов.",
+"classes":[
+{"name":"Ж10","results":[
+{"last":"ДИКУШНИКОВА","first":"АННА","year":2003,"team":"559школа О-СЕСТРОРЕЦК","bib":"21","status":"OK","place":1,"time":890,"penalty":0},
+{"last":"ГРУЗДЕВА","first":"АННА","year":2003,"team":"Сестрорецк-31кп","bib":"33","status":"OK","place":2,"time":909,"penalty":1},
+{"last":"ГАЛИБИНА","first":"ОЛЕСЯ","year":2003,"team":"Экран","bib":"26","status":"OK","place":3,"time":1260,"penalty":1},
+{"last":"КУЗНЕЦОВА","first":"МАРИЯ","year":2004,"team":"559школа О-СЕСТРОРЕЦК","bib":"24","status":"OK","place":4,"time":1373,"penalty":1},
+{"last":"ДУДИНА","first":"КСЕНИЯ","year":2003,"team":"559школа О-СЕСТРОРЕЦК","bib":"22","status":"OK","place":5,"time":1591,"penalty":1},
+{"last":"БУДАЕВА","first":"АЯНА","year":2003,"team":"Экран","bib":"25","status":"OK","place":6,"time":1630,"penalty":12},
+{"last":"КАЛЕГИНА","first":"КСЮША","year":2003,"team":"Сестрорецк-31кп","bib":"34","status":"OK","place":7,"time":1808,"penalty":0}
+]},
+{"name":"М10","results":[
+{"last":"МАЛЮЧЕНКО","first":"КИРИЛЛ","year":2003,"team":"Экран","bib":"52","status":"OK","place":1,"time":1189,"penalty":0},
+{"last":"ИВАНЕНКО","first":"ИВАН","year":2003,"team":"Экран","bib":"53","status":"OK","place":2,"time":1565,"penalty":0},
+{"last":"РОЩУПКИН","first":"КИРИЛЛ","year":2004,"team":"ЮККИ","bib":"55","status":"OK","place":3,"time":1923,"penalty":2},
+{"last":"ТКАЧЁВ","first":"МИХАИЛ","year":2004,"team":"559школа О-СЕСТРОРЕЦК","bib":"50","status":"OK","place":4,"time":1963,"penalty":1},
+{"last":"ШВЕЦОВ","first":"ТЕЙМУР","year":2004,"team":"559школа О-СЕСТРОРЕЦК","bib":"51","status":"OK","place":5,"time":2387,"penalty":2},
+{"last":"КУЛЕШОВ","first":"ВИТАЛИЙ","year":2004,"team":"559школа О-СЕСТРОРЕЦК","bib":"48","status":"OK","place":6,"time":2447,"penalty":2},
+{"last":"СТЕПАНОВ","first":"ВИКТОР","year":2004,"team":"Сестрорецк-31кп","bib":"58","status":"OK","place":7,"time":3162,"penalty":12}
+]},
+{"name":"М8","results":[
+{"last":"ЮРИН","first":"СТЕПАН","year":2005,"team":"Сестрорецк-31кп","bib":"13","status":"OK","place":1,"time":1612,"penalty":1}
+]},
+{"name":"Ж8","results":[
+{"last":"ЗАВЬЯЛОВА","first":"СВЕТЛАНА","year":2005,"team":"ЮККИ","bib":"4","status":"OK","place":1,"time":1596,"penalty":0},
+{"last":"ЕРЁМИНА","first":"БЕЛЛА","year":2005,"team":"559школа О-СЕСТРОРЕЦК","bib":"3","status":"OK","place":2,"time":4076,"penalty":22}
+]},
+{"name":"Ж12","results":[
+{"last":"РЯБОВА","first":"МАРТА","year":2001,"team":"Сестрорецк-31кп","bib":"77","status":"OK","place":1,"time":435,"penalty":0},
+{"last":"СПЕШИЛОВА","first":"ТАТЬЯНА","year":2002,"team":"ЮККИ","bib":"74","status":"OK","place":2,"time":726,"penalty":0},
+{"last":"ЖУРАВЛЁВА","first":"ОКСАНА","year":2002,"team":"559школа О-СЕСТРОРЕЦК","bib":"65","status":"OK","place":3,"time":786,"penalty":2},
+{"last":"ЧАРУШИНА","first":"ВАЛЕРИЯ","year":2001,"team":"ЮККИ","bib":"71","status":"OK","place":4,"time":809,"penalty":1},
+{"last":"КУМЕЙКО","first":"ВИКТОРИЯ","year":2002,"team":"559школа О-СЕСТРОРЕЦК","bib":"68","status":"OK","place":5,"time":950,"penalty":1},
+{"last":"АБОРИНА","first":"ЕЛИЗАВЕТА","year":2001,"team":"33ШК-ИНТ","bib":"76","status":"OK","place":6,"time":1014,"penalty":0},
+{"last":"АНТЕЛЬШТОК","first":"КСЮША","year":2002,"team":"ДДЮТ Фрунз.р-на","bib":"78","status":"OK","place":7,"time":1028,"penalty":1},
+{"last":"БЕЛКОВА","first":"АННА","year":2001,"team":"ЮККИ","bib":"73","status":"OK","place":8,"time":1048,"penalty":1},
+{"last":"ЗИМИЧЕВА","first":"АНАСТАСИЯ","year":2001,"team":"ЮККИ","bib":"72","status":"OK","place":9,"time":1135,"penalty":1},
+{"last":"ЧУВЕНКОВА","first":"КСЕНИЯ","year":2002,"team":"559школа О-СЕСТРОРЕЦК","bib":"67","status":"OK","place":10,"time":1212,"penalty":0},
+{"last":"КОВАЛЁВА","first":"МАРИНА","year":2002,"team":"559школа О-СЕСТРОРЕЦК","bib":"66","status":"OK","place":11,"time":1257,"penalty":0},
+{"last":"ШЕЛЕСТ","first":"ЕКАТЕРИНА","year":2001,"team":"ДДЮТ Фрунз.р-на","bib":"70","status":"OK","place":12,"time":1447,"penalty":0},
+{"last":"АЗИЗБЕКОВА","first":"СОФЬЯ","year":2001,"team":"ДДЮТ Фрунз.р-на","bib":"79","status":"OK","place":13,"time":1488,"penalty":0},
+{"last":"КОРЧЕГИНА","first":"АРИАННА","year":2002,"team":"ЮККИ","bib":"75","status":"OK","place":14,"time":1602,"penalty":0}
+]},
+{"name":"М12","results":[
+{"last":"НОВИКОВ","first":"АНТОН","year":2002,"team":"ЮККИ","bib":"88","status":"OK","place":1,"time":593,"penalty":2},
+{"last":"ОСТАПОВ","first":"ЕГОР","year":2001,"team":"ЮККИ","bib":"92","status":"OK","place":2,"time":672,"penalty":0},
+{"last":"ТРЫНОВ","first":"МАКСИМ","year":2001,"team":"ЮККИ","bib":"93","status":"OK","place":3,"time":771,"penalty":1},
+{"last":"АРСЕЕВ","first":"АЛЕКСЕЙ","year":2001,"team":"ЮККИ","bib":"94","status":"OK","place":4,"time":817,"penalty":1},
+{"last":"КУЗЬМИН","first":"ВОВА","year":2001,"team":"Сестрорецк-31кп","bib":"95","status":"OK","place":5,"time":825,"penalty":0},
+{"last":"БЕЛОНОГОВ","first":"ДИНИИЛ","year":2002,"team":"ЮККИ","bib":"91","status":"OK","place":6,"time":1503,"penalty":3},
+{"last":"ПОДЫМНИКОВ","first":"ДАНЯ","year":2002,"team":"ЮККИ","bib":"90","status":"OK","place":7,"time":2003,"penalty":8},
+{"last":"ПИХЛОКАС","first":"АЛЕКСАНДР","year":2002,"team":"ЮККИ","bib":"89","status":"OK","place":8,"time":2502,"penalty":0}
+]},
+{"name":"Ж14","results":[
+{"last":"МАКЕЕВА","first":"АЛЕНА","year":2002,"team":"Макеевы","bib":"69","status":"OK","place":1,"time":1167,"penalty":1},
+{"last":"КИСЕЛЕВА","first":"КРИСТИНА","year":1999,"team":"ЮККИ","bib":"105","status":"OK","place":2,"time":1362,"penalty":1},
+{"last":"СМИРНОВА","first":"КСЕНИЯ","year":1999,"team":"ЮККИ","bib":"104","status":"OK","place":3,"time":1517,"penalty":1},
+{"last":"МАКАРОВА","first":"АНАСТАСИЯ","year":1999,"team":"ЮККИ","bib":"103","status":"OK","place":4,"time":4652,"penalty":22}
+]},
+{"name":"М14","results":[
+{"last":"СМИРНОВ","first":"ДМИТРИЙ","year":1999,"team":"ДДТ Калин.-шк.186","bib":"112","status":"OK","place":1,"time":1801,"penalty":2},
+{"last":"СИКИРИН","first":"ИВАН","year":2000,"team":"ЮККИ","bib":"116","status":"OK","place":2,"time":1864,"penalty":2},
+{"last":"МАЛАЩИЦКИЙ","first":"АЛЬБИ","year":1999,"team":"ДДТ Калин.-шк.186","bib":"113","status":"OK","place":3,"time":1915,"penalty":7}
+]},
+{"name":"W OPEN","results":[
+{"last":"ХАФИЗОВА","first":"ИНГА","year":1988,"team":"559школа О-СЕСТРОРЕЦК","bib":"155","status":"OK","place":1,"time":765,"penalty":1},
+{"last":"НИКАНДРОВА","first":"АННА","year":1994,"team":"Сестрорецк-31кп","bib":"137","rank":"кмс","status":"OK","place":2,"time":844,"penalty":0},
+{"last":"ДИВАНОВСКАЯ","first":"НАТАЛЬЯ","year":1992,"team":"31КП","bib":"154","status":"OK","place":3,"time":861,"penalty":0},
+{"last":"РЯБОВА","first":"МАРТА","year":2001,"team":"Сестрорецк-31кп","bib":"147","status":"OK","place":4,"time":868,"penalty":0},
+{"last":"КАРБУШЕВА","first":"СВЕТЛАНА","year":1995,"team":"ЮККИ","bib":"133","status":"OK","place":5,"time":937,"penalty":1},
+{"last":"АНУФРИЕНКО","first":"ДАРЬЯ","year":1996,"team":"Сестрорецк-31кп","bib":"136","rank":"кмс","status":"OK","place":6,"time":994,"penalty":0},
+{"last":"КРЕЩУК","first":"НАДЕЖДА","year":1997,"team":"ЮККИ","bib":"134","status":"OK","place":7,"time":1206,"penalty":0},
+{"last":"ЗОЛОТАРЕВА","first":"ЮЛИЯ","year":1992,"team":"31КП","bib":"150","status":"OK","place":8,"time":1215,"penalty":0},
+{"last":"СИВОХО","first":"АЛЕКСАНДРА","year":1992,"team":"31КП","bib":"153","status":"OK","place":9,"time":1232,"penalty":1},
+{"last":"ТАРАНЕНКО","first":"АННА","year":1992,"team":"31КП","bib":"160","status":"OK","place":10,"time":1233,"penalty":1},
+{"last":"ЗАХАРЧУК","first":"ТАТЬЯНА","year":1989,"team":"Сестрорецк-31кп","bib":"138","rank":"3р","status":"OK","place":11,"time":1285,"penalty":1},
+{"last":"ВАВИЛИНА","first":"КАТЯ","year":1996,"team":"ЮККИ","bib":"139","status":"OK","place":12,"time":1438,"penalty":1},
+{"last":"ГУЛИНА","first":"ЕКАТЕРИНА","year":1991,"team":"31КП","bib":"151","status":"OK","place":13,"time":1911,"penalty":1},
+{"last":"ЗАЕЦ","first":"МАРИЯ","year":1992,"team":"31КП","bib":"152","status":"OK","place":13,"time":1911,"penalty":1},
+{"last":"КРЕСТОВА","first":"МАРИНА","year":1992,"team":"31КП","bib":"161","status":"OK","place":15,"time":1916,"penalty":12},
+{"last":"СЕРГЕЕВА","first":"ЕКАТЕРИНА","year":1991,"team":"31КП","bib":"162","status":"OK","place":15,"time":1916,"penalty":12},
+{"last":"ТРИШИНА","first":"ОЛЬГА","year":1998,"team":"ЮККИ","bib":"142","status":"OK","place":17,"time":1926,"penalty":1},
+{"last":"ЧИРКУНОВА","first":"ОКСАНА","year":1997,"team":"ЮККИ","bib":"143","status":"OK","place":18,"time":2021,"penalty":0},
+{"last":"ФИЛАТОВА","first":"ЛЮДМИЛА","year":1991,"team":"31КП","bib":"159","status":"OK","place":19,"time":2068,"penalty":24},
+{"last":"БАЛАНДИНА","first":"ВЕРОНИКА","year":1991,"team":"31КП","bib":"158","status":"OK","place":20,"time":2092,"penalty":24},
+{"last":"АНДРЕЕВА","first":"КРИСТИНА","year":1997,"team":"ЮККИ","bib":"141","status":"OK","place":21,"time":2799,"penalty":0}
+]},
+{"name":"M OPEN","results":[
+{"last":"ШКИЛЕВ","first":"ВИТАЛИЙ","year":1971,"team":"559школа О-СЕСТРОРЕЦК","bib":"148","status":"OK","place":1,"time":722,"penalty":0},
+{"last":"ПАПКО","first":"АЛЕКСЕЙ","year":1996,"team":"ЮККИ","bib":"135","status":"OK","place":2,"time":780,"penalty":1},
+{"last":"БИБИЧ","first":"ПАВЕЛ","year":1998,"team":"Сестрорецк-31кп","bib":"129","rank":"1р","status":"OK","place":3,"time":876,"penalty":1},
+{"last":"ЛЕОНТЬЕВ","first":"ВАЛЕРИЙ","year":1998,"team":"Сестрорецк-31кп","bib":"144","status":"OK","place":4,"time":881,"penalty":1},
+{"last":"БИБИЧ","first":"АНДРЕЙ","year":1970,"team":"Сестрорецк-31кп","bib":"130","status":"OK","place":5,"time":931,"penalty":0},
+{"last":"МАКЕЕВ","first":"ПЕТР","year":1974,"team":"Макеевы","bib":"126","rank":"1р","status":"OK","place":6,"time":954,"penalty":1},
+{"last":"ИНКИН","first":"НИКИТА","year":1991,"team":"31КП","bib":"157","status":"OK","place":7,"time":1035,"penalty":0},
+{"last":"ТРОФИМОВ","first":"АЛЕКСАНДР","year":1997,"team":"ЮККИ","bib":"149","status":"OK","place":8,"time":1096,"penalty":4},
+{"last":"ЮРИН","first":"АЛЕКСАНДР","team":"Сестрорецк-31кп","bib":"145","status":"OK","place":9,"time":1237,"penalty":1},
+{"last":"ИВАНОВ","first":"СЕРГЕЙ","year":1997,"team":"ЮККИ","bib":"132","status":"OK","place":10,"time":1245,"penalty":0},
+{"last":"АНДРЕЕВ","first":"ИВАН","year":1998,"team":"ЮККИ","bib":"131","status":"OK","place":11,"time":1314,"penalty":3},
+{"last":"ЩЕРБАКОВ","first":"АЛЕКСЕЙ","year":1992,"team":"31КП","bib":"156","status":"OK","place":12,"time":1587,"penalty":12},
+{"last":"АНДРОСОВ","first":"НИКИТА","year":1997,"team":"ЮККИ","bib":"140","status":"OK","place":13,"time":1636,"penalty":10},
+{"last":"АФАНАСЬЕВ","first":"АЛЕКСАНДР","year":1997,"team":"ДДТ Калин.-шк.186","bib":"127","status":"OK","place":14,"time":2751,"penalty":12}
+]}
+]}
+]
+}

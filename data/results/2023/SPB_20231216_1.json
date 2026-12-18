@@ -1,0 +1,130 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20231216_1",
+"date":"2023-12-16",
+"name":"Открытое первенство г.Кировск",
+"res":[
+{"date":"2023-12-16","source":"https://o-site.spb.ru/_races/231216/231216_res.htm","local":"o-site.spb.ru/_races/231216/231216_res.htm","date_from":"запись","sha256":"f52a66c7ff4b9ccf","parser":"winorient","converter":2,"software":"WinOrient","title":"Чемпионат и Первенство МО \"Кировск\" по спортивному ориентированию ЛГ - спринт 16.12.2023, Кировск, Запруды ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Ж35","results":[
+{"name":"Сугак Яна","year":1982,"team":"СДЮСШОР Балтийский б","bib":"82","rank":"МС","status":"OK","place":1,"time":1662},
+{"name":"Панкова Татьяна","year":1979,"team":"Ижора ДТДиМ","bib":"70","rank":"III","status":"OK","place":2,"time":4797}
+]},
+{"name":"Ж45","results":[
+{"name":"Фершалова Виктория","year":1958,"team":"СДЮСШОР Балтийский б","bib":"91","rank":"МС","status":"OK","place":1,"time":2008},
+{"name":"Смирнова Ирина","year":1951,"team":"Экран","bib":"79","rank":"КМС","status":"OK","place":2,"time":3918},
+{"name":"Дробышева Виктория","year":1978,"team":"Кировский район","bib":"15","rank":"III","status":"OK","place":3,"time":4683}
+]},
+{"name":"Ж55","results":[
+{"name":"Маслова Галина","year":1957,"team":"Kuzmolovo JP","bib":"58","rank":"III","status":"OK","place":1,"time":8154}
+]},
+{"name":"Ждо13","results":[
+{"name":"Шишкина Кристина","year":2011,"team":"FOREST TEAM Санкт-Пе","bib":"95","rank":"Iю","status":"OK","place":1,"time":1291},
+{"name":"Трушкова Вероника","year":2013,"team":"Кировский район","bib":"86","rank":"Iю","status":"OK","place":2,"time":1377},
+{"name":"Аскарова Катя","year":2012,"team":"СДЮСШОР 2 СЕВЕРНЫЙ В","bib":"7","rank":"III","status":"OK","place":3,"time":1493},
+{"name":"Лагутина Варвара","year":2012,"team":"СДЮСШОР 2 СЕВЕРНЫЙ В","bib":"51","rank":"III","status":"OK","place":4,"time":1510},
+{"name":"Иванова Полина","year":2012,"team":"Кировский район","bib":"37","rank":"Iю","status":"OK","place":5,"time":1625},
+{"name":"Савинова София","year":2012,"team":"Кировский район","bib":"75","rank":"Iю","status":"OK","place":6,"time":1832},
+{"name":"Аминина Валерия","year":2012,"team":"Балтийский берег - В","bib":"3","rank":"Iю","status":"OK","place":7,"time":2147},
+{"name":"Мусатова Варвара","year":2012,"team":"СДЮСШОР 2 СЕВЕРНЫЙ В","bib":"64","rank":"I","status":"OK","place":8,"time":2173},
+{"name":"Иванова Анастасия","year":2013,"team":"Кировский район","bib":"777","rank":"IIIю","status":"OK","place":9,"time":3017},
+{"name":"Щёголева Маргарита","year":2013,"team":"Кировский район","bib":"99","rank":"III","status":"OK","place":10,"time":4056}
+]},
+{"name":"Ждо15","results":[
+{"name":"Макарова Маргарита","year":2009,"team":"СПб","bib":"57","rank":"I","status":"OK","place":1,"time":1284},
+{"name":"Кононова Варвара","year":2010,"team":"СДЮСШОР Балтийский б","bib":"46","rank":"I","status":"OK","place":2,"time":1412},
+{"name":"Садыкова Диана","year":2010,"team":"СДЮСШОР Балтийский б","bib":"76","rank":"I","status":"OK","place":3,"time":1649},
+{"name":"Сугак Полина","year":2010,"team":"СДЮСШОР Балтийский б","bib":"81","rank":"I","status":"OK","place":4,"time":1900},
+{"name":"Забелина Людмила","year":2010,"team":"СДЮСШОР Балтийский б","bib":"22","rank":"II","status":"OK","place":5,"time":2824}
+]},
+{"name":"Ждо18","results":[
+{"name":"Татаранович Валерия","year":2008,"team":"СДЮСШОР Балтийский б","bib":"83","rank":"I","status":"OK","place":1,"time":1642},
+{"name":"Шмедык Вероника","year":2008,"team":"FOREST TEAM Санкт-Пе","bib":"96","rank":"I","status":"OK","place":2,"time":2231},
+{"name":"Здебловская Юлия","year":2008,"team":"NORD WEST-СДЮШ ОР№2","bib":"29","rank":"I","status":"OK","place":3,"time":4399}
+]},
+{"name":"Женщины","results":[
+{"name":"Кононова Алена","year":2005,"team":"СДЮСШОР Балтийский б","bib":"45","rank":"КМС","status":"OK","place":1,"time":1790},
+{"name":"Карнаухова Наталья","year":1991,"team":"Петровское","bib":"40","rank":"КМС","status":"OK","place":2,"time":1948},
+{"name":"Шпунтенко Мария","year":2005,"team":"СШОР 'Экран' (ГЕН, Г","bib":"97","rank":"КМС","status":"OK","place":3,"time":2327},
+{"name":"Фурсова Алёна","year":1990,"team":"Кировский район","bib":"93","status":"OK","place":4,"time":2569},
+{"name":"Макарова Арина","year":2004,"team":"СПб","bib":"56","rank":"I","status":"OK","place":5,"time":2845},
+{"name":"Конькова Татьяна","year":1994,"team":"Дефспорт","bib":"47","rank":"КМС","status":"OK","place":6,"time":3550}
+]},
+{"name":"М9","results":[
+{"name":"Фукалов Иван","year":2014,"team":"FOREST TEAM Санкт-Пе","bib":"92","rank":"IIIю","status":"OK","place":1,"time":1118},
+{"name":"Духницкий Владислав","year":2014,"team":"Кировский район","bib":"16","rank":"IIю","status":"OK","place":2,"time":1309},
+{"name":"Первушин Семён","year":2014,"team":"Кировский район","bib":"71","rank":"IIю","status":"OK","place":3,"time":1705},
+{"name":"Здебловский Семен","year":2014,"team":"NORD WEST-СДЮШ ОР№2","bib":"32","rank":"IIю","status":"OK","place":4,"time":1727},
+{"name":"Лебедьков Тимофей","year":2014,"team":"Кировский район","bib":"52","rank":"IIIю","status":"OK","place":5,"time":4439},
+{"name":"Иванов Денис","year":2015,"team":"Кировский район","bib":"33","rank":"IIIю","status":"MP"}
+]},
+{"name":"М35","results":[
+{"name":"Григорьев Алексей","year":1980,"team":"Балтийский берег - В","bib":"11","status":"OK","place":1,"time":2306},
+{"name":"Кисиль Олег","year":1968,"team":"СПб","bib":"42","status":"OK","place":2,"time":2312},
+{"name":"Дешко Валерий","year":1957,"team":"Азимут","bib":"14","rank":"КМС","status":"OK","place":3,"time":2694},
+{"name":"Мусатов Федор","year":1984,"team":"СДЮСШОР 2 СЕВЕРНЫЙ В","bib":"62","rank":"II","status":"OK","place":4,"time":2747},
+{"name":"Стрижов Игорь","year":1985,"team":"Кировский район","bib":"888","status":"OK","place":5,"time":3243},
+{"name":"Шибаев Михаил","year":1988,"team":"Кировский район","bib":"889","status":"OK","place":6,"time":3427},
+{"name":"Панков Дмитрий","year":1979,"team":"Ижора ДТДиМ","bib":"69","rank":"III","status":"OK","place":7,"time":3939}
+]},
+{"name":"М45","results":[
+{"name":"Киргетов Михаил","year":1970,"team":"СПб","bib":"41","rank":"КМС","status":"OK","place":1,"time":1614},
+{"name":"Артемьев Александр","year":1972,"team":"FOREST TEAM Санкт-Пе","bib":"5","rank":"МС","status":"OK","place":2,"time":1987},
+{"name":"Макаров Михаил","year":1977,"team":"СПб","bib":"55","status":"OK","place":3,"time":2100},
+{"name":"Жуков Андрей","year":1972,"team":"Балтийский берег - В","bib":"21","status":"OK","place":4,"time":2523}
+]},
+{"name":"М55","results":[
+{"name":"Пьянков Владимир","year":1962,"team":"Петровское","bib":"72","rank":"I","status":"OK","place":1,"time":1725},
+{"name":"Лесников Станислав","year":1951,"team":"Азимут","bib":"53","rank":"КМС","status":"OK","place":2,"time":2643},
+{"name":"Никитин Михаил","year":1945,"team":"Azimut","bib":"65","rank":"III","status":"OK","place":3,"time":6499}
+]},
+{"name":"Мдо13","results":[
+{"name":"Щёголев Никита","year":2012,"team":"Кировский район","bib":"98","rank":"III","status":"OK","place":1,"time":1577},
+{"name":"Николаенков Севастьян","year":2011,"team":"FOREST TEAM Санкт-Пе","bib":"66","rank":"IIю","status":"OK","place":2,"time":1837},
+{"name":"Григорьев Иван","year":2013,"team":"Балтийский берег - В","bib":"12","rank":"IIю","status":"OK","place":3,"time":2076},
+{"name":"Торбов Александр","year":2012,"team":"Кировский район","bib":"887","rank":"III","status":"OK","place":4,"time":2374},
+{"name":"Николаенков Тимофей","year":2011,"team":"FOREST TEAM Санкт-Пе","bib":"67","rank":"IIю","status":"OK","place":5,"time":2428},
+{"name":"Меренков Иван","year":2013,"team":"Кировский район","bib":"61","status":"OK","place":6,"time":2553},
+{"name":"Китаев Кирилл","year":2011,"team":"Кировский район","bib":"43","rank":"III","status":"OK","place":7,"time":2776},
+{"name":"Артемьев Макар","year":2013,"team":"FOREST TEAM Санкт-Пе","bib":"6","rank":"IIю","status":"OK","place":8,"time":3446},
+{"name":"Лобачев Тимофей","year":2012,"team":"СДЮСШОР Балтийский б","bib":"54","rank":"Iю","status":"OK","place":9,"time":3629},
+{"name":"Обрядин Павел","year":2011,"team":"Кировский район","bib":"68","rank":"Iю","status":"OK","place":10,"time":5144},
+{"name":"Загревский Артем","year":2012,"team":"СДЮСШОР Балтийский б","bib":"28","rank":"Iю","status":"OK","place":11,"time":5189},
+{"name":"Корныльев Серафим","year":2012,"team":"Кировский район","bib":"49","rank":"Iю","status":"OK","place":12,"time":6108},
+{"name":"Графов Арсений","year":2013,"team":"Кировский район","bib":"10","rank":"IIю","status":"OK","place":13,"time":7012},
+{"name":"Калистратов Андрей","year":2013,"team":"Кировский район","bib":"39","status":"NR"},
+{"name":"Турлай Виктор","year":2012,"team":"Кировский район","bib":"87","status":"MP"},
+{"name":"Ульянов Максим","year":2012,"team":"FOREST TEAM Санкт-Пе","bib":"90","rank":"Iю","status":"MP"},
+{"name":"Толстых Владислав","year":2012,"team":"Балтийский берег - В","bib":"84","rank":"IIю","status":"MP"},
+{"name":"Щербич Даниил","year":2013,"team":"Кировский район","bib":"100","rank":"IIIю","status":"MP"}
+]},
+{"name":"Мдо15","results":[
+{"name":"Духницкий Глеб","year":2009,"team":"Кировский район","bib":"17","rank":"II","status":"OK","place":1,"time":1620},
+{"name":"Семенов Ярослав","year":2009,"team":"FOREST TEAM Санкт-Пе","bib":"78","rank":"I","status":"OK","place":2,"time":1657},
+{"name":"Головков Степан","year":2010,"team":"СДЮСШОР 2 СЕВЕРНЫЙ В","bib":"9","rank":"I","status":"OK","place":3,"time":1669},
+{"name":"Тучин Георгий","year":2010,"team":"СДЮСШОР Балтийский б","bib":"89","rank":"I","status":"OK","place":4,"time":1738},
+{"name":"Самигуллин Арсений","year":2010,"team":"Кировский район","bib":"77","rank":"III","status":"OK","place":5,"time":1877},
+{"name":"Завитков Виктор","year":2009,"team":"Кировский район","bib":"27","rank":"Iю","status":"OK","place":6,"time":2019},
+{"name":"Коротких Владимир","year":2010,"team":"Кировский район","bib":"50","rank":"III","status":"OK","place":7,"time":2206},
+{"name":"Здебловский Константин","year":2010,"team":"NORD WEST-СДЮШ ОР№2","bib":"31","rank":"II","status":"OK","place":8,"time":2266},
+{"name":"Кожевников Артём","year":2010,"team":"Кировский район","bib":"44","rank":"Iю","status":"OK","place":9,"time":3451},
+{"name":"Меренков Артём","year":2010,"team":"Кировский район","bib":"60","status":"OK","place":10,"time":3507}
+]},
+{"name":"Мдо18","results":[
+{"name":"Егоров Владислав","year":2008,"team":"FOREST TEAM Санкт-Пе","bib":"19","rank":"I","status":"OK","place":1,"time":1671},
+{"name":"Андреев Артем","year":2008,"team":"ГБУ ДЮЦ Мос.р-н Спб","bib":"4","rank":"I","status":"OK","place":2,"time":1731},
+{"name":"Евгенов Сергей","year":2008,"team":"Калинка ИВС","bib":"18","rank":"КМС","status":"OK","place":3,"time":1788},
+{"name":"Ильин Даниил","year":2008,"team":"Кировский район","bib":"38","rank":"I","status":"OK","place":4,"time":1832},
+{"name":"Матыгулин Максим","year":2008,"team":"Петровское","bib":"59","rank":"I","status":"OK","place":5,"time":1853},
+{"name":"Иванов Максим","year":2008,"team":"Кировский район","bib":"34","rank":"I","status":"MP"}
+]},
+{"name":"Мужчины","results":[
+{"name":"Тучин Александр","year":1995,"team":"Prosto o trenirovkah","bib":"88","rank":"МС","status":"OK","place":1,"time":1778},
+{"name":"Здебловский Алексей","year":1973,"team":"р-н Калининский, лич","bib":"30","rank":"I","status":"OK","place":2,"time":2043},
+{"name":"Ефремов Михаил","year":2000,"team":"ЦФК С и З Выборгског","bib":"20","rank":"КМС","status":"OK","place":3,"time":2110},
+{"name":"Русаков Сергей","year":1988,"team":"Азимут","bib":"74","rank":"II","status":"OK","place":4,"time":3097}
+]}
+]}
+]
+}

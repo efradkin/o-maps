@@ -1,0 +1,139 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20120912_1",
+"date":"2012-09-12",
+"name":"Ориентир-9",
+"split":[
+{"date":"2012-09-12","source":"http://o-site.spb.ru/_races/120325_Or/120912_split.htm","local":"o-site.spb.ru/_races/120325_Or/120912_split.htm","date_from":"запись","sha256":"7708c60d2a7fe2cb","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-9. Заданное направление, 12.09.2012. Протокол результатов (промежуточные времена).",
+"classes":[
+{"name":"МА","controls":[34,35,41,55,37,38,40,36,35,37,56,49,47,50,51,52,50,46,31,33,32,31,53,52,50,44,43,48,44,45,42,54,35,39,36,57,54],"results":[
+{"last":"ПОПОВ","first":"АРТЁМ","team":"СЕВЕРНЫЙ ВЕТЕР","bib":"20","status":"OK","place":1,"time":4810,"splits":[107,257,474,700,938,1019,1052,1190,1290,1347,1694,1760,1869,2108,2231,2327,2412,2486,2591,2721,2822,2892,3288,3425,3495,3852,3902,3957,4024,4077,4140,4252,4339,4449,4570,4682,4773]},
+{"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","team":"ЯРКИЙ МИР","bib":"45","status":"OK","place":2,"time":4859,"splits":[95,215,342,471,728,804,846,968,1069,1148,1348,1470,1584,1692,2016,2114,2229,2348,2464,2625,2693,2768,2944,3095,3187,3383,3426,3495,3600,3659,3752,3904,4021,4211,4367,4712,4810]},
+{"last":"СИЛАНТЬЕВ","first":"КОНСТАНТИН","team":"ГОЛЬФСТРИМ","bib":"46","status":"OK","place":3,"time":4861,"splits":[96,216,344,467,713,800,847,962,1073,1152,1345,1472,1579,1694,1821,2052,2150,2231,2336,2480,2567,2652,2801,2939,3026,3179,3263,3332,3429,3662,3749,3896,4024,4218,4373,4672,4806]},
+{"last":"ПРОНИН","first":"МАКСИМ","team":"ЛИЧНО","bib":"40","status":"OK","place":4,"time":6829,"splits":[81,301,1076,1235,1452,1536,1578,1714,1888,2015,2322,2441,2596,2717,3159,3253,3353,3441,3573,3790,3901,3986,4439,4559,4642,4810,4871,4940,5036,5279,5349,5506,5625,5844,5976,6372,6775]},
+{"last":"ВИНОГРАДОВ","first":"НИКИТА","team":"НОРД-ВЕСТ","bib":"5","status":"MP","splits":[109,325,462,625,808,989,1084,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ДЕШКО","first":"ВАЛЕРИЙ","team":"АЗИМУТ","bib":"14","status":"MP","splits":[122,232,348,505,684,null,856,1020,1135,1219,null,1519,1825,1959,2145,2284,2387,2466,2637,2798,2895,2970,3110,3264,3356,3528,3578,3640,3731,4009,4057,4158,4268,4411,4578,4892,5005]},
+{"last":"ЮСУПОВ","first":"КИРИЛЛ","team":"ЛИЧНО","bib":"15","status":"MP","splits":[104,225,382,617,863,1064,1134,1486,1656,1832,2087,2248,2595,3009,3753,3907,4067,4201,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"АНТОНОВ","first":"ЕГОР","team":"ЛИЧНО","bib":"22","status":"MP","splits":[134,324,1062,1397,1689,1831,1899,2176,2376,2471,2749,2888,3093,3342,3572,3789,3957,4157,4339,4541,4688,4836,5081,5315,5474,5819,5912,6051,6258,6412,6826,6996,7313,7512,7850,null,9317]},
+{"last":"ШАНЦЕВ","first":"ДМИТРИЙ","team":"БЕЛЫЕ НОЧИ","bib":"26","status":"MP","splits":[117,553,710,853,1324,1420,1458,1681,1803,1879,null,null,null,2532,2977,3089,3192,3286,3430,3559,3633,3709,3888,4046,4168,4436,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"АБОЗОВ","first":"АНАТОЛИЙ","team":"АЗИМУТ","bib":"29","status":"MP","splits":[155,277,413,611,865,986,1051,1212,1367,1454,null,1730,2016,2181,2424,2562,2689,2801,2976,3147,3287,3423,3702,3901,4027,4258,4343,4435,4534,4700,4768,5038,5217,5398,5592,6244,6618]},
+{"last":"БАРКАЛОВ","first":"ВАЛЕРИЙ","team":"110%","bib":"30","status":"MP","splits":[102,212,748,989,1280,1392,1448,1659,1838,1936,null,2355,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","team":"ДЕФСПОРТ","bib":"33","status":"MP","splits":[null,0,null,null,0,null,null,null,null,null,null,0,0,0,0,0,0,0,null,null,null,null,null,null,null,1007,1071,1145,1228,1423,1565,null,null,null,null,null,null]},
+{"last":"МАКСИМЫЧЕВ","first":"ИГОРЬ","team":"110%","bib":"38","status":"MP","splits":[150,557,1339,1763,2334,null,2514,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ЛОКШИН","first":"АЛЕКСЕЙ","team":"ЛИЧНО","bib":"39","status":"MP","splits":[88,317,838,1146,1599,1695,1789,2124,2320,2644,null,3040,3212,3468,3846,4003,4197,4355,4527,4800,4974,5099,null,null,null,null,null,null,null,null,null,6315,null,null,null,null,null]},
+{"last":"ЗОЛОТЫХ","first":"АНДРЕЙ","team":"ЛИЧНО","bib":"41","status":"MP","splits":[188,355,992,1159,1383,1476,1535,1667,1872,1958,2754,2867,3139,3339,3687,3992,4111,4243,4435,4595,4760,4848,5248,5387,5490,5713,6013,6204,6384,6823,7177,7316,null,null,null,null,null]},
+{"last":"АПАТЕНКОВ","first":"СЕРГЕЙ","team":"ЛИЧНО","bib":"44","status":"MP","splits":[140,281,400,557,810,null,946,1095,1299,1373,2038,2177,2426,2624,3335,3666,3794,3923,4099,4266,4394,4493,4683,4848,4987,5317,5481,5628,5732,5801,6067,null,null,null,null,null,null]},
+{"last":"МЫЛЬНИКОВ","first":"АЛЕКСАНДР","team":"АЗИМУТ","bib":"47","status":"MP","splits":[121,231,573,956,1205,1281,1323,1443,1554,1621,1821,1960,2061,2166,null,2543,2631,2711,2818,2966,3046,3128,3287,3405,3488,3653,4243,4331,4420,4461,4508,4563,4664,4789,4949,5200,5279]},
+{"last":"КОПЕЛЕВИЧ","first":"АЛЕКСАНДР","team":"АЗИМУТ","bib":"48","status":"MP","splits":[169,1210,1430,1664,2607,2765,2849,3232,3462,3600,4142,4321,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ФЕДОСИН","first":"АНТОН","team":"ЛИЧНО","bib":"49","status":"MP","splits":[80,185,284,408,567,707,745,1146,1259,1345,2028,2116,2412,2559,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ГЛЕБОВ","first":"СЕРГЕЙ","team":"АЛКО-СТОП","bib":"2","status":"MP","splits":[82,294,657,798,984,1073,1167,1311,1435,1513,1667,1732,null,null,null,null,null,null,null,null,null,null,null,null,null,1902,null,null,null,null,null,null,null,null,null,null,null]}
+]},
+{"name":"ЖА","controls":[34,35,41,55,37,38,40,36,35,37,56,49,47,50,51,52,50,46,31,33,32,31,53,52,50,44,43,48,44,45,42,54,35,39,36,57,54],"results":[
+{"last":"ЗОЛОТЫХ","first":"ЕКАТЕРИНА","team":"ЛИЧНО","bib":"42","status":"MP","splits":[155,465,1125,1304,2085,2758,2819,3578,3827,4098,5200,5488,5795,6167,6499,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ШМИДТ","first":"АНГЕЛИНА","team":"АЗИМУТ","bib":"1","status":"MP","splits":[164,321,1376,1592,1861,null,2072,2452,2628,null,null,3190,3547,4639,5003,null,5203,5334,null,null,null,null,null,null,null,null,null,null,null,null,null,5814,null,null,null,null,null]}
+]},
+{"name":"МВ","controls":[55,34,31,33,32,31,46,45,50,51,52,50,46,44,43,36,49,43,37,40,39,37,35,57,42],"results":[
+{"last":"МАКСИМЫЧЕВ","first":"ЕВГЕНИЙ","team":"БАЛТИЙСКИЙ БЕРЕГ","bib":"31","status":"MP","splits":[513,613,980,null,1232,1398,1543,null,3595,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"АНТУШЕВ","first":"АЛЕКСАНДР","team":"ДЕФСПОРТ","bib":"34","status":"MP","splits":[78,157,536,707,930,1080,1193,1357,1718,1969,2263,2426,2561,2940,3013,3446,3633,3748,4254,4387,5059,5116,null,null,null]}
+]},
+{"name":"ЖВ","controls":[55,34,31,33,32,31,46,45,50,51,52,50,46,44,43,36,49,43,37,40,39,37,35,57,42],"results":[
+{"last":"ИЛЛАРИОНОВА","first":"ЕКАТЕРИНА","team":"ЭВЕРЕСТ","bib":"19","status":"OK","place":1,"time":5632,"splits":[122,199,425,801,1060,1171,1251,1585,1794,2377,2665,2856,2966,3268,3406,3647,3840,3949,4224,4379,4713,4819,5201,5412,5589]},
+{"last":"КОЛТУНОВА","first":"ЕКАТЕРИНА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"25","status":"MP","splits":[219,323,404,560,665,782,908,1875,2102,2496,2783,3190,3281,3618,3720,3942,4878,4982,null,null,null,null,null,null,null]},
+{"last":"КИРИЧЕНКО","first":"АЛИНА","team":"БЕЛЫЕ НОЧИ","bib":"27","status":"MP","splits":[374,477,579,739,898,983,1182,2046,2247,2594,2934,3315,3433,3781,3876,4107,4714,4859,5317,null,null,null,null,null,null]},
+{"last":"ХЛИСТУН","first":"ЮЛИЯ","team":"БЕЛЫЕ НОЧИ","bib":"28","status":"MP","splits":[351,446,544,693,856,937,1015,null,1113,1278,1406,1542,1644,1862,1950,2170,null,null,null,null,null,null,null,null,null]},
+{"last":"МУХИНА","first":"АЛЕКСАНДРА","team":"ДЕФСПОРТ","bib":"35","status":"MP","splits":[677,760,907,1116,1266,1414,1608,2466,2927,3226,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"АНДРЕЙЧУК","first":"ИРИНА","team":"ДЕФСПОРТ","bib":"37","status":"MP","splits":[491,612,777,1009,1128,1244,1416,2149,3165,3697,3974,4116,4245,4543,null,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ДМИТРИЕВА","first":"ЕЛЕНА","team":"ЛИЧНО","bib":"43","status":"MP","splits":[565,639,1011,1183,1491,1659,1908,null,2226,2748,3032,3212,3367,3726,3837,4469,4715,4863,5676,5840,null,null,null,null,null]}
+]},
+{"name":"МС","controls":[31,53,52,50,46,42,44,48,36,35,34,55],"results":[
+{"last":"МЕХЕДОВ","first":"СЕРГЕЙ","team":"КУРСАНТ","bib":"4","status":"OK","place":1,"time":2617,"splits":[58,202,340,589,663,747,958,1113,1627,1968,2444,2551]},
+{"last":"ДОБРОВИНСКИЙ","first":"ЯН","team":"КУРСАНТ","bib":"7","status":"OK","place":2,"time":3060,"splits":[105,356,544,772,871,1003,1157,1572,1851,2689,2790,2978]},
+{"last":"ШИБАЕВ","first":"АЛЕКСЕЙ","team":"КУРСАНТ","bib":"9","status":"OK","place":3,"time":3173,"splits":[500,736,899,1054,1272,1386,1533,1668,2189,2557,2858,3118]},
+{"last":"КОТЕРЕВ","first":"КОНСТАНТИН","team":"ДЕФСПОРТ","bib":"36","status":"OK","place":4,"time":3954,"splits":[48,505,848,1125,1229,1377,2525,2628,2756,2994,3408,3895]},
+{"last":"АВЕРИЧЕВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"32","status":"OK","place":5,"time":4055,"splits":[66,298,552,788,1012,1169,2320,2597,2809,3375,3725,3890]},
+{"last":"ЛОБАЧЁВ","first":"ЮРИЙ","team":"АЗИМУТ","bib":"8","status":"OK","place":6,"time":4333,"splits":[101,378,896,1320,1497,1752,2033,2335,2707,3327,3681,4216]},
+{"last":"БАГАЕВ","first":"АНДРЕЙ","team":"ПАНДА","bib":"10","status":"OK","place":7,"time":4513,"splits":[76,421,699,1331,1620,1905,2274,2389,2643,3079,4053,4413]},
+{"last":"СЕМЁНОВ","first":"ДМИТРИЙ","team":"КУРСАНТ","bib":"3","status":"OK","place":8,"time":4648,"splits":[103,363,798,1482,1685,2038,2438,2750,3079,3463,4183,4580]},
+{"last":"ПАВЛУЦКИЙ","first":"РОМАН","team":"КУРСАНТ","bib":"6","status":"MP","splits":[49,225,528,796,null,1860,2106,2337,2559,3552,3886,4320]},
+{"last":"ТКАЧУК","first":"СЕРГЕЙ","team":"ПАНДА","bib":"11","status":"MP","splits":[51,250,null,null,null,null,null,null,null,null,5874,null]},
+{"last":"ЮСУПОВ","first":"АРТЁМ","team":"ЛИЧНО","bib":"16","status":"MP","splits":[87,1973,null,null,null,null,null,null,null,null,null,null]},
+{"last":"ЛИТВИЧЕНКО","first":"ВЛАДИМИР","team":"ПАНДА","bib":"17","status":"MP","splits":[55,360,null,null,null,null,null,null,null,null,null,null]},
+{"last":"МАЛИНИН","first":"ЕВГЕНИЙ","team":"АЗИМУТ","bib":"18","status":"MP","splits":[133,519,957,1265,2163,2403,2717,null,4310,5034,null,null]},
+{"last":"ЛЕМНИЦКИЙ","first":"АНДРЕЙ","team":"ПАНДА","bib":"21","status":"MP","splits":[313,1155,null,null,1564,null,null,null,2650,null,null,null]},
+{"last":"КУЗЬМИН","first":"АНДРЕЙ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"23","status":"MP"},
+{"last":"КОЛТУНОВ","first":"ЛЕОНИД","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"24","status":"MP","splits":[316,766,1388,1729,2492,2776,3944,null,null,null,null,null]}
+]},
+{"name":"ЖС","controls":[31,53,52,50,46,42,44,48,36,35,34,55],"results":[
+{"last":"СМИРНОВА","first":"ЕКАТЕРИНА","team":"ПАНДА","bib":"12","status":"MP","splits":[74,940,2492,2872,4363,null,null,null,null,null,null,null]},
+{"last":"ЛЕМНИЦКАЯ","first":"АРИНА","team":"ПАНДА","bib":"13","status":"MP","splits":[632,924,1200,1972,2193,2352,null,null,null,null,null,null]}
+]}
+]}
+],
+"res":[
+{"date":"2012-09-12","source":"http://o-site.spb.ru/_races/120325_Or/120912_res.htm","local":"o-site.spb.ru/_races/120325_Or/120912_res.htm","date_from":"запись","sha256":"2952638c18747869","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-9. Заданное направление, 12.09.2012. Протокол результатов.",
+"classes":[
+{"name":"МА","results":[
+{"last":"ПОПОВ","first":"АРТЁМ","team":"СЕВЕРНЫЙ ВЕТЕР","bib":"20","rank":"мс","status":"OK","place":1,"time":4810},
+{"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","team":"ЯРКИЙ МИР","bib":"45","rank":"кмс","status":"OK","place":2,"time":4859},
+{"last":"СИЛАНТЬЕВ","first":"КОНСТАНТИН","team":"ГОЛЬФСТРИМ","bib":"46","rank":"кмс","status":"OK","place":3,"time":4861},
+{"last":"ПРОНИН","first":"МАКСИМ","team":"ЛИЧНО","bib":"40","rank":"кмс","status":"OK","place":4,"time":6829},
+{"last":"ВИНОГРАДОВ","first":"НИКИТА","team":"НОРД-ВЕСТ","bib":"5","rank":"кмс","status":"MP"},
+{"last":"ДЕШКО","first":"ВАЛЕРИЙ","year":1957,"team":"АЗИМУТ","bib":"14","rank":"кмс","status":"MP"},
+{"last":"ЮСУПОВ","first":"КИРИЛЛ","team":"ЛИЧНО","bib":"15","status":"MP"},
+{"last":"АНТОНОВ","first":"ЕГОР","team":"ЛИЧНО","bib":"22","status":"MP"},
+{"last":"ШАНЦЕВ","first":"ДМИТРИЙ","team":"БЕЛЫЕ НОЧИ","bib":"26","rank":"1р","status":"MP"},
+{"last":"АБОЗОВ","first":"АНАТОЛИЙ","year":1953,"team":"АЗИМУТ","bib":"29","rank":"2р","status":"MP"},
+{"last":"БАРКАЛОВ","first":"ВАЛЕРИЙ","team":"110%","bib":"30","rank":"1р","status":"MP"},
+{"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","team":"ДЕФСПОРТ","bib":"33","rank":"мс","status":"MP"},
+{"last":"МАКСИМЫЧЕВ","first":"ИГОРЬ","team":"110%","bib":"38","rank":"2р","status":"MP"},
+{"last":"ЛОКШИН","first":"АЛЕКСЕЙ","team":"ЛИЧНО","bib":"39","rank":"кмс","status":"MP"},
+{"last":"ЗОЛОТЫХ","first":"АНДРЕЙ","team":"ЛИЧНО","bib":"41","status":"MP"},
+{"last":"АПАТЕНКОВ","first":"СЕРГЕЙ","team":"ЛИЧНО","bib":"44","rank":"1р","status":"MP"},
+{"last":"МЫЛЬНИКОВ","first":"АЛЕКСАНДР","team":"АЗИМУТ","bib":"47","rank":"1р","status":"MP"},
+{"last":"КОПЕЛЕВИЧ","first":"АЛЕКСАНДР","team":"АЗИМУТ","bib":"48","rank":"1р","status":"MP"},
+{"last":"ФЕДОСИН","first":"АНТОН","team":"ЛИЧНО","bib":"49","rank":"1р","status":"MP"},
+{"last":"ГЛЕБОВ","first":"СЕРГЕЙ","team":"АЛКО-СТОП","bib":"2","rank":"кмс","status":"MP"}
+]},
+{"name":"ЖА","results":[
+{"last":"ЗОЛОТЫХ","first":"ЕКАТЕРИНА","team":"ЛИЧНО","bib":"42","status":"MP"},
+{"last":"ШМИДТ","first":"АНГЕЛИНА","year":1968,"team":"АЗИМУТ","bib":"1","rank":"кмс","status":"MP"}
+]},
+{"name":"МВ","results":[
+{"last":"МАКСИМЫЧЕВ","first":"ЕВГЕНИЙ","team":"БАЛТИЙСКИЙ БЕРЕГ","bib":"31","rank":"3р","status":"MP"},
+{"last":"АНТУШЕВ","first":"АЛЕКСАНДР","team":"ДЕФСПОРТ","bib":"34","rank":"1р","status":"MP"}
+]},
+{"name":"ЖВ","results":[
+{"last":"ИЛЛАРИОНОВА","first":"ЕКАТЕРИНА","team":"ЭВЕРЕСТ","bib":"19","rank":"мс","status":"OK","place":1,"time":5632},
+{"last":"КОЛТУНОВА","first":"ЕКАТЕРИНА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"25","rank":"1р","status":"MP"},
+{"last":"КИРИЧЕНКО","first":"АЛИНА","team":"БЕЛЫЕ НОЧИ","bib":"27","rank":"1р","status":"MP"},
+{"last":"ХЛИСТУН","first":"ЮЛИЯ","team":"БЕЛЫЕ НОЧИ","bib":"28","rank":"кмс","status":"MP"},
+{"last":"МУХИНА","first":"АЛЕКСАНДРА","team":"ДЕФСПОРТ","bib":"35","rank":"1р","status":"MP"},
+{"last":"АНДРЕЙЧУК","first":"ИРИНА","team":"ДЕФСПОРТ","bib":"37","rank":"1р","status":"MP"},
+{"last":"ДМИТРИЕВА","first":"ЕЛЕНА","team":"ЛИЧНО","bib":"43","status":"MP"}
+]},
+{"name":"МС","results":[
+{"last":"МЕХЕДОВ","first":"СЕРГЕЙ","team":"КУРСАНТ","bib":"4","status":"OK","place":1,"time":2617},
+{"last":"ДОБРОВИНСКИЙ","first":"ЯН","team":"КУРСАНТ","bib":"7","status":"OK","place":2,"time":3060},
+{"last":"ШИБАЕВ","first":"АЛЕКСЕЙ","team":"КУРСАНТ","bib":"9","status":"OK","place":3,"time":3173},
+{"last":"КОТЕРЕВ","first":"КОНСТАНТИН","team":"ДЕФСПОРТ","bib":"36","rank":"2ю","status":"OK","place":4,"time":3954},
+{"last":"АВЕРИЧЕВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"32","status":"OK","place":5,"time":4055},
+{"last":"ЛОБАЧЁВ","first":"ЮРИЙ","year":1934,"team":"АЗИМУТ","bib":"8","rank":"2р","status":"OK","place":6,"time":4333},
+{"last":"БАГАЕВ","first":"АНДРЕЙ","team":"ПАНДА","bib":"10","rank":"3ю","status":"OK","place":7,"time":4513},
+{"last":"СЕМЁНОВ","first":"ДМИТРИЙ","team":"КУРСАНТ","bib":"3","status":"OK","place":8,"time":4648},
+{"last":"ПАВЛУЦКИЙ","first":"РОМАН","team":"КУРСАНТ","bib":"6","status":"MP"},
+{"last":"ТКАЧУК","first":"СЕРГЕЙ","team":"ПАНДА","bib":"11","rank":"2ю","status":"MP"},
+{"last":"ЮСУПОВ","first":"АРТЁМ","team":"ЛИЧНО","bib":"16","status":"MP"},
+{"last":"ЛИТВИЧЕНКО","first":"ВЛАДИМИР","team":"ПАНДА","bib":"17","status":"MP"},
+{"last":"МАЛИНИН","first":"ЕВГЕНИЙ","year":1949,"team":"АЗИМУТ","bib":"18","rank":"1р","status":"MP"},
+{"last":"ЛЕМНИЦКИЙ","first":"АНДРЕЙ","team":"ПАНДА","bib":"21","status":"MP"},
+{"last":"КУЗЬМИН","first":"АНДРЕЙ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"23","rank":"1ю","status":"MP"},
+{"last":"КОЛТУНОВ","first":"ЛЕОНИД","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"24","rank":"1ю","status":"MP"}
+]},
+{"name":"ЖС","results":[
+{"last":"СМИРНОВА","first":"ЕКАТЕРИНА","team":"ПАНДА","bib":"12","status":"MP"},
+{"last":"ЛЕМНИЦКАЯ","first":"АРИНА","team":"ПАНДА","bib":"13","rank":"1ю","status":"MP"}
+]}
+]}
+]
+}

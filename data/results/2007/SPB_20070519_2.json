@@ -1,0 +1,78 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20070519_2",
+"date":"2007-05-19",
+"endDate":"2007-05-20",
+"name":"Кубок СПб по вело-О, Middle",
+"split":[
+{"date":"2007-05-20","source":"https://o-site.spb.ru/_races/070520v/mtbocup200507s.htm","local":"o-site.spb.ru/_races/070520v/mtbocup200507s.htm","date_from":"имя файла","sha256":"c0c35b311aaf54e2","parser":"winorient","converter":2,"software":"WinOrient","title":"Кубок Санкт-Петербурга по вело-О 20 мая 2007г., г.Зеленогорск",
+"classes":[
+{"name":"М","controls":[null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Будкин Алексей","year":1983,"team":"Балтийский Берег","bib":"20","rank":"МС","status":"OK","place":1,"time":2206,"splits":[118,352,753,869,1030,1159,1667,1880,2048]},
+{"name":"Шелехин Анатолий","year":1967,"bib":"33","rank":"МС","status":"OK","place":2,"time":2239,"splits":[136,405,794,906,1082,1205,1688,1908,2077]},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"15","rank":"МС","status":"OK","place":3,"time":2351,"splits":[179,398,726,867,1064,1193,1722,1948,2129]},
+{"name":"Колтунов Владимир","year":1974,"team":"MTBO SPb Club","bib":"30","rank":"КМС","status":"OK","place":4,"time":2391,"splits":[163,394,758,888,1066,1293,1809,2044,2213]},
+{"name":"Сугак Юрий","team":"Балтийский Берег","bib":"28","rank":"МС","status":"OK","place":5,"time":2443,"splits":[153,373,799,942,1147,1294,1804,2043,2235]},
+{"name":"Желомонов Денис","year":1980,"team":"Гольфстрим","bib":"29","rank":"КМС","status":"OK","place":6,"time":2476,"splits":[160,470,835,961,1170,1308,1802,2076,2269]},
+{"name":"Желомонов Антон","year":1986,"team":"Гольфстрим","bib":"26","rank":"МС","status":"OK","place":7,"time":2485,"splits":[143,378,691,795,1351,1472,1914,2146,2321]},
+{"name":"Едемский Андрей","year":1981,"team":"Яркий Мир","bib":"19","rank":"КМС","status":"OK","place":8,"time":2598,"splits":[151,407,797,923,1093,1221,2020,2259,2429]},
+{"name":"Муравник Дмитрий","bib":"24","status":"OK","place":9,"time":2855,"splits":[219,467,868,1104,1325,1504,2067,2346,2566]},
+{"name":"Горев Кирилл","bib":"8","status":"OK","place":10,"time":2930,"splits":[213,444,861,1005,1224,1377,2076,2376,2610]},
+{"name":"Ельцов Федор","year":1968,"bib":"27","status":"OK","place":11,"time":3283,"splits":[178,413,890,1114,1403,1603,2317,2679,2940]},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"25","rank":"КМС","status":"OK","place":12,"time":3298,"splits":[198,582,1098,1332,1559,1734,2420,2761,3009]},
+{"name":"Фершалов Андрей","year":1958,"team":"Балтийский Берег","bib":"23","rank":"КМС","status":"OK","place":13,"time":3468,"splits":[214,624,1064,1364,1621,1805,2473,2833,3095]},
+{"name":"Ширвинский Владимир","year":1964,"bib":"12","rank":"II","status":"OK","place":14,"time":3684,"splits":[193,439,846,988,2193,2370,2918,3190,3404]},
+{"name":"Евдокимов Андрей","year":1972,"team":"Планета ВО","bib":"22","rank":"I","status":"OK","place":15,"time":3994,"splits":[243,1097,1539,1766,1979,2158,3020,3420,3686]},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"17","rank":"МС","status":"NR","punches":[[null,148],[null,371],[null,742],[null,884],[null,1081],[null,1221],[null,1734]],"invalid":"ячеек 7, КП 9, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Лябин Евгений","year":1982,"bib":"21","status":"NR","punches":[[null,276],[null,1726],[null,2338],[null,2495],[null,2743],[null,3093]],"invalid":"ячеек 6, КП 9, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Кононов Иван","year":1973,"team":"Гольфстрим","bib":"32","rank":"МС","status":"NR","punches":[[null,133],[null,295],[null,621],[null,745],[null,949],[null,1077],[null,1551]],"invalid":"ячеек 7, КП 9, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Колобов Андрей","year":1973,"team":"RedFox","bib":"34","rank":"МС","status":"NR","punches":[[null,188],[null,475]],"invalid":"ячеек 2, КП 9, кодов КП в ячейках нет — к КП не привязать"}
+]},
+{"name":"Ж","controls":[null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"1","rank":"КМС","status":"OK","place":1,"time":2817,"splits":[216,647,1042,1214,1422,1575,2141,2433,2624]},
+{"name":"Муравник Екатерина","year":1975,"bib":"2","rank":"I","status":"OK","place":2,"time":3173,"splits":[194,475,1000,1180,1442,1626,2313,2653,2926]},
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"4","rank":"I","status":"OK","place":3,"time":3241,"splits":[240,564,1002,1245,1539,1712,2494,2802,3027]},
+{"name":"Антипова Надежда","team":"Гольфстрим","bib":"3","rank":"КМС","status":"OK","place":4,"time":3518,"splits":[209,560,1078,1301,1604,1787,2591,2941,3194]},
+{"name":"Волкова Татьяна","year":1988,"team":"Кинеф","bib":"7","rank":"КМС","status":"OK","place":5,"time":3523,"splits":[200,507,1044,1245,1552,1758,2519,2913,3228]},
+{"name":"Шелехина Гелена","bib":"5","rank":"КМС","status":"NR","punches":[[null,1779]],"invalid":"ячеек 1, КП 9, кодов КП в ячейках нет — к КП не привязать"},
+{"name":"Ельцова Ольга","year":1968,"bib":"6","status":"NR","punches":[[null,263],[null,823],[null,1650],[null,1999],[null,2690]],"invalid":"ячеек 5, КП 9, кодов КП в ячейках нет — к КП не привязать"}
+]}
+]}
+],
+"res":[
+{"date":"2007-05-20","source":"https://o-site.spb.ru/_races/070520v/mtbocup200507.htm","local":"o-site.spb.ru/_races/070520v/mtbocup200507.htm","date_from":"имя файла","sha256":"a88efe6abdebdc45","parser":"winorient","converter":2,"software":"WinOrient","title":"Кубок Санкт-Петербурга по вело-О 20 мая 2007г., г.Зеленогорск",
+"classes":[
+{"name":"М","results":[
+{"name":"Будкин Алексей","year":1983,"team":"Балтийский Берег","bib":"20","rank":"МС","status":"OK","place":1,"time":2206},
+{"name":"Шелехин Анатолий","year":1967,"bib":"33","rank":"МС","status":"OK","place":2,"time":2239},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"15","rank":"МС","status":"OK","place":3,"time":2351},
+{"name":"Колтунов Владимир","year":1974,"team":"MTBO SPb Club","bib":"30","rank":"КМС","status":"OK","place":4,"time":2391},
+{"name":"Сугак Юрий","team":"Балтийский Берег","bib":"28","rank":"МС","status":"OK","place":5,"time":2443},
+{"name":"Желомонов Денис","year":1980,"team":"Гольфстрим","bib":"29","rank":"КМС","status":"OK","place":6,"time":2476},
+{"name":"Желомонов Антон","year":1986,"team":"Гольфстрим","bib":"26","rank":"МС","status":"OK","place":7,"time":2485},
+{"name":"Едемский Андрей","year":1981,"team":"Яркий Мир","bib":"19","rank":"КМС","status":"OK","place":8,"time":2598},
+{"name":"Муравник Дмитрий","bib":"24","status":"OK","place":9,"time":2855},
+{"name":"Горев Кирилл","bib":"8","status":"OK","place":10,"time":2930},
+{"name":"Ельцов Федор","year":1968,"bib":"27","status":"OK","place":11,"time":3283},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"25","rank":"КМС","status":"OK","place":12,"time":3298},
+{"name":"Фершалов Андрей","year":1958,"team":"Балтийский Берег","bib":"23","rank":"КМС","status":"OK","place":13,"time":3468},
+{"name":"Ширвинский Владимир","year":1964,"bib":"12","rank":"II","status":"OK","place":14,"time":3684},
+{"name":"Евдокимов Андрей","year":1972,"team":"Планета ВО","bib":"22","rank":"I","status":"OK","place":15,"time":3994},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"17","rank":"МС","status":"NR"},
+{"name":"Лябин Евгений","year":1982,"bib":"21","status":"NR"},
+{"name":"Кононов Иван","year":1973,"team":"Гольфстрим","bib":"32","rank":"МС","status":"NR"},
+{"name":"Колобов Андрей","year":1973,"team":"RedFox","bib":"34","rank":"МС","status":"NR"}
+]},
+{"name":"Ж","results":[
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"1","rank":"КМС","status":"OK","place":1,"time":2817},
+{"name":"Муравник Екатерина","year":1975,"bib":"2","rank":"I","status":"OK","place":2,"time":3173},
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"4","rank":"I","status":"OK","place":3,"time":3241},
+{"name":"Антипова Надежда","team":"Гольфстрим","bib":"3","rank":"КМС","status":"OK","place":4,"time":3518},
+{"name":"Волкова Татьяна","year":1988,"team":"Кинеф","bib":"7","rank":"КМС","status":"OK","place":5,"time":3523},
+{"name":"Шелехина Гелена","bib":"5","rank":"КМС","status":"NR"},
+{"name":"Ельцова Ольга","year":1968,"bib":"6","status":"NR"}
+]}
+]}
+]
+}

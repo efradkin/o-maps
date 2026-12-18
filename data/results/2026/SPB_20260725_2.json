@@ -1,0 +1,80 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20260725_2",
+"date":"2026-07-25",
+"name":"Тренировочный старт Выборг",
+"res":[
+{"date":"2026-07-25","source":"https://o-site.spb.ru/_races/260725_V/260725_vyborg_res.htm","local":"o-site.spb.ru/_races/260725_V/260725_vyborg_res.htm","date_from":"запись","sha256":"88a3a55b9f696da0","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка 25.07.2026 Красный Холм. Кросс-классика, 19:41:14 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЖА МЖВ МЖС МЖД МЖА",
+"classes":[
+{"name":"МЖА","results":[
+{"last":"Артемов","first":"ЕВГЕНИЙ","team":"Выборг","bib":"24","status":"OK","place":1,"time":3938},
+{"last":"Пядышев","first":"ЕВГЕНИЙ","team":"Ювента","bib":"890","status":"OK","place":2,"time":4257},
+{"last":"Косоруков","first":"АНТОН","team":"КТТиБ","bib":"778","status":"OK","place":3,"time":5125},
+{"last":"Бураго","first":"АЛЕКСЕЙ","team":"Кузьмолово","bib":"602","status":"OK","place":4,"time":5413},
+{"last":"Дойникова","first":"Екатерина","team":"Балтийский Берег-ОЕ","bib":"999","status":"OK","place":5,"time":5544},
+{"last":"Кожинов","first":"АНТОН","team":"Чепная РечкаСкайранинг","bib":"601","status":"OK","place":6,"time":5978},
+{"last":"Охотников","first":"МИХАИЛ","team":"Выборг Ориентир Гармония","bib":"10","status":"OK","place":7,"time":6462},
+{"last":"Озеров","first":"АЛЕКСЕЙ","team":"Лично","bib":"715","status":"OK","place":8,"time":6709},
+{"last":"Алтухов","first":"МИХАИЛ","team":"Белые Ночи","bib":"340","status":"OK","place":9,"time":6902},
+{"last":"Алтухов","first":"АЛЕКСЕЙ","team":"Белые Ночи","bib":"339","status":"OK","place":10,"time":7394},
+{"last":"Кузьмин","first":"АНДРЕЙ","team":"MRC","bib":"16","status":"OK","place":11,"time":7718},
+{"last":"Артемцова","first":"Полина","team":"Выборг-Ориентир","bib":"889","status":"OK","place":12,"time":8245},
+{"last":"Митенков","first":"АНДРЕЙ","team":"Азимут","bib":"711","status":"OK","place":13,"time":9561},
+{"last":"Попитченко","first":"Екатерина","team":"Азимут","bib":"710","status":"OK","place":14,"time":9566},
+{"last":"Васильев","first":"ЕГОР","team":"Барсик","bib":"4","status":"MP"},
+{"last":"Филатов","first":"ДАНИИЛ","team":"Всемлес","bib":"50","status":"MP"},
+{"last":"Фокин","first":"Артём","team":"КСА","bib":"47","status":"MP"},
+{"last":"Григорьев","first":"АЛЕКСАНДР","team":"Лично","bib":"33","status":"MP"},
+{"last":"Кудрявцев","first":"ВЛАДИСЛАВ","team":"Лично","bib":"35","status":"MP"}
+]},
+{"name":"МЖВ","results":[
+{"last":"Серебров","first":"АНДРЕЙ","team":"Выборг Ориентир Гармония","bib":"15","status":"OK","place":1,"time":3449},
+{"last":"Базиль","first":"Ева","team":"Калинка","bib":"343","status":"OK","place":2,"time":4330},
+{"last":"Соболь","first":"ЯРОСЛАВ","team":"Лично","bib":"27","status":"OK","place":3,"time":4518},
+{"last":"Беланова","first":"Екатерина","team":"ЦФиЗ Красногвардейский р.","bib":"334","status":"OK","place":4,"time":4936},
+{"last":"Добрицкий","first":"АЛЕКСАНДР","team":"Лично","bib":"345","status":"OK","place":5,"time":5163},
+{"last":"Зачиняева","first":"Ирина","team":"Нева","bib":"700","status":"OK","place":6,"time":5180},
+{"last":"Данилов","first":"АЛЕКСАНДР","team":"Лично","bib":"777","status":"OK","place":7,"time":5332},
+{"last":"Громов","first":"ЕГОР","team":"Выборг-Ориентир","bib":"705","status":"OK","place":8,"time":5396},
+{"last":"Кочуров","first":"Авдей","team":"Выборг-Ориентир","bib":"30","status":"OK","place":9,"time":5705},
+{"last":"Драпеза","first":"ДМИТРИЙ","team":"Лично","bib":"344","status":"OK","place":10,"time":5769},
+{"last":"Авров","first":"Алекспандр","team":"Лично","bib":"337","status":"OK","place":11,"time":5974},
+{"last":"Кондрашкин","first":"ИГОРЬ","team":"Лично","bib":"1000","status":"OK","place":12,"time":6848},
+{"last":"Пшеницин","first":"Евений","team":"Лично","bib":"600","status":"OK","place":13,"time":6890},
+{"last":"Пшеницина","first":"Лидия","team":"Лично","bib":"41","status":"OK","place":14,"time":6891},
+{"last":"Киселев","first":"ИГОРЬ","team":"Delta","bib":"708","status":"OK","place":15,"time":7190},
+{"last":"Красовский","first":"ДМИТРИЙ","team":"Лично","bib":"702","status":"OK","place":16,"time":7201},
+{"last":"Пожидаева","first":"Ольга","team":"Холмы","bib":"11","status":"OK","place":17,"time":7256},
+{"last":"Пожидаев","first":"ЮРИЙ","team":"Стрелка","bib":"342","status":"OK","place":18,"time":7554},
+{"last":"Киселев","first":"АРТЕМ","team":"Delta","bib":"707","status":"OK","place":19,"time":7646},
+{"last":"Маркелов","first":"СЕРГЕЙ","team":"Холмы","bib":"338","status":"OK","place":20,"time":7841},
+{"last":"Ерофеевский","first":"ВЛАДИСЛАВ","team":"Лично","bib":"29","status":"OK","place":21,"time":8736},
+{"last":"Аврова","first":"Раиса","team":"Лично","bib":"336","status":"MP"}
+]},
+{"name":"МЖС","results":[
+{"last":"Лавров","first":"ИВАН","team":"Выборг Ориентир Гармония","bib":"38","status":"OK","place":1,"time":2189},
+{"last":"Добрицкая","first":"Елена","team":"Лично","bib":"346","status":"OK","place":2,"time":4053},
+{"last":"Ккзьмин","first":"АЛЕКСАНДР","team":"Лично","bib":"18","status":"OK","place":3,"time":5228},
+{"last":"Смирнова","first":"Ирина","team":"Экран","bib":"341","status":"OK","place":4,"time":5819},
+{"last":"Мотеева","first":"Дарья","team":"Добрый еж","bib":"9","status":"OK","place":5,"time":49863},
+{"last":"Мальцева","first":"Анастасия","team":"КСА","bib":"40","status":"MP"},
+{"last":"Муравьев","first":"ИЛЬЯ","team":"Выборг Ориентир Гармония","bib":"712","status":"MP"},
+{"last":"Охотникова","first":"Кира","team":"Выборг Ориентир Гармония","bib":"37","status":"MP"},
+{"last":"Лахтенберг","first":"Анна","team":"Добрый еж","bib":"13","status":"MP"}
+]},
+{"name":"МЖД","results":[
+{"last":"Кожинов","first":"АНТОН","team":"Лично","bib":"998","status":"OK","place":1,"time":1283},
+{"last":"Лебедев","first":"НИКИТА","team":"Выборг Ориентир Гармония","bib":"706","status":"OK","place":2,"time":2192},
+{"last":"Ефимова","first":"Наталия","team":"Лично","bib":"701","status":"OK","place":3,"time":3227},
+{"last":"Аврова","first":"Мария","team":"Лично","bib":"335","status":"OK","place":4,"time":3446},
+{"last":"Андреева","first":"Вероника","team":"Калинка","bib":"333","status":"OK","place":5,"time":4695},
+{"last":"Михайлова","first":"София","team":"Выборг Ориентир Гармония","bib":"888","status":"OK","place":6,"time":5796},
+{"last":"Светочев","first":"ЯРОСЛАВ","team":"Выборг-Ориентир","bib":"44","status":"MP"},
+{"last":"Лаврешенков","first":"СЕРГЕЙ","team":"Выборг-Ориентир","bib":"22","status":"MP"},
+{"last":"Корныльева","first":"Яна","team":"Выборг-Ориентир","bib":"31","status":"MP"},
+{"last":"Щербинина","first":"Надежда","team":"Выборг-Ориентир","bib":"42","status":"MP"}
+]}
+]}
+]
+}

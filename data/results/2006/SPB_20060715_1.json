@@ -1,0 +1,66 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20060715_1",
+"date":"2006-07-15",
+"endDate":"2006-07-16",
+"name":"Соревнования по Вело-О памяти Бориса Панкратьева",
+"res":[
+{"date":"2006-07-15","source":"https://o-site.spb.ru/_races/06071516/060715.htm","local":"o-site.spb.ru/_races/06071516/060715.htm","date_from":"имя файла","sha256":"eddbfbc83d599c98","parser":"winorient","converter":2,"software":"WinOrient","title":"15 июля 2006 года, пос. Каннельярви",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"Будкин Алексей","team":"Балтийский берег - Ф","bib":"34","rank":"МС","status":"OK","place":1,"time":6276},
+{"name":"Аверин Андрей","year":1978,"team":"Гольфстрим","bib":"23","rank":"МС","status":"OK","place":2,"time":6287},
+{"name":"Здебловский Алексей","year":1973,"team":"СПб MTBO-club","bib":"37","rank":"МС","status":"OK","place":3,"time":6574},
+{"name":"Бондаренко Игорь","year":1968,"team":"СПб MTBO-club","bib":"9","rank":"МС","status":"OK","place":4,"time":6597},
+{"name":"Белов Сергей","year":1978,"team":"Северный ветер","bib":"27","rank":"КМС","status":"OK","place":5,"time":6991},
+{"name":"Голубев Борис","year":1968,"team":"лично","bib":"15","status":"OK","place":6,"time":7481},
+{"name":"Куокканен Андрей","year":1975,"team":"Яркий мир","bib":"35","rank":"МС","status":"OK","place":7,"time":7513},
+{"name":"Кузьмин Василий","year":1986,"team":"Интерспорт","bib":"28","rank":"КМС","status":"OK","place":8,"time":7736},
+{"name":"Колтунов Владимир","year":1974,"team":"СПб MTBO-club","bib":"14","rank":"КМС","status":"OK","place":9,"time":7981},
+{"name":"Едемский Андрей","year":1981,"team":"лично","bib":"22","rank":"КМС","status":"OK","place":10,"time":8050},
+{"name":"Чегаровский Виталий","year":1954,"team":"лично","bib":"29","rank":"МС","status":"OK","place":11,"time":8088},
+{"name":"Григорьев Андрей","year":1976,"team":"agbike.spb.ru","bib":"39","status":"OK","place":12,"time":8171},
+{"name":"Галафеев Андрей","year":1977,"team":"лично","bib":"1","status":"OK","place":13,"time":8438},
+{"name":"Минов Андрей","year":1988,"team":"\"Эверест\" Кировск","bib":"3","rank":"КМС","status":"OK","place":14,"time":8462},
+{"name":"Грушин Сергей","year":1976,"team":"Гольфстрим","bib":"16","rank":"КМС","status":"OK","place":15,"time":8498},
+{"name":"Ширвинский Владимир","year":1964,"team":"лично","bib":"18","status":"OK","place":16,"time":9072},
+{"name":"Михайлов Василий","year":1953,"team":"лично","bib":"25","rank":"МС","status":"OK","place":17,"time":9224},
+{"name":"Тампель Антон","team":"лично","bib":"4","status":"OK","place":18,"time":9760},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"13","rank":"КМС","status":"OK","place":19,"time":10410},
+{"name":"Горбунцов Борис","year":1983,"team":"Балтийский берег - Ф","bib":"38","rank":"I","status":"OK","place":20,"time":12426},
+{"name":"Тарасов Алексей","year":1958,"team":"лично","bib":"10","status":"OK","place":21,"time":13755},
+{"name":"Ходак Игорь","year":1986,"team":"Кувалда","bib":"12","status":"OK","place":22,"time":14730},
+{"name":"Юдин Михаил","year":1985,"team":"лично","bib":"20","status":"OK","place":23,"time":20964},
+{"name":"Красников Сергей","team":"лично","bib":"5","status":"NR"},
+{"name":"Юнусов Салават","year":1963,"team":"лично","bib":"6","status":"NR"},
+{"name":"Переверзин Андрей","team":"лично","bib":"8","status":"NR"},
+{"name":"Красников Павел","team":"лично","bib":"21","status":"NR"},
+{"name":"Морозов Алексей","team":"СПб MTBO-club","bib":"24","rank":"КМС","status":"NR"},
+{"name":"Ильин Алексей","year":1977,"team":"veloroad.spb.ru","bib":"31","status":"NR"},
+{"name":"Романов Валентин","year":1986,"team":"лично","bib":"32","status":"NR"},
+{"name":"Смородин Дмитрий","year":1976,"team":"лично","bib":"36","status":"NR"}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Горбунцова Наталья","year":1983,"team":"Балтийский берег - Ф","bib":"115","rank":"МС","status":"OK","place":1,"time":5402},
+{"name":"Илларионова Екатерина","year":1985,"team":"СПб MTBO-club","bib":"120","rank":"КМС","status":"OK","place":2,"time":5761},
+{"name":"Теперева Алла","year":1980,"team":"Кузьмолово 110%","bib":"105","rank":"КМС","status":"OK","place":3,"time":5864},
+{"name":"Куокканен Екатерина","year":1974,"team":"Яркий мир","bib":"113","rank":"КМС","status":"OK","place":4,"time":6010},
+{"name":"Галитарова Анастасия","year":1983,"team":"Гольфстрим","bib":"110","rank":"КМС","status":"OK","place":5,"time":6130},
+{"name":"Глот Наталья","team":"Гольфстрим","bib":"119","status":"OK","place":6,"time":6481},
+{"name":"Салихова Диана","year":1984,"team":"лично","bib":"112","status":"OK","place":7,"time":6537},
+{"name":"Дмитриева Александра","year":1984,"team":"лично","bib":"108","status":"OK","place":8,"time":8539},
+{"name":"Овчинникова Наталья","year":1978,"team":"лично","bib":"118","status":"OK","place":9,"time":11247},
+{"name":"Тютина Алиса","year":1961,"team":"лично","bib":"106","status":"NR"}
+]},
+{"name":"МЖ-14","results":[
+{"name":"Логвинчук Евгений","year":1992,"team":"СПб MTBO-club","bib":"201","rank":"II","status":"OK","place":1,"time":3221}
+]},
+{"name":"МЖ-новички","results":[
+{"name":"Борисов Михаил","year":1982,"team":"Яркий мир","bib":"103","status":"OK","place":1,"time":3815},
+{"name":"Дмитриева Татьяна","year":1986,"team":"лично","bib":"101","status":"NR"},
+{"name":"Карандина Варвара","year":1990,"team":"Кувалда","bib":"102","status":"NR"}
+]}
+]}
+]
+}

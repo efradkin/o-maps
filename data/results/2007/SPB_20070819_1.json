@@ -1,0 +1,71 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20070819_1",
+"date":"2007-08-19",
+"name":"Чемпионат СЗФО по вело-О, Sprint",
+"split":[
+{"date":"2007-08-19","source":"https://o-site.spb.ru/_races/070819v/070819rs1.htm","local":"o-site.spb.ru/_races/070819v/070819rs1.htm","date_from":"запись","sha256":"4927a19c7e7849d4","parser":"winorient","converter":2,"software":"WinOrient","title":"Открытый Чемпионат Северо-Западного Федерального округа по вело-О, Sprint 19 августа 2007г., г.Всеволожск",
+"classes":[
+{"name":"МЭ","controls":[null,null,null,null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Минов Андрей","year":1988,"team":"Эверест-Кировск ЛО","bib":"26","rank":"КМС","status":"OK","place":1,"time":1150,"splits":[88,164,358,429,479,613,726,809,970,1004,1041,1125]},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"21","rank":"МС","status":"OK","place":2,"time":1207,"splits":[120,212,304,372,421,610,723,818,981,1018,1090,1179]},
+{"name":"Севастьянов Глеб","year":1965,"bib":"37","rank":"МС","status":"NC","time":1241,"splits":[115,198,383,449,494,642,735,822,1012,1049,1099,1210]},
+{"name":"Шелехин Анатолий","year":1967,"bib":"18","rank":"МС","status":"OK","place":3,"time":1265,"splits":[148,232,332,421,548,716,840,917,1060,1096,1156,1241]},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"22","rank":"МС","status":"OK","place":4,"time":1267,"splits":[131,237,348,426,539,706,857,925,1083,1118,1162,1242]},
+{"name":"Едемский Андрей","year":1981,"team":"Яркий Мир","bib":"30","rank":"КМС","status":"OK","place":5,"time":1731,"splits":[152,286,499,577,724,869,1007,1132,1315,1362,1626,1691]},
+{"name":"Лябин Евгений","year":1982,"team":"лично","bib":"34","status":"OK","place":6,"time":1951,"splits":[191,308,447,838,875,1054,1186,1310,1669,1764,1846,1910]},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"31","rank":"КМС","status":"OK","place":7,"time":1971,"splits":[182,399,575,680,771,1004,1217,1360,1569,1713,1806,1905]},
+{"name":"Мишарев Василий","year":1974,"team":"Балтийская Звезда","bib":"13","status":"OK","place":8,"time":2135,"splits":[539,696,961,1051,1139,1335,1535,1660,1871,1929,1991,2104]},
+{"name":"Бондарев Юрий","year":1961,"team":"лично","bib":"28","status":"OK","place":9,"time":2288,"splits":[313,471,694,832,926,1183,1402,1594,1941,2042,2120,2229]}
+]},
+{"name":"ЖЭ","controls":[null,null,null,null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"7","rank":"КМС","status":"OK","place":1,"time":1332,"splits":[121,241,415,490,601,750,922,993,1147,1184,1225,1306]},
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"9","rank":"I","status":"OK","place":2,"time":1667,"splits":[163,299,421,540,606,792,1047,1244,1453,1506,1558,1635]},
+{"name":"Муравник Екатерина","year":1975,"team":"лично","bib":"5","rank":"КМС","status":"OK","place":3,"time":1674,"splits":[155,281,518,628,703,922,1121,1221,1433,1481,1559,1645]},
+{"name":"Гришина Валентина","year":1988,"team":"Эверест-Кировск ЛО","bib":"8","rank":"КМС","status":"OK","place":4,"time":1936,"splits":[471,570,753,900,968,1175,1344,1472,1704,1755,1808,1908]}
+]},
+{"name":"МЖН","controls":[null,null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Клепча Игорь","year":1982,"bib":"32","status":"OK","place":1,"time":1773,"splits":[313,520,673,1066,1182,1316,1469,1576,1662,1742]},
+{"name":"Баталов Григорий","year":1977,"bib":"1","status":"OK","place":2,"time":3084,"splits":[571,960,1078,1730,1856,2120,2468,2842,2905,3049]},
+{"name":"Павлюк Наталья","bib":"3","status":"OK","place":3,"time":3257,"splits":[852,1213,1324,1826,2005,2295,2654,2841,2981,3204]},
+{"name":"Павленко Алексей","year":1982,"bib":"35","status":"OK","place":4,"time":3282,"splits":[422,810,895,2026,2089,2369,2542,2793,2907,3227]}
+]},
+{"name":"МЖ14","controls":[null,null,null,null,null,null,null,null,null],"results":[
+{"name":"Муравник Мария","year":1999,"team":"лично","bib":"4","rank":"IIIю","status":"OK","place":1,"time":4781,"splits":[1312,1643,2307,2479,3452,3812,4287,4487,4737]}
+]}
+]}
+],
+"res":[
+{"date":"2007-08-19","source":"https://o-site.spb.ru/_races/070819v/070819r.htm","local":"o-site.spb.ru/_races/070819v/070819r.htm","date_from":"запись","sha256":"a5a388ed9e8d120d","parser":"winorient","converter":2,"software":"WinOrient","title":"Открытый Чемпионат Северо-Западного Федерального округа по вело-О, Sprint 19 августа 2007г., г.Всеволожск",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"Минов Андрей","year":1988,"team":"Эверест-Кировск ЛО","bib":"26","rank":"КМС","status":"OK","place":1,"time":1150},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"21","rank":"МС","status":"OK","place":2,"time":1207},
+{"name":"Севастьянов Глеб","year":1965,"bib":"37","rank":"МС","status":"NC","time":1241},
+{"name":"Шелехин Анатолий","year":1967,"bib":"18","rank":"МС","status":"OK","place":3,"time":1265},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"22","rank":"МС","status":"OK","place":4,"time":1267},
+{"name":"Едемский Андрей","year":1981,"team":"Яркий Мир","bib":"30","rank":"КМС","status":"OK","place":5,"time":1731},
+{"name":"Лябин Евгений","year":1982,"team":"лично","bib":"34","status":"OK","place":6,"time":1951},
+{"name":"Калмыков Алексей","year":1967,"team":"Азимут","bib":"31","rank":"КМС","status":"OK","place":7,"time":1971},
+{"name":"Мишарев Василий","year":1974,"team":"Балтийская Звезда","bib":"13","status":"OK","place":8,"time":2135},
+{"name":"Бондарев Юрий","year":1961,"team":"лично","bib":"28","status":"OK","place":9,"time":2288}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"7","rank":"КМС","status":"OK","place":1,"time":1332},
+{"name":"Ильина Виктория","year":1979,"team":"MTBO SPb Club","bib":"9","rank":"I","status":"OK","place":2,"time":1667},
+{"name":"Муравник Екатерина","year":1975,"team":"лично","bib":"5","rank":"КМС","status":"OK","place":3,"time":1674},
+{"name":"Гришина Валентина","year":1988,"team":"Эверест-Кировск ЛО","bib":"8","rank":"КМС","status":"OK","place":4,"time":1936}
+]},
+{"name":"МЖН","results":[
+{"name":"Клепча Игорь","year":1982,"bib":"32","status":"OK","place":1,"time":1773},
+{"name":"Баталов Григорий","year":1977,"bib":"1","status":"OK","place":2,"time":3084},
+{"name":"Павлюк Наталья","bib":"3","status":"OK","place":3,"time":3257},
+{"name":"Павленко Алексей","year":1982,"bib":"35","status":"OK","place":4,"time":3282}
+]},
+{"name":"МЖ14","results":[
+{"name":"Муравник Мария","year":1999,"team":"лично","bib":"4","rank":"IIIю","status":"OK","place":1,"time":4781}
+]}
+]}
+]
+}

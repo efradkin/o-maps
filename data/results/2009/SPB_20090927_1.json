@@ -1,0 +1,45 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20090927_1",
+"date":"2009-09-27",
+"name":"Гонка «Ориентировщиков»",
+"res":[
+{"date":"2009-09-27","source":"https://o-site.spb.ru/_races/090927kk/090927_res.htm","local":"o-site.spb.ru/_races/090927kk/090927_res.htm","date_from":"запись","sha256":"a100287ee6f0f342","parser":"winorient","converter":2,"software":"WinOrient","title":"Гонка ориентировщиков 27 сентября 2009г, пос.Комарово ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"М21, 6.000 км","results":[
+{"name":"Галафеев Андрей","year":1977,"team":"Bonan-Zanon","bib":"7","status":"OK","place":1,"time":4781},
+{"name":"Лалин Григорий","year":1965,"bib":"14","status":"OK","place":2,"time":5167},
+{"name":"Степанов Антон","year":1981,"team":"XCnews.ru","bib":"2","status":"OK","place":3,"time":5539},
+{"name":"Родионов Дмитрий","year":1975,"bib":"16","status":"OK","place":4,"time":5586},
+{"name":"Немецкий Константин","year":1982,"team":"Fast-Bike","bib":"10","status":"OK","place":5,"time":5719},
+{"name":"Пономарев Денис","year":1985,"bib":"15","status":"OK","place":6,"time":5829},
+{"name":"Поляков Виктор","year":1980,"team":"ПС \"ФГУП\"ГИ ВНИПИЭТ\"","bib":"6","status":"OK","place":7,"time":4820,"invalid":"место 7 при результате лучше, чем у предыдущего"},
+{"name":"Пакконен Антон","year":1983,"bib":"12","status":"OK","place":8,"time":4884},
+{"name":"Осипов Игорь","year":1983,"bib":"3","status":"OK","place":9,"time":5012},
+{"name":"Васильев Кирилл","year":1982,"bib":"5","status":"OK","place":10,"time":5044},
+{"name":"Клепча Игорь","year":1982,"bib":"8","status":"OK","place":11,"time":5357},
+{"name":"Воробьев Алексей","year":1983,"bib":"17","status":"OK","place":12,"time":5657},
+{"name":"Артёмов Юрий","year":1990,"bib":"1","status":"OK","place":13,"time":5872},
+{"name":"Захаров Артем","year":1980,"bib":"13","status":"OK","place":14,"time":6515},
+{"name":"Румянцев Денис","year":1989,"team":"Гольфстрим","bib":"4","status":"OK","place":15,"time":6830}
+]},
+{"name":"МН, 6.000 км","results":[
+{"name":"Королев Антон","year":1980,"bib":"42","status":"OK","place":1,"time":7025},
+{"name":"Бабкин Евгений","year":1990,"bib":"41","status":"OK","place":2,"time":7203}
+]},
+{"name":"Ж21, 6.000 км","results":[
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"35","status":"OK","place":1,"time":4795},
+{"name":"Кобозева Екатерина","year":1985,"team":"Балтийская Звезда","bib":"33","status":"OK","place":2,"time":6198},
+{"name":"Захарова Екатерина","year":1981,"bib":"37","status":"OK","place":3,"time":2232,"invalid":"место 3 при результате лучше, чем у предыдущего"}
+]},
+{"name":"М35, 6.000 км","results":[
+{"name":"Федоров Тарас","year":1973,"bib":"24","status":"OK","place":1,"time":5515},
+{"name":"Плеханов Михаил","year":1969,"team":"Атлантик-Челлендж","bib":"21","status":"OK","place":2,"time":6710},
+{"name":"Румянцев Юрий","year":1963,"team":"Красное Село-ЗМЗ","bib":"23","status":"OK","place":3,"time":6870},
+{"name":"Калмыков Алексей","year":1967,"bib":"25","status":"OK","place":4,"time":7068},
+{"name":"Кронин Григорий","year":1974,"bib":"22","status":"OK","place":5,"time":5203,"invalid":"место 5 при результате лучше, чем у предыдущего"}
+]}
+]}
+]
+}

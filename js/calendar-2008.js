@@ -18,6 +18,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/080109/080108_splits.htm',
             'https://o-site.spb.ru/_races/080109/080109_splits.htm'
         ],
+        starters: {'2008-01-06': 348, '2008-01-08': 349, '2008-01-09': 300},
+        finishers: {'2008-01-06': 278, '2008-01-08': 319, '2008-01-09': 291},
         info: '5 января 2008г Лыжная гонка – маркированная трасса, 40 мин. 6 января 2008г Лыжная гонка – средняя, 35 мин. 7 января 2008г Лыжная гонка – классика, 50 мин. 9 января 2007г Лыжная гонка – спринт, 15 мин.',
         o_site: '080109',
         bulletin: 'https://o-site.spb.ru/_races/080109/080109_info2.htm',
@@ -51,6 +53,8 @@ let events2008 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/080120_VV/080120_res.htm',
         split: 'https://o-site.spb.ru/_races/080120_VV/080120_split.htm',
+        starters: 343,
+        finishers: 268,
         fmt: 'средняя дистанция, заданное направление',
         start: 'VSEV_VESTI',
         o_site: '080120_VV'
@@ -149,6 +153,8 @@ let events2008 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/080225_spr/080225_res.htm', 'https://o-site.spb.ru/_races/080225_spr/080225_summ.xls'],
         split: 'https://o-site.spb.ru/_races/080225_spr/080225_splits.htm',
+        starters: 451,
+        finishers: 420,
         info: '49-ый открытый Чемпионат и Первенство Санкт-Петербурга по спортивному ориентированию на лыжах.',
         o_site: '080225_spr',
         bulletin: 'https://o-site.spb.ru/_races/080223/08022325_info.htm'
@@ -161,6 +167,8 @@ let events2008 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/080225_spr/080225_res.htm',
         split: 'https://o-site.spb.ru/_races/080225_spr/080225_splits.htm',
+        starters: 451,
+        finishers: 420,
         o_site: '080225',
         bulletin: 'https://o-site.spb.ru/_races/080223/08022325_info.htm'
     },
@@ -185,6 +193,8 @@ let events2008 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/08030910/080309_res.htm', 'https://o-site.spb.ru/_races/08030910/080310_res.htm'],
         split: 'https://o-site.spb.ru/_races/08030910/080310_splits.htm',
+        starters: {'2008-03-09': 94, '2008-03-10': 87},
+        finishers: {'2008-03-09': 88, '2008-03-10': 73},
         info: '9 марта – маркированная трасса с электронным начислением штрафа. Начало в 15.00. 10 марта – масс-старт – заданное направление на лыжах. Начало в 12.00.',
         o_site: '08030910',
         endDate: '2008-03-10'
@@ -216,7 +226,9 @@ let events2008 = [
         name: 'Весенний Кубок 110%, 1 этап',
         start: 'CUP_110',
         o_site: '0804_cup110',
-        split: 'https://o-site.spb.ru/_races/0804_cup110/080410_res.htm'
+        split: 'https://o-site.spb.ru/_races/0804_cup110/080410_res.htm',
+        starters: 128,
+        finishers: 116
     },
     {
         id: 'SPB_20080412_1',
@@ -227,6 +239,8 @@ let events2008 = [
         start: 'SOSNOVOBORSKY_DUNY',
         res: ['https://o-site.spb.ru/_races/04081213/080412_res.htm', 'https://o-site.spb.ru/_races/04081213/080413_res.htm'],
         split: ['https://o-site.spb.ru/_races/04081213/080412_splits.htm', 'https://o-site.spb.ru/_races/04081213/080413_splits.htm'],
+        starters: 568,
+        finishers: 497,
         info: 'Традиционные соревнования, открывающие летний сезон',
         o_site: '04081213',
         bulletin: 'https://o-site.spb.ru/_races/04081213/08041213_info2.htm'
@@ -239,6 +253,8 @@ let events2008 = [
         name: 'Ультра СПб, 1 этап',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/08041213_U/080413_res.htm',
+        starters: 24,
+        finishers: 15,
         info: '1 этап кубка клуба "Ультра СПб" по ориентированию на велосипедах',
         o_site: '08041213_U',
         bulletin: 'https://o-site.spb.ru/_races/08041213_U/08041213_u_info.htm',
@@ -251,7 +267,9 @@ let events2008 = [
         name: 'Весенний Кубок 110%, 2 этап',
         start: 'CUP_110',
         o_site: '0804_cup110',
-        split: 'https://o-site.spb.ru/_races/0804_cup110/080417_res.htm'
+        split: 'https://o-site.spb.ru/_races/0804_cup110/080417_res.htm',
+        starters: 132,
+        finishers: 108
     },
     {
         id: 'SPB_20080419_1',
@@ -265,6 +283,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/08041920/080420_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/08041920/080419_splits.htm', 'https://o-site.spb.ru/_races/08041920/080420_splits.htm'],
+        starters: {'2008-04-19': 408, '2008-04-20': 603},
+        finishers: {'2008-04-19': 364, '2008-04-20': 552},
         info: 'Летнее первенство Санкт-Петербурга по спортивному ориентированию бегом среди обучающихся',
         fmt: '19 апреля - ЗН (спринт)',
         o_site: '08041920',
@@ -280,6 +300,8 @@ let events2008 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/080420/080420mtb_res.htm',
         split: 'https://o-site.spb.ru/_races/080420/080420mtb_split.htm',
+        starters: 24,
+        finishers: 24,
         o_site: '080420'
     },
     {
@@ -289,7 +311,9 @@ let events2008 = [
         name: 'Весенний Кубок 110%, 3 этап',
         start: 'CUP_110',
         o_site: '0804_cup110',
-        split: 'https://o-site.spb.ru/_races/0804_cup110/080422_res.htm'
+        split: 'https://o-site.spb.ru/_races/0804_cup110/080422_res.htm',
+        starters: 104,
+        finishers: 88
     },
     {
         id: 'SPB_20080426_1',
@@ -351,6 +375,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/08050103/080502_luga_splits.htm',
             'https://o-site.spb.ru/_races/08050103/080503_luga_splits.htm'
         ],
+        starters: {'2008-05-01': 473, '2008-05-02': 476, '2008-05-03': 421},
+        finishers: {'2008-05-01': 434, '2008-05-02': 435, '2008-05-03': 408},
         info: 'ЧЕМПИОНАТ И ПЕРВЕНСТВО ЛЕНИНГРАДСКОЙ ОБЛАСТИ, ОТКРЫТЫЙ КУБОК СЗФО',
         o_site: '08050103',
         bulletin: 'https://o-site.spb.ru/_races/08050103/08050103_info.htm',
@@ -375,6 +401,8 @@ let events2008 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/080510_mtbo/080510_rez.htm',
         split: 'https://o-site.spb.ru/_races/080510_mtbo/080510_spl.htm',
+        starters: 21,
+        finishers: 21,
         info: 'Кубок СПб по велоориентированию. Классическая дистанция в заданном направлении.',
         o_site: '080510_mtbo',
         bulletin: 'https://o-site.spb.ru/_races/080510_mtbo/080510_info.htm',
@@ -387,6 +415,8 @@ let events2008 = [
         name: 'Памяти Василия Курочкина',
         res: 'https://o-site.spb.ru/_races/080510/080510_res.htm',
         split: 'https://o-site.spb.ru/_races/080510/080510_split.htm',
+        starters: 73,
+        finishers: 69,
         o_site: '080510'
     },
     {
@@ -409,7 +439,9 @@ let events2008 = [
         name: 'Весенний Кубок 110%, 4 этап',
         start: 'CUP_110',
         o_site: '0804_cup110',
-        split: 'https://o-site.spb.ru/_races/0804_cup110/080515_res.htm'
+        split: 'https://o-site.spb.ru/_races/0804_cup110/080515_res.htm',
+        starters: 79,
+        finishers: 65
     },
     {
         id: 'SPB_20080517_1',
@@ -492,6 +524,8 @@ let events2008 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/080524/080524_res.htm', 'https://o-site.spb.ru/_races/080524/spb240508.htm'],
         split: 'https://o-site.spb.ru/_races/080524/080524_split.zip',
+        starters: 534,
+        finishers: 487,
         info: 'Юбилейный, 50-й Чемпионат Санкт-Петербурга!!!',
         o_site: '080524',
         bulletin: 'http://www.o-site.spb.ru/_races/080525/08052425_info2.htm',
@@ -518,6 +552,8 @@ let events2008 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2008-1/bikeadventure08map.gif'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2008-1/ba2008s.html',
+        starters: 139,
+        finishers: 139,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=18',
     },
     {
@@ -528,6 +564,8 @@ let events2008 = [
         start: 'SPB_CHAMP',
         res: ['https://o-site.spb.ru/_races/080525/080525_res.htm', 'https://o-site.spb.ru/_races/080525/spb250508.htm'],
         split: 'https://o-site.spb.ru/_races/080525/080525_splits.zip',
+        starters: 736,
+        finishers: 575,
         info: 'Юбилейный, 50-й Чемпионат Санкт-Петербурга!!!',
         o_site: '080525'
     },
@@ -538,7 +576,9 @@ let events2008 = [
         name: 'Весенний Кубок 110%, 7 этап',
         start: 'CUP_110',
         o_site: '0804_cup110',
-        split: 'https://o-site.spb.ru/_races/0804_cup110/080529_res.htm'
+        split: 'https://o-site.spb.ru/_races/0804_cup110/080529_res.htm',
+        starters: 91,
+        finishers: 77
     },
     {
         id: 'SPB_20080531_1',
@@ -548,6 +588,8 @@ let events2008 = [
         name: 'креОстарт-2',
         res: 'https://o-site.spb.ru/_races/080419/080531_res.htm',
         split: 'https://o-site.spb.ru/_races/080419/080531_prints.zip',
+        starters: 58,
+        finishers: 58,
         info: 'Открытая техническая тренировка с электронной отметкой На тренировке будет предложена программа О-Mix. В одном старте будет содержаться несколько видов ориентирования, технических задач и иных вариантов нагрузки, типичной для спортивного ориентирования.',
         o_site: '080419',
         bulletin: 'http://docs.google.com/Doc?id=d8q4mwg_19jqwvdds',
@@ -582,6 +624,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/080601/Cup_rating4.zip'
         ],
         split: 'https://o-site.spb.ru/_races/080601/080601_split.htm',
+        starters: 486,
+        finishers: 464,
         info: 'Юбилейный, 50-й Чемпионат Санкт-Петербурга!!!',
         o_site: '080601',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#5'
@@ -594,6 +638,8 @@ let events2008 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/080608/080608_res.htm',
         split: 'https://o-site.spb.ru/_races/080608/080608_splits.htm',
+        starters: 317,
+        finishers: 317,
         info: 'Юбилейный, 50-й Чемпионат Санкт-Петербурга!!!',
         o_site: '080608',
         bulletin: 'https://o-site.spb.ru/_races/080608/080608_info3.htm'
@@ -644,6 +690,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/08061516/08061516_summ.htm'
         ],
         split: 'https://o-site.spb.ru/_races/08061516/08061516_1_splits.htm',
+        starters: 175,
+        finishers: 163,
         o_site: '08061516',
         bulletin: 'https://o-site.spb.ru/_races/08061516/08061516_info.htm',
         endDate: '2008-06-16'
@@ -724,6 +772,8 @@ let events2008 = [
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/080720/080720_mtbo_rez.htm',
         split: 'https://o-site.spb.ru/_races/080720/080720_mtbo_spl.htm',
+        starters: 24,
+        finishers: 24,
         photo: 'http://photofile.ru/users/jb7/3595092/',
         o_site: '080720',
         maps: [
@@ -797,6 +847,8 @@ let events2008 = [
         type: 'VELO',
         res: ['https://o-site.spb.ru/_races/08081617/rez16.htm', 'https://o-site.spb.ru/_races/08081617/rez17.htm'],
         split: ['https://o-site.spb.ru/_races/08081617/Split16.htm', 'https://o-site.spb.ru/_races/08081617/Split17.htm'],
+        starters: {'2008-08-16': 37, '2008-08-17': 41},
+        finishers: {'2008-08-16': 37, '2008-08-17': 41},
         o_site: '08081617'
     },
     {
@@ -810,6 +862,8 @@ let events2008 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/08082224/080824_res.htm',
         split: 'https://o-site.spb.ru/_races/08082224/080824_splits.htm',
+        starters: 96,
+        finishers: 94,
         o_site: '08082224'
     },
     {
@@ -870,6 +924,8 @@ let events2008 = [
         name: 'Открытое первенство КСО «Азимут»',
         res: 'https://o-site.spb.ru/_races/080913/080913_res.rtf',
         split: 'https://o-site.spb.ru/_races/080913/080913_splits.rtf',
+        starters: 134,
+        finishers: 126,
         logo: 'azimut.gif',
         o_site: '080913',
         bulletin: 'https://o-site.spb.ru/_races/080913/080913_info.htm'
@@ -886,6 +942,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/080914/080914_res_champ.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/080914/080914_splits.htm',
+        starters: 466,
+        finishers: 379,
         o_site: '080914',
         map: 'koloskovo_1998'
     },
@@ -921,6 +979,8 @@ let events2008 = [
         name: 'Кубок Дворца',
         o_site: '080921',
         split: 'https://o-site.spb.ru/_races/080921/080921_res.htm',
+        starters: 372,
+        finishers: 372,
         map: 'pukhtolova_gora_2009'
     },
     {
@@ -940,6 +1000,8 @@ let events2008 = [
         name: 'Надежды Европы',
         res: 'https://o-site.spb.ru/_races/08092729/080928_res.htm',
         split: 'https://o-site.spb.ru/_races/08092729/080928_splits.htm',
+        starters: 459,
+        finishers: 410,
         photo: 'http://o-site.spb.ru/gallery.php?id=gallery71',
         start: 'EUROPEAN_HOPE',
         o_site: '08092729',
@@ -975,7 +1037,9 @@ let events2008 = [
         place: 'Кавголово',
         start: 'CUP_110',
         o_site: '081120',
-        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_1_res.htm'
+        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_1_res.htm',
+        starters: 83,
+        finishers: 66
     },
     {
         id: 'SPB_20081004_1',
@@ -992,6 +1056,8 @@ let events2008 = [
         name: 'Первенство ВУЗов',
         res: 'https://o-site.spb.ru/_races/081004/081004_VUZ.htm',
         split: ['https://o-site.spb.ru/_races/081004/081004_splits.htm', 'https://o-site.spb.ru/_races/081004/081004_prints.htm'],
+        starters: 192,
+        finishers: 170,
         o_site: '081004'
     },
     {
@@ -1012,7 +1078,9 @@ let events2008 = [
         name: 'Ночной Кубок 110%, 2 этап',
         start: 'CUP_110',
         o_site: '081120',
-        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_2_res.htm'
+        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_2_res.htm',
+        starters: 96,
+        finishers: 93
     },
     {
         id: 'SPB_20081011_1',
@@ -1022,6 +1090,8 @@ let events2008 = [
         name: 'XXXVII Соревнования по ночному ориентированию памяти А. Окинчица',
         res: ['https://o-site.spb.ru/_races/08101112/08101112_res.htm', 'https://o-site.spb.ru/_races/08101112/08101112_res.zip'],
         split: 'https://o-site.spb.ru/_races/08101112/08101112_splits.zip',
+        starters: 1293,
+        finishers: 940,
         start: 'OKINCHITSA',
         o_site: '08101112',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#12'
@@ -1033,6 +1103,8 @@ let events2008 = [
         name: 'Золотая Осень',
         res: ['https://o-site.spb.ru/_races/08101819/081018_res.htm', 'https://o-site.spb.ru/_races/08101819/081019_res.htm'],
         split: 'https://o-site.spb.ru/_races/08101819/08101819_split.zip',
+        starters: {'2008-10-18': 259, '2008-10-19': 119},
+        finishers: {'2008-10-18': 234, '2008-10-19': 95},
         owner: 'VYBORG',
         o_site: '08101819',
         bulletin: 'http://www.orientirclub.ucoz.ru/',
@@ -1064,7 +1136,9 @@ let events2008 = [
         name: 'Ночной Кубок 110%, 3 этап',
         start: 'CUP_110',
         o_site: '081120',
-        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_3_res.htm'
+        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_3_res.htm',
+        starters: 74,
+        finishers: 60
     },
     {
         id: 'SPB_20081025_1',
@@ -1072,6 +1146,8 @@ let events2008 = [
         place: 'Комарово',
         name: 'Ночные эстафеты',
         res: 'https://o-site.spb.ru/_races/081025/081025_res.htm',
+        starters: 85,
+        finishers: 85,
         o_site: '081025',
         bulletin: 'https://o-site.spb.ru/_races/081025/081025_info1.htm'
     },
@@ -1089,6 +1165,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/08102526/SPb-Cup_rating_personal.zip'
         ],
         split: ['https://o-site.spb.ru/_races/08102526/081025_split.zip', 'https://o-site.spb.ru/_races/08102526/081026_split.zip'],
+        starters: {'2008-10-25': 255, '2008-10-26': 614},
+        finishers: {'2008-10-25': 239, '2008-10-26': 589},
         o_site: '08102526',
         map: 'voejkovo_2009',
         maps: ['./original_maps/starts/other/voejkovo_2008_10_25_omaps.webp','./original_maps/starts/other/voejkovo_2008_10_26_omaps.webp']
@@ -1111,6 +1189,8 @@ let events2008 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2008-2/bal08_a3.jpg'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2008-2/bal2008s.html',
+        starters: 151,
+        finishers: 149,
         photo: [
             'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=13',
             'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=11'
@@ -1125,6 +1205,8 @@ let events2008 = [
         info: '5-ти этапные соревнования',
         o_site: '090419_VT',
         split: 'https://o-site.spb.ru/_races/090419_VT/081130_res.htm',
+        starters: 129,
+        finishers: 103,
         map: 'proba_2008'
     },
     {
@@ -1154,6 +1236,8 @@ let events2008 = [
         name: 'Кубок Ладоги, 1 этап',
         res: 'https://o-site.spb.ru/_races/081104/081104_res.htm',
         split: 'https://o-site.spb.ru/_races/081104/081104_split.zip',
+        starters: 315,
+        finishers: 290,
         o_site: '081104',
         bulletin: 'https://o-site.spb.ru/_races/081104/081104_info.pdf'
     },
@@ -1163,7 +1247,9 @@ let events2008 = [
         name: 'Ночной Кубок 110%, 4 этап',
         start: 'CUP_110',
         o_site: '081120',
-        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_4_res.htm'
+        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_4_res.htm',
+        starters: 44,
+        finishers: 36
     },
     {
         id: 'SPB_20081116_1',
@@ -1191,7 +1277,9 @@ let events2008 = [
         name: 'Ночной Кубок 110%, 5 этап',
         start: 'CUP_110',
         o_site: '081120',
-        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_5_res.htm'
+        split: 'http://o-site.spb.ru/_races/081120/ncup110_08_5_res.htm',
+        starters: 50,
+        finishers: 42
     },
     {
         id: 'SPB_20081123_1',
@@ -1219,6 +1307,8 @@ let events2008 = [
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/081129/081129_res.htm',
         split: ['https://o-site.spb.ru/_races/081129/081129_split.htm', 'https://o-site.spb.ru/_races/081129/081129_split.zip'],
+        starters: 144,
+        finishers: 144,
         photo: 'http://foto.mail.ru/list/har1nka/1',
         start: 'GORNY_CROSS',
         o_site: '081129',
@@ -1256,6 +1346,8 @@ let events2008 = [
         start: 'VSEVOLOZHSK_WAY',
         o_site: '081223',
         split: 'https://www.o-site.spb.ru/_races/090419_VT/081130_res.htm',
+        starters: 129,
+        finishers: 103,
         map: 'proba_2008'
     },
     {
@@ -1266,6 +1358,8 @@ let events2008 = [
         start: 'SNOW_WAY',
         res: 'https://o-site.spb.ru/_races/081207/081207_res.pdf',
         split: 'https://o-site.spb.ru/_races/081207/081207_split.zip',
+        starters: 1156,
+        finishers: 1013,
         o_site: '081207',
         bulletin: 'https://o-site.spb.ru/_races/081207/081207_info2.htm'
     },
@@ -1277,6 +1371,8 @@ let events2008 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/081214/081214_res2.htm',
         split: 'https://o-site.spb.ru/_races/081214/081214_res.htm',
+        starters: 135,
+        finishers: 96,
         info: 'Открытая тренировка',
         o_site: '081214',
         maps: [
@@ -1312,6 +1408,8 @@ let events2008 = [
         start: 'VSEVOLOZHSK_WAY',
         o_site: '081223',
         split: 'https://o-site.spb.ru/_races/081223/081221_res.htm',
+        starters: 114,
+        finishers: 94,
         map: 'morozova_2013'
     },
     {
@@ -1330,6 +1428,8 @@ let events2008 = [
         name: 'Новогодняя Эстафета',
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/081227/081227_res.htm', 'https://o-site.spb.ru/_races/081227/081228_res.htm'],
+        starters: {'2008-12-27': 84, '2008-12-28': 72},
+        finishers: {'2008-12-27': 82, '2008-12-28': 59},
         info: 'В рамках Новогоднего тура пройдут 2 соревновательных дня: Классическая Новогодняя Эстафета и Комическая Несерьёзная Эстафета «Приколки для друзей»',
         o_site: '081227',
         bulletin: 'http://www.markir.spb.ru/day2_2009.html',

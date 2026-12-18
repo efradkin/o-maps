@@ -1,0 +1,112 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20170723_1",
+"date":"2017-07-23",
+"name":"Перспектива, 2 этап",
+"res":[
+{"date":"2017-07-23","source":"https://o-site.spb.ru/_races/170723/170723_res.htm","local":"o-site.spb.ru/_races/170723/170723_res.htm","date_from":"запись","sha256":"02e71f2a5844bba2","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива 2017. 2й этап,выбор, 23.07.2017. Протокол результатов.",
+"classes":[
+{"name":"М12","results":[
+{"last":"ИВАНОВ","first":"КИРИЛЛ","year":2006,"team":"КАЛИНКА ИВС","bib":"128","rank":"1ю","status":"OK","place":1,"time":2024},
+{"last":"ВАСИЛЬЕВ","first":"ДМИТРИЙ","year":2005,"team":"Охта","bib":"112","status":"OK","place":2,"time":2409},
+{"last":"СТЕЦЮК","first":"МАКСИМ","year":2006,"team":"Петровское","bib":"150","rank":"3ю","status":"OK","place":3,"time":2651},
+{"last":"БОНДАРЕНКО","first":"ДИМА","bib":"172","status":"OK","place":4,"time":2723},
+{"last":"НОВИК","first":"НИКИТА","year":2006,"team":"Петровское","bib":"142","rank":"3ю","status":"OK","place":5,"time":5902},
+{"last":"ВЕРИН","first":"ДАНИИЛ","year":2005,"team":"Петровское","bib":"115","rank":"2ю","status":"OK","place":6,"time":1793,"invalid":"место 6 при результате лучше, чем у предыдущего"},
+{"last":"ДАНИЛОВ","first":"АРКАДИЙ","year":2006,"team":"Петровское","bib":"124","status":"OK","place":7,"time":1854}
+]},
+{"name":"М14","results":[
+{"last":"ИВАНОВ","first":"АНДРЕЙ","year":2004,"team":"Петровское","bib":"127","rank":"3ю","status":"OK","place":1,"time":3723}
+]},
+{"name":"М16","results":[
+{"last":"АХМЕТЖАНОВ","first":"РЕНАТ","year":2001,"team":"СЕСТРОРЕЦК СДЮСШОР","bib":"107","rank":"1р","status":"OK","place":1,"time":2856},
+{"last":"БАТОВ","first":"ЕГОР","year":2001,"team":"СЕСТРОРЕЦК СДЮСШОР","bib":"108","rank":"1р","status":"OK","place":2,"time":2919}
+]},
+{"name":"М18","results":[
+{"last":"КУЗЬМЕНКО","first":"ВАДИМ","year":2000,"team":"Гольфстрим СДЮСШОР№2","bib":"131","rank":"1р","status":"OK","place":1,"time":2600},
+{"last":"ФЕДОРОВ","first":"АНТОН","year":1999,"team":"Гольфстрим СДЮСШОР№2","bib":"153","rank":"1р","status":"OK","place":2,"time":2713},
+{"last":"СИВАЧУК","first":"РОМАН","year":2000,"team":"СЕСТРОРЕЦК СДЮСШОР","bib":"149","rank":"кмс","status":"OK","place":3,"time":2827},
+{"last":"ФОМИН","first":"ТИМОФЕЙ","year":1999,"team":"Балтийский Берег - ОЕ","bib":"155","status":"OK","place":4,"time":5070},
+{"last":"ГЛАЦКОВ","first":"ВИКТОР","year":1999,"team":"ВИФК","bib":"117","rank":"кмс","status":"OK","place":5,"time":5256}
+]},
+{"name":"МЭ","results":[
+{"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","year":1992,"team":"Гольфстрим СДЮСШОР№2","bib":"110","rank":"мс","status":"OK","place":1,"time":2703},
+{"last":"ШМАРОВ","first":"ИВАН","year":1998,"team":"СЕСТРОРЕЦК СДЮСШОР","bib":"162","rank":"кмс","status":"OK","place":2,"time":2919},
+{"last":"СИЛАНТЬЕВ","first":"КОНСТАНТИН","bib":"171","status":"OK","place":3,"time":3274},
+{"last":"РУСАКОВ","first":"СЕРГЕЙ","year":1988,"team":"Азимут","bib":"147","rank":"1р","status":"OK","place":4,"time":3287},
+{"last":"ГОРИН","first":"АНТОН","year":1985,"team":"M.D.","bib":"120","rank":"1р","status":"OK","place":5,"time":3533},
+{"last":"ПОЛУБОЯРИНОВ","first":"АНТОН","bib":"166","status":"OK","place":6,"time":4076},
+{"last":"КАЛИНИН","first":"ЕВГЕНИЙ","year":1983,"team":"VL Team","bib":"130","status":"OK","place":7,"time":4206},
+{"last":"ЕРЕМИН","first":"СЕРГЕЙ","bib":"169","status":"OK","place":8,"time":4332},
+{"last":"МАРКОВ","first":"АЛЕКСЕЙ","year":1987,"team":"ЭПС","bib":"134","status":"OK","place":9,"time":7382}
+]},
+{"name":"М40","results":[
+{"last":"ФЕДОРОВ","first":"ИГОРЬ","year":1968,"team":"Гольфстрим СДЮСШОР№2","bib":"152","rank":"1р","status":"OK","place":1,"time":3198},
+{"last":"МОСЕЙЧУК","first":"ПАВЕЛ","year":1976,"team":"лично","bib":"138","status":"OK","place":2,"time":3425},
+{"last":"ИВАНОВ","first":"АЛЕКСАНДР","year":1974,"team":"КАЛИНКА ИВС","bib":"126","status":"OK","place":3,"time":4028},
+{"last":"КУТУЗОВ","first":"АНДРЕЙ","year":1976,"team":"ИЖОРА","bib":"132","status":"OK","place":4,"time":4307},
+{"last":"СОЛОВЬЕВ","first":"ВЛАДИМИР","year":1974,"team":"ЛИЧНО","bib":"105","status":"OK","place":5,"time":5028},
+{"last":"БЕСХОХЛОВ","first":"ДМИТРИЙ","bib":"170","status":"OK","place":6,"time":5528},
+{"last":"ШЕЯНОВ","first":"ЕВГЕНИЙ","year":1973,"team":"SRD SK","bib":"161","rank":"2р","status":"OK","place":7,"time":5767},
+{"last":"НЕСМЕЯНОВ","first":"АНДРЕЙ","year":1971,"team":"Несмеяновы","bib":"140","status":"OK","place":8,"time":6495}
+]},
+{"name":"М50","results":[
+{"last":"ВОЛЬКЕНШТЕЙН","first":"ФЕДОР","year":1965,"team":"Н-2017","bib":"116","status":"OK","place":1,"time":3076},
+{"last":"ГОРОДИЛОВ","first":"СЕРГЕЙ","year":1962,"team":"ВЫБОРГ-ОРИЕНТИР-2","bib":"121","rank":"1р","status":"OK","place":2,"time":3434},
+{"last":"АКСЁНОВ","first":"СЕРГЕЙ","year":1960,"team":"Аксёнов Сергей","bib":"102","status":"OK","place":3,"time":3702}
+]},
+{"name":"М60","results":[
+{"last":"ШАДРИН","first":"ВЛАДИМИР","year":1953,"team":"Лично","bib":"158","status":"OK","place":1,"time":3905}
+]},
+{"name":"Ж12","results":[
+{"last":"АГУРЕЕВА","first":"АНТОНИНА","year":2005,"team":"Гольфстрим СДЮСШОР№2","bib":"101","rank":"3ю","status":"OK","place":1,"time":2414},
+{"last":"ГЛУХАРЕВА","first":"СВЕТА","year":2006,"team":"Гольфстрим СДЮСШОР№2","bib":"119","rank":"3ю","status":"OK","place":2,"time":2538},
+{"last":"СТЕЦЮК","first":"АННА","year":2006,"team":"Петровское","bib":"151","status":"OK","place":3,"time":1730,"invalid":"место 3 при результате лучше, чем у предыдущего"},
+{"last":"НОВИКОВА","first":"АЛИНА","year":2005,"team":"Петровское","bib":"143","rank":"3ю","status":"OK","place":4,"time":2382}
+]},
+{"name":"Ж14","results":[
+{"last":"КУТУЗОВА","first":"ЕЛЕНА","year":2003,"team":"ИЖОРА","bib":"133","status":"OK","place":1,"time":3650}
+]},
+{"name":"Ж16","results":[
+{"last":"РТИЩЕВА","first":"АННА","year":2001,"team":"ИЖОРА","bib":"146","status":"OK","place":1,"time":3438},
+{"last":"АМБРОСОВСКАЯ","first":"АНАСТАСИЯ","year":2001,"team":"Балтийский Берег - ОЕ","bib":"104","rank":"2р","status":"OK","place":2,"time":3905}
+]},
+{"name":"Ж18","results":[
+{"last":"МИНЕЕВА","first":"ЕВГЕНИЯ","year":1999,"team":"ИЖОРА","bib":"135","status":"OK","place":1,"time":4565}
+]},
+{"name":"ЖЭ","results":[
+{"last":"ИЛЛАРИОНОВА","first":"ЕКАТЕРИНА","year":1983,"bib":"165","status":"OK","place":1,"time":3380},
+{"last":"ПЕТРУШКО","first":"МАРИЯ","year":1995,"team":"Кириши-Молодость","bib":"144","rank":"мс","status":"OK","place":2,"time":4174},
+{"last":"ГРАУЭР","first":"ЛИДИЯ","year":1979,"team":"Грауэр","bib":"122","status":"OK","place":3,"time":4463}
+]},
+{"name":"Ж40","results":[
+{"last":"ПЛАТОНОВА","first":"АНТОНИНА","year":1974,"team":"Петровское","bib":"145","rank":"мс","status":"OK","place":1,"time":3482},
+{"last":"ЮГИНА","first":"НАТАЛЬЯ","bib":"167","status":"OK","place":2,"time":3654},
+{"last":"ЧЕРНАЯ","first":"ЕЛЕНА","bib":"168","status":"OK","place":3,"time":3659},
+{"last":"ВАСИЛЬЕВА","first":"ОЛЬГА","year":1971,"team":"Охта","bib":"113","status":"OK","place":4,"time":4023},
+{"last":"БЕЛАНОВА","first":"ЕКАТЕРИНА","year":1969,"team":"МБУ ДО ЦДОД\"Контакт\"\"","bib":"109","rank":"1р","status":"OK","place":5,"time":4049},
+{"last":"АМБРОСОВСКАЯ","first":"ЕЛЕНА","year":1972,"team":"Балтийский Берег - ОЕ","bib":"103","status":"OK","place":6,"time":6675}
+]},
+{"name":"Ж50","results":[
+]},
+{"name":"Ж60","results":[
+{"last":"ИВАНОВА","first":"ИРИНА","year":1951,"team":"СЕСТРОРЕЦК СДЮСШОР","bib":"129","rank":"мс","status":"OK","place":1,"time":2930},
+{"last":"ШАДРИНА","first":"ЕЛЕНА","year":1955,"team":"Лично","bib":"159","status":"OK","place":2,"time":3878},
+{"last":"РУСАКОВА","first":"ЛАРИСА","year":1952,"team":"Азимут","bib":"148","status":"OK","place":3,"time":4425}
+]},
+{"name":"Фитнес","results":[
+{"last":"ХОВАНСКИЙ","first":"СЕРГЕЙ","bib":"156","status":"OK","place":1,"time":3444},
+{"last":"ВАСИЛЬЕВА","first":"НАДЕЖДА","year":1991,"team":"ВИФК","bib":"114","status":"OK","place":2,"time":3487},
+{"last":"НИКИТАШИНА","first":"ТАИСИЯ","year":1996,"team":"ВИФК","bib":"141","status":"OK","place":3,"time":3618},
+{"last":"ДУРЫМАНОВА","first":"РЕГИНА","year":1993,"team":"ВИФК","bib":"125","status":"OK","place":4,"time":3696},
+{"last":"МОИСЕЕВА","first":"ТАТЬЯНА","year":1995,"team":"ВИФК","bib":"136","status":"OK","place":5,"time":3721},
+{"last":"МОИСЕЕВА","first":"АРИНА","year":1994,"team":"ВИФК","bib":"137","status":"OK","place":6,"time":3879},
+{"last":"БУРЛАКОВА","first":"ЕКАТЕРИНА","year":1996,"team":"ВИФК","bib":"111","status":"OK","place":7,"time":4090},
+{"last":"НЕСМЕЯНОВ","first":"АЛЕКСАНДР","year":2008,"team":"Несмеяновы","bib":"139","status":"OK","place":8,"time":6432},
+{"last":"ЦИГАНОВ","first":"ЕГОР","team":"Гольфстрим СДЮСШОР№2","bib":"157","status":"OK","place":9,"time":2220,"invalid":"место 9 при результате лучше, чем у предыдущего"},
+{"last":"КОНТРОЛЬНЫЙ","first":"УЧАСТНИК","bib":"164","status":"OK","place":10,"time":82282}
+]}
+]}
+]
+}

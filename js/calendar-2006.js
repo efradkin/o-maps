@@ -93,6 +93,8 @@ let events2006 = [
         start: ['SPB_CHAMP','LO_CHAMP'],
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/06012122/06021819_res.zip',
+        starters: {'2006-02-18': 179, '2006-02-19': 268},
+        finishers: {'2006-02-18': 159, '2006-02-19': 249},
         info: 'Открытое личное Первенство Ленинградской области среди обучающихся в МОУ ДОД и открытый Чемпионат и Первенство Санкт-Петербурга по спортивному ориентированию на лыжах. Соревнования проводятся по группам: М,Ж10, М,Ж12, М,Ж14, М,Ж16, М,Ж18, М,Ж20, М,Ж21Элита, М,Ж21В, М,Ж35, М,Ж40, М,Ж45, М,Ж50, М,Ж55, М,Ж60, М,Ж65, М,Ж70, М,Ж75',
         o_site: '06012122',
         map: 'vsevolozhsk_rumbolovo_2001'
@@ -105,6 +107,8 @@ let events2006 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/060223/060223_res.zip',
+        starters: 170,
+        finishers: 170,
         info: 'Чемпионат и Первенство Санкт-Петербурга по ориентированию на лыжах',
         o_site: '060223'
     },
@@ -150,7 +154,9 @@ let events2006 = [
         start: 'SPB_CHAMP',
         type: 'SKI',
         o_site: '060311',
-        split: 'https://o-site.spb.ru/_races/060311/060311_split.zip'
+        split: 'https://o-site.spb.ru/_races/060311/060311_split.zip',
+        starters: 98,
+        finishers: 90
     },
     {
         id: 'SPB_20060312_1',
@@ -169,6 +175,8 @@ let events2006 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/060319_GS/060319_res.zip',
         split: 'https://o-site.spb.ru/_races/060319_GS/060319_res.zip',
+        starters: 342,
+        finishers: 270,
         info: 'Открытый кубок клуба Гольфстрим по лыжному ориентированию, , Чемпионат Санкт-Петербурга среди ВУЗов, Первенство Комитета по образованию Санкт-Петербурга. Соревнования личные, проводятся по группам МЖ14 (1993-92 г.р.), МЖ16 (1991-90 г.р.), МЖ18 (1989-88 г.р.), МЖ21А , МЖ21В, МЖ45 (1961-52), МЖ55(1951 и старше).',
         owner: 'GOLFSTREAM',
         o_site: '060319_GS',
@@ -356,6 +364,8 @@ let events2006 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/map_06.jpg'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2006-1/res_06s.html',
+        starters: 104,
+        finishers: 104,
     },
     {
         id: 'SPB_20060527_1',
@@ -496,6 +506,8 @@ let events2006 = [
         name: 'Соревнования по Вело-О памяти Бориса Панкратьева',
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/06071516/060715.htm',
+        starters: 34,
+        finishers: 34,
         info: 'Соревнования по ориентированию на велосипедах посвященные памяти Бориса Панкратьева. Возрастные группы: МЭ, ЖЭ, МЖ-14, МЖ-новички .',
         o_site: '06071516',
         map: 'kanneljarvi_velo_2006'
@@ -608,6 +620,8 @@ let events2006 = [
         name: 'Первенство КО',
         res: 'https://o-site.spb.ru/_races/06091017_KO/060910_res.zip',
         split: 'https://o-site.spb.ru/_races/06091017_KO/060910_res.zip',
+        starters: 470,
+        finishers: 422,
         o_site: '06091017_KO',
         map: 'solnechnoe_djuny_2007',
         maps: './original_maps/starts/other/djuny_2006_09_10_omaps.webp'
@@ -700,6 +714,8 @@ let events2006 = [
         name: 'Пер-во клуба MILE-SPORT',
         res: 'https://o-site.spb.ru/_races/060930/060930_res.rar',
         split: 'https://o-site.spb.ru/_races/060930/060930_res.rar',
+        starters: 326,
+        finishers: 306,
         o_site: '060930'
     },
     {
@@ -742,6 +758,8 @@ let events2006 = [
         owner: 'VYBORG',
         o_site: '061014_vib',
         split: 'https://o-site.spb.ru/_races/061014_vib/results.rar',
+        starters: 60,
+        finishers: 51,
         map: 'gvardeyskoe_2004'
     },
     {
@@ -751,6 +769,8 @@ let events2006 = [
         name: 'Кубок Яркого Мира, Финал',
         res: 'https://o-site.spb.ru/_races/061015_ym/final-2006.rar',
         split: 'https://o-site.spb.ru/_races/061015_ym/final-2006.rar',
+        starters: 449,
+        finishers: 401,
         start: 'YM_CUP',
         o_site: '061015_ym'
     },
@@ -782,6 +802,8 @@ let events2006 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/oct_06.jpg'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2006-2/bal2006s.html',
+        starters: 97,
+        finishers: 97,
     },
     {
         id: 'SPB_20061022_1',
@@ -801,6 +823,8 @@ let events2006 = [
         place: 'Зеленогорск',
         name: 'Ночные эстафеты',
         res: 'https://o-site.spb.ru/_races/061028/res.htm',
+        starters: 121,
+        finishers: 121,
         fmt: 'ночная эстафета 2х, заданное направление',
         o_site: '061028'
     },
@@ -810,6 +834,8 @@ let events2006 = [
         place: 'Кавголово',
         name: 'Кубок ФСО, Финал',
         res: 'https://o-site.spb.ru/_races/061029/res.htm',
+        starters: 307,
+        finishers: 247,
         info: 'Финальный этап Кубка ФСО г. Санкт-Петербурга по спортивному ориентированию',
         o_site: '061029'
     },

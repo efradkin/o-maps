@@ -1,0 +1,51 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20051002_2",
+"date":"2005-10-02",
+"name":"МТБО Закрытие сезона 2005",
+"res":[
+{"date":"2005-10-02","source":"https://o-site.spb.ru/_races/051002_MTB/Zakritie2005rez.htm","local":"o-site.spb.ru/_races/051002_MTB/Zakritie2005rez.htm","date_from":"запись","sha256":"415353235c088f64","parser":"winorient","converter":2,"software":"WinOrient","title":"Закрытие сезона по велоориентированию (МТБ-О) 02.10.2005., пос. Можайский",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"Будкин Алексей","year":1983,"team":"Балтийский Берег","bib":"5","rank":"МС","status":"OK","place":1,"time":2502},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"3","rank":"МС","status":"OK","place":2,"time":2730},
+{"name":"Белов Сергей","year":1978,"team":"Северный Ветер","bib":"13","rank":"КМС","status":"OK","place":3,"time":2795},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"4","rank":"МС","status":"OK","place":4,"time":3151},
+{"name":"Колтунов Владимир","year":1974,"team":"СПбГУ","bib":"10","rank":"КМС","status":"OK","place":5,"time":3255},
+{"name":"Морозов Алексей","year":1972,"team":"Ижора","bib":"9","rank":"КМС","status":"OK","place":6,"time":3619},
+{"name":"Муравник Дмитрий","year":1972,"team":"лично","bib":"2","rank":"I","status":"OK","place":7,"time":3749},
+{"name":"Калмыков Алексей","team":"Азимут","bib":"7","rank":"КМС","status":"OK","place":8,"time":4026},
+{"name":"Дыдычкин Денис","year":1980,"team":"лично","bib":"6","status":"OK","place":9,"time":4147},
+{"name":"Голубев Борис","year":1968,"team":"лично","bib":"14","status":"OK","place":10,"time":4263},
+{"name":"Семенов Вячеслав","team":"лично","bib":"18","status":"OK","place":11,"time":4449},
+{"name":"Переверзин Андрей","year":1961,"team":"лично","bib":"1","status":"OK","place":12,"time":7220},
+{"name":"Лялин Николай","year":1978,"team":"ВелоПитер","bib":"11","status":"OK","place":13,"time":7421},
+{"name":"Ширвинский Владимир","year":1964,"team":"лично","bib":"8","status":"MP"}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Муравник Екатерина","year":1975,"team":"лично","bib":"113","rank":"I","status":"OK","place":1,"time":2942},
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"114","rank":"КМС","status":"OK","place":2,"time":3005},
+{"name":"Киселева Елена","year":1979,"team":"лично","bib":"115","status":"OK","place":3,"time":6309}
+]},
+{"name":"МЖН","results":[
+{"name":"Чайка Анатолий","year":1970,"team":"Балтийская Звезда","bib":"106","status":"OK","place":1,"time":1822},
+{"name":"Пилацкий Владимир","year":1975,"team":"лично","bib":"108","status":"OK","place":2,"time":2379},
+{"name":"Храмов Александр","year":1981,"team":"Северный Ветер","bib":"110","rank":"КМС","status":"OK","place":3,"time":2447},
+{"name":"Рафиенко Илья","year":1980,"team":"ВелоПитер","bib":"104","status":"OK","place":4,"time":2501},
+{"name":"Мангуш Евгений","year":1971,"team":"лично","bib":"103","status":"OK","place":5,"time":3179},
+{"name":"Кемурджиан Вероника","year":1978,"team":"лично","bib":"111","status":"OK","place":6,"time":4050},
+{"name":"Дружинин Михаил","year":1979,"team":"лично","bib":"101","status":"OK","place":7,"time":4190},
+{"name":"Мангуш Мария","year":1969,"team":"лично","bib":"112","status":"OK","place":8,"time":4309},
+{"name":"Гаврилов Артур","team":"лично","bib":"17","status":"OK","place":9,"time":5517},
+{"name":"Гофман Александр","year":1973,"team":"Ижора","bib":"107","status":"OK","place":10,"time":5608},
+{"name":"Проворов Евгений","year":1978,"team":"лично","bib":"102","status":"MP"},
+{"name":"Эсси-Эзинг Сергей","year":1973,"team":"Ижора","bib":"105","status":"MP"}
+]},
+{"name":"МЖ14","results":[
+{"name":"Мангуш Вадим","year":1993,"team":"лично","bib":"15","status":"OK","place":1,"time":4125},
+{"name":"Муравник Елизавета","year":1994,"team":"Миля-Спорт","bib":"16","rank":"IIIю","status":"OK","place":2,"time":8266}
+]}
+]}
+]
+}

@@ -1,0 +1,109 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20100228_2",
+"date":"2010-02-28",
+"name":"Всеволожская тропа, 3 этап",
+"res":[
+{"date":"2010-02-28","source":"http://www.o-site.spb.ru/_races/100411_tropa/100228_res.htm","local":"o-site.spb.ru/_races/100411_tropa/100228_res.htm","date_from":"запись","sha256":"caa1ef79d471ec4f","parser":"winorient","converter":2,"software":"WinOrient","title":"Всеволожскаятропа 2010 3 этап 28 февраля 2010, п. Рахья ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"MA","results":[
+{"name":"Мавчун Георгий","year":1988,"team":"Северный Ветер","bib":"21","rank":"МС","status":"OK","place":1,"time":1939},
+{"name":"Наумов Дмитрий","year":1994,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"42","rank":"КМС","status":"OK","place":2,"time":1944},
+{"name":"Горбатенков Игорь","year":1971,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"34","rank":"МС","status":"OK","place":3,"time":1956},
+{"name":"Назарычев,Велимир","year":1992,"team":"Северный ветер.","bib":"11","rank":"КМС","status":"OK","place":4,"time":2133},
+{"name":"Маслов Алексей","year":1978,"team":"110%","bib":"110","status":"OK","place":5,"time":2160},
+{"name":"АБОЗОВ АНАТОЛИЙ","year":1953,"team":"АЗИМУТ","bib":"25","rank":"I","status":"OK","place":6,"time":2274},
+{"name":"Ульданов Руслан","year":1994,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"43","rank":"I","status":"OK","place":7,"time":2289},
+{"name":"Елизаров Владимир","year":1989,"team":"Калинка","bib":"23","rank":"КМС","status":"OK","place":8,"time":2454},
+{"name":"Харламов Михаил","year":1964,"team":"АЗИМУТ","bib":"26","status":"OK","place":9,"time":2813},
+{"name":"ЗАЧИНЯЕВ ВИКТОР","year":1953,"team":"АЗИМУТ","bib":"33","rank":"КМС","status":"OK","place":10,"time":2836},
+{"name":"ЧУМАКОВ ЮРИЙ","year":1952,"team":"АЗИМУТ","bib":"30","rank":"I","status":"OK","place":11,"time":2873},
+{"name":"Кушнер Владимир","year":1985,"team":"Невская Дубровка","bib":"100","rank":"II","status":"OK","place":12,"time":3080},
+{"name":"Кудрявцев Андрей","year":1976,"team":"лично","bib":"105","status":"OK","place":13,"time":3408},
+{"name":"Осинев Александр","year":1992,"team":"Невская Дубровка","bib":"101","status":"OK","place":14,"time":3827},
+{"name":"Анакин Илья","year":1994,"team":"Невская Дубровка","bib":"103","status":"OK","place":15,"time":3840},
+{"name":"Уханев Александр","year":1994,"team":"Невская Дубровка","bib":"104","status":"OK","place":16,"time":3868},
+{"name":"Пономарев Григорий","year":1994,"team":"Невская Дубровка","bib":"102","status":"OK","place":17,"time":3869},
+{"name":"Курганов Григорий","year":1995,"team":"ДДТ_Калин_Горынычи","bib":"2","rank":"IIIю","status":"OK","place":18,"time":4765},
+{"name":"НЕГИН СЕРГЕЙ","year":1954,"team":"АЗИМУТ","bib":"28","rank":"I","status":"OK","place":19,"time":4795},
+{"name":"Балакин Антон","year":1995,"team":"ДДТ_Калин_Горынычи","bib":"3","rank":"IIIю","status":"OK","place":20,"time":4797},
+{"name":"Новиков Пётр","year":1995,"team":"ДДТ_Калин_Горынычи","bib":"4","rank":"IIIю","status":"OK","place":21,"time":4998},
+{"name":"Филатов Владимир","year":1992,"team":"Калинка","bib":"24","rank":"КМС","status":"NR"}
+]},
+{"name":"DB","results":[
+{"name":"Терентьева Дарья","team":"Рахья","bib":"74","status":"OK","place":1,"time":2816},
+{"name":"ТРЕТЬЯКОВА ТАТЬЯНА","year":1953,"team":"АЗИМУТ","bib":"32","rank":"I","status":"OK","place":2,"time":4385},
+{"name":"Улизкина Ольга","year":1995,"team":"ДДТ_Калин_Горынычи","bib":"5","rank":"IIIю","status":"NR"}
+]},
+{"name":"MB","results":[
+{"name":"Шеляпин Вячеслав","year":1995,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"45","rank":"I","status":"OK","place":1,"time":2006},
+{"name":"Шайкин Николай","year":1996,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"46","rank":"I","status":"OK","place":2,"time":2071},
+{"name":"Герасимюк Иван","team":"Рахья","bib":"76","status":"OK","place":3,"time":2796},
+{"name":"Козловский Дима","team":"Романовка","bib":"81","status":"OK","place":4,"time":2920},
+{"name":"Васильев Женя","team":"Рахья","bib":"75","status":"OK","place":5,"time":3143},
+{"name":"Румянцев Максим","year":1995,"team":"ДДТ_Калин_Горынычи","bib":"6","status":"OK","place":6,"time":5005}
+]},
+{"name":"MD","results":[
+{"name":"Зайцев Андрей","year":1999,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"53","rank":"IIIю","status":"OK","place":1,"time":1736},
+{"name":"Яковлев Иван","team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"41","status":"OK","place":2,"time":1771},
+{"name":"Привалов Алексей","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"55","status":"OK","place":3,"time":1785},
+{"name":"Ершов Иван","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"61","rank":"IIю","status":"OK","place":4,"time":1953},
+{"name":"Капусткин Руслан","year":1999,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"62","rank":"IIю","status":"OK","place":5,"time":2007},
+{"name":"Шандровский Александр","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"58","status":"OK","place":6,"time":2155},
+{"name":"Лавор Кирилл","year":1998,"team":"ДДТ_Калин_Горынычи","bib":"8","status":"OK","place":7,"time":2279},
+{"name":"Волков Илья","year":1997,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"57","status":"OK","place":8,"time":2409},
+{"name":"Волвенко Артем","year":2001,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"56","status":"OK","place":9,"time":2450},
+{"name":"Васильев Саша","team":"Щеглово","bib":"82","status":"OK","place":10,"time":2518},
+{"name":"Зиевидинов Шавхат","team":"Щеглово","bib":"85","status":"OK","place":11,"time":2766},
+{"name":"Пилиневич Дима","team":"Щеглово","bib":"83","status":"OK","place":12,"time":3059},
+{"name":"Патратий Вадим","team":"Щеглово","bib":"87","status":"OK","place":13,"time":3060},
+{"name":"Михайловский Саша","team":"Щеглово","bib":"84","status":"OK","place":14,"time":3065},
+{"name":"Стебельский Дима","team":"Щеглово","bib":"86","status":"OK","place":15,"time":3073},
+{"name":"Медведев Артем","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"60","rank":"Iю","status":"OK","place":16,"time":3480},
+{"name":"АБОРЯН ВАСГЕН","year":1997,"team":"ДДТ Фрунзенского р-н","bib":"19","status":"NR"}
+]},
+{"name":"DC","results":[
+{"name":"Рысакова Ирина","year":1998,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"47","rank":"II","status":"OK","place":1,"time":2559},
+{"name":"СЕРОШТАН АЛЕКСАНДРА","year":1995,"team":"ДДТ Фрунзенского р-н","bib":"13","rank":"IIю","status":"OK","place":2,"time":3814},
+{"name":"СУХИНИНА МАРИЯ","year":1996,"team":"ДДТ Фрунзенского р-н","bib":"16","rank":"IIIю","status":"OK","place":3,"time":3819},
+{"name":"Белова Таня","team":"Щеглово","bib":"107","status":"OK","place":4,"time":4036},
+{"name":"Васильева Настя","team":"Щеглово","bib":"89","status":"OK","place":5,"time":4041},
+{"name":"Кочинова Таня","team":"Щеглово","bib":"90","status":"OK","place":6,"time":4043},
+{"name":"Курбанова Таня","team":"Рахья","bib":"72","status":"NR"},
+{"name":"Степаненко Таня","team":"Рахья","bib":"73","status":"NR"},
+{"name":"Понаморева Таня","team":"Романовка","bib":"79","status":"NR"}
+]},
+{"name":"DD","results":[
+{"name":"Вишкельска Юлия","year":1999,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"59","status":"OK","place":1,"time":1717},
+{"name":"Горбатенкова Анна","year":2004,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"48","status":"OK","place":2,"time":1985},
+{"name":"Ботина Мария","year":1999,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"49","status":"OK","place":3,"time":2425},
+{"name":"Ломтева Мария","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"109","status":"OK","place":4,"time":2431},
+{"name":"Беднякова Ника","year":2001,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"39","rank":"I","status":"OK","place":5,"time":2484},
+{"name":"Титова Мария","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"52","rank":"IIю","status":"OK","place":6,"time":2513},
+{"name":"Клещенко Саша","team":"Щеглово","bib":"88","status":"OK","place":7,"time":2788},
+{"name":"Ненахова Елизавета","year":2001,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"50","rank":"IIIю","status":"OK","place":8,"time":3527},
+{"name":"ГОРУЛЁВА СВЕТЛАНА","year":1997,"team":"ДДТ Фрунзенского р-н","bib":"14","status":"OK","place":9,"time":3741},
+{"name":"КРЫЦИНА КРИСТИНА","year":1997,"team":"ДДТ Фрунзенского р-н","bib":"18","status":"OK","place":10,"time":3754},
+{"name":"Искра Саша","team":"Рахья","bib":"66","status":"OK","place":11,"time":3907},
+{"name":"Трусова Светлана","team":"Рахья","bib":"65","status":"OK","place":11,"time":3907},
+{"name":"ИВАНОВА ПОЛИНА","year":1997,"team":"ДДТ Фрунзенского р-н","bib":"17","status":"NR"},
+{"name":"Дорофеева Анастасия","year":2000,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"51","status":"NR"}
+]},
+{"name":"MC","results":[
+{"name":"Кургузкин Виктор","year":1998,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"44","rank":"II","status":"OK","place":1,"time":2134},
+{"name":"Белоусов Юрий","year":1997,"team":"Морозовка","bib":"106","status":"OK","place":2,"time":3347},
+{"name":"КРАСНОВ ВИТАЛИЙ","year":1994,"team":"ДДТ Фрунзенского р-н","bib":"15","status":"OK","place":3,"time":3796}
+]},
+{"name":"DA","results":[
+{"name":"Ухорская Наталья","year":1989,"team":"Северный Ветер","bib":"22","rank":"МС","status":"OK","place":1,"time":2484},
+{"name":"Пукалова Людмила","year":1989,"team":"Норд-Вест","bib":"108","status":"OK","place":2,"time":2623},
+{"name":"Хлистун Юлия","year":1994,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"37","rank":"КМС","status":"OK","place":3,"time":2710},
+{"name":"Чепаева Наталья","year":1992,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"36","rank":"МС","status":"OK","place":4,"time":2913},
+{"name":"Рысакова Ксения","year":1994,"team":"БЕЛЫЕ НОЧИ-КДЮСШ","bib":"38","rank":"КМС","status":"OK","place":5,"time":3102},
+{"name":"КАЗАКОВА ЕКАТЕРИНА","year":1959,"team":"АЗИМУТ","bib":"27","rank":"III","status":"OK","place":6,"time":3644},
+{"name":"НИКИТИНА НАТАЛЬЯ","year":1952,"team":"АЗИМУТ","bib":"29","rank":"I","status":"OK","place":7,"time":4476}
+]}
+]}
+]
+}

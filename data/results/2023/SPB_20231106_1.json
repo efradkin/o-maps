@@ -1,0 +1,135 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20231106_1",
+"date":"2023-11-06",
+"name":"Васкеловская средняя + лонг общий старт",
+"res":[
+{"date":"2023-11-06","local":"orgeo.ru/30933/1_2023-11-06.json","date_from":"orgeo","sha256":"bdf455716280c410","parser":"orgeo","converter":2,"software":"Orgeo",
+"classes":[
+{"name":"EMPTY","results":[
+{"bib":"190","status":"OK","place":1,"time":2294},
+{"bib":"196","status":"OK","place":2,"time":3377},
+{"bib":"191","status":"OK","place":3,"time":3657},
+{"bib":"189","status":"OK","place":4,"time":4018},
+{"bib":"186","status":"OK","place":5,"time":5170},
+{"bib":"195","status":"OK","place":6,"time":5987},
+{"bib":"187","status":"OK","place":7,"time":6025},
+{"bib":"193","status":"OK","place":8,"time":6637},
+{"bib":"194","status":"OK","place":9,"time":9387},
+{"bib":"188","status":"OK","place":10,"time":51790}
+]},
+{"name":"MD","results":[
+{"name":"Дворцов Егор","team":"Delta","bib":"120","status":"OK","place":1,"time":1960},
+{"name":"Толмачев Руслан","team":"Новолисино СОШ","bib":"167","status":"OK","place":2,"time":3541},
+{"name":"Белов Яков","team":"Новолисино СОШ","bib":"103","status":"OK","place":3,"time":3635},
+{"name":"Гобозов Константин","team":"Delta","bib":"117","status":"DNS"},
+{"name":"Гобозов Серафим","team":"Delta","bib":"118","status":"DNS"}
+]},
+{"name":"Ж-гроздь","results":[
+{"name":"Евдокимова Евгения","team":"Санкт-Петербург, лично","bib":"126","status":"OK","place":1,"time":7322},
+{"name":"Шадрина Елена","team":"Экстремум","bib":"181","status":"OK","place":2,"time":9412},
+{"name":"Ботова Анастасия","team":"КУЗЬМОЛОВО","bib":"108","status":"DNS"},
+{"name":"Ботова Елизавета","team":"КУЗЬМОЛОВО","bib":"109","status":"DNS"},
+{"name":"Федотова Евгения","team":"СШОР СпрртТур АЕА","bib":"172","status":"DNS"}
+]},
+{"name":"ЖD","results":[
+{"name":"Найдионова Ронья","team":"NORD WEST","bib":"149","status":"OK","place":1,"time":1503},
+{"name":"Бровина Александра","team":"Delta","bib":"111","status":"OK","place":2,"time":1957},
+{"name":"Болдина Мария","team":"р-н Выборгский, лично","bib":"106","status":"OK","place":3,"time":3773},
+{"name":"Андреева Алиса","team":"Россия, лично","bib":"101","status":"DNS"}
+]},
+{"name":"ЖА","results":[
+{"name":"Забойкина Юлия","team":"Гольфстрим-Z","bib":"128","status":"OK","place":1,"time":5596},
+{"name":"Семешкина Мария","team":"Санкт-Петербург, лично","bib":"163","status":"OK","place":2,"time":6029},
+{"name":"Анохина Виктория","team":"Новолисино СОШ","bib":"102","status":"MP"}
+]},
+{"name":"ЖВ","results":[
+{"name":"Ковалева София","team":"Delta","bib":"134","status":"OK","place":1,"time":3558},
+{"name":"Титова Анастасия","team":"О-Питер","bib":"166","status":"OK","place":2,"time":3615},
+{"name":"Чемакина Елизавета","team":"Delta","bib":"178","status":"OK","place":3,"time":4094},
+{"name":"Шевченко Татьяна","team":"Татьяна Шевченко","bib":"182","status":"OK","place":4,"time":5737},
+{"name":"Двирник Анна","team":"СШОР№2 ГОЛЬФСТРИМ","bib":"119","status":"OK","place":5,"time":6988},
+{"name":"Перевалова Анастасия","team":"р-н Центральный, лично","bib":"157","status":"OK","place":6,"time":7247},
+{"name":"Вейко Екатерина","team":"Всеволожский р-н, лично","bib":"114","status":"OK","place":7,"time":7648},
+{"name":"Бурданова Наталья","team":"Всеволожский р-н, лично","bib":"113","status":"OK","place":8,"time":7673},
+{"name":"Денишенко Евгения","team":"р-н Фрунзенский, лично","bib":"122","status":"MP"},
+{"name":"Малетина Анастасия","team":"р-н Выборгский, лично","bib":"145","status":"DNS"},
+{"name":"Хафизова Инга","team":"Delta","bib":"175","status":"MP"}
+]},
+{"name":"ЖВ - лонг","results":[
+{"name":"Лебедева Наталья","team":"р-н Василеостровский, лично","bib":"139","status":"OK","place":1,"time":5812},
+{"name":"Фалалеева Екатерина","team":"р-н Красногвардейский, лично","bib":"170","status":"OK","place":2,"time":8303},
+{"name":"Найдионова Антонина","team":"NORD WEST","bib":"150","status":"MP"}
+]},
+{"name":"ЖС","results":[
+{"name":"Людмер Екатерина","team":"Neva-Fox","bib":"142","status":"OK","place":1,"time":3829},
+{"name":"Касплер Ольга","team":"р-н Приморский, лично","bib":"130","status":"OK","place":2,"time":6555},
+{"name":"Шершукова Юлия","team":"р-н Красногвардейский, лично","bib":"183","status":"OK","place":3,"time":6644},
+{"name":"Курбатова Елена","team":"р-н Выборгский, лично","bib":"138","status":"OK","place":4,"time":8177},
+{"name":"Ботова Татьяна","team":"КУЗЬМОЛОВО","bib":"110","status":"DNS"},
+{"name":"Осипова Анастасия","team":"СШОР СпрртТур АЕА","bib":"155","status":"DNS"}
+]},
+{"name":"М-гроздь","results":[
+{"name":"Филимон Иван","team":"Neva-Fox","bib":"173","status":"OK","place":1,"time":4546},
+{"name":"Федоров Тарас","team":"ИЖОРА","bib":"171","status":"OK","place":2,"time":4830},
+{"name":"Иванов Андрей","team":"Белые ночи","bib":"129","status":"OK","place":3,"time":4949},
+{"name":"Малетин Глеб","team":"р-н Выборгский, лично","bib":"144","status":"OK","place":4,"time":5107},
+{"name":"Киль Олег","team":"СШОР СпрртТур АЕА","bib":"133","status":"DNS"},
+{"name":"Кораблев Александр","team":"Белые Ночи","bib":"136","status":"DNS"}
+]},
+{"name":"МА","results":[
+{"name":"Чернышов Андрей","team":"ALKO-STOP","bib":"179","status":"OK","place":1,"time":3803},
+{"name":"Логвинчук Евгений","team":"Сестрорецк Ас","bib":"141","status":"OK","place":2,"time":4054},
+{"name":"Малеев Константин","team":"КТТиБ","bib":"143","status":"OK","place":3,"time":4087},
+{"name":"Забойкин Андрей","team":"Гольфстрим-Z","bib":"127","status":"OK","place":4,"time":4323},
+{"name":"Храбрых Иван","team":"р-н Курортный, лично","bib":"177","status":"OK","place":5,"time":6094},
+{"name":"Маранья Лемус Дмитрий","team":"р-н Колпинский, лично","bib":"146","status":"OK","place":6,"time":6470},
+{"name":"Генералов Евгений","team":"VIFK","bib":"116","status":"DNS"},
+{"name":"Дзык Михаил","team":"Санкт-Петербург, лично","bib":"124","status":"DNS"},
+{"name":"Оболенский Кирилл","team":"VIFK","bib":"154","status":"DNS"},
+{"name":"Трофимов Григорий","team":"VIFK","bib":"168","status":"DNS"}
+]},
+{"name":"МА - лонг","results":[
+{"name":"Бураго Алексей","team":"КУЗЬМОЛОВО","bib":"112","status":"OK","place":1,"time":6091},
+{"name":"Верническо Антон","team":"Выборг-Ориентир","bib":"115","status":"OK","place":2,"time":6106},
+{"name":"Боревич Алексей","team":"Белые Ночи АБ","bib":"107","status":"OK","place":3,"time":7031},
+{"name":"Разкин Сергей","team":"КТТиБ","bib":"160","status":"OK","place":4,"time":7248},
+{"name":"Кожинов Антон","team":"Черная Речка Скайраннинг","bib":"135","status":"OK","place":5,"time":8749},
+{"name":"Юматов Виталий","team":"р-н Приморский, лично","bib":"184","status":"OK","place":6,"time":11850},
+{"name":"Блохнин Владислав","team":"ЛеСПБ","bib":"105","status":"MP"},
+{"name":"Квасков Дмитрий","team":"р-н Выборгский, лично","bib":"132","status":"DNS"},
+{"name":"Пинчук Максим","team":"Мастерская счастья","bib":"158","status":"DNS"},
+{"name":"Трусов Владислав","team":"ЛеСПБ","bib":"169","status":"MP"},
+{"name":"Фрадкин Евгений","team":"Россия, лично","bib":"174","status":"DNS"}
+]},
+{"name":"МВ","results":[
+{"name":"Паутов Валерий","team":"Легенда","bib":"156","status":"OK","place":1,"time":3816},
+{"name":"Лесников Станислав","team":"Азимут","bib":"140","status":"OK","place":2,"time":3825},
+{"name":"Яхновский Кирилл","team":"РЕБЯТА С НАШЕГО ДВОРА","bib":"185","status":"OK","place":3,"time":3949},
+{"name":"Соколов Николай","team":"SN","bib":"165","status":"OK","place":4,"time":4657},
+{"name":"Шадрин Владимир","team":"Экстремум","bib":"180","status":"OK","place":5,"time":7089},
+{"name":"Беляков Вячеслав","team":"VIFK","bib":"104","status":"OK","place":6,"time":7096},
+{"name":"Новожилов Валерий","team":"Азимут","bib":"153","status":"OK","place":7,"time":7319},
+{"name":"Денишенко Денис","team":"р-н Фрунзенский, лично","bib":"123","status":"OK","place":8,"time":7583},
+{"name":"Никитин Михаил","team":"р-н Приморский, лично","bib":"151","status":"OK","place":9,"time":7654},
+{"name":"Качурин Илья","team":"VIFK","bib":"131","status":"DNS"},
+{"name":"Косарев Георгий","team":"VIFK","bib":"137","status":"DNS"},
+{"name":"Михайлов Владимир","team":"Маловишерский р-н, лично","bib":"147","status":"DNS"},
+{"name":"Плахотник Глеб","team":"Россия, лично","bib":"159","status":"DNS"}
+]},
+{"name":"МВ - лонг","results":[
+{"name":"Ростов Роберт","team":"INGRIA","bib":"161","status":"OK","place":1,"time":4862},
+{"name":"Хлызов Дмитрий","team":"р-н Красногвардейский, лично","bib":"176","status":"OK","place":2,"time":5107},
+{"name":"Николаев Алексей","team":"СШОР№2 ГОЛЬФСТРИМ","bib":"152","status":"OK","place":3,"time":5852}
+]},
+{"name":"МС","results":[
+{"name":"Дворцов Ярослав","team":"Delta","bib":"121","status":"OK","place":1,"time":2168},
+{"name":"Нагибович Дмитрий","team":"Delta","bib":"148","status":"OK","place":2,"time":3923},
+{"name":"Драпеза Дмитрий","team":"р-н Выборгский, лично","bib":"125","status":"OK","place":3,"time":3982},
+{"name":"Рудаков Владимир","team":"via est vita","bib":"162","status":"DNS"},
+{"name":"Серов Алексей","team":"р-н Приморский, лично","bib":"164","status":"DNS"}
+]}
+]}
+]
+}

@@ -1,0 +1,210 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20180218_1",
+"date":"2018-02-18",
+"name":"Чемпионат и первенство Ленинградской обл. по ориентированию на лыжах",
+"res":[
+{"date":"2018-02-18","source":"https://o-site.spb.ru/_races/180218/180218_res2.htm","local":"o-site.spb.ru/_races/180218/180218_res2.htm","date_from":"запись","sha256":"ba82a9f3dbc38bbc","parser":"winorient","converter":2,"software":"WinOrient","title":"Чемпионат и первенство Ленинградской области по спортивному ориентированию (лыжные дисциплины) . МАРКИРОВАННАЯ ТРАССА 18 февраля 2018г., Цвелодубово ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Ж21","results":[
+{"name":"БОРОДУЛИНА ОЛЬГА","year":1992,"team":"лично","bib":"108","rank":"МС","status":"OK","place":1,"time":2838},
+{"name":"МУРЗИНА АНАСТАСИЯ","year":1996,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"107","rank":"КМС","status":"OK","place":2,"time":3220},
+{"name":"ХАФИЗОВА ИНГА","year":1988,"team":"Nord West","bib":"106","status":"OK","place":3,"time":3232},
+{"name":"БАБАНИНА ИРИНА","year":1975,"team":"IVANOV","bib":"341","rank":"I","status":"OK","place":4,"time":3327},
+{"name":"МАСЛОВА ЕВГЕНИЯ","year":1992,"team":"лично","bib":"103","rank":"КМС","status":"OK","place":5,"time":3413},
+{"name":"ИВАНОВА АННА","year":1993,"team":"лично","bib":"105","rank":"КМС","status":"OK","place":6,"time":3961},
+{"name":"БЛИНОВА ЕКАТЕРИНА","year":1995,"team":"INGRIA","bib":"102","rank":"КМС","status":"OK","place":7,"time":5021},
+{"name":"БОБИНА ДАРЬЯ","year":1995,"team":"ВИФК","bib":"101","rank":"КМС","status":"OK","place":8,"time":6368}
+]},
+{"name":"Ж11","results":[
+{"name":"ЗДЕБЛОВСКАЯ ЮЛЯ","year":2008,"team":"bbb team","bib":"315","rank":"Iю","status":"OK","place":1,"time":1652},
+{"name":"Максимычева Дина","year":2009,"team":"ВСШОР Кузьмолово","bib":"316","status":"OK","place":2,"time":2152},
+{"name":"Трофимчук Софья","year":2007,"team":"Выборг","bib":"314","rank":"IIю","status":"OK","place":3,"time":6066}
+]},
+{"name":"Ж14","results":[
+{"name":"ТОНКОВСКАЯ АНАСТАСИЯ","year":2005,"team":"Nord-West СДЮСШОР2","bib":"233","rank":"I","status":"OK","place":1,"time":2104},
+{"name":"Абрамчук Екатерина","year":2006,"team":"лично","bib":"230","rank":"Iю","status":"OK","place":2,"time":2210},
+{"name":"КУПРИЕНКО УЛЬЯНА","year":2005,"team":"БЕЛЫЕ НОЧИ Всев ДЮСШ","bib":"229","rank":"Iю","status":"OK","place":3,"time":2245},
+{"name":"ЮГОВА ВИКТОРИЯ","year":2005,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"227","rank":"Iю","status":"OK","place":4,"time":2735},
+{"name":"ГАЛЯРСКАЯ АНАСТАСИЯ","year":2006,"team":"Эверест","bib":"232","rank":"IIю","status":"OK","place":5,"time":3316},
+{"name":"МАЛИНИНА НАТАЛЬЯ","year":2005,"team":"ПОЛЯРНАЯ ЗВЕЗДА ДДЮТ","bib":"234","rank":"IIIю","status":"OK","place":6,"time":3955},
+{"name":"БОЙКОВА ОЛЬГА","year":2006,"team":"БалтийскийБерег-ОЕ","bib":"237","rank":"Iю","status":"OK","place":7,"time":3977},
+{"name":"ПЛАТОНОВА СОФЬЯ","year":2006,"team":"Nord-West СДЮСШОР2","bib":"235","rank":"IIю","status":"OK","place":8,"time":4276},
+{"name":"Булыга Мария","year":2005,"team":"Выборг","bib":"231","status":"OK","place":9,"time":4817}
+]},
+{"name":"Ж17","results":[
+{"name":"УЛЬЯНОВА ЕКАТЕРИНА","year":2002,"team":"Nord-West СДЮСШОР2","bib":"337","rank":"I","status":"OK","place":1,"time":3415},
+{"name":"БОТОВА ЕЛИЗАВЕТА","year":2001,"team":"ВСШОР Кузьмолово","bib":"336","rank":"КМС","status":"OK","place":2,"time":3556},
+{"name":"БОТОВА АНАСТАСИЯ","year":2001,"team":"ВСШОР Кузьмолово","bib":"329","rank":"КМС","status":"OK","place":3,"time":3629},
+{"name":"СЕНИНА МАРИЯ","year":2002,"team":"Nord-West СДЮСШОР2","bib":"332","rank":"КМС","status":"OK","place":4,"time":3702},
+{"name":"ДЕНИСОВА ЭЛИНА","year":2003,"team":"Полярная звезда МБУ","bib":"333","rank":"II","status":"OK","place":5,"time":4228},
+{"name":"ПОХРЕСНАЯ АЛЕКСАНДРА","year":2003,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"335","rank":"I","status":"OK","place":6,"time":4374},
+{"name":"НИКОЛЬСКАЯ АЛЁНА","year":2003,"team":"БалтийскийБерег-ОЕ","bib":"331","rank":"I","status":"OK","place":7,"time":4473},
+{"name":"ДИКУШНИКОВА АННА","year":2003,"team":"Nord-West СДЮСШОР2","bib":"334","rank":"I","status":"OK","place":8,"time":4684},
+{"name":"ЗАСИМОВСКАЯ КСЕНИЯ","year":2003,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"330","rank":"I","status":"OK","place":9,"time":4803}
+]},
+{"name":"Ж20","results":[
+{"name":"БЛИНОВА МАРИЯ","year":2000,"team":"INGRIA","bib":"112","rank":"КМС","status":"OK","place":1,"time":3884},
+{"name":"ЧЕЛНОВА АННА","year":1999,"team":"Северный Ветер","bib":"113","rank":"КМС","status":"OK","place":2,"time":3897},
+{"name":"ХОВАНСКАЯ АННА","year":2000,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"111","rank":"КМС","status":"OK","place":3,"time":3929},
+{"name":"ПАНЧЕНКО ДАРЬЯ","year":1999,"team":"Nord-West СДЮСШОР2","bib":"110","rank":"МС","status":"OK","place":4,"time":4245},
+{"name":"СУВОРКИНА ТАТЬЯНА","year":1999,"team":"Полярная звезда МБУ","bib":"114","rank":"I","status":"OK","place":5,"time":4671},
+{"name":"ЗАЙЦЕВА ПОЛИНА","year":2000,"team":"Nord-West СДЮСШОР2","bib":"115","rank":"КМС","status":"OK","place":6,"time":6523}
+]},
+{"name":"Ж35","results":[
+{"name":"КУЗНЕЦОВА ЕЛИЗАВЕТА","year":1977,"team":"Nord West","bib":"339","rank":"МС","status":"OK","place":1,"time":3019},
+{"name":"КУПРИЕНКО ОЛЬГА","year":1978,"team":"лично","bib":"343","rank":"КМС","status":"OK","place":2,"time":3356},
+{"name":"ЗАБОЙКИНА ЮЛИЯ","year":1980,"team":"Гольфстрим-Z","bib":"340","rank":"КМС","status":"OK","place":3,"time":3945},
+{"name":"ЧЕРНОИЗЮМСКАЯ ТАТЬЯНА","year":1974,"team":"Азимут","bib":"342","status":"OK","place":4,"time":6912},
+{"name":"МУРАВНИК ЕКАТЕРИНА","year":1975,"team":"Лемур","bib":"344","rank":"КМС","status":"MP"}
+]},
+{"name":"Ж45","results":[
+{"name":"ФЕРШАЛОВА ВИКТОРИЯ","year":1958,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"345","rank":"МС","status":"OK","place":1,"time":3352},
+{"name":"АВЕРИНА ЕЛЕНА","year":1971,"team":"Северный Ветер","bib":"348","rank":"I","status":"OK","place":2,"time":3503},
+{"name":"НИКОЛЬСКАЯ ОЛЬГА","year":1973,"team":"БалтийскийБерег-ОЕ","bib":"346","status":"OK","place":3,"time":3613},
+{"name":"ЗАЙЦЕВА СВЕТЛАНА","year":1970,"team":"Nord West","bib":"351","rank":"МС","status":"OK","place":4,"time":5379},
+{"name":"БУРДАНОВА НАТАЛЬЯ","year":1968,"team":"лично","bib":"347","status":"OK","place":5,"time":7791}
+]},
+{"name":"Ж55","results":[
+{"name":"ПОЖИДАЕВА ОЛЬГА","year":1955,"team":"Азимут","bib":"247","rank":"МС","status":"OK","place":1,"time":2067},
+{"name":"СОКОЛОВА СВЕТЛАНА","year":1963,"team":"Азимут","bib":"243","rank":"МС","status":"OK","place":2,"time":2319},
+{"name":"ГАВРИЛОВА ОЛЬГА","year":1958,"team":"Азимут","bib":"240","rank":"МС","status":"OK","place":3,"time":2652},
+{"name":"МАКЕЕВА НАДЕЖДА","year":1963,"team":"ПОЛЯРНАЯ ЗВЕЗДА ДДЮТ","bib":"244","rank":"КМС","status":"OK","place":4,"time":2677},
+{"name":"КУЗНЕЦОВА ЕЛЕНА","year":1956,"team":"Азимут","bib":"239","rank":"III","status":"OK","place":5,"time":2764},
+{"name":"ИВЛЕВА АЛЛА","year":1960,"team":"лично","bib":"246","rank":"III","status":"OK","place":6,"time":3212},
+{"name":"ФИРСОВА ТАМАРА","year":1957,"team":"Азимут","bib":"245","status":"OK","place":7,"time":4457},
+{"name":"ЯШУКОВА НАТАЛЬЯ","year":1956,"team":"Азимут","bib":"241","rank":"I","status":"OK","place":8,"time":5076}
+]},
+{"name":"Ж65","results":[
+{"name":"СТЕПАНЯНЦ ТАТЬЯНА","year":1951,"team":"Азимут","bib":"320","rank":"КМС","status":"OK","place":1,"time":3191},
+{"name":"МИНИНА НИНА","year":1953,"team":"Азимут","bib":"322","rank":"I","status":"OK","place":2,"time":3732},
+{"name":"РУСАКОВА ЛАРИСА","year":1952,"team":"Азимут","bib":"318","status":"OK","place":3,"time":5182},
+{"name":"ЛАКТИОНОВА НИНА","year":1950,"team":"Азимут","bib":"317","rank":"КМС","status":"MP"}
+]},
+{"name":"М21","results":[
+{"name":"КУЗЬМИН ВАСИЛИЙ","year":1986,"team":"ALKO-STOP","bib":"15","rank":"МС","status":"OK","place":1,"time":2539},
+{"name":"ЗАБОЙКИН АНДРЕЙ","year":1976,"team":"Гольфстрим-Z","bib":"17","rank":"МС","status":"OK","place":2,"time":2572},
+{"name":"ИВАНОВ АЛЕКСАНДР","year":1992,"team":"лично","bib":"12","rank":"КМС","status":"OK","place":3,"time":2607},
+{"name":"ПЬЯНКОВ ДАНИИЛ","year":1980,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"9","rank":"МС","status":"OK","place":4,"time":2800},
+{"name":"Малышев Николай","year":1982,"team":"ALKO-STOP","bib":"20","rank":"КМС","status":"OK","place":5,"time":2847},
+{"name":"ДМИТРИЕВ МАКСИМ","year":1994,"team":"ВИФК","bib":"3","rank":"МС","status":"OK","place":6,"time":3025},
+{"name":"ГРУШИН СЕРГЕЙ","year":1976,"team":"лично","bib":"10","rank":"МС","status":"OK","place":7,"time":3233},
+{"name":"ГУСЕВ ИЛЬЯ","year":1970,"team":"Nord West","bib":"1","rank":"МС","status":"OK","place":8,"time":3288},
+{"name":"КИРГЕТОВ МИХАИЛ","year":1970,"team":"лично","bib":"22","rank":"КМС","status":"OK","place":9,"time":3378},
+{"name":"НИКОЛЬСКИЙ АРТЁМ","year":1984,"team":"Эверест","bib":"21","rank":"МС","status":"OK","place":10,"time":3390},
+{"name":"МЕДВЕДЕВ НИКИТА","year":1996,"team":"ВИФК","bib":"5","rank":"КМС","status":"OK","place":11,"time":3455},
+{"name":"ГАЛОВ ВЛАДИМИР","year":1993,"team":"лично","bib":"14","rank":"МС","status":"OK","place":12,"time":3516},
+{"name":"КУДРЯВЦЕВ ИЛЬЯ","year":1995,"team":"Nord-West СДЮСШОР2","bib":"2","rank":"МС","status":"OK","place":13,"time":3771},
+{"name":"РУСАКОВ СЕРГЕЙ","year":1988,"team":"Азимут","bib":"19","rank":"I","status":"OK","place":14,"time":3816},
+{"name":"КАЛАЧЕВ ВЛАДИСЛАВ","year":1996,"team":"ВИФК","bib":"13","rank":"КМС","status":"OK","place":15,"time":3890},
+{"name":"РУМЯНЦЕВ ДЕНИС","year":1989,"team":"Азимут","bib":"6","rank":"III","status":"OK","place":16,"time":5309},
+{"name":"САФРОНОВ СТЕПАН","year":1996,"team":"ВИФК","bib":"7","rank":"I","status":"OK","place":17,"time":6322}
+]},
+{"name":"М11","results":[
+{"name":"НИКОЛЬСКИЙ ДЕНИС","year":2007,"team":"БалтийскийБерег-ОЕ","bib":"311","rank":"Iю","status":"OK","place":1,"time":1490},
+{"name":"ДОНСКИХ РОМАН","year":2007,"team":"Эверест","bib":"304","rank":"Iю","status":"OK","place":2,"time":1852},
+{"name":"БОТОВ АЛЕКСЕЙ","year":2009,"team":"ВСШОР Кузьмолово","bib":"305","rank":"IIIю","status":"OK","place":3,"time":1981},
+{"name":"ВЕРДАЙНЕН МАТВЕЙ","year":2008,"team":"ВСШОР Кузьмолово","bib":"312","status":"OK","place":4,"time":2023},
+{"name":"ЛУБЯГИН КИРИЛЛ","year":2007,"team":"Эверест","bib":"310","rank":"IIIю","status":"OK","place":5,"time":2059},
+{"name":"СВИНОБОЕВ НИКИТА","year":2007,"team":"ВСШОР Кузьмолово","bib":"302","rank":"IIIю","status":"OK","place":6,"time":2285},
+{"name":"МАЛИНИН ЯРОСЛАВ","year":2008,"team":"ПОЛЯРНАЯ ЗВЕЗДА ДДЮТ","bib":"301","rank":"IIIю","status":"OK","place":7,"time":2920},
+{"name":"Ефимочкин Илья","year":2007,"team":"Выборг","bib":"306","status":"OK","place":8,"time":3636},
+{"name":"ХОЛСТОВ РОМАН","year":2008,"team":"Эверест","bib":"308","status":"OK","place":9,"time":4669},
+{"name":"ТЕПЕРЕВ ПАВЕЛ","year":2009,"team":"ВСШОР Кузьмолово","bib":"309","rank":"IIIю","status":"MP"}
+]},
+{"name":"М14","results":[
+{"name":"ТИМОФЕЕВ ИВАН","year":2004,"team":"ВСШОР Кузьмолово","bib":"206","rank":"II","status":"OK","place":1,"time":1842},
+{"name":"ДВОРКИН БОРИС","year":2004,"team":"Nord-West СДЮСШОР2","bib":"220","rank":"II","status":"OK","place":2,"time":2155},
+{"name":"ПАВЛОВСКИЙ ГЛЕБ","year":2006,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"207","rank":"Iю","status":"OK","place":3,"time":2215},
+{"name":"ЗАБЕЛИН МИХАИЛ","year":2005,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"223","rank":"Iю","status":"OK","place":4,"time":2294},
+{"name":"ХРИПУН АЛЕКСЕЙ","year":2005,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"216","rank":"Iю","status":"OK","place":5,"time":2380},
+{"name":"СЕНИН ИВАН","year":2004,"team":"Nord-West СДЮСШОР2","bib":"212","rank":"II","status":"OK","place":6,"time":2588},
+{"name":"Грищук Никита","year":2005,"team":"ВСШОР Кузьмолово","bib":"211","rank":"Iю","status":"OK","place":7,"time":2589},
+{"name":"ДУБЕНКОВ ВЛАДИСЛАВ","year":2005,"team":"ПОЛЯРНАЯ ЗВЕЗДА ДДЮТ","bib":"203","rank":"IIю","status":"OK","place":8,"time":2790},
+{"name":"ЕЛКИН ЯКОВ","year":2004,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"201","rank":"III","status":"OK","place":9,"time":2896},
+{"name":"ТИМОФЕЕВ АЛЕКСАНДР","year":2005,"team":"Эверест","bib":"205","rank":"Iю","status":"OK","place":10,"time":2908},
+{"name":"ОВСЯНИКОВ АЛЕЕКСЕЙ","year":2005,"team":"Эверест","bib":"217","rank":"IIю","status":"OK","place":11,"time":3135},
+{"name":"БЕЛОВ МИХАИЛ","year":2006,"team":"Северный ветер СДЮСШ","bib":"202","rank":"IIю","status":"OK","place":12,"time":3686},
+{"name":"ЛЕБЕДЬКОВ МАКСИМ","year":2005,"team":"Эверест","bib":"215","rank":"I","status":"OK","place":13,"time":3736},
+{"name":"Лавров Иван","year":2005,"team":"Выборг","bib":"214","status":"OK","place":14,"time":3824},
+{"name":"КОЖЕВНИКОВ ДАНИЛА","year":2005,"team":"Эверест","bib":"213","rank":"Iю","status":"OK","place":15,"time":4470},
+{"name":"КОМАРОВ ИВАН","year":2005,"team":"Nord West","bib":"210","rank":"IIю","status":"OK","place":16,"time":4628},
+{"name":"ЛОШКАРЁВ ПАВЕЛ","year":2006,"team":"ПОЛЯРНАЯ ЗВЕЗДА ДДЮТ","bib":"208","rank":"IIю","status":"MP"},
+{"name":"СТРИМОВСКИЙ МАРК","year":2005,"team":"БЕЛЫЕ НОЧИ Всев ДЮСШ","bib":"209","rank":"Iю","status":"DNF"},
+{"name":"КУДРЯВЦЕВ АЛЕКСЕЙ","year":2004,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"218","rank":"Iю","status":"MP"},
+{"name":"Баранник Артем","year":2006,"team":"Выборг","bib":"219","status":"MP"},
+{"name":"Патрикеев Николай","year":2005,"team":"Выборг","bib":"221","status":"MP"},
+{"name":"Васильев Дмитрий","team":"лично","bib":"224","status":"MP"}
+]},
+{"name":"М17","results":[
+{"name":"АЛЯБЬЕВ КОНСТАНТИН","year":2001,"team":"СДЮСШОР Бал бер Pete","bib":"120","rank":"КМС","status":"OK","place":1,"time":2726},
+{"name":"КОТОВ ВЯЧЕСЛАВ","year":2001,"team":"БалтийскийБерег - О","bib":"133","rank":"I","status":"OK","place":2,"time":2880},
+{"name":".","team":"рез","bib":"125","status":"OK","place":3,"time":2979},
+{"name":"БУТКО ДАНИЛА","year":2003,"team":"ВСШОР Кузьмолово","bib":"122","rank":"II","status":"OK","place":4,"time":3398},
+{"name":"ИВАНОВ ПАВЕЛ","year":2003,"team":"Полярная звезда МБУ","bib":"121","rank":"I","status":"OK","place":5,"time":3444},
+{"name":"ТИЗЯЕВ АЛЕКСАНДР","year":2002,"team":"СДЮСШОР Бал бер Pete","bib":"124","rank":"II","status":"OK","place":6,"time":3526},
+{"name":"СУЛИМА ДЕНИС","year":2002,"team":"СДЮСШОР Бал бер Pete","bib":"118","rank":"III","status":"OK","place":7,"time":3655},
+{"name":"РОСЛОВ ДМИТРИЙ","year":2003,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"119","rank":"I","status":"OK","place":8,"time":3660},
+{"name":"КАШИН КОНСТАНТИН","year":2003,"team":"СДЮСШОР Бал бер Pete","bib":"130","rank":"I","status":"OK","place":9,"time":3707},
+{"name":"МОЛОЛКИН КИРИЛЛ","year":2001,"team":"СДЮСШОР Бал бер Pete","bib":"128","rank":"I","status":"OK","place":10,"time":3765},
+{"name":"КЛАДИЕНКО ОЛЕГ","year":2003,"team":"СДЮСШОР Бал бер Pete","bib":"116","rank":"I","status":"OK","place":11,"time":4038},
+{"name":"Клочев Александр","year":2002,"team":"СДЮСШОР Бал бер Pete","bib":"132","rank":"Iю","status":"OK","place":12,"time":4283},
+{"name":"ЧАЙКА ТИМОФЕЙ","year":2002,"team":"Эверест","bib":"127","rank":"III","status":"OK","place":13,"time":4299},
+{"name":"БЕЛЯВЦЕВ ИЛЬЯ","year":2002,"team":"Полярная звезда МБУ","bib":"131","rank":"II","status":"OK","place":14,"time":5223},
+{"name":"РУДЕНКО СЕРГЕЙ","year":2002,"team":"Nord-West СДЮСШОР2","bib":"117","rank":"II","status":"OK","place":15,"time":5455},
+{"name":"Охотников Михаил","year":2002,"team":"Выборг","bib":"123","rank":"I","status":"OK","place":16,"time":5789},
+{"name":"Спиридонов Никита","year":2002,"team":"Выборг","bib":"129","status":"MP"}
+]},
+{"name":"М20","results":[
+{"name":"КАПУСТИН ВЛАДИМИР","year":1998,"team":"ВИФК","bib":"25","rank":"КМС","status":"OK","place":1,"time":3792},
+{"name":"КУДРЯВЦЕВ НИКОЛАЙ","year":2000,"team":"Nord-West СДЮСШОР2","bib":"24","rank":"КМС","status":"OK","place":2,"time":3853},
+{"name":"Крупчаников Илья","year":1998,"team":"ВИФК","bib":"29","rank":"КМС","status":"OK","place":3,"time":3863},
+{"name":"Николаев Михаил","year":1998,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"28","rank":"I","status":"OK","place":4,"time":3870},
+{"name":"ИВАНОВ НИКИТА","year":1999,"team":"Полярная звезда МБУ","bib":"26","rank":"КМС","status":"OK","place":5,"time":3963},
+{"name":"ТОКАРЕВ ПАВЕЛ","year":1999,"team":"ВИФК","bib":"23","rank":"КМС","status":"OK","place":6,"time":4416},
+{"name":"СЕРДЮК ИГОРЬ","year":1999,"team":"ВИФК","bib":"27","rank":"I","status":"OK","place":7,"time":5247}
+]},
+{"name":"М35","results":[
+{"name":"БЕЛОВ Сергей","year":1978,"team":"Северный ветер СДЮСШ","bib":"30","rank":"КМС","status":"OK","place":1,"time":3676},
+{"name":"ДЕШКО ВАЛЕРИЙ","year":1957,"team":"Азимут","bib":"39","rank":"КМС","status":"OK","place":2,"time":3802},
+{"name":"ЛОГВИНЧУК АЛЕКСАНДР","year":1968,"team":"лично","bib":"42","rank":"МС","status":"OK","place":3,"time":3902},
+{"name":"РУМЯНЦЕВ ЮРИЙ","year":1963,"team":"Азимут","bib":"32","rank":"КМС","status":"OK","place":4,"time":3918},
+{"name":"СЕНИН МИХАИЛ","year":1978,"team":"лично","bib":"34","rank":"КМС","status":"OK","place":5,"time":3931},
+{"name":"БОРОДУЛИН ЮРИЙ","year":1959,"team":"лично","bib":"31","rank":"МС","status":"OK","place":6,"time":4083},
+{"name":"ИВАНОВ ВЛАДИМИР","year":1962,"team":"IVANOV","bib":"37","rank":"МС","status":"OK","place":7,"time":4360},
+{"name":"ЕРЕМИН СЕРГЕЙ","year":1979,"team":"лично","bib":"36","rank":"II","status":"OK","place":8,"time":6096},
+{"name":"ЕДЕМСКИЙ АНДРЕЙ","year":1981,"team":"ALKO-STOP","bib":"35","rank":"КМС","status":"DNF"},
+{"name":"ФЕРШАЛОВ АНДРЕЙ","year":1958,"team":"лично","bib":"40","rank":"КМС","status":"MP"}
+]},
+{"name":"М45","results":[
+{"name":"ЗДЕБЛОВСКИЙ АЛЕКСЕЙ","year":1973,"team":"bbb team","bib":"136","rank":"III","status":"OK","place":1,"time":3412},
+{"name":"КОРНИЛЬЕВ СЕРГЕЙ","year":1971,"team":"лично","bib":"137","rank":"КМС","status":"OK","place":2,"time":4593},
+{"name":"МУРАВНИК ДМИТРИЙ","year":1972,"team":"Лемур","bib":"139","rank":"II","status":"OK","place":3,"time":5054},
+{"name":"СТРИМОВСКИЙ ЛЕОНИД","year":1971,"team":"БЕЛЫЕ НОЧИ Всев ДЮСШ","bib":"138","rank":"КМС","status":"OK","place":4,"time":5058},
+{"name":"СУВОРКИН ПАВЕЛ","year":1973,"team":"Полярная звезда МБУ","bib":"134","rank":"III","status":"OK","place":5,"time":5122},
+{"name":"КОТЛЯРСКИЙ АЛЕКСАНДР","year":1967,"team":"Северный Ветер","bib":"135","status":"MP"}
+]},
+{"name":"М55","results":[
+{"name":"ФЕДОРОВ НИКОЛАЙ","year":1961,"team":"лично","bib":"354","rank":"МС","status":"OK","place":1,"time":3081},
+{"name":"КОВАЛЕНКО НИКОЛАЙ","year":1954,"team":"Азимут","bib":"358","rank":"КМС","status":"OK","place":2,"time":3510},
+{"name":"ПЬЯНКОВ СЕРГЕЙ","year":1955,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"353","rank":"I","status":"OK","place":3,"time":3759},
+{"name":"СТРИМОВСКИЙ МИХАИЛ","year":1960,"team":"БЕЛЫЕ НОЧИ Всев ДЮСШ","bib":"352","rank":"КМС","status":"OK","place":4,"time":4473},
+{"name":"РЫЛОВ ВИКТОР","year":1956,"team":"лично","bib":"357","status":"OK","place":5,"time":4528},
+{"name":"ОСИПОВ АЛЕКСАНДР","year":1957,"team":"Азимут","bib":"356","rank":"КМС","status":"MP"}
+]},
+{"name":"М65","results":[
+{"name":"ЛЕСНИКОВ СТАНИСЛАВ","year":1951,"team":"Азимут","bib":"249","rank":"КМС","status":"OK","place":1,"time":1601},
+{"name":"КОЗЬМОВ АЛЕКСАНДР","year":1946,"team":"Эверест","bib":"252","rank":"КМС","status":"OK","place":2,"time":2114},
+{"name":"НОВОЖИЛОВ ВАЛЕРИЙ","year":1950,"team":"Азимут","bib":"248","rank":"КМС","status":"OK","place":3,"time":2668},
+{"name":"ТАРАСОВ БОРИС","year":1945,"team":"Азимут","bib":"255","rank":"I","status":"OK","place":4,"time":2750},
+{"name":"НИКИТИН МИХАИЛ","year":1945,"team":"Азимут","bib":"251","rank":"III","status":"OK","place":5,"time":2767}
+]},
+{"name":"М75","results":[
+{"name":"ЖУКОВ ОЛЕГ","year":1938,"team":"Азимут","bib":"325","rank":"КМС","status":"OK","place":1,"time":2842},
+{"name":"БРЫНЦЕВ ВИКТОР","year":1933,"team":"Азимут","bib":"323","rank":"МС","status":"OK","place":2,"time":3440},
+{"name":"ПЛОСКИЙ ВЛАДИМИР","year":1943,"team":"Азимут","bib":"327","rank":"I","status":"OK","place":3,"time":3449}
+]}
+]}
+]
+}

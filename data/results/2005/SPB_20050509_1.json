@@ -1,0 +1,56 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20050509_1",
+"date":"2005-05-09",
+"name":"МТБ-О Парк Тур, 2 этап",
+"res":[
+{"date":"2005-05-09","source":"https://o-site.spb.ru/_races/050509/pt2.htm","local":"o-site.spb.ru/_races/050509/pt2.htm","date_from":"запись","sha256":"b9c46a7e1e07d769","parser":"winorient","converter":2,"software":"WinOrient","title":"Парк-Тур по велоориентированию (МТБ-О) Соревнования посвященные 60-летию Победы 09.05.05 Шуваловский парк",
+"classes":[
+{"name":"МЭ","results":[
+{"name":"Грицан Руслан","year":1978,"team":"Ориента Ski-O","bib":"5","rank":"МСМК","status":"OK","place":1,"time":2045},
+{"name":"Бондаренко Игорь","year":1968,"team":"MTBO SPb Club","bib":"12","rank":"МС","status":"OK","place":2,"time":2158},
+{"name":"Шелехин Анатолий","year":1968,"team":"лично","bib":"20","rank":"МС","status":"OK","place":3,"time":2251},
+{"name":"Литвинов Александр","team":"ПРО-СПОРТ","bib":"29","status":"OK","place":4,"time":2257},
+{"name":"Здебловский Алексей","year":1973,"team":"MTBO SPb Club","bib":"22","rank":"МС","status":"OK","place":5,"time":2297},
+{"name":"Куокканен Андрей","year":1975,"team":"Яркий Мир","bib":"16","rank":"МС","status":"OK","place":6,"time":2306},
+{"name":"Логвинчук Александр","year":1968,"team":"MTBO SPb Club","bib":"28","rank":"МС","status":"OK","place":7,"time":2394},
+{"name":"Аверин Андрей","year":1978,"team":"Гольфстрим","bib":"30","rank":"МС","status":"OK","place":8,"time":2545},
+{"name":"Гаврилов Игорь","team":"ПРО-СПОРТ","bib":"13","status":"OK","place":9,"time":2554},
+{"name":"Лосев Сергей","year":1959,"team":"Миля-Спорт","bib":"4","rank":"КМС","status":"OK","place":10,"time":2587},
+{"name":"Чернев Александр","year":1987,"team":"лично","bib":"42","rank":"I","status":"OK","place":11,"time":2762},
+{"name":"Горев Кирилл","bib":"45","rank":"МС","status":"OK","place":12,"time":2850},
+{"name":"Колтунов Владимир","year":1974,"team":"лично","bib":"24","rank":"I","status":"OK","place":13,"time":2895},
+{"name":"Горбунцов Борис","year":1983,"team":"Балтийский берег - Ф","bib":"11","rank":"I","status":"OK","place":14,"time":3222},
+{"name":"Ширвинский Владимир","team":"лично","bib":"3","status":"OK","place":15,"time":3385},
+{"name":"Ельцов Федор","year":1968,"team":"Велопитер","bib":"44","rank":"I","status":"OK","place":16,"time":3425},
+{"name":"Периков Алексей","year":1986,"team":"Гольфстрим","bib":"41","rank":"КМС","status":"OK","place":17,"time":3480},
+{"name":"Иванов Александр","year":1985,"team":"ЦСК МЧС Мос. обл.","bib":"1","rank":"I","status":"OK","place":18,"time":3481},
+{"name":"Бытенский Александр","year":1978,"team":"лично","bib":"2","rank":"I","status":"OK","place":19,"time":3598},
+{"name":"Муравник Дмитрий","year":1972,"team":"лично","bib":"21","status":"OK","place":20,"time":3601},
+{"name":"Панкратьев Борис","year":1933,"team":"MTBO SPb Club","bib":"15","rank":"КМС","status":"OK","place":21,"time":3714},
+{"name":"Иванов Александр","year":1960,"team":"ЦСК МЧС Мос. обл.","bib":"19","rank":"I","status":"OK","place":22,"time":3891},
+{"name":"Федоров Андрей","year":1986,"team":"лично","bib":"17","status":"OK","place":23,"time":4622},
+{"name":"Переверзин Андрей","team":"лично","bib":"25","status":"OK","place":24,"time":5432},
+{"name":"Лапшин Александр","team":"Яркий Мир","bib":"26","status":"OK","place":25,"time":5594},
+{"name":"Лебединский Валерий","year":1983,"team":"лично","bib":"14","status":"MP"},
+{"name":"Лебедев Вадим","year":1983,"team":"лично","bib":"23","status":"MP"},
+{"name":"Желомонов Антон","year":1986,"team":"Гольфстрим","bib":"18","rank":"КМС","status":"DNF"}
+]},
+{"name":"ЖЭ","results":[
+{"name":"Горбунцова Наталья","year":1983,"team":"Балтийский берег - Ф","bib":"37","rank":"МС","status":"OK","place":1,"time":2518},
+{"name":"Дворко Надежда","year":1983,"team":"АВС ЦФК Моск. р-на","bib":"32","rank":"МС","status":"OK","place":2,"time":3386},
+{"name":"Муравник Екатерина","year":1975,"team":"лично","bib":"36","status":"OK","place":3,"time":3448},
+{"name":"Илларионова Екатерина","year":1983,"team":"MTBO SPb Club","bib":"31","rank":"КМС","status":"OK","place":4,"time":3660},
+{"name":"Куокканен Екатерина","team":"Яркий Мир","bib":"35","rank":"МС","status":"OK","place":5,"time":3686},
+{"name":"Ельцова Ольга","year":1968,"team":"Миля-Спорт","bib":"43","rank":"I","status":"OK","place":6,"time":4375},
+{"name":"Лосева Юлия","year":1984,"team":"Миля-Спорт","bib":"38","rank":"КМС","status":"OK","place":7,"time":4501},
+{"name":"Пирожкова Надежда","team":"АВС ЦФК Моск. р-на","bib":"33","rank":"I","status":"OK","place":8,"time":4773}
+]},
+{"name":"МЖ14","results":[
+{"name":"Тимухин Максим","year":1991,"team":"Балтийский Берег -АШ","bib":"39","rank":"IIIю","status":"OK","place":1,"time":2722},
+{"name":"Муравник Елизавета","year":1994,"team":"лично","bib":"40","status":"OK","place":2,"time":4009}
+]}
+]}
+]
+}

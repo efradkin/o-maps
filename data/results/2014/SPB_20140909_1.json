@@ -1,0 +1,67 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20140909_1",
+"date":"2014-09-09",
+"name":"Ориентир-8",
+"res":[
+{"date":"2014-09-09","source":"http://o-site.spb.ru/_races/140323_OR/140909_res.htm","local":"o-site.spb.ru/_races/140323_OR/140909_res.htm","date_from":"запись","sha256":"da42e33a565138e4","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-8. Укороченная дистанция, 09.09.2014. Протокол результатов.",
+"classes":[
+{"name":"МА","results":[
+{"last":"КОМАРОВ","first":"КИРИЛЛ","year":1997,"team":"КАЛИНКА","bib":"92","rank":"мс","status":"OK","place":1,"time":2388},
+{"last":"ДЕШКО","first":"ВАЛЕРИЙ","year":1957,"team":"Азимут","bib":"32","rank":"кмс","status":"OK","place":2,"time":2797},
+{"last":"ШАНЦЕВ","first":"ДМИТРИЙ","year":1986,"team":"Белые Ночи","bib":"141","rank":"кмс","status":"OK","place":3,"time":3020},
+{"last":"ХРАБРЫХ","first":"ИВАН","year":1973,"team":"Азимут","bib":"66","rank":"1р","status":"OK","place":4,"time":3684},
+{"last":"БИБИЧ","first":"АНДРЕЙ","year":1970,"team":"31КП-СЕСТРОРЕЦК","bib":"21","status":"OK","place":5,"time":3691},
+{"last":"МУХИН","first":"ЕВГЕНИЙ","year":1997,"team":"КАЛИНКА","bib":"41","rank":"кмс","status":"OK","place":6,"time":4035},
+{"last":"ОЛЬШИН","first":"ВАСИЛИЙ","year":1960,"team":"Азимут","bib":"52","rank":"1р","status":"OK","place":7,"time":4040},
+{"last":"БИБИЧ","first":"ПАВЕЛ","year":1998,"team":"31КП-СЕСТРОРЕЦК","bib":"96","rank":"1р","status":"OK","place":8,"time":4046},
+{"last":"ОСИПОВ","first":"АЛЕКСАНДР","year":1957,"team":"Азимут","bib":"150","rank":"кмс","status":"OK","place":9,"time":4130},
+{"last":"АЛТУХОВ","first":"АЛЕКСЕЙ","year":1980,"team":"Белые Ночи Всеволожская ДЮСШ","bib":"147","status":"OK","place":10,"time":4348},
+{"last":"ПОНТАПЛЕВ","first":"ВАСИЛИЙ","year":1971,"team":"ЛИЧНО","bib":"189","rank":"кмс","status":"OK","place":11,"time":4469},
+{"last":"ДУБИНИН","first":"АРТЕМ","year":1975,"team":"Chevy man","bib":"116","status":"OK","place":12,"time":4981},
+{"last":"МУХИН","first":"АЛЕКСАНДР","team":"ЛИЧНО","bib":"77","status":"OK","place":13,"time":5381},
+{"last":"БРЮШИНИН","first":"АЛЕКСЕЙ","year":1992,"team":"Лично","bib":"29","status":"OK","place":14,"time":6051},
+{"last":"АВЕРИЧЕВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"170","status":"OK","place":15,"time":6569},
+{"last":"ЗОЛОТЫХ","first":"АНДРЕЙ","year":1972,"team":"GoldTeam","bib":"139","rank":"2р","status":"MP"},
+{"last":"КОЛОБОВ","first":"АНДРЕЙ","year":1973,"team":"ЛИЧНО","bib":"178","rank":"мс","status":"MP"},
+{"last":"ЛУНЕВ","first":"РОМАН","year":1989,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"57","rank":"1р","status":"MP"},
+{"last":"ЧУМАКОВ","first":"ЮРИЙ","year":1952,"team":"Азимут","bib":"80","rank":"1р","status":"MP"}
+]},
+{"name":"ЖА","results":[
+{"last":"САВКИНА","first":"ЕКАТЕРИНА","year":1994,"team":"Северный ветер СДЮСШОР2","bib":"145","rank":"мс","status":"OK","place":1,"time":3108},
+{"last":"КУЦЕНИНА","first":"ЛЮБОВЬ","year":1990,"team":"Балтийский Берег (MS)","bib":"76","rank":"мс","status":"OK","place":2,"time":3282},
+{"last":"ГАЛАЙ","first":"АННА","year":1996,"team":"Белые Ночи","bib":"16","rank":"кмс","status":"OK","place":3,"time":5133},
+{"last":"ГУБАРЕВА","first":"ДАРЬЯ","year":1983,"team":"Азимут","bib":"83","status":"OK","place":4,"time":5933},
+{"last":"ЗОЛОТЫХ","first":"ЕКАТЕРИНА","year":1972,"team":"GoldTeam","bib":"188","status":"OK","place":5,"time":6823},
+{"last":"СЕМЁНОВА","first":"ЕЛЕНА","year":1960,"team":"Азимут","bib":"87","rank":"2р","status":"OK","place":6,"time":7696}
+]},
+{"name":"МВ","results":[
+{"last":"ЛЕСНИКОВ","first":"СТАНИСЛАВ","year":1951,"team":"Азимут","bib":"72","rank":"кмс","status":"OK","place":1,"time":2232},
+{"last":"ДОБРИЦКИЙ","first":"АЛЕКСАНДР","year":1966,"team":"ВЕСТА","bib":"58","rank":"кмс","status":"OK","place":2,"time":2506},
+{"last":"ТЕРОВСКИЙ","first":"ВЛАДИМИР","year":1949,"team":"Азимут","bib":"172","status":"OK","place":3,"time":3591},
+{"last":"ПРЕДКО","first":"ФЁДОР","year":2001,"team":"О-СЕСТРОРЕЦК","bib":"184","rank":"3р","status":"OK","place":4,"time":4502},
+{"last":"МАЩЕНКО","first":"НИКИТА","year":2000,"team":"31КП-СЕСТРОРЕЦК","bib":"183","rank":"3ю","status":"OK","place":5,"time":4868},
+{"last":"ПЫШКИН","first":"ВОВА","year":2001,"team":"31КП-СЕСТРОРЕЦК","bib":"180","rank":"1ю","status":"OK","place":6,"time":5141},
+{"last":"ВАСИЛЬЕВ","first":"ДЕНИС","year":1998,"team":"31КП-СЕСТРОРЕЦК","bib":"25","rank":"3р","status":"OK","place":7,"time":5400}
+]},
+{"name":"ЖВ","results":[
+{"last":"РЯБОВА","first":"МАРТА","year":2000,"team":"31КП-СЕСТРОРЕЦК","bib":"115","rank":"1р","status":"OK","place":1,"time":3831},
+{"last":"ГАВРИЛОВА","first":"ДАРЬЯ","year":2001,"team":"31КП-СЕСТРОРЕЦК","bib":"15","rank":"2р","status":"MP"}
+]},
+{"name":"МС","results":[
+{"last":"ЛОБАЧЁВ","first":"ЮРИЙ","year":1934,"team":"Азимут","bib":"81","rank":"2р","status":"OK","place":1,"time":4025},
+{"last":"РОДЧЕНКОВ","first":"ДАНИИЛ","year":2004,"team":"68 ШКОЛА","bib":"181","status":"OK","place":2,"time":4551},
+{"last":"ДЕМИШИН","first":"МИХАИЛ","year":2004,"team":"68 ШКОЛА","bib":"28","status":"OK","place":3,"time":4560},
+{"last":"МАЛИНИН","first":"ЕВГЕНИЙ","year":1949,"team":"Азимут","bib":"158","rank":"1р","status":"MP"},
+{"last":"СЫЛКИН","first":"АНДРЕЙ","year":2004,"team":"ВЕСТА","bib":"182","rank":"3р","status":"MP"},
+{"last":"СЫЛКИН","first":"ЕГОР","year":2007,"team":"ВЕСТА","bib":"155","status":"MP"},
+{"last":"ИВАНОВ","first":"ПЁТР","year":2004,"team":"ВЕСТА","bib":"49","status":"MP"}
+]},
+{"name":"ЖС","results":[
+{"last":"ЖУРАВЛЁВА","first":"ЕЛЕНА","year":2003,"team":"68 ШКОЛА","bib":"23","status":"OK","place":1,"time":4349},
+{"last":"КОНОПЛЁВА","first":"МАРИЯ","year":2002,"team":"68 ШКОЛА","bib":"79","status":"OK","place":2,"time":4358}
+]}
+]}
+]
+}

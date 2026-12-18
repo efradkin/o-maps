@@ -1,0 +1,107 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20231028_5",
+"date":"2023-10-28",
+"name":"HARD-Rogaine | Night",
+"res":[
+{"date":"2023-10-28","source":"http://hardrogaine.ru/HR_Night2023_results.htm","local":"hardrogaine.ru/HR_Night2023_results.htm","date_from":"запись","sha256":"ba10e6d9b674b4d8","parser":"sfr","converter":2,"software":"SFR","title":"HARD ROGAINE | Night 2023. Rogaine, 28.10.2023. Протокол результатов.",
+"classes":[
+{"name":"3М","results":[
+{"name":"Дешко Валерий","year":1957,"team":"Азимут","bib":"863","status":"OK","place":1,"time":10599,"points":106},
+{"name":"Соломатин Дмитрий","year":1973,"team":"Мамонты","bib":"869","status":"OK","place":2,"time":10623,"points":92},
+{"name":"Чайников Константин","year":1991,"team":"Office K","bib":"870","status":"OK","place":3,"time":10560,"points":74},
+{"name":"Ситало Андрей","year":1992,"team":"лично","bib":"868","status":"OK","place":4,"time":10789,"points":69},
+{"name":"Воронин Павел","year":1988,"team":"лично","bib":"862","status":"OK","place":5,"time":10316,"points":59},
+{"name":"Иванов Юрий","year":1987,"team":"Бешеные бобры","bib":"866","status":"OK","place":6,"time":10320,"points":59},
+{"name":"Русак Павел","year":1978,"team":"Древесина","bib":"867","status":"OK","place":7,"time":10545,"points":46},
+{"name":"Дранишников Владимир","year":1991,"team":"лично","bib":"864","status":"DNS","points":0},
+{"name":"Иванов Евгений","year":1986,"team":"Сосновка","bib":"865","status":"DNS","points":0}
+]},
+{"name":"3Ж","results":[
+{"name":"Салихова Диана","year":1984,"team":"100х24.ru","bib":"860","status":"OK","place":1,"time":11283,"points":92,"penalty":9},
+{"name":"Терешонкова Валерия","year":1999,"team":"Под Солнцем","bib":"861","status":"OK","place":2,"time":10764,"points":69},
+{"name":"Кизиляева Екатерина","year":1986,"team":"ШСК ГБОУ школы 98","bib":"858","status":"OK","place":3,"time":10872,"points":50,"penalty":2},
+{"name":"Кирсанова Юлия","year":1983,"team":"HARD RUN CLUB","bib":"859","status":"OK","place":3,"time":10872,"points":50,"penalty":2}
+]},
+{"name":"3МЖ","results":[
+{"name":"Славинский Валерий, Олифир Маргарита","team":"SATUREAL","bib":"877","status":"OK","place":1,"time":10512,"points":105},
+{"name":"Маликов Игорь, Воронюк Марина","team":"White Wolves","bib":"875","status":"OK","place":2,"time":10444,"points":93},
+{"name":"Гущин Сергей, Минеева Анна","team":"Terentiy run porno team","bib":"874","status":"OK","place":3,"time":10671,"points":58},
+{"name":"Молчановский Михаил, Химунина Екатерина","team":"ИТМО","bib":"876","status":"OK","place":4,"time":10907,"points":49,"penalty":2},
+{"name":"Астахов Михаил, Боговина Светлана","team":"Тук-тук, это Гоша","bib":"871","status":"OK","place":5,"time":9730,"points":35},
+{"name":"Власова Алена, Власов Ярослав","team":"Сыроежки","bib":"873","status":"OK","place":6,"time":11956,"points":30,"penalty":20},
+{"name":"Васкан Александр, Васкан Анна","team":"Диванодавы","bib":"872","status":"OK","place":7,"time":12736,"points":12,"penalty":33}
+]},
+{"name":"6М","results":[
+{"name":"Родионов Иван","year":1992,"team":"Феникс","bib":"825","status":"OK","place":1,"time":20571,"points":268},
+{"name":"Короленко Сергей","year":1992,"team":"ИТМО","bib":"819","status":"OK","place":2,"time":21033,"points":260},
+{"name":"Новиков Павел","year":1984,"team":"лично","bib":"879","status":"OK","place":3,"time":21885,"points":247,"penalty":5},
+{"name":"Ляшков Ефим","year":1995,"team":"О-Здоровья","bib":"821","status":"OK","place":4,"time":21443,"points":211},
+{"name":"Бекетов Андрей","year":1983,"team":"лично","bib":"814","status":"OK","place":5,"time":21876,"points":206,"penalty":5},
+{"name":"Русаков Сергей","year":1988,"team":"Азимут","bib":"826","status":"OK","place":6,"time":21310,"points":202},
+{"name":"Монахов Антон","year":1983,"team":"ТТ","bib":"822","status":"OK","place":7,"time":21361,"points":195},
+{"name":"Петров Владимир","year":1998,"team":"Один мах","bib":"823","status":"OK","place":8,"time":22298,"points":189,"penalty":12},
+{"name":"Пономарев Артем","year":1986,"team":"Dикие","bib":"824","status":"OK","place":9,"time":21214,"points":182},
+{"name":"Емельянов Евгений","year":1949,"team":"лично","bib":"817","status":"OK","place":10,"time":21123,"points":163},
+{"name":"Кончаев Борис","year":1972,"team":"Тюбик","bib":"818","status":"OK","place":11,"time":21298,"points":160},
+{"name":"Григорьев Алексей","year":1968,"team":"Тюбик","bib":"816","status":"OK","place":12,"time":21301,"points":160},
+{"name":"Шаманов Сергей","year":1989,"team":"лично","bib":"829","status":"OK","place":13,"time":21011,"points":122},
+{"name":"Леднев Андрей","year":1964,"team":"Отряд","bib":"820","status":"OK","place":14,"time":7200,"points":0},
+{"name":"Ворсин Дмитрий","year":1984,"team":"Юниор","bib":"815","status":"DNS","points":0},
+{"name":"Сметана Станислав","year":1981,"team":"stas.smetana","bib":"827","status":"DNS","points":0},
+{"name":"Таширев Денис","year":1982,"team":"лично","bib":"828","status":"DNS","points":0}
+]},
+{"name":"6Ж","results":[
+{"name":"Пильщикова Надежда","year":1990,"team":"лично","bib":"811","status":"OK","place":1,"time":21263,"points":230},
+{"name":"Панкратова Марина","year":2001,"team":"лично","bib":"810","status":"OK","place":2,"time":21325,"points":218},
+{"name":"Бессингер Анна","year":1984,"team":"Кириши","bib":"802","status":"OK","place":3,"time":21331,"points":218},
+{"name":"Умницына Елена","year":1979,"team":"Вместе","bib":"812","status":"OK","place":4,"time":20496,"points":187},
+{"name":"Магина Александра","year":1990,"team":"Dикие","bib":"808","status":"OK","place":5,"time":21219,"points":182},
+{"name":"Мухаметгарипова Светлана","year":1990,"team":"Турклуб Спутник","bib":"809","status":"OK","place":6,"time":21101,"points":150},
+{"name":"Анненкова Татьяна","year":1992,"team":"лично","bib":"801","status":"OK","place":7,"time":21701,"points":137,"penalty":2},
+{"name":"Хлебникова Полина","year":1998,"team":"Турклуб Урал","bib":"813","status":"OK","place":8,"time":20534,"points":113},
+{"name":"Гусева Евгения","year":1988,"team":"лично","bib":"805","status":"OK","place":9,"time":20536,"points":113},
+{"name":"Гриценко Мария","year":1997,"team":"Лично","bib":"804","status":"OK","place":10,"time":21534,"points":109},
+{"name":"Калихевич Ульяна","year":2002,"team":"лично","bib":"807","status":"OK","place":11,"time":21541,"points":103},
+{"name":"Булатова Ирина","year":1963,"team":"Глобустьеры","bib":"803","status":"OK","place":12,"time":21131,"points":87},
+{"name":"Дубовцева Валерия","year":2005,"team":"Спасатель - МОХ","bib":"806","status":"OK","place":13,"time":10800,"points":0}
+]},
+{"name":"6МЖ","results":[
+{"name":"Иванов Олег, Яснева Ольга","team":"OxyGen","bib":"833","status":"OK","place":1,"time":20946,"points":242},
+{"name":"Власюк Владимир, Колосова Алина","team":"Рикошетом","bib":"830","status":"OK","place":2,"time":21810,"points":239,"penalty":4},
+{"name":"Золотых Екатерина, Золотых Андрей","team":"GoldTeam","bib":"832","status":"OK","place":3,"time":21255,"points":213},
+{"name":"Осинин Александр, Епифанова Мария","team":"Заплутали","bib":"836","status":"OK","place":4,"time":20422,"points":167},
+{"name":"Подъяпольский Вячеслав, Самойленко Елена","team":"TravelRun","bib":"838","status":"OK","place":5,"time":20907,"points":159},
+{"name":"Мохова Дарья, Мохов Григорий","team":"Спаркбаги","bib":"834","status":"OK","place":6,"time":20824,"points":158},
+{"name":"Пащенко Петр, Козырская Кристина","team":"Большой Вопрос","bib":"837","status":"OK","place":7,"time":21692,"points":137,"penalty":2},
+{"name":"Пудрань Павел, Еловских Татьяна","team":"Отряд","bib":"839","status":"OK","place":8,"time":21236,"points":104},
+{"name":"Розина Полина, Веселов Антон","team":"ПМК «Спасатель»","bib":"840","status":"OK","place":9,"time":19501,"points":84},
+{"name":"Назарова Татьяна, Волынский Владимир","team":"Северный отряд","bib":"835","status":"OK","place":10,"time":20003,"points":69},
+{"name":"Голубчиков Евгений, Алакайа Ирина","team":"Слабоумие и отвага","bib":"831","status":"OK","place":11,"time":21279,"points":55}
+]},
+{"name":"4МВ","results":[
+{"name":"Левченко Владимир","year":1982,"team":"лично","bib":"878","status":"OK","place":1,"time":14764,"points":200,"penalty":7},
+{"name":"Дементьев Павел","year":1984,"team":"Купчино104","bib":"845","status":"OK","place":2,"time":14365,"points":197},
+{"name":"Потатосов Василий","year":1982,"team":"БЭСкарго","bib":"849","status":"OK","place":3,"time":14377,"points":162},
+{"name":"Алексеев Андрей","year":1985,"team":"ЖЭС-64","bib":"841","status":"OK","place":4,"time":14291,"points":137},
+{"name":"Корепанов Андрей","year":1987,"team":"18Rus","bib":"846","status":"OK","place":5,"time":14156,"points":113},
+{"name":"Андрюхин Михаил","year":1999,"team":"ПМК \"Спасатель\" - МОХ","bib":"842","status":"OK","place":6,"time":14064,"points":94},
+{"name":"Санников Илья","year":2004,"team":"лично","bib":"850","status":"OK","place":7,"time":12173,"points":63},
+{"name":"Пировский Игорь","year":1968,"team":"UNIVEGA","bib":"848","status":"OK","place":8,"time":11821,"points":61},
+{"name":"Летошнев Александр","year":2003,"team":"лично","bib":"847","status":"OK","place":9,"time":14144,"points":34},
+{"name":"Беспалов Сергей","year":1981,"team":"лично","bib":"843","status":"DNS","points":0},
+{"name":"Германенко Александр","year":1962,"team":"лично","bib":"844","status":"DNS","points":0}
+]},
+{"name":"4МЖВ","results":[
+{"name":"Илларионова Екатерина, Полубояринов Антон","team":"БЭСкарго","bib":"854","status":"OK","place":1,"time":14364,"points":170},
+{"name":"Балясникова Ольга, Балясников Евгений","year":1985,"team":"Пассажиры Сусанина","bib":"851","status":"OK","place":2,"time":14148,"points":124},
+{"name":"Германенко Денис, Германенко Екатерина","team":"Гнать Лося","bib":"852","status":"OK","place":3,"time":13792,"points":58},
+{"name":"Скороход Василий","year":2002,"team":"Newcomers","status":"OK","place":4,"time":11172,"points":39},
+{"name":"Павлов Александр, Романова Ульяна","team":"лично","bib":"855","status":"OK","place":5,"time":11399,"points":29},
+{"name":"Григорченков Юрий, Корянова Елена","team":"лично","bib":"853","status":"OK","place":6,"time":11466,"points":29},
+{"name":"Рождественский Павел, Рождественская Екатерина","team":"Не спеша","bib":"856","status":"OK","place":7,"time":14960,"points":20,"penalty":10}
+]}
+]}
+]
+}

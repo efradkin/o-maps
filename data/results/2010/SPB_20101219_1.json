@@ -1,0 +1,112 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20101219_1",
+"date":"2010-12-19",
+"name":"Всеволожская тропа, 1 этап",
+"res":[
+{"date":"2010-12-19","source":"http://www.o-site.spb.ru/_races/110410_tropa/101219_res.htm","local":"o-site.spb.ru/_races/110410_tropa/101219_res.htm","date_from":"запись","sha256":"5ca0b4cf4da43a7a","parser":"winorient","converter":2,"software":"WinOrient","title":"Всеволожская тропа 2010 1 этап 19 декабря 2010 г., пос. имени Морозова ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"МА","results":[
+{"name":"Назарычев Велимир","year":1992,"team":"Белые Ночи","bib":"31","status":"OK","place":1,"time":1966},
+{"name":"Попов Игорь","year":1992,"team":"Белые Ночи","bib":"33","status":"OK","place":2,"time":1983},
+{"name":"Горбатенков Игорь","year":1971,"team":"Белые Ночи","bib":"20","status":"OK","place":3,"time":2130},
+{"name":"Шайкин Николай","year":1996,"team":"Белые Ночи","bib":"45","status":"OK","place":4,"time":2254},
+{"name":"Наумов Дмитрий","year":1994,"team":"Белые Ночи","bib":"32","status":"OK","place":5,"time":2461},
+{"name":"Ульданов Руслан","year":1994,"team":"Белые Ночи","bib":"41","status":"OK","place":6,"time":2670},
+{"name":"Петров Вадим","year":1969,"team":"Охта","bib":"600","status":"OK","place":7,"time":2687},
+{"name":"Русаков Сергей","year":1988,"team":"лично","bib":"302","status":"OK","place":8,"time":2767},
+{"name":"Родионов Богдан","year":1996,"team":"Охта","bib":"56","status":"OK","place":9,"time":2796},
+{"name":"БОГДАНОВ АНТОН","year":1969,"team":"Азимут","bib":"11","status":"OK","place":10,"time":3174},
+{"name":"Кушнер Владимир","year":1985,"team":"Дубровка","bib":"407","status":"OK","place":11,"time":3957},
+{"name":"Курганов Янис","year":1985,"team":"ПМК \"Вега\"","bib":"3","status":"OK","place":12,"time":3959},
+{"name":"Волькенштейн Федор","year":1965,"team":"Азимут","bib":"12","status":"OK","place":13,"time":4114},
+{"name":"Кудрявцев Андрей","year":1976,"team":"п. Морозова","bib":"4","status":"OK","place":14,"time":4133},
+{"name":"НЕГИН СЕРГЕЙ","year":1954,"team":"Азимут","bib":"14","status":"OK","place":15,"time":4832},
+{"name":"Болоцкий Ян","year":1969,"team":"Охта","bib":"54","status":"NR"},
+{"name":"Уханев Влад","year":1996,"team":"Дубровка","bib":"700","status":"NR"}
+]},
+{"name":"МB","results":[
+{"name":"Ростов Роберт","year":1996,"team":"Кузьмолово 110%","bib":"87","status":"OK","place":1,"time":2140},
+{"name":"Билецкий Никита","year":1996,"team":"Кузьмолово 110%","bib":"88","status":"OK","place":2,"time":2164},
+{"name":"Кургузкин Виктор","year":1998,"team":"Белые Ночи","bib":"29","status":"OK","place":3,"time":3211},
+{"name":"Уханев Александр","year":1994,"team":"Дубровка","bib":"405","status":"OK","place":4,"time":4564},
+{"name":"Дьяконов Александр","year":1995,"team":"Щеглово","bib":"76","status":"NR"}
+]},
+{"name":"MC","results":[
+{"name":"Привалов Алексей","year":2000,"team":"Белые Ночи","bib":"34","status":"OK","place":1,"time":2930},
+{"name":"Краснов Михаил","year":1996,"team":"Дубровка","bib":"406","status":"OK","place":2,"time":2968},
+{"name":"Джаробаев Жан","year":1998,"team":"Белые Ночи","bib":"22","status":"OK","place":3,"time":3577},
+{"name":"Ершов Иван","year":2000,"team":"Белые Ночи","bib":"23","status":"OK","place":4,"time":3679},
+{"name":"Белоусов Юрий","year":1997,"team":"Морозовка","bib":"5","status":"OK","place":5,"time":3713},
+{"name":"Трофимов Дмитрий","year":1998,"team":"Морозовка","bib":"9","status":"OK","place":6,"time":3720},
+{"name":"Надтока Андрей","year":1997,"team":"Морозовка","bib":"202","status":"OK","place":7,"time":3989},
+{"name":"Величкин Сергей","year":1997,"team":"Морозовка","bib":"6","status":"OK","place":8,"time":4328},
+{"name":"Задорожный Виктор","year":2001,"team":"КДЮСШ-С","bib":"16","status":"OK","place":9,"time":4603},
+{"name":"Церкасевич Александр","year":1998,"team":"Охта","bib":"62","status":"OK","place":10,"time":4705},
+{"name":"Костыгов Олег","year":1998,"team":"Охта","bib":"51","status":"OK","place":11,"time":4908},
+{"name":"Даньчишен Даниил","year":2001,"team":"Охта","bib":"49","status":"OK","place":12,"time":5172},
+{"name":"Сумин Юрий","year":1997,"team":"Охта","bib":"58","status":"OK","place":13,"time":5475},
+{"name":"Кривошей Иван","year":1998,"team":"Щеглово","bib":"82","status":"OK","place":14,"time":6704},
+{"name":"Глебов Даниил","year":1999,"team":"Белые Ночи","bib":"19","status":"NR"},
+{"name":"Яковлев Иван","year":1996,"team":"Белые Ночи","bib":"46","status":"NR"},
+{"name":"Смирнов Артем","year":1999,"team":"Охта","bib":"53","status":"NR"},
+{"name":"Васильев Александр","year":1997,"team":"Щеглово","bib":"74","status":"NR"},
+{"name":"Дьяконов Евгений","year":1997,"team":"Щеглово","bib":"77","status":"NR"},
+{"name":"Тимофеев Роман","year":1998,"team":"Морозовка","bib":"101","status":"NR"},
+{"name":"Харатян Эдуард","year":1998,"team":"Морозовка","bib":"102","status":"NR"},
+{"name":"Буйнов Николай","year":1998,"team":"Морозовка","bib":"103","status":"NR"},
+{"name":"Пасынков Александр","year":1998,"team":"Морозовка","bib":"104","status":"NR"}
+]},
+{"name":"MD","results":[
+{"name":"Медведев Артем","year":2000,"team":"Белые Ночи","bib":"30","status":"OK","place":1,"time":2922},
+{"name":"Сайдашев Артур","year":2000,"team":"Белые Ночи","bib":"38","status":"OK","place":2,"time":3270},
+{"name":"Борис Владислав","year":2000,"team":"Белые Ночи","bib":"17","status":"OK","place":3,"time":3357},
+{"name":"Сторожилов Владислав","year":2003,"team":"Белые Ночи","bib":"39","status":"OK","place":4,"time":3378},
+{"name":"Оксенчук Дмитрий","year":2001,"team":"Дубровка","bib":"404","status":"OK","place":5,"time":3746},
+{"name":"Малащинский Алби","year":1999,"team":"лично","bib":"303","status":"OK","place":6,"time":4152},
+{"name":"Петко Михаил","year":2000,"team":"Щеглово","bib":"84","status":"OK","place":7,"time":5440},
+{"name":"Вихров Евгений","team":"Охта","bib":"601","status":"OK","place":8,"time":6125},
+{"name":"Краев Алексей","year":1999,"team":"Щеглово","bib":"81","status":"OK","place":9,"time":6655},
+{"name":"Ветров Даниил","year":2000,"team":"Морозовка","bib":"7","status":"OK","place":10,"time":10318},
+{"name":"Хохлов Сергей","team":"Агалатово","bib":"400","status":"NR"},
+{"name":"Александров Дима","team":"Агалатово","bib":"401","status":"NR"},
+{"name":"Васильев Толя","team":"Агалатово","bib":"402","status":"NR"},
+{"name":"Бараненков Вова","year":2001,"team":"Дубровка","bib":"403","status":"NR"}
+]},
+{"name":"DA","results":[
+{"name":"Чепаева Наталья","year":1992,"team":"Белые Ночи","bib":"44","status":"OK","place":1,"time":2581},
+{"name":"Пукалова Светлана","year":1986,"team":"Северный ветер","bib":"47","status":"OK","place":2,"time":3329},
+{"name":"Хлистун Юлия","year":1994,"team":"Белые Ночи","bib":"42","status":"OK","place":3,"time":3615},
+{"name":"Рысакова Ксения","year":1994,"team":"Белые Ночи","bib":"37","status":"OK","place":4,"time":3657}
+]},
+{"name":"DB","results":[
+{"name":"Рысакова Ирина","year":1998,"team":"Белые Ночи","bib":"36","status":"OK","place":1,"time":3436},
+{"name":"Коржавина Анна","year":1998,"team":"Охта","bib":"50","status":"OK","place":2,"time":4155},
+{"name":"Писаренко Елена","year":1998,"team":"Охта","bib":"55","status":"OK","place":3,"time":4171},
+{"name":"Василева Катерина","year":1957,"team":"лично","bib":"1","status":"OK","place":4,"time":5223},
+{"name":"НИКИТИНА НАТАЛЬЯ","year":1952,"team":"Азимут","bib":"15","status":"OK","place":5,"time":6375},
+{"name":"Тылгас Мария","year":1998,"team":"Охта","bib":"59","status":"NR"},
+{"name":"Васильева Анастасия","year":1995,"team":"Щеглово","bib":"75","status":"NR"}
+]},
+{"name":"DC","results":[
+{"name":"Кузнецова Лиза","year":1997,"team":"Морозовка","bib":"201","status":"OK","place":1,"time":3990},
+{"name":"Туник Настя","year":1997,"team":"Морозовка","bib":"200","status":"OK","place":2,"time":4000},
+{"name":"Кузнецова Елена","year":1956,"team":"лично","bib":"2","status":"OK","place":3,"time":6808},
+{"name":"Мавроди Оксана","year":1997,"team":"КДЮСШ-С","bib":"100","status":"NR"},
+{"name":"Смирнова Таня","team":"Охта","bib":"602","status":"NR"}
+]},
+{"name":"DD","results":[
+{"name":"Горбатенкова Анна","year":2004,"team":"Белые Ночи","bib":"21","status":"OK","place":1,"time":2621},
+{"name":"Шайкина Люба","year":2002,"team":"Белые Ночи","bib":"43","status":"OK","place":1,"time":2621},
+{"name":"Титова Мария","year":2000,"team":"Белые Ночи","bib":"40","status":"OK","place":3,"time":3044},
+{"name":"Иванова Екатерина","year":2002,"team":"Белые Ночи","bib":"24","status":"OK","place":4,"time":3383},
+{"name":"Кузьмичкина Юлия","year":2002,"team":"Белые Ночи","bib":"28","status":"OK","place":5,"time":3457},
+{"name":"Жиделева Таисия","year":2001,"team":"КДЮСШ-С","bib":"301","status":"OK","place":6,"time":4033},
+{"name":"Мистюкова Арина","year":2003,"team":"КДЮСШ-С","bib":"300","status":"OK","place":7,"time":4089},
+{"name":"Соколова Вера","year":2000,"team":"Морозовка","bib":"8","status":"OK","place":8,"time":10386},
+{"name":"Пиленевич Мария","year":1999,"team":"Щеглово","bib":"85","status":"NR"}
+]}
+]}
+]
+}
