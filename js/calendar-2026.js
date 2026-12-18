@@ -529,7 +529,8 @@ let events2026 = [
         map: 'pavlovsk_mariental_2022',
         owner: 'EGRV_EGR',
         strava: 17469230384,
-        me: 'М45'
+        me: 'М45',
+        foto: 17
     },
     {
         id: 'SPB_20260223_1',
@@ -553,7 +554,8 @@ let events2026 = [
         map: 'udelny_2022',
         publish: 'https://vk.com/album-230167293_312706609',
         strava: 17492293728,
-        me: 'М45'
+        me: 'М45',
+        foto: 18
     },
     {
         id: 'SPB_20260228_1',
@@ -642,7 +644,8 @@ let events2026 = [
         map: 'sestroretsk_tamozhennaya_doroga_2021',
         strava: 17634619444,
         me: 'МА',
-        o_gps: 24362
+        o_gps: 24362,
+        foto: 8
     },
     {
         id: 'SPB_20260308_1',
@@ -672,7 +675,8 @@ let events2026 = [
         publish: 'https://vk.com/album-230167293_312838601',
         planner: 'LHMNV',
         strava: 17645255591,
-        me: 'М45'
+        me: 'М45',
+        foto: 15
     },
     {
         id: 'SPB_20260308_2',
@@ -712,7 +716,8 @@ let events2026 = [
         planner: 'KSHN_D',
         video: 'https://www.youtube.com/watch?v=uCo8r89BL9w',
         strava: 17717209233,
-        me: 'Pro'
+        me: 'Pro',
+        foto: 9
     },
     {
         id: 'SPB_20260314_2',
@@ -748,7 +753,8 @@ let events2026 = [
         owner: 'WN',
         map: 'orovo_2019',
         strava: 17730150834,
-        me: 'MA'
+        me: 'MA',
+        foto: 6
     },
     {
         id: 'SPB_20260315_2',
@@ -778,7 +784,8 @@ let events2026 = [
         map: 'toksovo_kombyt_2017',
         planner: 'RDNV_B',
         strava: 17813096161,
-        me: 'МА'
+        me: 'МА',
+        foto: 11
     },
     {
         id: 'SPB_20260328_1',
@@ -821,7 +828,8 @@ let events2026 = [
         video: 'https://www.youtube.com/watch?v=iP2Ed47FwB4',
         map: 'sosnovka_2024',
         strava: 17887209338,
-        me: 'МА'
+        me: 'МА',
+        foto: 10
     },
     {
         id: 'SPB_20260329_1',
@@ -843,7 +851,8 @@ let events2026 = [
         planner: 'RDNV_I',
         map: 'serovo_2024',
         strava: 17899008083,
-        me: 'МА'
+        me: 'МА',
+        foto: 14
     },
     {
         id: 'SPB_20260329_2',
@@ -914,7 +923,8 @@ let events2026 = [
         info: 'Новая карта.',
         map: 'ilinsky_garden_2026',
         strava: 17938992230,
-        me: 'М'
+        me: 'М',
+        foto: 11
     },
     {
         id: 'SPB_20260402_1',
@@ -982,7 +992,8 @@ let events2026 = [
         reskeep: 852,
         map: 'ilychevo_2016',
         strava: 17973292237,
-        me: 'МА'
+        me: 'МА',
+        foto: 10
     },
     {
         id: 'SPB_20260405_1',
@@ -1140,7 +1151,8 @@ let events2026 = [
             'https://rutube.ru/video/8ef1b37645e776d989bc33f6459fcf89/'
         ],
         photo: ['https://vk.com/album-201330282_310563730','https://disk.yandex.ru/d/wnajivFECeuZWA'],
-        me: 'М45'
+        me: 'М45',
+        foto: 26
     },
     {
         id: 'SPB_20260411_3',
