@@ -5,7 +5,7 @@
 "date":"2026-05-17",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2026-05-17","source":"https://o-site.spb.ru/_races/260517/260517_split.html","local":"o-site.spb.ru/_races/260517/260517_split.html","date_from":"запись","sha256":"c0f1c081eafe48e3","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - эстафета - 3 человека (0830071811Я) - 17.05.2026",
+{"date":"2026-05-17","source":"https://o-site.spb.ru/_races/260517/260517_split.html","local":"o-site.spb.ru/_races/260517/260517_split.html","date_from":"запись","sha256":"c0f1c081eafe48e3","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - эстафета - 3 человека (0830071811Я) - 17.05.2026",
 "classes":[
 {"name":"ДТР","controls":[43,63,82,100],"results":[
 {"name":"РАЗКИНА СЕРАФИМА","bib":"835.1","status":"OK","place":1,"time":813,"splits":[309,489,591,759]},

@@ -6,7 +6,7 @@
 "endDate":"2019-09-15",
 "name":"Чемпионат и Первенство Ленинградской области",
 "split":[
-{"date":"2019-09-14","source":"https://o-site.spb.ru/_races/19091415/190914_split.htm","local":"o-site.spb.ru/_races/19091415/190914_split.htm","date_from":"имя файла","sha256":"decfe36e10ba1b82","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство ЛО. эстафета 2 этапа, 14.09.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-09-14","source":"https://o-site.spb.ru/_races/19091415/190914_split.htm","local":"o-site.spb.ru/_races/19091415/190914_split.htm","date_from":"имя файла","sha256":"decfe36e10ba1b82","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство ЛО. эстафета 2 этапа, 14.09.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Цветкова","first":"Маргарита","team":"Ингрия_МБУ_ВСШОР-2","bib":"140.2","status":"OK","place":1,"time":1000,"punches":[[31,214],[56,226],[49,339],[47,492],[50,621],[44,687],[53,891],[100,969]]},
@@ -299,7 +299,7 @@
 {"last":"Голубев","first":"Николай","team":"лично","bib":"827.1","status":"OK","place":12,"time":6970}
 ]}
 ]},
-{"date":"2019-09-15","source":"https://o-site.spb.ru/_races/19091415/190915_split.htm","local":"o-site.spb.ru/_races/19091415/190915_split.htm","date_from":"имя файла","sha256":"ffc2193342f3ced0","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство ЛО. кросс-лонг, 15.09.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-09-15","source":"https://o-site.spb.ru/_races/19091415/190915_split.htm","local":"o-site.spb.ru/_races/19091415/190915_split.htm","date_from":"имя файла","sha256":"ffc2193342f3ced0","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство ЛО. кросс-лонг, 15.09.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[33,63,34,65,35,100],"results":[
 {"last":"Татаранович","first":"Валерия","year":2009,"team":"СДЮCШОР2-Stroganova","bib":"116","status":"OK","place":1,"time":1129,"splits":[247,567,685,952,1017,1112]},

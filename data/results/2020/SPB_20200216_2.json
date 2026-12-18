@@ -5,7 +5,7 @@
 "date":"2020-02-16",
 "name":"Кубок Белых Ночей, 13 этап",
 "split":[
-{"date":"2020-02-16","source":"http://o-site.spb.ru/_races/2020BN/200216_split.htm","local":"o-site.spb.ru/_races/2020BN/200216_split.htm","date_from":"запись","sha256":"b023d8b8fdf9874c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. 13 этап, 16.02.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-02-16","source":"http://o-site.spb.ru/_races/2020BN/200216_split.htm","local":"o-site.spb.ru/_races/2020BN/200216_split.htm","date_from":"запись","sha256":"b023d8b8fdf9874c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. 13 этап, 16.02.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,39,40,51,55,42,54,43,33,32,50,48,56,47,31,37,100],"results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"297","status":"OK","place":1,"time":2442,"splits":[70,279,397,568,679,768,974,1097,1343,1472,1554,1791,1924,1971,2305,2407,2433]},

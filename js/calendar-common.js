@@ -594,8 +594,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/11062126/110626_splitB.htm',
             'https://o-site.spb.ru/_races/11062126/110626_splitA.htm'
         ],
-        starters: {'2011-06-21': 1417, '2011-06-22': 1469, '2011-06-23': 1409, '2011-06-24': 1693, '2011-06-25': 1930},
-        finishers: {'2011-06-21': 1355, '2011-06-22': 1367, '2011-06-23': 1308, '2011-06-24': 1626, '2011-06-25': 1817},
+        starters: {'2011-06-21': 1417, '2011-06-22': 1469, '2011-06-23': 1409, '2011-06-24': 1693, '2011-06-25': 1930, '2011-06-26 110626_splitA': 783, '2011-06-26 110626_splitB': 1043},
+        finishers: {'2011-06-21': 1355, '2011-06-22': 1367, '2011-06-23': 1308, '2011-06-24': 1626, '2011-06-25': 1817, '2011-06-26 110626_splitA': 745, '2011-06-26 110626_splitB': 952},
         start: 'MMS',
         region: 'SPB',
         o_site: '11062126',
@@ -3089,8 +3089,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/20160624/160625_split.htm',
             'https://o-site.spb.ru/_races/20160624/160626_split.htm'
         ],
-        starters: 1266,
-        finishers: 1069,
+        starters: {'2016-06-24': 1287, '2016-06-25': 1421, '2016-06-26': 1266},
+        finishers: {'2016-06-24': 1171, '2016-06-25': 1302, '2016-06-26': 1069},
         video: [
             'https://www.youtube.com/watch?v=83b-nz750Ho',
             'https://www.youtube.com/watch?v=sEFfuhMcC9M'
@@ -4648,8 +4648,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/180429/180501_split.htm',
             'https://o-site.spb.ru/_races/180429/180502_split.htm'
         ],
-        starters: {'2018-04-30': 195, '2018-05-01': 487, '2018-05-02': 205},
-        finishers: {'2018-04-30': 172, '2018-05-01': 426, '2018-05-02': 191},
+        starters: {'2018-04-29': 73, '2018-04-30': 195, '2018-05-01': 487, '2018-05-02': 205},
+        finishers: {'2018-04-29': 63, '2018-04-30': 172, '2018-05-01': 426, '2018-05-02': 191},
         o_site: '180429',
         orgeo: 6464,
         bulletin: 'https://o-site.spb.ru/_races/180429/1804290502_info_.pdf',
@@ -5417,6 +5417,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/190201/split2.htm',
             'https://o-site.spb.ru/_races/190201/split3.htm'
         ],
+        starters: {'2019-02-01': 379, '2019-02-02': 397, '2019-02-03': 400},
+        finishers: {'2019-02-01': 374, '2019-02-02': 374, '2019-02-03': 364},
         photo: 'http://photosport.online/index.html',
         info: 'Всероссийские соревнования по спортивному ориентированию (лыжные дисциплины) Всероссийские соревнования среди спортсменов среднего, старшего и пожилого возраста по спортивному ориентированию «Чемпионат Ветеранов» Всероссийские соревнования среди студентов',
         video: 'http://www.northernwind.spb.ru/videosplit/',
@@ -5920,6 +5922,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/190623MMS/split2.htm',
             'https://o-site.spb.ru/_races/190623MMS/split3.htm'
         ],
+        starters: {'2019-06-21': 1225, '2019-06-22': 1547, '2019-06-23': 1445},
+        finishers: {'2019-06-21': 1176, '2019-06-22': 1470, '2019-06-23': 1261},
         video: 'https://www.youtube.com/watch?v=0Hr9Tw0Cv5M',
         start: 'MMS',
         region: 'SPB',
@@ -7436,8 +7440,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/21012830/210131_spl.htm',
             'https://o-site.spb.ru/_races/21012830/210131_mass_spl.htm'
         ],
-        starters: 412,
-        finishers: 384,
+        starters: {'2021-01-30': 412, '2021-01-31 210131_mass_spl': 99, '2021-01-31 210131_spl': 276},
+        finishers: {'2021-01-30': 384, '2021-01-31 210131_mass_spl': 95, '2021-01-31 210131_spl': 263},
         o_site: '21012830',
         orgeo: 14523,
         o_gps: {
@@ -10766,8 +10770,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/230511/230513_split.htm',
             'https://o-site.spb.ru/_races/230511/230514_split.htm'
         ],
-        starters: 289,
-        finishers: 281
+        starters: {'2023-05-12': 172, '2023-05-13': 184, '2023-05-14': 289},
+        finishers: {'2023-05-12': 159, '2023-05-13': 162, '2023-05-14': 281}
     },
     {
         id: 'MAJOR_20230525_1',
@@ -11113,8 +11117,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2023/split2.htm',
             'https://o-site.spb.ru/_races/mms2023/split1.htm'
         ],
-        starters: 733,
-        finishers: 673,
+        starters: {'2023-06-23': 733, '2023-06-25': 1166},
+        finishers: {'2023-06-23': 673, '2023-06-25': 1088},
         reskeep: [598, 596, 597],
         map: ['mms_2023_06_23','mms_2023_06_24','mms_2023_06_25'],
         planner: 'TSVTKV_D',
@@ -11737,6 +11741,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/231009_NS/231008_split.htm',
             'https://o-site.spb.ru/_races/231009_NS/231008_split_F.htm'
         ],
+        starters: 756,
+        finishers: 716,
         o_gps: 17533,
         video: [
             'https://www.youtube.com/watch?v=pSrwKLYU-OE',
@@ -13690,6 +13696,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/241014/241014_split.htm',
             'https://o-site.spb.ru/_races/241014/241014_split_reg.htm'
         ],
+        starters: {'2024-10-12': 1231, '2024-10-13': 1132},
+        finishers: {'2024-10-12': 1176, '2024-10-13': 1012},
         video: ['https://www.youtube.com/watch?v=QqH4NTkUANw','https://www.youtube.com/watch?v=xEt_Z9K5AU4'],
         map: ['krestovsky_south_2023','kavgolovo_2024']
     },
@@ -14778,8 +14786,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2025/obl_res.pdf'
         ],
         split: ['https://o-site.spb.ru/_races/mms2025/250621_split.htm', 'https://o-site.spb.ru/_races/mms2025/250622_split.htm'],
-        starters: 943,
-        finishers: 861,
+        starters: {'2025-06-20': 943, '2025-06-21': 1436, '2025-06-22': 1302},
+        finishers: {'2025-06-20': 861, '2025-06-21': 1375, '2025-06-22': 1222},
         orgeo: 43134,
         orgeo_live: true,
         endReg: '2025-06-17 08:00',
@@ -14930,6 +14938,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/2025_bn/split2.htm',
             'https://o-site.spb.ru/_races/2025_bn/split3.htm'
         ],
+        starters: {'2025-06-27': 819, '2025-06-28': 990, '2025-06-29': 824},
+        finishers: {'2025-06-27': 798, '2025-06-28': 915, '2025-06-29': 768},
         orgeo: 44257,
         orgeo_live: true,
         endReg: '2025-06-24 09:55',
@@ -15609,6 +15619,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/251007_NS/251006_split.htm',
             'https://o-site.spb.ru/_races/251007_NS/251006_split_1.htm'
         ],
+        starters: {'2025-10-04': 1435, '2025-10-05': 1428},
+        finishers: {'2025-10-04': 1367, '2025-10-05': 1338},
         orgeo: 45533,
         orgeo_live: true,
         endReg: '2025-10-03 14:00',
@@ -16732,6 +16744,8 @@ let commonEvents = [
         place: 'Пески, оз Ночное',
         o_site: 'mms2026',
         split: ['https://o-site.spb.ru/_races/mms2026/split1.html', 'https://sfr-system.ru/mms/files/split1.html'],
+        starters: 722,
+        finishers: 675,
         link: 'https://sfr-system.ru/mms/',
         o_gps: {
             'ЖЭ,18,35,40/М45,50':25514,
@@ -16757,6 +16771,8 @@ let commonEvents = [
         o_site: 'mms2026',
         res: 'https://o-site.spb.ru/_races/mms2026/res_classic_compressed.pdf',
         split: ['https://o-site.spb.ru/_races/mms2026/split2a.html', 'https://sfr-system.ru/mms/files/split2.html'],
+        starters: 1218,
+        finishers: 1142,
         link: 'https://sfr-system.ru/mms/',
         o_gps: {
             'ЖЭ':25518,
@@ -16789,6 +16805,8 @@ let commonEvents = [
         o_site: 'mms2026',
         res: 'https://o-site.spb.ru/_races/mms2026/res_final_compressed.pdf',
         split: ['https://o-site.spb.ru/_races/mms2026/split3.html', 'https://sfr-system.ru/mms/files/split3.html'],
+        starters: 1162,
+        finishers: 1046,
         link: 'https://sfr-system.ru/mms/',
         o_gps: {
             'МЭ':25520,
@@ -16937,6 +16955,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/260702_bn/split2.html',
             'https://o-site.spb.ru/_races/260702_bn/split3.html'
         ],
+        starters: {'2026-07-03': 767, '2026-07-04': 875, '2026-07-05': 889},
+        finishers: {'2026-07-03': 745, '2026-07-04': 791, '2026-07-05': 837},
         orgeo: 53317,
         orgeo_live: true,
         endReg: '2026-06-28 23:55',
@@ -17552,8 +17572,8 @@ let commonEvents = [
         bulletin: 'https://o-site.spb.ru/_races/260920/260920_info.pdf',
         res: ['https://o-site.spb.ru/_races/260920/260920_resof_fizk.pdf', 'https://o-site.spb.ru/_races/260920/260920_resof_LO.pdf'],
         split: ['https://o-site.spb.ru/_races/260920/split1.html', 'https://o-site.spb.ru/_races/260920/split2.html'],
-        starters: 448,
-        finishers: 406,
+        starters: {'2026-09-19': 448, '2026-09-20': 805},
+        finishers: {'2026-09-19': 406, '2026-09-20': 697},
         orgeo: 54773,
         orgeo_live: true,
         endReg: '2026-09-16 23:55',

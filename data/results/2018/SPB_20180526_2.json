@@ -5,7 +5,7 @@
 "date":"2018-05-26",
 "name":"BikeAdventure, TrailAdventure",
 "split":[
-{"date":"2018-05-26","source":"https://www.bikeadventure.ru/upload/files/arhiv-2018-1/BA18s.htm","local":"bikeadventure.ru/upload/files/arhiv-2018-1/BA18s.htm","date_from":"запись","sha256":"8203d5d72bff7c92","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure 2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-26","source":"https://www.bikeadventure.ru/upload/files/arhiv-2018-1/BA18s.htm","local":"bikeadventure.ru/upload/files/arhiv-2018-1/BA18s.htm","date_from":"запись","sha256":"8203d5d72bff7c92","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure 2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"9W","results":[
 {"last":"ЛИМОНОВА","first":"ОЛЬГА","bib":"236","status":"OK","place":1,"time":30865,"punches":[[35,1282],[33,2935],[34,8057],[36,8608],[39,9445],[43,10609],[53,11484],[44,12637],[55,13660],[45,14973],[47,16464],[50,18100],[42,19625],[46,21561],[61,22341],[38,23788],[54,25630],[37,27703],[31,29781],[48,29824],[57,29920]]},

@@ -5,7 +5,7 @@
 "date":"2026-05-23",
 "name":"Ночная тренировка",
 "split":[
-{"date":"2026-05-23","source":"https://o-site.spb.ru/_races/260523_tr/split-night.html","local":"o-site.spb.ru/_races/260523_tr/split-night.html","date_from":"запись","sha256":"ca26cfb0e3eba53b","parser":"sfr","converter":2,"software":"SFR","title":"О_НОЧЬ - Кросс - классика (0830021811Я) - 23.05.2026",
+{"date":"2026-05-23","source":"https://o-site.spb.ru/_races/260523_tr/split-night.html","local":"o-site.spb.ru/_races/260523_tr/split-night.html","date_from":"запись","sha256":"ca26cfb0e3eba53b","parser":"sfr","converter":3,"software":"SFR","title":"О_НОЧЬ - Кросс - классика (0830021811Я) - 23.05.2026",
 "classes":[
 {"name":"APRO","controls":[31,32,33,34,35,51,36,37,53,38,39,54,50,52,40,41,42,43,44,45,46,47,55,100],"results":[
 {"name":"МАЛЫШЕВ ВЛАДИСЛАВ","bib":"129","status":"OK","place":1,"time":2267,"splits":[84,196,278,454,532,619,712,784,862,911,977,1006,1077,1112,1165,1273,1449,1539,1618,1819,1964,2092,2147,2237]},

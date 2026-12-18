@@ -5,7 +5,7 @@
 "date":"2016-05-18",
 "name":"Спортивное ориентирование - в школу, Московский р-н",
 "split":[
-{"date":"2016-05-18","source":"https://o-site.spb.ru/_races/160518/160518_split.htm","local":"o-site.spb.ru/_races/160518/160518_split.htm","date_from":"запись","sha256":"8df936b55f6bfb98","parser":"sfr","converter":2,"software":"SFR","title":"Спортивное ориентирование - в школу!. Спринт, 18.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-18","source":"https://o-site.spb.ru/_races/160518/160518_split.htm","local":"o-site.spb.ru/_races/160518/160518_split.htm","date_from":"запись","sha256":"8df936b55f6bfb98","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу!. Спринт, 18.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,33,34,35,36,37,50],"results":[
 {"last":"БЕГУН","first":"АНДРЕЙ","team":"Бегуны","bib":"396","status":"OK","place":1,"time":343,"splits":[31,69,129,171,237,303,334]},

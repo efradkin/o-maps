@@ -5,7 +5,7 @@
 "date":"2016-12-04",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2016-12-04","source":"https://o-site.spb.ru/_races/2016_Orientir/161204_split.htm","local":"o-site.spb.ru/_races/2016_Orientir/161204_split.htm","date_from":"запись","sha256":"3671b077a2b3b2c9","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 04.12.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-12-04","source":"https://o-site.spb.ru/_races/2016_Orientir/161204_split.htm","local":"o-site.spb.ru/_races/2016_Orientir/161204_split.htm","date_from":"запись","sha256":"3671b077a2b3b2c9","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 04.12.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,35,61,43,36,38,40,44,47,48,55,51,100],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"ОРИЕНТИР ДТДиМ","bib":"266","status":"OK","place":1,"time":2040,"splits":[148,267,386,561,647,855,909,1227,1515,1747,1855,1985,2034]},
@@ -384,7 +384,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-12-04","source":"https://o-site.spb.ru/_races/2016_Orientir/161204_res.htm","local":"o-site.spb.ru/_races/2016_Orientir/161204_res.htm","date_from":"запись","sha256":"0fe1b9fda89e210b","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 04.12.2016. Протокол результатов.",
+{"date":"2016-12-04","source":"https://o-site.spb.ru/_races/2016_Orientir/161204_res.htm","local":"o-site.spb.ru/_races/2016_Orientir/161204_res.htm","date_from":"запись","sha256":"0fe1b9fda89e210b","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 04.12.2016. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","year":1984,"team":"ОРИЕНТИР ДТДиМ","bib":"266","rank":"мс","status":"OK","place":1,"time":2040},

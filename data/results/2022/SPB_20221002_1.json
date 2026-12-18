@@ -5,7 +5,7 @@
 "date":"2022-10-02",
 "name":"Чемпионат и Первенство Санкт-Петербурга, кросс-классика",
 "split":[
-{"date":"2022-10-02","source":"https://o-site.spb.ru/_races/221002/20221002split.htm","local":"o-site.spb.ru/_races/221002/20221002split.htm","date_from":"запись","sha256":"5807249af130cfc8","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-классика, 02.10.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-10-02","source":"https://o-site.spb.ru/_races/221002/20221002split.htm","local":"o-site.spb.ru/_races/221002/20221002split.htm","date_from":"запись","sha256":"5807249af130cfc8","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-классика, 02.10.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,36,33,34,35,100],"results":[
 {"name":"ПАЛАДИЕВ Антон","team":"NORD WEST_Pallada","bib":"1128","status":"OK","place":1,"time":813,"splits":[142,265,468,585,701,741,799]},

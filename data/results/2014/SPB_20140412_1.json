@@ -5,7 +5,7 @@
 "date":"2014-04-12",
 "name":"Яркий Кубок 2014, 1 этап",
 "split":[
-{"date":"2014-04-12","source":"http://www.o-site.spb.ru/_races/2014CupYM/140412_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140412_split.htm","date_from":"запись","sha256":"3ea4b123f8a93ebd","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира. 1-й этап, 12.04.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-04-12","source":"http://www.o-site.spb.ru/_races/2014CupYM/140412_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140412_split.htm","date_from":"запись","sha256":"3ea4b123f8a93ebd","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 1-й этап, 12.04.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,33,34,35,36,37,100],"results":[
 {"last":"Горбатенкова","first":"Анна","team":"БелыеНочи-ВсевДЮСШ","bib":"537","rank":"1ю","status":"OK","place":1,"time":853,"splits":[28,136,262,494,634,795,845]},

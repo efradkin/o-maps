@@ -5,7 +5,7 @@
 "date":"2012-05-27",
 "name":"Первенство СПб среди обучающихся",
 "split":[
-{"date":"2012-05-27","source":"https://o-site.spb.ru/_races/120527/120527_split.htm","local":"o-site.spb.ru/_races/120527/120527_split.htm","date_from":"запись","sha256":"109ddec31ef3de01","parser":"sfr","converter":2,"software":"SFR","title":"Первенство СПб по спортивному ориентированию среди обучающихся. классика 35 минут, 27.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-27","source":"https://o-site.spb.ru/_races/120527/120527_split.htm","local":"o-site.spb.ru/_races/120527/120527_split.htm","date_from":"запись","sha256":"109ddec31ef3de01","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПб по спортивному ориентированию среди обучающихся. классика 35 минут, 27.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо11","controls":[31,38,40,61,70],"results":[
 {"last":"БАБАЕВ","first":"КИРИЛЛ","team":"ABC ЦФК","bib":"353","status":"OK","place":1,"time":722,"splits":[92,324,482,632,703]},

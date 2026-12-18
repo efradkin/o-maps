@@ -5,7 +5,7 @@
 "date":"2024-11-09",
 "name":"МАРКИР 110%",
 "split":[
-{"date":"2024-11-09","source":"https://o-site.spb.ru/_races/241109_Markir/241109_SPLIT.htm","local":"o-site.spb.ru/_races/241109_Markir/241109_SPLIT.htm","date_from":"запись","sha256":"474adb3d3faed2fb","parser":"sfr","converter":2,"software":"SFR","title":"Маркир 110%. , 14:56:43 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
+{"date":"2024-11-09","source":"https://o-site.spb.ru/_races/241109_Markir/241109_SPLIT.htm","local":"o-site.spb.ru/_races/241109_Markir/241109_SPLIT.htm","date_from":"запись","sha256":"474adb3d3faed2fb","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110%. , 14:56:43 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Малышева Злата","year":1997,"team":"NORD WEST-СДЮШ ОР№2, р-н Калини","bib":"29","status":"OK","place":1,"time":4439,"punches":[[131,113],[132,162],[133,388],[134,591],[35,904],[136,1342],[37,1580],[38,2016],[39,2455],[140,2890],[141,3135],[42,3439],[143,3681],[44,4142],[145,4236],[146,4406]]},
@@ -423,7 +423,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-11-09","source":"https://o-site.spb.ru/_races/241109_Markir/241109_RES.htm","local":"o-site.spb.ru/_races/241109_Markir/241109_RES.htm","date_from":"запись","sha256":"2ed6bf9cb4c31587","parser":"sfr","converter":2,"software":"SFR","title":"Маркир 110%. , 14:56:43 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
+{"date":"2024-11-09","source":"https://o-site.spb.ru/_races/241109_Markir/241109_RES.htm","local":"o-site.spb.ru/_races/241109_Markir/241109_RES.htm","date_from":"запись","sha256":"2ed6bf9cb4c31587","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110%. , 14:56:43 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Малышева Злата","year":1997,"team":"NORD WEST-СДЮШ ОР№2, р-н Калини","bib":"29","status":"OK","place":1,"time":4439},

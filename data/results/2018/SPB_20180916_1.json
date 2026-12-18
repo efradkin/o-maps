@@ -5,7 +5,7 @@
 "date":"2018-09-16",
 "name":"Чемпионат и п-во Ленинградской обл., лонг",
 "split":[
-{"date":"2018-09-16","source":"https://o-site.spb.ru/_races/180916_LO/180916_split.htm","local":"o-site.spb.ru/_races/180916_LO/180916_split.htm","date_from":"запись","sha256":"2617df78a8e30126","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - лонг, 16.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-16","source":"https://o-site.spb.ru/_races/180916_LO/180916_split.htm","local":"o-site.spb.ru/_races/180916_LO/180916_split.htm","date_from":"запись","sha256":"2617df78a8e30126","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - лонг, 16.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,100],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"СДЮСШОР №2 NORD WEST","bib":"360","status":"OK","place":1,"time":5027,"splits":[408,null,819,1295,1459,1620,2073,3072,3165,3644,4401,4479,4814,4929,4995]},
@@ -713,7 +713,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-09-16","source":"https://o-site.spb.ru/_races/180916_LO/180916_res.htm","local":"o-site.spb.ru/_races/180916_LO/180916_res.htm","date_from":"запись","sha256":"d6cab4704c80bc0d","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - лонг, 16.09.2018. Протокол результатов.",
+{"date":"2018-09-16","source":"https://o-site.spb.ru/_races/180916_LO/180916_res.htm","local":"o-site.spb.ru/_races/180916_LO/180916_res.htm","date_from":"запись","sha256":"d6cab4704c80bc0d","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - лонг, 16.09.2018. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","year":1994,"team":"СДЮСШОР №2 NORD WEST","bib":"360","rank":"мс","status":"OK","place":1,"time":5027},

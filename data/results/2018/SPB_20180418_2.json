@@ -5,7 +5,7 @@
 "date":"2018-04-18",
 "name":"Спортивное ориентирование - в школу, Пушкинский р-н",
 "split":[
-{"date":"2018-04-18","source":"https://o-site.spb.ru/_races/180418/180418_split.htm","local":"o-site.spb.ru/_races/180418/180418_split.htm","date_from":"запись","sha256":"4b1874afc3f2a92c","parser":"sfr","converter":2,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 18.04.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-04-18","source":"https://o-site.spb.ru/_races/180418/180418_split.htm","local":"o-site.spb.ru/_races/180418/180418_split.htm","date_from":"запись","sha256":"4b1874afc3f2a92c","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 18.04.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[38,39,32,37,33],"results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИК","team":"СШОР Пушкинского р-на СВ","bib":"670","status":"OK","place":1,"time":117,"splits":[11,22,50,58,94]},

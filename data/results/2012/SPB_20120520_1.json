@@ -5,7 +5,7 @@
 "date":"2012-05-20",
 "name":"Российский Азимут ЛО",
 "split":[
-{"date":"2012-05-20","source":"https://o-site.spb.ru/_races/2012_RA-LO/120520-lo-split.htm","local":"o-site.spb.ru/_races/2012_RA-LO/120520-lo-split.htm","date_from":"запись","sha256":"4b5eb5257bab3d82","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - 2012, п.Колтуши. выбор, 20.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-20","source":"https://o-site.spb.ru/_races/2012_RA-LO/120520-lo-split.htm","local":"o-site.spb.ru/_races/2012_RA-LO/120520-lo-split.htm","date_from":"запись","sha256":"4b5eb5257bab3d82","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2012, п.Колтуши. выбор, 20.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Булавина","first":"Софья","year":2003,"team":"Ювента-Сосновый Бор","bib":"751","status":"OK","place":1,"time":1026,"punches":[[32,86],[42,157],[31,255],[54,404],[43,554],[47,669],[41,774],[53,917],[100,1014]]},

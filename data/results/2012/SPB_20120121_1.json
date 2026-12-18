@@ -5,7 +5,7 @@
 "date":"2012-01-21",
 "name":"Горный кросс-29",
 "split":[
-{"date":"2012-01-21","source":"https://o-site.spb.ru/_races/120121/120121_split.htm","local":"o-site.spb.ru/_races/120121/120121_split.htm","date_from":"запись","sha256":"fda61d66a3c1ceda","parser":"sfr","converter":2,"software":"SFR","title":"Горный кросс - 29. Рогейн, 21.01.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-01-21","source":"https://o-site.spb.ru/_races/120121/120121_split.htm","local":"o-site.spb.ru/_races/120121/120121_split.htm","date_from":"запись","sha256":"fda61d66a3c1ceda","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - 29. Рогейн, 21.01.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"6М","results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"ГУСЕВ ИЛЬЯ","bib":"58","status":"OK","time":10541,"punches":[[23,524],[24,1260],[25,1954],[32,2815],[27,3499],[40,4172],[26,5158],[33,5681],[41,6202],[50,6508],[29,7222],[28,7546],[30,8010],[20,8410],[21,8835],[22,9343],[31,10019]]},

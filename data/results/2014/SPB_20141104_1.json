@@ -5,7 +5,7 @@
 "date":"2014-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2014-11-04","source":"https://o-site.spb.ru/_races/141104_OM/141104_split.htm","local":"o-site.spb.ru/_races/141104_OM/141104_split.htm","date_from":"запись","sha256":"ce506321626f2e1a","parser":"sfr","converter":2,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-11-04","source":"https://o-site.spb.ru/_races/141104_OM/141104_split.htm","local":"o-site.spb.ru/_races/141104_OM/141104_split.htm","date_from":"запись","sha256":"ce506321626f2e1a","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[47,49,42,59,44,63,64,69,68,67,65,62,61,45,100,33,32,31,34,50,51,35,36,37,46,44,48,52,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"ВЛГАФК","bib":"136","status":"OK","place":1,"time":5712,"splits":[138,277,620,770,895,1133,1249,1565,1885,2007,2256,2445,2607,2664,2737,3109,3361,3510,3673,3767,3932,4139,4345,4527,5013,5230,5334,5585,5688]},
@@ -420,7 +420,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-11-04","source":"https://o-site.spb.ru/_races/141104_OM/141104_res.htm","local":"o-site.spb.ru/_races/141104_OM/141104_res.htm","date_from":"запись","sha256":"8302423bef139ee3","parser":"sfr","converter":2,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2014. Протокол результатов.",
+{"date":"2014-11-04","source":"https://o-site.spb.ru/_races/141104_OM/141104_res.htm","local":"o-site.spb.ru/_races/141104_OM/141104_res.htm","date_from":"запись","sha256":"8302423bef139ee3","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2014. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","year":1983,"team":"ВЛГАФК","bib":"136","rank":"мс","status":"OK","place":1,"time":5712},

@@ -5,7 +5,7 @@
 "date":"2016-10-01",
 "name":"BikeAdventure",
 "split":[
-{"date":"2016-10-01","source":"https://www.bikeadventure.ru/upload/files/arhiv-2016-2/BAL2016s.htm","local":"bikeadventure.ru/upload/files/arhiv-2016-2/BAL2016s.htm","date_from":"запись","sha256":"9c61b682303c0070","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure осень 2016. , 01.10.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-10-01","source":"https://www.bikeadventure.ru/upload/files/arhiv-2016-2/BAL2016s.htm","local":"bikeadventure.ru/upload/files/arhiv-2016-2/BAL2016s.htm","date_from":"запись","sha256":"9c61b682303c0070","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure осень 2016. , 01.10.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M","results":[
 {"last":"ШЕЛЁХИН","first":"АНАТОЛИЙ","bib":"444","status":"OK","place":1,"time":25770,"punches":[[33,566],[41,1431],[82,2257],[43,2491],[52,3330],[53,4389],[54,5190],[84,6157],[62,7481],[61,8446],[51,9622],[63,10831],[71,11771],[55,13238],[83,15386],[44,16592],[72,17703],[74,18975],[81,20313],[73,21983],[64,23318],[45,24888]]},

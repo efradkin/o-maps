@@ -5,7 +5,7 @@
 "date":"2012-05-30",
 "name":"Ориентир-5",
 "split":[
-{"date":"2012-05-30","source":"http://o-site.spb.ru/_races/120325_Or/120530_split.htm","local":"o-site.spb.ru/_races/120325_Or/120530_split.htm","date_from":"запись","sha256":"2b16235479b8145a","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-5. Классика-50, 30.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-30","source":"http://o-site.spb.ru/_races/120325_Or/120530_split.htm","local":"o-site.spb.ru/_races/120325_Or/120530_split.htm","date_from":"запись","sha256":"2b16235479b8145a","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-5. Классика-50, 30.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[45,48,33,32,35,36,37,41,42,40,51,34,46,44,50,47,31,38,43,49,39,52],"results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","team":"АЛКО-СТОП","bib":"24","status":"OK","place":1,"time":3548,"splits":[182,338,684,847,999,1193,1314,1758,1849,null,2011,2267,2519,2586,2616,2764,2929,3081,3207,3256,3363,3516]},
@@ -53,7 +53,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-05-30","source":"http://o-site.spb.ru/_races/120325_Or/120530_res.htm","local":"o-site.spb.ru/_races/120325_Or/120530_res.htm","date_from":"запись","sha256":"4736701435b3ce47","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-5. Классика-50, 30.05.2012. Протокол результатов.",
+{"date":"2012-05-30","source":"http://o-site.spb.ru/_races/120325_Or/120530_res.htm","local":"o-site.spb.ru/_races/120325_Or/120530_res.htm","date_from":"запись","sha256":"4736701435b3ce47","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-5. Классика-50, 30.05.2012. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","year":1986,"team":"АЛКО-СТОП","bib":"24","rank":"мс","status":"OK","place":1,"time":3548},

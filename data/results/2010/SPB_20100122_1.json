@@ -6,7 +6,7 @@
 "endDate":"2010-01-24",
 "name":"Чемпионат и пер-во ЛО",
 "split":[
-{"date":"2010-01-22","source":"https://o-site.spb.ru/_races/10012224/100122_split.htm","local":"o-site.spb.ru/_races/10012224/100122_split.htm","date_from":"имя файла","sha256":"10b183e71f8bce39","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Спринт, 22.01.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-01-22","source":"https://o-site.spb.ru/_races/10012224/100122_split.htm","local":"o-site.spb.ru/_races/10012224/100122_split.htm","date_from":"имя файла","sha256":"10b183e71f8bce39","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Спринт, 22.01.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[47,48,51,80],"results":[
 {"last":"ЧЕРНЫШЁВ","first":"ЕВГЕНИЙ","team":"ЛЕНИНГРАДСКАЯ ОБЛ","bib":"308","status":"OK","place":1,"time":555,"splits":[192,249,350,512]},
@@ -216,7 +216,7 @@
 {"last":"СТЕПАНОВА","first":"ИРИНА","team":"СПб КАЛИНКА","bib":"670","status":"OK","place":1,"time":1536,"splits":[177,403,703,899,1120,1198,1400,1487]}
 ]}
 ]},
-{"date":"2010-01-23","source":"https://o-site.spb.ru/_races/10012224/100123_split.htm","local":"o-site.spb.ru/_races/10012224/100123_split.htm","date_from":"имя файла","sha256":"8fff55d3217ad758","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Классика, 23.01.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-01-23","source":"https://o-site.spb.ru/_races/10012224/100123_split.htm","local":"o-site.spb.ru/_races/10012224/100123_split.htm","date_from":"имя файла","sha256":"8fff55d3217ad758","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Классика, 23.01.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[53,54,56,55,80],"results":[
 {"last":"ТОРОЧКОВ","first":"ДМИТРИЙ","team":"ВОЛОГОДСКАЯ ОБЛ","bib":"306","status":"OK","place":1,"time":702,"splits":[222,404,512,617,682]},
@@ -478,7 +478,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-01-22","source":"https://o-site.spb.ru/_races/10012224/100122_res.htm","local":"o-site.spb.ru/_races/10012224/100122_res.htm","date_from":"имя файла","sha256":"717ad2fbf6ac96fb","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Спринт, 22.01.2010. Протокол результатов.",
+{"date":"2010-01-22","source":"https://o-site.spb.ru/_races/10012224/100122_res.htm","local":"o-site.spb.ru/_races/10012224/100122_res.htm","date_from":"имя файла","sha256":"717ad2fbf6ac96fb","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Спринт, 22.01.2010. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ЧЕРНЫШЁВ","first":"ЕВГЕНИЙ","year":1998,"team":"ЛЕНИНГРАДСКАЯ ОБЛ","bib":"308","rank":"2р","status":"OK","place":1,"time":555},
@@ -688,7 +688,7 @@
 {"last":"СТЕПАНОВА","first":"ИРИНА","year":1952,"team":"СПб КАЛИНКА","bib":"670","rank":"мс","status":"OK","place":1,"time":1536}
 ]}
 ]},
-{"date":"2010-01-23","source":"https://o-site.spb.ru/_races/10012224/100123_res.htm","local":"o-site.spb.ru/_races/10012224/100123_res.htm","date_from":"имя файла","sha256":"05cfda90f14790f9","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Классика, 23.01.2010. Протокол результатов.",
+{"date":"2010-01-23","source":"https://o-site.spb.ru/_races/10012224/100123_res.htm","local":"o-site.spb.ru/_races/10012224/100123_res.htm","date_from":"имя файла","sha256":"05cfda90f14790f9","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СЗФО и ЦФО. Классика, 23.01.2010. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ТОРОЧКОВ","first":"ДМИТРИЙ","year":1998,"team":"ВОЛОГОДСКАЯ ОБЛ","bib":"306","rank":"3р","status":"OK","place":1,"time":702},

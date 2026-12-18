@@ -5,7 +5,7 @@
 "date":"2011-08-14",
 "name":"Кубок Яркого Мира 2011, 5 этап",
 "split":[
-{"date":"2011-08-14","source":"http://www.o-site.spb.ru/_races/2011CupYM/110814_split.htm","local":"o-site.spb.ru/_races/2011CupYM/110814_split.htm","date_from":"запись","sha256":"ec48ed920c7cdf41","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира. 5-й этап, 14.08.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-08-14","source":"http://www.o-site.spb.ru/_races/2011CupYM/110814_split.htm","local":"o-site.spb.ru/_races/2011CupYM/110814_split.htm","date_from":"запись","sha256":"ec48ed920c7cdf41","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 5-й этап, 14.08.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,38,34,35,36,100],"results":[
 {"last":"БРУСОВА","first":"ЕЛЕНА","team":"СеверныйВетер","bib":"851","rank":"1ю","status":"OK","place":1,"time":2430,"splits":[297,504,800,978,1505,2120,2419]},

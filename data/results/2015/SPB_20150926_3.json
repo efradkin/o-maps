@@ -5,7 +5,7 @@
 "date":"2015-09-26",
 "name":"Осенний марш-бросок",
 "res":[
-{"date":"2015-09-26","source":"https://kandid.ru/?p=5_2015a","local":"kandid.ru/index_p-5_2015a.html","date_from":"запись","sha256":"99390e47145e1d71","parser":"sfr","converter":2,"software":"SFR","title":"Осенний Марш--Бросок 2015. Протокол результатов.",
+{"date":"2015-09-26","source":"https://kandid.ru/?p=5_2015a","local":"kandid.ru/index_p-5_2015a.html","date_from":"запись","sha256":"99390e47145e1d71","parser":"sfr","converter":3,"software":"SFR","title":"Осенний Марш--Бросок 2015. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"Илгач","first":"Гриша","team":"StruGGle!","bib":"46","status":"OK","place":1,"time":37072},

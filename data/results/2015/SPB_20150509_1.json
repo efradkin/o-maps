@@ -5,7 +5,7 @@
 "date":"2015-05-09",
 "name":"Открытые городские соревнования ДЕНЬ ПОБЕДЫ",
 "split":[
-{"date":"2015-05-09","source":"https://o-site.spb.ru/_races/150509/150509_split.htm","local":"o-site.spb.ru/_races/150509/150509_split.htm","date_from":"запись","sha256":"259b88f845f92c8b","parser":"sfr","converter":2,"software":"SFR","title":"Открытые городские соревнования \"День Победы\". Классика, 09.05.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-05-09","source":"https://o-site.spb.ru/_races/150509/150509_split.htm","local":"o-site.spb.ru/_races/150509/150509_split.htm","date_from":"запись","sha256":"259b88f845f92c8b","parser":"sfr","converter":3,"software":"SFR","title":"Открытые городские соревнования \"День Победы\". Классика, 09.05.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[53,33,31,37,38,39,55,44,52,48,36,49,47,43,54,100],"results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"151","status":"OK","place":1,"time":3425,"splits":[70,219,312,565,818,1021,1114,1505,1740,2036,2313,2498,2756,3088,3372,3409]},
@@ -375,7 +375,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-05-09","source":"https://o-site.spb.ru/_races/150509/150509_res_r.htm","local":"o-site.spb.ru/_races/150509/150509_res_r.htm","date_from":"запись","sha256":"7636265f89a1d84a","parser":"sfr","converter":2,"software":"SFR","title":"Открытые городские соревнования \"День Победы\". Классика, 09.05.2015. Протокол результатов.",
+{"date":"2015-05-09","source":"https://o-site.spb.ru/_races/150509/150509_res_r.htm","local":"o-site.spb.ru/_races/150509/150509_res_r.htm","date_from":"запись","sha256":"7636265f89a1d84a","parser":"sfr","converter":3,"software":"SFR","title":"Открытые городские соревнования \"День Победы\". Классика, 09.05.2015. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","year":1994,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"151","rank":"кмс","status":"OK","place":1,"time":3425},

@@ -5,7 +5,7 @@
 "date":"2021-05-30",
 "name":"Кубок Белых Ночей #19",
 "split":[
-{"date":"2021-05-30","source":"http://o-site.spb.ru/_races/2021BN/210530_split.htm","local":"o-site.spb.ru/_races/2021BN/210530_split.htm","date_from":"запись","sha256":"1f0eae5de9b10652","parser":"sfr","converter":2,"software":"SFR","title":"19 этап. 19 этап, 30.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-30","source":"http://o-site.spb.ru/_races/2021BN/210530_split.htm","local":"o-site.spb.ru/_races/2021BN/210530_split.htm","date_from":"запись","sha256":"1f0eae5de9b10652","parser":"sfr","converter":3,"software":"SFR","title":"19 этап. 19 этап, 30.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,39,34,40,41,53,42,43,44,45,46,47,48,49,36,37,38,50,51,52,100],"results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"КУЗЬМОЛОВО_","bib":"104","status":"OK","place":1,"time":3339,"splits":[153,270,344,482,550,815,971,1334,1466,1563,1783,2043,2245,2495,2704,2801,2834,3025,3160,3285,3321]},
@@ -155,7 +155,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-05-30","source":"http://o-site.spb.ru/_races/2021BN/210530_res.htm","local":"o-site.spb.ru/_races/2021BN/210530_res.htm","date_from":"запись","sha256":"800efe096b991c08","parser":"sfr","converter":2,"software":"SFR","title":"19 этап. 19 этап, 30.05.2021. Протокол результатов.",
+{"date":"2021-05-30","source":"http://o-site.spb.ru/_races/2021BN/210530_res.htm","local":"o-site.spb.ru/_races/2021BN/210530_res.htm","date_from":"запись","sha256":"800efe096b991c08","parser":"sfr","converter":3,"software":"SFR","title":"19 этап. 19 этап, 30.05.2021. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"КУЗЬМОЛОВО_","bib":"104","status":"OK","place":1,"time":3339},

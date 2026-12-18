@@ -5,7 +5,7 @@
 "date":"2010-04-10",
 "name":"Тренировка от Стрекозаек",
 "split":[
-{"date":"2010-04-10","source":"https://o-site.spb.ru/_races/100410_st/100410_split.htm","local":"o-site.spb.ru/_races/100410_st/100410_split.htm","date_from":"запись","sha256":"6c2addbe8db61094","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка Стрекозаек. Тренировка, 10.04.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-04-10","source":"https://o-site.spb.ru/_races/100410_st/100410_split.htm","local":"o-site.spb.ru/_races/100410_st/100410_split.htm","date_from":"запись","sha256":"6c2addbe8db61094","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка Стрекозаек. Тренировка, 10.04.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"АВ","results":[
 {"last":"СМИРНОВ","first":"СЕРГЕЙ","team":"лично","bib":"39","status":"OK","time":3302,"punches":[[51,730],[41,1374],[31,1933]]},
@@ -44,7 +44,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-04-10","source":"https://o-site.spb.ru/_races/100410_st/100410_res.htm","local":"o-site.spb.ru/_races/100410_st/100410_res.htm","date_from":"запись","sha256":"c2d776c93165c427","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка Стрекозаек. Тренировка, 10.04.2010. Протокол результатов.",
+{"date":"2010-04-10","source":"https://o-site.spb.ru/_races/100410_st/100410_res.htm","local":"o-site.spb.ru/_races/100410_st/100410_res.htm","date_from":"запись","sha256":"c2d776c93165c427","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка Стрекозаек. Тренировка, 10.04.2010. Протокол результатов.",
 "classes":[
 {"name":"АВ","results":[
 {"last":"СМИРНОВ","first":"СЕРГЕЙ","team":"лично","bib":"39","status":"OK","time":3302},

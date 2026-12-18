@@ -5,7 +5,7 @@
 "date":"2018-09-26",
 "name":"Спортивное ориентирование в школу, Выборгский р-н",
 "split":[
-{"date":"2018-09-26","source":"https://o-site.spb.ru/_races/180926/180926_split.htm","local":"o-site.spb.ru/_races/180926/180926_split.htm","date_from":"запись","sha256":"ce37873ad6e0079a","parser":"sfr","converter":2,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 26.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-26","source":"https://o-site.spb.ru/_races/180926/180926_split.htm","local":"o-site.spb.ru/_races/180926/180926_split.htm","date_from":"запись","sha256":"ce37873ad6e0079a","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 26.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,32,41,42,44,45],"results":[
 {"last":"ГРИГОРЬЕВ","first":"ФЁДОР","team":"ГБОУ СОШ № 110 Т.К Остров","bib":"639","status":"OK","place":1,"time":174,"splits":[34,55,84,122,156,164]},

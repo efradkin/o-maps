@@ -5,7 +5,7 @@
 "date":"2024-01-28",
 "name":"Соревнования, посвященные Дню снятия Блокады Ленинграда",
 "split":[
-{"date":"2024-01-28","source":"https://o-site.spb.ru/_races/240128/split.htm","local":"o-site.spb.ru/_races/240128/split.htm","date_from":"запись","sha256":"5ecd38cae01ae3e9","parser":"sfr","converter":2,"software":"SFR","title":"ДЕНЬ СНЯТИЯ БЛОКАДЫ ЛЕНИНГРАДА. Кросс - классика (0830021811Я), 28.01.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-01-28","source":"https://o-site.spb.ru/_races/240128/split.htm","local":"o-site.spb.ru/_races/240128/split.htm","date_from":"запись","sha256":"5ecd38cae01ae3e9","parser":"sfr","converter":3,"software":"SFR","title":"ДЕНЬ СНЯТИЯ БЛОКАДЫ ЛЕНИНГРАДА. Кросс - классика (0830021811Я), 28.01.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,45,38,39,35,36,100],"results":[
 {"name":"МАЛЫШЕВ Гордей","year":2014,"team":"Ижора ДТДиМ Колпино","bib":"1232","rank":"3ю","status":"OK","place":1,"time":627,"splits":[35,99,187,212,241,304,380,455,545,617]},

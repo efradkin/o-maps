@@ -5,7 +5,7 @@
 "date":"2018-04-15",
 "name":"Тренировка",
 "split":[
-{"date":"2018-04-15","source":"https://o-site.spb.ru/_races/180415_tr/180415_split.htm","local":"o-site.spb.ru/_races/180415_tr/180415_split.htm","date_from":"запись","sha256":"ab91c3dc62440719","parser":"sfr","converter":2,"software":"SFR","title":"сестрорецк. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru тренировка тренировка",
+{"date":"2018-04-15","source":"https://o-site.spb.ru/_races/180415_tr/180415_split.htm","local":"o-site.spb.ru/_races/180415_tr/180415_split.htm","date_from":"запись","sha256":"ab91c3dc62440719","parser":"sfr","converter":3,"software":"SFR","title":"сестрорецк. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru тренировка тренировка",
 "classes":[
 {"name":"тренировка","controls":[39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54],"results":[
 {"last":"Степанов","first":"НИКИТА","bib":"45","status":"OK","place":1,"time":1614,"splits":[88,189,242,332,400,14902,667,773,828,883,1037,1095,1208,1329,1497,1549],"invalid":"накопленные времена убывают"},
@@ -103,7 +103,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-04-15","source":"https://o-site.spb.ru/_races/180415_tr/180415_res.htm","local":"o-site.spb.ru/_races/180415_tr/180415_res.htm","date_from":"запись","sha256":"ae62a00376bb830d","parser":"sfr","converter":2,"software":"SFR","title":"сестрорецк. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru тренировка тренировка",
+{"date":"2018-04-15","source":"https://o-site.spb.ru/_races/180415_tr/180415_res.htm","local":"o-site.spb.ru/_races/180415_tr/180415_res.htm","date_from":"запись","sha256":"ae62a00376bb830d","parser":"sfr","converter":3,"software":"SFR","title":"сестрорецк. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru тренировка тренировка",
 "classes":[
 {"name":"тренировка","results":[
 {"last":"Степанов","first":"НИКИТА","bib":"45","status":"OK","place":1,"time":1614},

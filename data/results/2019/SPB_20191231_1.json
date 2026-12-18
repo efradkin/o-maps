@@ -5,7 +5,7 @@
 "date":"2019-12-31",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2019-12-31","source":"http://o-site.spb.ru/_races/191231/191231_split.htm","local":"o-site.spb.ru/_races/191231/191231_split.htm","date_from":"запись","sha256":"23f694b35e2d7065","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam. Заданное направление, ??????????. Протокол результатов (промежуточные времена).",
+{"date":"2019-12-31","source":"http://o-site.spb.ru/_races/191231/191231_split.htm","local":"o-site.spb.ru/_races/191231/191231_split.htm","date_from":"запись","sha256":"23f694b35e2d7065","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Заданное направление, ??????????. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[46,35,38,49,47,40,42,36,32,45,48,34,43,37,33,39],"results":[
 {"last":"РАЗКИН","first":"СЕРГЕЙ","year":1977,"team":"ТрофиОриент","bib":"147","status":"OK","place":1,"time":2423,"splits":[91,268,321,394,531,663,1118,1277,1375,1540,1720,1859,1991,2104,2184,2379]},
@@ -81,7 +81,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-12-31","source":"http://o-site.spb.ru/_races/191231/191231_res.htm","local":"o-site.spb.ru/_races/191231/191231_res.htm","date_from":"запись","sha256":"46a9f223c2601cda","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam. Заданное направление, ??????????. Протокол результатов.",
+{"date":"2019-12-31","source":"http://o-site.spb.ru/_races/191231/191231_res.htm","local":"o-site.spb.ru/_races/191231/191231_res.htm","date_from":"запись","sha256":"46a9f223c2601cda","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Заданное направление, ??????????. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"last":"РАЗКИН","first":"СЕРГЕЙ","year":1977,"team":"ТрофиОриент","bib":"147","status":"OK","place":1,"time":2423},

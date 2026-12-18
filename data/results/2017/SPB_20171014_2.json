@@ -5,7 +5,7 @@
 "date":"2017-10-14",
 "name":"Кубок Белых Ночей 2017/18, 1 этап",
 "split":[
-{"date":"2017-10-14","source":"http://o-site.spb.ru/_races/2018WN/171014_split.htm","local":"o-site.spb.ru/_races/2018WN/171014_split.htm","date_from":"запись","sha256":"05cf33b224107674","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. 1 этап , 14.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-14","source":"http://o-site.spb.ru/_races/2018WN/171014_split.htm","local":"o-site.spb.ru/_races/2018WN/171014_split.htm","date_from":"запись","sha256":"05cf33b224107674","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. 1 этап , 14.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,54,53,100],"results":[
 {"last":"ПОПОВ","first":"АРТЕМ","bib":"134","status":"OK","place":1,"time":2474,"splits":[134,194,319,444,520,578,637,825,904,993,1065,1202,1303,1352,1415,1493,1651,1771,1856,2017,2096,2264,2322,2368,2467]},
@@ -156,7 +156,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-10-14","source":"http://o-site.spb.ru/_races/2018WN/171014_res.htm","local":"o-site.spb.ru/_races/2018WN/171014_res.htm","date_from":"запись","sha256":"85159b84147f1e4e","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. 1 этап , 14.10.2017. Протокол результатов.",
+{"date":"2017-10-14","source":"http://o-site.spb.ru/_races/2018WN/171014_res.htm","local":"o-site.spb.ru/_races/2018WN/171014_res.htm","date_from":"запись","sha256":"85159b84147f1e4e","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. 1 этап , 14.10.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","bib":"134","status":"OK","place":1,"time":2474},

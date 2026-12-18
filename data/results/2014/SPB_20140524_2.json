@@ -5,7 +5,7 @@
 "date":"2014-05-24",
 "name":"BikeAdventure",
 "split":[
-{"date":"2014-05-24","source":"https://www.bikeadventure.ru/upload/files/arhiv-2014-1/ba2014s.html","local":"bikeadventure.ru/upload/files/arhiv-2014-1/ba2014s.html","date_from":"запись","sha256":"141becad4fe6b842","parser":"sfr","converter":2,"software":"SFR","title":"BA. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru M-shot Ж-shot МЖ-shot M-long Ж-long МЖ--long M-shot",
+{"date":"2014-05-24","source":"https://www.bikeadventure.ru/upload/files/arhiv-2014-1/ba2014s.html","local":"bikeadventure.ru/upload/files/arhiv-2014-1/ba2014s.html","date_from":"запись","sha256":"141becad4fe6b842","parser":"sfr","converter":3,"software":"SFR","title":"BA. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru M-shot Ж-shot МЖ-shot M-long Ж-long МЖ--long M-shot",
 "classes":[
 {"name":"M-shot","results":[
 {"last":"ПЯДЫШЕВ","first":"ЕВГЕНИЙ","team":"Ювента_ГЗ","bib":"310","status":"OK","place":1,"time":21512,"punches":[[42,1855],[52,3291],[51,4446],[33,6610],[44,7917],[36,9383],[45,11132],[35,11922],[56,13361],[55,15366],[57,16197],[50,19560],[31,20883]]},

@@ -5,7 +5,7 @@
 "date":"2023-05-21",
 "name":"Российский Азимут",
 "split":[
-{"date":"2023-05-21","source":"https://o-site.spb.ru/_races/230521_RA/230521_split.htm","local":"o-site.spb.ru/_races/230521_RA/230521_split.htm","date_from":"запись","sha256":"8ef77d9453855d4e","parser":"sfr","converter":2,"software":"SFR","title":"РОССИЙСКИЙ АЗИМУТ. Кросс-спринт, 21.05.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-05-21","source":"https://o-site.spb.ru/_races/230521_RA/230521_split.htm","local":"o-site.spb.ru/_races/230521_RA/230521_split.htm","date_from":"запись","sha256":"8ef77d9453855d4e","parser":"sfr","converter":3,"software":"SFR","title":"РОССИЙСКИЙ АЗИМУТ. Кросс-спринт, 21.05.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,47,44,60,45,56,51,38,100],"results":[
 {"last":"РАЙКОВ","first":"Юрий","team":"Школа № 605","bib":"6205","status":"OK","place":1,"time":399,"splits":[29,102,143,193,206,251,305,369,383]},

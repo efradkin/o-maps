@@ -5,7 +5,7 @@
 "date":"2016-12-17",
 "name":"Тренировка FoxTeam, 2 этап",
 "split":[
-{"date":"2016-12-17","source":"http://o-site.spb.ru/_races/161229_trenir/161217_split.htm","local":"o-site.spb.ru/_races/161229_trenir/161217_split.htm","date_from":"запись","sha256":"73f0af80216ee7b3","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка FoxTeam №2. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
+{"date":"2016-12-17","source":"http://o-site.spb.ru/_races/161229_trenir/161217_split.htm","local":"o-site.spb.ru/_races/161229_trenir/161217_split.htm","date_from":"запись","sha256":"73f0af80216ee7b3","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка FoxTeam №2. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
 "classes":[
 {"name":"A","controls":[42,40,44,32,36,45,35,34,33,31,39,38,37,41,43,46],"results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"128","status":"OK","place":1,"time":1761,"splits":[71,185,280,416,496,564,628,690,781,869,1002,1085,1186,1385,1470,1667]},
@@ -61,7 +61,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-12-17","source":"http://o-site.spb.ru/_races/161229_trenir/161217_rez.htm","local":"o-site.spb.ru/_races/161229_trenir/161217_rez.htm","date_from":"запись","sha256":"b825f6d0c03546e8","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка FoxTeam №2. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
+{"date":"2016-12-17","source":"http://o-site.spb.ru/_races/161229_trenir/161217_rez.htm","local":"o-site.spb.ru/_races/161229_trenir/161217_rez.htm","date_from":"запись","sha256":"b825f6d0c03546e8","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка FoxTeam №2. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
 "classes":[
 {"name":"A","results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"128","status":"OK","place":1,"time":1761},

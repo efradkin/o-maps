@@ -5,7 +5,7 @@
 "date":"2016-04-27",
 "name":"Спортивное ориентирование - в школу, Выборгский р-н",
 "split":[
-{"date":"2016-04-27","source":"https://o-site.spb.ru/_races/160427/160427_split.htm","local":"o-site.spb.ru/_races/160427/160427_split.htm","date_from":"запись","sha256":"0308339cc7d2df5f","parser":"sfr","converter":2,"software":"SFR","title":"Спортивное ориентирование - в школу!. Спринт, 27.04.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-04-27","source":"https://o-site.spb.ru/_races/160427/160427_split.htm","local":"o-site.spb.ru/_races/160427/160427_split.htm","date_from":"запись","sha256":"0308339cc7d2df5f","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу!. Спринт, 27.04.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,41,38,43,37,36,35,90],"results":[
 {"last":"БЕГУН","first":"АНДРЕЙ","team":"БЕГУН-лично","bib":"392","status":"OK","place":1,"time":300,"splits":[18,35,77,121,190,208,264,284]},

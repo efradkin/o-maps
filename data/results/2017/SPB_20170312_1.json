@@ -5,7 +5,7 @@
 "date":"2017-03-12",
 "name":"Весёлый Ветер",
 "res":[
-{"date":"2017-03-12","source":"https://o-site.spb.ru/_races/170312/170312_res.htm","local":"o-site.spb.ru/_races/170312/170312_res.htm","date_from":"запись","sha256":"ea08d7b442bfcb81","parser":"sfr","converter":2,"software":"SFR","title":"Открытые соревнования по спортивному ориентированию \"Веселый ветер\". Масстарт. Предварительные., 12.03.2017. Протокол результатов.",
+{"date":"2017-03-12","source":"https://o-site.spb.ru/_races/170312/170312_res.htm","local":"o-site.spb.ru/_races/170312/170312_res.htm","date_from":"запись","sha256":"ea08d7b442bfcb81","parser":"sfr","converter":3,"software":"SFR","title":"Открытые соревнования по спортивному ориентированию \"Веселый ветер\". Масстарт. Предварительные., 12.03.2017. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"РОСЛЯКОВ","first":"АНДРЕЙ","year":2009,"team":"ГБОУ школа № 645","bib":"804","status":"OK","place":1,"time":2005},

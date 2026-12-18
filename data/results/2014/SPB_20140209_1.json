@@ -5,7 +5,7 @@
 "date":"2014-02-09",
 "name":"Беговой маркир в Полянах",
 "res":[
-{"date":"2014-02-09","source":"https://o-site.spb.ru/_races/140209U/140209_res.htm","local":"o-site.spb.ru/_races/140209U/140209_res.htm","date_from":"запись","sha256":"3c78941fce61cbd1","parser":"sfr","converter":2,"software":"SFR","title":"Беговой маркир в Полянах. Маркир на ногах, 09.02.2014. Протокол результатов.",
+{"date":"2014-02-09","source":"https://o-site.spb.ru/_races/140209U/140209_res.htm","local":"o-site.spb.ru/_races/140209U/140209_res.htm","date_from":"запись","sha256":"3c78941fce61cbd1","parser":"sfr","converter":3,"software":"SFR","title":"Беговой маркир в Полянах. Маркир на ногах, 09.02.2014. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ВОЛКОВ","first":"ПЕТР","year":2004,"team":"Северный ветер СДЮСШОР2","bib":"123","rank":"3ю","status":"OK","place":1,"time":1596,"penalty":2},

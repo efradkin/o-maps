@@ -5,7 +5,7 @@
 "date":"2018-03-08",
 "name":"Всеволожская тропа: Токсово",
 "split":[
-{"date":"2018-03-08","source":"http://o-site.spb.ru/_races/180223VT/180308_split.htm","local":"o-site.spb.ru/_races/180223VT/180308_split.htm","date_from":"запись","sha256":"669076313fc68d4f","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожская тропа - 2018, 2-й этап. Кросс - выбор, 08.03.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-03-08","source":"http://o-site.spb.ru/_races/180223VT/180308_split.htm","local":"o-site.spb.ru/_races/180223VT/180308_split.htm","date_from":"запись","sha256":"669076313fc68d4f","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа - 2018, 2-й этап. Кросс - выбор, 08.03.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"835","status":"OK","place":1,"time":1520,"punches":[[32,222],[33,283],[31,390],[34,460],[37,555],[35,631],[42,700],[43,783],[44,818],[45,891],[46,940],[47,1007],[41,1107],[40,1149],[36,1293],[39,1380],[38,1438]]},
@@ -165,7 +165,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-03-08","source":"http://o-site.spb.ru/_races/180223VT/180308_res.htm","local":"o-site.spb.ru/_races/180223VT/180308_res.htm","date_from":"запись","sha256":"1b7eb9e749276ba6","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожская тропа - 2018, 2-й этап. Кросс - выбор, 08.03.2018. Протокол результатов.",
+{"date":"2018-03-08","source":"http://o-site.spb.ru/_races/180223VT/180308_res.htm","local":"o-site.spb.ru/_races/180223VT/180308_res.htm","date_from":"запись","sha256":"1b7eb9e749276ba6","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа - 2018, 2-й этап. Кросс - выбор, 08.03.2018. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СОМОВ","first":"НИКИТА","year":1992,"team":"КУЗЬМОЛОВО","bib":"835","rank":"кмс","status":"OK","place":1,"time":1520},

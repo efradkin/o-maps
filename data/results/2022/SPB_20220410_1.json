@@ -5,7 +5,7 @@
 "date":"2022-04-10",
 "name":"Весенние старты",
 "split":[
-{"date":"2022-04-10","source":"https://o-site.spb.ru/_races/220410s/220410_split.htm","local":"o-site.spb.ru/_races/220410s/220410_split.htm","date_from":"запись","sha256":"244a7ec0342adce9","parser":"sfr","converter":2,"software":"SFR","title":"220410 ВЕСЕННИЕ СТАРТЫ. кросс-спринт до 25 мин. (номер код - 0830011811Я), 10.04.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-04-10","source":"https://o-site.spb.ru/_races/220410s/220410_split.htm","local":"o-site.spb.ru/_races/220410s/220410_split.htm","date_from":"запись","sha256":"244a7ec0342adce9","parser":"sfr","converter":3,"software":"SFR","title":"220410 ВЕСЕННИЕ СТАРТЫ. кросс-спринт до 25 мин. (номер код - 0830011811Я), 10.04.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,37,47,54,52,53,46,44,39,45],"results":[
 {"name":"Шахидов Максим","team":"ГБУ ДО ЦДЮТТ \"Охта\" - Аврора","bib":"132","status":"OK","place":1,"time":763,"splits":[31,78,194,252,349,403,457,520,617,696]},

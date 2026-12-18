@@ -5,7 +5,7 @@
 "date":"2018-07-22",
 "name":"Кубок Коротких рогейнов, 3 этап",
 "split":[
-{"date":"2018-07-22","source":"http://o-site.spb.ru/_races/2018_kkr/180722_split.htm","local":"o-site.spb.ru/_races/2018_kkr/180722_split.htm","date_from":"запись","sha256":"ac6f2318270a1a4c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 22.07.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-07-22","source":"http://o-site.spb.ru/_races/2018_kkr/180722_split.htm","local":"o-site.spb.ru/_races/2018_kkr/180722_split.htm","date_from":"запись","sha256":"ac6f2318270a1a4c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 22.07.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МО","results":[
 {"last":"ЗЕМЛЯКОВ","first":"АЛЕКСЕЙ","bib":"109","status":"OK","place":1,"time":10510,"punches":[[35,634],[26,906],[40,1140],[39,1351],[38,1929],[50,2798],[46,3257],[47,3685],[67,4296],[49,4568],[45,5096],[30,5772],[44,6368],[37,6758],[83,7372],[41,7858],[20,8267],[90,8839],[42,9268],[71,9652],[31,10111]]},
@@ -70,7 +70,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-07-22","source":"http://o-site.spb.ru/_races/2018_kkr/180722_res.htm","local":"o-site.spb.ru/_races/2018_kkr/180722_res.htm","date_from":"запись","sha256":"25289e7ff71fd931","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 22.07.2018. Протокол результатов.",
+{"date":"2018-07-22","source":"http://o-site.spb.ru/_races/2018_kkr/180722_res.htm","local":"o-site.spb.ru/_races/2018_kkr/180722_res.htm","date_from":"запись","sha256":"25289e7ff71fd931","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 22.07.2018. Протокол результатов.",
 "classes":[
 {"name":"МО","results":[
 {"last":"ЗЕМЛЯКОВ","first":"АЛЕКСЕЙ","bib":"109","status":"OK","place":1,"time":10510},

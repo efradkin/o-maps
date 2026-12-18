@@ -5,7 +5,7 @@
 "date":"2025-03-15",
 "name":"Контрольный старт",
 "split":[
-{"date":"2025-03-15","source":"https://o-site.spb.ru/_races/250315_ks/250315_split.htm","local":"o-site.spb.ru/_races/250315_ks/250315_split.htm","date_from":"запись","sha256":"cc143e03bdb37e10","parser":"sfr","converter":2,"software":"SFR","title":"Контрольный старт. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2025-03-15","source":"https://o-site.spb.ru/_races/250315_ks/250315_split.htm","local":"o-site.spb.ru/_races/250315_ks/250315_split.htm","date_from":"запись","sha256":"cc143e03bdb37e10","parser":"sfr","converter":3,"software":"SFR","title":"Контрольный старт. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","results":[
 {"name":"Попов Игорь","year":1992,"team":"Rocket","bib":"193","status":"OK","place":1,"time":3249,"punches":[[31,79],[70,111],[43,204],[80,241],[52,309],[90,409],[38,453],[39,535],[40,621],[41,704],[70,771],[44,854],[45,981],[80,1006],[53,1089],[54,1296],[90,1440],[32,1640],[33,1748],[70,1847],[46,1901],[47,1947],[80,1986],[48,2121],[49,2164],[90,2339],[34,2389],[35,2437],[36,2491],[37,2589],[70,2629],[42,2656],[80,2743],[50,2861],[51,2971],[90,3091],[55,3092],[56,3171],[100,3328]],"invalid":"время на КП 3328 с больше результата 3249 с"},

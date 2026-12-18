@@ -5,7 +5,7 @@
 "date":"2011-09-11",
 "name":"Классика Белых Ночей",
 "split":[
-{"date":"2011-09-11","source":"https://o-site.spb.ru/_races/110911/110911_split.htm","local":"o-site.spb.ru/_races/110911/110911_split.htm","date_from":"запись","sha256":"04d28248c51bbbc6","parser":"sfr","converter":2,"software":"SFR","title":"Классика \"Белых ночей\". Классика, 11.09.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-09-11","source":"https://o-site.spb.ru/_races/110911/110911_split.htm","local":"o-site.spb.ru/_races/110911/110911_split.htm","date_from":"запись","sha256":"04d28248c51bbbc6","parser":"sfr","converter":3,"software":"SFR","title":"Классика \"Белых ночей\". Классика, 11.09.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,47,50,51,47,52,53,54,55,56,57,58,59,100],"results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"БЕЛЫЕ НОЧИ","bib":"102","status":"OK","place":1,"time":4886,"splits":[133,253,513,574,720,931,1187,1274,1424,1505,1946,2070,2184,2514,2702,2840,2927,3022,3072,3122,3177,3212,3276,3586,3669,3889,4173,4266,4591,4709,4756,4863]},
@@ -495,7 +495,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-09-11","source":"https://o-site.spb.ru/_races/110911/110911_res.htm","local":"o-site.spb.ru/_races/110911/110911_res.htm","date_from":"запись","sha256":"8aa24c128f1a8df9","parser":"sfr","converter":2,"software":"SFR","title":"Классика \"Белых ночей\". Классика, 11.09.2011. Протокол результатов.",
+{"date":"2011-09-11","source":"https://o-site.spb.ru/_races/110911/110911_res.htm","local":"o-site.spb.ru/_races/110911/110911_res.htm","date_from":"запись","sha256":"8aa24c128f1a8df9","parser":"sfr","converter":3,"software":"SFR","title":"Классика \"Белых ночей\". Классика, 11.09.2011. Протокол результатов.",
 "classes":[
 {"name":"М_осн","results":[
 {"last":"ВИНОГРАДОВ","first":"НИКИТА","year":1995,"team":"NORD WEST","bib":"271","status":"OK","place":1,"time":3633},

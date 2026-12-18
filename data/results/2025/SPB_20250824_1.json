@@ -5,7 +5,7 @@
 "date":"2025-08-24",
 "name":"Tokma-maps",
 "split":[
-{"date":"2025-08-24","source":"https://o-site.spb.ru/_races/250824_Tokma/split.htm","local":"reskeep.ru/event/download/results-file_id-782.html","date_from":"запись","sha256":"98bb3568981fa917","parser":"sfr","converter":2,"software":"SFR","title":"Tokma-maps. Классика, 24.08.2025. Промежуточные времена",
+{"date":"2025-08-24","source":"https://o-site.spb.ru/_races/250824_Tokma/split.htm","local":"reskeep.ru/event/download/results-file_id-782.html","date_from":"запись","sha256":"98bb3568981fa917","parser":"sfr","converter":3,"software":"SFR","title":"Tokma-maps. Классика, 24.08.2025. Промежуточные времена",
 "classes":[
 {"name":"ЖA","controls":[37,60,51,52,38,60,40,61,54,57,43,45,46,47,44,61,48,100],"results":[
 {"name":"Фалалеева Екатерина","bib":"225","status":"OK","place":1,"time":2984,"splits":[194,363,692,871,1020,1097,1343,1459,1627,1850,1908,2063,2202,2261,2390,2619,2866,2958]},

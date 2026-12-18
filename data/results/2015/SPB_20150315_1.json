@@ -5,7 +5,7 @@
 "date":"2015-03-15",
 "name":"Кубок Белых Ночей 2014/15, 7 этап",
 "split":[
-{"date":"2015-03-15","source":"http://o-site.spb.ru/_races/WNC2015/150315_split.htm","local":"o-site.spb.ru/_races/WNC2015/150315_split.htm","date_from":"запись","sha256":"23bbb4f400f03e11","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 7 этап. классика, 21:46:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2015-03-15","source":"http://o-site.spb.ru/_races/WNC2015/150315_split.htm","local":"o-site.spb.ru/_races/WNC2015/150315_split.htm","date_from":"запись","sha256":"23bbb4f400f03e11","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 7 этап. классика, 21:46:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[43,42,34,41,45,46,47,49,54,55,48,50,44,39,40,36,33,52,53,100],"results":[
 {"last":"НАУМОВ","first":"ДМИТРИЙ","bib":"325","status":"OK","place":1,"time":3341,"splits":[null,null,6807,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,7711],"invalid":"время на КП 7711 с больше результата 3341 с"},
@@ -345,7 +345,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-03-15","source":"http://o-site.spb.ru/_races/WNC2015/150315_res.htm","local":"o-site.spb.ru/_races/WNC2015/150315_res.htm","date_from":"запись","sha256":"3f652ab75c075052","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 7 этап. классика, 21:46:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2015-03-15","source":"http://o-site.spb.ru/_races/WNC2015/150315_res.htm","local":"o-site.spb.ru/_races/WNC2015/150315_res.htm","date_from":"запись","sha256":"3f652ab75c075052","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 7 этап. классика, 21:46:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"НАУМОВ","first":"ДМИТРИЙ","bib":"325","status":"OK","place":1,"time":3341},

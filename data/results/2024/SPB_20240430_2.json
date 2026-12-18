@@ -5,7 +5,7 @@
 "date":"2024-04-30",
 "name":"Кубок Белых Ночей, 6 этап",
 "split":[
-{"date":"2024-04-30","source":"https://o-site.spb.ru/_races/240430_BN/240430_splits.htm","local":"o-site.spb.ru/_races/240430_BN/240430_splits.htm","date_from":"запись","sha256":"164b2cc3b803aeac","parser":"sfr","converter":2,"software":"SFR","title":"этап 6 кубка белых ночей. кросс-классика, 30.04.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-04-30","source":"https://o-site.spb.ru/_races/240430_BN/240430_splits.htm","local":"o-site.spb.ru/_races/240430_BN/240430_splits.htm","date_from":"запись","sha256":"164b2cc3b803aeac","parser":"sfr","converter":3,"software":"SFR","title":"этап 6 кубка белых ночей. кросс-классика, 30.04.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[37,38,39,40,41,42,43,44,45,46,47,48,33,32,35,100],"results":[
 {"name":"Лохманов Алексей","bib":"249","status":"OK","place":1,"time":2628,"splits":[407,527,627,793,894,1111,1254,1365,1606,1941,2088,2246,2366,2447,2496,2601]},
@@ -194,7 +194,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-04-30","source":"https://o-site.spb.ru/_races/240430_BN/240430_res.htm","local":"o-site.spb.ru/_races/240430_BN/240430_res.htm","date_from":"запись","sha256":"b3f2cdcff923959b","parser":"sfr","converter":2,"software":"SFR","title":"этап 6 кубка белых ночей. кросс-классика, 30.04.2024. Протокол результатов.",
+{"date":"2024-04-30","source":"https://o-site.spb.ru/_races/240430_BN/240430_res.htm","local":"o-site.spb.ru/_races/240430_BN/240430_res.htm","date_from":"запись","sha256":"b3f2cdcff923959b","parser":"sfr","converter":3,"software":"SFR","title":"этап 6 кубка белых ночей. кросс-классика, 30.04.2024. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"Лохманов Алексей","bib":"249","status":"OK","place":1,"time":2628},

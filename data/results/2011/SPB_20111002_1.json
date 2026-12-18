@@ -5,7 +5,7 @@
 "date":"2011-10-02",
 "name":"Марафон на холмах Яппиля",
 "split":[
-{"date":"2011-10-02","source":"https://o-site.spb.ru/_races/111002/20111002_split.htm","local":"o-site.spb.ru/_races/111002/20111002_split.htm","date_from":"запись","sha256":"9f4c3aeab13c793c","parser":"sfr","converter":2,"software":"SFR","title":"Марафон на холмах Яппиля. Марафон, 02.10.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-10-02","source":"https://o-site.spb.ru/_races/111002/20111002_split.htm","local":"o-site.spb.ru/_races/111002/20111002_split.htm","date_from":"запись","sha256":"9f4c3aeab13c793c","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля. Марафон, 02.10.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[101,113,119,118,157,158,159,200],"results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","team":"ОХТА-СЕСТРОРЕЦК","bib":"427","status":"OK","place":1,"time":1172,"splits":[263,445,569,660,719,759,987,1143]},
@@ -475,7 +475,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-10-02","source":"https://o-site.spb.ru/_races/111002/20111002_res.htm","local":"o-site.spb.ru/_races/111002/20111002_res.htm","date_from":"запись","sha256":"7203b2281e056b23","parser":"sfr","converter":2,"software":"SFR","title":"Марафон на холмах Яппиля. Марафон, 02.10.2011. Протокол результатов.",
+{"date":"2011-10-02","source":"https://o-site.spb.ru/_races/111002/20111002_res.htm","local":"o-site.spb.ru/_races/111002/20111002_res.htm","date_from":"запись","sha256":"7203b2281e056b23","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля. Марафон, 02.10.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","year":2002,"team":"ОХТА-СЕСТРОРЕЦК","bib":"427","rank":"2ю","status":"OK","place":1,"time":1172},

@@ -5,7 +5,7 @@
 "date":"2018-10-24",
 "name":"Спортивное ориентирование в школу, Фрунзенский район",
 "split":[
-{"date":"2018-10-24","source":"https://o-site.spb.ru/_races/181024/181024_split.htm","local":"o-site.spb.ru/_races/181024/181024_split.htm","date_from":"запись","sha256":"74d008143ff96fac","parser":"sfr","converter":2,"software":"SFR","title":"Ориентирование в школу. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж_Open М_Open Ж10",
+{"date":"2018-10-24","source":"https://o-site.spb.ru/_races/181024/181024_split.htm","local":"o-site.spb.ru/_races/181024/181024_split.htm","date_from":"запись","sha256":"74d008143ff96fac","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование в школу. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж_Open М_Open Ж10",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,36,37],"results":[
 {"last":"ДЕРЯБИНА","first":"ВАРВАРА","year":2008,"team":"ГБОУ СОШ №212- 4Б","bib":"341","status":"OK","place":1,"time":128,"splits":[10,29,49,76,106,118]},

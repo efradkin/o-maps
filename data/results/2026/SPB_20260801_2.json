@@ -5,7 +5,7 @@
 "date":"2026-08-01",
 "name":"Тренировочный старт Выборг",
 "split":[
-{"date":"2026-08-01","source":"https://o-site.spb.ru/_races/260801_V/260801_split.htm","local":"o-site.spb.ru/_races/260801_V/260801_split.htm","date_from":"запись","sha256":"2b5697385f666cdf","parser":"sfr","converter":2,"software":"SFR","title":"Выборг-тренировка 01.08.26. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2026-08-01","source":"https://o-site.spb.ru/_races/260801_V/260801_split.htm","local":"o-site.spb.ru/_races/260801_V/260801_split.htm","date_from":"запись","sha256":"2b5697385f666cdf","parser":"sfr","converter":3,"software":"SFR","title":"Выборг-тренировка 01.08.26. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[37,32,33,34,35,36,39,42,34,43,31,44,49,50,51,52,53,54,40,46,45,41,38,47,48,100],"results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","team":"Выборг","bib":"1","status":"OK","place":1,"time":3084,"splits":[87,277,449,596,604,743,790,814,994,1127,1403,1502,1633,1706,1914,2355,2158,2261,2528,2624,2663,2717,2842,2470,3000,3074],"invalid":"накопленные времена убывают"},
@@ -85,7 +85,7 @@
 ]}
 ],
 "res":[
-{"date":"2026-08-01","source":"https://o-site.spb.ru/_races/260801_V/260801_res.htm","local":"o-site.spb.ru/_races/260801_V/260801_res.htm","date_from":"запись","sha256":"224b4e86ad95a6a9","parser":"sfr","converter":2,"software":"SFR","title":"Выборг-тренировка 01.08.26. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2026-08-01","source":"https://o-site.spb.ru/_races/260801_V/260801_res.htm","local":"o-site.spb.ru/_races/260801_V/260801_res.htm","date_from":"запись","sha256":"224b4e86ad95a6a9","parser":"sfr","converter":3,"software":"SFR","title":"Выборг-тренировка 01.08.26. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","team":"Выборг","bib":"1","status":"OK","place":1,"time":3084},

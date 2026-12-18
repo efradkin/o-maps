@@ -5,7 +5,7 @@
 "date":"2026-02-21",
 "name":"Веселый Ветер",
 "res":[
-{"date":"2026-02-21","source":"https://o-site.spb.ru/_races/260221/260221_rez.htm","local":"o-site.spb.ru/_races/260221/260221_rez.htm","date_from":"запись","sha256":"c2eec7d2b004aae9","parser":"sfr","converter":2,"software":"SFR","title":"Веселый ветер 2026. Кросс - спринт (0830011811Я), 21.02.2026. Протокол результатов.",
+{"date":"2026-02-21","source":"https://o-site.spb.ru/_races/260221/260221_rez.htm","local":"o-site.spb.ru/_races/260221/260221_rez.htm","date_from":"запись","sha256":"c2eec7d2b004aae9","parser":"sfr","converter":3,"software":"SFR","title":"Веселый ветер 2026. Кросс - спринт (0830011811Я), 21.02.2026. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"Яковлева Мария","year":2016,"team":"FOREST TEAM Санкт-Петербург","bib":"135","rank":"3ю","status":"OK","place":1,"time":726},

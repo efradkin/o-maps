@@ -5,7 +5,7 @@
 "date":"2024-03-08",
 "name":"Снежная тропа",
 "split":[
-{"date":"2024-03-08","source":"https://o-site.spb.ru/_races/240308/240208_split.htm","local":"reskeep.ru/event/download/results-file_id-641.html","date_from":"запись","sha256":"7322a409e0e665b0","parser":"sfr","converter":2,"software":"SFR","title":"Снежная тропа. Кросс - спринт (0830011811Я), 08.03.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-03-08","source":"https://o-site.spb.ru/_races/240308/240208_split.htm","local":"reskeep.ru/event/download/results-file_id-641.html","date_from":"запись","sha256":"7322a409e0e665b0","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Кросс - спринт (0830011811Я), 08.03.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М09","controls":[31,33,32,52,100],"results":[
 {"name":"ПАЛАДИЕВ Артур","year":2015,"team":"NORD WEST_Palada_СДЮШОР-2","bib":"2001","status":"OK","place":1,"time":696,"splits":[113,269,415,558,688]},

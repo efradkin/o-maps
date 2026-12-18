@@ -5,7 +5,7 @@
 "date":"2009-12-20",
 "name":"Кубок маркированных трасс",
 "split":[
-{"date":"2009-12-20","source":"http://o-site.spb.ru/_races/091220/091220_split.htm","local":"o-site.spb.ru/_races/091220/091220_split.htm","date_from":"запись","sha256":"0e881d7bfb71310a","parser":"sfr","converter":2,"software":"SFR","title":"КУБОК МАРКИРОВАННЫХ ТРАСС 1 этап. маркированная трасса, 20.12.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-12-20","source":"http://o-site.spb.ru/_races/091220/091220_split.htm","local":"o-site.spb.ru/_races/091220/091220_split.htm","date_from":"запись","sha256":"0e881d7bfb71310a","parser":"sfr","converter":3,"software":"SFR","title":"КУБОК МАРКИРОВАННЫХ ТРАСС 1 этап. маркированная трасса, 20.12.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[51,52,53,47,48,49],"results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","year":1999,"team":"27 СЕСТРОРЕЦК-ВШ","bib":"172","status":"OK","place":1,"time":1171,"penalty":0,"splits":[43,235,351,737,890,1053]},

@@ -6,7 +6,7 @@
 "endDate":"2012-07-01",
 "name":"XX Мемориал Михаила Святкина",
 "split":[
-{"date":"2012-06-26","source":"https://o-site.spb.ru/_races/120626/120626_split.htm","local":"o-site.spb.ru/_races/120626/120626_split.htm","date_from":"имя файла","sha256":"bf34d368658db7af","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина. Спринт, 26.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-26","source":"https://o-site.spb.ru/_races/120626/120626_split.htm","local":"o-site.spb.ru/_races/120626/120626_split.htm","date_from":"имя файла","sha256":"bf34d368658db7af","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина. Спринт, 26.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[34,37,44,50,53,59,60],"results":[
 {"last":"ИГРУНОВ","first":"ВАСИЛИЙ","team":"ЛО Сосновый Бор Ювента","bib":"2460","status":"OK","place":1,"time":756,"splits":[103,207,321,445,514,585,729]},
@@ -835,7 +835,7 @@
 {"last":"ИВАНОВА","first":"АННА","team":"ХРЕНЬ-С-ГОРЫ","bib":"5403","status":"OK","place":12,"time":5077,"splits":[211,1588,2478,3117,3550,3932,4340,5037]}
 ]}
 ]},
-{"date":"2012-06-27","source":"https://o-site.spb.ru/_races/120626/120627_split.htm","local":"o-site.spb.ru/_races/120626/120627_split.htm","date_from":"имя файла","sha256":"06e45696901f6d52","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика, 27.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-27","source":"https://o-site.spb.ru/_races/120626/120627_split.htm","local":"o-site.spb.ru/_races/120626/120627_split.htm","date_from":"имя файла","sha256":"06e45696901f6d52","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика, 27.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,33,36,39,57,72,75],"results":[
 {"last":"УЖИЦКИЙ","first":"СЕРГЕЙ","team":"СПб ЦФК АВС","bib":"2485","status":"OK","place":1,"time":882,"splits":[166,224,324,499,621,806,853]},
@@ -1691,7 +1691,7 @@
 {"last":"ГЕНДЕЛЬ","first":"АРТЕМ","team":"ГОЛЬФ-СТРИМ","bib":"5436","status":"MP","splits":[964,1821,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2012-06-28","source":"https://o-site.spb.ru/_races/120626/120628_SPLIT.htm","local":"o-site.spb.ru/_races/120626/120628_SPLIT.htm","date_from":"имя файла","sha256":"ceea3f131c91fcd5","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика, 28.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-28","source":"https://o-site.spb.ru/_races/120626/120628_SPLIT.htm","local":"o-site.spb.ru/_races/120626/120628_SPLIT.htm","date_from":"имя файла","sha256":"ceea3f131c91fcd5","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика, 28.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,55,59,60,65,70,76,80],"results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","team":"СПб Калинка-Б","bib":"2476","status":"OK","place":1,"time":1092,"splits":[265,406,555,655,790,906,1060,1087]},
@@ -2521,7 +2521,7 @@
 {"last":"ЯБЛОЧКОВА","first":"СВЕТЛАНА","team":"КРИСТАЛЛ","bib":"5458","status":"MP","splits":[null,null,null,null,2070,2623,2958,3307,3532]}
 ]}
 ]},
-{"date":"2012-06-30","source":"https://o-site.spb.ru/_races/120626/120630_split.htm","local":"o-site.spb.ru/_races/120626/120630_split.htm","date_from":"имя файла","sha256":"33dffef4d1d02546","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика (полуфинал), 30.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-30","source":"https://o-site.spb.ru/_races/120626/120630_split.htm","local":"o-site.spb.ru/_races/120626/120630_split.htm","date_from":"имя файла","sha256":"33dffef4d1d02546","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика (полуфинал), 30.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[37,50,54,57,76,79,85],"results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","team":"СПб ДДЮТ Выборгского р-а-ПЗ","bib":"2428","status":"OK","place":1,"time":1401,"splits":[182,491,777,912,1123,1276,1393]},
@@ -3854,7 +3854,7 @@
 {"last":"КУПРИЯНОВА","first":"ВИКТОРИЯ","team":"ЛИЧНО","bib":"5132","status":"MP","splits":[225,488,1263,1559,null,1942,2251,null,2978,3039]}
 ]}
 ]},
-{"date":"2012-07-01","source":"https://o-site.spb.ru/_races/120626/120701_split.htm","local":"o-site.spb.ru/_races/120626/120701_split.htm","date_from":"имя файла","sha256":"21e7db7f5f94ee1b","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина . Финал, 01.07.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-07-01","source":"https://o-site.spb.ru/_races/120626/120701_split.htm","local":"o-site.spb.ru/_races/120626/120701_split.htm","date_from":"имя файла","sha256":"21e7db7f5f94ee1b","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина . Финал, 01.07.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10А","controls":[31,68,70,80,81,83,90],"results":[
 {"last":"БАБАЕВ","first":"КИРИЛЛ","team":"СПб ЦФК АВС","bib":"2484","status":"OK","place":1,"time":1043,"splits":[75,324,433,709,824,974,1036]},
@@ -5089,7 +5089,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-06-26","source":"https://o-site.spb.ru/_races/120626/120626_res.htm","local":"o-site.spb.ru/_races/120626/120626_res.htm","date_from":"имя файла","sha256":"d5180cc9cb14ee94","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина. Спринт, 26.06.2012. Протокол результатов.",
+{"date":"2012-06-26","source":"https://o-site.spb.ru/_races/120626/120626_res.htm","local":"o-site.spb.ru/_races/120626/120626_res.htm","date_from":"имя файла","sha256":"d5180cc9cb14ee94","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина. Спринт, 26.06.2012. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ИГРУНОВ","first":"ВАСИЛИЙ","year":2002,"team":"ЛО Сосновый Бор Ювента","bib":"2460","rank":"3ю","status":"OK","place":1,"time":756},
@@ -5918,7 +5918,7 @@
 {"last":"ИВАНОВА","first":"АННА","year":2002,"team":"ХРЕНЬ-С-ГОРЫ","bib":"5403","status":"OK","place":12,"time":5077}
 ]}
 ]},
-{"date":"2012-06-30","source":"https://o-site.spb.ru/_races/120626/120630_res.htm","local":"o-site.spb.ru/_races/120626/120630_res.htm","date_from":"имя файла","sha256":"271032d549c6af58","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика (полуфинал), 30.06.2012. Протокол результатов.",
+{"date":"2012-06-30","source":"https://o-site.spb.ru/_races/120626/120630_res.htm","local":"o-site.spb.ru/_races/120626/120630_res.htm","date_from":"имя файла","sha256":"271032d549c6af58","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина. Классика (полуфинал), 30.06.2012. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","year":2002,"team":"СПб ДДЮТ Выборгского р-а-ПЗ","bib":"2428","rank":"1ю","status":"OK","place":1,"time":1401},
@@ -7251,7 +7251,7 @@
 {"last":"КУПРИЯНОВА","first":"ВИКТОРИЯ","year":1982,"team":"ЛИЧНО","bib":"5132","status":"MP"}
 ]}
 ]},
-{"date":"2012-07-01","source":"https://o-site.spb.ru/_races/120626/120701_res.htm","local":"o-site.spb.ru/_races/120626/120701_res.htm","date_from":"имя файла","sha256":"60b54980890b6b4e","parser":"sfr","converter":2,"software":"SFR","title":"XX Мемориал Михаила Святкина . Финал, 01.07.2012. Протокол результатов.",
+{"date":"2012-07-01","source":"https://o-site.spb.ru/_races/120626/120701_res.htm","local":"o-site.spb.ru/_races/120626/120701_res.htm","date_from":"имя файла","sha256":"60b54980890b6b4e","parser":"sfr","converter":3,"software":"SFR","title":"XX Мемориал Михаила Святкина . Финал, 01.07.2012. Протокол результатов.",
 "classes":[
 {"name":"М10А","results":[
 {"last":"БАБАЕВ","first":"КИРИЛЛ","year":2002,"team":"СПб ЦФК АВС","bib":"2484","rank":"1ю","status":"OK","place":1,"time":1043},

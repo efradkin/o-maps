@@ -5,7 +5,7 @@
 "date":"2018-05-19",
 "name":"Российский Азимут - СПб",
 "split":[
-{"date":"2018-05-19","source":"https://o-site.spb.ru/_races/180519_RA_SPb/180519_SPLIT.htm","local":"o-site.spb.ru/_races/180519_RA_SPb/180519_SPLIT.htm","date_from":"запись","sha256":"4878142da352d6d6","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут. парк Сосновка, 19.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-19","source":"https://o-site.spb.ru/_races/180519_RA_SPb/180519_SPLIT.htm","local":"o-site.spb.ru/_races/180519_RA_SPb/180519_SPLIT.htm","date_from":"запись","sha256":"4878142da352d6d6","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут. парк Сосновка, 19.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[43,48,38,39,100],"results":[
 {"last":"КОРЫХАЛОВ","first":"ЕГОР","team":"ГБОУ СОШ№473","bib":"2850","status":"OK","place":1,"time":598,"splits":[193,348,449,541,586]},
@@ -1948,7 +1948,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-05-19","source":"https://o-site.spb.ru/_races/180519_RA_SPb/180519_RES.htm","local":"o-site.spb.ru/_races/180519_RA_SPb/180519_RES.htm","date_from":"запись","sha256":"ffe9c218cd2ae6ef","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут. парк Сосновка, 19.05.2018. Протокол результатов.",
+{"date":"2018-05-19","source":"https://o-site.spb.ru/_races/180519_RA_SPb/180519_RES.htm","local":"o-site.spb.ru/_races/180519_RA_SPb/180519_RES.htm","date_from":"запись","sha256":"ffe9c218cd2ae6ef","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут. парк Сосновка, 19.05.2018. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"КОРЫХАЛОВ","first":"ЕГОР","year":2007,"team":"ГБОУ СОШ№473","bib":"2850","status":"OK","place":1,"time":598},

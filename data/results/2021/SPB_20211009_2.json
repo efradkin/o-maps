@@ -5,7 +5,7 @@
 "date":"2021-10-09",
 "name":"Петербургская осень",
 "split":[
-{"date":"2021-10-09","source":"https://o-site.spb.ru/_races/211009_/Split_PetOs_211009.htm","local":"o-site.spb.ru/_races/211009_/Split_PetOs_211009.htm","date_from":"запись","sha256":"cbb35a1f9c7012c3","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень. кросс-классика, 09.10.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-10-09","source":"https://o-site.spb.ru/_races/211009_/Split_PetOs_211009.htm","local":"o-site.spb.ru/_races/211009_/Split_PetOs_211009.htm","date_from":"запись","sha256":"cbb35a1f9c7012c3","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. кросс-классика, 09.10.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[65,48,53,36,61,37,100],"results":[
 {"last":"НОВОКШЕНОВА","first":"МАРИЯ","team":"_КУЗЬМОЛОВО","bib":"121","status":"OK","place":1,"time":1023,"splits":[137,361,477,550,729,867,989]},
@@ -217,7 +217,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-10-09","source":"https://o-site.spb.ru/_races/211009_/Res_PetOs_211009.htm","local":"o-site.spb.ru/_races/211009_/Res_PetOs_211009.htm","date_from":"запись","sha256":"3cefd18ce0e8b51e","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень. кросс-классика, 09.10.2021. Протокол результатов.",
+{"date":"2021-10-09","source":"https://o-site.spb.ru/_races/211009_/Res_PetOs_211009.htm","local":"o-site.spb.ru/_races/211009_/Res_PetOs_211009.htm","date_from":"запись","sha256":"3cefd18ce0e8b51e","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. кросс-классика, 09.10.2021. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"НОВОКШЕНОВА","first":"МАРИЯ","year":2012,"team":"_КУЗЬМОЛОВО","bib":"121","status":"OK","place":1,"time":1023},

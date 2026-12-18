@@ -5,7 +5,7 @@
 "date":"2011-09-07",
 "name":"Ориентир-9",
 "split":[
-{"date":"2011-09-07","source":"http://o-site.spb.ru/_races/110327_Or/110907_split.htm","local":"o-site.spb.ru/_races/110327_Or/110907_split.htm","date_from":"запись","sha256":"100ce2523ac18e3d","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-9. Спринт, 07.09.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-09-07","source":"http://o-site.spb.ru/_races/110327_Or/110907_split.htm","local":"o-site.spb.ru/_races/110327_Or/110907_split.htm","date_from":"запись","sha256":"100ce2523ac18e3d","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-9. Спринт, 07.09.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[44,43,42,31,32,33,37,35,34,36,39,38,40,41,45],"results":[
 {"last":"ПОПОВ","first":"АРТЁМ","team":"СЕВЕРНЫЙ ВЕТЕР","bib":"166","status":"OK","place":1,"time":711,"splits":[48,111,141,182,235,299,349,398,423,472,564,580,626,647,709]},
@@ -214,7 +214,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-09-07","source":"http://o-site.spb.ru/_races/110327_Or/110907_res.htm","local":"o-site.spb.ru/_races/110327_Or/110907_res.htm","date_from":"запись","sha256":"3877bef6aab4278d","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-9. Спринт, 07.09.2011. Протокол результатов.",
+{"date":"2011-09-07","source":"http://o-site.spb.ru/_races/110327_Or/110907_res.htm","local":"o-site.spb.ru/_races/110327_Or/110907_res.htm","date_from":"запись","sha256":"3877bef6aab4278d","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-9. Спринт, 07.09.2011. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"АРТЁМ","year":1991,"team":"СЕВЕРНЫЙ ВЕТЕР","bib":"166","rank":"кмс","status":"OK","place":1,"time":711},

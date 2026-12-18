@@ -5,7 +5,7 @@
 "date":"2017-03-05",
 "name":"Кубок Белых Ночей 2016/17, 8 этап",
 "split":[
-{"date":"2017-03-05","source":"http://o-site.spb.ru/_races/2017WN/170305_split.htm","local":"o-site.spb.ru/_races/2017WN/170305_split.htm","date_from":"запись","sha256":"1c043a67e3d272dc","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 8-й этап. Классика, 05.03.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-03-05","source":"http://o-site.spb.ru/_races/2017WN/170305_split.htm","local":"o-site.spb.ru/_races/2017WN/170305_split.htm","date_from":"запись","sha256":"1c043a67e3d272dc","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 8-й этап. Классика, 05.03.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[54,40,39,31,41,34,50,43,45,46,33,42,55,49,100,31,38,32,48,36,35,34,52,44,53,46,47,41,49,55,37,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"388","status":"OK","place":1,"time":2115,"splits":[101,188,242,295,365,470,560,612,725,792,842,924,966,1075,1096,1185,1219,1267,1296,1417,1489,1560,1634,1645,1695,1784,1850,1927,1972,2029,2062,2103]},
@@ -300,7 +300,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-03-05","source":"http://o-site.spb.ru/_races/2017WN/170305_res.htm","local":"o-site.spb.ru/_races/2017WN/170305_res.htm","date_from":"запись","sha256":"972cb3c3169f2b77","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 8-й этап. Классика, 05.03.2017. Протокол результатов.",
+{"date":"2017-03-05","source":"http://o-site.spb.ru/_races/2017WN/170305_res.htm","local":"o-site.spb.ru/_races/2017WN/170305_res.htm","date_from":"запись","sha256":"972cb3c3169f2b77","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 8-й этап. Классика, 05.03.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"388","status":"OK","place":1,"time":2115},

@@ -5,7 +5,7 @@
 "date":"2019-05-26",
 "name":"Чемпионат и Первенство СПб велокросс-спринт",
 "split":[
-{"date":"2019-05-26","source":"https://o-site.spb.ru/_races/190526/190526_sprint_splits.htm","local":"o-site.spb.ru/_races/190526/190526_sprint_splits.htm","date_from":"запись","sha256":"2c4a0c5578bb6f53","parser":"sfr","converter":2,"software":"SFR","title":"Чеммпионат и Первенство Санкт-Петербурга по спортивному ориентированию. велокросс - спринт, 26.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-26","source":"https://o-site.spb.ru/_races/190526/190526_sprint_splits.htm","local":"o-site.spb.ru/_races/190526/190526_sprint_splits.htm","date_from":"запись","sha256":"2c4a0c5578bb6f53","parser":"sfr","converter":3,"software":"SFR","title":"Чеммпионат и Первенство Санкт-Петербурга по спортивному ориентированию. велокросс - спринт, 26.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ждо12","controls":[31,32,52,48,50,90],"results":[
 {"last":"ДМИТРИЕВСКАЯ","first":"СОФЬЯ","year":2008,"team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"152","rank":"3ю","status":"OK","place":1,"time":2406,"splits":[254,505,1166,1830,2238,7029],"invalid":"время на КП 7029 с больше результата 2406 с"},

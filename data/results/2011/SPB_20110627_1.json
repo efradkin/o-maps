@@ -6,7 +6,7 @@
 "endDate":"2011-07-03",
 "name":"КУБОК РОССИИ по спортивному ориентированию на велосипедах",
 "split":[
-{"date":"2011-06-29","source":"https://o-site.spb.ru/_races/110627-0703/110629_split_velo.htm","local":"o-site.spb.ru/_races/110627-0703/110629_split_velo.htm","date_from":"имя файла","sha256":"2fefe418a66bc180","parser":"sfr","converter":2,"software":"SFR","title":"Кубок России по спортивному ориентированию на велосипедах.. Сприн, 29.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-29","source":"https://o-site.spb.ru/_races/110627-0703/110629_split_velo.htm","local":"o-site.spb.ru/_races/110627-0703/110629_split_velo.htm","date_from":"имя файла","sha256":"2fefe418a66bc180","parser":"sfr","converter":3,"software":"SFR","title":"Кубок России по спортивному ориентированию на велосипедах.. Сприн, 29.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","controls":[55,32,31,34,35,36,37,38,39,40,41,42,90],"results":[
 {"last":"ГРИЦАН","first":"РУСЛАН","team":"Москва","bib":"69","status":"OK","place":1,"time":1324,"splits":[122,278,358,429,596,649,701,862,962,1070,1183,1259,1310]},
@@ -164,7 +164,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-06-29","source":"https://o-site.spb.ru/_races/110627-0703/110629_res_velo.htm","local":"o-site.spb.ru/_races/110627-0703/110629_res_velo.htm","date_from":"имя файла","sha256":"50dc1d1c7bd07fed","parser":"sfr","converter":2,"software":"SFR","title":"Кубок России по спортивному ориентированию на велосипедах.. Сприн, 29.06.2011. Протокол результатов.",
+{"date":"2011-06-29","source":"https://o-site.spb.ru/_races/110627-0703/110629_res_velo.htm","local":"o-site.spb.ru/_races/110627-0703/110629_res_velo.htm","date_from":"имя файла","sha256":"50dc1d1c7bd07fed","parser":"sfr","converter":3,"software":"SFR","title":"Кубок России по спортивному ориентированию на велосипедах.. Сприн, 29.06.2011. Протокол результатов.",
 "classes":[
 {"name":"МЭ","results":[
 {"last":"ГРИЦАН","first":"РУСЛАН","year":1978,"team":"Москва","bib":"69","rank":"мс","status":"OK","place":1,"time":1324},

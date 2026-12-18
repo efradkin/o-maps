@@ -6,7 +6,7 @@
 "endDate":"2025-02-16",
 "name":"Зимние старты",
 "split":[
-{"date":"2025-02-12","source":"https://o-site.spb.ru/_races/250216/250212_split.htm","local":"o-site.spb.ru/_races/250216/250212_split.htm","date_from":"имя файла","sha256":"1e1bc69c28aabf26","parser":"sfr","converter":2,"software":"SFR","title":"Зимние старты в Зеркальном. Лыжная гонка - маркированная трасса (0830203811Я), 12.02.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-02-12","source":"https://o-site.spb.ru/_races/250216/250212_split.htm","local":"o-site.spb.ru/_races/250216/250212_split.htm","date_from":"имя файла","sha256":"1e1bc69c28aabf26","parser":"sfr","converter":3,"software":"SFR","title":"Зимние старты в Зеркальном. Лыжная гонка - маркированная трасса (0830203811Я), 12.02.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"ХРАБРЫХ АНАСТАСИЯ","team":"Сестрорецк-МПС","bib":"436","status":"OK","place":1,"time":903,"penalty":1,"punches":[[31,331],[32,404],[38,518],[139,621],[40,700]]},
@@ -266,7 +266,7 @@
 {"name":"АРАБАДЖИЕВ ИЛЬЯ","team":"ГБУ ДО ДЮЦ Красногвардеец","bib":"468","status":"MP","punches":[[31,1461],[38,5103],[139,5374]]}
 ]}
 ]},
-{"date":"2025-02-16","source":"https://o-site.spb.ru/_races/250216/250216_split.htm","local":"o-site.spb.ru/_races/250216/250216_split.htm","date_from":"имя файла","sha256":"f3e9151a94600474","parser":"sfr","converter":2,"software":"SFR","title":"Зимние старты в Зеркальном. Лыжная гонка - спринт (0830133811Я), 16.02.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-02-16","source":"https://o-site.spb.ru/_races/250216/250216_split.htm","local":"o-site.spb.ru/_races/250216/250216_split.htm","date_from":"имя файла","sha256":"f3e9151a94600474","parser":"sfr","converter":3,"software":"SFR","title":"Зимние старты в Зеркальном. Лыжная гонка - спринт (0830133811Я), 16.02.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[67,72,73,74,43,100],"results":[
 {"name":"КОМАРОВА ВАСИЛИСА","year":2015,"team":"КАЛИНКА ИВС","bib":"602","rank":"3ю","status":"OK","place":1,"time":823,"splits":[159,298,427,563,712,805]},

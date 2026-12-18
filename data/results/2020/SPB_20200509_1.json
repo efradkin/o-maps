@@ -5,7 +5,7 @@
 "date":"2020-05-09",
 "name":"Весенний марш-бросок",
 "split":[
-{"date":"2020-05-09","source":"https://kandid.ru/vmb20s.htm","local":"kandid.ru/vmb20s.htm","date_from":"запись","sha256":"db4a0bf1ed0a613f","parser":"sfr","converter":2,"software":"SFR","title":"Весенний Марш-Бросок 9-11.05.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-05-09","source":"https://kandid.ru/vmb20s.htm","local":"kandid.ru/vmb20s.htm","date_from":"запись","sha256":"db4a0bf1ed0a613f","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 9-11.05.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M","results":[
 {"last":"Попов","first":"Артём","team":"INOV-8 Team Russia","bib":"78","status":"OK","place":1,"time":42032,"punches":[[31,669],[32,2310],[33,5288],[34,6957],[35,8865],[36,11948],[37,14599],[250,20295],[39,22422],[40,26207],[41,30360],[42,34516],[43,37905],[44,41703],[45,43363],[46,45184],[47,47077]],"invalid":"время на КП 47077 с больше результата 42032 с"},
@@ -178,7 +178,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-05-09","source":"https://kandid.ru/vmb20r.htm","local":"kandid.ru/vmb20r.htm","date_from":"запись","sha256":"4a39042a6c9cbd1c","parser":"sfr","converter":2,"software":"SFR","title":"Весенний Марш-Бросок 9-11.05.2020. Протокол результатов.",
+{"date":"2020-05-09","source":"https://kandid.ru/vmb20r.htm","local":"kandid.ru/vmb20r.htm","date_from":"запись","sha256":"4a39042a6c9cbd1c","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 9-11.05.2020. Протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"Попов","first":"Артём","team":"INOV-8 Team Russia","bib":"78","status":"OK","place":1,"time":42032},

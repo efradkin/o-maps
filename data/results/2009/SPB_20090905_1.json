@@ -5,7 +5,7 @@
 "date":"2009-09-05",
 "name":"Кубок Яркого Мира 2009, 7 этап",
 "split":[
-{"date":"2009-09-05","source":"http://www.o-site.spb.ru/_races/09cupYM/090905_split.htm","local":"o-site.spb.ru/_races/09cupYM/090905_split.htm","date_from":"запись","sha256":"2e529eca23b7e16e","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира 7,8 этапы. короткая дистанция з/н, 05.09.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-09-05","source":"http://www.o-site.spb.ru/_races/09cupYM/090905_split.htm","local":"o-site.spb.ru/_races/09cupYM/090905_split.htm","date_from":"запись","sha256":"2e529eca23b7e16e","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира 7,8 этапы. короткая дистанция з/н, 05.09.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[50,52,31,32,33,34,100],"results":[
 {"last":"ВИШЕРСКАЯ","first":"ВЕРОНИКА","team":"БелыеНочи-КДЮСШ-К","bib":"314","rank":"1ю","status":"OK","place":1,"time":998,"splits":[85,187,342,563,668,875,996]},

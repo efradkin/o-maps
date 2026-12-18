@@ -5,7 +5,7 @@
 "date":"2020-12-19",
 "name":"Индивидуальная тренировка В поисках Деда Мороза",
 "split":[
-{"date":"2020-12-19","source":"https://o-site.spb.ru/_races/201220/2020_split.htm","local":"o-site.spb.ru/_races/201220/2020_split.htm","date_from":"запись","sha256":"67a93240e0008eab","parser":"sfr","converter":2,"software":"SFR","title":"Предновогодняя тренировка. Выбор, 19.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-19","source":"https://o-site.spb.ru/_races/201220/2020_split.htm","local":"o-site.spb.ru/_races/201220/2020_split.htm","date_from":"запись","sha256":"67a93240e0008eab","parser":"sfr","converter":3,"software":"SFR","title":"Предновогодняя тренировка. Выбор, 19.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"НОВОКШЕНОВА","first":"УЛЬЯНА","team":"КУЗЬМОЛОВО","bib":"214","status":"OK","place":1,"time":2686,"punches":[[39,468],[32,583],[44,771],[37,1313],[38,1418],[33,1612],[48,1843],[34,1927],[36,2046],[100,2648]]},
@@ -312,7 +312,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-19","source":"https://o-site.spb.ru/_races/201220/2020_res.htm","local":"o-site.spb.ru/_races/201220/2020_res.htm","date_from":"запись","sha256":"c66f41dce098e8be","parser":"sfr","converter":2,"software":"SFR","title":"Предновогодняя тренировка. Выбор, 19.12.2020. Протокол результатов.",
+{"date":"2020-12-19","source":"https://o-site.spb.ru/_races/201220/2020_res.htm","local":"o-site.spb.ru/_races/201220/2020_res.htm","date_from":"запись","sha256":"c66f41dce098e8be","parser":"sfr","converter":3,"software":"SFR","title":"Предновогодняя тренировка. Выбор, 19.12.2020. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"НОВОКШЕНОВА","first":"УЛЬЯНА","team":"КУЗЬМОЛОВО","bib":"214","status":"OK","place":1,"time":2686},

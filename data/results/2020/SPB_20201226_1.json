@@ -5,7 +5,7 @@
 "date":"2020-12-26",
 "name":"Индивидуальная тренировка",
 "split":[
-{"date":"2020-12-26","source":"https://o-site.spb.ru/_races/201226/201226_SOLIT.htm","local":"o-site.spb.ru/_races/201226/201226_SOLIT.htm","date_from":"запись","sha256":"d6f7a67baeeabcad","parser":"sfr","converter":2,"software":"SFR","title":"На окраине Пушкина-3, Нижний парк. Кросс-выбор, 26.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-26","source":"https://o-site.spb.ru/_races/201226/201226_SOLIT.htm","local":"o-site.spb.ru/_races/201226/201226_SOLIT.htm","date_from":"запись","sha256":"d6f7a67baeeabcad","parser":"sfr","converter":3,"software":"SFR","title":"На окраине Пушкина-3, Нижний парк. Кросс-выбор, 26.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЛОГИНОВ","first":"ВЛАДИСЛАВ","year":2003,"team":"Forest team","bib":"115","status":"OK","place":1,"time":1573,"punches":[[45,209],[31,274],[34,369],[46,465],[43,549],[47,599],[35,673],[33,774],[48,864],[32,910],[36,946],[42,1000],[37,1112],[40,1186],[49,1290],[41,1407],[44,1429],[39,1484],[38,1541],[100,1630]],"invalid":"время на КП 1630 с больше результата 1573 с"},
@@ -160,7 +160,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-26","source":"https://o-site.spb.ru/_races/201226/201226_RES.htm","local":"o-site.spb.ru/_races/201226/201226_RES.htm","date_from":"запись","sha256":"f2841519307dda2b","parser":"sfr","converter":2,"software":"SFR","title":"На окраине Пушкина-3, Нижний парк. Кросс-выбор, 26.12.2020. Протокол результатов.",
+{"date":"2020-12-26","source":"https://o-site.spb.ru/_races/201226/201226_RES.htm","local":"o-site.spb.ru/_races/201226/201226_RES.htm","date_from":"запись","sha256":"f2841519307dda2b","parser":"sfr","converter":3,"software":"SFR","title":"На окраине Пушкина-3, Нижний парк. Кросс-выбор, 26.12.2020. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЛОГИНОВ","first":"ВЛАДИСЛАВ","year":2003,"team":"Forest team","bib":"115","status":"OK","place":1,"time":1573},

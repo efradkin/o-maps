@@ -5,7 +5,7 @@
 "date":"2016-12-18",
 "name":"Снежная тропа 2016 Финальный этап",
 "split":[
-{"date":"2016-12-18","source":"https://o-site.spb.ru/_races/161218_ST/161218_split.htm","local":"o-site.spb.ru/_races/161218_ST/161218_split.htm","date_from":"запись","sha256":"f668a33e6850973c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок СПб по спортивному ориентированию Финал Снежная тропа. Заданное направление Спринт, 18.12.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-12-18","source":"https://o-site.spb.ru/_races/161218_ST/161218_split.htm","local":"o-site.spb.ru/_races/161218_ST/161218_split.htm","date_from":"запись","sha256":"f668a33e6850973c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок СПб по спортивному ориентированию Финал Снежная тропа. Заданное направление Спринт, 18.12.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М9","controls":[42,33,45,100],"results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","team":"005_NORD-WEST","bib":"349","status":"OK","place":1,"time":523,"splits":[134,256,375,502]},

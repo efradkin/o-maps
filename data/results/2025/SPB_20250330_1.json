@@ -5,7 +5,7 @@
 "date":"2025-03-30",
 "name":"Dлительная серия №1",
 "split":[
-{"date":"2025-03-30","source":"https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_split.htm","local":"reskeep.ru/event/download/results-file_id-673.html","date_from":"запись","sha256":"6fcabab743fd2013","parser":"sfr","converter":2,"software":"SFR","title":"Dлительная серия Этап1. , 30.03.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-03-30","source":"https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_split.htm","local":"reskeep.ru/event/download/results-file_id-673.html","date_from":"запись","sha256":"6fcabab743fd2013","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия Этап1. , 30.03.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,46,48,41,39,38,32,47,36,34,45,44,33,35,37,43,40,42,100],"results":[
 {"name":"Боревич Алексей","year":1976,"team":"Белые Ночи АБ","bib":"108","status":"OK","place":1,"time":2942,"splits":[86,202,297,771,983,1313,1505,1710,1787,1970,2082,2182,2292,2339,2516,2626,2787,2867,2922]},
@@ -208,7 +208,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-03-30","source":"https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_result.htm","local":"o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_result.htm","date_from":"запись","sha256":"c7f076104de3a4b4","parser":"sfr","converter":2,"software":"SFR","title":"Dлительная серия Этап1. , 30.03.2025. Протокол результатов.",
+{"date":"2025-03-30","source":"https://o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_result.htm","local":"o-site.spb.ru/_races/250330_Dlit_1/250330_Dlit_result.htm","date_from":"запись","sha256":"c7f076104de3a4b4","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия Этап1. , 30.03.2025. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"Боревич Алексей","year":1976,"team":"Белые Ночи АБ","bib":"108","status":"OK","place":1,"time":2942},

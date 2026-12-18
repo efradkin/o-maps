@@ -5,7 +5,7 @@
 "date":"2017-12-23",
 "name":"Weekly Orient, 3 этап",
 "split":[
-{"date":"2017-12-23","source":"https://o-site.spb.ru/_races/2017_W_Or/171223_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/171223_split.htm","date_from":"запись","sha256":"d5ba275a0456bf44","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient. классика, аPP\u0002\u0010[N\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС ЖА ЖВ ЖС МА",
+{"date":"2017-12-23","source":"https://o-site.spb.ru/_races/2017_W_Or/171223_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/171223_split.htm","date_from":"запись","sha256":"d5ba275a0456bf44","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient. классика, аPP\u0002\u0010[N\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС ЖА ЖВ ЖС МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,42,41,40,39,38,43,44,45,46,39,47,48,49,50,51],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"145","status":"OK","place":1,"time":4140,"splits":[44,167,288,530,688,868,1357,1430,1672,1844,2060,2321,2455,2741,2829,2911,3177,3371,3531,3635,3901,4000,4122]},
@@ -75,7 +75,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-12-23","source":"https://o-site.spb.ru/_races/2017_W_Or/171223_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/171223_res.htm","date_from":"запись","sha256":"22d69eb94408af59","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient. классика, аPP\u0002\u0010[N\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС ЖА ЖВ ЖС МА",
+{"date":"2017-12-23","source":"https://o-site.spb.ru/_races/2017_W_Or/171223_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/171223_res.htm","date_from":"запись","sha256":"22d69eb94408af59","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient. классика, аPP\u0002\u0010[N\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС ЖА ЖВ ЖС МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"145","status":"OK","place":1,"time":4140},

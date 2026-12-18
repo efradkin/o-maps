@@ -5,7 +5,7 @@
 "date":"2010-03-27",
 "name":"MultiSprint Cup",
 "split":[
-{"date":"2010-03-27","source":"https://o-site.spb.ru/_races/100327/100327_split.htm","local":"o-site.spb.ru/_races/100327/100327_split.htm","date_from":"запись","sha256":"bc7eb0f61984b31d","parser":"sfr","converter":2,"software":"SFR","title":"MultiSprint Cup. MultiSprint Cup, 27.03.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-03-27","source":"https://o-site.spb.ru/_races/100327/100327_split.htm","local":"o-site.spb.ru/_races/100327/100327_split.htm","date_from":"запись","sha256":"bc7eb0f61984b31d","parser":"sfr","converter":3,"software":"SFR","title":"MultiSprint Cup. MultiSprint Cup, 27.03.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"спорт-ММ","results":[
 {"last":"БОРОДУЛИН ЮРИЙ","first":"ЛЕВЧЕНКО ВОВАН","team":"Молодой боец","bib":"7","status":"OK","time":12860,"punches":[[25,252],[24,514],[23,777],[53,1719],[45,2512],[47,3192],[48,3593],[26,4621],[27,5157],[41,5829],[42,6465],[28,6834],[21,7366],[22,7488],[31,8409],[32,9162],[33,9651],[34,10293],[35,10966],[36,11371],[37,11950],[38,12284],[39,12673]]},
@@ -42,7 +42,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-03-27","source":"https://o-site.spb.ru/_races/100327/100327_res.htm","local":"o-site.spb.ru/_races/100327/100327_res.htm","date_from":"запись","sha256":"9fa1ca0cbaaff0a7","parser":"sfr","converter":2,"software":"SFR","title":"MultiSprint Cup. MultiSprint Cup, 27.03.2010. Протокол результатов.",
+{"date":"2010-03-27","source":"https://o-site.spb.ru/_races/100327/100327_res.htm","local":"o-site.spb.ru/_races/100327/100327_res.htm","date_from":"запись","sha256":"9fa1ca0cbaaff0a7","parser":"sfr","converter":3,"software":"SFR","title":"MultiSprint Cup. MultiSprint Cup, 27.03.2010. Протокол результатов.",
 "classes":[
 {"name":"спорт-ММ","results":[
 {"last":"БОРОДУЛИН ЮРИЙ","first":"ЛЕВЧЕНКО ВОВАН","team":"Молодой боец","bib":"7","status":"OK","time":12860},

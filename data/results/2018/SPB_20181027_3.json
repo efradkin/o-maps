@@ -5,7 +5,7 @@
 "date":"2018-10-27",
 "name":"Петербургская осень",
 "split":[
-{"date":"2018-10-27","source":"http://o-site.spb.ru/_races/181027_/osen_splits.htm","local":"o-site.spb.ru/_races/181027_/osen_splits.htm","date_from":"запись","sha256":"22b48112352ed4a7","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень. Кросс-классика, 27.10.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-10-27","source":"http://o-site.spb.ru/_races/181027_/osen_splits.htm","local":"o-site.spb.ru/_races/181027_/osen_splits.htm","date_from":"запись","sha256":"22b48112352ed4a7","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. Кросс-классика, 27.10.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,35,37,38,39,100,0,0,0,0,0,0,0,0,0,0,0],"results":[
 {"last":"БУЛАХОВ","first":"КОНСТАНТИН","year":2008,"team":"КАЛИНКА ИВС","bib":"153","rank":"1ю","status":"OK","place":1,"time":873,"splits":[133,250,355,493,642,816,856,0,0,0,0,0,0,0,0,0,0,0],"invalid":"накопленные времена убывают"},

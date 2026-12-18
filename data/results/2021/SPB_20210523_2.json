@@ -5,7 +5,7 @@
 "date":"2021-05-23",
 "name":"Российский Азимут СПб",
 "split":[
-{"date":"2021-05-23","source":"https://o-site.spb.ru/_races/210523/split2.htm","local":"o-site.spb.ru/_races/210523/split2.htm","date_from":"запись","sha256":"cc9257301a95871f","parser":"sfr","converter":2,"software":"SFR","title":"\"Российский Азимут\". Кросс-спринт (0830011811Я), 23.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-23","source":"https://o-site.spb.ru/_races/210523/split2.htm","local":"o-site.spb.ru/_races/210523/split2.htm","date_from":"запись","sha256":"cc9257301a95871f","parser":"sfr","converter":3,"software":"SFR","title":"\"Российский Азимут\". Кросс-спринт (0830011811Я), 23.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12","controls":[46,37,41,44,45,53,49,100],"results":[
 {"name":"ТАТАРАНОВИЧ ВАЛЕРИЯ","year":2009,"team":"СДЮCШОР № 2","bib":"1152","rank":"1ю","status":"OK","place":1,"time":1128,"splits":[153,305,524,691,747,889,1009,1108]},

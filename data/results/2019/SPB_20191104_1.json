@@ -5,7 +5,7 @@
 "date":"2019-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2019-11-04","source":"https://o-site.spb.ru/_races/191004_OM/Split_OM.htm","local":"o-site.spb.ru/_races/191004_OM/Split_OM.htm","date_from":"запись","sha256":"52893cb45828ac69","parser":"sfr","converter":2,"software":"SFR","title":"Осенний Марафон. Кросс-марафон, 04.11.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-11-04","source":"https://o-site.spb.ru/_races/191004_OM/Split_OM.htm","local":"o-site.spb.ru/_races/191004_OM/Split_OM.htm","date_from":"запись","sha256":"52893cb45828ac69","parser":"sfr","converter":3,"software":"SFR","title":"Осенний Марафон. Кросс-марафон, 04.11.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,37,38,32,33,35,100],"results":[
 {"last":"БАТУЛОВ","first":"ГЕОРГИЙ","team":"СДЮCШОР №2 - Stroganova","bib":"199","status":"OK","place":1,"time":666,"splits":[85,169,266,347,423,863,657],"invalid":"накопленные времена убывают"},
@@ -373,7 +373,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-11-04","source":"https://o-site.spb.ru/_races/191004_OM/RES_OM_1.htm","local":"o-site.spb.ru/_races/191004_OM/RES_OM_1.htm","date_from":"запись","sha256":"5ba68452e7bbafc4","parser":"sfr","converter":2,"software":"SFR","title":"Осенний Марафон. Кросс-марафон, 04.11.2019. Протокол результатов.",
+{"date":"2019-11-04","source":"https://o-site.spb.ru/_races/191004_OM/RES_OM_1.htm","local":"o-site.spb.ru/_races/191004_OM/RES_OM_1.htm","date_from":"запись","sha256":"5ba68452e7bbafc4","parser":"sfr","converter":3,"software":"SFR","title":"Осенний Марафон. Кросс-марафон, 04.11.2019. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БАТУЛОВ","first":"ГЕОРГИЙ","year":2009,"team":"СДЮCШОР №2 - Stroganova","bib":"199","status":"OK","place":1,"time":666},

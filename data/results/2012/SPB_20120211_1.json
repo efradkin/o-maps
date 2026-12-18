@@ -5,7 +5,7 @@
 "date":"2012-02-11",
 "name":"Невский Лабиринт",
 "split":[
-{"date":"2012-02-11","source":"https://o-site.spb.ru/_races/120211/120211_split.htm","local":"o-site.spb.ru/_races/120211/120211_split.htm","date_from":"запись","sha256":"f84bd7d65ebbb807","parser":"sfr","converter":2,"software":"SFR","title":"Невский лабиринт 3 этап 512 школа. Невский лабиринт, 11.02.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-02-11","source":"https://o-site.spb.ru/_races/120211/120211_split.htm","local":"o-site.spb.ru/_races/120211/120211_split.htm","date_from":"запись","sha256":"f84bd7d65ebbb807","parser":"sfr","converter":3,"software":"SFR","title":"Невский лабиринт 3 этап 512 школа. Невский лабиринт, 11.02.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,34,35,44,56,38,54,32,33,45,35,34,39,42,38,53,47,49,50,36,43,40,41,46,47,48,52,55,35,51],"results":[
 {"last":"СУХАРЁВ","first":"ДЕНИС","team":"31 КП","bib":"20","status":"OK","place":1,"time":649,"splits":[19,38,50,99,122,134,146,176,191,197,225,235,257,277,298,341,357,368,377,406,471,488,510,541,556,568,589,602,617,643]},
@@ -257,7 +257,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-02-11","source":"https://o-site.spb.ru/_races/120211/120211_res.htm","local":"o-site.spb.ru/_races/120211/120211_res.htm","date_from":"запись","sha256":"daf491907ea6b0bd","parser":"sfr","converter":2,"software":"SFR","title":"Невский лабиринт 3 этап 512 школа. Невский лабиринт, 11.02.2012. Протокол результатов.",
+{"date":"2012-02-11","source":"https://o-site.spb.ru/_races/120211/120211_res.htm","local":"o-site.spb.ru/_races/120211/120211_res.htm","date_from":"запись","sha256":"daf491907ea6b0bd","parser":"sfr","converter":3,"software":"SFR","title":"Невский лабиринт 3 этап 512 школа. Невский лабиринт, 11.02.2012. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"СУХАРЁВ","first":"ДЕНИС","team":"31 КП","bib":"20","status":"OK","place":1,"time":649},

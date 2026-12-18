@@ -5,7 +5,7 @@
 "date":"2017-05-20",
 "name":"Российский Азимут СПб",
 "split":[
-{"date":"2017-05-20","source":"https://o-site.spb.ru/_races/170520_SPb/170520_res.htm","local":"o-site.spb.ru/_races/170520_SPb/170520_res.htm","date_from":"запись","sha256":"10c101c256876d3e","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут 2017. Парк 300-летия Санкт-Петербурга, 20.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-20","source":"https://o-site.spb.ru/_races/170520_SPb/170520_res.htm","local":"o-site.spb.ru/_races/170520_SPb/170520_res.htm","date_from":"запись","sha256":"10c101c256876d3e","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут 2017. Парк 300-летия Санкт-Петербурга, 20.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[56,38,33,46,37,47,50,100],"results":[
 {"last":"МАЛЫШЕВ","first":"СТЕПАН","team":"ГБОУ43 Приморский р-н","bib":"2078","status":"OK","place":1,"time":428,"splits":[68,125,204,272,317,362,389,415]},

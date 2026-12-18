@@ -5,7 +5,7 @@
 "date":"2014-04-05",
 "name":"Тренировка от Стрекозаек",
 "split":[
-{"date":"2014-04-05","source":"https://o-site.spb.ru/_races/140405_Str/140405_split.htm","local":"o-site.spb.ru/_races/140405_Str/140405_split.htm","date_from":"запись","sha256":"f858a0816d13c483","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка от Стрекозаек. Выбор, 05.04.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-04-05","source":"https://o-site.spb.ru/_races/140405_Str/140405_split.htm","local":"o-site.spb.ru/_races/140405_Str/140405_split.htm","date_from":"запись","sha256":"f858a0816d13c483","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка от Стрекозаек. Выбор, 05.04.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МВ","controls":[100],"results":[
 {"last":"РАМАЗАНОВ","first":"АЛЕКСАНДР","team":"Mipt-o-team","bib":"174","status":"OK","place":1,"time":1505,"splits":[1500]},
@@ -187,7 +187,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-04-05","source":"https://o-site.spb.ru/_races/140405_Str/140405_res.htm","local":"o-site.spb.ru/_races/140405_Str/140405_res.htm","date_from":"запись","sha256":"fb301780d4de1814","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка от Стрекозаек. Выбор, 05.04.2014. Протокол результатов.",
+{"date":"2014-04-05","source":"https://o-site.spb.ru/_races/140405_Str/140405_res.htm","local":"o-site.spb.ru/_races/140405_Str/140405_res.htm","date_from":"запись","sha256":"fb301780d4de1814","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка от Стрекозаек. Выбор, 05.04.2014. Протокол результатов.",
 "classes":[
 {"name":"МАВ","results":[
 {"last":"КУПРИЕНКО","first":"ДЕНИС","year":1971,"team":"БЕЛЫЕ НОЧИ","bib":"29","rank":"мс","status":"OK","place":1,"time":3784},

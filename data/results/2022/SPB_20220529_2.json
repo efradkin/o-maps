@@ -5,7 +5,7 @@
 "date":"2022-05-29",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2022-05-29","source":"https://o-site.spb.ru/_races/220529_long/220529_splits.htm","local":"o-site.spb.ru/_races/220529_long/220529_splits.htm","date_from":"запись","sha256":"78c31726b48f3178","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-лонг, 29.05.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-05-29","source":"https://o-site.spb.ru/_races/220529_long/220529_splits.htm","local":"o-site.spb.ru/_races/220529_long/220529_splits.htm","date_from":"запись","sha256":"78c31726b48f3178","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-лонг, 29.05.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[63,60,87,59,68,64,82,100],"results":[
 {"name":"ТИХОМИРОВ НИКОЛАЙ","year":2012,"team":"Ижора ДТДиМ Колпино","bib":"2215","rank":"2ю","status":"OK","place":1,"time":2360,"splits":[844,977,1098,1425,1687,2097,2218,2290]},

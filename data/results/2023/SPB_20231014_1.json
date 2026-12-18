@@ -5,7 +5,7 @@
 "date":"2023-10-14",
 "name":"Золотая осень",
 "split":[
-{"date":"2023-10-14","source":"https://o-site.spb.ru/_races/231014_ZO/split1.htm","local":"o-site.spb.ru/_races/231014_ZO/split1.htm","date_from":"запись","sha256":"e59471c0b68aa58a","parser":"sfr","converter":2,"software":"SFR","title":"Золотая осень. Кросс - спринт (0830011811Я), 14.10.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-10-14","source":"https://o-site.spb.ru/_races/231014_ZO/split1.htm","local":"o-site.spb.ru/_races/231014_ZO/split1.htm","date_from":"запись","sha256":"e59471c0b68aa58a","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень. Кросс - спринт (0830011811Я), 14.10.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[35,36,59,37,60,38,100],"results":[
 {"name":"НОВИКОВ Георгий","team":"FOREST TEAM","bib":"114","status":"OK","place":1,"time":600,"splits":[35,169,216,315,375,544,579]},

@@ -5,7 +5,7 @@
 "date":"2022-05-10",
 "name":"Кубок Белых Ночей 2021/22, 11 этап",
 "split":[
-{"date":"2022-05-10","source":"http://o-site.spb.ru/_races/2022BN/220510_split.htm","local":"o-site.spb.ru/_races/2022BN/220510_split.htm","date_from":"запись","sha256":"1665ff84dcd36ec9","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 11 этап. классика, 10:08:23 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2022-05-10","source":"http://o-site.spb.ru/_races/2022BN/220510_split.htm","local":"o-site.spb.ru/_races/2022BN/220510_split.htm","date_from":"запись","sha256":"1665ff84dcd36ec9","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 11 этап. классика, 10:08:23 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[47,56,41,40,37,42,45,54,43,52,44,55,50,49,34,36,33,46,53,39,31,38,51,100],"results":[
 {"name":"ЦВЕТКОВ ДМИТРИЙ","team":"Белые Ночи","bib":"173","status":"OK","place":1,"time":2450,"splits":[145,263,470,573,613,724,803,1020,1224,1384,1413,1608,1701,1738,1778,1838,1863,2021,2121,2258,2298,2373,2405,2432]},
@@ -144,7 +144,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-05-10","source":"http://o-site.spb.ru/_races/2022BN/220510_res.htm","local":"o-site.spb.ru/_races/2022BN/220510_res.htm","date_from":"запись","sha256":"259bcc626acdc250","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 11 этап. классика, 10:08:23 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2022-05-10","source":"http://o-site.spb.ru/_races/2022BN/220510_res.htm","local":"o-site.spb.ru/_races/2022BN/220510_res.htm","date_from":"запись","sha256":"259bcc626acdc250","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 11 этап. классика, 10:08:23 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"ЦВЕТКОВ ДМИТРИЙ","team":"Белые Ночи","bib":"173","status":"OK","place":1,"time":2450},

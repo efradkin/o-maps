@@ -5,7 +5,7 @@
 "date":"2026-08-29",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2026-08-29","source":"https://o-site.spb.ru/_races/260829/split.html","local":"reskeep.ru/event/download/results-file_id-916.html","date_from":"запись","sha256":"bbf370d1d7032bd7","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Ленобласти - Кросс - спринт (0830011811Я) - 29.08.2026",
+{"date":"2026-08-29","source":"https://o-site.spb.ru/_races/260829/split.html","local":"reskeep.ru/event/download/results-file_id-916.html","date_from":"запись","sha256":"bbf370d1d7032bd7","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Ленобласти - Кросс - спринт (0830011811Я) - 29.08.2026",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"name":"ЗАБОЙКИНА ДАРЬЯ","bib":"131","status":"OK","place":1,"time":767,"splits":[33,229,460,512,604,753]},

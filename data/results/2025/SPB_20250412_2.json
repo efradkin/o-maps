@@ -5,7 +5,7 @@
 "date":"2025-04-12",
 "name":"Красногвардейский o-sprint",
 "split":[
-{"date":"2025-04-12","source":"https://o-site.spb.ru/_races/250412/250412_split.htm","local":"o-site.spb.ru/_races/250412/250412_split.htm","date_from":"запись","sha256":"2ef50fab87f2161c","parser":"sfr","converter":2,"software":"SFR","title":"Физкультурное мероприятие \"Красногвардейский o-sprint\". Кросс - спринт (0830011811Я), 12.04.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-04-12","source":"https://o-site.spb.ru/_races/250412/250412_split.htm","local":"o-site.spb.ru/_races/250412/250412_split.htm","date_from":"запись","sha256":"2ef50fab87f2161c","parser":"sfr","converter":3,"software":"SFR","title":"Физкультурное мероприятие \"Красногвардейский o-sprint\". Кросс - спринт (0830011811Я), 12.04.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж21","controls":[43,31,32,49,47,39,42,41,33,38,45,44,50,48,46,100],"results":[
 {"last":"Семешкина","first":"Мария","year":1996,"team":"24_Лично","bib":"224","status":"OK","place":1,"time":1111,"splits":[82,124,185,329,348,454,535,585,684,729,777,881,923,978,1031,1100]},

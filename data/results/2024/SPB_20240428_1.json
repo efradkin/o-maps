@@ -5,7 +5,7 @@
 "date":"2024-04-28",
 "name":"Техника и Тактика",
 "split":[
-{"date":"2024-04-28","source":"https://o-site.spb.ru/_races/240428TT/240428TT-vosst-combi.htm","local":"o-site.spb.ru/_races/240428TT/240428TT-vosst-combi.htm","date_from":"запись","sha256":"41bd6f3b0a5ff3fc","parser":"sfr","converter":2,"software":"SFR","title":"Техники и Тактика, тренировка, Энколово, 28.04.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-04-28","source":"https://o-site.spb.ru/_races/240428TT/240428TT-vosst-combi.htm","local":"o-site.spb.ru/_races/240428TT/240428TT-vosst-combi.htm","date_from":"запись","sha256":"41bd6f3b0a5ff3fc","parser":"sfr","converter":3,"software":"SFR","title":"Техники и Тактика, тренировка, Энколово, 28.04.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Class-1","controls":[52,35,36,43,53,54,41,40,33,48,39,42,49,46,47,50,51,37],"results":[
 {"name":"Боревич Алексей","year":1976,"team":"БелыеНочи АБ","bib":"102","status":"OK","place":1,"time":2555,"splits":[229,212,278,477,801,1451,1252,1315,1445,1569,1657,2002,1837,2033,2198,2659,2386,2482],"invalid":"накопленные времена убывают"},

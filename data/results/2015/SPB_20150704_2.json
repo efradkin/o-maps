@@ -5,7 +5,7 @@
 "date":"2015-07-04",
 "name":"Кубок Белых Ночей - 2014/15",
 "split":[
-{"date":"2015-07-04","source":"http://o-site.spb.ru/_races/WNC2015/150704_split.htm","local":"o-site.spb.ru/_races/WNC2015/150704_split.htm","date_from":"запись","sha256":"912b6d831e241556","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей - 10-й этап. Классика, 04.07.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-07-04","source":"http://o-site.spb.ru/_races/WNC2015/150704_split.htm","local":"o-site.spb.ru/_races/WNC2015/150704_split.htm","date_from":"запись","sha256":"912b6d831e241556","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей - 10-й этап. Классика, 04.07.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[36,45,46,47,58,37,44,34,41,43,42,60,51,52,53,54,55,56,40,50,39,32,35,59,49,100],"results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"Гольфстрим","bib":"173","status":"OK","place":1,"time":5517,"splits":[null,694,934,1050,1227,1327,1542,1686,1919,2126,2244,2516,3137,3214,3375,3622,3859,4394,4614,4752,4805,4889,5095,5251,5371,5498]},
@@ -143,7 +143,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-07-04","source":"http://o-site.spb.ru/_races/WNC2015/150704_res.htm","local":"o-site.spb.ru/_races/WNC2015/150704_res.htm","date_from":"запись","sha256":"5913aff0bd713ea2","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей - 10-й этап. Классика, 04.07.2015. Протокол результатов.",
+{"date":"2015-07-04","source":"http://o-site.spb.ru/_races/WNC2015/150704_res.htm","local":"o-site.spb.ru/_races/WNC2015/150704_res.htm","date_from":"запись","sha256":"5913aff0bd713ea2","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей - 10-й этап. Классика, 04.07.2015. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","year":1975,"team":"Гольфстрим","bib":"173","rank":"кмс","status":"OK","place":1,"time":5517},

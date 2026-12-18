@@ -240,7 +240,7 @@
 {"name":"Снопок Олеся","team":"УЕ","bib":"176","status":"DNS"}
 ]}
 ]},
-{"date":"2023-12-24","source":"https://o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm","local":"o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm","date_from":"запись","sha256":"962a05887973c54c","parser":"sfr","converter":2,"software":"SFR","title":"Приз Деда Мороза 2023. , 24.12.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-12-24","source":"https://o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm","local":"o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm","date_from":"запись","sha256":"962a05887973c54c","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза 2023. , 24.12.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,35,34,36,37,100],"results":[
 {"name":"Виноградов Виктор","year":2014,"team":"Ижора ДТДиМ","bib":"122","rank":"3ю","status":"OK","place":1,"time":1835,"splits":[54,474,722,970,1196,1425,1625,1797]},

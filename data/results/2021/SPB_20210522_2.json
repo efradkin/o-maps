@@ -5,7 +5,7 @@
 "date":"2021-05-22",
 "name":"BikeAdventure, TrailAdventure",
 "split":[
-{"date":"2021-05-22","source":"https://www.bikeadventure.ru/upload/files/arhiv-2021-1/BA21_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2021-1/BA21_s.htm","date_from":"запись","sha256":"a6de3ebd782d1c80","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure 21. BA, 22.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-22","source":"https://www.bikeadventure.ru/upload/files/arhiv-2021-1/BA21_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2021-1/BA21_s.htm","date_from":"запись","sha256":"a6de3ebd782d1c80","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure 21. BA, 22.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"MBA-R","results":[
 {"last":"Рамазанов","first":"Александр","team":"Mipt-o-team","bib":"45","status":"OK","place":1,"time":42556,"punches":[[80,3138],[31,5956],[60,8223],[51,11161],[55,13339],[90,15079],[92,16953],[46,18791],[45,20189],[56,23006],[35,28994],[47,31809],[41,33858],[30,36050],[65,39928],[61,40948]]},

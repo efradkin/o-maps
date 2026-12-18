@@ -6,7 +6,7 @@
 "endDate":"2026-04-12",
 "name":"Сосновоборские дюны, ЧиП ЛО",
 "split":[
-{"date":"2026-04-11","source":"https://o-site.spb.ru/_races/260412_SD/0411_split.html","local":"o-site.spb.ru/_races/260412_SD/0411_split.html","date_from":"заголовок","sha256":"b2e9c29c2fddb2f7","parser":"sfr","converter":2,"software":"SFR","title":"Сосновоборские Дюны - Кросс - классика (0830021811Я) - 11.04.2026",
+{"date":"2026-04-11","source":"https://o-site.spb.ru/_races/260412_SD/0411_split.html","local":"o-site.spb.ru/_races/260412_SD/0411_split.html","date_from":"заголовок","sha256":"b2e9c29c2fddb2f7","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны - Кросс - классика (0830021811Я) - 11.04.2026",
 "classes":[
 {"name":"ДТР","controls":[45,56,60,43,54,44,55,100],"results":[
 {"name":"ВЕРНИЧЕСКО ЕГОР","bib":"456","status":"OK","place":1,"time":629,"splits":[102,190,237,270,386,482,564,621]},
@@ -886,7 +886,7 @@
 {"name":"МАЙКОВА МАРИЯ","bib":"1042","status":"MP","splits":[164,532,669,963,1288,1442,1579,1734,1931,2161,2255,2347,2493,2760,2994,null,null,null,3140,null,null,3184,3303]}
 ]}
 ]},
-{"date":"2026-04-12","source":"https://o-site.spb.ru/_races/260412_SD/260412_split.html","local":"reskeep.ru/event/download/results-file_id-869.html","date_from":"имя файла","sha256":"552a7973e86e8bc3","parser":"sfr","converter":2,"software":"SFR","title":"Сосновоборские Дюны - Кросс - спринт (0830011811Я) - 12.04.2026",
+{"date":"2026-04-12","source":"https://o-site.spb.ru/_races/260412_SD/260412_split.html","local":"reskeep.ru/event/download/results-file_id-869.html","date_from":"имя файла","sha256":"552a7973e86e8bc3","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны - Кросс - спринт (0830011811Я) - 12.04.2026",
 "classes":[
 {"name":"ДТР","controls":[44,63,47,49,53,100],"results":[
 {"name":"Бабкин Александр","bib":"1839","status":"OK","place":1,"time":457,"splits":[36,119,223,283,386,448]},

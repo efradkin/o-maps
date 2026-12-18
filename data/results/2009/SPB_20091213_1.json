@@ -5,7 +5,7 @@
 "date":"2009-12-13",
 "name":"Три Кубка, 1 этап",
 "split":[
-{"date":"2009-12-13","source":"https://o-site.spb.ru/_races/091213/091213_split.htm","local":"o-site.spb.ru/_races/091213/091213_split.htm","date_from":"запись","sha256":"e7fa10abe4749c88","parser":"sfr","converter":2,"software":"SFR","title":"КУБОК МАРАФОНОВ 2010. Пролог. Удлиненная маркированная трасса, 13.12.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-12-13","source":"https://o-site.spb.ru/_races/091213/091213_split.htm","local":"o-site.spb.ru/_races/091213/091213_split.htm","date_from":"запись","sha256":"e7fa10abe4749c88","parser":"sfr","converter":3,"software":"SFR","title":"КУБОК МАРАФОНОВ 2010. Пролог. Удлиненная маркированная трасса, 13.12.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[51,52,53,54,55,56],"results":[
 {"last":"ИВАНОВ","first":"МАКСИМ","team":"09 Балтийский берег-Ф","bib":"128","status":"OK","place":1,"time":2262,"penalty":9,"splits":[118,409,720,1119,1371,1617]},

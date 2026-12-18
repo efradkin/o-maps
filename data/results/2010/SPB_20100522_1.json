@@ -5,7 +5,7 @@
 "date":"2010-05-22",
 "name":"Памяти друзей",
 "split":[
-{"date":"2010-05-22","source":"https://o-site.spb.ru/_races/100522_Az/100522_split.htm","local":"o-site.spb.ru/_races/100522_Az/100522_split.htm","date_from":"запись","sha256":"a09b82759e0a5d5b","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Средняя дистанция, 22.05.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-05-22","source":"https://o-site.spb.ru/_races/100522_Az/100522_split.htm","local":"o-site.spb.ru/_races/100522_Az/100522_split.htm","date_from":"запись","sha256":"a09b82759e0a5d5b","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Средняя дистанция, 22.05.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[35,39,40,50,41,37,42,43,44,45,46,47,51,48,49,100],"results":[
 {"last":"СЛАВИНСКИЙ","first":"ВАЛЕРИЙ","team":"НВМ","bib":"107","status":"OK","place":1,"time":3142,"splits":[207,411,613,772,963,1141,1237,1394,1573,1743,1971,2255,2508,2875,3032,3115]},
@@ -179,7 +179,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-05-22","source":"https://o-site.spb.ru/_races/100522_Az/100522_res.htm","local":"o-site.spb.ru/_races/100522_Az/100522_res.htm","date_from":"запись","sha256":"1b91f0d55d21681a","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Средняя дистанция, 22.05.2010. Протокол результатов.",
+{"date":"2010-05-22","source":"https://o-site.spb.ru/_races/100522_Az/100522_res.htm","local":"o-site.spb.ru/_races/100522_Az/100522_res.htm","date_from":"запись","sha256":"1b91f0d55d21681a","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Средняя дистанция, 22.05.2010. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СЛАВИНСКИЙ","first":"ВАЛЕРИЙ","team":"НВМ","bib":"107","rank":"3р","status":"OK","place":1,"time":3142},

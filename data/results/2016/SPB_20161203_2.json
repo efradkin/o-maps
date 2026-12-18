@@ -5,7 +5,7 @@
 "date":"2016-12-03",
 "name":"Тренировка FoxTeam, 1 этап",
 "split":[
-{"date":"2016-12-03","source":"http://o-site.spb.ru/_races/161229_trenir/161203_split.htm","local":"o-site.spb.ru/_races/161229_trenir/161203_split.htm","date_from":"запись","sha256":"1f799ab51e465347","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка FoxTeam. , Состояние на 16:24:43",
+{"date":"2016-12-03","source":"http://o-site.spb.ru/_races/161229_trenir/161203_split.htm","local":"o-site.spb.ru/_races/161229_trenir/161203_split.htm","date_from":"запись","sha256":"1f799ab51e465347","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка FoxTeam. , Состояние на 16:24:43",
 "classes":[
 {"name":"A","controls":[35,38,43,39,37,36,40,31,45,34,41,44,32,33],"results":[
 {"last":"ТИХОНОВ","first":"НИКОЛАЙ","year":1995,"team":"NORD WEST","bib":"119","rank":"мс","status":"OK","place":1,"time":2774,"splits":[172,478,715,822,1169,1395,1541,1788,1948,2078,2242,2441,2600,2667]},
@@ -41,7 +41,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-12-03","source":"http://o-site.spb.ru/_races/161229_trenir/161203_rez.htm","local":"o-site.spb.ru/_races/161229_trenir/161203_rez.htm","date_from":"запись","sha256":"230b0c58da4be9ae","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка FoxTeam. , Состояние на 16:21:35",
+{"date":"2016-12-03","source":"http://o-site.spb.ru/_races/161229_trenir/161203_rez.htm","local":"o-site.spb.ru/_races/161229_trenir/161203_rez.htm","date_from":"запись","sha256":"230b0c58da4be9ae","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка FoxTeam. , Состояние на 16:21:35",
 "classes":[
 {"name":"A","results":[
 {"last":"ТИХОНОВ","first":"НИКОЛАЙ","year":1995,"team":"NORD WEST","bib":"119","rank":"мс","status":"OK","place":1,"time":2774},

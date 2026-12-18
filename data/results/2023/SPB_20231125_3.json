@@ -5,7 +5,7 @@
 "date":"2023-11-25",
 "name":"Кубок Белых Ночей 2023/24, 4 этап",
 "split":[
-{"date":"2023-11-25","source":"https://o-site.spb.ru/_races/kbn_2024/231125_res.htm","local":"o-site.spb.ru/_races/kbn_2024/231125_res.htm","date_from":"запись","sha256":"feeea9aa41e9cda6","parser":"sfr","converter":2,"software":"SFR","title":"КБН4. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖВ ЖС МА-рельеф МВ-рельеф МА",
+{"date":"2023-11-25","source":"https://o-site.spb.ru/_races/kbn_2024/231125_res.htm","local":"o-site.spb.ru/_races/kbn_2024/231125_res.htm","date_from":"запись","sha256":"feeea9aa41e9cda6","parser":"sfr","converter":3,"software":"SFR","title":"КБН4. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖВ ЖС МА-рельеф МВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[34,38,39,40,41,35,42,43,44,45,46,37,32,47,48,49,50,100],"results":[
 {"name":"Цветков Дмитрий","bib":"211","status":"OK","place":1,"time":3957,"splits":[317,603,739,866,1018,1161,1688,1817,2224,2387,2701,2889,3014,3291,3405,3516,3765,3913]},

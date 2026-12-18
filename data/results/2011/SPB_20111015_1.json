@@ -5,7 +5,7 @@
 "date":"2011-10-15",
 "name":"Петербургская осень",
 "split":[
-{"date":"2011-10-15","source":"https://o-site.spb.ru/_races/111015_Az/111015_split.htm","local":"o-site.spb.ru/_races/111015_Az/111015_split.htm","date_from":"запись","sha256":"a5e8e05c35ab06b2","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень. Средняя дистанция, 15.10.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-10-15","source":"https://o-site.spb.ru/_races/111015_Az/111015_split.htm","local":"o-site.spb.ru/_races/111015_Az/111015_split.htm","date_from":"запись","sha256":"a5e8e05c35ab06b2","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. Средняя дистанция, 15.10.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,54,56,57,58,100],"results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","team":"ВЫБОРГ","bib":"521","status":"OK","place":1,"time":2784,"splits":[129,308,375,482,639,718,787,912,1098,1160,1218,1285,1394,1458,1567,1691,1832,1965,2015,2103,2212,2381,2548,2676,2730,2772]},
@@ -256,7 +256,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-10-15","source":"https://o-site.spb.ru/_races/111015_Az/111015_res.htm","local":"o-site.spb.ru/_races/111015_Az/111015_res.htm","date_from":"запись","sha256":"6724958046a8f560","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень. Средняя дистанция, 15.10.2011. Протокол результатов.",
+{"date":"2011-10-15","source":"https://o-site.spb.ru/_races/111015_Az/111015_res.htm","local":"o-site.spb.ru/_races/111015_Az/111015_res.htm","date_from":"запись","sha256":"6724958046a8f560","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. Средняя дистанция, 15.10.2011. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","year":1984,"team":"ВЫБОРГ","bib":"521","rank":"мс","status":"OK","place":1,"time":2784},

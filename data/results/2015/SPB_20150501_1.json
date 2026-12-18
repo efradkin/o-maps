@@ -5,7 +5,7 @@
 "date":"2015-05-01",
 "name":"Рогейн Горный кросс-46",
 "split":[
-{"date":"2015-05-01","source":"https://o-site.spb.ru/_races/150501R/150501R_split.htm","local":"o-site.spb.ru/_races/150501R/150501R_split.htm","date_from":"запись","sha256":"4677256b06c1cd5b","parser":"sfr","converter":2,"software":"SFR","title":"Сплиты, рогейн ГорныйКросс-46, 1-мая-2015 ЛО,п.Шалово.",
+{"date":"2015-05-01","source":"https://o-site.spb.ru/_races/150501R/150501R_split.htm","local":"o-site.spb.ru/_races/150501R/150501R_split.htm","date_from":"запись","sha256":"4677256b06c1cd5b","parser":"sfr","converter":3,"software":"SFR","title":"Сплиты, рогейн ГорныйКросс-46, 1-мая-2015 ЛО,п.Шалово.",
 "classes":[
 {"name":"Ru2-M","results":[
 {"last":"ПлетяныйНиколай","first":"КапуровШамиль","team":"МВАА","bib":"107","status":"OK","place":1,"time":7164,"points":23,"punches":[[28,350],[21,873],[44,1867],[46,2269],[42,3617],[38,5057],[29,5919],[25,6903]]},

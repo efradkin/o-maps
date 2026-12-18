@@ -5,7 +5,7 @@
 "date":"2015-11-07",
 "name":"Кубок Белых Ночей 2015/16, 1 этап",
 "split":[
-{"date":"2015-11-07","source":"http://o-site.spb.ru/_races/151107wn/151107_split.htm","local":"o-site.spb.ru/_races/151107wn/151107_split.htm","date_from":"запись","sha256":"02fd564e36c3b11f","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей - 1 этап. Голубая дача, 07.11.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-11-07","source":"http://o-site.spb.ru/_races/151107wn/151107_split.htm","local":"o-site.spb.ru/_races/151107wn/151107_split.htm","date_from":"запись","sha256":"02fd564e36c3b11f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей - 1 этап. Голубая дача, 07.11.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[47,40,46,43,42,41,44,45,36,52,53,48,32,39,34,37,49,50,51,100],"results":[
 {"last":"РОМАН","first":"НОСКОВ","team":"Лично","bib":"51","status":"OK","place":1,"time":2867,"splits":[243,309,384,583,717,794,1003,1112,1262,1476,1709,1805,1858,2022,2131,2434,2546,2683,2778,2842]},
@@ -130,7 +130,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-11-07","source":"http://o-site.spb.ru/_races/151107wn/151107_res.htm","local":"o-site.spb.ru/_races/151107wn/151107_res.htm","date_from":"запись","sha256":"9016cab79fca99d6","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей - 1 этап. Голубая дача, 07.11.2015. Протокол результатов.",
+{"date":"2015-11-07","source":"http://o-site.spb.ru/_races/151107wn/151107_res.htm","local":"o-site.spb.ru/_races/151107wn/151107_res.htm","date_from":"запись","sha256":"9016cab79fca99d6","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей - 1 этап. Голубая дача, 07.11.2015. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"РОМАН","first":"НОСКОВ","year":1997,"team":"Лично","bib":"51","rank":"кмс","status":"OK","place":1,"time":2867},

@@ -5,7 +5,7 @@
 "date":"2017-08-19",
 "name":"Яркий Кубок 2017, 5 этап",
 "split":[
-{"date":"2017-08-19","source":"http://www.o-site.spb.ru/_races/2017YC/170819_split.htm","local":"o-site.spb.ru/_races/2017YC/170819_split.htm","date_from":"запись","sha256":"d370e46b74f94683","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. 5 этап, 19.08.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-08-19","source":"http://www.o-site.spb.ru/_races/2017YC/170819_split.htm","local":"o-site.spb.ru/_races/2017YC/170819_split.htm","date_from":"запись","sha256":"d370e46b74f94683","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 5 этап, 19.08.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12","controls":[31,32,33,34,35,100],"results":[
 {"last":"Куприенко","first":"Ульяна","year":2005,"team":"БелыеНочи","bib":"608","status":"OK","place":1,"time":1109,"splits":[135,296,385,632,941,1094]},

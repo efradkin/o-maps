@@ -5,7 +5,7 @@
 "date":"2021-10-23",
 "name":"Перспектива. Индивидуальная тренировка",
 "split":[
-{"date":"2021-10-23","source":"https://o-site.spb.ru/_races/211023P/211023_split.htm","local":"o-site.spb.ru/_races/211023P/211023_split.htm","date_from":"запись","sha256":"215d48cbdb3faa79","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. , 11:47:39 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
+{"date":"2021-10-23","source":"https://o-site.spb.ru/_races/211023P/211023_split.htm","local":"o-site.spb.ru/_races/211023P/211023_split.htm","date_from":"запись","sha256":"215d48cbdb3faa79","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 11:47:39 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
 "classes":[
 {"name":"MA","controls":[34,36,38,37,39,40,41,45,33,44,48,32,42,43,31,46,35,49,33],"results":[
 {"name":"САЛИН АНДРЕЙ","team":"Ч","bib":"151","status":"OK","place":1,"time":2747,"splits":[44,439,531,595,784,910,997,1271,1492,1689,1859,1908,1983,2146,2361,2461,2530,2574,2656]},
@@ -65,7 +65,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-10-23","source":"https://o-site.spb.ru/_races/211023P/211023_res.htm","local":"o-site.spb.ru/_races/211023P/211023_res.htm","date_from":"запись","sha256":"283c090a533d743e","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. , 11:47:39 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
+{"date":"2021-10-23","source":"https://o-site.spb.ru/_races/211023P/211023_res.htm","local":"o-site.spb.ru/_races/211023P/211023_res.htm","date_from":"запись","sha256":"283c090a533d743e","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 11:47:39 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
 "classes":[
 {"name":"MA","results":[
 {"name":"САЛИН АНДРЕЙ","team":"Ч","bib":"151","status":"OK","place":1,"time":2747},

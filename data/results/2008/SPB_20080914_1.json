@@ -5,7 +5,7 @@
 "date":"2008-09-14",
 "name":"Чемпионат Санкт-Петербурга, марафон",
 "split":[
-{"date":"2008-09-14","source":"https://o-site.spb.ru/_races/080914/080914_splits.htm","local":"o-site.spb.ru/_races/080914/080914_splits.htm","date_from":"запись","sha256":"b23cf97525f4af1a","parser":"sfr","converter":2,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-09-14","source":"https://o-site.spb.ru/_races/080914/080914_splits.htm","local":"o-site.spb.ru/_races/080914/080914_splits.htm","date_from":"запись","sha256":"b23cf97525f4af1a","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"М10","controls":[61,62,63,64,65,100,110],"results":[
 {"last":"КУРГУЗКИН","first":"ВИКТОР","team":"БЕЛЫЕ НОЧИ КДЮСШ","bib":"318","status":"OK","place":1,"time":1705,"splits":[655,793,995,1126,1438,1653,1700]},

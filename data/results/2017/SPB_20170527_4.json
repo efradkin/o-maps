@@ -5,7 +5,7 @@
 "date":"2017-05-27",
 "name":"BikeAdventure",
 "split":[
-{"date":"2017-05-27","source":"https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm","local":"bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm","date_from":"запись","sha256":"b099df9b08c6bf91","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure 2017. 27-28.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-27","source":"https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm","local":"bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm","date_from":"запись","sha256":"b099df9b08c6bf91","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure 2017. 27-28.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M","results":[
 {"last":"Дементьев","first":"Павел","bib":"19","status":"OK","place":1,"time":71621,"punches":[[41,765],[32,2323],[34,4515],[33,6048],[36,7579],[60,9077],[42,12201],[44,13959],[50,16949],[61,21198],[62,23547],[51,26880],[40,29359],[38,31092],[65,33315],[63,35525],[64,38693],[47,40850],[70,42554],[71,44848],[54,50490],[52,53732],[46,56292],[45,58139],[43,60505],[35,62759],[53,65020],[37,66656],[31,69430]]},

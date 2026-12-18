@@ -5,7 +5,7 @@
 "date":"2013-09-10",
 "name":"Ориентир-13",
 "split":[
-{"date":"2013-09-10","source":"http://o-site.spb.ru/_races/130331_OR/130910_split.htm","local":"o-site.spb.ru/_races/130331_OR/130910_split.htm","date_from":"запись","sha256":"9772366b94cba69a","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-13. Рельеф-гидрография, 10.09.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-09-10","source":"http://o-site.spb.ru/_races/130331_OR/130910_split.htm","local":"o-site.spb.ru/_races/130331_OR/130910_split.htm","date_from":"запись","sha256":"9772366b94cba69a","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-13. Рельеф-гидрография, 10.09.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[52,32,49,47,52,49,46,43,44,45,43,42,34,40,36,37,38,39,37,40,42,33,32,54,31,50,51,31,33,34,35,41,34,42,46,48,50,32,52,53,54],"results":[
 {"last":"ДЕШКО","first":"ВАЛЕРИЙ","team":"Азимут","bib":"34","status":"OK","place":1,"time":5310,"splits":[66,299,641,729,827,1108,1224,1299,1416,1499,1590,1680,1882,2021,2161,2244,2350,2762,2834,2925,3074,3215,3273,3433,3594,3706,3832,3926,4035,4147,4240,4314,4461,4558,4660,4744,4815,4924,5024,5208,5256]},
@@ -61,7 +61,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-09-10","source":"http://o-site.spb.ru/_races/130331_OR/130910_res.htm","local":"o-site.spb.ru/_races/130331_OR/130910_res.htm","date_from":"запись","sha256":"9ab02ed3a3f25cad","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-13. Рельеф-гидрография, 10.09.2013. Протокол результатов.",
+{"date":"2013-09-10","source":"http://o-site.spb.ru/_races/130331_OR/130910_res.htm","local":"o-site.spb.ru/_races/130331_OR/130910_res.htm","date_from":"запись","sha256":"9ab02ed3a3f25cad","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-13. Рельеф-гидрография, 10.09.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ДЕШКО","first":"ВАЛЕРИЙ","year":1957,"team":"Азимут","bib":"34","rank":"кмс","status":"OK","place":1,"time":5310},

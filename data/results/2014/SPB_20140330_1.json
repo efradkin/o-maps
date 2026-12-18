@@ -5,7 +5,7 @@
 "date":"2014-03-30",
 "name":"Ориентир-2",
 "split":[
-{"date":"2014-03-30","source":"http://o-site.spb.ru/_races/140323_OR/140330_split.htm","local":"o-site.spb.ru/_races/140323_OR/140330_split.htm","date_from":"запись","sha256":"fc68f97e0ffd8777","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-2. Укороченная дист., 30.03.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-03-30","source":"http://o-site.spb.ru/_races/140323_OR/140330_split.htm","local":"o-site.spb.ru/_races/140323_OR/140330_split.htm","date_from":"запись","sha256":"fc68f97e0ffd8777","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-2. Укороченная дист., 30.03.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[49,31,32,34,33,35,36,38,45,46,39,40,42,43,44,100],"results":[
 {"last":"МЕДЯНЦЕВ","first":"ВЛАДИМИР","team":"_ВИФК","bib":"347","status":"OK","place":1,"time":1726,"splits":[31,104,245,430,545,704,752,894,1021,1109,1237,1309,1457,1544,1657,1689]},
@@ -305,7 +305,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-03-30","source":"http://o-site.spb.ru/_races/140323_OR/140330_res.htm","local":"o-site.spb.ru/_races/140323_OR/140330_res.htm","date_from":"запись","sha256":"1fafd41d7f046beb","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-2. Укороченная дист., 30.03.2014. Протокол результатов.",
+{"date":"2014-03-30","source":"http://o-site.spb.ru/_races/140323_OR/140330_res.htm","local":"o-site.spb.ru/_races/140323_OR/140330_res.htm","date_from":"запись","sha256":"1fafd41d7f046beb","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-2. Укороченная дист., 30.03.2014. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"МЕДЯНЦЕВ","first":"ВЛАДИМИР","year":1990,"team":"_ВИФК","bib":"347","rank":"мс","status":"OK","place":1,"time":1726},

@@ -5,7 +5,7 @@
 "date":"2022-05-10",
 "name":"Открытая тренировка МТБО — Тарховка",
 "split":[
-{"date":"2022-05-10","source":"https://o-site.spb.ru/_races/220510_mtbo/2022_05_10_splits.htm","local":"o-site.spb.ru/_races/220510_mtbo/2022_05_10_splits.htm","date_from":"запись","sha256":"a9d897ac09b165c0","parser":"sfr","converter":2,"software":"SFR","title":"Открытая тренировка МТВО - 1. , 13:27:08 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мдо15 Мдо12 Мдо18 М21 Ждо12 Ждо15 Ждо18 Ж21 Мдо15",
+{"date":"2022-05-10","source":"https://o-site.spb.ru/_races/220510_mtbo/2022_05_10_splits.htm","local":"o-site.spb.ru/_races/220510_mtbo/2022_05_10_splits.htm","date_from":"запись","sha256":"a9d897ac09b165c0","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка МТВО - 1. , 13:27:08 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мдо15 Мдо12 Мдо18 М21 Ждо12 Ждо15 Ждо18 Ж21 Мдо15",
 "classes":[
 {"name":"Мдо15","controls":[36,37,32,39,40,42,48,33,34,35,43,44,46],"results":[
 {"last":"Семеняко","first":"ДМИТРИЙ","team":"вне конкурса","bib":"194","status":"OK","place":1,"time":1865,"splits":[175,257,386,750,826,912,1137,1230,1279,1324,1562,1722,1832]},

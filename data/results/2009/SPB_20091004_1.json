@@ -5,7 +5,7 @@
 "date":"2009-10-04",
 "name":"Чемпионат СПб, средняя дистанция",
 "split":[
-{"date":"2009-10-04","source":"https://o-site.spb.ru/_races/091004/091004_res.zip","local":"o-site.spb.ru/_races/091004/091004_res.zip.unpacked/091004_split.htm","date_from":"запись","sha256":"a0c98b29b96d18f9","parser":"sfr","converter":2,"software":"SFR","title":"51-й Чемпионат и Первенство г. Санкт-Петербурга. средняя дистанция 0830041511Л, 04.10.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-10-04","source":"https://o-site.spb.ru/_races/091004/091004_res.zip","local":"o-site.spb.ru/_races/091004/091004_res.zip.unpacked/091004_split.htm","date_from":"запись","sha256":"a0c98b29b96d18f9","parser":"sfr","converter":3,"software":"SFR","title":"51-й Чемпионат и Первенство г. Санкт-Петербурга. средняя дистанция 0830041511Л, 04.10.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10RR","controls":[61,62,63,64,100],"results":[
 {"last":"ЮФАНОВ-МИШИН","first":"ПАВЕЛ","team":"СДЮСШОР2 NW","bib":"1263","status":"OK","place":1,"time":1170,"splits":[302,511,773,962,1151]},

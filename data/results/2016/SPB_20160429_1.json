@@ -6,7 +6,7 @@
 "endDate":"2016-05-06",
 "name":"УТС в Зеркальном",
 "split":[
-{"date":"2016-05-01","source":"https://o-site.spb.ru/_races/16050106/160501_split.htm","local":"o-site.spb.ru/_races/16050106/160501_split.htm","date_from":"имя файла","sha256":"484280e0240cb464","parser":"sfr","converter":2,"software":"SFR","title":"Старты в Зеркальном 1 мая 2016. Ориентирование по выбору, 01.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-01","source":"https://o-site.spb.ru/_races/16050106/160501_split.htm","local":"o-site.spb.ru/_races/16050106/160501_split.htm","date_from":"имя файла","sha256":"484280e0240cb464","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном 1 мая 2016. Ориентирование по выбору, 01.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"СУВОРКИН","first":"МИХАИЛ","team":"ДДЮТ Выборгского р.","bib":"101","status":"OK","place":1,"time":1564,"punches":[[35,451],[37,785],[46,907],[49,1270],[50,1440],[100,1553]]},
@@ -165,7 +165,7 @@
 {"last":"КУРНОСОВ","first":"ИВАН","team":"ГБНОУ СПб ГДТЮ клуб ТУРИ","bib":"147","status":"OK","place":11,"time":3034,"punches":[[100,3011]]}
 ]}
 ]},
-{"date":"2016-05-03","source":"https://o-site.spb.ru/_races/16050106/160503_split.htm","local":"o-site.spb.ru/_races/16050106/160503_split.htm","date_from":"имя файла","sha256":"32292cbd83348a31","parser":"sfr","converter":2,"software":"SFR","title":"Первенство смены Зеркального. СПРИНТ, 03.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-03","source":"https://o-site.spb.ru/_races/16050106/160503_split.htm","local":"o-site.spb.ru/_races/16050106/160503_split.htm","date_from":"имя файла","sha256":"32292cbd83348a31","parser":"sfr","converter":3,"software":"SFR","title":"Первенство смены Зеркального. СПРИНТ, 03.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","controls":[32,36,38,39,40,34,43,44,31,100],"results":[
 {"last":"ФЕДОРОВ","first":"АНТОН","team":"ДДТ Пушкинского р-н Северный вет","bib":"303","status":"OK","place":1,"time":1273,"splits":[93,559,685,730,870,935,1006,1085,1199,1256]},
@@ -348,7 +348,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-05-01","source":"https://o-site.spb.ru/_races/16050106/160501_res.htm","local":"o-site.spb.ru/_races/16050106/160501_res.htm","date_from":"имя файла","sha256":"8dda18b3a9d17fdc","parser":"sfr","converter":2,"software":"SFR","title":"Старты в Зеркальном 1 мая 2016. Ориентирование по выбору, 01.05.2016. Протокол результатов.",
+{"date":"2016-05-01","source":"https://o-site.spb.ru/_races/16050106/160501_res.htm","local":"o-site.spb.ru/_races/16050106/160501_res.htm","date_from":"имя файла","sha256":"8dda18b3a9d17fdc","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном 1 мая 2016. Ориентирование по выбору, 01.05.2016. Протокол результатов.",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"СУВОРКИН","first":"МИХАИЛ","year":2008,"team":"ДДЮТ Выборгского р.","bib":"101","rank":"3ю","status":"OK","place":1,"time":1564},
@@ -529,7 +529,7 @@
 {"last":"КУРНОСОВ","first":"ИВАН","year":2001,"team":"ГБНОУ СПб ГДТЮ клуб ТУРИ","bib":"147","status":"OK","place":11,"time":3034}
 ]}
 ]},
-{"date":"2016-05-03","source":"https://o-site.spb.ru/_races/16050106/160503_res.htm","local":"o-site.spb.ru/_races/16050106/160503_res.htm","date_from":"имя файла","sha256":"ed01eaafc2f613c1","parser":"sfr","converter":2,"software":"SFR","title":"Первенство смены Зеркального. СПРИНТ, 03.05.2016. Протокол результатов.",
+{"date":"2016-05-03","source":"https://o-site.spb.ru/_races/16050106/160503_res.htm","local":"o-site.spb.ru/_races/16050106/160503_res.htm","date_from":"имя файла","sha256":"ed01eaafc2f613c1","parser":"sfr","converter":3,"software":"SFR","title":"Первенство смены Зеркального. СПРИНТ, 03.05.2016. Протокол результатов.",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"ФЕДОРОВ","first":"АНТОН","year":2008,"team":"ДДТ Пушкинского р-н Северный вет","bib":"303","status":"OK","place":1,"time":1273},

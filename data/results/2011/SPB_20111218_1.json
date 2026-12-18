@@ -5,7 +5,7 @@
 "date":"2011-12-18",
 "name":"Всеволожская тропа 2012, 2 этап",
 "split":[
-{"date":"2011-12-18","source":"https://o-site.spb.ru/_races/111218/111218_split.htm","local":"o-site.spb.ru/_races/111218/111218_split.htm","date_from":"запись","sha256":"02edcd5609d68fae","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожская тропа 2012 - 2 этап. Спринт, пос.Бугры, 18.12.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-12-18","source":"https://o-site.spb.ru/_races/111218/111218_split.htm","local":"o-site.spb.ru/_races/111218/111218_split.htm","date_from":"запись","sha256":"02edcd5609d68fae","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа 2012 - 2 этап. Спринт, пос.Бугры, 18.12.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[35,47,33,34,42,41,110],"results":[
 {"last":"КУРГУЗКИНА","first":"ДИАНА","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"605","status":"OK","place":1,"time":813,"splits":[96,199,351,427,555,766,805]},

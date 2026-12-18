@@ -5,7 +5,7 @@
 "date":"2018-09-29",
 "name":"Золотые кольца (Свадебные)",
 "split":[
-{"date":"2018-09-29","source":"https://o-site.spb.ru/_races/180929_/180929_split.htm","local":"o-site.spb.ru/_races/180929_/180929_split.htm","date_from":"запись","sha256":"e050d822434a4027","parser":"sfr","converter":2,"software":"SFR","title":"Золотые кольца (Свадебные-2018). Командный выбор, 29.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-29","source":"https://o-site.spb.ru/_races/180929_/180929_split.htm","local":"o-site.spb.ru/_races/180929_/180929_split.htm","date_from":"запись","sha256":"e050d822434a4027","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца (Свадебные-2018). Командный выбор, 29.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"last":"ПРОХОРОВ","first":"ЮРИЙ","team":"РГПУ","bib":"202","status":"OK","place":1,"time":1486,"punches":[[43,217],[42,322],[41,411],[39,556],[36,757],[35,887],[37,1087],[38,1181],[44,1310]]},

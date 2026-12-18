@@ -5,7 +5,7 @@
 "date":"2023-10-28",
 "name":"HARD-Rogaine | Night",
 "res":[
-{"date":"2023-10-28","source":"http://hardrogaine.ru/HR_Night2023_results.htm","local":"hardrogaine.ru/HR_Night2023_results.htm","date_from":"запись","sha256":"ba10e6d9b674b4d8","parser":"sfr","converter":2,"software":"SFR","title":"HARD ROGAINE | Night 2023. Rogaine, 28.10.2023. Протокол результатов.",
+{"date":"2023-10-28","source":"http://hardrogaine.ru/HR_Night2023_results.htm","local":"hardrogaine.ru/HR_Night2023_results.htm","date_from":"запись","sha256":"ba10e6d9b674b4d8","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE | Night 2023. Rogaine, 28.10.2023. Протокол результатов.",
 "classes":[
 {"name":"3М","results":[
 {"name":"Дешко Валерий","year":1957,"team":"Азимут","bib":"863","status":"OK","place":1,"time":10599,"points":106},

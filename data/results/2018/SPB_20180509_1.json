@@ -5,7 +5,7 @@
 "date":"2018-05-09",
 "name":"Соревнования, посвящённые Дню Победы",
 "split":[
-{"date":"2018-05-09","source":"https://o-site.spb.ru/_races/180509/180509_split.htm","local":"o-site.spb.ru/_races/180509/180509_split.htm","date_from":"запись","sha256":"f50cf197cdd785b1","parser":"sfr","converter":2,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Кросс - классика, 09.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-09","source":"https://o-site.spb.ru/_races/180509/180509_split.htm","local":"o-site.spb.ru/_races/180509/180509_split.htm","date_from":"запись","sha256":"f50cf197cdd785b1","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Кросс - классика, 09.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,100],"results":[
 {"last":"СТЕПАНОВ","first":"НИКИТА","team":"NORD WEST","bib":"143","status":"OK","place":1,"time":3609,"splits":[105,392,787,959,1120,1328,1587,1867,2001,2242,2377,2758,2907,3144,3250,3399,3502,3593]},
@@ -630,7 +630,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-05-09","source":"https://o-site.spb.ru/_races/180509/180509_res.htm","local":"o-site.spb.ru/_races/180509/180509_res.htm","date_from":"запись","sha256":"95920c8b47998616","parser":"sfr","converter":2,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Кросс - классика, 09.05.2018. Протокол результатов.",
+{"date":"2018-05-09","source":"https://o-site.spb.ru/_races/180509/180509_res.htm","local":"o-site.spb.ru/_races/180509/180509_res.htm","date_from":"запись","sha256":"95920c8b47998616","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Кросс - классика, 09.05.2018. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СТЕПАНОВ","first":"НИКИТА","year":1995,"team":"NORD, WEST","bib":"143","rank":"мс","status":"OK","place":1,"time":3609},

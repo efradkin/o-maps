@@ -5,7 +5,7 @@
 "date":"2019-10-12",
 "name":"48-е ночные соревнования по ориентированию памяти А.Окинчица",
 "split":[
-{"date":"2019-10-12","source":"http://touristclub.ru/wp-content/uploads/2019/10/split_okin_2019-ispr.htm","local":"touristclub.ru/wp-content/uploads/2019/10/split_okin_2019-ispr.htm","date_from":"запись","sha256":"e1f3ccec66ba86fa","parser":"sfr","converter":2,"software":"SFR","title":"48 мемориал А. Окинчица. ст. Яппиля, южный берег оз. Комонь, 12.10.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-10-12","source":"http://touristclub.ru/wp-content/uploads/2019/10/split_okin_2019-ispr.htm","local":"touristclub.ru/wp-content/uploads/2019/10/split_okin_2019-ispr.htm","date_from":"запись","sha256":"e1f3ccec66ba86fa","parser":"sfr","converter":3,"software":"SFR","title":"48 мемориал А. Окинчица. ст. Яппиля, южный берег оз. Комонь, 12.10.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА4","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,100],"results":[
 {"last":"СИМАНОВ","first":"АЛЕКСАНДР","team":"КИРИШИ АССОЛЬ-О","bib":"607","status":"OK","place":1,"time":7891,"splits":[261,465,791,1061,1249,1412,2520,2745,3027,3221,3591,3859,4150,4585,4864,5267,5553,5794,5911,6265,6489,6600,6876,7060,7316,7465,7873]},
@@ -815,7 +815,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-10-12","source":"http://touristclub.ru/wp-content/uploads/2019/10/results_okin_2019-ispr.htm","local":"touristclub.ru/wp-content/uploads/2019/10/results_okin_2019-ispr.htm","date_from":"запись","sha256":"45edb8094b5f9bdb","parser":"sfr","converter":2,"software":"SFR","title":"48 мемориал А. Окинчица. ст. Яппиля, южный берег оз. Комонь, 12.10.2019. Протокол результатов.",
+{"date":"2019-10-12","source":"http://touristclub.ru/wp-content/uploads/2019/10/results_okin_2019-ispr.htm","local":"touristclub.ru/wp-content/uploads/2019/10/results_okin_2019-ispr.htm","date_from":"запись","sha256":"45edb8094b5f9bdb","parser":"sfr","converter":3,"software":"SFR","title":"48 мемориал А. Окинчица. ст. Яппиля, южный берег оз. Комонь, 12.10.2019. Протокол результатов.",
 "classes":[
 {"name":"МА4","results":[
 {"last":"СИМАНОВ","first":"АЛЕКСАНДР","team":"КИРИШИ АССОЛЬ-О","bib":"607","status":"OK","place":1,"time":7891},

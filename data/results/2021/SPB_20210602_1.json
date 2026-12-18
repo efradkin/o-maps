@@ -5,7 +5,7 @@
 "date":"2021-06-02",
 "name":"Открытая тренировка МТБО",
 "split":[
-{"date":"2021-06-02","source":"https://o-site.spb.ru/_races/210527_mtbo/20210602split.htm","local":"o-site.spb.ru/_races/210527_mtbo/20210602split.htm","date_from":"запись","sha256":"75e1cc71354e2443","parser":"sfr","converter":2,"software":"SFR","title":"тренировка МТВО, Шуваловский парк, 2.06.2021. , 17:24:06 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2021-06-02","source":"https://o-site.spb.ru/_races/210527_mtbo/20210602split.htm","local":"o-site.spb.ru/_races/210527_mtbo/20210602split.htm","date_from":"запись","sha256":"75e1cc71354e2443","parser":"sfr","converter":3,"software":"SFR","title":"тренировка МТВО, Шуваловский парк, 2.06.2021. , 17:24:06 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[38,37,31,32,33,48,47,46,42,45,48,39,41,43,45,33,34,35,36,44,33,34,37,40],"results":[
 {"name":"НМ_1 __1","bib":"126","status":"OK","place":1,"time":1667,"splits":[39,86,140,210,272,309,334,409,505,597,652,718,804,887,974,1049,1163,1225,1287,1341,1402,1471,1596,1634]},

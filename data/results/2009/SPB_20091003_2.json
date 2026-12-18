@@ -5,7 +5,7 @@
 "date":"2009-10-03",
 "name":"Пер-во клуба NordWest",
 "split":[
-{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003_nw/091003_split.htm","local":"o-site.spb.ru/_races/091003_nw/091003_split.htm","date_from":"запись","sha256":"10f83a4ce4df426a","parser":"sfr","converter":2,"software":"SFR","title":"ПЕРВЕНСТВО КЛУБА NORD WEST. , 03.10.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003_nw/091003_split.htm","local":"o-site.spb.ru/_races/091003_nw/091003_split.htm","date_from":"запись","sha256":"10f83a4ce4df426a","parser":"sfr","converter":3,"software":"SFR","title":"ПЕРВЕНСТВО КЛУБА NORD WEST. , 03.10.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10RR","controls":[61,62,63,64,74,100],"results":[
 {"last":"МАКСИМЫЧЕВ","first":"ЕВГЕНИЙ","team":"БАЛТИЙСКИЙ БЕРЕГ БАП","bib":"40","status":"OK","place":1,"time":1374,"splits":[209,352,445,892,1101,1347]},
@@ -149,7 +149,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003_nw/091003_res.htm","local":"o-site.spb.ru/_races/091003_nw/091003_res.htm","date_from":"запись","sha256":"f4768baa6cb844f0","parser":"sfr","converter":2,"software":"SFR","title":"ПЕРВЕНСТВО КЛУБА NORD WEST. , 03.10.2009. Протокол результатов.",
+{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003_nw/091003_res.htm","local":"o-site.spb.ru/_races/091003_nw/091003_res.htm","date_from":"запись","sha256":"f4768baa6cb844f0","parser":"sfr","converter":3,"software":"SFR","title":"ПЕРВЕНСТВО КЛУБА NORD WEST. , 03.10.2009. Протокол результатов.",
 "classes":[
 {"name":"М10RR","results":[
 {"last":"МАКСИМЫЧЕВ","first":"ЕВГЕНИЙ","year":1999,"team":"БАЛТИЙСКИЙ БЕРЕГ БАП","bib":"40","rank":"2ю","status":"OK","place":1,"time":1374},

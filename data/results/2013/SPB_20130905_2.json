@@ -5,7 +5,7 @@
 "date":"2013-09-05",
 "name":"Ориентир-12. П-во Фрунзенского р-на среди школьников",
 "split":[
-{"date":"2013-09-05","source":"http://o-site.spb.ru/_races/130331_OR/130905_split.htm","local":"o-site.spb.ru/_races/130331_OR/130905_split.htm","date_from":"запись","sha256":"dbfce01e4fa9f60f","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-12. Первенство Фрунзенского р-на среди школьников. Спринт, 22:00:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Д11 Д12 Д13-14 Д15 М11 М12 М13-14 М15 А В С Ж17 Д11",
+{"date":"2013-09-05","source":"http://o-site.spb.ru/_races/130331_OR/130905_split.htm","local":"o-site.spb.ru/_races/130331_OR/130905_split.htm","date_from":"запись","sha256":"dbfce01e4fa9f60f","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-12. Первенство Фрунзенского р-на среди школьников. Спринт, 22:00:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Д11 Д12 Д13-14 Д15 М11 М12 М13-14 М15 А В С Ж17 Д11",
 "classes":[
 {"name":"Д11","controls":[31,33,34,32,42,43],"results":[
 {"last":"ИВАНОВА","first":"СВЕТЛАНА","team":"ГБОУ № 312 (1)","bib":"17","status":"OK","place":1,"time":406,"splits":[47,92,190,293,364,403]},
@@ -303,7 +303,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-09-05","source":"http://o-site.spb.ru/_races/130331_OR/130905_res.htm","local":"o-site.spb.ru/_races/130331_OR/130905_res.htm","date_from":"запись","sha256":"b6ea35a0ba939bc6","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-12. Первенство Фрунзенского р-на среди школьников. Спринт, 22:00:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Д11 Д12 Д13-14 Д15 М11 М12 М13-14 М15 А В С Ж17 Д11",
+{"date":"2013-09-05","source":"http://o-site.spb.ru/_races/130331_OR/130905_res.htm","local":"o-site.spb.ru/_races/130331_OR/130905_res.htm","date_from":"запись","sha256":"b6ea35a0ba939bc6","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-12. Первенство Фрунзенского р-на среди школьников. Спринт, 22:00:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Д11 Д12 Д13-14 Д15 М11 М12 М13-14 М15 А В С Ж17 Д11",
 "classes":[
 {"name":"Д11","results":[
 {"last":"ИВАНОВА","first":"СВЕТЛАНА","year":2002,"team":"ГБОУ № 312 (1)","bib":"17","status":"OK","place":1,"time":406},

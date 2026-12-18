@@ -5,7 +5,7 @@
 "date":"2013-05-09",
 "name":"Чемпионат СПб среди студентов ВУЗов",
 "split":[
-{"date":"2013-05-09","source":"https://o-site.spb.ru/_races/130509_vyz/130509_split_VUZ.htm","local":"o-site.spb.ru/_races/130509_vyz/130509_split_VUZ.htm","date_from":"запись","sha256":"1aeb6fd8e08094cf","parser":"sfr","converter":2,"software":"SFR","title":"Ч-т СПб среди студентов. Классика, 09.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-09","source":"https://o-site.spb.ru/_races/130509_vyz/130509_split_VUZ.htm","local":"o-site.spb.ru/_races/130509_vyz/130509_split_VUZ.htm","date_from":"запись","sha256":"1aeb6fd8e08094cf","parser":"sfr","converter":3,"software":"SFR","title":"Ч-т СПб среди студентов. Классика, 09.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мстуд","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48],"results":[
 {"last":"НАУМОВ","first":"ДМИТРИЙ","team":"Горный, университет","bib":"276","status":"OK","place":1,"time":2426,"splits":[82,220,305,418,547,801,1027,1328,1390,1617,1680,1741,1884,1986,2156,2330,2389,2420]},

@@ -5,7 +5,7 @@
 "date":"2021-07-04",
 "name":"Яркий Кубок #5",
 "split":[
-{"date":"2021-07-04","source":"https://o-site.spb.ru/_races/2021YC/210704_split.htm","local":"o-site.spb.ru/_races/2021YC/210704_split.htm","date_from":"запись","sha256":"d8a3ebb9354acafb","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок - 19/21. 5 этап, 04.07.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-07-04","source":"https://o-site.spb.ru/_races/2021YC/210704_split.htm","local":"o-site.spb.ru/_races/2021YC/210704_split.htm","date_from":"запись","sha256":"d8a3ebb9354acafb","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 19/21. 5 этап, 04.07.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,32,33,34,35,36,37,100],"results":[
 {"name":"Булатников Владимир","year":2015,"team":"СДЮСШОР Балт.Берег","bib":"830","status":"OK","place":1,"time":3936,"splits":[539,1636,2032,2464,2957,3424,3622,3922]},

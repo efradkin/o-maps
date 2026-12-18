@@ -6,7 +6,7 @@
 "endDate":"2009-04-12",
 "name":"Сосновоборские Дюны",
 "split":[
-{"date":"2009-04-11","source":"https://o-site.spb.ru/_races/09041112/090411_split.htm","local":"o-site.spb.ru/_races/09041112/090411_split.htm","date_from":"имя файла","sha256":"d09a6147362dad83","parser":"sfr","converter":2,"software":"SFR","title":"Сосновоборские дюны. Спринт, 11.04.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-04-11","source":"https://o-site.spb.ru/_races/09041112/090411_split.htm","local":"o-site.spb.ru/_races/09041112/090411_split.htm","date_from":"имя файла","sha256":"d09a6147362dad83","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны. Спринт, 11.04.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[45,42,38,35,34,43,100],"results":[
 {"last":"ИВАНОВ","first":"НИКИТА","team":"ПОЛЯРНАЯ ЗВЕЗДА","bib":"485","status":"OK","place":1,"time":637,"splits":[55,114,226,347,464,582,597]},
@@ -573,7 +573,7 @@
 {"last":"ВАСИЛЬЕВА","first":"ВАЛЕНТИНА","team":"Азимут","bib":"188","status":"OK","place":2,"time":1933,"splits":[214,625,738,854,898,1036,1239,1382,1625,1733,1838,1864]}
 ]}
 ]},
-{"date":"2009-04-12","source":"https://o-site.spb.ru/_races/09041112/090412_split.htm","local":"o-site.spb.ru/_races/09041112/090412_split.htm","date_from":"имя файла","sha256":"55c01c34fedaab9e","parser":"sfr","converter":2,"software":"SFR","title":"Сосновоборские дюны. Классика, 12.04.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-04-12","source":"https://o-site.spb.ru/_races/09041112/090412_split.htm","local":"o-site.spb.ru/_races/09041112/090412_split.htm","date_from":"имя файла","sha256":"55c01c34fedaab9e","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны. Классика, 12.04.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,33,35,38,44,100],"results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","team":"Сестрорецк-ВШ","bib":"733","status":"OK","place":1,"time":731,"splits":[96,206,339,536,676,717]},
@@ -1301,7 +1301,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-04-11","source":"https://o-site.spb.ru/_races/09041112/090411_res.htm","local":"o-site.spb.ru/_races/09041112/090411_res.htm","date_from":"имя файла","sha256":"8c75a3f03412a414","parser":"sfr","converter":2,"software":"SFR","title":"Сосновоборские дюны. Спринт, 11.04.2009. Протокол результатов.",
+{"date":"2009-04-11","source":"https://o-site.spb.ru/_races/09041112/090411_res.htm","local":"o-site.spb.ru/_races/09041112/090411_res.htm","date_from":"имя файла","sha256":"8c75a3f03412a414","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны. Спринт, 11.04.2009. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ИВАНОВ","first":"НИКИТА","year":1999,"team":"ПОЛЯРНАЯ ЗВЕЗДА","bib":"485","rank":"3р","status":"OK","place":1,"time":637},
@@ -1868,7 +1868,7 @@
 {"last":"ВАСИЛЬЕВА","first":"ВАЛЕНТИНА","year":1935,"team":"Азимут","bib":"188","rank":"2р","status":"OK","place":2,"time":1933}
 ]}
 ]},
-{"date":"2009-04-12","source":"https://o-site.spb.ru/_races/09041112/090412_res.htm","local":"o-site.spb.ru/_races/09041112/090412_res.htm","date_from":"имя файла","sha256":"658135e31bb5307d","parser":"sfr","converter":2,"software":"SFR","title":"Сосновоборские дюны. Классика, 12.04.2009. Протокол результатов.",
+{"date":"2009-04-12","source":"https://o-site.spb.ru/_races/09041112/090412_res.htm","local":"o-site.spb.ru/_races/09041112/090412_res.htm","date_from":"имя файла","sha256":"658135e31bb5307d","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны. Классика, 12.04.2009. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","year":1999,"team":"Сестрорецк-ВШ","bib":"733","rank":"3р","status":"OK","place":1,"time":731},

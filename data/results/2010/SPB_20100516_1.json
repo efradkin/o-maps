@@ -5,7 +5,7 @@
 "date":"2010-05-16",
 "name":"Российский Азимут ЛО",
 "split":[
-{"date":"2010-05-16","source":"https://o-site.spb.ru/_races/10RA_LO/10RA_LO_split.htm","local":"o-site.spb.ru/_races/10RA_LO/10RA_LO_split.htm","date_from":"запись","sha256":"38d0b30d3f537ed3","parser":"sfr","converter":2,"software":"SFR","title":"РА 2010, Всеволожск. Выбор, 16.05.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-05-16","source":"https://o-site.spb.ru/_races/10RA_LO/10RA_LO_split.htm","local":"o-site.spb.ru/_races/10RA_LO/10RA_LO_split.htm","date_from":"запись","sha256":"38d0b30d3f537ed3","parser":"sfr","converter":3,"software":"SFR","title":"РА 2010, Всеволожск. Выбор, 16.05.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12","results":[
 {"last":"АРТАМОНОВА","first":"ТАТЬЯНА","year":1999,"team":"БалтийскийБерег-Ф","bib":"110","rank":"3р","status":"OK","time":1103,"punches":[[31,172],[32,238],[33,374],[38,498],[52,589],[51,683],[39,769],[48,986],[100,1094]]},

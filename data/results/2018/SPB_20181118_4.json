@@ -5,7 +5,7 @@
 "date":"2018-11-18",
 "name":"Кубок Белых Ночей 2018/19, 5 этап",
 "split":[
-{"date":"2018-11-18","source":"http://o-site.spb.ru/_races/201819_BN/181118_split.htm","local":"o-site.spb.ru/_races/201819_BN/181118_split.htm","date_from":"запись","sha256":"1f85cbbce266ab8c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 5-й этап. классика, 16:37:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2018-11-18","source":"http://o-site.spb.ru/_races/201819_BN/181118_split.htm","local":"o-site.spb.ru/_races/201819_BN/181118_split.htm","date_from":"запись","sha256":"1f85cbbce266ab8c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 5-й этап. классика, 16:37:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[42,47,39,33,32,40,53,48,52,49,50,51,48,54,41,47,31,34,55,35,37,44,45,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые ночи","bib":"233","status":"OK","place":1,"time":2416,"splits":[84,227,347,401,447,542,634,807,876,996,1043,1107,1224,1356,1507,1551,1674,1764,2097,2163,2254,2287,2376,2407]},
@@ -175,7 +175,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-11-18","source":"http://o-site.spb.ru/_races/201819_BN/181118_res.htm","local":"o-site.spb.ru/_races/201819_BN/181118_res.htm","date_from":"запись","sha256":"48d8c1b7acab6a07","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 5-й этап. классика, 16:37:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2018-11-18","source":"http://o-site.spb.ru/_races/201819_BN/181118_res.htm","local":"o-site.spb.ru/_races/201819_BN/181118_res.htm","date_from":"запись","sha256":"48d8c1b7acab6a07","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 5-й этап. классика, 16:37:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые ночи","bib":"233","status":"OK","place":1,"time":2416},

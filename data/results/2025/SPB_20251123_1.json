@@ -5,7 +5,7 @@
 "date":"2025-11-23",
 "name":"Снежная тропа",
 "split":[
-{"date":"2025-11-23","source":"https://o-site.spb.ru/_races/251123_ST/split.htm","local":"reskeep.ru/event/download/results-file_id-822.html","date_from":"запись","sha256":"a25aec516f7fe6f2","parser":"sfr","converter":2,"software":"SFR","title":"Снежная тропа. Кросс - спринт (0830011811Я), 23.11.2025. Промежуточные времена",
+{"date":"2025-11-23","source":"https://o-site.spb.ru/_races/251123_ST/split.htm","local":"reskeep.ru/event/download/results-file_id-822.html","date_from":"запись","sha256":"a25aec516f7fe6f2","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Кросс - спринт (0830011811Я), 23.11.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж09","controls":[31,32,71,34,72,100],"results":[
 {"name":"Болдина Мария","team":"DELTA","bib":"2087","status":"OK","place":1,"time":456,"splits":[54,131,231,329,409,449]},

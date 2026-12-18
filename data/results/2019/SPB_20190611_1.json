@@ -5,7 +5,7 @@
 "date":"2019-06-11",
 "name":"BondCup MTBO",
 "split":[
-{"date":"2019-06-11","source":"https://o-site.spb.ru/_races/190611v/190611V_split.htm","local":"o-site.spb.ru/_races/190611v/190611V_split.htm","date_from":"запись","sha256":"20dfcb94a0fe1daf","parser":"sfr","converter":2,"software":"SFR","title":"BondCup MTBO. велокросс, классика, 11.06.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-06-11","source":"https://o-site.spb.ru/_races/190611v/190611V_split.htm","local":"o-site.spb.ru/_races/190611v/190611V_split.htm","date_from":"запись","sha256":"20dfcb94a0fe1daf","parser":"sfr","converter":3,"software":"SFR","title":"BondCup MTBO. велокросс, классика, 11.06.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ждо15","controls":[45,36,44,38,39,37,41,42,100],"results":[
 {"last":"Брючко","first":"Ульяна","year":2005,"team":"СШОР-Экран (ГЕН,ГЛВ)","bib":"967","rank":"1р","status":"OK","place":1,"time":2539,"splits":[83,327,657,833,1054,1266,2182,2415,2514]},

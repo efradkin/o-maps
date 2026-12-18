@@ -5,7 +5,7 @@
 "date":"2014-04-22",
 "name":"Ориентир-3",
 "res":[
-{"date":"2014-04-22","source":"http://o-site.spb.ru/_races/140323_OR/140422_res.htm","local":"o-site.spb.ru/_races/140323_OR/140422_res.htm","date_from":"запись","sha256":"b40333dd8fa48a89","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-3. Спринт, 22.04.2014. Протокол результатов.",
+{"date":"2014-04-22","source":"http://o-site.spb.ru/_races/140323_OR/140422_res.htm","local":"o-site.spb.ru/_races/140323_OR/140422_res.htm","date_from":"запись","sha256":"b40333dd8fa48a89","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-3. Спринт, 22.04.2014. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"МОРОЗОВ","first":"ЕВГЕНИЙ","year":1988,"team":"МоЯк","bib":"533","status":"OK","place":1,"time":1356},

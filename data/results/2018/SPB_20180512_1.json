@@ -5,7 +5,7 @@
 "date":"2018-05-12",
 "name":"Кубок Белых Ночей 2017/18, 13 этап",
 "split":[
-{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018WN/180512_split.htm","local":"o-site.spb.ru/_races/2018WN/180512_split.htm","date_from":"запись","sha256":"fc6356ad3fbdc519","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 13 этап. классика, 14:35:18 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
+{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018WN/180512_split.htm","local":"o-site.spb.ru/_races/2018WN/180512_split.htm","date_from":"запись","sha256":"fc6356ad3fbdc519","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 13 этап. классика, 14:35:18 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[54,55,56,57,58,59,60,63,62,64,65,67,70,72,73,47,48,40,53,100],"results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","bib":"219","status":"OK","place":1,"time":3137,"splits":[390,525,698,830,951,1088,1324,1441,1504,1711,2010,2122,2301,2440,2649,2741,2835,2963,3071,3119]},
@@ -114,7 +114,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018WN/180512_res.htm","local":"o-site.spb.ru/_races/2018WN/180512_res.htm","date_from":"запись","sha256":"bd27f469bf2c31b6","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 13 этап. классика, 14:35:18 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
+{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018WN/180512_res.htm","local":"o-site.spb.ru/_races/2018WN/180512_res.htm","date_from":"запись","sha256":"bd27f469bf2c31b6","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 13 этап. классика, 14:35:18 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","bib":"219","status":"OK","place":1,"time":3137},

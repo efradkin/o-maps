@@ -5,7 +5,7 @@
 "date":"2022-05-08",
 "name":"Кубок Белых Ночей 2021/22, 10 этап",
 "split":[
-{"date":"2022-05-08","source":"http://o-site.spb.ru/_races/2022BN/220508_split.htm","local":"o-site.spb.ru/_races/2022BN/220508_split.htm","date_from":"запись","sha256":"f7a17068a860ba7e","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 10 этап. классика, 12:33:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2022-05-08","source":"http://o-site.spb.ru/_races/2022BN/220508_split.htm","local":"o-site.spb.ru/_races/2022BN/220508_split.htm","date_from":"запись","sha256":"f7a17068a860ba7e","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10 этап. классика, 12:33:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[35,36,39,40,41,42,43,44,45,46,47,48,49,50,51,34,33,32,31,52,100],"results":[
 {"name":"ПОПОВ АРТЕМ","team":"Северный Ветер INOV-8","bib":"224","status":"OK","place":1,"time":2836,"splits":[205,270,511,629,905,1030,1181,1372,1426,1540,1677,1787,1857,1980,2032,2398,2476,2554,2616,2755,2820]},
@@ -248,7 +248,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-05-08","source":"http://o-site.spb.ru/_races/2022BN/220508_res.htm","local":"o-site.spb.ru/_races/2022BN/220508_res.htm","date_from":"запись","sha256":"5ba98aabf4ecb767","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 10 этап. классика, 12:33:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2022-05-08","source":"http://o-site.spb.ru/_races/2022BN/220508_res.htm","local":"o-site.spb.ru/_races/2022BN/220508_res.htm","date_from":"запись","sha256":"5ba98aabf4ecb767","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10 этап. классика, 12:33:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"ПОПОВ АРТЕМ","team":"Северный Ветер INOV-8","bib":"224","status":"OK","place":1,"time":2836},

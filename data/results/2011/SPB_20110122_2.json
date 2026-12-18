@@ -6,7 +6,7 @@
 "endDate":"2011-01-23",
 "name":"Чемпионат и Первенство Ленинградской области",
 "split":[
-{"date":"2011-01-22","source":"https://o-site.spb.ru/_races/11012223/110122_split.htm","local":"o-site.spb.ru/_races/11012223/110122_split.htm","date_from":"имя файла","sha256":"805a30a59d56195f","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Ленинградской области. Спринт, 22.01.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-01-22","source":"https://o-site.spb.ru/_races/11012223/110122_split.htm","local":"o-site.spb.ru/_races/11012223/110122_split.htm","date_from":"имя файла","sha256":"805a30a59d56195f","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Ленинградской области. Спринт, 22.01.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[49,52,45,47,68,110],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"Nord-West","bib":"41","status":"OK","place":1,"time":1047,"splits":[267,428,451,611,915,1014]},
@@ -275,7 +275,7 @@
 {"name":"Ж21К","controls":[49,32,33,42,43,36,50,41,34,51,45,61,62,64,110],"results":[
 ]}
 ]},
-{"date":"2011-01-23","source":"https://o-site.spb.ru/_races/11012223/110123_split.htm","local":"o-site.spb.ru/_races/11012223/110123_split.htm","date_from":"имя файла","sha256":"ccf10dcb6763578a","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Ленинградской области. Классика, 23.01.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-01-23","source":"https://o-site.spb.ru/_races/11012223/110123_split.htm","local":"o-site.spb.ru/_races/11012223/110123_split.htm","date_from":"имя файла","sha256":"ccf10dcb6763578a","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Ленинградской области. Классика, 23.01.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[31,32,47,48,33,51,110],"results":[
 {"last":"ЧЕРНЫШЕВ","first":"ГЕОРГИЙ","team":"калинка-Б","bib":"230","status":"OK","place":1,"time":1420,"splits":[200,589,716,845,949,1303,1389]},

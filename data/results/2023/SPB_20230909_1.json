@@ -5,7 +5,7 @@
 "date":"2023-09-09",
 "name":"Памяти Димы Фатидинова",
 "split":[
-{"date":"2023-09-09","source":"https://o-site.spb.ru/_races/230909_df/230909_s.htm","local":"o-site.spb.ru/_races/230909_df/230909_s.htm","date_from":"запись","sha256":"7e6bceb04d410dcd","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Фатидинова. Лемболово, 19:21:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A (7,5 км) B (5,5 км) C (3,5 км) D (1,9 км) A (7,5 км)",
+{"date":"2023-09-09","source":"https://o-site.spb.ru/_races/230909_df/230909_s.htm","local":"o-site.spb.ru/_races/230909_df/230909_s.htm","date_from":"запись","sha256":"7e6bceb04d410dcd","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Фатидинова. Лемболово, 19:21:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A (7,5 км) B (5,5 км) C (3,5 км) D (1,9 км) A (7,5 км)",
 "classes":[
 {"name":"A (7,5 км)","controls":[35,34,51,41,33,71,36,74,76,73,72,70,110],"results":[
 {"name":"Игнатьев Дмитрий","team":"O-Rating.ru","bib":"18","status":"OK","place":1,"time":3751,"splits":[192,472,870,1128,1563,1906,2135,2345,2714,2859,3307,3655,3739]},
@@ -85,7 +85,7 @@
 ]}
 ],
 "res":[
-{"date":"2023-09-09","source":"https://o-site.spb.ru/_races/230909_df/230909_r.htm","local":"o-site.spb.ru/_races/230909_df/230909_r.htm","date_from":"запись","sha256":"48242c551da6363d","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Фатидинова. Лемболово, 19:21:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A (7,5 км) B (5,5 км) C (3,5 км) D (1,9 км) A (7,5 км)",
+{"date":"2023-09-09","source":"https://o-site.spb.ru/_races/230909_df/230909_r.htm","local":"o-site.spb.ru/_races/230909_df/230909_r.htm","date_from":"запись","sha256":"48242c551da6363d","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Фатидинова. Лемболово, 19:21:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A (7,5 км) B (5,5 км) C (3,5 км) D (1,9 км) A (7,5 км)",
 "classes":[
 {"name":"A (7,5 км)","results":[
 {"name":"Игнатьев Дмитрий","team":"O-Rating.ru","bib":"18","status":"OK","place":1,"time":3751},

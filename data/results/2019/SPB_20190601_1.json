@@ -5,7 +5,7 @@
 "date":"2019-06-01",
 "name":"Кубок Белых ночей, 13 этап",
 "split":[
-{"date":"2019-06-01","source":"http://o-site.spb.ru/_races/201819_BN/190601_split.htm","local":"o-site.spb.ru/_races/201819_BN/190601_split.htm","date_from":"запись","sha256":"79a2d9424e36dc77","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 13 этап. классика, 14:14:37 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2019-06-01","source":"http://o-site.spb.ru/_races/201819_BN/190601_split.htm","local":"o-site.spb.ru/_races/201819_BN/190601_split.htm","date_from":"запись","sha256":"79a2d9424e36dc77","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 13 этап. классика, 14:14:37 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[37,34,50,49,31,44,43,42,53,40,52,46,47,48,39,33,38,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ","bib":"295","status":"OK","place":1,"time":3288,"splits":[163,227,406,521,632,1404,1472,1668,1910,1999,2092,2342,2428,2647,2865,2996,3189,3291],"invalid":"время на КП 3291 с больше результата 3288 с"},

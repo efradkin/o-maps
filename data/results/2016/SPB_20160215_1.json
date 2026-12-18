@@ -5,7 +5,7 @@
 "date":"2016-02-15",
 "name":"IV зимняя Универсиада СПб",
 "split":[
-{"date":"2016-02-15","source":"https://o-site.spb.ru/_races/160215_st/160215_split.htm","local":"o-site.spb.ru/_races/160215_st/160215_split.htm","date_from":"запись","sha256":"f02b246342ebabff","parser":"sfr","converter":2,"software":"SFR","title":"IV зимняя Универсиада СПб, спортивное ориентирование. , 15.02.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-02-15","source":"https://o-site.spb.ru/_races/160215_st/160215_split.htm","local":"o-site.spb.ru/_races/160215_st/160215_split.htm","date_from":"запись","sha256":"f02b246342ebabff","parser":"sfr","converter":3,"software":"SFR","title":"IV зимняя Универсиада СПб, спортивное ориентирование. , 15.02.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мужчины","controls":[31,42,43,36,37,38,44,39,40,45,32,33,34,41,100],"results":[
 {"last":"ЛОГВИНЧУК","first":"ЕВГЕНИЙ","team":"СПбГУАП","bib":"139","status":"OK","place":1,"time":1245,"splits":[60,108,233,282,359,462,580,672,726,859,925,994,1103,1191,1233]},

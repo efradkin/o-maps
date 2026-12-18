@@ -5,7 +5,7 @@
 "date":"2015-09-09",
 "name":"Спортивное ориентирование - в школу, Невский р-н",
 "split":[
-{"date":"2015-09-09","source":"https://o-site.spb.ru/_races/150909/150909_split.htm","local":"o-site.spb.ru/_races/150909/150909_split.htm","date_from":"запись","sha256":"4b9eccc18a2f3d80","parser":"sfr","converter":2,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 09.09.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-09-09","source":"https://o-site.spb.ru/_races/150909/150909_split.htm","local":"o-site.spb.ru/_races/150909/150909_split.htm","date_from":"запись","sha256":"4b9eccc18a2f3d80","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 09.09.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,36,37,100],"results":[
 {"last":"СИДЯКОВ","first":"МАКСИМ","team":"339 ШКОЛА 4-3","bib":"326","status":"OK","place":1,"time":242,"splits":[9,49,87,128,147,162,212,237]},

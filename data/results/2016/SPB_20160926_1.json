@@ -6,7 +6,7 @@
 "endDate":"2016-09-26",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2016-09-24","source":"https://o-site.spb.ru/_races/160924-26/160924_split.htm","local":"o-site.spb.ru/_races/160924-26/160924_split.htm","date_from":"имя файла","sha256":"88cde866d4cb751a","parser":"sfr","converter":2,"software":"SFR","title":"Старты в ЗЕРКАЛЬНОМ 2016. Выбор, 24.09.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-09-24","source":"https://o-site.spb.ru/_races/160924-26/160924_split.htm","local":"o-site.spb.ru/_races/160924-26/160924_split.htm","date_from":"имя файла","sha256":"88cde866d4cb751a","parser":"sfr","converter":3,"software":"SFR","title":"Старты в ЗЕРКАЛЬНОМ 2016. Выбор, 24.09.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"ГУЛАКОВ","first":"МИХАИЛ","team":"СДЮСШОР Экран- Белов","bib":"246","status":"OK","place":1,"time":877,"punches":[[31,53],[32,185],[33,334],[34,509],[35,697],[100,859]]},
@@ -274,7 +274,7 @@
 {"last":"ДЖУЛАЕВА","first":"ДИАНА","team":"ТКК ТУРИ","bib":"305","status":"MP","punches":[[34,67],[33,444],[32,581],[46,868],[38,2079]]}
 ]}
 ]},
-{"date":"2016-09-26","source":"https://o-site.spb.ru/_races/160924-26/160926_split.htm","local":"o-site.spb.ru/_races/160924-26/160926_split.htm","date_from":"имя файла","sha256":"4ab8bcaa07c114e1","parser":"sfr","converter":2,"software":"SFR","title":"Старты в ЗЕРКАЛЬНОМ 2016. Спринт, 26.09.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-09-26","source":"https://o-site.spb.ru/_races/160924-26/160926_split.htm","local":"o-site.spb.ru/_races/160924-26/160926_split.htm","date_from":"имя файла","sha256":"4ab8bcaa07c114e1","parser":"sfr","converter":3,"software":"SFR","title":"Старты в ЗЕРКАЛЬНОМ 2016. Спринт, 26.09.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","controls":[52,31,32,34,37,38,53,100],"results":[
 {"last":"БЕЛОГРУДОВ","first":"ИЛЬЯ","team":"Сестрорецк А.С.","bib":"285","status":"OK","place":1,"time":1170,"splits":[118,333,483,575,786,901,1076,1131]},

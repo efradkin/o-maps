@@ -5,7 +5,7 @@
 "date":"2015-05-31",
 "name":"Памяти друзей",
 "split":[
-{"date":"2015-05-31","source":"https://o-site.spb.ru/_races/150531_Az/150531_split.htm","local":"o-site.spb.ru/_races/150531_Az/150531_split.htm","date_from":"запись","sha256":"caac8819baee8903","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Классика, 31.05.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-05-31","source":"https://o-site.spb.ru/_races/150531_Az/150531_split.htm","local":"o-site.spb.ru/_races/150531_Az/150531_split.htm","date_from":"запись","sha256":"caac8819baee8903","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Классика, 31.05.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,36,38,40,39,43,44,45,47,50,52,54,55,56,58,61,100],"results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"163","status":"OK","place":1,"time":2659,"splits":[102,360,608,783,843,1091,1205,1440,1536,1702,1858,2027,2151,2225,2447,2606,2646]},
@@ -352,7 +352,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-05-31","source":"https://o-site.spb.ru/_races/150531_Az/150531_res.htm","local":"o-site.spb.ru/_races/150531_Az/150531_res.htm","date_from":"запись","sha256":"d5c74ff112dc2e7f","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Классика, 31.05.2015. Протокол результатов.",
+{"date":"2015-05-31","source":"https://o-site.spb.ru/_races/150531_Az/150531_res.htm","local":"o-site.spb.ru/_races/150531_Az/150531_res.htm","date_from":"запись","sha256":"d5c74ff112dc2e7f","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Классика, 31.05.2015. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","year":1995,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"163","rank":"мс","status":"OK","place":1,"time":2659},

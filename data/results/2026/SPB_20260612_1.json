@@ -6,7 +6,7 @@
 "endDate":"2026-06-14",
 "name":"Невский Азимут",
 "split":[
-{"date":"2026-06-12","source":"https://o-site.spb.ru/_races/260614/Split_120626.htm","local":"o-site.spb.ru/_races/260614/Split_120626.htm","date_from":"имя файла","sha256":"8b1e6477c302ca0c","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Кросс - спринт (0830011811Я), 12.06.2026. Промежуточные времена",
+{"date":"2026-06-12","source":"https://o-site.spb.ru/_races/260614/Split_120626.htm","local":"o-site.spb.ru/_races/260614/Split_120626.htm","date_from":"имя файла","sha256":"8b1e6477c302ca0c","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Кросс - спринт (0830011811Я), 12.06.2026. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[64,31,32,33,34,35,100],"results":[
 {"name":"ЗАБОЙКИНА ДАРЬЯ","bib":"102","status":"OK","place":1,"time":830,"splits":[106,203,362,493,585,732,793]},
@@ -403,7 +403,7 @@
 {"name":"ЯКОВЛЕВ Ярослав","bib":"1951","status":"MP","splits":[113,226,838,1129,null,null,null,null,null,null,null,null,null,3214]}
 ]}
 ]},
-{"date":"2026-06-13","source":"https://o-site.spb.ru/_races/260614/Split_130626-1.htm","local":"o-site.spb.ru/_races/260614/Split_130626-1.htm","date_from":"имя файла","sha256":"af2cc1c534392fce","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Кросс - классика (0830021811Я), 13.06.2026. Промежуточные времена",
+{"date":"2026-06-13","source":"https://o-site.spb.ru/_races/260614/Split_130626-1.htm","local":"o-site.spb.ru/_races/260614/Split_130626-1.htm","date_from":"имя файла","sha256":"af2cc1c534392fce","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Кросс - классика (0830021811Я), 13.06.2026. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[31,78,33,34,42,35,100],"results":[
 {"name":"ГАБИТОВА САТИ","bib":"401","status":"OK","place":1,"time":1606,"splits":[714,930,1137,1318,1376,1537,1567]},
@@ -819,7 +819,7 @@
 {"name":"СОКОЛОВА Виктория","bib":"2956","status":"MP","splits":[null,null,null,null,null,null,null,null,null,null,null,null,2044]}
 ]}
 ]},
-{"date":"2026-06-14","source":"https://o-site.spb.ru/_races/260614/Split_140626.htm","local":"o-site.spb.ru/_races/260614/Split_140626.htm","date_from":"имя файла","sha256":"d3f9c32f1127f6b6","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Кросс - классика (0830021811Я), 14.06.2026. Промежуточные времена",
+{"date":"2026-06-14","source":"https://o-site.spb.ru/_races/260614/Split_140626.htm","local":"o-site.spb.ru/_races/260614/Split_140626.htm","date_from":"имя файла","sha256":"d3f9c32f1127f6b6","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Кросс - классика (0830021811Я), 14.06.2026. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[32,34,35,36,37,47,51,50,72,100],"results":[
 {"name":"ЗАБОЙКИНА ДАРЬЯ","bib":"102","status":"OK","place":1,"time":1024,"splits":[103,174,292,352,450,618,708,861,972,1010]},

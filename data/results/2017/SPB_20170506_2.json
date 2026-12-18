@@ -5,7 +5,7 @@
 "date":"2017-05-06",
 "name":"Кубок Белых Ночей - 2016/17",
 "split":[
-{"date":"2017-05-06","source":"http://o-site.spb.ru/_races/2017WN/170506_split.htm","local":"o-site.spb.ru/_races/2017WN/170506_split.htm","date_from":"запись","sha256":"9b2d5e9b3d932ef4","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 15 этап. классика, 06.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-06","source":"http://o-site.spb.ru/_races/2017WN/170506_split.htm","local":"o-site.spb.ru/_races/2017WN/170506_split.htm","date_from":"запись","sha256":"9b2d5e9b3d932ef4","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 15 этап. классика, 06.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[44,45,46,39,47,48,49,40,41,50,51,33,32,52,34,54,55,35,36,53,100],"results":[
 {"last":"СЕЛЕЗНЕВ","first":"АЛЕКСАНДР","team":"Северный Ветер","bib":"257","status":"OK","place":1,"time":3253,"splits":[189,428,791,877,1038,1192,1330,1535,1697,1808,2135,2360,2466,2607,2672,2809,2965,3019,3127,3197,3264],"invalid":"время на КП 3264 с больше результата 3253 с"},
@@ -197,7 +197,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-05-06","source":"http://o-site.spb.ru/_races/2017WN/170506_res.htm","local":"o-site.spb.ru/_races/2017WN/170506_res.htm","date_from":"запись","sha256":"59b786df06d7831c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 15 этап. классика, 06.05.2017. Протокол результатов.",
+{"date":"2017-05-06","source":"http://o-site.spb.ru/_races/2017WN/170506_res.htm","local":"o-site.spb.ru/_races/2017WN/170506_res.htm","date_from":"запись","sha256":"59b786df06d7831c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 15 этап. классика, 06.05.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"СЕЛЕЗНЕВ","first":"АЛЕКСАНДР","team":"Северный Ветер","bib":"257","status":"OK","place":1,"time":3253},

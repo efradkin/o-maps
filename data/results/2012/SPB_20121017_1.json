@@ -5,7 +5,7 @@
 "date":"2012-10-17",
 "name":"Первенство учащихся Калининского района по парковому ориентированию",
 "split":[
-{"date":"2012-10-17","source":"https://o-site.spb.ru/_races/121017/121017_split.htm","local":"o-site.spb.ru/_races/121017/121017_split.htm","date_from":"запись","sha256":"6a3146406a72a9c9","parser":"sfr","converter":2,"software":"SFR","title":"Первенство учащихся Калининского района по ориентированию. ориентирование по выбору, 17.10.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-10-17","source":"https://o-site.spb.ru/_races/121017/121017_split.htm","local":"o-site.spb.ru/_races/121017/121017_split.htm","date_from":"запись","sha256":"6a3146406a72a9c9","parser":"sfr","converter":3,"software":"SFR","title":"Первенство учащихся Калининского района по ориентированию. ориентирование по выбору, 17.10.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М8","results":[
 {"last":"КОМАРОВ","first":"ОЛЕГ","team":"653 школа","bib":"327","status":"OK","place":1,"time":439,"punches":[[33,54],[31,145],[44,195],[34,277],[100,429]]},
@@ -270,7 +270,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-10-17","source":"https://o-site.spb.ru/_races/121017/121017_res.htm","local":"o-site.spb.ru/_races/121017/121017_res.htm","date_from":"запись","sha256":"1e9dce8e0edb0500","parser":"sfr","converter":2,"software":"SFR","title":"Первенство учащихся Калининского района по ориентированию. ориентирование по выбору, 17.10.2012. Протокол результатов.",
+{"date":"2012-10-17","source":"https://o-site.spb.ru/_races/121017/121017_res.htm","local":"o-site.spb.ru/_races/121017/121017_res.htm","date_from":"запись","sha256":"1e9dce8e0edb0500","parser":"sfr","converter":3,"software":"SFR","title":"Первенство учащихся Калининского района по ориентированию. ориентирование по выбору, 17.10.2012. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"КОМАРОВ","first":"ОЛЕГ","year":2005,"team":"653 школа","bib":"327","status":"OK","place":1,"time":439},

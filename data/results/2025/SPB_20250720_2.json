@@ -5,7 +5,7 @@
 "date":"2025-07-20",
 "name":"Перспектива",
 "split":[
-{"date":"2025-07-20","source":"https://o-site.spb.ru/_races/250720_p/250720_Split-1.htm","local":"o-site.spb.ru/_races/250720_p/250720_Split-1.htm","date_from":"запись","sha256":"a30900c6bb254466","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. , . Протокол результатов (промежуточные времена).",
+{"date":"2025-07-20","source":"https://o-site.spb.ru/_races/250720_p/250720_Split-1.htm","local":"o-site.spb.ru/_races/250720_p/250720_Split-1.htm","date_from":"запись","sha256":"a30900c6bb254466","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , . Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[42,47,40,41,39,38,43,35,36,37,45,44,48,31,46,50,49,51,33,34],"results":[
 {"name":"Москов Игорь","year":2003,"team":"р-н Приморский, лично","bib":"123","status":"OK","place":1,"time":3034,"splits":[150,416,501,565,727,863,992,1138,1275,1370,1607,1719,1795,1895,2143,2292,2374,2473,2666,2963]},

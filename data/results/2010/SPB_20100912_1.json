@@ -5,7 +5,7 @@
 "date":"2010-09-12",
 "name":"Классика Белых Ночей",
 "split":[
-{"date":"2010-09-12","source":"https://o-site.spb.ru/_races/100912/100912_split.htm","local":"o-site.spb.ru/_races/100912/100912_split.htm","date_from":"запись","sha256":"9353357846fc26a1","parser":"sfr","converter":2,"software":"SFR","title":"Классика Белых Ночей. -, 12.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-12","source":"https://o-site.spb.ru/_races/100912/100912_split.htm","local":"o-site.spb.ru/_races/100912/100912_split.htm","date_from":"запись","sha256":"9353357846fc26a1","parser":"sfr","converter":3,"software":"SFR","title":"Классика Белых Ночей. -, 12.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[51,55,50,49,100],"results":[
 {"last":"БЛИНОВА","first":"МАРИЯ","year":2000,"team":"БН-ВсевДЮСШ-К","bib":"680","rank":"1ю","status":"OK","place":1,"time":888,"splits":[301,446,731,831,876]},

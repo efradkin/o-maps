@@ -5,7 +5,7 @@
 "date":"2020-11-22",
 "name":"Открытая тренировка КСО Гольфстрим",
 "split":[
-{"date":"2020-11-22","source":"https://o-site.spb.ru/_races/201122_gulfstream_long/201122_split.htm","local":"o-site.spb.ru/_races/201122_gulfstream_long/201122_split.htm","date_from":"запись","sha256":"478595468873ed3d","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка КСО «ГОЛЬФСТРИМ». Кросс-классика-общий старт, 22.11.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-11-22","source":"https://o-site.spb.ru/_races/201122_gulfstream_long/201122_split.htm","local":"o-site.spb.ru/_races/201122_gulfstream_long/201122_split.htm","date_from":"запись","sha256":"478595468873ed3d","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка КСО «ГОЛЬФСТРИМ». Кросс-классика-общий старт, 22.11.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12","results":[
 {"last":"КУДРЯВЦЕВА","first":"ДАРЬЯ","team":"Гольфстрим","bib":"104","status":"OK","place":1,"time":2254,"punches":[[60,241],[48,487],[49,670],[50,847],[48,1056],[51,1266],[52,1373],[48,1455],[53,1694],[75,1984],[55,2051],[100,2215]]},
@@ -331,7 +331,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-11-22","source":"https://o-site.spb.ru/_races/201122_gulfstream_long/201122_res.htm","local":"o-site.spb.ru/_races/201122_gulfstream_long/201122_res.htm","date_from":"запись","sha256":"66970ae61447229c","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка КСО «ГОЛЬФСТРИМ». Кросс-классика-общий старт, 22.11.2020. Протокол результатов.",
+{"date":"2020-11-22","source":"https://o-site.spb.ru/_races/201122_gulfstream_long/201122_res.htm","local":"o-site.spb.ru/_races/201122_gulfstream_long/201122_res.htm","date_from":"запись","sha256":"66970ae61447229c","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка КСО «ГОЛЬФСТРИМ». Кросс-классика-общий старт, 22.11.2020. Протокол результатов.",
 "classes":[
 {"name":"Ж12","results":[
 {"last":"КУДРЯВЦЕВА","first":"ДАРЬЯ","year":2009,"team":"Гольфстрим","bib":"104","rank":"2ю","status":"OK","place":1,"time":2254},

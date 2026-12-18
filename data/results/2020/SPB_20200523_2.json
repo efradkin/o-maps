@@ -5,7 +5,7 @@
 "date":"2020-05-23",
 "name":"BikeAdventure, TrailAdventure",
 "split":[
-{"date":"2020-05-23","source":"https://www.bikeadventure.ru/upload/files/arhiv-2020-1/BA20_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2020-1/BA20_s.htm","date_from":"запись","sha256":"51a31602574a2405","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure. 23-24.05.2020. Сплиты.",
+{"date":"2020-05-23","source":"https://www.bikeadventure.ru/upload/files/arhiv-2020-1/BA20_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2020-1/BA20_s.htm","date_from":"запись","sha256":"51a31602574a2405","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure. 23-24.05.2020. Сплиты.",
 "classes":[
 {"name":"M","results":[
 {"last":"Бондаренко","first":"ИГОРЬ","bib":"206","status":"OK","place":1,"time":34866,"punches":[[31,789],[32,2073],[33,3663],[35,6614],[36,8108],[37,10250],[38,11964],[39,14211],[40,17594],[41,18768],[42,21597],[43,24494],[44,26840],[45,29127],[46,32303],[47,34471]]},

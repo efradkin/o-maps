@@ -5,7 +5,7 @@
 "date":"2024-05-19",
 "name":"Кубок Белых Ночей, 13 этап",
 "split":[
-{"date":"2024-05-19","source":"https://o-site.spb.ru/_races/240519_wn/240519_split_WN.htm","local":"reskeep.ru/event/download/results-file_id-647.html","date_from":"запись","sha256":"cafd1ab7136e8df6","parser":"sfr","converter":2,"software":"SFR","title":"этап 13 кубка Белых Ночей. кросс-классика, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2024-05-19","source":"https://o-site.spb.ru/_races/240519_wn/240519_split_WN.htm","local":"reskeep.ru/event/download/results-file_id-647.html","date_from":"запись","sha256":"cafd1ab7136e8df6","parser":"sfr","converter":3,"software":"SFR","title":"этап 13 кубка Белых Ночей. кросс-классика, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[37,38,39,35,40,41,42,43,44,45,46,47,48,34,49,33,36,100],"results":[
 {"name":"Цветков Дмитрий","year":1983,"team":"Белые ночи _ Горбатенковы","bib":"201","rank":"змс","status":"OK","place":1,"time":2909,"splits":[116,260,395,588,867,974,1435,1542,1661,1783,1921,2032,2125,2530,2647,2723,2850,2887]},
@@ -161,7 +161,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-05-19","source":"https://o-site.spb.ru/_races/240519_wn/240519_res_WN.htm","local":"o-site.spb.ru/_races/240519_wn/240519_res_WN.htm","date_from":"запись","sha256":"109c42a427ad9286","parser":"sfr","converter":2,"software":"SFR","title":"этап 13 кубка Белых Ночей. кросс-классика, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2024-05-19","source":"https://o-site.spb.ru/_races/240519_wn/240519_res_WN.htm","local":"o-site.spb.ru/_races/240519_wn/240519_res_WN.htm","date_from":"запись","sha256":"109c42a427ad9286","parser":"sfr","converter":3,"software":"SFR","title":"этап 13 кубка Белых Ночей. кросс-классика, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"Цветков Дмитрий","year":1983,"team":"Белые ночи _ Горбатенковы","bib":"201","rank":"змс","status":"OK","place":1,"time":2909},

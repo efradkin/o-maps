@@ -5,7 +5,7 @@
 "date":"2022-06-04",
 "name":"Кубок Белых Ночей 2021/22, 13 этап",
 "split":[
-{"date":"2022-06-04","source":"http://o-site.spb.ru/_races/2022BN/220604_split.htm","local":"o-site.spb.ru/_races/2022BN/220604_split.htm","date_from":"запись","sha256":"fc9c97cf7cc73756","parser":"sfr","converter":2,"software":"SFR","title":"КБН13а. Кросс-классика, 19:44:54 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС ЖА ЖВ ЖС ЖD МА-Рельеф МВ-Рельеф МС-Рельеф МА",
+{"date":"2022-06-04","source":"http://o-site.spb.ru/_races/2022BN/220604_split.htm","local":"o-site.spb.ru/_races/2022BN/220604_split.htm","date_from":"запись","sha256":"fc9c97cf7cc73756","parser":"sfr","converter":3,"software":"SFR","title":"КБН13а. Кросс-классика, 19:44:54 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС ЖА ЖВ ЖС ЖD МА-Рельеф МВ-Рельеф МС-Рельеф МА",
 "classes":[
 {"name":"МА","controls":[32,52,33,39,40,41,42,43,44,45,46,47,48,49,50,36,34,38,37,51,100],"results":[
 {"name":"Алябьев Константин","team":"БЕЛЫЕ НОЧИ Всеволожский Центр Ф","bib":"201","status":"OK","place":1,"time":3638,"splits":[77,177,274,367,889,1019,1218,1414,1576,1830,2078,2199,2607,2712,2913,3064,3198,3336,3412,3531,3619]},

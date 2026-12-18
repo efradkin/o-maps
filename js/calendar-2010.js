@@ -422,7 +422,9 @@ let events2010 = [
         place: 'Кузьмолово',
         o_site: '100411_tropa',
         bulletin: 'https://o-site.spb.ru/_races/100411_tropa/100411_info.htm',
-        split: ['http://www.o-site.spb.ru/_races/100411_tropa/091129_res1.htm', 'https://o-site.spb.ru/_races/100411_tropa/100411_res.htm']
+        split: ['http://www.o-site.spb.ru/_races/100411_tropa/091129_res1.htm', 'https://o-site.spb.ru/_races/100411_tropa/100411_res.htm'],
+        starters: {'2010-04-11 091129_res1': 148, '2010-04-11 100411_res': 250},
+        finishers: {'2010-04-11 091129_res1': 127, '2010-04-11 100411_res': 219}
     },
     {
         id: 'SPB_20100417_1',
@@ -540,8 +542,8 @@ let events2010 = [
         name: 'Клубные эстафеты (2+1)',
         res: 'https://o-site.spb.ru/_races/100515_est/100515_res.htm',
         split: ['https://o-site.spb.ru/_races/100515_est/100515_split.htm', 'https://o-site.spb.ru/_races/100515_est/100515_split_fit.htm'],
-        starters: 76,
-        finishers: 59,
+        starters: {'2010-05-15': 76, '2010-05-15 100515_split': 230, '2010-05-15 100515_split_fit': 9},
+        finishers: {'2010-05-15': 59, '2010-05-15 100515_split': 211, '2010-05-15 100515_split_fit': 8},
         info: 'Эстафеты (2+1), входящие в клубный зачёт Кубка СПб и ЛО: МЖ14, МЖ18, МЖ21, а также ветеранские группы «сумма возрастов ≥120» (участники старше 35 лет) и «сумма возрастов ≥150» (участники старше 45 лет).',
         o_site: '100515_est'
     },
@@ -967,6 +969,8 @@ let events2010 = [
         info: 'Старейшая мультиспортивная гонка в России: в 2010-м году состоялся уже 9-й Три-О-Тлон, история которого ведёт отсчёт с 2002-го года. Самая качественная (по организации) гонка 2009-го года согласно опросу на сайте x-race.msk.ru Классическая гонка по набору дисциплин: треккинг, велосипед, байдарка, верёвочные этапы. Основная направленность гонки - навигация. Три дистанции - длинная, средняя и короткая. Участвуют команды из 2-х человек любого пола. Нас поддержали: СК Темп Альпина Спортивная Линия Яркий Мир Маноми Кант Спортсистем Про-Спорт Альпиндустрия Эксперты Приключений Информационная поддержка: O-site x-race.msk.ru adventureraces.ru carabin.ru',
         o_site: 'tri-o-tlon-2010',
         split: ['https://o-site.spb.ru/_races/tri-o-tlon-2010/TOT_res.htm', 'https://o-site.spb.ru/_races/tri-o-tlon-2010/TOT_split.htm'],
+        starters: 542,
+        finishers: 542,
         maps: [
             'https://o-site.spb.ru/_races/tri-o-tlon-2010/L1_L7_tracks.gif'
         ]
@@ -1326,6 +1330,8 @@ let events2010 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2010-2/bal2010s-1.html',
             'https://www.bikeadventure.ru/upload/files/arhiv-2010-2/bal2010s-2.html'
         ],
+        starters: {'2010-10-09 bal2010s-1': 138, '2010-10-09 bal2010s-2': 19},
+        finishers: {'2010-10-09 bal2010s-1': 138, '2010-10-09 bal2010s-2': 19},
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=6',
     },
     {
@@ -1436,6 +1442,8 @@ let events2010 = [
         name: 'Петербургская осень, Первенство ВУЗов',
         res: ['https://o-site.spb.ru/_races/101031_Az/101031_res.htm', 'https://o-site.spb.ru/_races/101031_Az/101031_res_studF.xls'],
         split: ['https://o-site.spb.ru/_races/101031_Az/101031_split.htm', 'https://o-site.spb.ru/_races/101031_Az/101031_split_stud.htm'],
+        starters: {'2010-10-31 101031_split': 308, '2010-10-31 101031_split_stud': 172},
+        finishers: {'2010-10-31 101031_split': 287, '2010-10-31 101031_split_stud': 148},
         info: 'Закрытие сезона КСО Азимут и СДЮСШОР Курортного р-на. Первенство СПб среди студентов ВУЗов',
         start: 'SPB_AUTUMN',
         o_site: '101031_Az',

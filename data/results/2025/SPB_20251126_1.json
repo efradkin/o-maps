@@ -5,7 +5,7 @@
 "date":"2025-11-26",
 "name":"Dлительная серия, 10 этап",
 "split":[
-{"date":"2025-11-26","source":"https://reskeep.ru/event/download/results-file?id=823","local":"reskeep.ru/event/download/results-file_id-823.html","date_from":"запись","sha256":"ad16b37c0b8f2c43","parser":"sfr","converter":2,"software":"SFR","title":"Dлительная серия - этап 10. , 26.11.2025. Промежуточные времена",
+{"date":"2025-11-26","source":"https://reskeep.ru/event/download/results-file?id=823","local":"reskeep.ru/event/download/results-file_id-823.html","date_from":"запись","sha256":"ad16b37c0b8f2c43","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия - этап 10. , 26.11.2025. Промежуточные времена",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,36,40,41,42,43,100],"results":[
 {"name":"Мельников Поликарп","team":"0","bib":"202","status":"OK","place":1,"time":1523,"splits":[185,218,279,312,362,427,630,732,820,885,1191,1317,1449,1493,1496]},

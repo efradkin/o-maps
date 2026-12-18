@@ -5,7 +5,7 @@
 "date":"2018-04-28",
 "name":"Кубок Коротких рогейнов, 1 этап",
 "split":[
-{"date":"2018-04-28","source":"http://o-site.spb.ru/_races/2018_kkr/180428_split.htm","local":"o-site.spb.ru/_races/2018_kkr/180428_split.htm","date_from":"запись","sha256":"96ce654fd02e0659","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 1 этап, 18:23:52 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МО ЖО МВ ЖВ МЮ ЖЮ МО",
+{"date":"2018-04-28","source":"http://o-site.spb.ru/_races/2018_kkr/180428_split.htm","local":"o-site.spb.ru/_races/2018_kkr/180428_split.htm","date_from":"запись","sha256":"96ce654fd02e0659","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 1 этап, 18:23:52 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МО ЖО МВ ЖВ МЮ ЖЮ МО",
 "classes":[
 {"name":"МО","results":[
 {"last":"ЯКУШЕВ","first":"АНТОН","team":"Мохер","bib":"104","status":"OK","place":1,"time":10569,"punches":[[41,180],[38,806],[27,1260],[28,1553],[53,1961],[37,2830],[50,3327],[31,3707],[91,3961],[20,5502],[23,5750],[55,6160],[24,6747],[35,7284],[80,7574],[40,8231],[44,8739],[59,9169],[58,9463],[57,9783],[36,10396]]},

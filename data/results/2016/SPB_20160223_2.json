@@ -5,7 +5,7 @@
 "date":"2016-02-23",
 "name":"Соревнования ко Дню Защитника Отечества",
 "split":[
-{"date":"2016-02-23","source":"https://o-site.spb.ru/_races/160223spr/160223_split.htm","local":"o-site.spb.ru/_races/160223spr/160223_split.htm","date_from":"запись","sha256":"bdea8773b47b7d77","parser":"sfr","converter":2,"software":"SFR","title":"День Защитника Отечества. Спринт, аWј SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж 10 М 10 Ж 12 М 12 Ж 14 М 14 Ж 16 М 16 Ж 18 М 18 Взрослые Тренировачная Ж 10",
+{"date":"2016-02-23","source":"https://o-site.spb.ru/_races/160223spr/160223_split.htm","local":"o-site.spb.ru/_races/160223spr/160223_split.htm","date_from":"запись","sha256":"bdea8773b47b7d77","parser":"sfr","converter":3,"software":"SFR","title":"День Защитника Отечества. Спринт, аWј SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж 10 М 10 Ж 12 М 12 Ж 14 М 14 Ж 16 М 16 Ж 18 М 18 Взрослые Тренировачная Ж 10",
 "classes":[
 {"name":"Ж 10","controls":[33,34,32,44,38,39,37,43,45],"results":[
 {"last":"Черепанова","first":"Христина","team":"ГБОУ школа №138","bib":"1","status":"OK","place":1,"time":1599,"splits":[82,530,692,787,887,1036,1346,1466,1566]}
@@ -104,7 +104,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-02-23","source":"https://o-site.spb.ru/_races/160223spr/160223_res.htm","local":"o-site.spb.ru/_races/160223spr/160223_res.htm","date_from":"запись","sha256":"5840d25f7bf110f6","parser":"sfr","converter":2,"software":"SFR","title":"День Защитника Отечества. Спринт, аWј SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж 10 М 10 Ж 12 М 12 Ж 14 М 14 Ж 16 М 16 Ж 18 М 18 Взрослые Ж 10",
+{"date":"2016-02-23","source":"https://o-site.spb.ru/_races/160223spr/160223_res.htm","local":"o-site.spb.ru/_races/160223spr/160223_res.htm","date_from":"запись","sha256":"5840d25f7bf110f6","parser":"sfr","converter":3,"software":"SFR","title":"День Защитника Отечества. Спринт, аWј SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж 10 М 10 Ж 12 М 12 Ж 14 М 14 Ж 16 М 16 Ж 18 М 18 Взрослые Ж 10",
 "classes":[
 {"name":"Ж 10","results":[
 {"last":"Черепанова","first":"Христина","team":"ГБОУ школа №138","bib":"1","status":"OK","place":1,"time":1599}

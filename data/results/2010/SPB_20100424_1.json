@@ -5,7 +5,7 @@
 "date":"2010-04-24",
 "name":"Кубок Яркого Мира 2010, 1 этап",
 "split":[
-{"date":"2010-04-24","source":"http://www.o-site.spb.ru/_races/2010CupYM/100424_split.htm","local":"o-site.spb.ru/_races/2010CupYM/100424_split.htm","date_from":"запись","sha256":"79a49c52cafa3a5b","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира 1-ый этап. спринт, 24.04.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-04-24","source":"http://www.o-site.spb.ru/_races/2010CupYM/100424_split.htm","local":"o-site.spb.ru/_races/2010CupYM/100424_split.htm","date_from":"запись","sha256":"79a49c52cafa3a5b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира 1-ый этап. спринт, 24.04.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,36,37,35,38,39,40,41,100],"results":[
 {"last":"НЕМИРОВА","first":"МАРИЯ","team":"БалтийскийБерег","bib":"263","rank":"3ю","status":"OK","place":1,"time":984,"splits":[137,276,377,484,668,739,855,902,971]},

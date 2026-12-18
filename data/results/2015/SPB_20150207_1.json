@@ -5,7 +5,7 @@
 "date":"2015-02-07",
 "name":"Мемориал Андрея Волкова",
 "split":[
-{"date":"2015-02-07","source":"https://o-site.spb.ru/_races/150207/150207_split.htm","local":"o-site.spb.ru/_races/150207/150207_split.htm","date_from":"запись","sha256":"38a5268acddb110c","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал А. Волкова. Маркированная трасса, 07.02.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-02-07","source":"https://o-site.spb.ru/_races/150207/150207_split.htm","local":"o-site.spb.ru/_races/150207/150207_split.htm","date_from":"запись","sha256":"38a5268acddb110c","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал А. Волкова. Маркированная трасса, 07.02.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо11","controls":[31,32,33,34],"results":[
 {"last":"КОМАРОВ","first":"ОЛЕГ","team":"КАЛИНКА ИВС","bib":"711","status":"OK","place":1,"time":1227,"penalty":0,"splits":[216,404,632,1150]},

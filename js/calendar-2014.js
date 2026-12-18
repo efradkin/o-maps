@@ -614,6 +614,8 @@ let events2014 = [
         start: 'SPB_CHAMP',
         res: ['http://spbof.ru/ru/docs/finish/41-leto/253-rezultaty-sprint', 'https://o-site.spb.ru/_races/140517/140517_res_other.pdf'],
         split: ['https://o-site.spb.ru/_races/140517/140517_PSpb_split.htm', 'https://o-site.spb.ru/_races/140517/140517_ChSpb_split.htm'],
+        starters: {'2014-05-17 140517_ChSpb_split': 75, '2014-05-17 140517_PSpb_split': 501},
+        finishers: {'2014-05-17 140517_ChSpb_split': 61, '2014-05-17 140517_PSpb_split': 414},
         fmt: 'городской спринт',
         o_site: '140517',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#187',
@@ -1146,6 +1148,8 @@ let events2014 = [
             'https://o-site.spb.ru/_races/140803/140803_res6.htm'
         ],
         split: ['https://o-site.spb.ru/_races/140803/140803_splits.htm', 'https://o-site.spb.ru/_races/140803/140803_split.htm'],
+        starters: {'2014-08-03 140803_split': 24, '2014-08-03 140803_splits': 116},
+        finishers: {'2014-08-03 140803_split': 23, '2014-08-03 140803_splits': 115},
         info: 'Рогейн в мультиспортивном формате. Участникам предлагаются следующие форматы: «MR-6» мультирогейн в формате 6 часов, «MR-3» мультирогейн в формате 3 часа, «Kids 9-11» (дети от 9 до 11 лет), «Kids 12-14» (дети от 12 до 14 лет).',
         fmt: '6, 3',
         o_site: '140803',
@@ -1437,6 +1441,8 @@ let events2014 = [
         name: 'Ориентир-10',
         res: ['http://o-site.spb.ru/_races/140323_OR/140923_res.htm', 'http://o-site.spb.ru/_races/140323_OR/140923_split.zip'],
         split: ['http://o-site.spb.ru/_races/140323_OR/140923_split.htm', 'http://o-site.spb.ru/_races/140323_OR/140923_split.zip'],
+        starters: 25,
+        finishers: 5,
         start: 'ORIENTIR',
         o_site: '140323_OR'
     },

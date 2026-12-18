@@ -5,7 +5,7 @@
 "date":"2014-11-29",
 "name":"Кубок Белых Ночей 2014/15, 3 этап",
 "res":[
-{"date":"2014-11-29","source":"http://o-site.spb.ru/_races/WNC2015/141129_res.htm","local":"o-site.spb.ru/_races/WNC2015/141129_res.htm","date_from":"запись","sha256":"1eefdf28f13d0164","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 3 этап. классика, 5:06 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖА ЖВ ЖС ЖD MA-рельеф MB-рельеф ЖА-рельеф ЖВ-рельеф MA",
+{"date":"2014-11-29","source":"http://o-site.spb.ru/_races/WNC2015/141129_res.htm","local":"o-site.spb.ru/_races/WNC2015/141129_res.htm","date_from":"запись","sha256":"1eefdf28f13d0164","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 3 этап. классика, 5:06 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖА ЖВ ЖС ЖD MA-рельеф MB-рельеф ЖА-рельеф ЖВ-рельеф MA",
 "classes":[
 {"name":"MA","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","bib":"155","status":"OK","place":1,"time":1833},

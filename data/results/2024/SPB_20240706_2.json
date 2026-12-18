@@ -5,7 +5,7 @@
 "date":"2024-07-06",
 "name":"Открытая тренировка клуба Dлительный",
 "split":[
-{"date":"2024-07-06","source":"https://o-site.spb.ru/_races/240706_tren_Dlit/20240706split.htm","local":"o-site.spb.ru/_races/240706_tren_Dlit/20240706split.htm","date_from":"запись","sha256":"f8da3ff983085dbd","parser":"sfr","converter":2,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 06.07.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-07-06","source":"https://o-site.spb.ru/_races/240706_tren_Dlit/20240706split.htm","local":"o-site.spb.ru/_races/240706_tren_Dlit/20240706split.htm","date_from":"запись","sha256":"f8da3ff983085dbd","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 06.07.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,32,33,35,34,43,37,36,38,39,40,41,42,44,45,46],"results":[
 {"name":"Кулешов Михаил","year":2000,"team":"0","bib":"209","status":"OK","place":1,"time":2105,"splits":[59,129,183,380,463,603,748,1006,1046,1106,1224,1352,1526,1798,1907,2061]},
@@ -142,7 +142,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-07-06","source":"https://o-site.spb.ru/_races/240706_tren_Dlit/20240706result.htm","local":"o-site.spb.ru/_races/240706_tren_Dlit/20240706result.htm","date_from":"запись","sha256":"71d4c0da67423aa1","parser":"sfr","converter":2,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 06.07.2024. Протокол результатов.",
+{"date":"2024-07-06","source":"https://o-site.spb.ru/_races/240706_tren_Dlit/20240706result.htm","local":"o-site.spb.ru/_races/240706_tren_Dlit/20240706result.htm","date_from":"запись","sha256":"71d4c0da67423aa1","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 06.07.2024. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"Кулешов Михаил","year":2000,"team":"0","bib":"209","status":"OK","place":1,"time":2105},

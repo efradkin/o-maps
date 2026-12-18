@@ -207,6 +207,8 @@ let events2008 = [
         start: 'SNOW_WAY',
         res: ['https://o-site.spb.ru/_races/080316/080316_res.html', 'https://o-site.spb.ru/_races/080316/labirint.zip'],
         split: ['https://o-site.spb.ru/_races/080316/080316_splits.html', 'https://o-site.spb.ru/_races/080316/labirint.zip'],
+        starters: 110,
+        finishers: 94,
         info: '5 этап (финал) самых популярных и массовых соревнований по ориентированию в зимний период.',
         o_site: '080316',
         bulletin: 'https://o-site.spb.ru/_races/080316/080316_info3.htm',
@@ -1056,8 +1058,8 @@ let events2008 = [
         name: 'Первенство ВУЗов',
         res: 'https://o-site.spb.ru/_races/081004/081004_VUZ.htm',
         split: ['https://o-site.spb.ru/_races/081004/081004_splits.htm', 'https://o-site.spb.ru/_races/081004/081004_prints.htm'],
-        starters: 192,
-        finishers: 170,
+        starters: {'2008-10-04': 192, '2008-10-04 081004_prints': 169, '2008-10-04 081004_splits': 192},
+        finishers: {'2008-10-04': 170, '2008-10-04 081004_prints': 168, '2008-10-04 081004_splits': 170},
         o_site: '081004'
     },
     {
@@ -1090,7 +1092,7 @@ let events2008 = [
         name: 'XXXVII Соревнования по ночному ориентированию памяти А. Окинчица',
         res: ['https://o-site.spb.ru/_races/08101112/08101112_res.htm', 'https://o-site.spb.ru/_races/08101112/08101112_res.zip'],
         split: 'https://o-site.spb.ru/_races/08101112/08101112_splits.zip',
-        starters: 1293,
+        starters: 1292,
         finishers: 940,
         start: 'OKINCHITSA',
         o_site: '08101112',
@@ -1293,6 +1295,8 @@ let events2008 = [
             'https://o-site.spb.ru/_races/081123/081123_res.zip'
         ],
         split: ['https://o-site.spb.ru/_races/081123/081123_res.zip', 'https://o-site.spb.ru/_races/081123/081123_splits.htm'],
+        starters: 1132,
+        finishers: 1124,
         o_site: '081123',
         bulletin: 'https://o-site.spb.ru/_races/081123/081123_info3.htm',
         map: 'piskarevsky_1996'

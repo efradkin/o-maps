@@ -5,7 +5,7 @@
 "date":"2026-08-30",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2026-08-30","source":"https://o-site.spb.ru/_races/260830/split.html","local":"reskeep.ru/event/download/results-file_id-917.html","date_from":"запись","sha256":"5092e20396dfa172","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - лонг (0830031811Я) - 30.08.2026",
+{"date":"2026-08-30","source":"https://o-site.spb.ru/_races/260830/split.html","local":"reskeep.ru/event/download/results-file_id-917.html","date_from":"запись","sha256":"5092e20396dfa172","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - лонг (0830031811Я) - 30.08.2026",
 "classes":[
 {"name":"ДТР","controls":[62,31,64,75,70,91,94,73,74,100],"results":[
 {"name":"СЕМЕНОВА ВЕСТА","bib":"243","status":"OK","place":1,"time":1624,"splits":[146,407,639,808,1013,1168,1239,1376,1468,1586]},

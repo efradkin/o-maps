@@ -5,7 +5,7 @@
 "date":"2020-10-18",
 "name":"Кубок Белых Ночей 2019/20, 5 этап",
 "split":[
-{"date":"2020-10-18","source":"http://o-site.spb.ru/_races/2021BN/201018_split.htm","local":"o-site.spb.ru/_races/2021BN/201018_split.htm","date_from":"запись","sha256":"80be885f6cf88b2c","parser":"sfr","converter":2,"software":"SFR","title":"КБН. кбн, 18.10.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-10-18","source":"http://o-site.spb.ru/_races/2021BN/201018_split.htm","local":"o-site.spb.ru/_races/2021BN/201018_split.htm","date_from":"запись","sha256":"80be885f6cf88b2c","parser":"sfr","converter":3,"software":"SFR","title":"КБН. кбн, 18.10.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[34,43,33,42,39,40,41,32,38,47,37,44,48,49,50,36,31,35,100],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"NORD WEST","bib":"123","status":"OK","place":1,"time":3058,"splits":[144,226,390,534,715,874,1011,1229,1588,1686,1741,2047,2172,2371,null,2768,2866,2964,3051]},

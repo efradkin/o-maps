@@ -5,7 +5,7 @@
 "date":"2014-08-17",
 "name":"Яркий Кубок 2014, 8 этап",
 "split":[
-{"date":"2014-08-17","source":"http://www.o-site.spb.ru/_races/2014CupYM/140817_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140817_split.htm","date_from":"запись","sha256":"04bf1cad51439c69","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира. 8 этап, 17.08.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-08-17","source":"http://www.o-site.spb.ru/_races/2014CupYM/140817_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140817_split.htm","date_from":"запись","sha256":"04bf1cad51439c69","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 8 этап, 17.08.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,35,36,37,38,100],"results":[
 {"last":"Колтунова","first":"Полина","team":"БалтийскийБерег-Ф","bib":"7","rank":"1ю","status":"OK","place":1,"time":1337,"splits":[183,353,469,649,808,1008,1178,1307]},

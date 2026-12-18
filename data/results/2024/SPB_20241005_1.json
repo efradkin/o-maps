@@ -5,7 +5,7 @@
 "date":"2024-10-05",
 "name":"Открытая тренировка клуба Dлительный",
 "split":[
-{"date":"2024-10-05","source":"https://o-site.spb.ru/_races/241005_tren_Dlit/241005_split_Dlit.htm","local":"o-site.spb.ru/_races/241005_tren_Dlit/241005_split_Dlit.htm","date_from":"запись","sha256":"be0674702bcb2340","parser":"sfr","converter":2,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 05.10.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-10-05","source":"https://o-site.spb.ru/_races/241005_tren_Dlit/241005_split_Dlit.htm","local":"o-site.spb.ru/_races/241005_tren_Dlit/241005_split_Dlit.htm","date_from":"запись","sha256":"be0674702bcb2340","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 05.10.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","results":[
 {"name":"Кожин Леонид","year":2006,"team":"SEVEN HILLS","bib":"118","status":"OK","place":1,"time":2914,"punches":[[31,105],[32,185],[33,335],[34,424],[35,607],[36,734],[37,866],[38,1001],[39,1323],[40,1509],[41,1587],[42,1707],[43,1852],[45,2153],[46,2265],[44,2366],[47,2479],[48,2586],[49,2675],[50,2853],[51,2899]]},
@@ -101,7 +101,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-10-05","source":"https://o-site.spb.ru/_races/241005_tren_Dlit/241005_result_Dlit.htm","local":"o-site.spb.ru/_races/241005_tren_Dlit/241005_result_Dlit.htm","date_from":"запись","sha256":"72e6c5e4bc340495","parser":"sfr","converter":2,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 05.10.2024. Протокол результатов.",
+{"date":"2024-10-05","source":"https://o-site.spb.ru/_races/241005_tren_Dlit/241005_result_Dlit.htm","local":"o-site.spb.ru/_races/241005_tren_Dlit/241005_result_Dlit.htm","date_from":"запись","sha256":"72e6c5e4bc340495","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка клуба Dлительный. Кросс - классика (0830021811Я), 05.10.2024. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"Кожин Леонид","year":2006,"team":"SEVEN HILLS","bib":"118","status":"OK","place":1,"time":2914},

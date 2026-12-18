@@ -6,7 +6,7 @@
 "endDate":"2026-08-23",
 "name":"Чемпионат России по рогейну",
 "split":[
-{"date":"2026-08-22","source":"https://www.multsport.ru/images/rogRus26/split.html","local":"multsport.ru/images/rogRus26/split.html","date_from":"заголовок","sha256":"89390f0533af625c","parser":"sfr","converter":2,"software":"SFR","title":"ЧР по рогейну - Рогейн - 22.08.2026",
+{"date":"2026-08-22","source":"https://www.multsport.ru/images/rogRus26/split.html","local":"multsport.ru/images/rogRus26/split.html","date_from":"заголовок","sha256":"89390f0533af625c","parser":"sfr","converter":3,"software":"SFR","title":"ЧР по рогейну - Рогейн - 22.08.2026",
 "classes":[
 {"name":"4Ж","results":[
 {"name":"Салихова Диана, Пупышева Татьяна","team":"Ондатры, Санкт-Петербург","bib":"96","status":"OK","place":1,"time":13517,"points":61,"punches":[[20,1357],[40,2746],[30,3928],[84,4560],[102,5389],[94,6858],[113,9014],[34,9829],[97,12246],[23,13180]]},

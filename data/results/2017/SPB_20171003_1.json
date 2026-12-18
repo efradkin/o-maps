@@ -5,7 +5,7 @@
 "date":"2017-10-03",
 "name":"Weekly Orient, 2 этап",
 "split":[
-{"date":"2017-10-03","source":"http://o-site.spb.ru/_races/2017_W_Or/171003_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/171003_split.htm","date_from":"запись","sha256":"e3c93ed817d06872","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient 2 этап. классика, 03.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-03","source":"http://o-site.spb.ru/_races/2017_W_Or/171003_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/171003_split.htm","date_from":"запись","sha256":"e3c93ed817d06872","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient 2 этап. классика, 03.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,35,36,37,38,40,39,34,41,42,43,46,47,48,32,49,50,31],"results":[
 {"last":"ШАНЦЕВ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"135","status":"OK","place":1,"time":1981,"splits":[115,176,246,350,457,520,581,628,760,818,943,1024,1164,1274,1360,1523,1617,1701,1756,1840]},
@@ -43,7 +43,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-10-03","source":"http://o-site.spb.ru/_races/2017_W_Or/171003_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/171003_res.htm","date_from":"запись","sha256":"07f8b35af605ca3c","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient 2 этап. классика, 03.10.2017. Протокол результатов.",
+{"date":"2017-10-03","source":"http://o-site.spb.ru/_races/2017_W_Or/171003_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/171003_res.htm","date_from":"запись","sha256":"07f8b35af605ca3c","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient 2 этап. классика, 03.10.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ШАНЦЕВ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"135","status":"OK","place":1,"time":1981},

@@ -6,7 +6,7 @@
 "endDate":"2023-08-06",
 "name":"Кубок Белых Ночей 23 и 24 этапы",
 "split":[
-{"date":"2023-08-05","source":"https://o-site.spb.ru/_races/cbn_2023/230805_split.htm","local":"o-site.spb.ru/_races/cbn_2023/230805_split.htm","date_from":"имя файла","sha256":"431e6e88ba2b7e9e","parser":"sfr","converter":2,"software":"SFR","title":"Смоляное озеро 05-08-2023. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС ЖС-рельеф МD МD-рельеф ЖD ЖD-рельеф МА",
+{"date":"2023-08-05","source":"https://o-site.spb.ru/_races/cbn_2023/230805_split.htm","local":"o-site.spb.ru/_races/cbn_2023/230805_split.htm","date_from":"имя файла","sha256":"431e6e88ba2b7e9e","parser":"sfr","converter":3,"software":"SFR","title":"Смоляное озеро 05-08-2023. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС ЖС-рельеф МD МD-рельеф ЖD ЖD-рельеф МА",
 "classes":[
 {"name":"МА","controls":[32,33,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,34,51,35,100],"results":[
 {"name":"Осмолов Александр","team":"ЛИЧНО","bib":"215","status":"OK","place":1,"time":2472,"splits":[135,286,410,479,609,777,880,991,1050,1089,1138,1207,1287,1349,1574,1784,2078,2154,2278,2380,2455]},
@@ -120,7 +120,7 @@
 {"name":"ЖD-рельеф","controls":[31,32,33,34,35,100],"results":[
 ]}
 ]},
-{"date":"2023-08-06","source":"https://o-site.spb.ru/_races/cbn_2023/230806_split.htm","local":"o-site.spb.ru/_races/cbn_2023/230806_split.htm","date_from":"имя файла","sha256":"affd48ec9dce76ac","parser":"sfr","converter":2,"software":"SFR","title":"Смоляное озеро 06-08-23. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС ЖС-рельеф МD МD-рельеф ЖD ЖD-рельеф МА",
+{"date":"2023-08-06","source":"https://o-site.spb.ru/_races/cbn_2023/230806_split.htm","local":"o-site.spb.ru/_races/cbn_2023/230806_split.htm","date_from":"имя файла","sha256":"affd48ec9dce76ac","parser":"sfr","converter":3,"software":"SFR","title":"Смоляное озеро 06-08-23. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС ЖС-рельеф МD МD-рельеф ЖD ЖD-рельеф МА",
 "classes":[
 {"name":"МА","controls":[36,37,31,38,39,40,41,42,43,44,45,46,47,32,34,35,48,49,50,100],"results":[
 {"name":"ФАРХУТДИНОВ РАВИЛЬ","year":1981,"team":"О-Питер","bib":"164","rank":"мс","status":"OK","place":1,"time":2636,"splits":[109,193,309,674,854,942,1023,1089,1346,1525,1668,1737,1810,2052,2177,2294,2415,2470,2536,2616]},

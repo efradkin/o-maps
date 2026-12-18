@@ -5,7 +5,7 @@
 "date":"2009-05-16",
 "name":"Памяти друзей",
 "split":[
-{"date":"2009-05-16","source":"https://o-site.spb.ru/_races/090516/090516_split.htm","local":"o-site.spb.ru/_races/090516/090516_split.htm","date_from":"запись","sha256":"4cd73d2e8a2a97fe","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М21 Ж21 М35 Ж35 М40 Ж40 М45 Ж45 М50 Ж50 М55 Ж55 М60 М65 М70 Ж70 Ж75 М80 Ж20 М16 Ж16 М14 М12 Ж12 М10 Ф1 Ф3 М21",
+{"date":"2009-05-16","source":"https://o-site.spb.ru/_races/090516/090516_split.htm","local":"o-site.spb.ru/_races/090516/090516_split.htm","date_from":"запись","sha256":"4cd73d2e8a2a97fe","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М21 Ж21 М35 Ж35 М40 Ж40 М45 Ж45 М50 Ж50 М55 Ж55 М60 М65 М70 Ж70 Ж75 М80 Ж20 М16 Ж16 М14 М12 Ж12 М10 Ф1 Ф3 М21",
 "classes":[
 {"name":"М21","controls":[32,33,36,37,38,39,41,42,43,44,45,34,46,47,49,50,52,53,54,55,56,57,59,100],"results":[
 {"last":"ИВАНОВ","first":"АНДРЕЙ","team":"Кузьмолово_110%","bib":"204","status":"OK","place":1,"time":6016,"splits":[152,405,629,862,997,1144,1431,1624,1892,2165,2416,2768,3121,3348,3584,3786,4290,4731,4970,5196,5327,5712,5846,5983]},
@@ -151,7 +151,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-05-16","source":"https://o-site.spb.ru/_races/090516/090516_res.htm","local":"o-site.spb.ru/_races/090516/090516_res.htm","date_from":"запись","sha256":"4b0cfed8a65227aa","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М21 Ж21 М35 Ж35 М40 Ж40 М45 Ж45 М50 Ж50 М55 Ж55 М60 М65 М70 Ж70 Ж75 М80 Ж20 М16 Ж16 М14 М12 Ж12 М10 Ф1 Ф3 М21",
+{"date":"2009-05-16","source":"https://o-site.spb.ru/_races/090516/090516_res.htm","local":"o-site.spb.ru/_races/090516/090516_res.htm","date_from":"запись","sha256":"4b0cfed8a65227aa","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М21 Ж21 М35 Ж35 М40 Ж40 М45 Ж45 М50 Ж50 М55 Ж55 М60 М65 М70 Ж70 Ж75 М80 Ж20 М16 Ж16 М14 М12 Ж12 М10 Ф1 Ф3 М21",
 "classes":[
 {"name":"М21","results":[
 {"last":"ИВАНОВ","first":"АНДРЕЙ","team":"Кузьмолово_110%","bib":"204","rank":"кмс","status":"OK","place":1,"time":6016},

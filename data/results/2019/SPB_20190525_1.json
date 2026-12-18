@@ -5,7 +5,7 @@
 "date":"2019-05-25",
 "name":"Горный кросс",
 "split":[
-{"date":"2019-05-25","source":"http://www.o-site.spb.ru/_races/2019GK/190525R_split.htm","local":"o-site.spb.ru/_races/2019GK/190525R_split.htm","date_from":"запись","sha256":"86218c27ebf6d4be","parser":"sfr","converter":2,"software":"SFR","title":"ГорныйКросс-68. рогейн, 25.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-25","source":"http://www.o-site.spb.ru/_races/2019GK/190525R_split.htm","local":"o-site.spb.ru/_races/2019GK/190525R_split.htm","date_from":"запись","sha256":"86218c27ebf6d4be","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-68. рогейн, 25.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"3-Ru","results":[
 {"name":"Шибаков, Павел","team":"МВАА 2Ф","bib":"106","status":"OK","place":1,"time":10689,"points":20,"punches":[[21,418],[22,1045],[24,1962],[35,2779],[34,4512],[42,7425],[26,7696],[23,9787]]},

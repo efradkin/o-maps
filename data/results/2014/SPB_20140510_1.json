@@ -5,7 +5,7 @@
 "date":"2014-05-10",
 "name":"Яркий Кубок 2014, 4 этап",
 "split":[
-{"date":"2014-05-10","source":"http://www.o-site.spb.ru/_races/2014CupYM/140510_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140510_split.htm","date_from":"запись","sha256":"f74186cb08e2817a","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. 4 этап, 10.05.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-05-10","source":"http://www.o-site.spb.ru/_races/2014CupYM/140510_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140510_split.htm","date_from":"запись","sha256":"f74186cb08e2817a","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 4 этап, 10.05.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[101,106,112,102,105,113,38,37,100],"results":[
 {"last":"Вахитова","first":"Анна","team":"СДЮСШОР-Экран","bib":"23","rank":"1ю","status":"OK","place":1,"time":1239,"splits":[138,363,439,506,850,1002,1102,1152,1231]},

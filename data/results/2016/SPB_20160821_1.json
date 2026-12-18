@@ -5,7 +5,7 @@
 "date":"2016-08-21",
 "name":"Яркий Кубок 2016, 6 этап",
 "split":[
-{"date":"2016-08-21","source":"http://www.o-site.spb.ru/_races/2016YC/160821_split.htm","local":"o-site.spb.ru/_races/2016YC/160821_split.htm","date_from":"запись","sha256":"5241cd1a1853d203","parser":"sfr","converter":2,"software":"SFR","title":"ЯркийКубок-2016. 6 этап, 21.08.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-08-21","source":"http://www.o-site.spb.ru/_races/2016YC/160821_split.htm","local":"o-site.spb.ru/_races/2016YC/160821_split.htm","date_from":"запись","sha256":"5241cd1a1853d203","parser":"sfr","converter":3,"software":"SFR","title":"ЯркийКубок-2016. 6 этап, 21.08.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[55,32,38,35,34,37,100],"results":[
 {"last":"Кононова","first":"Алёна","team":"лично","bib":"321","rank":"2ю","status":"OK","place":1,"time":1126,"splits":[134,224,372,546,721,997,1100]},

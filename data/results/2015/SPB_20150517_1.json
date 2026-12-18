@@ -5,7 +5,7 @@
 "date":"2015-05-17",
 "name":"Российский Азимут ЛО",
 "split":[
-{"date":"2015-05-17","source":"https://o-site.spb.ru/_races/150517_LO/150517_LO_split.htm","local":"o-site.spb.ru/_races/150517_LO/150517_LO_split.htm","date_from":"запись","sha256":"307a023e73d7eea6","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - 2015. ЛО, Всеволожск, заданное направление, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж10-Нов Ж12-Нов М10-Нов М12-Нов Ж14 М14 Ж14-Нов Ж16-Нов М14-Нов М18 М20 М21 М35 Ж16 М16 Ж18 Ж20 Ж21 Ж35 Ж55 М55 Ж10",
+{"date":"2015-05-17","source":"https://o-site.spb.ru/_races/150517_LO/150517_LO_split.htm","local":"o-site.spb.ru/_races/150517_LO/150517_LO_split.htm","date_from":"запись","sha256":"307a023e73d7eea6","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2015. ЛО, Всеволожск, заданное направление, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж10-Нов Ж12-Нов М10-Нов М12-Нов Ж14 М14 Ж14-Нов Ж16-Нов М14-Нов М18 М20 М21 М35 Ж16 М16 Ж18 Ж20 Ж21 Ж35 Ж55 М55 Ж10",
 "classes":[
 {"name":"Ж10","controls":[56,50,57,58,49,51,32,54,55,100],"results":[
 {"last":"Евхутич","first":"Анастасия","year":2005,"team":"Ювента-К","bib":"176","status":"OK","place":1,"time":372,"splits":[44,78,101,127,198,237,256,276,307,366]},

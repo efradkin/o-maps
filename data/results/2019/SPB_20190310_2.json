@@ -5,7 +5,7 @@
 "date":"2019-03-10",
 "name":"Чемпионат Санкт-Петербурга среди студентов ВУЗов",
 "split":[
-{"date":"2019-03-10","source":"https://o-site.spb.ru/_races/190310/190310_splits_1_vuz.htm","local":"o-site.spb.ru/_races/190310/190310_splits_1_vuz.htm","date_from":"запись","sha256":"3f62ee5e5cc4fb70","parser":"sfr","converter":2,"software":"SFR","title":"Первенство пос. Кузьмоловский. Классика, 10.03.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-03-10","source":"https://o-site.spb.ru/_races/190310/190310_splits_1_vuz.htm","local":"o-site.spb.ru/_races/190310/190310_splits_1_vuz.htm","date_from":"запись","sha256":"3f62ee5e5cc4fb70","parser":"sfr","converter":3,"software":"SFR","title":"Первенство пос. Кузьмоловский. Классика, 10.03.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Женщины","controls":[31,53,52,35,36,45,38,42,39,51,43,50,100],"results":[
 {"last":"МЕЗЕНЦЕВА","first":"ОЛЬГА","year":2000,"team":"НГУ им.Лесгафта","bib":"146","rank":"кмс","status":"OK","place":1,"time":1911,"splits":[69,163,304,447,668,803,910,1079,1290,1493,1712,1790,1888]},

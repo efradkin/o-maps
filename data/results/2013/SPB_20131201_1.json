@@ -5,7 +5,7 @@
 "date":"2013-12-01",
 "name":"Снежная тропа, 1 этап",
 "split":[
-{"date":"2013-12-01","source":"https://o-site.spb.ru/_races/131201/131201_SPLIT.htm","local":"o-site.spb.ru/_races/131201/131201_SPLIT.htm","date_from":"запись","sha256":"716270c3080271a9","parser":"sfr","converter":2,"software":"SFR","title":"Кубок СПб СНЕЖНАЯ ТРОПА 2013/14 1 Этап. Заданное направление, 01.12.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-12-01","source":"https://o-site.spb.ru/_races/131201/131201_SPLIT.htm","local":"o-site.spb.ru/_races/131201/131201_SPLIT.htm","date_from":"запись","sha256":"716270c3080271a9","parser":"sfr","converter":3,"software":"SFR","title":"Кубок СПб СНЕЖНАЯ ТРОПА 2013/14 1 Этап. Заданное направление, 01.12.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[41,42,35,44,45,39,100],"results":[
 {"last":"ЯКОВЛЕВ","first":"ДАНЯ","team":"091 СЕСТРОРЕЦК ПС","bib":"423","status":"OK","place":1,"time":916,"splits":[118,289,403,558,697,828,900]},

@@ -5,7 +5,7 @@
 "date":"2019-03-17",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2019-03-17","source":"http://o-site.spb.ru/_races/190317/190317_split.htm","local":"o-site.spb.ru/_races/190317/190317_split.htm","date_from":"запись","sha256":"25015dc81add3f09","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam. Тренировка, 17.03.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-03-17","source":"http://o-site.spb.ru/_races/190317/190317_split.htm","local":"o-site.spb.ru/_races/190317/190317_split.htm","date_from":"запись","sha256":"25015dc81add3f09","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка, 17.03.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,42,32,45,33,41,34,40,48,39,47,46,49,38,35,44,36,43,37,40,39],"results":[
 {"last":"КОМАРОВ","first":"КИРИЛЛ","year":1997,"team":"КАЛИНКА ИВС","bib":"265","status":"OK","place":1,"time":2812,"splits":[68,405,566,730,823,1028,1228,1310,1394,1494,1537,1635,1827,1909,1972,2041,2303,2443,2524,2639,2762]},
@@ -300,7 +300,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-03-17","source":"http://o-site.spb.ru/_races/190317/190317_res.htm","local":"o-site.spb.ru/_races/190317/190317_res.htm","date_from":"запись","sha256":"3eec22e19c082b4c","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam. Тренировка, 17.03.2019. Протокол результатов.",
+{"date":"2019-03-17","source":"http://o-site.spb.ru/_races/190317/190317_res.htm","local":"o-site.spb.ru/_races/190317/190317_res.htm","date_from":"запись","sha256":"3eec22e19c082b4c","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка, 17.03.2019. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"КОМАРОВ","first":"КИРИЛЛ","year":1997,"team":"КАЛИНКА ИВС","bib":"265","status":"OK","place":1,"time":2812},

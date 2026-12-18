@@ -5,7 +5,7 @@
 "date":"2018-10-21",
 "name":"Открытое Первенство МО г.Колпино",
 "split":[
-{"date":"2018-10-21","source":"https://o-site.spb.ru/_races/181021k/181021_split.htm","local":"o-site.spb.ru/_races/181021k/181021_split.htm","date_from":"запись","sha256":"38e2c62d8a96c441","parser":"sfr","converter":2,"software":"SFR","title":"Открытое Первенство МО г.Колпино. Кросс-спринт, 21.10.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-10-21","source":"https://o-site.spb.ru/_races/181021k/181021_split.htm","local":"o-site.spb.ru/_races/181021k/181021_split.htm","date_from":"запись","sha256":"38e2c62d8a96c441","parser":"sfr","converter":3,"software":"SFR","title":"Открытое Первенство МО г.Колпино. Кросс-спринт, 21.10.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,40,37,39,56,42,44,46,100],"results":[
 {"last":"ПАНКОВ","first":"ВЛАДИМИР","team":"КСО ОРИЕНТИР ДТДиМ","bib":"1012","status":"OK","place":1,"time":386,"splits":[31,71,100,152,205,238,289,331,377]},
@@ -272,7 +272,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-10-21","source":"https://o-site.spb.ru/_races/181021k/181021_res.htm","local":"o-site.spb.ru/_races/181021k/181021_res.htm","date_from":"запись","sha256":"6ebe52b33cad2a09","parser":"sfr","converter":2,"software":"SFR","title":"Открытое Первенство МО г.Колпино. Кросс-спринт, 21.10.2018. Протокол результатов.",
+{"date":"2018-10-21","source":"https://o-site.spb.ru/_races/181021k/181021_res.htm","local":"o-site.spb.ru/_races/181021k/181021_res.htm","date_from":"запись","sha256":"6ebe52b33cad2a09","parser":"sfr","converter":3,"software":"SFR","title":"Открытое Первенство МО г.Колпино. Кросс-спринт, 21.10.2018. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ПАНКОВ","first":"ВЛАДИМИР","team":"КСО ОРИЕНТИР ДТДиМ","bib":"1012","status":"OK","place":1,"time":386},

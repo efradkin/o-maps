@@ -5,7 +5,7 @@
 "date":"2019-04-14",
 "name":"Weekly Orient",
 "split":[
-{"date":"2019-04-14","source":"http://o-site.spb.ru/_races/190414/140419_split.htm","local":"o-site.spb.ru/_races/190414/140419_split.htm","date_from":"запись","sha256":"7d6e2a10b239e995","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient. 2 этап, 22.12.2018. Протокол результатов (промежуточные времена).",
+{"date":"2019-04-14","source":"http://o-site.spb.ru/_races/190414/140419_split.htm","local":"o-site.spb.ru/_races/190414/140419_split.htm","date_from":"запись","sha256":"7d6e2a10b239e995","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient. 2 этап, 22.12.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Multi_L","controls":[32,33,34,35,36,37,38,39,40,54,55,42,43,44,45,46,38,47,48,49,50,51,52,56,53],"results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"ИНГРИЯ\" МБУ \"ВСШОР\"\"","bib":"203","status":"OK","place":1,"time":3741,"splits":[77,182,343,435,701,835,983,1186,1374,1564,1662,1787,2003,2291,2613,2819,2926,3021,3149,3212,3343,3489,3557,3658,3726]},
@@ -115,7 +115,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-04-14","source":"http://o-site.spb.ru/_races/190414/140419_res.htm","local":"o-site.spb.ru/_races/190414/140419_res.htm","date_from":"запись","sha256":"5dab54a6c92730b0","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient. 2 этап, 22.12.2018. Протокол результатов.",
+{"date":"2019-04-14","source":"http://o-site.spb.ru/_races/190414/140419_res.htm","local":"o-site.spb.ru/_races/190414/140419_res.htm","date_from":"запись","sha256":"5dab54a6c92730b0","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient. 2 этап, 22.12.2018. Протокол результатов.",
 "classes":[
 {"name":"Multi_L","results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"ИНГРИЯ\" МБУ \"ВСШОР\"\"","bib":"203","status":"OK","place":1,"time":3741},

@@ -31,6 +31,18 @@ reskeep, дни трансляции orgeo, ручные файлы из externa
     ручной режим. Остальные старты записи делаются. Протоколы из разных файлов
     никогда не сливаются;
   * дни orgeo — разные старты, даже в одну дату (race: «день N»);
+  * сплиты, несколько ссылок на дату (решения Triton 18.12.2026):
+    - файлы, формат которых не разбирается (PDF, XLS, DOC, ZIP…), не в счёт;
+    - с o-site.spb.ru ровно один файл (остальные — reskeep, orgeo…) — берётся он;
+    - все файлы с одного сайта (не orgeo) — разные забеги одного дня (дети,
+      лабиринт…), race — имя файла; если у двух из них больше половины участников
+      общие (варианты одного протокола) — вручную;
+  * несколько файлов на старт с совершенно одинаковым протоколом (те же группы,
+    участники, времена, сплиты) — это один протокол: берётся один файл (прямой, а не
+    из архива; o-site.spb.ru; первый), остальные пропускаются с предупреждением в
+    логе. Пропущенные файлы записываются у старта в поле duplicates (local, sha256):
+    пока оба файла не менялись, второй заново не разбирается. Касается обеих секций
+    и файлов с разных сайтов; если протоколы различаются — как раньше (вручную);
   * ссылок несколько, а у какой-то дату старта не узнать — вся секция вручную;
   * одна ссылка — это один файл: два адреса с одинаковой копией (o-site и
     reskeep) — одна ссылка; JSON и выгрузка одного дня orgeo — тоже одна
@@ -256,7 +268,7 @@ FORMAT, VERSION = 'o-maps-results', 3
 # поправили разбор WinOrient — поднимите 'winorient', и заново разберутся только старты
 # из WinOrient. Правка общей части (проверка, вид JSON) — поднимите все.
 PARSER_VERSIONS = OrderedDict([
-    ('sfr', 2),             # SFR (HTML-таблицы, event centre)
+    ('sfr', 3),             # SFR (HTML-таблицы, event centre)
     ('sfr-text', 2),        # SFR текстом (<pre>, старые протоколы)
     ('winorient', 2),       # WinOrient (HTML, <pre>)
     ('sportorg', 2),        # SportOrg
@@ -492,6 +504,10 @@ def sfr_tables(text: str) -> List[Tuple[str, List[str], List[List[str]]]]:
             out.append((name, head, [[cell_text(c) for c in r.split('|')] for r in parts[2:]]))
         return out
     from bs4 import BeautifulSoup
+    # <nobr> и <b> в ячейках SFR не закрываются: html.parser держит их открытыми, и на
+    # больших протоколах разбор становится квадратичным (1,6 МБ — 20 с). Смысла в них нет
+    # <br> как «<br/>»: иначе bs4 ведёт список закрытых пустых тегов, и разбор тоже квадратичный
+    text = re.sub(r'<br\s*/?>', '<br/>', re.sub(r'</?(?:nobr|b)\s*>', '', text, flags=re.I), flags=re.I)
     soup = BeautifulSoup(text, 'html.parser')
     out = []
     tables = soup.find_all('table', class_='rezult')
@@ -561,9 +577,11 @@ def parse_sfr(text: str) -> Tuple[str, List[dict]]:
             controls.append(int(m.group(2)) if m.group(2) else None)
         if not ctrl_cols and not RES_MODE:
             continue                        # служебная таблица или группа без колонок КП
-        if len(coded) > 1:
-            raise Invalid(f'группа {cname}: у части КП в заголовке нет кода')
-        free = coded == {False}
+        # часть КП с кодом, часть без («#3 », в ячейке «2:15[87]»): дистанция с участком
+        # выбора (порядок там свой у каждого) — хранится как отметки [код, время] в порядке
+        # колонок: код из заголовка, а нет его — из ячейки
+        mixed = len(coded) > 1
+        free = coded == {False} or mixed
         col = {}
         for i, h in enumerate(head):
             low = h.lower().strip(' _')
@@ -639,10 +657,15 @@ def parse_sfr(text: str) -> Tuple[str, List[dict]]:
                     r[k] = int(v)
             if free:
                 punches = []
-                for i in ctrl_cols:
-                    m = SFR_FREE_CELL_RE.search(raw[i] if i < len(raw) else '')
+                for i, code in zip(ctrl_cols, controls):
+                    cell = raw[i] if i < len(raw) else ''
+                    m = SFR_FREE_CELL_RE.search(cell)
                     if m:
                         punches.append([int(m.group(2)), seconds(m.group(1))])
+                    elif code is not None:          # участок с заданным порядком
+                        m = re.match(r'(\d{1,4}:\d{2}(?::\d{2})?)', cell.split('\n')[0])
+                        if m:
+                            punches.append([code, seconds(m.group(1))])
                 r['punches'] = punches
             else:
                 splits = []
@@ -2404,8 +2427,9 @@ class Item:
                          'starters': s, 'finishers': fin, 'invalid': invalid_count(self.st)}
             if self.st.get('date_from') not in (None, 'запись'):
                 d['info']['date_from'] = self.st['date_from']
-        if self.rows and self.state not in ('auto', 'manual'):
-            d['rows'] = [{'k': row_key(r), 'kind': r.get('kind')} for r in self.rows]
+        if self.rows:               # l — local: по нему ручной режим находит файл однозначно
+            d['rows'] = [{k: v for k, v in (('k', row_key(r)), ('l', r.get('local')), ('kind', r.get('kind'))) if v}
+                         for r in self.rows]
         return d
 
 
@@ -2428,17 +2452,119 @@ def section_state(items: List[dict]) -> str:
     return next(s for s in PROBLEM_ORDER if s in states)
 
 
+# Несколько файлов сплитов на старт, и ровно один из них с o-site.spb.ru (остальные —
+# reskeep, orgeo и т.п.): берётся файл o-site (решение Triton 18.12.2026). Сайт — по адресу
+# ссылки, а без адреса — по пути копии.
+PREFER_SPLIT = 'o-site.spb.ru'
+
+
+def link_site(row: dict) -> str:
+    u = row.get('url') or ''
+    host = (urllib.parse.urlsplit(u).hostname or '') if u else (row.get('local') or '').split('/')[0]
+    host = host.lower()
+    return host[4:] if host.startswith('www.') else host
+
+
+def preferred_split(lst: list):
+    """(строка, how) файла o-site, если на старт несколько файлов и с o-site ровно один; иначе None."""
+    ours = [x for x in lst if link_site(x[0]) == PREFER_SPLIT]
+    return ours[0] if len(lst) > 1 and len(ours) == 1 else None
+
+
+READABLE = ('html', 'text', 'rtf', 'xlsx')     # что вообще разбирается (по sniff); PDF, XLS, DOC, ZIP — нет
+
+
+def readable(P: Paths, row: dict) -> bool:
+    """Файл ссылки есть и его формат разбирается (без разбора — только по сигнатуре)."""
+    path = P.local(row)
+    if path is None:
+        return False
+    try:
+        with open(path, 'rb') as fh:
+            data = fh.read(8192)
+            if data[:2] == b'PK':
+                data += fh.read()
+    except OSError:
+        return False
+    return sniff(data) in READABLE
+
+
+def race_names(rows: List[dict]) -> List[str]:
+    """Названия забегов по именам файлов (без расширения); одинаковые — с номером."""
+    out: List[str] = []
+    for i, r in enumerate(rows, 1):
+        nm = posixpath.splitext(posixpath.basename(r.get('local') or row_key(r)))[0] or 'забег %d' % i
+        out.append(nm if nm not in out else '%s (%d)' % (nm, i))
+    return out
+
+
+def people_set(st: dict) -> set:
+    return {' '.join(sorted((r.get('name') or ' '.join(x for x in (r.get('last'), r.get('first')) if x)).lower().split()))
+            for c in st.get('classes') or [] for r in c['results']} - {''}
+
+
+def same_people(sts: List[dict]) -> Optional[Tuple[int, int, str]]:
+    """Первая пара стартов, у которых больше половины участников общие (от меньшего):
+    (i, j, «общих участников N%»), иначе None."""
+    sets = [people_set(s) for s in sts]
+    for i in range(len(sets)):
+        for j in range(i + 1, len(sets)):
+            a, b = sets[i], sets[j]
+            if a and b and len(a & b) > 0.5 * min(len(a), len(b)):
+                return i, j, 'общих участников %d%%' % (100 * len(a & b) // min(len(a), len(b)))
+    return None
+
+
+def same_protocol(sts: List[dict]) -> Optional[Tuple[dict, dict]]:
+    """Первая пара стартов с совершенно одинаковым протоколом (те же группы, дистанции,
+    участники, времена и сплиты; порядок групп не важен): (лишний, оставляемый). Оставляется прямой файл, а не копия
+    из архива, затем файл o-site.spb.ru, затем первый по порядку."""
+    # группы — в порядке файла; порядок групп не важен, поэтому сравниваются отсортированные
+    keys = [json.dumps(sorted(json.dumps(c, ensure_ascii=False, sort_keys=True) for c in s.get('classes') or []),
+                       ensure_ascii=False) for s in sts]
+    for i in range(len(sts)):
+        for j in range(i + 1, len(sts)):
+            if sts[i].get('classes') and keys[i] == keys[j]:
+                a, b = sts[i], sts[j]
+                rank = lambda x: (from_archive(x), link_site({'url': x.get('source'), 'local': x.get('local')})  # noqa: E731
+                                  != PREFER_SPLIT)
+                return (b, a) if rank(a) <= rank(b) else (a, b)
+    return None
+
+
+def dup_note(e: dict) -> str:
+    """Пометка в отчёте о пропущенном файле (элемент поля duplicates старта)."""
+    if e.get('archive'):
+        return 'та же копия в архиве %s пропущена' % src_name(e)
+    return 'такой же протокол в %s — пропущен' % src_name(e)
+
+
+def src_name(st: dict) -> str:
+    """Короткое имя файла старта: из адреса, иначе из копии."""
+    return posixpath.basename(urllib.parse.urlsplit(st.get('source') or '').path or st.get('local') or '') \
+        or st.get('local') or '?'
+
+
+ARCHIVE_RE = re.compile(r'\.(zip|rar|7z)(?:$|[?#])', re.I)
+
+
+def from_archive(st: dict) -> bool:
+    """Старт сделан из файла, распакованного из архива (адрес ссылки — архив)."""
+    return bool(ARCHIVE_RE.search(st.get('source') or '')) or '.unpacked/' in (st.get('local') or '')
+
+
 def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, child_files: Dict[str, str],
                  log: List[str], collect: Optional[list] = None, keep_invalid: bool = False) -> Tuple[list, List[Item]]:
     """Автоматический режим для секции f записи: (новый список стартов, строки отчёта).
     Старт — день или забег. На старт ровно одна ссылка — конвертируется; на одну дату
     несколько ссылок (предварительные и окончательные, разные сервисы, пролог и финал) —
-    вручную. Дни orgeo — разные старты, даже в одну дату (номер дня). Если ссылок
+    вручную (кроме сплитов, где файл o-site.spb.ru ровно один, — берётся он). Дни orgeo — разные старты, даже в одну дату (номер дня). Если ссылок
     несколько, а у какой-то дату не узнать — вся секция вручную. Ручные старты не трогаются.
     collect — список: только собрать файлы, которые надо разобрать, [(путь, секция)]."""
     old = list(old or [])
     manual = [s for s in old if s.get('manual')]
-    autos = [s for s in old if not s.get('manual')]
+    manual_dates0 = {s.get('date') for s in manual}
+    autos = [s for s in old if not s.get('manual') and s.get('date') not in manual_dates0]
     items: List[Item] = [Item('manual', start_label(s), st=s) for s in manual]
     manual_dates = {s.get('date') for s in manual}
     rows = []
@@ -2463,22 +2589,85 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
         groups = OrderedDict()
     # дни orgeo в одну дату — разные старты (номер дня); с чужим файлом в ту же дату — вручную
     plan: Dict[Tuple[Optional[str], Optional[str]], Tuple[dict, str]] = OrderedDict()
+    notes: Dict[Tuple[Optional[str], Optional[str]], str] = {}
+    race_groups: List[Tuple[Optional[str], List[str], List[dict], str]] = []
     for (d, _), lst in groups.items():
         if d in manual_dates:
             continue                        # старты этой даты сделаны вручную
+        skipped = []
+        if f == 'split' and len(lst) > 1:   # сплиты: файлы форматов, которые не разбираются, не в счёт
+            ok = [x for x in lst if readable(P, x[0])]
+            if ok:
+                skipped = [x[0] for x in lst if x not in ok]
+                lst = ok
+        skip_note = ('пропущены (формат не разбирается): %s' % ', '.join(
+            posixpath.basename(r.get('local') or row_key(r)) for r in skipped)) if skipped else ''
         og = [x for x in lst if x[0].get('source') == 'orgeo' and x[0].get('day') is not None]
+        pref = preferred_split(lst) if f == 'split' else None
+        sites = {link_site(x[0]) for x in lst}
         if len(lst) == 1:
             plan[(d, None)] = lst[0]
+            if skip_note:
+                notes[(d, None)] = skip_note
+        elif pref is not None:
+            plan[(d, None)] = pref
+            notes[(d, None)] = '; '.join(x for x in ('взят файл %s (есть и %s)' % (PREFER_SPLIT, ', '.join(
+                sorted({link_site(x[0]) for x in lst if x is not pref}))), skip_note) if x)
         elif len(og) == len(lst) and len({x[0].get('day') for x in og}) == len(og):
             for x in og:
                 plan[(d, 'день %s' % x[0]['day'])] = x
+        elif f == 'split' and not og and len(sites) == 1:
+            # несколько файлов сплитов с одного сайта в один день — разные забеги (дети,
+            # лабиринт, ветераны…); название забега — имя файла. Если у файлов окажутся
+            # одни и те же участники (два варианта одного протокола) — вручную (same_people)
+            names = race_names([x[0] for x in lst])
+            for x, nm in zip(lst, names):
+                plan[(d, nm)] = x
+                notes[(d, nm)] = '; '.join(y for y in ('забег %d из %d (файлы с одного сайта)' % (
+                    names.index(nm) + 1, len(lst)), skip_note) if y)
+            race_groups.append((d, names, [x[0] for x in lst], 'site'))
+        elif all(readable(P, x[0]) for x in lst):
+            # несколько файлов на старт: разбираются все — если протоколы совершенно одинаковые,
+            # это один протокол (берётся один файл); иначе — вручную (см. проверку ниже)
+            names = race_names([x[0] for x in lst])
+            for x, nm in zip(lst, names):
+                plan[(d, nm)] = x
+                if skip_note:
+                    notes[(d, nm)] = skip_note
+            race_groups.append((d, names, [x[0] for x in lst], 'many'))
         else:
             items.append(Item('many', d or 'без даты', 'ссылок на старт %d' % len(lst), rows=[x[0] for x in lst]))
     keep: List[dict] = []
     done_ids = set()
+
+    def prev_of(d: Optional[str], race: Optional[str], row: dict) -> Optional[dict]:
+        return next((s for s in autos if start_id(s) == (d, race)), None) or \
+            next((s for s in autos if s.get('date') == d and s.get('local') and s.get('local') == row.get('local')), None)
+
+    def fresh(prev: Optional[dict], row: dict, sha: str) -> bool:
+        return prev is not None and (prev.get('local') == row.get('local') or prev.get('source') == row.get('url')) \
+            and prev.get('sha256') == sha and up_to_date(prev)
+    # файлы, которые в прошлый раз оказались копией другого (поле duplicates у старта): если оба
+    # файла не менялись, второй не разбирается заново
+    known_dup: Dict[Tuple[Optional[str], Optional[str]], dict] = {}
+    for (d, race), (row, how) in plan.items():
+        path = P.local(row)
+        if path is None or not row.get('local'):
+            continue
+        sha = file_sha(path)
+        for s in autos:
+            if s.get('date') == d and any(e.get('local') == row['local'] and e.get('sha256') == sha
+                                          for e in s.get('duplicates') or []):
+                srow = next((r for r, _ in plan.values() if r.get('local') == s.get('local')), None)
+                spath = P.local(srow) if srow is not None else None
+                if spath is not None and fresh(s, srow, file_sha(spath)):
+                    known_dup[(d, race)] = s
     for (d, race), (row, how) in plan.items():
         label = start_label({'date': d, 'race': race})
-        prev = next((s for s in autos if start_id(s) == (d, race)), None)
+        if (d, race) in known_dup:
+            done_ids.add((d, race))
+            continue
+        prev = prev_of(d, race, row)
         path = P.local(row)
         if path is None:
             items.append(Item('nofile', label, row.get('kind') or ('копии нет' if not row.get('local')
@@ -2488,11 +2677,10 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
                 done_ids.add(start_id(prev))
             continue
         sha = file_sha(path)
-        same_src = prev is not None and (prev.get('local') == row.get('local') or prev.get('source') == row.get('url'))
-        if same_src and prev.get('sha256') == sha and up_to_date(prev):
+        if fresh(prev, row, sha):
             keep.append(prev)
             done_ids.add(start_id(prev))
-            items.append(Item('auto', label, st=prev, rows=[row]))
+            items.append(Item('auto', label, notes.get((d, race), ''), st=prev, rows=[row]))
             continue
         if collect is not None:
             if (sha, f) not in CACHE:
@@ -2516,12 +2704,102 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
             continue
         keep.append(st)
         done_ids.add(start_id(st))
-        items.append(Item('auto', label, ('замечаний: %d, например: %s' % (len(problems), problems[0]))
-                          if problems else '', st, [row]))
+        items.append(Item('auto', label, '; '.join(x for x in (notes.get((d, race), ''), (
+            'замечаний: %d, например: %s' % (len(problems), problems[0])) if problems else '') if x), st, [row]))
+    # несколько файлов на одну дату (с одного сайта — забеги; с разных — кандидаты):
+    #  * совершенно одинаковые протоколы — один протокол: лишний файл пропускается, предупреждение;
+    #  * копия из архива с теми же участниками, что и прямой файл, — пропускается;
+    #  * с одного сайта, но участники одни и те же (варианты одного протокола) — вручную;
+    #  * с разных сайтов — один старт, только если все файлы оказались одним протоколом.
+    for d, names, grows, kind in race_groups:
+        locs = [r.get('local') for r in grows]
+        known = [(nm, known_dup[(d, nm)]) for nm in names if (d, nm) in known_dup]
+        for _, owner in known:              # прежние копии: пометки как в прошлый раз
+            for it in items:
+                if it.state == 'auto' and it.st is owner:
+                    for e in owner.get('duplicates') or []:
+                        why = dup_note(e)
+                        if why not in it.text:
+                            it.text = '; '.join(x for x in (it.text, why) if x)
+
+        def started() -> List[dict]:
+            return [x for x in keep if x.get('date') == d and x.get('local') in locs]
+
+        def drop(gone: dict, other: dict, why: str) -> None:
+            nonlocal keep, items
+            e = OrderedDict((k, gone[k]) for k in ('source', 'local', 'sha256') if gone.get(k))
+            if why.startswith('та же копия'):
+                e['archive'] = True
+            other['duplicates'] = [x for x in other.get('duplicates') or [] if x.get('local') != e.get('local')] + [e]
+            keep = [x for x in keep if x is not gone]
+            items = [it for it in items if not (it.state == 'auto' and it.st is gone)]
+            for it in items:
+                if it.state == 'auto' and it.st is other:
+                    it.text = '; '.join(x for x in (it.text, why) if x)
+        own = {x.get('local') for x in started()}
+        for x in started():                 # копии, которых больше нет или которые стали своим стартом
+            dl = [e for e in x.get('duplicates') or [] if e.get('local') in locs and e.get('local') not in own]
+            if dl:
+                x['duplicates'] = dl
+            else:
+                x.pop('duplicates', None)
+        dropped = 0
+        while True:                         # одинаковые протоколы
+            sts = started()
+            pair = same_protocol(sts)
+            if pair is None:
+                break
+            gone, other = pair
+            nm = src_name(gone)
+            drop(gone, other, dup_note({'source': gone.get('source'), 'local': gone.get('local')}))
+            log.append('предупреждение: %s %s — файлы %s и %s одинаковые, взят %s' % (
+                f, d or 'без даты', src_name(other), nm, src_name(other)))
+            dropped += 1
+        dup = None
+        if kind == 'site':
+            while True:
+                sts = started()
+                dup = same_people(sts)
+                if dup is None:
+                    break
+                pair2 = (sts[dup[0]], sts[dup[1]])
+                arch = [x for x in pair2 if from_archive(x)]
+                if len(arch) != 1:
+                    break
+                drop(arch[0], pair2[0] if pair2[1] is arch[0] else pair2[1],
+                     dup_note({'source': arch[0].get('source'), 'local': arch[0].get('local'), 'archive': True}))
+                dropped += 1
+            ok = dup is None
+        else:                               # с разных сайтов: все файлы — один протокол
+            ok = len(started()) == 1 and dropped + len(known) == len(grows) - 1
+        if ok:
+            sts = started()
+            if len(sts) == 1:               # остался один файл: это старт дня, а не забег
+                if sts[0].get('race') in names:
+                    sts[0].pop('race')
+                for it in items:
+                    if it.st is sts[0]:
+                        it.label = start_label(sts[0])
+                        it.text = re.sub(r'забег \d+ из \d+ \(файлы с одного сайта\)(; )?', '', it.text)
+            continue
+        ids = {(d, nm) for nm in names}
+        keep = [x for x in keep if not (x.get('date') == d and x.get('local') in locs)]
+        done_ids -= ids
+        items = [it for it in items if not (it.state in ('auto', 'fail', 'nofile') and it.rows
+                                            and it.rows[0].get('local') in locs)]
+        if kind == 'site':
+            items.append(Item('many', d or 'без даты', 'файлов %d с одного сайта, но участники одни и те же (%s) — '
+                              'похоже на варианты одного протокола' % (len(grows), dup[2]), rows=grows))
+        else:
+            items.append(Item('many', d or 'без даты', 'ссылок на старт %d' % len(grows), rows=grows))
+    planned = {r.get('local') for r, _ in plan.values() if r.get('local')}
     # прежние автоматические старты, которых в плане нет
     for s in autos:
         if start_id(s) in done_ids:
             continue
+        if s.get('local') in planned and any(k[0] == s.get('date') for k in plan) \
+                and not any(start_id(x) == start_id(s) for x in keep):
+            continue                        # тот же файл теперь — старт с другим названием (забег)
         if any(s.get('local') and s.get('local') == r.get('local') or s.get('source') and s.get('source') == r.get('url')
                for r in rows):
             keep.append(s)                  # ссылка на месте (старт стал «вручную» — JSON прежний)
@@ -2617,9 +2895,14 @@ def manual(P: Paths, a, records: dict, cal) -> Optional[dict]:
             try:
                 st, problems = make_start(fpath, row, f, True, date, race, keep=a.keep_invalid)
             except (Unsupported, Invalid) as e:
-                raise SystemExit('%s: %s — не разобран: %s' % (rid, row_key(row), e))
+                raise SystemExit('%s: %s%s — не разобран: %s' % (
+                    rid, row_key(row), ' (копия %s)' % row['local'] if row.get('local') and row.get('local') != row_key(row)
+                    else '', e))
+            # ручной старт заменяет старт с той же датой и названием и все автоматические
+            # старты этой даты (дата теперь — за ручным режимом)
             starts = [s for s in starts if start_id(s) != start_id(st)
-                      and not (race is None and not s.get('race') and s.get('date') == date)] + [st]
+                      and not (race is None and not s.get('race') and s.get('date') == date)
+                      and not (not s.get('manual') and s.get('date') == date)] + [st]
             print('%s: %s %s <- %s (%s, групп %d, участников %d%s)' % (
                 rid, f, start_label(st), row_key(row), st['software'], len(st['classes']), people(st),
                 ', замечаний %d' % len(problems) if problems else ''))
@@ -3420,13 +3703,15 @@ table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 6px;verti
 #ctl{margin:8px 0}#ctl label{margin-left:8px}#leg{margin:6px 0 10px}.lg{display:inline-block;margin:0 12px 4px 0;cursor:pointer;user-select:none}
 .lg i{display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-1px;border-radius:2px}
 .lg.off{opacity:.35;text-decoration:line-through}
-.yr{display:flex;align-items:flex-start;margin:2px 0}.yh{width:150px;flex:none;font-size:12px}
-.yh span{color:#888}.bar{display:flex;height:6px;margin-top:2px;width:140px;background:#f4f4f4}.bar i{display:block;height:6px}
-.cells{display:flex;flex-wrap:wrap;gap:2px}.c{display:block;width:10px;height:10px;border-radius:2px;cursor:pointer}
+.yr{display:flex;align-items:flex-start;margin:2px 0}
+.yh{width:200px;flex:none;font-size:12px;line-height:18px;display:flex;align-items:center}.yl{width:76px;flex:none}
+.yh span{color:#888}.bar{display:flex;height:6px;width:110px;background:#f4f4f4}.bar i{display:block;height:6px}
+.cells{display:flex;flex-wrap:wrap;gap:2px;padding-top:4px;margin-left:6px}.c{display:block;width:10px;height:10px;border-radius:2px;cursor:pointer}
 .c:hover{outline:2px solid #000}.c-none{background:#e8e8e8}
 dialog{max-width:760px;width:90vw;border:1px solid #888;border-radius:6px;padding:14px 18px}
 dialog::backdrop{background:rgba(0,0,0,.35)}
 dialog h2{margin:0 0 2px;font-size:18px}dialog h3{margin:12px 0 4px;font-size:15px}
+.cp{font-size:12px;padding:0 4px;margin-left:4px;cursor:pointer;border:1px solid #bbb;border-radius:3px;background:#f6f6f6}
 #dx{float:right;font-size:20px;border:none;background:none;cursor:pointer;line-height:1}
 .cat{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
 @@CSSCATS@@
@@ -3490,26 +3775,39 @@ function draw(){
   var rs=by[y],c={};rs.forEach(function(r){c[r[4]]=(c[r[4]]||0)+1});
   var bar='';CATS.forEach(function(k){if(c[k[0]])bar+='<i class="c-'+k[0]+'" style="width:'+(100*c[k[0]]/rs.length)+'%" title="'+k[1]+': '+c[k[0]]+'"></i>'});
   var cells='';rs.forEach(function(r){cells+='<a class="c c-'+r[4]+'" data-id="'+e(r[0])+'" title="'+e(r[0]+'  '+r[1]+(r[2]&&r[2]!==r[1]?' … '+r[2]:'')+'\n'+r[3]+'\n'+title[r[4]])+'"></a>'});
-  html+='<div class="yr"><div class="yh"><b>'+y+'</b> <span>'+rs.length+'</span><div class="bar">'+bar+'</div></div><div class="cells">'+cells+'</div></div>'});
+  html+='<div class="yr"><div class="yh"><div class="yl"><b>'+y+'</b> <span>'+rs.length+'</span></div><div class="bar">'+bar+'</div></div><div class="cells">'+cells+'</div></div>'});
  document.getElementById('map').innerHTML=html}
-function items(list){
+function cmd(id,f,it,r){var spec=r.l||r.k||'';
+ if(it.label&&/^\d{4}-\d\d-\d\d/.test(it.label))spec+='@'+it.label;
+ return 'python tools/convert_results.py --id '+id+' --'+f+' "'+spec.replace(/"/g,'\\"')+'"'}
+function copyText(t,btn){var was=btn.textContent;function ok(){btn.textContent='✓';setTimeout(function(){btn.textContent=was},1500)}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,function(){old(t)});else old(t);
+ function old(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();
+  try{document.execCommand('copy');ok()}catch(e){prompt('Скопируйте команду:',t)}document.body.removeChild(a)}}
+function items(list,id,f){
  if(!list||!list.length||list.every(function(i){return i.state==='none'}))return '<span class="st none">'+e(ST.none)+'</span>';
  return list.map(function(it){
   var s='<div class="it"><span class="st '+it.state+'">'+e(ST[it.state]||it.state)+'</span>'+(it.label?' <b>'+e(it.label)+'</b>':'');
-  var f=it.info;
-  if(f)s+='<div class="sec">'+e(f.software)+' · групп '+(f.groups||0)+' · стартовало '+(f.starters||0)+' · с результатом '+(f.finishers||0)
-   +(f.invalid?' · <b>invalid '+f.invalid+'</b>':'')+(f.date_from?' · дата: '+e(f.date_from):'')+'</div>';
+  var nf=it.info;
+  if(nf)s+='<div class="sec">'+e(nf.software)+' · групп '+(nf.groups||0)+' · стартовало '+(nf.starters||0)+' · с результатом '+(nf.finishers||0)
+   +(nf.invalid?' · <b>invalid '+nf.invalid+'</b>':'')+(nf.date_from?' · дата: '+e(nf.date_from):'')+'</div>';
   if(it.text)s+='<div class="why">'+e(it.text)+'</div>';
   if(it.rows&&it.rows.length)s+='<ul>'+it.rows.map(function(r){var k=r.k||'',l=e(k.length<90?k:'…'+k.slice(-87));
-   return '<li>'+(/^http/.test(k)?'<a href="'+e(k)+'" target="_blank">'+l+'</a>':l)+(r.kind?' <i>('+e(r.kind)+')</i>':'')+'</li>'}).join('')+'</ul>';
+   var c=cmd(id,f,it,r);
+   if(r.l&&/\.(zip|rar|7z)([?#]|$)/i.test(k))l+=' → '+e(r.l.split('/').pop());
+   return '<li>'+(/^http/.test(k)?'<a href="'+e(k)+'" target="_blank">'+l+'</a>':l)+(r.kind?' <i>('+e(r.kind)+')</i>':'')
+    +' <button class="cp" title="Скопировать команду ручного режима:\n'+e(c)+'" data-c="'+e(c)+'">⧉ вручную</button></li>'}).join('')+'</ul>';
   return s+'</div>'}).join('')}
 function show(id){var r=byId[id];if(!r)return;
  var s='<h2>'+e(r[3]||r[0])+'</h2><div class="sec">'+e(r[0])+' · '+e(r[1])+(r[2]&&r[2]!==r[1]?' … '+e(r[2]):'')+'</div>'
   +'<p><span class="cat c-'+r[4]+'"></span>'+e(title[r[4]])+(r[6]?' · <code>'+e(r[6])+'</code>':'')+'</p>';
  if(!r[5])s+='<p class="sec">'+(r[4]==='none'?'В records.json у записи нет ссылок на протоколы.':'Запись ещё не обрабатывалась.')+'</p>';
- else Object.keys(SEC).forEach(function(f){s+='<h3>'+e(SEC[f])+'</h3>'+items(r[5][f])});
+ else Object.keys(SEC).forEach(function(f){var base='python tools/convert_results.py --id '+r[0]+' --'+f+' ';
+  s+='<h3>'+e(SEC[f])+' <button class="cp" title="Скопировать команду: секцию — снова в автоматический режим (ручные старты секции убираются)\n'+e(base+'auto')+'" data-c="'+e(base+'auto')+'">⧉ авто</button>'
+   +' <button class="cp" title="Скопировать команду: убрать секцию из JSON\n'+e(base+'-')+'" data-c="'+e(base+'-')+'">⧉ убрать</button></h3>'+items(r[5][f],r[0],f)});
  document.getElementById('db').innerHTML=s;var d=document.getElementById('dlg');
  if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','')}
+document.getElementById('db').addEventListener('click',function(ev){var b=ev.target.closest('.cp');if(b)copyText(b.dataset.c,b)});
 document.getElementById('dx').addEventListener('click',function(){document.getElementById('dlg').close()});
 document.getElementById('dlg').addEventListener('click',function(ev){if(ev.target===this)this.close()});
 document.getElementById('leg').addEventListener('click',function(ev){var t=ev.target.closest('.lg');if(!t)return;

@@ -6,7 +6,7 @@
 "endDate":"2017-05-14",
 "name":"Чемпионат и Первенство ЛО",
 "split":[
-{"date":"2017-05-13","source":"https://o-site.spb.ru/_races/17042901/170513_split.htm","local":"o-site.spb.ru/_races/17042901/170513_split.htm","date_from":"имя файла","sha256":"fea200105e534d98","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство ЛО. Общий старт, 13.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-13","source":"https://o-site.spb.ru/_races/17042901/170513_split.htm","local":"o-site.spb.ru/_races/17042901/170513_split.htm","date_from":"имя файла","sha256":"fea200105e534d98","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство ЛО. Общий старт, 13.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[41,42,43,44,45,58,200],"results":[
 {"last":"Юсупова","first":"Анастасия","year":2007,"team":"Кузьмолово","bib":"614","rank":"1ю","status":"OK","place":1,"time":1591,"splits":[615,754,972,1134,1382,1511,1581]},
@@ -501,7 +501,7 @@
 {"last":"Хасанов","first":"Никита","year":1998,"team":"МВАА-Спец.Ф.","bib":"927","status":"MP"}
 ]}
 ]},
-{"date":"2017-05-14","source":"https://o-site.spb.ru/_races/17042901/170514_split.htm","local":"o-site.spb.ru/_races/17042901/170514_split.htm","date_from":"имя файла","sha256":"031afe279b83286b","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство ЛО. кросс, 14.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-14","source":"https://o-site.spb.ru/_races/17042901/170514_split.htm","local":"o-site.spb.ru/_races/17042901/170514_split.htm","date_from":"имя файла","sha256":"031afe279b83286b","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство ЛО. кросс, 14.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,39,35,200],"results":[
 {"last":"Юсупова","first":"Анастасия","year":2007,"team":"Кузьмолово","bib":"614","rank":"1ю","status":"OK","place":1,"time":1189,"splits":[188,385,626,858,1010,1178]},

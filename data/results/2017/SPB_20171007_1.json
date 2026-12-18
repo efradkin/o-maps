@@ -5,7 +5,7 @@
 "date":"2017-10-07",
 "name":"Парковый спринт Золотая Осень",
 "split":[
-{"date":"2017-10-07","source":"https://o-site.spb.ru/_races/171007kr/171007_split.htm","local":"o-site.spb.ru/_races/171007kr/171007_split.htm","date_from":"запись","sha256":"8657d9ec7ce0a033","parser":"sfr","converter":2,"software":"SFR","title":"Соревнвания по спортивному ориентированию - Золотая осень. кросс - спринт ( номер код 0830011811R), 07.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-07","source":"https://o-site.spb.ru/_races/171007kr/171007_split.htm","local":"o-site.spb.ru/_races/171007kr/171007_split.htm","date_from":"запись","sha256":"8657d9ec7ce0a033","parser":"sfr","converter":3,"software":"SFR","title":"Соревнвания по спортивному ориентированию - Золотая осень. кросс - спринт ( номер код 0830011811R), 07.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,38,43,39,40,37,44],"results":[
 {"last":"АРТАМОШИНА","first":"ВИКТОРИЯ","team":"Калинка","bib":"10","status":"OK","place":1,"time":557,"splits":[99,207,250,391,441,498,534]},
@@ -223,7 +223,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-10-07","source":"https://o-site.spb.ru/_races/171007kr/171007_res.htm","local":"o-site.spb.ru/_races/171007kr/171007_res.htm","date_from":"запись","sha256":"7530381f2fcec6b7","parser":"sfr","converter":2,"software":"SFR","title":"Соревнвания по спортивному ориентированию - Золотая осень. кросс - спринт ( номер код 0830011811R), 07.10.2017. Протокол результатов.",
+{"date":"2017-10-07","source":"https://o-site.spb.ru/_races/171007kr/171007_res.htm","local":"o-site.spb.ru/_races/171007kr/171007_res.htm","date_from":"запись","sha256":"7530381f2fcec6b7","parser":"sfr","converter":3,"software":"SFR","title":"Соревнвания по спортивному ориентированию - Золотая осень. кросс - спринт ( номер код 0830011811R), 07.10.2017. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"АРТАМОШИНА","first":"ВИКТОРИЯ","team":"Калинка","bib":"10","status":"OK","place":1,"time":557},

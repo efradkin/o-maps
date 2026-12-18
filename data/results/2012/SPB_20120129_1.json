@@ -5,7 +5,7 @@
 "date":"2012-01-29",
 "name":"Пер-во СПб среди обучающихся по лыжному ориентированию",
 "split":[
-{"date":"2012-01-29","source":"https://o-site.spb.ru/_races/120129/120129_split.htm","local":"o-site.spb.ru/_races/120129/120129_split.htm","date_from":"запись","sha256":"3668a211e8b79f5d","parser":"sfr","converter":2,"software":"SFR","title":"Первенство Санкт-Петербурга среди учащихся. пос.Кузьмолово, 29.01.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-01-29","source":"https://o-site.spb.ru/_races/120129/120129_split.htm","local":"o-site.spb.ru/_races/120129/120129_split.htm","date_from":"запись","sha256":"3668a211e8b79f5d","parser":"sfr","converter":3,"software":"SFR","title":"Первенство Санкт-Петербурга среди учащихся. пос.Кузьмолово, 29.01.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[31,33,34,36,37,100],"results":[
 {"last":"ЧЕРНЫШЕВ","first":"ГЕОРГИЙ","team":"калинка-Б","bib":"333","status":"OK","place":1,"time":905,"splits":[130,360,462,535,845,883]},

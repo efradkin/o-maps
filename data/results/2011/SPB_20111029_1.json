@@ -5,7 +5,7 @@
 "date":"2011-10-29",
 "name":"Первенство СПб среди ветеранов",
 "split":[
-{"date":"2011-10-29","source":"https://o-site.spb.ru/_races/111029_Az/111029_split.htm","local":"o-site.spb.ru/_races/111029_Az/111029_split.htm","date_from":"запись","sha256":"056133fcb8c30cc6","parser":"sfr","converter":2,"software":"SFR","title":"Первенство СПб среди ветеранов. Средняя дист., SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М80 Ж75 М75 Ж70 М70 М65 Ж60 М60 Ж55 М55 Ж50 М50 Ж45 М45 Ж40 М40 Ж35 М35 Ф_Дл Ф_Ср Ф_К М21 Ж21 М14 Ж14 М10 Ж10 ДТР М80",
+{"date":"2011-10-29","source":"https://o-site.spb.ru/_races/111029_Az/111029_split.htm","local":"o-site.spb.ru/_races/111029_Az/111029_split.htm","date_from":"запись","sha256":"056133fcb8c30cc6","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПб среди ветеранов. Средняя дист., SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М80 Ж75 М75 Ж70 М70 М65 Ж60 М60 Ж55 М55 Ж50 М50 Ж45 М45 Ж40 М40 Ж35 М35 Ф_Дл Ф_Ср Ф_К М21 Ж21 М14 Ж14 М10 Ж10 ДТР М80",
 "classes":[
 {"name":"М80","controls":[56,36,51,38,49,53,50,45,54,47,100],"results":[
 {"last":"ВИШНЯКОВ","first":"НИКОЛАЙ","team":"АЗИМУТ","bib":"223","status":"MP","splits":[218,897,1405,null,null,null,null,null,null,null,null]}
@@ -181,7 +181,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-10-29","source":"https://o-site.spb.ru/_races/111029_Az/111029_res.htm","local":"o-site.spb.ru/_races/111029_Az/111029_res.htm","date_from":"запись","sha256":"b7c78c2642c4d6e1","parser":"sfr","converter":2,"software":"SFR","title":"Первенство СПб среди ветеранов. Средняя дист., SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М80 Ж75 М75 Ж70 М70 М65 Ж60 М60 Ж55 М55 Ж50 М50 Ж45 М45 Ж40 М40 Ж35 М35 Ф_Дл Ф_Ср Ф_К М21 Ж21 М14 Ж14 М10 Ж10 ДТР М80",
+{"date":"2011-10-29","source":"https://o-site.spb.ru/_races/111029_Az/111029_res.htm","local":"o-site.spb.ru/_races/111029_Az/111029_res.htm","date_from":"запись","sha256":"b7c78c2642c4d6e1","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПб среди ветеранов. Средняя дист., SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М80 Ж75 М75 Ж70 М70 М65 Ж60 М60 Ж55 М55 Ж50 М50 Ж45 М45 Ж40 М40 Ж35 М35 Ф_Дл Ф_Ср Ф_К М21 Ж21 М14 Ж14 М10 Ж10 ДТР М80",
 "classes":[
 {"name":"М80","results":[
 {"last":"ВИШНЯКОВ","first":"НИКОЛАЙ","year":1927,"team":"АЗИМУТ","bib":"223","rank":"1р","status":"MP"}

@@ -5,7 +5,7 @@
 "date":"2015-10-18",
 "name":"Яркий Кубок 2015",
 "split":[
-{"date":"2015-10-18","source":"http://www.o-site.spb.ru/_races/2015CupYM/151018_split.htm","local":"o-site.spb.ru/_races/2015CupYM/151018_split.htm","date_from":"запись","sha256":"e1cf7ae633926b7c","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. финал, 22:25:55 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 Ж12 Ж14 Ж16 Ж18 Ж21А Ж21Б Ж40 Ж50 Ж60 Ж65 Ж75 М10 М12 М14 М16 М18 М21А М21Б М35 М40 М45 М50 М55 М60 М65 М70 М75 МЖ5 МЖ7 НОВ ФИТ-ПР ФИТ-СЛ Ж10",
+{"date":"2015-10-18","source":"http://www.o-site.spb.ru/_races/2015CupYM/151018_split.htm","local":"o-site.spb.ru/_races/2015CupYM/151018_split.htm","date_from":"запись","sha256":"e1cf7ae633926b7c","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. финал, 22:25:55 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 Ж12 Ж14 Ж16 Ж18 Ж21А Ж21Б Ж40 Ж50 Ж60 Ж65 Ж75 М10 М12 М14 М16 М18 М21А М21Б М35 М40 М45 М50 М55 М60 М65 М70 М75 МЖ5 МЖ7 НОВ ФИТ-ПР ФИТ-СЛ Ж10",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,38,100],"results":[
 {"last":"Куприенко","first":"Ульяна","team":"БелыеНочи-Всев.ДЮСШ","bib":"101","rank":"1ю","status":"OK","place":1,"time":1562,"splits":[79,262,401,539,678,867,1066,1311,1521]},

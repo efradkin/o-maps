@@ -5,7 +5,7 @@
 "date":"2013-11-24",
 "name":"Ориентир-НатАлка",
 "split":[
-{"date":"2013-11-24","source":"http://o-site.spb.ru/_races/130331_OR/131124_split.htm","local":"o-site.spb.ru/_races/130331_OR/131124_split.htm","date_from":"запись","sha256":"fd1118067de3c01f","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 23.11.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-11-24","source":"http://o-site.spb.ru/_races/130331_OR/131124_split.htm","local":"o-site.spb.ru/_races/130331_OR/131124_split.htm","date_from":"запись","sha256":"fd1118067de3c01f","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 23.11.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,42,33,34,54,49,39,45,36,37,48,100],"results":[
 {"last":"ФОМУШКИН","first":"РОМАН","team":"Веста СДЮСШОР2","bib":"408","status":"OK","place":1,"time":2273,"splits":[146,339,523,648,914,1215,1232,1468,1778,2031,2171,2263]},
@@ -374,7 +374,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-11-24","source":"http://o-site.spb.ru/_races/130331_OR/131124_res.htm","local":"o-site.spb.ru/_races/130331_OR/131124_res.htm","date_from":"запись","sha256":"7a26ef26b350d6d7","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 23.11.2013. Протокол результатов.",
+{"date":"2013-11-24","source":"http://o-site.spb.ru/_races/130331_OR/131124_res.htm","local":"o-site.spb.ru/_races/130331_OR/131124_res.htm","date_from":"запись","sha256":"7a26ef26b350d6d7","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 23.11.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ФОМУШКИН","first":"РОМАН","year":1984,"team":"Веста СДЮСШОР2","bib":"408","rank":"1р","status":"OK","place":1,"time":2273},

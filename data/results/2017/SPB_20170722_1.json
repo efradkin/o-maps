@@ -6,7 +6,7 @@
 "endDate":"2017-07-23",
 "name":"Летнее первенство Белых Ночей",
 "split":[
-{"date":"2017-07-22","source":"https://o-site.spb.ru/_races/17072223/170722_split.htm","local":"o-site.spb.ru/_races/17072223/170722_split.htm","date_from":"имя файла","sha256":"e624e2a0c8b51e57","parser":"sfr","converter":2,"software":"SFR","title":"Летнее первенство Белых Ночей. Кросс-классика_1, 22.07.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-07-22","source":"https://o-site.spb.ru/_races/17072223/170722_split.htm","local":"o-site.spb.ru/_races/17072223/170722_split.htm","date_from":"имя файла","sha256":"e624e2a0c8b51e57","parser":"sfr","converter":3,"software":"SFR","title":"Летнее первенство Белых Ночей. Кросс-классика_1, 22.07.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,35,36,34,100],"results":[
 {"last":"ИСАКОВ","first":"АНДРЕЙ","team":"Северный ветер Пушкин","bib":"112","status":"OK","place":1,"time":3143,"splits":[72,547,764,1088,1802,2228,3106]},
@@ -345,7 +345,7 @@
 {"last":"МУРАВНИК","first":"СЕМЕН","team":"Лемур","bib":"568","status":"MP","splits":[171,600,760,1000,null,null]}
 ]}
 ]},
-{"date":"2017-07-23","source":"https://o-site.spb.ru/_races/17072223/170723_split.htm","local":"o-site.spb.ru/_races/17072223/170723_split.htm","date_from":"имя файла","sha256":"49cf21ea1fa43222","parser":"sfr","converter":2,"software":"SFR","title":"Летнее первенство Белых Ночей. Кросс-классика_2, 23.07.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-07-23","source":"https://o-site.spb.ru/_races/17072223/170723_split.htm","local":"o-site.spb.ru/_races/17072223/170723_split.htm","date_from":"имя файла","sha256":"49cf21ea1fa43222","parser":"sfr","converter":3,"software":"SFR","title":"Летнее первенство Белых Ночей. Кросс-классика_2, 23.07.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"last":"НИКОЛЬСКИЙ","first":"ДЕНИС","team":"Балтийский Берег - ОЕ","bib":"113","status":"OK","place":1,"time":1351,"splits":[202,379,548,827,1136,1331]},

@@ -5,7 +5,7 @@
 "date":"2026-07-11",
 "name":"Dлительная серия #1",
 "split":[
-{"date":"2026-07-11","source":"https://reskeep.ru/event/download/results-file?id=905","local":"reskeep.ru/event/download/results-file_id-905.html","date_from":"запись","sha256":"5fde07591446b737","parser":"sfr","converter":2,"software":"SFR","title":"Dлительная серия, этап 1. Кросс - классика (0830021811Я), 11.07.2026. Промежуточные времена",
+{"date":"2026-07-11","source":"https://reskeep.ru/event/download/results-file?id=905","local":"reskeep.ru/event/download/results-file_id-905.html","date_from":"запись","sha256":"5fde07591446b737","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия, этап 1. Кросс - классика (0830021811Я), 11.07.2026. Промежуточные времена",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,46,42,43,44,45],"results":[
 {"name":"Александров Степан","year":2003,"team":"NORD WEST","bib":"1","status":"OK","place":1,"time":3164,"splits":[127,213,375,473,886,988,1224,1359,1548,1777,2146,null,2689,2849,3014,3108]},

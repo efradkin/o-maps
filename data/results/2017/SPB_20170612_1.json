@@ -5,7 +5,7 @@
 "date":"2017-06-12",
 "name":"Вело-О на Фестивале «Яркий Мир»",
 "split":[
-{"date":"2017-06-12","source":"http://o-site.spb.ru/_races/17061218/170612V_split.htm","local":"o-site.spb.ru/_races/17061218/170612V_split.htm","date_from":"запись","sha256":"d55236a0f5b18f68","parser":"sfr","converter":2,"software":"SFR","title":"Ч-т и П-во ЛО по Велоориентированию. гонка, 12.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-12","source":"http://o-site.spb.ru/_races/17061218/170612V_split.htm","local":"o-site.spb.ru/_races/17061218/170612V_split.htm","date_from":"запись","sha256":"d55236a0f5b18f68","parser":"sfr","converter":3,"software":"SFR","title":"Ч-т и П-во ЛО по Велоориентированию. гонка, 12.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ВК","controls":[44,32,45,39,41,40,43,46,200],"results":[
 {"last":"Макаров","first":"Дмитрий","year":1987,"team":"ВелоОхта","bib":"81","status":"OK","place":1,"time":3145,"splits":[588,918,1212,1509,1917,2152,2826,3010,3117]},

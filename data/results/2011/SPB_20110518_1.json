@@ -5,7 +5,7 @@
 "date":"2011-05-18",
 "name":"Летний кубок ОК Гольфстрим, 1 этап",
 "split":[
-{"date":"2011-05-18","source":"http://o-site.spb.ru/_races/110518_GS/110518_split.html","local":"o-site.spb.ru/_races/110518_GS/110518_split.html","date_from":"запись","sha256":"a12f0fd3ba7a1644","parser":"sfr","converter":2,"software":"SFR","title":"Летний кубок клуба \"Гольфстрим\" 2011. Спринт 25 мин, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж17 М17 Ж20 М20 Ж21 М21 Ж40 М40 Ж50 М50 Ж60 М60 ФИТНЕС Ж10",
+{"date":"2011-05-18","source":"http://o-site.spb.ru/_races/110518_GS/110518_split.html","local":"o-site.spb.ru/_races/110518_GS/110518_split.html","date_from":"запись","sha256":"a12f0fd3ba7a1644","parser":"sfr","converter":3,"software":"SFR","title":"Летний кубок клуба \"Гольфстрим\" 2011. Спринт 25 мин, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж17 М17 Ж20 М20 Ж21 М21 Ж40 М40 Ж50 М50 Ж60 М60 ФИТНЕС Ж10",
 "classes":[
 {"name":"Ж10","controls":[59,48,47,55,31,58,100],"results":[
 {"last":"БРУСОВА","first":"ЕЛЕНА","team":"Северный ветер","bib":"222","status":"OK","place":1,"time":1048,"splits":[84,269,432,675,820,899,1018]},
@@ -257,7 +257,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-05-18","source":"http://o-site.spb.ru/_races/110518_GS/110518_res.html","local":"o-site.spb.ru/_races/110518_GS/110518_res.html","date_from":"запись","sha256":"2361ee86cee7a06c","parser":"sfr","converter":2,"software":"SFR","title":"Летний кубок клуба \"Гольфстрим\" 2011. Спринт 25 мин, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж17 М17 Ж20 М20 Ж21 М21 Ж40 М40 Ж50 М50 Ж60 М60 ФИТНЕС Ж10",
+{"date":"2011-05-18","source":"http://o-site.spb.ru/_races/110518_GS/110518_res.html","local":"o-site.spb.ru/_races/110518_GS/110518_res.html","date_from":"запись","sha256":"2361ee86cee7a06c","parser":"sfr","converter":3,"software":"SFR","title":"Летний кубок клуба \"Гольфстрим\" 2011. Спринт 25 мин, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж17 М17 Ж20 М20 Ж21 М21 Ж40 М40 Ж50 М50 Ж60 М60 ФИТНЕС Ж10",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"БРУСОВА","first":"ЕЛЕНА","team":"Северный ветер","bib":"222","status":"OK","place":1,"time":1048},

@@ -5,7 +5,7 @@
 "date":"2016-04-09",
 "name":"Кубок Белых Ночей, 9 этап",
 "split":[
-{"date":"2016-04-09","source":"http://o-site.spb.ru/_races/151107wn/160409_split.htm","local":"o-site.spb.ru/_races/151107wn/160409_split.htm","date_from":"запись","sha256":"8e1f057a4d7cd99c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 9 этап. классика, 08:59:08 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельев МА",
+{"date":"2016-04-09","source":"http://o-site.spb.ru/_races/151107wn/160409_split.htm","local":"o-site.spb.ru/_races/151107wn/160409_split.htm","date_from":"запись","sha256":"8e1f057a4d7cd99c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 9 этап. классика, 08:59:08 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельев МА",
 "classes":[
 {"name":"МА","controls":[32,33,35,40,45,44,41,42,43,50,48,49,55,56,51,53,54,46,38,37,100],"results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"92","status":"OK","place":1,"time":2105,"splits":[70,122,254,375,434,536,625,704,822,956,1013,1051,1163,1209,1380,1543,1680,1825,1995,2034,2093]},

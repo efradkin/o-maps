@@ -5,7 +5,7 @@
 "date":"2018-11-03",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2018-11-03","source":"https://o-site.spb.ru/_races/181103/181103_splits.htm","local":"o-site.spb.ru/_races/181103/181103_splits.htm","date_from":"запись","sha256":"40afef324e8819c8","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam. Тренировка в Орехово, 03.11.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-11-03","source":"https://o-site.spb.ru/_races/181103/181103_splits.htm","local":"o-site.spb.ru/_races/181103/181103_splits.htm","date_from":"запись","sha256":"40afef324e8819c8","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка в Орехово, 03.11.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"MA","controls":[31,41,52,38,43,40,42,39,33,47,32,45,36,35,34,37,32,49,39,46],"results":[
 {"last":"КОЛТУНОВ","first":"ИГОРЬ","bib":"308","status":"OK","place":1,"time":4152,"splits":[297,613,646,965,1165,1256,1424,1518,1863,2019,2178,2276,2476,2731,2869,3056,3361,3569,3840,4046]},
@@ -112,7 +112,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-11-03","source":"https://o-site.spb.ru/_races/181103/181103_res.htm","local":"o-site.spb.ru/_races/181103/181103_res.htm","date_from":"запись","sha256":"edbb2d19ac407ef8","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam. Тренировка в Орехово, 03.11.2018. Протокол результатов.",
+{"date":"2018-11-03","source":"https://o-site.spb.ru/_races/181103/181103_res.htm","local":"o-site.spb.ru/_races/181103/181103_res.htm","date_from":"запись","sha256":"edbb2d19ac407ef8","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка в Орехово, 03.11.2018. Протокол результатов.",
 "classes":[
 {"name":"MA","results":[
 {"last":"КОЛТУНОВ","first":"ИГОРЬ","bib":"308","status":"OK","place":1,"time":4152},

@@ -6,7 +6,7 @@
 "endDate":"2013-05-05",
 "name":"Сосновоборские Дюны",
 "split":[
-{"date":"2013-05-04","source":"https://o-site.spb.ru/_races/13042021/130504_split.htm","local":"o-site.spb.ru/_races/13042021/130504_split.htm","date_from":"имя файла","sha256":"c34b765e4f01a0a3","parser":"sfr","converter":2,"software":"SFR","title":"\"Сосновоборские дюны\". спринт, 04.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-04","source":"https://o-site.spb.ru/_races/13042021/130504_split.htm","local":"o-site.spb.ru/_races/13042021/130504_split.htm","date_from":"имя файла","sha256":"c34b765e4f01a0a3","parser":"sfr","converter":3,"software":"SFR","title":"\"Сосновоборские дюны\". спринт, 04.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,38,250,40,41,42,43,57,250,59,62,63,70,74,76,100],"results":[
 {"last":"БАХАЕВ","first":"АЛЕКСЕЙ","team":"Ювента Кириченко","bib":"30","status":"OK","place":1,"time":859,"splits":[57,177,207,218,246,264,297,347,435,449,519,566,624,797,842,847]},
@@ -445,7 +445,7 @@
 {"last":"ПАСЕЧНИК","first":"КСЕНИЯ","team":"ИЖОРА","bib":"76","status":"MP","splits":[126,277,300,308,347,378,422,536,580,621,813,893,983,1086,null,1159]}
 ]}
 ]},
-{"date":"2013-05-05","source":"https://o-site.spb.ru/_races/13042021/130505_split.htm","local":"o-site.spb.ru/_races/13042021/130505_split.htm","date_from":"имя файла","sha256":"81fcde0ae5dc3538","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Ленинградской области \"Сосновобрские дюны\". классика, 05.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-05","source":"https://o-site.spb.ru/_races/13042021/130505_split.htm","local":"o-site.spb.ru/_races/13042021/130505_split.htm","date_from":"имя файла","sha256":"81fcde0ae5dc3538","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Ленинградской области \"Сосновобрские дюны\". классика, 05.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,63,43,102,46,47,53,71,70,69,90,100],"results":[
 {"last":"БАХАЕВ","first":"АЛЕКСЕЙ","team":"Ювента Кириченко","bib":"735","status":"OK","place":1,"time":1244,"splits":[34,181,284,403,487,591,826,990,1150,1173,1215,1228]},
@@ -1249,7 +1249,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-05-04","source":"https://o-site.spb.ru/_races/13042021/130504_res.htm","local":"o-site.spb.ru/_races/13042021/130504_res.htm","date_from":"имя файла","sha256":"ffa8985e51ae6e6d","parser":"sfr","converter":2,"software":"SFR","title":"\"Сосновоборские дюны\". спринт, 04.05.2013. Протокол результатов.",
+{"date":"2013-05-04","source":"https://o-site.spb.ru/_races/13042021/130504_res.htm","local":"o-site.spb.ru/_races/13042021/130504_res.htm","date_from":"имя файла","sha256":"ffa8985e51ae6e6d","parser":"sfr","converter":3,"software":"SFR","title":"\"Сосновоборские дюны\". спринт, 04.05.2013. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БАХАЕВ","first":"АЛЕКСЕЙ","year":2003,"team":"Ювента Кириченко","bib":"30","rank":"1ю","status":"OK","place":1,"time":859},
@@ -1688,7 +1688,7 @@
 {"last":"ПАСЕЧНИК","first":"КСЕНИЯ","year":1975,"team":"ИЖОРА","bib":"76","status":"MP"}
 ]}
 ]},
-{"date":"2013-05-05","source":"https://o-site.spb.ru/_races/13042021/130505_res.htm","local":"o-site.spb.ru/_races/13042021/130505_res.htm","date_from":"имя файла","sha256":"059eaa72e37be758","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Ленинградской области \"Сосновобрские дюны\". классика, 05.05.2013. Протокол результатов.",
+{"date":"2013-05-05","source":"https://o-site.spb.ru/_races/13042021/130505_res.htm","local":"o-site.spb.ru/_races/13042021/130505_res.htm","date_from":"имя файла","sha256":"059eaa72e37be758","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Ленинградской области \"Сосновобрские дюны\". классика, 05.05.2013. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БАХАЕВ","first":"АЛЕКСЕЙ","year":2003,"team":"Ювента Кириченко","bib":"735","rank":"1ю","status":"OK","place":1,"time":1244},

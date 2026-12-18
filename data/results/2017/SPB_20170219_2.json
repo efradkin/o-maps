@@ -5,7 +5,7 @@
 "date":"2017-02-19",
 "name":"Кубок Белых Ночей 2016/17, 6 этап",
 "split":[
-{"date":"2017-02-19","source":"http://o-site.spb.ru/_races/2017WN/170219_split.htm","local":"o-site.spb.ru/_races/2017WN/170219_split.htm","date_from":"запись","sha256":"5837b632c7272367","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. Классика, 19.02.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-02-19","source":"http://o-site.spb.ru/_races/2017WN/170219_split.htm","local":"o-site.spb.ru/_races/2017WN/170219_split.htm","date_from":"запись","sha256":"5837b632c7272367","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. Классика, 19.02.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"MA","controls":[45,46,47,42,33,44,41,51,54,49,50,52,40,53,39,48,55,38,31,36,43,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"340","status":"OK","place":1,"time":2728,"splits":[87,160,263,409,530,592,891,1022,1311,1370,1447,1511,1602,1707,1891,2022,2182,2316,2470,2517,2672,2715]},
@@ -239,7 +239,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-02-19","source":"http://o-site.spb.ru/_races/2017WN/170219_res.htm","local":"o-site.spb.ru/_races/2017WN/170219_res.htm","date_from":"запись","sha256":"27cb914bfb86aab8","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. Классика, 19.02.2017. Протокол результатов.",
+{"date":"2017-02-19","source":"http://o-site.spb.ru/_races/2017WN/170219_res.htm","local":"o-site.spb.ru/_races/2017WN/170219_res.htm","date_from":"запись","sha256":"27cb914bfb86aab8","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. Классика, 19.02.2017. Протокол результатов.",
 "classes":[
 {"name":"MA","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"340","status":"OK","place":1,"time":2728},

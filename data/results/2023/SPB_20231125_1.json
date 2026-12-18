@@ -5,7 +5,7 @@
 "date":"2023-11-25",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2023-11-25","source":"https://o-site.spb.ru/_races/2023_Orientir/Split1_231125.htm","local":"o-site.spb.ru/_races/2023_Orientir/Split1_231125.htm","date_from":"запись","sha256":"f50835171cb8ef8d","parser":"sfr","converter":2,"software":"SFR","title":"Наталка. Тренировка, 18:32:13 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
+{"date":"2023-11-25","source":"https://o-site.spb.ru/_races/2023_Orientir/Split1_231125.htm","local":"o-site.spb.ru/_races/2023_Orientir/Split1_231125.htm","date_from":"запись","sha256":"f50835171cb8ef8d","parser":"sfr","converter":3,"software":"SFR","title":"Наталка. Тренировка, 18:32:13 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
 "classes":[
 {"name":"MA","controls":[39,45,47,55,50,51,52,54,46,41,37,35,31,58,56,61,100],"results":[
 {"name":"ТИХОНОВ НИКОЛАЙ","year":1995,"team":"ВКА им. А.Ф.Можайского","bib":"150","rank":"мс","status":"OK","place":1,"time":2082,"splits":[115,232,453,570,723,761,887,954,1164,1351,1572,1642,1720,1786,1970,1968,2064],"invalid":"накопленные времена убывают"},

@@ -5,7 +5,7 @@
 "date":"2019-09-28",
 "name":"Золотые кольца (Свадебные)",
 "split":[
-{"date":"2019-09-28","source":"https://o-site.spb.ru/_races/190928_ZK/Split_280919.htm","local":"o-site.spb.ru/_races/190928_ZK/Split_280919.htm","date_from":"запись","sha256":"4226a6a45cc48d6a","parser":"sfr","converter":2,"software":"SFR","title":"\"Золотые кольца\"(Свадебные-2019). Командный выбор, 28.09.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-09-28","source":"https://o-site.spb.ru/_races/190928_ZK/Split_280919.htm","local":"o-site.spb.ru/_races/190928_ZK/Split_280919.htm","date_from":"запись","sha256":"4226a6a45cc48d6a","parser":"sfr","converter":3,"software":"SFR","title":"\"Золотые кольца\"(Свадебные-2019). Командный выбор, 28.09.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"204","status":"OK","place":1,"time":1697,"punches":[[46,328],[44,415],[38,614],[39,774],[40,895],[41,1010],[42,1111],[43,1189],[45,1468]]},

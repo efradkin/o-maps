@@ -5,7 +5,7 @@
 "date":"2019-12-01",
 "name":"Открытое Первенство Кировского района ЛО",
 "split":[
-{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201gs/191201_split.htm","local":"o-site.spb.ru/_races/191201gs/191201_split.htm","date_from":"запись","sha256":"c0572bc5043fded6","parser":"sfr","converter":2,"software":"SFR","title":"Первенство Кировского района по городскому спринту 2019 г.. г.Шлиссельбург, 01.12.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201gs/191201_split.htm","local":"o-site.spb.ru/_races/191201gs/191201_split.htm","date_from":"запись","sha256":"c0572bc5043fded6","parser":"sfr","converter":3,"software":"SFR","title":"Первенство Кировского района по городскому спринту 2019 г.. г.Шлиссельбург, 01.12.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А-Ж","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,100],"results":[
 {"last":"Елизарова","first":"Ольга","bib":"99","status":"OK","place":1,"time":1527,"splits":[57,210,283,338,473,556,606,689,781,836,932,1024,1057,1140,1255,1301,1465,1509]},
@@ -307,7 +307,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201gs/191201_res.htm","local":"o-site.spb.ru/_races/191201gs/191201_res.htm","date_from":"запись","sha256":"f19891770082c28a","parser":"sfr","converter":2,"software":"SFR","title":"Первенство Кировского района по городскому спринту 2019 г.. г.Шлиссельбург, 01.12.2019. Протокол результатов.",
+{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201gs/191201_res.htm","local":"o-site.spb.ru/_races/191201gs/191201_res.htm","date_from":"запись","sha256":"f19891770082c28a","parser":"sfr","converter":3,"software":"SFR","title":"Первенство Кировского района по городскому спринту 2019 г.. г.Шлиссельбург, 01.12.2019. Протокол результатов.",
 "classes":[
 {"name":"А-Ж","results":[
 {"last":"Елизарова","first":"Ольга","bib":"99","status":"OK","place":1,"time":1527},

@@ -5,7 +5,7 @@
 "date":"2018-08-11",
 "name":"Кубок Белых Ночей - 2017/18",
 "split":[
-{"date":"2018-08-11","source":"http://o-site.spb.ru/_races/2018WN/180811_split.htm","local":"o-site.spb.ru/_races/2018WN/180811_split.htm","date_from":"запись","sha256":"d3b08069e26d4b5e","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка 11.08. Кубок БН 19 этап, 11.08.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-08-11","source":"http://o-site.spb.ru/_races/2018WN/180811_split.htm","local":"o-site.spb.ru/_races/2018WN/180811_split.htm","date_from":"запись","sha256":"d3b08069e26d4b5e","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка 11.08. Кубок БН 19 этап, 11.08.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,41,33,34,35,36,37,38,39,34,42,33,43,39,44,45,100],"results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","team":"NordWest","bib":"119","status":"OK","place":1,"time":2730,"splits":[77,187,368,419,551,776,1084,1344,1450,1645,1922,2036,2095,2239,2425,2589,2673,2718]},
@@ -165,7 +165,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-08-11","source":"http://o-site.spb.ru/_races/2018WN/180811_res.htm","local":"o-site.spb.ru/_races/2018WN/180811_res.htm","date_from":"запись","sha256":"e22539cd63f22c6c","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка 11.08. Кубок БН 19 этап, 11.08.2018. Протокол результатов.",
+{"date":"2018-08-11","source":"http://o-site.spb.ru/_races/2018WN/180811_res.htm","local":"o-site.spb.ru/_races/2018WN/180811_res.htm","date_from":"запись","sha256":"e22539cd63f22c6c","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка 11.08. Кубок БН 19 этап, 11.08.2018. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","team":"NordWest","bib":"119","status":"OK","place":1,"time":2730},

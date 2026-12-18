@@ -5,7 +5,7 @@
 "date":"2019-12-22",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2019-12-22","source":"https://o-site.spb.ru/_races/191222_bn/191222_split1.htm","local":"o-site.spb.ru/_races/191222_bn/191222_split1.htm","date_from":"запись","sha256":"1c3bc5226ee9cd0a","parser":"sfr","converter":2,"software":"SFR","title":"Приз Деда Мороза. классика, 22.12.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-12-22","source":"https://o-site.spb.ru/_races/191222_bn/191222_split1.htm","local":"o-site.spb.ru/_races/191222_bn/191222_split1.htm","date_from":"запись","sha256":"1c3bc5226ee9cd0a","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. классика, 22.12.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[35,36,37,33,34,100],"results":[
 {"last":"ШАТОХИНА","first":"ОЛЕСЯ","team":"БалтийскийБерег - ОЕ","bib":"224","status":"OK","place":1,"time":954,"splits":[210,343,552,680,822,955],"invalid":"время на КП 955 с больше результата 954 с"},
@@ -660,7 +660,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-12-22","source":"https://o-site.spb.ru/_races/191222_bn/191222_res1.htm","local":"o-site.spb.ru/_races/191222_bn/191222_res1.htm","date_from":"запись","sha256":"077939959738f5ad","parser":"sfr","converter":2,"software":"SFR","title":"Приз Деда Мороза. классика, 22.12.2019. Протокол результатов.",
+{"date":"2019-12-22","source":"https://o-site.spb.ru/_races/191222_bn/191222_res1.htm","local":"o-site.spb.ru/_races/191222_bn/191222_res1.htm","date_from":"запись","sha256":"077939959738f5ad","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. классика, 22.12.2019. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"ШАТОХИНА","first":"ОЛЕСЯ","team":"БалтийскийБерег - ОЕ","bib":"224","status":"OK","place":1,"time":954},

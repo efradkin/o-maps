@@ -5,7 +5,7 @@
 "date":"2016-07-23",
 "name":"Открытая тренировка №2",
 "split":[
-{"date":"2016-07-23","source":"https://o-site.spb.ru/_races/160716_tren/160723_split.htm","local":"o-site.spb.ru/_races/160716_tren/160723_split.htm","date_from":"запись","sha256":"67167ff41528e74c","parser":"sfr","converter":2,"software":"SFR","title":"тренировка 2. Болотная, 23.07.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-07-23","source":"https://o-site.spb.ru/_races/160716_tren/160723_split.htm","local":"o-site.spb.ru/_races/160716_tren/160723_split.htm","date_from":"запись","sha256":"67167ff41528e74c","parser":"sfr","converter":3,"software":"SFR","title":"тренировка 2. Болотная, 23.07.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[35,34,31,37,38,41,40,39,45,46,47,52,53,54,55,56,53,51,50,49,48,43,44,58],"results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","team":"СДЮСШОР Балтийский берег Peterho","bib":"55","status":"OK","place":1,"time":4058,"splits":[259,421,536,713,832,893,1080,1172,1305,1451,1739,2027,2159,2320,2390,2544,2672,2834,3035,3405,3599,3772,3913,3997]},
@@ -107,7 +107,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-07-23","source":"https://o-site.spb.ru/_races/160716_tren/160723_res.htm","local":"o-site.spb.ru/_races/160716_tren/160723_res.htm","date_from":"запись","sha256":"43bce56d364eea6f","parser":"sfr","converter":2,"software":"SFR","title":"тренировка 2. Болотная, 23.07.2016. Протокол результатов.",
+{"date":"2016-07-23","source":"https://o-site.spb.ru/_races/160716_tren/160723_res.htm","local":"o-site.spb.ru/_races/160716_tren/160723_res.htm","date_from":"запись","sha256":"43bce56d364eea6f","parser":"sfr","converter":3,"software":"SFR","title":"тренировка 2. Болотная, 23.07.2016. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","team":"СДЮСШОР Балтийский берег Peterho","bib":"55","status":"OK","place":1,"time":4058},

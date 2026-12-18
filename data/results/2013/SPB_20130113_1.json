@@ -5,7 +5,7 @@
 "date":"2013-01-13",
 "name":"На призы газеты Всеволожские Вести. Кубок ЛО",
 "split":[
-{"date":"2013-01-13","source":"https://o-site.spb.ru/_races/130113/130113_split.htm","local":"o-site.spb.ru/_races/130113/130113_split.htm","date_from":"запись","sha256":"17c8c8ba91517ab5","parser":"sfr","converter":2,"software":"SFR","title":"На приз газеты Всеволожские вести. Выбор, 13.01.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-01-13","source":"https://o-site.spb.ru/_races/130113/130113_split.htm","local":"o-site.spb.ru/_races/130113/130113_split.htm","date_from":"запись","sha256":"17c8c8ba91517ab5","parser":"sfr","converter":3,"software":"SFR","title":"На приз газеты Всеволожские вести. Выбор, 13.01.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10Л","results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","team":"калинка-Б","bib":"55","status":"OK","place":1,"time":1017,"punches":[[46,128],[47,279],[49,402],[48,522],[53,775],[60,963]]},
@@ -279,7 +279,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-01-13","source":"https://o-site.spb.ru/_races/130113/130113_res_ski.htm","local":"o-site.spb.ru/_races/130113/130113_res_ski.htm","date_from":"запись","sha256":"e50f4de6828eb294","parser":"sfr","converter":2,"software":"SFR","title":"На приз газеты Всеволожские вести. Выбор, 13.01.2013. Протокол результатов.",
+{"date":"2013-01-13","source":"https://o-site.spb.ru/_races/130113/130113_res_ski.htm","local":"o-site.spb.ru/_races/130113/130113_res_ski.htm","date_from":"запись","sha256":"e50f4de6828eb294","parser":"sfr","converter":3,"software":"SFR","title":"На приз газеты Всеволожские вести. Выбор, 13.01.2013. Протокол результатов.",
 "classes":[
 {"name":"М10Л","results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","year":2003,"team":"калинка-Б","bib":"55","rank":"1ю","status":"OK","place":1,"time":1017},

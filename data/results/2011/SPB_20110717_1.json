@@ -5,7 +5,7 @@
 "date":"2011-07-17",
 "name":"Открытое п-во ОК судостроения",
 "split":[
-{"date":"2011-07-17","source":"https://o-site.spb.ru/_races/110717_Az/110717_split.htm","local":"o-site.spb.ru/_races/110717_Az/110717_split.htm","date_from":"запись","sha256":"fce3dfb1f1ca7f29","parser":"sfr","converter":2,"software":"SFR","title":"Открытое п-во ОК судостроения. Заданное направление, 17.07.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-07-17","source":"https://o-site.spb.ru/_races/110717_Az/110717_split.htm","local":"o-site.spb.ru/_races/110717_Az/110717_split.htm","date_from":"запись","sha256":"fce3dfb1f1ca7f29","parser":"sfr","converter":3,"software":"SFR","title":"Открытое п-во ОК судостроения. Заданное направление, 17.07.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"results":[
 {"last":"ВОЛКОВ","first":"НИКОЛАЙ","team":"АЗИМУТ","bib":"51","status":"OK","place":1,"time":4658,"splits":[212,446,718,1078,1485,1662,1784,null,2212,2558,2776,2942,3173,3332,3571,3765,3981,4193,4444,4622]},
@@ -86,7 +86,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-07-17","source":"https://o-site.spb.ru/_races/110717_Az/110717_res.htm","local":"o-site.spb.ru/_races/110717_Az/110717_res.htm","date_from":"запись","sha256":"550cbe4b879c7cff","parser":"sfr","converter":2,"software":"SFR","title":"Открытое п-во ОК судостроения. Заданное направление, 17.07.2011. Протокол результатов.",
+{"date":"2011-07-17","source":"https://o-site.spb.ru/_races/110717_Az/110717_res.htm","local":"o-site.spb.ru/_races/110717_Az/110717_res.htm","date_from":"запись","sha256":"550cbe4b879c7cff","parser":"sfr","converter":3,"software":"SFR","title":"Открытое п-во ОК судостроения. Заданное направление, 17.07.2011. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ВОЛКОВ","first":"НИКОЛАЙ","year":1961,"team":"АЗИМУТ","bib":"51","rank":"кмс","status":"OK","place":1,"time":4658},

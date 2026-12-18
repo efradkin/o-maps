@@ -5,7 +5,7 @@
 "date":"2009-03-08",
 "name":"Всеволожская тропа, 4 этап",
 "split":[
-{"date":"2009-03-08","source":"https://o-site.spb.ru/_races/090308/090308_res.zip","local":"o-site.spb.ru/_races/090308/090308_res.zip.unpacked/090308.split.htm","date_from":"запись","sha256":"c7894cd9359565fd","parser":"sfr","converter":2,"software":"SFR","title":"ВСЕВОЛОЖСКАЯ ТРОПА - 4 ЭТАП. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru мА мВ мС мД жА жВ жС жД мА",
+{"date":"2009-03-08","source":"https://o-site.spb.ru/_races/090308/090308_res.zip","local":"o-site.spb.ru/_races/090308/090308_res.zip.unpacked/090308.split.htm","date_from":"запись","sha256":"c7894cd9359565fd","parser":"sfr","converter":3,"software":"SFR","title":"ВСЕВОЛОЖСКАЯ ТРОПА - 4 ЭТАП. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru мА мВ мС мД жА жВ жС жД мА",
 "classes":[
 {"name":"мА","results":[
 {"last":"ГОРБАТЕНКОВ","first":"ИГОРЬ","year":1971,"team":"Б.Н.КДЮСШ","bib":"13","status":"OK","time":1941,"points":11,"punches":[[40,66],[41,159],[42,310],[38,552],[35,719],[31,946],[32,1119],[33,1203],[34,1393],[36,1539],[37,1656]]},
@@ -100,7 +100,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-03-08","source":"https://o-site.spb.ru/_races/090308/090308_res.zip","local":"o-site.spb.ru/_races/090308/090308_res.zip.unpacked/090308.res .htm","date_from":"запись","sha256":"f3905f23350d8aa1","parser":"sfr","converter":2,"software":"SFR","title":"ВСЕВОЛОЖСКАЯ ТРОПА - 4 ЭТАП. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru мА мВ мС мД жА жВ жС жД мА",
+{"date":"2009-03-08","source":"https://o-site.spb.ru/_races/090308/090308_res.zip","local":"o-site.spb.ru/_races/090308/090308_res.zip.unpacked/090308.res .htm","date_from":"запись","sha256":"f3905f23350d8aa1","parser":"sfr","converter":3,"software":"SFR","title":"ВСЕВОЛОЖСКАЯ ТРОПА - 4 ЭТАП. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru мА мВ мС мД жА жВ жС жД мА",
 "classes":[
 {"name":"мА","results":[
 {"last":"ГОРБАТЕНКОВ","first":"ИГОРЬ","year":1971,"team":"Б.Н.КДЮСШ","bib":"13","status":"OK","time":1941,"points":11},

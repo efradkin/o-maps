@@ -5,7 +5,7 @@
 "date":"2019-02-24",
 "name":"Весёлый ветер",
 "split":[
-{"date":"2019-02-24","source":"https://o-site.spb.ru/_races/190224/190224_split.htm","local":"o-site.spb.ru/_races/190224/190224_split.htm","date_from":"запись","sha256":"6d67e5823a4a9da4","parser":"sfr","converter":2,"software":"SFR","title":"Веселый ветер-2019 г.. Кросс-классика, 24.02.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-02-24","source":"https://o-site.spb.ru/_races/190224/190224_split.htm","local":"o-site.spb.ru/_races/190224/190224_split.htm","date_from":"запись","sha256":"6d67e5823a4a9da4","parser":"sfr","converter":3,"software":"SFR","title":"Веселый ветер-2019 г.. Кросс-классика, 24.02.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[43,48,44,41,39,38,46,40,37,34,35,36,33,50,42,47,32,100],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Ориентир ДТДиМ","bib":"351","rank":"мс","status":"OK","place":1,"time":1717,"splits":[49,129,249,344,508,610,730,803,997,1093,1160,1268,1388,1496,1530,1576,1649,1709]},

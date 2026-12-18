@@ -5,7 +5,7 @@
 "date":"2026-04-25",
 "name":"Первомайская классика",
 "split":[
-{"date":"2026-04-25","source":"https://o-site.spb.ru/_races/260425_bn/260425_res.htm","local":"reskeep.ru/event/download/results-file_id-879.html","date_from":"запись","sha256":"27eadaa66bf7ca8e","parser":"sfr","converter":2,"software":"SFR","title":". , . Промежуточные времена",
+{"date":"2026-04-25","source":"https://o-site.spb.ru/_races/260425_bn/260425_res.htm","local":"reskeep.ru/event/download/results-file_id-879.html","date_from":"запись","sha256":"27eadaa66bf7ca8e","parser":"sfr","converter":3,"software":"SFR","title":". , . Промежуточные времена",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,48,38,39,40,41,42,43,44,45,46,51,47,37,49,54,50],"results":[
 {"name":"Чегаровский Михаил","year":1987,"team":"КУЗЬМОЛОВО","bib":"169","rank":"мс","status":"OK","place":1,"time":3531,"splits":[93,237,344,775,839,933,1036,1220,1305,1360,1451,1613,1707,2059,2259,2421,2571,2703,3139,3277,3406,3489]},

@@ -5,7 +5,7 @@
 "date":"2014-10-04",
 "name":"Чемпионат и Первенство Санкт-Петербурга по вело-ориентированию, спринт",
 "split":[
-{"date":"2014-10-04","source":"https://o-site.spb.ru/_races/141004/141004_split.htm","local":"o-site.spb.ru/_races/141004/141004_split.htm","date_from":"запись","sha256":"6db2e5d3a830d11f","parser":"sfr","converter":2,"software":"SFR","title":"Чемпиона и Первенство СПб. спринт, 04.10.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-10-04","source":"https://o-site.spb.ru/_races/141004/141004_split.htm","local":"o-site.spb.ru/_races/141004/141004_split.htm","date_from":"запись","sha256":"6db2e5d3a830d11f","parser":"sfr","converter":3,"software":"SFR","title":"Чемпиона и Первенство СПб. спринт, 04.10.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ждо15","controls":[32,36,38,51,39,52,43,50],"results":[
 {"last":"АКСЁНОВА","first":"АЛЁНА","team":"СДЮСШОР Экран Веста\"\"","bib":"35","status":"OK","place":1,"time":1075,"splits":[133,276,482,632,765,871,992,1053]},

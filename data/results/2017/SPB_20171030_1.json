@@ -6,7 +6,7 @@
 "endDate":"2017-11-03",
 "name":"ТМ в ОК УНИВЕРСИТЕТСКИЙ",
 "split":[
-{"date":"2017-11-02","source":"https://o-site.spb.ru/_races/171103/171102_split.htm","local":"o-site.spb.ru/_races/171103/171102_split.htm","date_from":"имя файла","sha256":"98e3dd2795985fcc","parser":"sfr","converter":2,"software":"SFR","title":"УТС Университетский. , 02.11.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-11-02","source":"https://o-site.spb.ru/_races/171103/171102_split.htm","local":"o-site.spb.ru/_races/171103/171102_split.htm","date_from":"имя файла","sha256":"98e3dd2795985fcc","parser":"sfr","converter":3,"software":"SFR","title":"УТС Университетский. , 02.11.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М8","controls":[56,52,51,48,44,36,59],"results":[
 {"last":"НАЗАРКИН","first":"ЯРОСЛАВ","team":"СДЮСШ ОР №2 СТ фЕДОТОВЫ-АНДРЕЕВА","bib":"150","status":"OK","place":1,"time":579,"penalty":0,"splits":[56,106,143,214,313,502,569]},
@@ -163,7 +163,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-11-02","source":"https://o-site.spb.ru/_races/171103/171102_res.htm","local":"o-site.spb.ru/_races/171103/171102_res.htm","date_from":"имя файла","sha256":"ca524aa5676f7938","parser":"sfr","converter":2,"software":"SFR","title":"УТС Университетский. , 02.11.2017. Протокол результатов.",
+{"date":"2017-11-02","source":"https://o-site.spb.ru/_races/171103/171102_res.htm","local":"o-site.spb.ru/_races/171103/171102_res.htm","date_from":"имя файла","sha256":"ca524aa5676f7938","parser":"sfr","converter":3,"software":"SFR","title":"УТС Университетский. , 02.11.2017. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"НАЗАРКИН","first":"ЯРОСЛАВ","year":2009,"team":"СДЮСШ ОР №2 СТ фЕДОТОВЫ-АНДРЕЕВА","bib":"150","status":"OK","place":1,"time":579,"penalty":0},
@@ -319,7 +319,7 @@
 {"last":"ИГОНИНА","first":"НАТАЛЬЯ","year":2000,"team":"КСО СПОРТСМЕН Красногвардейский","bib":"113","rank":"1р","status":"OK","place":3,"time":2247,"penalty":0}
 ]}
 ]},
-{"date":"2017-11-03","source":"https://o-site.spb.ru/_races/171103/171103_res.htm","local":"o-site.spb.ru/_races/171103/171103_res.htm","date_from":"имя файла","sha256":"03a61726d5dc5fa0","parser":"sfr","converter":2,"software":"SFR","title":"КРОСС. Кросс, 03.11.2017. Протокол результатов.",
+{"date":"2017-11-03","source":"https://o-site.spb.ru/_races/171103/171103_res.htm","local":"o-site.spb.ru/_races/171103/171103_res.htm","date_from":"имя файла","sha256":"03a61726d5dc5fa0","parser":"sfr","converter":3,"software":"SFR","title":"КРОСС. Кросс, 03.11.2017. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"НАЗАРКИН","first":"ЯРОСЛАВ","year":2009,"team":"СДЮСШ ОР №2 СТ фЕДОТОВЫ-АНДРЕЕВА","bib":"150","status":"OK","place":1,"time":206},

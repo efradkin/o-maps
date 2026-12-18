@@ -5,7 +5,7 @@
 "date":"2020-09-27",
 "name":"Кубок Белых ночей 2019/20, 3 этап",
 "split":[
-{"date":"2020-09-27","source":"http://o-site.spb.ru/_races/2021BN/200927_split.htm","local":"o-site.spb.ru/_races/2021BN/200927_split.htm","date_from":"запись","sha256":"2c109ea59953beb5","parser":"sfr","converter":2,"software":"SFR","title":"3 этап КБН. 3 этап, 27.09.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-09-27","source":"http://o-site.spb.ru/_races/2021BN/200927_split.htm","local":"o-site.spb.ru/_races/2021BN/200927_split.htm","date_from":"запись","sha256":"2c109ea59953beb5","parser":"sfr","converter":3,"software":"SFR","title":"3 этап КБН. 3 этап, 27.09.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[35,38,36,31,39,40,33,41,42,43,44,45,46,47,34,32,48,37,100],"results":[
 {"last":"ИВАНОВ","first":"ПАВЕЛ","team":"МАУ ВЦФИС Макеева Надежда","bib":"227","status":"OK","place":1,"time":2342,"splits":[182,369,465,620,714,813,873,1167,1257,1364,1486,1658,1727,1789,1919,2009,2186,2295,2348],"invalid":"время на КП 2348 с больше результата 2342 с"},

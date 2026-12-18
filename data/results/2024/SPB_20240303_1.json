@@ -5,7 +5,7 @@
 "date":"2024-03-03",
 "name":"Hard Adventure Winter Fest",
 "res":[
-{"date":"2024-03-03","source":"https://hardrogaine.ru/Results_Hard_Rogaine_winter_2024.htm","local":"hardrogaine.ru/Results_Hard_Rogaine_winter_2024.htm","date_from":"запись","sha256":"4a7b9365284e92c8","parser":"sfr","converter":2,"software":"SFR","title":"HARD ROGAINE | WINTER. , 03.03.2024. Протокол результатов.",
+{"date":"2024-03-03","source":"https://hardrogaine.ru/Results_Hard_Rogaine_winter_2024.htm","local":"hardrogaine.ru/Results_Hard_Rogaine_winter_2024.htm","date_from":"запись","sha256":"4a7b9365284e92c8","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE | WINTER. , 03.03.2024. Протокол результатов.",
 "classes":[
 {"name":"4Ж","results":[
 {"name":"Золотых Екатерина","team":"GoldTeam","bib":"702","status":"OK","place":1,"time":14724,"points":105,"penalty":6},

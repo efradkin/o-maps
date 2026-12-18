@@ -5,7 +5,7 @@
 "date":"2015-04-04",
 "name":"Тренировка от Стрекозаек",
 "split":[
-{"date":"2015-04-04","source":"https://o-site.spb.ru/_races/150404_Str/150404_resAB.htm","local":"o-site.spb.ru/_races/150404_Str/150404_resAB.htm","date_from":"запись","sha256":"3ac0d414ff7d6037","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти; выбор, 04.04.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-04-04","source":"https://o-site.spb.ru/_races/150404_Str/150404_resAB.htm","local":"o-site.spb.ru/_races/150404_Str/150404_resAB.htm","date_from":"запись","sha256":"3ac0d414ff7d6037","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти; выбор, 04.04.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МАВ","controls":[50,100],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"NORD WEST","bib":"15","status":"OK","place":1,"time":5073,"splits":[2183,5063]},
@@ -24,7 +24,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-04-04","source":"https://o-site.spb.ru/_races/150404_Str/150404_res.htm","local":"o-site.spb.ru/_races/150404_Str/150404_res.htm","date_from":"запись","sha256":"9839ca1c9a8b2460","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти; выбор, 04.04.2015. Протокол результатов.",
+{"date":"2015-04-04","source":"https://o-site.spb.ru/_races/150404_Str/150404_res.htm","local":"o-site.spb.ru/_races/150404_Str/150404_res.htm","date_from":"запись","sha256":"9839ca1c9a8b2460","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти; выбор, 04.04.2015. Протокол результатов.",
 "classes":[
 {"name":"МАВ","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","year":1984,"team":"NORD WEST","bib":"15","rank":"мс","status":"OK","place":1,"time":5073},

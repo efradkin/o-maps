@@ -5,7 +5,7 @@
 "date":"2016-06-13",
 "name":"Яркий Кубок 2016, 3 этап",
 "split":[
-{"date":"2016-06-13","source":"http://www.o-site.spb.ru/_races/2016YC/160613s_split.htm","local":"o-site.spb.ru/_races/2016YC/160613s_split.htm","date_from":"запись","sha256":"4e7b34bd181a7deb","parser":"sfr","converter":2,"software":"SFR","title":"Первенство п.Первомайское. городской спринт, 13.06.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-06-13","source":"http://www.o-site.spb.ru/_races/2016YC/160613s_split.htm","local":"o-site.spb.ru/_races/2016YC/160613s_split.htm","date_from":"запись","sha256":"4e7b34bd181a7deb","parser":"sfr","converter":3,"software":"SFR","title":"Первенство п.Первомайское. городской спринт, 13.06.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж18","controls":[42,32,33,35,37,36,40,39,41,47,48,43,44,45,100],"results":[
 {"last":"Писаренко","first":"Елена","team":"БелыеНочи","bib":"538","status":"OK","place":1,"time":1191,"splits":[85,129,188,318,440,538,601,635,681,782,855,951,1052,1115,1187]},

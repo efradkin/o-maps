@@ -5,7 +5,7 @@
 "date":"2016-05-07",
 "name":"Кубок Белых Ночей 2015/16, 11 этап",
 "split":[
-{"date":"2016-05-07","source":"http://o-site.spb.ru/_races/151107wn/160507_split.htm","local":"o-site.spb.ru/_races/151107wn/160507_split.htm","date_from":"запись","sha256":"8c620f21ff2d2d31","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 11 этап. классика, 16:12:12 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МВ-рельеф МА-рельеф МС-рельеф МА",
+{"date":"2016-05-07","source":"http://o-site.spb.ru/_races/151107wn/160507_split.htm","local":"o-site.spb.ru/_races/151107wn/160507_split.htm","date_from":"запись","sha256":"8c620f21ff2d2d31","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 11 этап. классика, 16:12:12 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МВ-рельеф МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[36,46,38,56,47,39,40,41,42,49,51,52,55,50,53,34,37,54,48,32,34,43,35,45,100],"results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"176","status":"OK","place":1,"time":2924,"splits":[35,156,345,433,580,650,779,902,989,1190,1271,1401,1542,1633,1685,2008,2081,2199,2325,2481,2573,2647,2723,2830,2898]},
@@ -178,7 +178,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-05-07","source":"http://o-site.spb.ru/_races/151107wn/160507_res.htm","local":"o-site.spb.ru/_races/151107wn/160507_res.htm","date_from":"запись","sha256":"560ce383db9e76c0","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 11 этап. классика, 16:12:12 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МВ-рельеф МА-рельеф МС-рельеф МА",
+{"date":"2016-05-07","source":"http://o-site.spb.ru/_races/151107wn/160507_res.htm","local":"o-site.spb.ru/_races/151107wn/160507_res.htm","date_from":"запись","sha256":"560ce383db9e76c0","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 11 этап. классика, 16:12:12 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МВ-рельеф МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"176","status":"OK","place":1,"time":2924},

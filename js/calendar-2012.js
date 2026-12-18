@@ -291,6 +291,8 @@ let events2012 = [
         place: 'Пушкин, Нижний парк',
         name: 'Царскосельский Азимут',
         res: ['https://o-site.spb.ru/_races/120314/120314_res.htm', 'https://o-site.spb.ru/_races/120314/120314_split.htm'],
+        starters: 380,
+        finishers: 379,
         o_site: '120314',
         bulletin: 'https://o-site.spb.ru/_races/120314/120314_info.htm',
         map: 'pushkin_nizhny_2019'
@@ -649,7 +651,9 @@ let events2012 = [
         start: 'LO_CHAMP',
         type: 'VELO',
         o_site: '120519_velo',
-        split: ['https://o-site.spb.ru/_races/120519_velo/120519_res.htm', 'https://o-site.spb.ru/_races/120519_velo/120519_split.htm']
+        split: ['https://o-site.spb.ru/_races/120519_velo/120519_res.htm', 'https://o-site.spb.ru/_races/120519_velo/120519_split.htm'],
+        starters: {'2012-05-19 120519_res': 19, '2012-05-19 120519_split': 18},
+        finishers: {'2012-05-19 120519_res': 19, '2012-05-19 120519_split': 18}
     },
     {
         id: 'SPB_20120519_4',
@@ -681,6 +685,8 @@ let events2012 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2012-1/ba2012s.html',
             'https://www.bikeadventure.ru/upload/files/arhiv-2012-1/ba2012i.html'
         ],
+        starters: 158,
+        finishers: 158,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=3',
     },
     {
@@ -1658,7 +1664,9 @@ let events2012 = [
             'http://o-site.spb.ru/_races/121025/120419_res.htm',
             'https://o-site.spb.ru/_races/121025/121025_split.htm',
             'https://o-site.spb.ru/_races/121025/121025_res.htm'
-        ]
+        ],
+        starters: {'2012-10-25 120419_res': 93, '2012-10-25 121025_res': 59, '2012-10-25 121025_split': 59},
+        finishers: {'2012-10-25 120419_res': 89, '2012-10-25 121025_res': 50, '2012-10-25 121025_split': 48}
     },
     {
         id: 'SPB_20121027_1',

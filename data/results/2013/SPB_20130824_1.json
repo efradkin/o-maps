@@ -6,7 +6,7 @@
 "endDate":"2013-08-25",
 "name":"PiterHappening",
 "split":[
-{"date":"2013-08-24","source":"https://o-site.spb.ru/_races/130824/130824-25_SPLIT.htm","local":"o-site.spb.ru/_races/130824/130824-25_SPLIT.htm","date_from":"имя файла","sha256":"e984dafffd905db9","parser":"sfr","converter":2,"software":"SFR","title":"PiterHappening - 2013. рогейн, 24.08.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-08-24","source":"https://o-site.spb.ru/_races/130824/130824-25_SPLIT.htm","local":"o-site.spb.ru/_races/130824/130824-25_SPLIT.htm","date_from":"имя файла","sha256":"e984dafffd905db9","parser":"sfr","converter":3,"software":"SFR","title":"PiterHappening - 2013. рогейн, 24.08.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"8ч-М","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Easy way","bib":"11","status":"OK","place":1,"time":28746,"punches":[[11,824],[200,1467],[12,2323],[13,2493],[26,2599],[32,3487],[20,4101],[217,5381],[216,5684],[215,5781],[214,6262],[27,11080],[28,11243],[38,11885],[213,12459],[46,12586],[14,13317],[15,14463],[16,14988],[39,15447],[206,16130],[205,16814],[207,19044],[208,19843],[30,20748],[210,21351],[37,24602],[23,27978],[41,28530]]},
@@ -111,7 +111,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-08-24","source":"https://o-site.spb.ru/_races/130824/130824-25_RES.htm","local":"o-site.spb.ru/_races/130824/130824-25_RES.htm","date_from":"имя файла","sha256":"bfb059f60bda772b","parser":"sfr","converter":2,"software":"SFR","title":"PiterHappening - 2013. рогейн, 24.08.2013. Протокол результатов.",
+{"date":"2013-08-24","source":"https://o-site.spb.ru/_races/130824/130824-25_RES.htm","local":"o-site.spb.ru/_races/130824/130824-25_RES.htm","date_from":"имя файла","sha256":"bfb059f60bda772b","parser":"sfr","converter":3,"software":"SFR","title":"PiterHappening - 2013. рогейн, 24.08.2013. Протокол результатов.",
 "classes":[
 {"name":"8ч-М","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Easy way","bib":"11","status":"OK","place":1,"time":28746},

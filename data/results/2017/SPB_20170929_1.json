@@ -5,7 +5,7 @@
 "date":"2017-09-29",
 "name":"Вечерняя тренировка от FoxTeam",
 "split":[
-{"date":"2017-09-29","source":"https://o-site.spb.ru/_races/170929/170929_split.htm","local":"o-site.spb.ru/_races/170929/170929_split.htm","date_from":"запись","sha256":"bf1bdd27525184fa","parser":"sfr","converter":2,"software":"SFR","title":"Вечерняя от FoxTeam. классика , 29.09.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-09-29","source":"https://o-site.spb.ru/_races/170929/170929_split.htm","local":"o-site.spb.ru/_races/170929/170929_split.htm","date_from":"запись","sha256":"bf1bdd27525184fa","parser":"sfr","converter":3,"software":"SFR","title":"Вечерняя от FoxTeam. классика , 29.09.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[32,31,40,41,31,42,33,31,43,38,39,37,36,44,34,35,45],"results":[
 {"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","year":1981,"team":"дефспорт","bib":"7","status":"OK","place":1,"time":2386,"splits":[85,220,307,501,618,665,747,825,899,1089,1169,1331,1599,1717,1941,2026,2194]},

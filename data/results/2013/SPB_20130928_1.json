@@ -5,7 +5,7 @@
 "date":"2013-09-28",
 "name":"Золотые кольца",
 "split":[
-{"date":"2013-09-28","source":"https://o-site.spb.ru/_races/130928_ZK/130928_split.htm","local":"o-site.spb.ru/_races/130928_ZK/130928_split.htm","date_from":"запись","sha256":"6869a62460c1436c","parser":"sfr","converter":2,"software":"SFR","title":"Золотые кольца (Свадебные-2013). Эстафета-выбор, 28.09.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-09-28","source":"https://o-site.spb.ru/_races/130928_ZK/130928_split.htm","local":"o-site.spb.ru/_races/130928_ZK/130928_split.htm","date_from":"запись","sha256":"6869a62460c1436c","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца (Свадебные-2013). Эстафета-выбор, 28.09.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"last":"КОСТЫЛЕВ В.","first":"КОСТЫЛЕВА М.","team":"лично","bib":"102","status":"OK","place":1,"time":7325,"punches":[[46,446],[45,752],[51,958],[52,1351],[57,1846],[58,1933],[59,2059],[60,2246],[56,2594],[100,3890],[47,4519],[50,5883],[49,6072],[54,6295],[55,6578],[53,6959]]},
@@ -53,7 +53,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-09-28","source":"https://o-site.spb.ru/_races/130928_ZK/130928_res.htm","local":"o-site.spb.ru/_races/130928_ZK/130928_res.htm","date_from":"запись","sha256":"b64162660ddafdce","parser":"sfr","converter":2,"software":"SFR","title":"Золотые кольца (Свадебные-2013). Эстафета-выбор, 28.09.2013. Протокол результатов.",
+{"date":"2013-09-28","source":"https://o-site.spb.ru/_races/130928_ZK/130928_res.htm","local":"o-site.spb.ru/_races/130928_ZK/130928_res.htm","date_from":"запись","sha256":"b64162660ddafdce","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца (Свадебные-2013). Эстафета-выбор, 28.09.2013. Протокол результатов.",
 "classes":[
 {"name":"A60","results":[
 {"last":"КОСТЫЛЕВ В.","first":"КОСТЫЛЕВА М.","team":"лично","bib":"102","status":"OK","place":1,"time":7325},

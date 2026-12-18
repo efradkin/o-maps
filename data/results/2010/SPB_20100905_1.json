@@ -5,7 +5,7 @@
 "date":"2010-09-05",
 "name":"Кубок Яркого Мира 2010, 8 этап",
 "split":[
-{"date":"2010-09-05","source":"http://www.o-site.spb.ru/_races/2010CupYM/100905_split.htm","local":"o-site.spb.ru/_races/2010CupYM/100905_split.htm","date_from":"запись","sha256":"01417f351f955e99","parser":"sfr","converter":2,"software":"SFR","title":"8 этап CYM, Ч-т Всев. р-на, Всевол. Вести. -, 05.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-05","source":"http://www.o-site.spb.ru/_races/2010CupYM/100905_split.htm","local":"o-site.spb.ru/_races/2010CupYM/100905_split.htm","date_from":"запись","sha256":"01417f351f955e99","parser":"sfr","converter":3,"software":"SFR","title":"8 этап CYM, Ч-т Всев. р-на, Всевол. Вести. -, 05.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,36,32,37,38,33,34,35,100],"results":[
 {"last":"ГЕРДО","first":"ВИКТОРИЯ","team":"Веста","bib":"401","rank":"3р","status":"OK","place":1,"time":1193,"splits":[104,268,339,510,661,819,983,1049,1185]},

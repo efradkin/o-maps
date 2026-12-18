@@ -5,7 +5,7 @@
 "date":"2019-07-07",
 "name":"Кубок Белых Ночей 2018/19, 15 этап",
 "split":[
-{"date":"2019-07-07","source":"http://o-site.spb.ru/_races/201819_BN/190707_split.htm","local":"o-site.spb.ru/_races/201819_BN/190707_split.htm","date_from":"запись","sha256":"af6a6edb2b900ec7","parser":"sfr","converter":2,"software":"SFR","title":"15 - этап. классика, 07.07.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-07-07","source":"http://o-site.spb.ru/_races/201819_BN/190707_split.htm","local":"o-site.spb.ru/_races/201819_BN/190707_split.htm","date_from":"запись","sha256":"af6a6edb2b900ec7","parser":"sfr","converter":3,"software":"SFR","title":"15 - этап. классика, 07.07.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,38,53,39,40,41,42,43,44,45,46,47,48,49,33,50,51,35,36,52,100],"results":[
 {"last":"КУРГУЗКИН","first":"ВИКТОР","bib":"220","status":"OK","place":1,"time":2436,"splits":[127,228,255,372,693,817,1006,1199,1309,1346,1433,1645,1701,1940,2023,2124,2192,2240,2322,2390,2421]},
@@ -146,7 +146,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-07-07","source":"http://o-site.spb.ru/_races/201819_BN/190707_res.htm","local":"o-site.spb.ru/_races/201819_BN/190707_res.htm","date_from":"запись","sha256":"81bf3953f194f2fc","parser":"sfr","converter":2,"software":"SFR","title":"15 - этап. классика, 07.07.2019. Протокол результатов.",
+{"date":"2019-07-07","source":"http://o-site.spb.ru/_races/201819_BN/190707_res.htm","local":"o-site.spb.ru/_races/201819_BN/190707_res.htm","date_from":"запись","sha256":"81bf3953f194f2fc","parser":"sfr","converter":3,"software":"SFR","title":"15 - этап. классика, 07.07.2019. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"КУРГУЗКИН","first":"ВИКТОР","bib":"220","status":"OK","place":1,"time":2436},

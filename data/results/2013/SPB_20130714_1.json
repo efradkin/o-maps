@@ -5,7 +5,7 @@
 "date":"2013-07-14",
 "name":"Ориентир-9",
 "split":[
-{"date":"2013-07-14","source":"http://o-site.spb.ru/_races/130331_OR/130714_split.htm","local":"o-site.spb.ru/_races/130331_OR/130714_split.htm","date_from":"запись","sha256":"181748a6559a5ba5","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-9. Классика, 14.07.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-07-14","source":"http://o-site.spb.ru/_races/130331_OR/130714_split.htm","local":"o-site.spb.ru/_races/130331_OR/130714_split.htm","date_from":"запись","sha256":"181748a6559a5ba5","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-9. Классика, 14.07.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,52,51,49,35,37,38,39,40,41,38,42,47,44,49,32,53,55,33,50,46,45,43,42,36,34,48,31,54,55],"results":[
 {"last":"РАЙКОВ","first":"АЛЕКСАНДР","team":"Балтийский Берег - Аврора","bib":"64","status":"OK","place":1,"time":4148,"splits":[107,264,393,503,700,909,979,1085,1224,1339,1476,1717,1863,1983,2274,2361,2501,2598,2775,2952,3123,3193,3251,3413,3567,3750,3861,4027,4078,4131]},
@@ -117,7 +117,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-07-14","source":"http://o-site.spb.ru/_races/130331_OR/130714_res.htm","local":"o-site.spb.ru/_races/130331_OR/130714_res.htm","date_from":"запись","sha256":"f7861d7df41f6727","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-9. Классика, 14.07.2013. Протокол результатов.",
+{"date":"2013-07-14","source":"http://o-site.spb.ru/_races/130331_OR/130714_res.htm","local":"o-site.spb.ru/_races/130331_OR/130714_res.htm","date_from":"запись","sha256":"f7861d7df41f6727","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-9. Классика, 14.07.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"РАЙКОВ","first":"АЛЕКСАНДР","year":1988,"team":"Балтийский Берег - Аврора","bib":"64","rank":"кмс","status":"OK","place":1,"time":4148},

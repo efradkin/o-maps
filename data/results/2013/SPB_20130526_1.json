@@ -5,7 +5,7 @@
 "date":"2013-05-26",
 "name":"Российский Азимут ЛО",
 "split":[
-{"date":"2013-05-26","source":"https://o-site.spb.ru/_races/130526_LO/130526_lo_split.htm","local":"o-site.spb.ru/_races/130526_LO/130526_lo_split.htm","date_from":"запись","sha256":"92fac042ecff89da","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - 2013, ЛО, Всеволожск. выбор, _р SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж35 Ж55 М10 М12 М14 М16 М18 М21 М35 М55 Ж10",
+{"date":"2013-05-26","source":"https://o-site.spb.ru/_races/130526_LO/130526_lo_split.htm","local":"o-site.spb.ru/_races/130526_LO/130526_lo_split.htm","date_from":"запись","sha256":"92fac042ecff89da","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2013, ЛО, Всеволожск. выбор, _р SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж35 Ж55 М10 М12 М14 М16 М18 М21 М35 М55 Ж10",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Булавина","first":"Софья","year":2003,"team":"С-Бор-Ювента-ор","bib":"617","status":"OK","place":1,"time":667,"punches":[[49,41],[33,94],[32,117],[57,158],[54,252],[31,426],[36,403],[47,451],[100,657]],"invalid":"накопленные времена убывают"},

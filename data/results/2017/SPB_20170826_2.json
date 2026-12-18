@@ -5,7 +5,7 @@
 "date":"2017-08-26",
 "name":"Перспектива, 4 этап",
 "split":[
-{"date":"2017-08-26","source":"https://o-site.spb.ru/_races/170826_Per/170826_split.htm","local":"o-site.spb.ru/_races/170826_Per/170826_split.htm","date_from":"запись","sha256":"1736b1f056150f24","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. 4-й этап, 26.08.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-08-26","source":"https://o-site.spb.ru/_races/170826_Per/170826_split.htm","local":"o-site.spb.ru/_races/170826_Per/170826_split.htm","date_from":"запись","sha256":"1736b1f056150f24","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. 4-й этап, 26.08.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[52,41,51,49,50,100],"results":[
 {"last":"ВАСИЛЬЕВ","first":"ДМИТРИЙ","team":"Охта","bib":"111","status":"OK","place":1,"time":2295,"splits":[461,1005,1215,1646,1822,2089]},
@@ -159,7 +159,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-08-26","source":"https://o-site.spb.ru/_races/170826_Per/170826_res.htm","local":"o-site.spb.ru/_races/170826_Per/170826_res.htm","date_from":"запись","sha256":"894d27a8a0abe333","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. 4-й этап, 26.08.2017. Протокол результатов.",
+{"date":"2017-08-26","source":"https://o-site.spb.ru/_races/170826_Per/170826_res.htm","local":"o-site.spb.ru/_races/170826_Per/170826_res.htm","date_from":"запись","sha256":"894d27a8a0abe333","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. 4-й этап, 26.08.2017. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ВАСИЛЬЕВ","first":"ДМИТРИЙ","year":2005,"team":"Охта","bib":"111","status":"OK","place":1,"time":2295},

@@ -5,7 +5,7 @@
 "date":"2013-08-18",
 "name":"Кубок Яркого Мира 2013, 7 этап",
 "split":[
-{"date":"2013-08-18","source":"http://www.o-site.spb.ru/_races/2013CupYM/130818_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130818_split.htm","date_from":"запись","sha256":"50e1e96d2d184b76","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира - 2013. 7 этап, короткая дистанция, 18.08.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-08-18","source":"http://www.o-site.spb.ru/_races/2013CupYM/130818_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130818_split.htm","date_from":"запись","sha256":"50e1e96d2d184b76","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира - 2013. 7 этап, короткая дистанция, 18.08.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,33,37,35,38,100],"results":[
 {"last":"Иванова","first":"Арина","team":"лично","bib":"534","status":"OK","place":1,"time":2307,"splits":[389,551,1222,1717,2122,2299]}

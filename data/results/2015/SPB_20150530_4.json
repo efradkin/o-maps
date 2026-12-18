@@ -5,7 +5,7 @@
 "date":"2015-05-30",
 "name":"Кубок Белых Ночей 2014/15, 9 этап",
 "split":[
-{"date":"2015-05-30","source":"http://o-site.spb.ru/_races/WNC2015/150530_split.htm","local":"o-site.spb.ru/_races/WNC2015/150530_split.htm","date_from":"запись","sha256":"4d12c66b592ec2f5","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 9 этап. классика, 0:57 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф МА",
+{"date":"2015-05-30","source":"http://o-site.spb.ru/_races/WNC2015/150530_split.htm","local":"o-site.spb.ru/_races/WNC2015/150530_split.htm","date_from":"запись","sha256":"4d12c66b592ec2f5","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 9 этап. классика, 0:57 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф МА",
 "classes":[
 {"name":"МА","controls":[53,41,44,46,45,55,40,47,56,49,50,51,58,52,35,33,57,43,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Эверест","bib":"258","status":"OK","place":1,"time":2645,"splits":[146,310,335,439,539,758,1021,1394,1302,1576,1708,1814,1941,2011,2212,2308,2369,2591,2627],"invalid":"накопленные времена убывают"},
@@ -272,7 +272,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-05-30","source":"http://o-site.spb.ru/_races/WNC2015/150530_res.htm","local":"o-site.spb.ru/_races/WNC2015/150530_res.htm","date_from":"запись","sha256":"f0e42ceccc02597b","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 9 этап. классика, 0:57 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф МА",
+{"date":"2015-05-30","source":"http://o-site.spb.ru/_races/WNC2015/150530_res.htm","local":"o-site.spb.ru/_races/WNC2015/150530_res.htm","date_from":"запись","sha256":"f0e42ceccc02597b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 9 этап. классика, 0:57 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Эверест","bib":"258","status":"OK","place":1,"time":2645},

@@ -5,7 +5,7 @@
 "date":"2020-10-03",
 "name":"Осенний марш-бросок",
 "split":[
-{"date":"2020-10-03","source":"https://kandid.ru/omb20s.htm","local":"kandid.ru/omb20s.htm","date_from":"запись","sha256":"3a3df11ebd6c729b","parser":"sfr","converter":2,"software":"SFR","title":"Осенний Марш-Бросок 03-04.10.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-10-03","source":"https://kandid.ru/omb20s.htm","local":"kandid.ru/omb20s.htm","date_from":"запись","sha256":"3a3df11ebd6c729b","parser":"sfr","converter":3,"software":"SFR","title":"Осенний Марш-Бросок 03-04.10.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М","results":[
 {"last":"Якимов","first":"Семён","team":"Blizzard","bib":"54","status":"OK","place":1,"time":29350,"punches":[[31,498],[32,1110],[33,2065],[34,2701],[35,3522],[36,4503],[37,5433],[38,6610],[39,8007],[40,9086],[41,10100],[42,11676],[43,12827],[44,14487],[45,15769],[46,17500],[47,18299],[48,19175],[49,19528],[250,84748],[51,85831],[52,86852],[53,87214],[54,88448],[55,89115],[56,89793],[57,92015],[58,93638]],"invalid":"время на КП 93638 с больше результата 29350 с"},
@@ -399,7 +399,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-10-03","source":"https://kandid.ru/omb20r.htm","local":"kandid.ru/omb20r.htm","date_from":"запись","sha256":"f88fd078bf53d7fb","parser":"sfr","converter":2,"software":"SFR","title":"Осенний Марш-Бросок 03-04.10.2020. Протокол результатов.",
+{"date":"2020-10-03","source":"https://kandid.ru/omb20r.htm","local":"kandid.ru/omb20r.htm","date_from":"запись","sha256":"f88fd078bf53d7fb","parser":"sfr","converter":3,"software":"SFR","title":"Осенний Марш-Бросок 03-04.10.2020. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"Якимов","first":"Семён","team":"Blizzard","bib":"54","status":"OK","place":1,"time":29350},

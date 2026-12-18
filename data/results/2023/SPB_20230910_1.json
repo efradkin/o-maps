@@ -5,7 +5,7 @@
 "date":"2023-09-10",
 "name":"Чемпионат и Первенство Санкт-Петербурга, кросс-лонг",
 "split":[
-{"date":"2023-09-10","source":"https://o-site.spb.ru/_races/230910/split.htm","local":"o-site.spb.ru/_races/230910/split.htm","date_from":"запись","sha256":"4b663618efdae155","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга по спортивному ориентированию. , 10.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-10","source":"https://o-site.spb.ru/_races/230910/split.htm","local":"o-site.spb.ru/_races/230910/split.htm","date_from":"запись","sha256":"4b663618efdae155","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга по спортивному ориентированию. , 10.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[78,32,33,34,35,36,100],"results":[
 {"name":"РАЙКОВ ЮРИЙ","year":2013,"team":"Балт. берег - АврорА","bib":"2133","rank":"2ю","status":"OK","place":1,"time":1169,"splits":[131,285,487,718,900,1082,1148]},

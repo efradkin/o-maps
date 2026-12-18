@@ -5,7 +5,7 @@
 "date":"2010-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2010-11-04","source":"https://o-site.spb.ru/_races/101104_Az/101104_split.htm","local":"o-site.spb.ru/_races/101104_Az/101104_split.htm","date_from":"запись","sha256":"bc486910699e2bd2","parser":"sfr","converter":2,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-11-04","source":"https://o-site.spb.ru/_races/101104_Az/101104_split.htm","local":"o-site.spb.ru/_races/101104_Az/101104_split.htm","date_from":"запись","sha256":"bc486910699e2bd2","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M21","controls":[36,38,39,55,53,41,44,47,49,50,51,59,60,32,100,62,40,42,43,45,48,52,57,61,35,56,46,37,31,100],"results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","team":"ALKO-STOP","bib":"133","status":"OK","place":1,"time":5880,"splits":[227,317,434,670,777,966,1171,1363,1716,1896,2103,2357,2554,2752,2908,3057,3273,3584,3760,3854,4116,4452,4562,4858,4946,5154,5319,5467,5782,5849]},
@@ -293,7 +293,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-11-04","source":"https://o-site.spb.ru/_races/101104_Az/101104_res.htm","local":"o-site.spb.ru/_races/101104_Az/101104_res.htm","date_from":"запись","sha256":"cbbe2d8a7047be6d","parser":"sfr","converter":2,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2010. Протокол результатов.",
+{"date":"2010-11-04","source":"https://o-site.spb.ru/_races/101104_Az/101104_res.htm","local":"o-site.spb.ru/_races/101104_Az/101104_res.htm","date_from":"запись","sha256":"cbbe2d8a7047be6d","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2010. Протокол результатов.",
 "classes":[
 {"name":"M21","results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","year":1986,"team":"ALKO-STOP","bib":"133","rank":"мс","status":"OK","place":1,"time":5880},

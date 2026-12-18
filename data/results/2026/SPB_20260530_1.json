@@ -5,7 +5,7 @@
 "date":"2026-05-30",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2026-05-30","source":"https://o-site.spb.ru/_races/260530_SPB/splits.html","local":"o-site.spb.ru/_races/260530_SPB/splits.html","date_from":"запись","sha256":"ebe8e9f8b2cf8b15","parser":"sfr","converter":2,"software":"SFR","title":"Эстафета - Кросс - эстафета - 2 человека (0830061811Я) - 30.05.2026",
+{"date":"2026-05-30","source":"https://o-site.spb.ru/_races/260530_SPB/splits.html","local":"o-site.spb.ru/_races/260530_SPB/splits.html","date_from":"запись","sha256":"ebe8e9f8b2cf8b15","parser":"sfr","converter":3,"software":"SFR","title":"Эстафета - Кросс - эстафета - 2 человека (0830061811Я) - 30.05.2026",
 "classes":[
 {"name":"Ж21","results":[
 {"name":"Лахманова Татьяна","bib":"428.2","status":"OK","place":1,"time":1424,"punches":[[40,53],[41,180],[51,232],[65,348],[49,387],[50,449],[62,504],[42,578],[44,633],[52,827],[53,944],[54,1003],[55,1158],[59,1227],[46,1273],[63,1325],[38,1383],[100,1407]]},

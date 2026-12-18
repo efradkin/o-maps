@@ -5,7 +5,7 @@
 "date":"2017-05-10",
 "name":"Царскосельский Азимут",
 "split":[
-{"date":"2017-05-10","source":"https://o-site.spb.ru/_races/170426_CA/170510_split.htm","local":"o-site.spb.ru/_races/170426_CA/170510_split.htm","date_from":"запись","sha256":"d73c2b66d3a9e634","parser":"sfr","converter":2,"software":"SFR","title":"Царскосельский азимут-2017. Выбор, 10.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-10","source":"https://o-site.spb.ru/_races/170426_CA/170510_split.htm","local":"o-site.spb.ru/_races/170426_CA/170510_split.htm","date_from":"запись","sha256":"d73c2b66d3a9e634","parser":"sfr","converter":3,"software":"SFR","title":"Царскосельский азимут-2017. Выбор, 10.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ОЛИФИР","first":"ЛЕОНИД","team":"ДТ Пушкин","bib":"346","status":"OK","place":1,"time":1768,"punches":[[49,357],[43,433],[44,650],[42,889],[33,1015],[38,1627],[45,1680],[100,1750]]},
@@ -253,7 +253,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-05-10","source":"https://o-site.spb.ru/_races/170426_CA/170510_res.htm","local":"o-site.spb.ru/_races/170426_CA/170510_res.htm","date_from":"запись","sha256":"7bc6951ef360cb4d","parser":"sfr","converter":2,"software":"SFR","title":"Царскосельский азимут-2017. Выбор, 10.05.2017. Протокол результатов.",
+{"date":"2017-05-10","source":"https://o-site.spb.ru/_races/170426_CA/170510_res.htm","local":"o-site.spb.ru/_races/170426_CA/170510_res.htm","date_from":"запись","sha256":"7bc6951ef360cb4d","parser":"sfr","converter":3,"software":"SFR","title":"Царскосельский азимут-2017. Выбор, 10.05.2017. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ОЛИФИР","first":"ЛЕОНИД","team":"ДТ Пушкин","bib":"346","status":"OK","place":1,"time":1768},

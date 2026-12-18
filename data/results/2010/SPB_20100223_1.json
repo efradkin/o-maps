@@ -5,7 +5,7 @@
 "date":"2010-02-23",
 "name":"Невская карусель, 3 этап",
 "split":[
-{"date":"2010-02-23","source":"https://o-site.spb.ru/_races/100223_LO/100223_split.htm","local":"o-site.spb.ru/_races/100223_LO/100223_split.htm","date_from":"запись","sha256":"40062872693bbdb6","parser":"sfr","converter":2,"software":"SFR","title":"Невская карусель - 3-й этап. Эстафета, 23.02.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-02-23","source":"https://o-site.spb.ru/_races/100223_LO/100223_split.htm","local":"o-site.spb.ru/_races/100223_LO/100223_split.htm","date_from":"запись","sha256":"40062872693bbdb6","parser":"sfr","converter":3,"software":"SFR","title":"Невская карусель - 3-й этап. Эстафета, 23.02.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЯКОРЬ","first":"СЕРГЕЙ","team":"СДЮСШ ОР№2 ГОЛЬФСТРИМ","bib":"103.3","status":"OK","place":1,"time":1946,"punches":[[32,160],[50,278],[33,397],[41,609],[34,787],[36,927],[44,1100],[39,1212],[37,1371],[40,1551],[42,1658],[43,1810],[80,1878]]},
@@ -94,7 +94,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-02-23","source":"https://o-site.spb.ru/_races/100223_LO/100223_res.htm","local":"o-site.spb.ru/_races/100223_LO/100223_res.htm","date_from":"запись","sha256":"879290e0390f44be","parser":"sfr","converter":2,"software":"SFR","title":"Невская карусель - 3-й этап. Эстафета, 23.02.2010. Протокол результатов.",
+{"date":"2010-02-23","source":"https://o-site.spb.ru/_races/100223_LO/100223_res.htm","local":"o-site.spb.ru/_races/100223_LO/100223_res.htm","date_from":"запись","sha256":"879290e0390f44be","parser":"sfr","converter":3,"software":"SFR","title":"Невская карусель - 3-й этап. Эстафета, 23.02.2010. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"БУДКИН МАЛЫШЕВ КУЗЬМИН","first":"АЛЕКСЕЙ НИКОЛАЙ ВАСИЛИЙ","team":"ALKO-STOP, ALKO-STOP, ALKO-STOP","bib":"101","status":"OK","place":1,"time":6242},

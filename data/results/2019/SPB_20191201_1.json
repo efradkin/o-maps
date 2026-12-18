@@ -5,7 +5,7 @@
 "date":"2019-12-01",
 "name":"Открытая тренировка Маркир «69-й километр»",
 "split":[
-{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201tr/191201_split.htm","local":"o-site.spb.ru/_races/191201tr/191201_split.htm","date_from":"запись","sha256":"ce1ff0653d5a9f54","parser":"sfr","converter":2,"software":"SFR","title":"Маркир \"69-й километр\". Маркир, 01.12.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201tr/191201_split.htm","local":"o-site.spb.ru/_races/191201tr/191201_split.htm","date_from":"запись","sha256":"ce1ff0653d5a9f54","parser":"sfr","converter":3,"software":"SFR","title":"Маркир \"69-й километр\". Маркир, 01.12.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,133,134,35,136,137,138,139,40,141,142,143,44,145,146,147,148],"results":[
 {"last":"МОГИЛЬНЫЙ","first":"ИЛЬЯ","year":1997,"team":"ИНГРИЯ\" МБУ \"ВСШОР\"\"","bib":"246","status":"OK","place":1,"time":2243,"splits":[null,245,419,519,652,837,921,981,1256,1288,1375,1414,1462,1611,1700,1861,2041,2127]},
@@ -394,7 +394,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201tr/191201_res.htm","local":"o-site.spb.ru/_races/191201tr/191201_res.htm","date_from":"запись","sha256":"34aa8128d7255d46","parser":"sfr","converter":2,"software":"SFR","title":"Маркир \"69-й километр\". Маркир, 01.12.2019. Протокол результатов.",
+{"date":"2019-12-01","source":"https://o-site.spb.ru/_races/191201tr/191201_res.htm","local":"o-site.spb.ru/_races/191201tr/191201_res.htm","date_from":"запись","sha256":"34aa8128d7255d46","parser":"sfr","converter":3,"software":"SFR","title":"Маркир \"69-й километр\". Маркир, 01.12.2019. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"МОГИЛЬНЫЙ","first":"ИЛЬЯ","year":1997,"team":"ИНГРИЯ\" МБУ \"ВСШОР\"\"","bib":"246","status":"OK","place":1,"time":2243},

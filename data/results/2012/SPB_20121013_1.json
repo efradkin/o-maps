@@ -5,7 +5,7 @@
 "date":"2012-10-13",
 "name":"Sprint Tour Spb",
 "res":[
-{"date":"2012-10-13","source":"http://o-site.spb.ru/_races/121013/121013_res.htm","local":"o-site.spb.ru/_races/121013/121013_res.htm","date_from":"запись","sha256":"6e5e487edae41b0e","parser":"sfr","converter":2,"software":"SFR","title":"Sprint Tour SPb. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Мужчины",
+{"date":"2012-10-13","source":"http://o-site.spb.ru/_races/121013/121013_res.htm","local":"o-site.spb.ru/_races/121013/121013_res.htm","date_from":"запись","sha256":"6e5e487edae41b0e","parser":"sfr","converter":3,"software":"SFR","title":"Sprint Tour SPb. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Мужчины",
 "classes":[
 {"name":"Мужчины","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","year":1991,"team":"СЕВЕРНЫЙ ВЕТЕР","bib":"48","rank":"мс","status":"OK","place":1,"time":814},

@@ -5,7 +5,7 @@
 "date":"2022-07-03",
 "name":"Техника и Тактика",
 "split":[
-{"date":"2022-07-03","source":"https://o-site.spb.ru/_races/2022TT/220703YC_split.htm","local":"o-site.spb.ru/_races/2022TT/220703YC_split.htm","date_from":"запись","sha256":"37902e672eeb87ec","parser":"sfr","converter":2,"software":"SFR","title":"Техника и Тактика (ЯК). тренировка, 03.07.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-07-03","source":"https://o-site.spb.ru/_races/2022TT/220703YC_split.htm","local":"o-site.spb.ru/_races/2022TT/220703YC_split.htm","date_from":"запись","sha256":"37902e672eeb87ec","parser":"sfr","converter":3,"software":"SFR","title":"Техника и Тактика (ЯК). тренировка, 03.07.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"2,3км*8кп","controls":[31,32,35,34,33,36,37,38],"results":[
 {"name":"Бурдина Любовь","year":2010,"team":"'Ингрия' МАУ ВЦФКС","bib":"171","rank":"3р","status":"OK","place":1,"time":1151,"splits":[82,167,372,498,595,763,911,993]},

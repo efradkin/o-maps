@@ -5,7 +5,7 @@
 "date":"2019-05-02",
 "name":"Горный кросс-67",
 "split":[
-{"date":"2019-05-02","source":"http://www.o-site.spb.ru/_races/2019GK/190502R_split.htm","local":"o-site.spb.ru/_races/2019GK/190502R_split.htm","date_from":"запись","sha256":"d6173af002fafb2c","parser":"sfr","converter":2,"software":"SFR","title":"Горный кросс - 67. рогейн, 02.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-02","source":"http://www.o-site.spb.ru/_races/2019GK/190502R_split.htm","local":"o-site.spb.ru/_races/2019GK/190502R_split.htm","date_from":"запись","sha256":"d6173af002fafb2c","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - 67. рогейн, 02.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"2-Ru","results":[
 {"name":"Капустин-Владим","team":"Ярославец","bib":"113","status":"OK","place":1,"time":7389,"points":38,"punches":[[24,180],[23,409],[37,969],[42,1344],[25,1637],[26,1881],[39,2149],[31,2636],[32,3492],[38,4073],[33,4570],[41,5021],[29,5636],[43,6418],[22,7070]]},

@@ -5,7 +5,7 @@
 "date":"2024-04-29",
 "name":"Чемпионат и Первенство Санкт-Петербурга, кросс-спринт",
 "split":[
-{"date":"2024-04-29","source":"https://o-site.spb.ru/_races/240429/240429_splits.htm","local":"reskeep.ru/event/download/results-file_id-632.html","date_from":"запись","sha256":"464873b24544d4b3","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - спринт (0830011811Я), 29.04.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-04-29","source":"https://o-site.spb.ru/_races/240429/240429_splits.htm","local":"reskeep.ru/event/download/results-file_id-632.html","date_from":"запись","sha256":"464873b24544d4b3","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - спринт (0830011811Я), 29.04.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[55,53,75,52,77,57,59,64,67,69,70,71,100],"results":[
 {"name":"АМИНИН Роман","year":2016,"team":"Балт. Берег-Витязь","bib":"8034","status":"OK","place":1,"time":644,"splits":[58,121,203,240,291,333,378,422,477,510,561,600,625]},

@@ -5,7 +5,7 @@
 "date":"2023-09-09",
 "name":"Приз газеты «Всеволожские вести»",
 "split":[
-{"date":"2023-09-09","source":"https://o-site.spb.ru/_races/230909/230909_split.htm","local":"o-site.spb.ru/_races/230909/230909_split.htm","date_from":"запись","sha256":"20a652c8910c59c6","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожские Вести. кросс-классика, 09.09.2023, Румболовский парк. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-09","source":"https://o-site.spb.ru/_races/230909/230909_split.htm","local":"o-site.spb.ru/_races/230909/230909_split.htm","date_from":"запись","sha256":"20a652c8910c59c6","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожские Вести. кросс-классика, 09.09.2023, Румболовский парк. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[38,47,39,40,33,35,45,100],"results":[
 {"name":"Самбура Савелий","year":2017,"team":"31 КП-Сестрорецк","bib":"135","rank":"1ю","status":"OK","place":1,"time":1107,"splits":[124,383,507,651,685,838,988,1090]},

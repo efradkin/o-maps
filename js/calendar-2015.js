@@ -1183,8 +1183,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15061215_NA/150614_split_G.htm',
             'https://o-site.spb.ru/_races/15061215_NA/150614_split_Ut.htm'
         ],
-        starters: {'2015-06-12': 755, '2015-06-13': 785},
-        finishers: {'2015-06-12': 676, '2015-06-13': 706},
+        starters: {'2015-06-12': 755, '2015-06-13': 785, '2015-06-14 150614_split_G': 307, '2015-06-14 150614_split_Ut': 451},
+        finishers: {'2015-06-12': 676, '2015-06-13': 706, '2015-06-14 150614_split_G': 294, '2015-06-14 150614_split_Ut': 378},
         start: 'NA',
         o_site: '15061215_NA',
         bulletin: 'https://o-site.spb.ru/_races/15061215_NA/15061214_info1_.htm',
@@ -1207,8 +1207,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/15061621/150620_split.htm',
             'https://o-site.spb.ru/_races/15061621/150621_split.htm'
         ],
-        starters: {'2015-06-16': 836, '2015-06-18': 837, '2015-06-19': 864, '2015-06-20': 1020, '2015-06-21': 939},
-        finishers: {'2015-06-16': 787, '2015-06-18': 776, '2015-06-19': 863, '2015-06-20': 952, '2015-06-21': 858},
+        starters: {'2015-06-16': 836, '2015-06-17 150617_split1': 660, '2015-06-17 150617_split2': 173, '2015-06-18': 837, '2015-06-19': 864, '2015-06-20': 1020, '2015-06-21': 939},
+        finishers: {'2015-06-16': 787, '2015-06-17 150617_split1': 625, '2015-06-17 150617_split2': 164, '2015-06-18': 776, '2015-06-19': 863, '2015-06-20': 952, '2015-06-21': 858},
         start: ['WN','YM'],
         o_site: '15061621',
         bulletin: 'https://o-site.spb.ru/_races/15061621/15061621_info.pdf',
@@ -1342,6 +1342,8 @@ let events2015 = [
         o_reg: 498,
         res: ['https://o-site.spb.ru/_races/150801/150801_res.htm', 'https://o-site.spb.ru/_races/150801/150801_res_kids.htm'],
         split: ['https://o-site.spb.ru/_races/150801/150801_split.htm', 'https://o-site.spb.ru/_races/150801/150801_split_kids.htm'],
+        starters: {'2015-08-01 150801_split': 99, '2015-08-01 150801_split_kids': 23},
+        finishers: {'2015-08-01 150801_split': 99, '2015-08-01 150801_split_kids': 21},
         info: 'Рогейн в мультиспортивном формате. Участникам предлагаются следующие форматы: «MR-6» мультирогейн в формате 6 часов, «MR-3» мультирогейн в формате 3 часа, «Kids 9-11» (дети от 9 до 11 лет), «Kids 12-14» (дети от 12 до 14 лет).',
         fmt: '6, 3',
         o_site: '150801',
@@ -1361,6 +1363,8 @@ let events2015 = [
             'https://rogaining.ru/news/rogaine-news/results-events'
         ],
         split: ['https://o-site.spb.ru/_races/150809/150808_split.htm', 'https://web.archive.org/web/20160730220217/http://piterhappening.ru/docs/150808_split.htm'],
+        starters: 139,
+        finishers: 139,
         info: '24 часа Велосипедный рогейн — Чемпионат России. Одновременно проводятся рогейны в двух альтернативных форматах: 9 часов Велосипедный рогейн - «Питер Хэппининг 2015» 9 часов Беговой рогейн - «Питер Хэппининг 2015». Победители: Владимир Левченко, Илья Строганов (MDK - Russia Adventure Team) – 330, 22:02:44; 2. Нагаев А., Колганов Е. (Chasing Daylight) 330; СО: Барышникова Н., Кашин Д., Розанов П. (Беличий отряд) 295; ЖО: Сафина М., Миронова И. (Полный X-Race) 217. Команд — 34, участников — 70.',
         start: 'RRC',
         o_site: '150809',
@@ -2021,6 +2025,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/151017_Az/151017_res_st.htm'
         ],
         split: ['https://o-site.spb.ru/_races/151017_Az/151017_split.htm', 'https://o-site.spb.ru/_races/151017_Az/151017_split_st.htm'],
+        starters: {'2015-10-17 151017_split': 179, '2015-10-17 151017_split_st': 167},
+        finishers: {'2015-10-17 151017_split': 156, '2015-10-17 151017_split_st': 134},
         o_site: '151017_Az'
     },
     {
@@ -2201,7 +2207,9 @@ let events2015 = [
         reg: 'http://o-reg.spb.ru/',
         o_site: '151108',
         bulletin: 'https://o-site.spb.ru/_races/151108/151108_info.pdf',
-        split: ['https://o-site.spb.ru/_races/151108/151108_res.htm', 'https://o-site.spb.ru/_races/151108/151108_split.htm']
+        split: ['https://o-site.spb.ru/_races/151108/151108_res.htm', 'https://o-site.spb.ru/_races/151108/151108_split.htm'],
+        starters: 133,
+        finishers: 98
     },
     {
         id: 'SPB_20151114_1',
@@ -2295,6 +2303,8 @@ let events2015 = [
         start: 'SNOW_WAY',
         res: ['https://o-site.spb.ru/_races/151122_ST/151122_res.htm', 'https://o-site.spb.ru/_races/151122_ST/151122_itogrez.pdf'],
         split: 'https://o-site.spb.ru/_races/151122_ST/151122_split.htm',
+        starters: 1309,
+        finishers: 1151,
         bulletin: 'https://o-site.spb.ru/_races/151122_ST/151122_info4.htm',
         o_site: '151122_ST',
         orgeo: 2327,
@@ -2467,6 +2477,8 @@ let events2015 = [
             'https://o-site.spb.ru/_races/151220_ST/151220_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/151220_ST/151220_split.htm',
+        starters: 997,
+        finishers: 849,
         bulletin: 'https://o-site.spb.ru/_races/151220_ST/151220_info_3.pdf',
         info: 'Вид программы: Ориентирование по выбору с обязательным первым КП.',
         video: 'http://www.northernwind.spb.ru/online/video/',

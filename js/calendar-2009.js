@@ -55,6 +55,8 @@ let events2009 = [
         start: 'SNOW_WAY',
         res: ['https://o-site.spb.ru/_races/090125/090125_res.pdf', 'https://o-site.spb.ru/_races/090125/090125_res.zip'],
         split: ['https://o-site.spb.ru/_races/090125/090125_res.zip', 'https://o-site.spb.ru/_races/090125/090125_splits.htm'],
+        starters: 1002,
+        finishers: 840,
         o_site: '090125',
         bulletin: 'https://o-site.spb.ru/_races/090125/090125_info2.htm',
         map: 'aleksandrino_south_2007'
@@ -1157,6 +1159,8 @@ let events2009 = [
         name: 'Шестиэтапные эстафеты',
         res: 'https://o-site.spb.ru/_races/090920/090920_res.htm',
         split: ['https://o-site.spb.ru/_races/090920/090920_split.htm', 'https://o-site.spb.ru/_races/090920/090920_split_tren.htm'],
+        starters: {'2009-09-20 090920_split': 274, '2009-09-20 090920_split_tren': 10},
+        finishers: {'2009-09-20 090920_split': 230, '2009-09-20 090920_split_tren': 3},
         info: 'Межклубные шестиэтапные эстафеты, проводимые клубом Северный Ветер',
         o_site: '090920',
         map: 'nevsky_2007'
@@ -1421,6 +1425,8 @@ let events2009 = [
         name: 'Финал Кубка ФСО',
         res: ['https://o-site.spb.ru/_races/091025/091025_res.htm', 'https://o-site.spb.ru/_races/091025/091125_res.xls'],
         split: ['https://o-site.spb.ru/_races/091025/091025_split.htm', 'https://o-site.spb.ru/_races/091025/091025_split.zip'],
+        starters: 571,
+        finishers: 538,
         o_site: '091025',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#30',
         bulletin: 'https://o-site.spb.ru/_races/091025/091025_info.htm'

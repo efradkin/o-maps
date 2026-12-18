@@ -5,7 +5,7 @@
 "date":"2017-11-06",
 "name":"Кубок Белых Ночей 2017/18, 3 этап",
 "split":[
-{"date":"2017-11-06","source":"http://o-site.spb.ru/_races/2018WN/171106_split.htm","local":"o-site.spb.ru/_races/2018WN/171106_split.htm","date_from":"запись","sha256":"85473af11f5e8c36","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 3 Этап . Кубок БН, 06.11.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-11-06","source":"http://o-site.spb.ru/_races/2018WN/171106_split.htm","local":"o-site.spb.ru/_races/2018WN/171106_split.htm","date_from":"запись","sha256":"85473af11f5e8c36","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 3 Этап . Кубок БН, 06.11.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,33,37,36,38,35,34,39,40,41,42,43,48,47,46,45,44,49,50,31],"results":[
 {"last":"ПАЛАДИЕВ","first":"ЕВГЕНИЙ","team":"NORD WEST","bib":"165","status":"OK","place":1,"time":3752,"splits":[30,273,507,603,675,801,1082,1433,1569,1709,1860,1998,2489,2573,2692,2885,3030,3301,3588,3665]},
@@ -143,7 +143,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-11-06","source":"http://o-site.spb.ru/_races/2018WN/171106_res.htm","local":"o-site.spb.ru/_races/2018WN/171106_res.htm","date_from":"запись","sha256":"224df489e7ffafcc","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 3 Этап . Кубок БН, 06.11.2017. Протокол результатов.",
+{"date":"2017-11-06","source":"http://o-site.spb.ru/_races/2018WN/171106_res.htm","local":"o-site.spb.ru/_races/2018WN/171106_res.htm","date_from":"запись","sha256":"224df489e7ffafcc","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 3 Этап . Кубок БН, 06.11.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПАЛАДИЕВ","first":"ЕВГЕНИЙ","team":"NORD WEST","bib":"165","status":"OK","place":1,"time":3752},

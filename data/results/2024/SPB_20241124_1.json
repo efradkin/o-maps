@@ -5,7 +5,7 @@
 "date":"2024-11-24",
 "name":"Снежная тропа",
 "split":[
-{"date":"2024-11-24","source":"https://o-site.spb.ru/_races/241124/split1.htm","local":"o-site.spb.ru/_races/241124/split1.htm","date_from":"запись","sha256":"15b9e1db797a1317","parser":"sfr","converter":2,"software":"SFR","title":"Снежная тропа. Сосновка, 24.11.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-11-24","source":"https://o-site.spb.ru/_races/241124/split1.htm","local":"o-site.spb.ru/_races/241124/split1.htm","date_from":"запись","sha256":"15b9e1db797a1317","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Сосновка, 24.11.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[40,36,58,88,76,100],"results":[
 {"name":"НАЙДИОНОВА Ронья","bib":"3471","status":"OK","place":1,"time":512,"splits":[108,162,247,340,432,501]},

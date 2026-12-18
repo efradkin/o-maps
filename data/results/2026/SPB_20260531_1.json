@@ -5,7 +5,7 @@
 "date":"2026-05-31",
 "name":"Российский азимут",
 "split":[
-{"date":"2026-05-31","source":"https://o-site.spb.ru/_races/260531_RA/260531_split.html","local":"reskeep.ru/event/download/results-file_id-895.html","date_from":"запись","sha256":"50b05f4537132d88","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - Кросс - спринт (0830011811Я) - 31.05.2026",
+{"date":"2026-05-31","source":"https://o-site.spb.ru/_races/260531_RA/260531_split.html","local":"reskeep.ru/event/download/results-file_id-895.html","date_from":"запись","sha256":"50b05f4537132d88","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - Кросс - спринт (0830011811Я) - 31.05.2026",
 "classes":[
 {"name":"Ж10","controls":[45,57,43,55,37,69,38,67,62,100],"results":[
 {"name":"ЯКОВЛЕВА МАРИЯ","bib":"1378","status":"OK","place":1,"time":601,"splits":[70,168,225,254,311,348,394,439,554,589]},

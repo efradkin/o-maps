@@ -5,7 +5,7 @@
 "date":"2020-12-12",
 "name":"Индивидуальная тренировка",
 "split":[
-{"date":"2020-12-12","source":"https://o-site.spb.ru/_races/201212/201212_split.htm","local":"o-site.spb.ru/_races/201212/201212_split.htm","date_from":"запись","sha256":"6eee2082f5b92f75","parser":"sfr","converter":2,"software":"SFR","title":"На окраине Пушкина-2. Кросс-классика, 12.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-12","source":"https://o-site.spb.ru/_races/201212/201212_split.htm","local":"o-site.spb.ru/_races/201212/201212_split.htm","date_from":"запись","sha256":"6eee2082f5b92f75","parser":"sfr","converter":3,"software":"SFR","title":"На окраине Пушкина-2. Кросс-классика, 12.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[33,39,38,36,34,41,44,40,42,35,43,32,37,31],"results":[
 {"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","team":"лично","bib":"246","status":"OK","place":1,"time":2070,"splits":[114,273,370,538,688,934,1065,1186,1369,1479,1587,1729,1874,2033]},
@@ -148,7 +148,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-12","source":"https://o-site.spb.ru/_races/201212/201212_rez.htm","local":"o-site.spb.ru/_races/201212/201212_rez.htm","date_from":"запись","sha256":"84166cb47f9f7b29","parser":"sfr","converter":2,"software":"SFR","title":"На окраине Пушкина-2. Кросс-классика, 12.12.2020. Протокол результатов.",
+{"date":"2020-12-12","source":"https://o-site.spb.ru/_races/201212/201212_rez.htm","local":"o-site.spb.ru/_races/201212/201212_rez.htm","date_from":"запись","sha256":"84166cb47f9f7b29","parser":"sfr","converter":3,"software":"SFR","title":"На окраине Пушкина-2. Кросс-классика, 12.12.2020. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","year":1980,"team":"лично","bib":"246","status":"OK","place":1,"time":2070},

@@ -5,7 +5,7 @@
 "date":"2025-08-02",
 "name":"Кубок Белых Ночей №16",
 "split":[
-{"date":"2025-08-02","source":"https://reskeep.ru/event/download/results-file?id=714","local":"reskeep.ru/event/download/results-file_id-714.html","date_from":"запись","sha256":"0330a231a7e40d73","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. , . Протокол результатов (промежуточные времена).",
+{"date":"2025-08-02","source":"https://reskeep.ru/event/download/results-file?id=714","local":"reskeep.ru/event/download/results-file_id-714.html","date_from":"запись","sha256":"0330a231a7e40d73","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. , . Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,31,38,39,40,41,42,43,44,45,46,33,35,48,34,47,36,49,37,50,51,100],"results":[
 {"name":"Райков Александр","team":"КУЗЬМОЛОВО","bib":"150","status":"OK","place":1,"time":3255,"splits":[165,275,498,658,708,920,1060,1158,1385,1534,1649,1765,1940,1994,2113,2175,2433,2545,2689,2922,3064,3220]},

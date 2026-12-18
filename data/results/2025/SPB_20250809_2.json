@@ -5,7 +5,7 @@
 "date":"2025-08-09",
 "name":"Исторический не рогейн «По следам истории»",
 "split":[
-{"date":"2025-08-09","source":"https://o-site.spb.ru/_races/250809_history/250809_splits_3.htm","local":"o-site.spb.ru/_races/250809_history/250809_splits_3.htm","date_from":"запись","sha256":"de6ff814152f9cc2","parser":"sfr","converter":2,"software":"SFR","title":"По следам истории. , 09.08.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-08-09","source":"https://o-site.spb.ru/_races/250809_history/250809_splits_3.htm","local":"o-site.spb.ru/_races/250809_history/250809_splits_3.htm","date_from":"запись","sha256":"de6ff814152f9cc2","parser":"sfr","converter":3,"software":"SFR","title":"По следам истории. , 09.08.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЮ","results":[
 {"name":"Соколов Даниил","year":2013,"bib":"280","rank":"2р","status":"OK","place":1,"time":1820,"points":20,"penalty":1,"punches":[[77,198],[94,320],[26,399],[84,521],[29,584],[97,633],[88,734],[75,780],[76,857],[87,935],[67,977],[28,1013],[37,1048],[72,1084],[23,1179],[49,1254],[25,1314],[32,1356],[57,1428],[90,1495],[31,1646],[100,1695]]},

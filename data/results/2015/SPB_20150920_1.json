@@ -5,7 +5,7 @@
 "date":"2015-09-20",
 "name":"Классика Белых Ночей",
 "split":[
-{"date":"2015-09-20","source":"https://o-site.spb.ru/_races/150920T/150920_split.htm","local":"o-site.spb.ru/_races/150920T/150920_split.htm","date_from":"запись","sha256":"aceae14ae5f8d10a","parser":"sfr","converter":2,"software":"SFR","title":"Классика \"Белых Ночей\". Классика 60-80 мин., 20.09.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-09-20","source":"https://o-site.spb.ru/_races/150920T/150920_split.htm","local":"o-site.spb.ru/_races/150920T/150920_split.htm","date_from":"запись","sha256":"aceae14ae5f8d10a","parser":"sfr","converter":3,"software":"SFR","title":"Классика \"Белых Ночей\". Классика 60-80 мин., 20.09.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[44,50,49,43,59,60,61,62,73,74,75,83,84,85,76,64,77,37,67,78,79,70,57,38,46,72,36,100],"results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"301","status":"OK","place":1,"time":3839,"splits":[197,478,612,705,910,1113,1212,1296,1405,1466,1569,1748,1808,1977,2163,2251,2378,2586,2730,2893,3090,3276,3510,3551,3606,3677,3793,3825]},
@@ -510,7 +510,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-09-20","source":"https://o-site.spb.ru/_races/150920T/150920_res.htm","local":"o-site.spb.ru/_races/150920T/150920_res.htm","date_from":"запись","sha256":"82d2aae6761adf8d","parser":"sfr","converter":2,"software":"SFR","title":"Классика \"Белых Ночей\". Классика 60-80 мин., 20.09.2015. Протокол результатов.",
+{"date":"2015-09-20","source":"https://o-site.spb.ru/_races/150920T/150920_res.htm","local":"o-site.spb.ru/_races/150920T/150920_res.htm","date_from":"запись","sha256":"82d2aae6761adf8d","parser":"sfr","converter":3,"software":"SFR","title":"Классика \"Белых Ночей\". Классика 60-80 мин., 20.09.2015. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","year":1995,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"301","rank":"мс","status":"OK","place":1,"time":3839},

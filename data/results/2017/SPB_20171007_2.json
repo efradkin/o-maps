@@ -5,7 +5,7 @@
 "date":"2017-10-07",
 "name":"Чемпионат СПб по ориентированию среди ВУЗов",
 "split":[
-{"date":"2017-10-07","source":"https://o-site.spb.ru/_races/171007_V/171007_split_VUZ.htm","local":"o-site.spb.ru/_races/171007_V/171007_split_VUZ.htm","date_from":"запись","sha256":"80c9f87a0e3ccafc","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга среди ВУЗов. кросс-классика, 07.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-07","source":"https://o-site.spb.ru/_races/171007_V/171007_split_VUZ.htm","local":"o-site.spb.ru/_races/171007_V/171007_split_VUZ.htm","date_from":"запись","sha256":"80c9f87a0e3ccafc","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга среди ВУЗов. кросс-классика, 07.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М_студ","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,100],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"СПбГУАП","bib":"279","status":"OK","place":1,"time":2009,"splits":[101,261,447,574,702,950,1187,1287,1532,1635,1699,1879,1928,1987]},

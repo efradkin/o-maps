@@ -5,7 +5,7 @@
 "date":"2017-05-21",
 "name":"Памяти друзей",
 "split":[
-{"date":"2017-05-21","source":"https://o-site.spb.ru/_races/170520_Az/170521_split.htm","local":"o-site.spb.ru/_races/170520_Az/170521_split.htm","date_from":"запись","sha256":"5a36a426b25833e6","parser":"sfr","converter":2,"software":"SFR","title":"\"Памяти друзей\". Кросс - классика, 21.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-21","source":"https://o-site.spb.ru/_races/170520_Az/170521_split.htm","local":"o-site.spb.ru/_races/170520_Az/170521_split.htm","date_from":"запись","sha256":"5a36a426b25833e6","parser":"sfr","converter":3,"software":"SFR","title":"\"Памяти друзей\". Кросс - классика, 21.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[39,69,40,34,42,37,44,45,46,47,48,49,50,60,61,57,51,52,62,53,63,54,55,56,100],"results":[
 {"last":"БАРКАЛОВ","first":"АНДРЕЙ","team":"_110%","bib":"108","status":"OK","place":1,"time":4268,"splits":[168,247,368,548,715,882,1420,1655,1731,2077,2258,2447,2545,2669,2874,2967,3131,3345,3480,3644,3756,3954,4123,4217,4262]},
@@ -190,7 +190,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-05-21","source":"https://o-site.spb.ru/_races/170520_Az/170521_res.htm","local":"o-site.spb.ru/_races/170520_Az/170521_res.htm","date_from":"запись","sha256":"d311f06c7a948522","parser":"sfr","converter":2,"software":"SFR","title":"\"Памяти друзей\". Кросс - классика, 21.05.2017. Протокол результатов.",
+{"date":"2017-05-21","source":"https://o-site.spb.ru/_races/170520_Az/170521_res.htm","local":"o-site.spb.ru/_races/170520_Az/170521_res.htm","date_from":"запись","sha256":"d311f06c7a948522","parser":"sfr","converter":3,"software":"SFR","title":"\"Памяти друзей\". Кросс - классика, 21.05.2017. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"БАРКАЛОВ","first":"АНДРЕЙ","year":1979,"team":"_110%","bib":"108","rank":"1р","status":"OK","place":1,"time":4268},

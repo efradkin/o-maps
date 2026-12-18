@@ -5,7 +5,7 @@
 "date":"2026-11-28",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2026-11-28","source":"https://o-site.spb.ru/_races/2026_Orientir/Split1_281126.htm","local":"reskeep.ru/event/download/results-file_id-957.html","date_from":"запись","sha256":"f06dbced104c4324","parser":"sfr","converter":2,"software":"SFR","title":"Наталка. тренировка, 28.11.2026. Промежуточные времена",
+{"date":"2026-11-28","source":"https://o-site.spb.ru/_races/2026_Orientir/Split1_281126.htm","local":"reskeep.ru/event/download/results-file_id-957.html","date_from":"запись","sha256":"f06dbced104c4324","parser":"sfr","converter":3,"software":"SFR","title":"Наталка. тренировка, 28.11.2026. Промежуточные времена",
 "classes":[
 {"name":"ЖA","controls":[38,34,33,41,53,43,50,48,47,45,52,53,56,60],"results":[
 {"name":"ДОЙНИКОВА ЕКАТЕРИНА","year":2006,"bib":"259","status":"OK","place":1,"time":2147,"splits":[140,281,361,498,658,848,1049,1183,1396,1548,1805,1869,2034,2119]},
@@ -276,7 +276,7 @@
 ]}
 ],
 "res":[
-{"date":"2026-11-28","source":"https://o-site.spb.ru/_races/2026_Orientir/Res_281126.htm","local":"o-site.spb.ru/_races/2026_Orientir/Res_281126.htm","date_from":"запись","sha256":"8c080d372944f062","parser":"sfr","converter":2,"software":"SFR","title":"Наталка. тренировка, 28.11.2026. Протокол результатов.",
+{"date":"2026-11-28","source":"https://o-site.spb.ru/_races/2026_Orientir/Res_281126.htm","local":"o-site.spb.ru/_races/2026_Orientir/Res_281126.htm","date_from":"запись","sha256":"8c080d372944f062","parser":"sfr","converter":3,"software":"SFR","title":"Наталка. тренировка, 28.11.2026. Протокол результатов.",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"ДОЙНИКОВА ЕКАТЕРИНА","year":2006,"team":"БалтийскийБерег - ОЕ","bib":"259","status":"OK","place":1,"time":2147},

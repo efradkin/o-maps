@@ -6,7 +6,7 @@
 "endDate":"2018-02-11",
 "name":"Matreshka-ski",
 "split":[
-{"date":"2018-02-10","source":"https://o-site.spb.ru/_races/18021011_matreshka/180210M_split.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180210M_split.htm","date_from":"имя файла","sha256":"9b554115e93aa7bc","parser":"sfr","converter":2,"software":"SFR","title":"Универсиада - 1-й этап. Лыжная гонка - маркированная трасса, 10.02.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-02-10","source":"https://o-site.spb.ru/_races/18021011_matreshka/180210M_split.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180210M_split.htm","date_from":"имя файла","sha256":"9b554115e93aa7bc","parser":"sfr","converter":3,"software":"SFR","title":"Универсиада - 1-й этап. Лыжная гонка - маркированная трасса, 10.02.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А","controls":[10,21,31,41,50,60,70,81,91,100,110,120,131],"results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","team":"Гольфстрим СДЮСШОР№2","bib":"3002","status":"OK","place":1,"time":1749,"penalty":1,"splits":[73,285,359,448,695,780,963,1015,1185,null,1320,1510,1571]},
@@ -78,7 +78,7 @@
 {"last":"ДОРОФЕЕВ","first":"БОРИС","team":"Nord West ЗДДТ","bib":"1004","status":"OK","place":4,"time":3051,"penalty":3,"splits":[null,1087,null,null,2255,2489]}
 ]}
 ]},
-{"date":"2018-02-11","source":"https://o-site.spb.ru/_races/18021011_matreshka/180211M_split.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180211M_split.htm","date_from":"имя файла","sha256":"306edea4917ffb4d","parser":"sfr","converter":2,"software":"SFR","title":"Matreshka-ski. Лыжная гонка - классика, 11.02.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-02-11","source":"https://o-site.spb.ru/_races/18021011_matreshka/180211M_split.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180211M_split.htm","date_from":"имя файла","sha256":"306edea4917ffb4d","parser":"sfr","converter":3,"software":"SFR","title":"Matreshka-ski. Лыжная гонка - классика, 11.02.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А","controls":[31,32,33,34,35,36,41,37,38,39,42,40,100],"results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","team":"Гольфстрим СДЮСШОР№2","bib":"3002","status":"OK","place":1,"time":1967,"splits":[186,662,767,894,1011,1166,1337,1483,1618,1705,1757,1839,1919]},
@@ -198,7 +198,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-02-10","source":"https://o-site.spb.ru/_races/18021011_matreshka/180210M_res.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180210M_res.htm","date_from":"имя файла","sha256":"cff2d76fe1c2599c","parser":"sfr","converter":2,"software":"SFR","title":"Универсиада - 1-й этап. Лыжная гонка - маркированная трасса, 10.02.2018. Протокол результатов.",
+{"date":"2018-02-10","source":"https://o-site.spb.ru/_races/18021011_matreshka/180210M_res.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180210M_res.htm","date_from":"имя файла","sha256":"cff2d76fe1c2599c","parser":"sfr","converter":3,"software":"SFR","title":"Универсиада - 1-й этап. Лыжная гонка - маркированная трасса, 10.02.2018. Протокол результатов.",
 "classes":[
 {"name":"А","results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","year":1992,"team":"Гольфстрим СДЮСШОР№2","bib":"3002","rank":"мс","status":"OK","place":1,"time":1749,"penalty":1},
@@ -270,7 +270,7 @@
 {"last":"ДОРОФЕЕВ","first":"БОРИС","year":2007,"team":"Nord West ЗДДТ","bib":"1004","status":"OK","place":4,"time":3051,"penalty":3}
 ]}
 ]},
-{"date":"2018-02-11","source":"https://o-site.spb.ru/_races/18021011_matreshka/180211M_res.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180211M_res.htm","date_from":"имя файла","sha256":"87fdc7289ca5aff8","parser":"sfr","converter":2,"software":"SFR","title":"Matreshka-ski. Лыжная гонка - классика, 11.02.2018. Протокол результатов.",
+{"date":"2018-02-11","source":"https://o-site.spb.ru/_races/18021011_matreshka/180211M_res.htm","local":"o-site.spb.ru/_races/18021011_matreshka/180211M_res.htm","date_from":"имя файла","sha256":"87fdc7289ca5aff8","parser":"sfr","converter":3,"software":"SFR","title":"Matreshka-ski. Лыжная гонка - классика, 11.02.2018. Протокол результатов.",
 "classes":[
 {"name":"А","results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","year":1992,"team":"Гольфстрим СДЮСШОР№2","bib":"3002","rank":"мс","status":"OK","place":1,"time":1967},

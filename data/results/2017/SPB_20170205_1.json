@@ -5,7 +5,7 @@
 "date":"2017-02-05",
 "name":"Кубок Белых Ночей 2016/17, 4 этап",
 "split":[
-{"date":"2017-02-05","source":"http://o-site.spb.ru/_races/2017WN/170205_split_.htm","local":"o-site.spb.ru/_races/2017WN/170205_split_.htm","date_from":"запись","sha256":"54466bedbc083d88","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 4 этап. классика, 11:59:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-02-05","source":"http://o-site.spb.ru/_races/2017WN/170205_split_.htm","local":"o-site.spb.ru/_races/2017WN/170205_split_.htm","date_from":"запись","sha256":"54466bedbc083d88","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 4 этап. классика, 11:59:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[38,39,53,40,41,42,43,44,34,45,46,47,48,49,37,52,33,54,35,51,50,100],"results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"81","status":"OK","place":1,"time":2745,"splits":[219,306,424,519,601,723,806,996,1120,1270,1396,1484,1609,1851,1975,2057,2169,2354,2479,2535,2644,2723]},
@@ -304,7 +304,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-02-05","source":"http://o-site.spb.ru/_races/2017WN/170205_res_.htm","local":"o-site.spb.ru/_races/2017WN/170205_res_.htm","date_from":"запись","sha256":"f1609b7c0f0bdd9f","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 4 этап. классика, 11:59:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-02-05","source":"http://o-site.spb.ru/_races/2017WN/170205_res_.htm","local":"o-site.spb.ru/_races/2017WN/170205_res_.htm","date_from":"запись","sha256":"f1609b7c0f0bdd9f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 4 этап. классика, 11:59:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"81","status":"OK","place":1,"time":2745},

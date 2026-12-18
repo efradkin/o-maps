@@ -5,7 +5,7 @@
 "date":"2016-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2016-11-04","source":"https://o-site.spb.ru/_races/161104_/161104_split.htm","local":"o-site.spb.ru/_races/161104_/161104_split.htm","date_from":"запись","sha256":"214821466667f9e2","parser":"sfr","converter":2,"software":"SFR","title":"ОСЕННИЙ МАРАФОН. Удлинённая дистанция, 04.11.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-11-04","source":"https://o-site.spb.ru/_races/161104_/161104_split.htm","local":"o-site.spb.ru/_races/161104_/161104_split.htm","date_from":"запись","sha256":"214821466667f9e2","parser":"sfr","converter":3,"software":"SFR","title":"ОСЕННИЙ МАРАФОН. Удлинённая дистанция, 04.11.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[48,32,51,67,61,40,55,42,43,41,36,37,34,33,45,46,71,59,72,60,50,54,63,100],"results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"147","status":"OK","place":1,"time":6146,"splits":[195,353,681,871,1185,1529,1744,1957,2144,2435,2761,2944,3176,3465,3935,4217,4549,4840,5084,5390,5702,5986,6070,6131]},
@@ -420,7 +420,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-11-04","source":"https://o-site.spb.ru/_races/161104_/161104_res.htm","local":"o-site.spb.ru/_races/161104_/161104_res.htm","date_from":"запись","sha256":"f1f60eb589ef2e64","parser":"sfr","converter":2,"software":"SFR","title":"ОСЕННИЙ МАРАФОН. Удлинённая дистанция, 04.11.2016. Протокол результатов.",
+{"date":"2016-11-04","source":"https://o-site.spb.ru/_races/161104_/161104_res.htm","local":"o-site.spb.ru/_races/161104_/161104_res.htm","date_from":"запись","sha256":"f1f60eb589ef2e64","parser":"sfr","converter":3,"software":"SFR","title":"ОСЕННИЙ МАРАФОН. Удлинённая дистанция, 04.11.2016. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СОМОВ","first":"НИКИТА","year":1992,"team":"КУЗЬМОЛОВО","bib":"147","rank":"мс","status":"OK","place":1,"time":6146},

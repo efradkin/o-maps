@@ -6,7 +6,7 @@
 "endDate":"2016-10-16",
 "name":"Золотая осень: Финал Кубка СПб и Лен. области",
 "split":[
-{"date":"2016-10-15","source":"https://o-site.spb.ru/_races/16101516/161015_SPLIT.htm","local":"o-site.spb.ru/_races/16101516/161015_SPLIT.htm","date_from":"имя файла","sha256":"3e56d01d75943579","parser":"sfr","converter":2,"software":"SFR","title":"Золотая осень. г.Выборг, 15.10.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-10-15","source":"https://o-site.spb.ru/_races/16101516/161015_SPLIT.htm","local":"o-site.spb.ru/_races/16101516/161015_SPLIT.htm","date_from":"имя файла","sha256":"3e56d01d75943579","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень. г.Выборг, 15.10.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","year":1983,"team":"Белые ночи Всеволожская ДЮСШ-К","bib":"632","status":"OK","place":1,"time":3496,"punches":[[73,303],[71,416],[72,460],[75,583],[48,853],[43,929],[45,1031],[46,1104],[48,1194],[61,1378],[60,1469],[64,1598],[65,1702],[77,1765],[43,2035],[33,2238],[54,2354],[53,2440],[57,2588],[70,3044],[74,3209],[31,3402],[77,3470],[100,3494]]},
@@ -331,7 +331,7 @@
 {"last":"ИЛЬВЕС","first":"АЛЕКСАНДР","year":1980,"team":"НВМ","bib":"442","status":"MP","splits":[1210,1410,1642,null,null,null,null,null,null,null,null,null,null,2801,2868]}
 ]}
 ]},
-{"date":"2016-10-16","source":"https://o-site.spb.ru/_races/16101516/161016_SPLIT.htm","local":"o-site.spb.ru/_races/16101516/161016_SPLIT.htm","date_from":"имя файла","sha256":"cd44367daa97c357","parser":"sfr","converter":2,"software":"SFR","title":"Финал Кубка СПб и ЛО. г.Выборг, 16.10.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-10-16","source":"https://o-site.spb.ru/_races/16101516/161016_SPLIT.htm","local":"o-site.spb.ru/_races/16101516/161016_SPLIT.htm","date_from":"имя файла","sha256":"cd44367daa97c357","parser":"sfr","converter":3,"software":"SFR","title":"Финал Кубка СПб и ЛО. г.Выборг, 16.10.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"last":"БЕГУН","first":"АНДРЕЙ","year":2006,"team":"БЕЛЫЕ НОЧИ Всевол. ДЮСШ","bib":"143","status":"OK","place":1,"time":1178,"splits":[143,438,595,807,969,1131]},

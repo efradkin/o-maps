@@ -6,7 +6,7 @@
 "endDate":"2019-06-30",
 "name":"Неделя ориентирования «Белые Ночи»",
 "split":[
-{"date":"2019-06-28","source":"https://o-site.spb.ru/_races/190628/split1.htm","local":"o-site.spb.ru/_races/190628/split1.htm","date_from":"заголовок","sha256":"dceb939fdf4a643e","parser":"sfr","converter":2,"software":"SFR","title":"Белые Ночи. Спринт, 28.06.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-06-28","source":"https://o-site.spb.ru/_races/190628/split1.htm","local":"o-site.spb.ru/_races/190628/split1.htm","date_from":"заголовок","sha256":"dceb939fdf4a643e","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи. Спринт, 28.06.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,100],"results":[
 {"last":"ТЕПЕРЕВ","first":"ПАВЕЛ","year":2009,"team":"МБУ ВСШОР Кузьмолово","bib":"511","rank":"3ю","status":"OK","place":1,"time":957,"splits":[279,395,482,733,902]},
@@ -556,7 +556,7 @@
 {"last":"ЧЕРНЕНКО","first":"ЕСЕНИЯ","year":2012,"team":"АКФА","bib":"250","rank":"3ю","status":"MP","splits":[null,589,null,1579,1993]}
 ]}
 ]},
-{"date":"2019-06-29","source":"https://o-site.spb.ru/_races/190628/split2.htm","local":"o-site.spb.ru/_races/190628/split2.htm","date_from":"заголовок","sha256":"6ec58905b2e8451f","parser":"sfr","converter":2,"software":"SFR","title":"Белые Ночи. Лонг, 29.06.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-06-29","source":"https://o-site.spb.ru/_races/190628/split2.htm","local":"o-site.spb.ru/_races/190628/split2.htm","date_from":"заголовок","sha256":"6ec58905b2e8451f","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи. Лонг, 29.06.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,36,32,33,34,35,100],"results":[
 {"last":"ТЕПЕРЕВ","first":"ПАВЕЛ","year":2009,"team":"МБУ ВСШОР Кузьмолово","bib":"511","rank":"3ю","status":"OK","place":1,"time":1172,"splits":[157,304,467,737,859,1037,1157]},
@@ -1223,7 +1223,7 @@
 {"last":"САЛТЫКОВ","first":"МАКАР","year":2014,"team":"Лично","bib":"841","status":"MP","splits":[null,811,null,null,null,2522]}
 ]}
 ]},
-{"date":"2019-06-30","source":"https://o-site.spb.ru/_races/190628/split3.htm","local":"o-site.spb.ru/_races/190628/split3.htm","date_from":"заголовок","sha256":"84dcf31387d43c2f","parser":"sfr","converter":2,"software":"SFR","title":"Белые Ночи. Классика, 30.06.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-06-30","source":"https://o-site.spb.ru/_races/190628/split3.htm","local":"o-site.spb.ru/_races/190628/split3.htm","date_from":"заголовок","sha256":"84dcf31387d43c2f","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи. Классика, 30.06.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"last":"ТЕПЕРЕВ","first":"ПАВЕЛ","team":"МБУ ВСШОР Кузьмолово","bib":"511","status":"OK","place":1,"time":881,"splits":[127,404,553,713,814,862]},

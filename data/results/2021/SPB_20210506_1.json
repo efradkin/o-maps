@@ -5,7 +5,7 @@
 "date":"2021-05-07",
 "name":"Кубок Белых ночей, 16 этап",
 "split":[
-{"date":"2021-05-07","source":"http://o-site.spb.ru/_races/2021BN/210507_split.htm","local":"o-site.spb.ru/_races/2021BN/210507_split.htm","date_from":"запись","sha256":"057fab8b2bde1a3f","parser":"sfr","converter":2,"software":"SFR","title":"КБН 16 этап. 16 этап, 07.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-07","source":"http://o-site.spb.ru/_races/2021BN/210507_split.htm","local":"o-site.spb.ru/_races/2021BN/210507_split.htm","date_from":"запись","sha256":"057fab8b2bde1a3f","parser":"sfr","converter":3,"software":"SFR","title":"КБН 16 этап. 16 этап, 07.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,39,34,35,43,44,45,46,40,47,48,49,50,51,52,36,37,42,33,41,32,31,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые Ночи Ракета","bib":"134","status":"OK","place":1,"time":2773,"splits":[121,206,388,495,562,848,928,1125,1198,1299,1379,1534,1693,1836,2055,2146,2283,2394,2474,2564,2665,2739,2846],"invalid":"время на КП 2846 с больше результата 2773 с"},

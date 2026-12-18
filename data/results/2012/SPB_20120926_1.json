@@ -5,7 +5,7 @@
 "date":"2012-09-26",
 "name":"Sprint Tour SPb, 2 этап",
 "split":[
-{"date":"2012-09-26","source":"http://o-site.spb.ru/_races/121013/120926_split.htm","local":"o-site.spb.ru/_races/121013/120926_split.htm","date_from":"запись","sha256":"0c5c678abbb142dc","parser":"sfr","converter":2,"software":"SFR","title":"Sprint Tour SPb. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Х Мужчины",
+{"date":"2012-09-26","source":"http://o-site.spb.ru/_races/121013/120926_split.htm","local":"o-site.spb.ru/_races/121013/120926_split.htm","date_from":"запись","sha256":"0c5c678abbb142dc","parser":"sfr","converter":3,"software":"SFR","title":"Sprint Tour SPb. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Х Мужчины",
 "classes":[
 {"name":"Мужчины","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Яркий мир","bib":"29","status":"OK","place":1,"time":918,"splits":[null,100,159,207,256,351,412,518,566,null,768,869,897]},
@@ -78,7 +78,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-09-26","source":"http://o-site.spb.ru/_races/121013/120926_res.htm","local":"o-site.spb.ru/_races/121013/120926_res.htm","date_from":"запись","sha256":"521403ab8d8a8530","parser":"sfr","converter":2,"software":"SFR","title":"Sprint Tour SPb. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Х Мужчины",
+{"date":"2012-09-26","source":"http://o-site.spb.ru/_races/121013/120926_res.htm","local":"o-site.spb.ru/_races/121013/120926_res.htm","date_from":"запись","sha256":"521403ab8d8a8530","parser":"sfr","converter":3,"software":"SFR","title":"Sprint Tour SPb. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Х Мужчины",
 "classes":[
 {"name":"Мужчины","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"Яркий мир","bib":"29","rank":"мс","status":"OK","place":1,"time":918},

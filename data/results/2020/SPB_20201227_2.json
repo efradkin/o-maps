@@ -5,7 +5,7 @@
 "date":"2020-12-27",
 "name":"Тренировка Новогодний Маркир",
 "split":[
-{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227/201227_split_1.htm","local":"o-site.spb.ru/_races/201227/201227_split_1.htm","date_from":"запись","sha256":"dd7516a8b4c32a6b","parser":"sfr","converter":2,"software":"SFR","title":"Новогодний маркир. , 27.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227/201227_split_1.htm","local":"o-site.spb.ru/_races/201227/201227_split_1.htm","date_from":"запись","sha256":"dd7516a8b4c32a6b","parser":"sfr","converter":3,"software":"SFR","title":"Новогодний маркир. , 27.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А","controls":[31,35,37,41,45,48,49,54,56,58,62,65,68],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Ижора ДТДиМ Колпино","bib":"250","status":"OK","place":1,"time":3355,"penalty":0,"splits":[173,324,539,1087,1314,1743,1946,2482,2596,2936,3061,3188,3311]},
@@ -299,7 +299,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227/201227_res_1.htm","local":"o-site.spb.ru/_races/201227/201227_res_1.htm","date_from":"запись","sha256":"0caa9d7f0ab0ed8e","parser":"sfr","converter":2,"software":"SFR","title":"Новогодний маркир. , 27.12.2020. Протокол результатов.",
+{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227/201227_res_1.htm","local":"o-site.spb.ru/_races/201227/201227_res_1.htm","date_from":"запись","sha256":"0caa9d7f0ab0ed8e","parser":"sfr","converter":3,"software":"SFR","title":"Новогодний маркир. , 27.12.2020. Протокол результатов.",
 "classes":[
 {"name":"А","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Ижора ДТДиМ Колпино","bib":"250","status":"OK","place":1,"time":3355,"penalty":0},

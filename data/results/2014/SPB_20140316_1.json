@@ -5,7 +5,7 @@
 "date":"2014-03-16",
 "name":"Снежная тропа, 4 этап",
 "split":[
-{"date":"2014-03-16","source":"https://o-site.spb.ru/_races/140316/140316_split.htm","local":"o-site.spb.ru/_races/140316/140316_split.htm","date_from":"запись","sha256":"ba9da8530beacd09","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Санкт-Петербурга СНЕЖНАЯ ТРОПА 4 этап. пос. Песочное, 16.03.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-03-16","source":"https://o-site.spb.ru/_races/140316/140316_split.htm","local":"o-site.spb.ru/_races/140316/140316_split.htm","date_from":"запись","sha256":"ba9da8530beacd09","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Санкт-Петербурга СНЕЖНАЯ ТРОПА 4 этап. пос. Песочное, 16.03.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,40,41,61,62,37,100],"results":[
 {"last":"КОРЖНЕВ","first":"АНДРЕЙ","team":"12_ORIENTIR ДТДиМ-Сестрорецк","bib":"190","status":"OK","place":1,"time":1270,"splits":[170,364,524,757,885,1108,1236]},

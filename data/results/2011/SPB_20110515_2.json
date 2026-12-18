@@ -5,7 +5,7 @@
 "date":"2011-05-15",
 "name":"Российский азимут СПб",
 "split":[
-{"date":"2011-05-15","source":"https://o-site.spb.ru/_races/110515/110515spb_split.htm","local":"o-site.spb.ru/_races/110515/110515spb_split.htm","date_from":"запись","sha256":"c093a8aa88215050","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - 2011. Выбор, Удельный парк, 15.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-15","source":"https://o-site.spb.ru/_races/110515/110515spb_split.htm","local":"o-site.spb.ru/_races/110515/110515spb_split.htm","date_from":"запись","sha256":"c093a8aa88215050","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2011. Выбор, Удельный парк, 15.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","results":[
 {"last":"КУДРЯВЦЕВ","first":"НИКОЛАЙ","year":2000,"team":"Выборгский (ДДЮТ Выборгского р-н","bib":"3214","status":"OK","place":1,"time":1154,"punches":[[48,120],[47,204],[40,376],[41,490],[44,600],[42,705],[43,825],[45,885],[46,1004],[49,1090]]},

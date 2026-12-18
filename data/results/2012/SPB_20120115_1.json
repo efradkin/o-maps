@@ -5,7 +5,7 @@
 "date":"2012-01-15",
 "name":"На приз газеты Всеволожские Вести",
 "split":[
-{"date":"2012-01-15","source":"https://o-site.spb.ru/_races/120115/120115_SPLIT.htm","local":"o-site.spb.ru/_races/120115/120115_SPLIT.htm","date_from":"запись","sha256":"7062397f4ee98882","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожские вести 2012. з/н средняя дистанция, 15.01.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-01-15","source":"https://o-site.spb.ru/_races/120115/120115_SPLIT.htm","local":"o-site.spb.ru/_races/120115/120115_SPLIT.htm","date_from":"запись","sha256":"7062397f4ee98882","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожские вести 2012. з/н средняя дистанция, 15.01.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[54,37,32,42,51,43,46,100],"results":[
 {"last":"ЧЕРНЫШЕВ","first":"ГЕОРГИЙ","team":"калинка-Б","bib":"334","status":"OK","place":1,"time":1069,"splits":[51,123,288,487,550,693,811,1014]},
@@ -315,7 +315,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-01-15","source":"https://o-site.spb.ru/_races/120115/120115_RES.htm","local":"o-site.spb.ru/_races/120115/120115_RES.htm","date_from":"запись","sha256":"e9d51fc28867a47a","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожские вести 2012. з/н средняя дистанция, 15.01.2012. Протокол результатов.",
+{"date":"2012-01-15","source":"https://o-site.spb.ru/_races/120115/120115_RES.htm","local":"o-site.spb.ru/_races/120115/120115_RES.htm","date_from":"запись","sha256":"e9d51fc28867a47a","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожские вести 2012. з/н средняя дистанция, 15.01.2012. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ЧЕРНЫШЕВ","first":"ГЕОРГИЙ","year":2000,"team":"калинка-Б","bib":"334","rank":"1ю","status":"OK","place":1,"time":1069},

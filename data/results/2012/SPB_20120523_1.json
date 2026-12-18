@@ -5,7 +5,7 @@
 "date":"2012-05-23",
 "name":"Ориентир-4",
 "split":[
-{"date":"2012-05-23","source":"http://o-site.spb.ru/_races/120325_Or/120523_split.htm","local":"o-site.spb.ru/_races/120325_Or/120523_split.htm","date_from":"запись","sha256":"0b6d912aacb85919","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-4. Классика-30, 23.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-23","source":"http://o-site.spb.ru/_races/120325_Or/120523_split.htm","local":"o-site.spb.ru/_races/120325_Or/120523_split.htm","date_from":"запись","sha256":"0b6d912aacb85919","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4. Классика-30, 23.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,52,38,40,49,47,45,42,43,44,51,37,34,33,32,54,35,50,39,41,48,46,53,36,54],"results":[
 {"last":"ИВАНОВ","first":"АНДРЕЙ","team":"ЯРКИЙ МИР","bib":"89","status":"OK","place":1,"time":3642,"splits":[81,310,434,520,722,804,882,1000,1058,1188,1366,1518,1659,1734,1875,1966,2239,2476,2587,2676,2903,3113,3310,3409,3579]},
@@ -122,7 +122,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-05-23","source":"http://o-site.spb.ru/_races/120325_Or/120523_res.htm","local":"o-site.spb.ru/_races/120325_Or/120523_res.htm","date_from":"запись","sha256":"5bf24654bcad2cbb","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-4. Классика-30, 23.05.2012. Протокол результатов.",
+{"date":"2012-05-23","source":"http://o-site.spb.ru/_races/120325_Or/120523_res.htm","local":"o-site.spb.ru/_races/120325_Or/120523_res.htm","date_from":"запись","sha256":"5bf24654bcad2cbb","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4. Классика-30, 23.05.2012. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ИВАНОВ","first":"АНДРЕЙ","team":"ЯРКИЙ МИР","bib":"89","status":"OK","place":1,"time":3642},

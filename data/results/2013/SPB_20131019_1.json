@@ -5,7 +5,7 @@
 "date":"2013-10-19",
 "name":"Горный кросс-38",
 "split":[
-{"date":"2013-10-19","source":"https://o-site.spb.ru/_races/131019/131019gk_split.htm","local":"o-site.spb.ru/_races/131019/131019gk_split.htm","date_from":"запись","sha256":"ad89ec88166f5fdd","parser":"sfr","converter":2,"software":"SFR","title":"Горный кросс - 38, рогейн, 19.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-19","source":"https://o-site.spb.ru/_races/131019/131019gk_split.htm","local":"o-site.spb.ru/_races/131019/131019gk_split.htm","date_from":"запись","sha256":"ad89ec88166f5fdd","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - 38, рогейн, 19.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ru3-M","results":[
 {"name":"КлименкоВячес, СомовНикит","team":"Bercut","bib":"111","status":"OK","place":1,"time":10545,"points":50,"punches":[[30,593],[21,1023],[24,1448],[26,2147],[41,2577],[32,2967],[34,3461],[20,4101],[35,4493],[42,5018],[29,5684],[33,6407],[27,6766],[25,7260],[60,8035],[40,9073],[31,10011]]},

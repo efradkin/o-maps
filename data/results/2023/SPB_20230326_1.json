@@ -5,7 +5,7 @@
 "date":"2023-03-26",
 "name":"Перспектива",
 "split":[
-{"date":"2023-03-26","source":"https://o-site.spb.ru/_races/230326/230326_split.htm","local":"o-site.spb.ru/_races/230326/230326_split.htm","date_from":"запись","sha256":"9d0c92a28b5d4d80","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. классика, 26.03.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-03-26","source":"https://o-site.spb.ru/_races/230326/230326_split.htm","local":"o-site.spb.ru/_races/230326/230326_split.htm","date_from":"запись","sha256":"9d0c92a28b5d4d80","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. классика, 26.03.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МA","results":[
 {"name":"Сомов Никита","team":"КУЗЬМОЛОВО","bib":"112","status":"OK","place":1,"time":2104,"punches":[[39,70],[36,172],[37,243],[38,297],[40,488],[60,558],[31,759],[32,718],[33,784],[34,856],[35,1051],[60,1129],[32,1272],[41,1337],[42,1410],[43,1425],[31,1695],[44,1685],[60,1723],[45,1830],[46,1928],[47,2042],[60,2084]],"invalid":"накопленные времена убывают"},
@@ -153,7 +153,7 @@
 ]}
 ],
 "res":[
-{"date":"2023-03-26","source":"https://o-site.spb.ru/_races/230326/230326_res.htm","local":"o-site.spb.ru/_races/230326/230326_res.htm","date_from":"запись","sha256":"ed3fdd47d379e8ad","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. классика, 26.03.2023. Протокол результатов.",
+{"date":"2023-03-26","source":"https://o-site.spb.ru/_races/230326/230326_res.htm","local":"o-site.spb.ru/_races/230326/230326_res.htm","date_from":"запись","sha256":"ed3fdd47d379e8ad","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. классика, 26.03.2023. Протокол результатов.",
 "classes":[
 {"name":"МA","results":[
 {"name":"Сомов Никита","team":"КУЗЬМОЛОВО","bib":"112","status":"OK","place":1,"time":2104},

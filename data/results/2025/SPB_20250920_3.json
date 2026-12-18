@@ -5,7 +5,7 @@
 "date":"2025-09-20",
 "name":"Золотые кольца",
 "split":[
-{"date":"2025-09-20","source":"https://o-site.spb.ru/_races/250920/250920_split.htm","local":"o-site.spb.ru/_races/250920/250920_split.htm","date_from":"запись","sha256":"cbca6c88677f5984","parser":"sfr","converter":2,"software":"SFR","title":"Золотые Кольца. выбор специальный, 20.09.2025. Сплиты ЛИЧНЫЕ (командные результаты см. в протоколе).",
+{"date":"2025-09-20","source":"https://o-site.spb.ru/_races/250920/250920_split.htm","local":"o-site.spb.ru/_races/250920/250920_split.htm","date_from":"запись","sha256":"cbca6c88677f5984","parser":"sfr","converter":3,"software":"SFR","title":"Золотые Кольца. выбор специальный, 20.09.2025. Сплиты ЛИЧНЫЕ (командные результаты см. в протоколе).",
 "classes":[
 {"name":"A60","results":[
 {"name":"Малетин Глеб","year":1994,"team":"Будущие чемпионы","bib":"102","status":"OK","time":2884,"punches":[[34,821],[35,974],[46,1300],[45,1301],[32,1568],[44,1782],[42,1980],[38,2169],[37,2458]]},

@@ -5,7 +5,7 @@
 "date":"2018-12-01",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2018-12-01","source":"https://o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_spl.htm","local":"o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_spl.htm","date_from":"запись","sha256":"6a87cb7e94be5f82","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир НатАлка. Тренировка, 01.12.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-12-01","source":"https://o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_spl.htm","local":"o-site.spb.ru/_races/181201_NatAlka/NatAlka_ispr_spl.htm","date_from":"запись","sha256":"6a87cb7e94be5f82","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир НатАлка. Тренировка, 01.12.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МA","controls":[55,31,32,34,57,37,58,39,38,40,36,35,47,62,45,52,48,53,100],"results":[
 {"last":"КОМАРОВ","first":"КИРИЛЛ","team":"КАЛИНКА ИВС","bib":"606","status":"OK","place":1,"time":2364,"splits":[49,109,180,243,0,629,null,1023,1168,1556,1756,1875,1894,2044,2115,2154,2233,2312,2356],"invalid":"накопленные времена убывают"},

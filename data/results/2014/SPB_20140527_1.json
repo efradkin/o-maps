@@ -5,7 +5,7 @@
 "date":"2014-05-27",
 "name":"Ориентир-6",
 "split":[
-{"date":"2014-05-27","source":"http://o-site.spb.ru/_races/140323_OR/140527_split.htm","local":"o-site.spb.ru/_races/140323_OR/140527_split.htm","date_from":"запись","sha256":"263de6e409654b09","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-6. Классика, 27.05.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-05-27","source":"http://o-site.spb.ru/_races/140323_OR/140527_split.htm","local":"o-site.spb.ru/_races/140323_OR/140527_split.htm","date_from":"запись","sha256":"263de6e409654b09","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-6. Классика, 27.05.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,35,36,34,37,38,33,37,32,46,45,41,42,43,44,47],"results":[
 {"last":"ЩЕГРЯЕВ","first":"ИВАН","team":"ЛИЧНО","bib":"129","status":"OK","place":1,"time":2712,"splits":[200,464,588,782,1079,1277,1459,1653,1988,2184,2221,2339,2460,2526,2622,2700]},
@@ -101,7 +101,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-05-27","source":"http://o-site.spb.ru/_races/140323_OR/140527_res.htm","local":"o-site.spb.ru/_races/140323_OR/140527_res.htm","date_from":"запись","sha256":"c178a2a3d5d2d63f","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-6. Классика, 27.05.2014. Протокол результатов.",
+{"date":"2014-05-27","source":"http://o-site.spb.ru/_races/140323_OR/140527_res.htm","local":"o-site.spb.ru/_races/140323_OR/140527_res.htm","date_from":"запись","sha256":"c178a2a3d5d2d63f","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-6. Классика, 27.05.2014. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЩЕГРЯЕВ","first":"ИВАН","year":1986,"team":"ЛИЧНО","bib":"129","status":"OK","place":1,"time":2712},

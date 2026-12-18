@@ -6,7 +6,7 @@
 "endDate":"2009-09-28",
 "name":"Старты в «Зеркальном»",
 "res":[
-{"date":"2009-09-26","source":"https://o-site.spb.ru/_races/09092528/090926_res.htm","local":"o-site.spb.ru/_races/09092528/090926_res.htm","date_from":"имя файла","sha256":"6140d17ef5ec0255","parser":"sfr","converter":2,"software":"SFR","title":"\"СТАРТЫ В ЗЕРКАЛЬНОМ - 2009\". Классика, 26.09.2009. Протокол результатов.",
+{"date":"2009-09-26","source":"https://o-site.spb.ru/_races/09092528/090926_res.htm","local":"o-site.spb.ru/_races/09092528/090926_res.htm","date_from":"имя файла","sha256":"6140d17ef5ec0255","parser":"sfr","converter":3,"software":"SFR","title":"\"СТАРТЫ В ЗЕРКАЛЬНОМ - 2009\". Классика, 26.09.2009. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ИВАНОВ","first":"МАКСИМ","year":1999,"team":"Балтийский берег-Ф","bib":"515","rank":"3р","status":"OK","place":1,"time":611},
@@ -360,7 +360,7 @@
 {"last":"КАЗЫМОВА","first":"ЕКАТЕРИНА","team":"РОЩИНО","bib":"995","status":"OK","place":4,"time":5834}
 ]}
 ]},
-{"date":"2009-09-27","source":"https://o-site.spb.ru/_races/09092528/090927_res.htm","local":"o-site.spb.ru/_races/09092528/090927_res.htm","date_from":"имя файла","sha256":"19408ede9b47bd70","parser":"sfr","converter":2,"software":"SFR","title":"\"МАРАФОН НА ХОЛМАХ ЯППИЛЯ - 2009\". Марафон, 27.09.2009. Протокол результатов.",
+{"date":"2009-09-27","source":"https://o-site.spb.ru/_races/09092528/090927_res.htm","local":"o-site.spb.ru/_races/09092528/090927_res.htm","date_from":"имя файла","sha256":"19408ede9b47bd70","parser":"sfr","converter":3,"software":"SFR","title":"\"МАРАФОН НА ХОЛМАХ ЯППИЛЯ - 2009\". Марафон, 27.09.2009. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ИВАНОВ","first":"НИКИТА","year":1999,"team":"ПОЛЯРНАЯ ЗВЕЗДА","bib":"529","rank":"3р","status":"OK","place":1,"time":934},

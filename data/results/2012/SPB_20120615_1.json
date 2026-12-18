@@ -6,7 +6,7 @@
 "endDate":"2012-06-17",
 "name":"Невский Азимут",
 "split":[
-{"date":"2012-06-15","source":"https://o-site.spb.ru/_races/12061517_NA/120615_split.htm","local":"o-site.spb.ru/_races/12061517_NA/120615_split.htm","date_from":"имя файла","sha256":"b276541eb058a985","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Спринт30, 15.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-15","source":"https://o-site.spb.ru/_races/12061517_NA/120615_split.htm","local":"o-site.spb.ru/_races/12061517_NA/120615_split.htm","date_from":"имя файла","sha256":"b276541eb058a985","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Спринт30, 15.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[41,42,43,44,45,46,47,48,49,50,52,53,100],"results":[
 {"last":"ШУВАЛОВ","first":"АНДРЕЙ","team":"Тверь ГЭМ","bib":"117","status":"OK","place":1,"time":1670,"splits":[128,241,348,474,623,786,884,1023,1098,1267,1421,1523,1650]},
@@ -773,7 +773,7 @@
 {"last":"ЧУМАЧКОВ","first":"ПАВЕЛ","team":"Эверест","bib":"943","status":"MP"}
 ]}
 ]},
-{"date":"2012-06-16","source":"https://o-site.spb.ru/_races/12061517_NA/120616_split.htm","local":"o-site.spb.ru/_races/12061517_NA/120616_split.htm","date_from":"имя файла","sha256":"2aa4f6b62bba4f1e","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Классика50, 16.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-16","source":"https://o-site.spb.ru/_races/12061517_NA/120616_split.htm","local":"o-site.spb.ru/_races/12061517_NA/120616_split.htm","date_from":"имя файла","sha256":"2aa4f6b62bba4f1e","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика50, 16.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,60,34,33,36,38,37,39,40,41,42,43,45,46,47,49,50,51,100],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"ORIENTIR ДТДиМ Колпино","bib":"111","status":"OK","place":1,"time":2638,"splits":[90,401,624,771,941,1072,1219,1327,1441,1575,1676,1834,1957,2122,2195,2437,2534,2576,2623]},
@@ -1634,7 +1634,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-06-15","source":"https://o-site.spb.ru/_races/12061517_NA/120615_res.htm","local":"o-site.spb.ru/_races/12061517_NA/120615_res.htm","date_from":"имя файла","sha256":"e8a2ca4900451cc3","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Спринт30, 15.06.2012. Протокол результатов.",
+{"date":"2012-06-15","source":"https://o-site.spb.ru/_races/12061517_NA/120615_res.htm","local":"o-site.spb.ru/_races/12061517_NA/120615_res.htm","date_from":"имя файла","sha256":"e8a2ca4900451cc3","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Спринт30, 15.06.2012. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ШУВАЛОВ","first":"АНДРЕЙ","year":1987,"team":"Тверь ГЭМ","bib":"117","rank":"мс","status":"OK","place":1,"time":1670},
@@ -2401,7 +2401,7 @@
 {"last":"ЧУМАЧКОВ","first":"ПАВЕЛ","year":2005,"team":"Эверест","bib":"943","status":"MP"}
 ]}
 ]},
-{"date":"2012-06-16","source":"https://o-site.spb.ru/_races/12061517_NA/120616_res.htm","local":"o-site.spb.ru/_races/12061517_NA/120616_res.htm","date_from":"имя файла","sha256":"40878239a866c14f","parser":"sfr","converter":2,"software":"SFR","title":"Невский Азимут. Классика50, 16.06.2012. Протокол результатов.",
+{"date":"2012-06-16","source":"https://o-site.spb.ru/_races/12061517_NA/120616_res.htm","local":"o-site.spb.ru/_races/12061517_NA/120616_res.htm","date_from":"имя файла","sha256":"40878239a866c14f","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика50, 16.06.2012. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","year":1984,"team":"ORIENTIR ДТДиМ Колпино","bib":"111","rank":"мс","status":"OK","place":1,"time":2638},

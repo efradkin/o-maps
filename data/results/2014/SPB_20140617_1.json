@@ -6,7 +6,7 @@
 "endDate":"2014-06-22",
 "name":"Фестиваль спортивного ориентирования «Белые Ночи»",
 "split":[
-{"date":"2014-06-17","source":"https://o-site.spb.ru/_races/14061722/140617_split.htm","local":"o-site.spb.ru/_races/14061722/140617_split.htm","date_from":"имя файла","sha256":"dc469486853266f5","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 1 день, 17.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-17","source":"https://o-site.spb.ru/_races/14061722/140617_split.htm","local":"o-site.spb.ru/_races/14061722/140617_split.htm","date_from":"имя файла","sha256":"dc469486853266f5","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 1 день, 17.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,39,32,42,36,37,33,100],"results":[
 {"last":"Колтунова","first":"Полина","team":"БалтийскийБерег-Ф","bib":"546","rank":"1ю","status":"OK","place":1,"time":787,"splits":[37,95,301,455,493,625,719,766]},
@@ -1148,7 +1148,7 @@
 {"last":"Царавинова","first":"Яна","team":"ХМАО-Югра","bib":"1771","status":"MP","splits":[902,2125,3143,null,null,null,null,null,null,6401]}
 ]}
 ]},
-{"date":"2014-06-18","source":"https://o-site.spb.ru/_races/14061722/140618_split.htm","local":"o-site.spb.ru/_races/14061722/140618_split.htm","date_from":"имя файла","sha256":"1189cefbab4c4eaa","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 2 день, 18.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-18","source":"https://o-site.spb.ru/_races/14061722/140618_split.htm","local":"o-site.spb.ru/_races/14061722/140618_split.htm","date_from":"имя файла","sha256":"1189cefbab4c4eaa","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 2 день, 18.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[37,31,71,32,33,34,35,36,100],"results":[
 {"last":"Сазонова","first":"Алиса","team":"Тула-ДЮСШ-Юность","bib":"1224","rank":"3ю","status":"OK","place":1,"time":1538,"splits":[106,290,459,566,757,903,1145,1392,1507]},
@@ -2281,7 +2281,7 @@
 {"last":"Орехов","first":"Ротмир","team":"ПолярнаяЗвезда-ВыборгскийДДЮТ","bib":"1778","status":"MP","splits":[339,980,1993,3049,3091,null,5177,5474,5932,6476,6586,null,6986]}
 ]}
 ]},
-{"date":"2014-06-19","source":"https://o-site.spb.ru/_races/14061722/140619_split.htm","local":"o-site.spb.ru/_races/14061722/140619_split.htm","date_from":"имя файла","sha256":"33a21ce94fe61a40","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 3 день, 19.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-19","source":"https://o-site.spb.ru/_races/14061722/140619_split.htm","local":"o-site.spb.ru/_races/14061722/140619_split.htm","date_from":"имя файла","sha256":"33a21ce94fe61a40","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 3 день, 19.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,35,36,32,33,40,100],"results":[
 {"last":"Вахитова","first":"Анна","team":"СДЮСШОР-Экран","bib":"1125","rank":"1ю","status":"OK","place":1,"time":899,"splits":[102,320,577,705,800,854,888]},
@@ -3399,7 +3399,7 @@
 {"last":"Кудрин","first":"Максим","team":"Лыткарино-К2","bib":"1678","status":"MP","splits":[null,329,null,null,null,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2014-06-20","source":"https://o-site.spb.ru/_races/14061722/140620_split.htm","local":"o-site.spb.ru/_races/14061722/140620_split.htm","date_from":"имя файла","sha256":"44ab710a3e9c5198","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 4 день, выбор, 20.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-20","source":"https://o-site.spb.ru/_races/14061722/140620_split.htm","local":"o-site.spb.ru/_races/14061722/140620_split.htm","date_from":"имя файла","sha256":"44ab710a3e9c5198","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 4 день, выбор, 20.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Горбатенкова","first":"Анна","team":"БелыеНочи-Всев.ДЮСШ","bib":"560","rank":"1ю","status":"OK","place":1,"time":878,"punches":[[39,160],[38,298],[31,447],[40,582],[32,667],[33,777],[100,868]]},
@@ -4691,7 +4691,7 @@
 {"last":"Юсупова","first":"Ксения","team":"БалтийскийБерег-110%","bib":"1645","rank":"2р","status":"OK","place":21,"time":2692,"punches":[[39,533],[38,868],[40,1199],[31,1465]]}
 ]}
 ]},
-{"date":"2014-06-21","source":"https://o-site.spb.ru/_races/14061722/140621_split.htm","local":"o-site.spb.ru/_races/14061722/140621_split.htm","date_from":"имя файла","sha256":"0a1831e01e8d84ac","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 5 день, 21.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-21","source":"https://o-site.spb.ru/_races/14061722/140621_split.htm","local":"o-site.spb.ru/_races/14061722/140621_split.htm","date_from":"имя файла","sha256":"0a1831e01e8d84ac","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 5 день, 21.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,45,41,34,40,48,46,100],"results":[
 {"last":"Горбатенкова","first":"Анна","team":"БелыеНочи-Всев.ДЮСШ","bib":"560","rank":"1ю","status":"OK","place":1,"time":1058,"splits":[106,243,356,478,587,698,801,901,1036]},
@@ -6135,7 +6135,7 @@
 {"last":"Сыралева","first":"Наталия","team":"Берендеи","bib":"1782","status":"MP","splits":[259,474,905,6792,null,null,8467,9107,9545]}
 ]}
 ]},
-{"date":"2014-06-22","source":"https://o-site.spb.ru/_races/14061722/140622_split.htm","local":"o-site.spb.ru/_races/14061722/140622_split.htm","date_from":"имя файла","sha256":"7bcf1483c326caef","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 6 день, 22.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-22","source":"https://o-site.spb.ru/_races/14061722/140622_split.htm","local":"o-site.spb.ru/_races/14061722/140622_split.htm","date_from":"имя файла","sha256":"7bcf1483c326caef","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи\". 6 день, 22.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,36,80,38,34,39,35,100],"results":[
 {"last":"Горбатенкова","first":"Анна","team":"БелыеНочи-Всев.ДЮСШ","bib":"560","rank":"1ю","status":"OK","place":1,"time":1321,"splits":[87,239,470,586,838,977,1158,1276]},

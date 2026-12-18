@@ -5,7 +5,7 @@
 "date":"2018-02-23",
 "name":"Всеволожская тропа, 1 этап",
 "split":[
-{"date":"2018-02-23","source":"http://o-site.spb.ru/_races/180223VT/180223_split.htm","local":"o-site.spb.ru/_races/180223VT/180223_split.htm","date_from":"запись","sha256":"616b9790ffc292fd","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожская тропа - 2018 (1-й этап). Выбор, 23.02.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-02-23","source":"http://o-site.spb.ru/_races/180223VT/180223_split.htm","local":"o-site.spb.ru/_races/180223VT/180223_split.htm","date_from":"запись","sha256":"616b9790ffc292fd","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа - 2018 (1-й этап). Выбор, 23.02.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"АГАШИН","first":"АНДРЕЙ","team":"ИНГРИЯ МБУ ВСШОР","bib":"701","status":"OK","place":1,"time":4288,"punches":[[39,859],[38,940],[41,1375],[42,1559],[37,2417],[36,2867],[35,3133],[33,3513],[32,3650],[31,4074]]},
@@ -68,7 +68,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-02-23","source":"http://o-site.spb.ru/_races/180223VT/180223_res.htm","local":"o-site.spb.ru/_races/180223VT/180223_res.htm","date_from":"запись","sha256":"b93678ac6022918d","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожская тропа - 2018 (1-й этап). Выбор, 23.02.2018. Протокол результатов.",
+{"date":"2018-02-23","source":"http://o-site.spb.ru/_races/180223VT/180223_res.htm","local":"o-site.spb.ru/_races/180223VT/180223_res.htm","date_from":"запись","sha256":"b93678ac6022918d","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа - 2018 (1-й этап). Выбор, 23.02.2018. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"АГАШИН","first":"АНДРЕЙ","year":2008,"team":"ИНГРИЯ МБУ ВСШОР","bib":"701","status":"OK","place":1,"time":4288},

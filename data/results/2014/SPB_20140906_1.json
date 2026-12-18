@@ -5,7 +5,7 @@
 "date":"2014-09-06",
 "name":"Горный кросс-43",
 "split":[
-{"date":"2014-09-06","source":"https://o-site.spb.ru/_races/140906R/140906R_split.htm","local":"o-site.spb.ru/_races/140906R/140906R_split.htm","date_from":"запись","sha256":"71d3fa3af01e664d","parser":"sfr","converter":2,"software":"SFR","title":"Горный кросс - 43. рогейн, 06.09.2014. Сплиты.",
+{"date":"2014-09-06","source":"https://o-site.spb.ru/_races/140906R/140906R_split.htm","local":"o-site.spb.ru/_races/140906R/140906R_split.htm","date_from":"запись","sha256":"71d3fa3af01e664d","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - 43. рогейн, 06.09.2014. Сплиты.",
 "classes":[
 {"name":"Ru3-M","results":[
 {"last":"МасловАлекс","team":"_110%","bib":"307","status":"OK","place":1,"time":10621,"points":39,"punches":[[21,343],[30,1122],[26,1926],[40,2754],[42,4251],[34,5279],[43,6045],[41,6633],[33,7102],[35,7921],[50,8916],[20,10254]]},

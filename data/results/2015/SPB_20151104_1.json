@@ -5,7 +5,7 @@
 "date":"2015-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2015-11-04","source":"https://o-site.spb.ru/_races/151104_OM/151104_split.htm","local":"o-site.spb.ru/_races/151104_OM/151104_split.htm","date_from":"запись","sha256":"e088624a4b6c3d24","parser":"sfr","converter":2,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-11-04","source":"https://o-site.spb.ru/_races/151104_OM/151104_split.htm","local":"o-site.spb.ru/_races/151104_OM/151104_split.htm","date_from":"запись","sha256":"e088624a4b6c3d24","parser":"sfr","converter":3,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[47,58,36,64,38,60,51,52,53,54,55,43,56,45,57,100,31,32,33,34,48,35,59,49,39,50,40,41,54,42,44,45,46,100],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"Nord-West СДЮСШОР №2","bib":"120","status":"OK","place":1,"time":5490,"splits":[89,165,287,422,534,787,1292,1364,1664,1861,1959,2082,2261,2459,2546,2611,2734,2941,3022,3109,3151,3337,3425,3684,3927,4192,5479,4420,4729,4965,5263,5329,5433,5473],"invalid":"накопленные времена убывают"},
@@ -500,7 +500,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-11-04","source":"https://o-site.spb.ru/_races/151104_OM/151104_res.htm","local":"o-site.spb.ru/_races/151104_OM/151104_res.htm","date_from":"запись","sha256":"f1e13b05eb887a94","parser":"sfr","converter":2,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2015. Протокол результатов.",
+{"date":"2015-11-04","source":"https://o-site.spb.ru/_races/151104_OM/151104_res.htm","local":"o-site.spb.ru/_races/151104_OM/151104_res.htm","date_from":"запись","sha256":"f1e13b05eb887a94","parser":"sfr","converter":3,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2015. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","year":1994,"team":"Nord-West СДЮСШОР №2","bib":"120","rank":"мс","status":"OK","place":1,"time":5490},

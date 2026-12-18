@@ -5,7 +5,7 @@
 "date":"2026-08-02",
 "name":"Перспектива",
 "split":[
-{"date":"2026-08-02","source":"https://o-site.spb.ru/_races/260802_p/260802_spits.html","local":"o-site.spb.ru/_races/260802_p/260802_spits.html","date_from":"запись","sha256":"ab1c3645d2152df1","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива - -",
+{"date":"2026-08-02","source":"https://o-site.spb.ru/_races/260802_p/260802_spits.html","local":"o-site.spb.ru/_races/260802_p/260802_spits.html","date_from":"запись","sha256":"ab1c3645d2152df1","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива - -",
 "classes":[
 {"name":"MA","controls":[45,37,50,48,49,47,44,51,38,31,42,35,39,41,34,33,43,36,32,40],"results":[
 {"name":"Поляков Дмитрий","year":1994,"team":"NORD WEST-СДЮШ ОР№2","bib":"110","status":"OK","place":1,"time":2470,"splits":[80,138,171,251,339,430,528,622,779,865,1106,1254,1450,1540,1726,1839,2088,2340,2389,2425]},

@@ -5,7 +5,7 @@
 "date":"2015-11-14",
 "name":"Горный кросс-49, финал",
 "split":[
-{"date":"2015-11-14","source":"https://o-site.spb.ru/_races/151114R/151114R_split.htm","local":"o-site.spb.ru/_races/151114R/151114R_split.htm","date_from":"запись","sha256":"0daaea840047aca6","parser":"sfr","converter":2,"software":"SFR","title":"ГорныйКросс-49. рогейн, 14.11.2015. Сплиты (максимум очков - 86).",
+{"date":"2015-11-14","source":"https://o-site.spb.ru/_races/151114R/151114R_split.htm","local":"o-site.spb.ru/_races/151114R/151114R_split.htm","date_from":"запись","sha256":"0daaea840047aca6","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-49. рогейн, 14.11.2015. Сплиты (максимум очков - 86).",
 "classes":[
 {"name":"3-Ru-M","results":[
 {"name":"ХрабрыхИван","team":"Азимут","bib":"116","status":"OK","place":1,"time":10801,"points":32,"punches":[[20,335],[23,1240],[24,1594],[49,2700],[48,4319],[33,4679],[47,6209],[34,7140],[32,8250],[27,9207],[22,9842],[21,10552]]},

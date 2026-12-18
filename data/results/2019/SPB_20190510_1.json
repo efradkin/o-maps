@@ -5,7 +5,7 @@
 "date":"2019-05-10",
 "name":"На холмах Яппиля, 3 этап Кубка ЛО по рогейну",
 "split":[
-{"date":"2019-05-10","source":"https://o-site.spb.ru/_races/190510/190510_split.htm","local":"o-site.spb.ru/_races/190510/190510_split.htm","date_from":"запись","sha256":"621a40bd1f7224a6","parser":"sfr","converter":2,"software":"SFR","title":"Рогейн. Рогейн на Холмах Яппиля, 10.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-10","source":"https://o-site.spb.ru/_races/190510/190510_split.htm","local":"o-site.spb.ru/_races/190510/190510_split.htm","date_from":"запись","sha256":"621a40bd1f7224a6","parser":"sfr","converter":3,"software":"SFR","title":"Рогейн. Рогейн на Холмах Яппиля, 10.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Б _М","results":[
 {"last":"Шанцев","first":"ДМИТРИЙ","team":"History Race","bib":"1","status":"OK","place":1,"time":13481,"punches":[[33,251],[41,838],[65,2024],[82,2577],[53,3567],[74,3967],[72,4567],[56,4992],[61,5340],[75,5641],[44,6215],[55,6698],[81,7101],[64,7445],[42,7810],[36,8167],[54,8536],[37,8839],[34,9118],[73,9444],[31,9750],[52,10118],[45,10307],[63,10674],[43,11035],[71,11328],[46,11574],[51,12462],[62,12810],[32,13165]]},
@@ -158,7 +158,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-05-10","source":"https://o-site.spb.ru/_races/190510/190510_res.htm","local":"o-site.spb.ru/_races/190510/190510_res.htm","date_from":"запись","sha256":"db3d3233ef6e3caa","parser":"sfr","converter":2,"software":"SFR","title":"Рогейн. Рогейн на Холмах Яппиля, 10.05.2019. Протокол результатов.",
+{"date":"2019-05-10","source":"https://o-site.spb.ru/_races/190510/190510_res.htm","local":"o-site.spb.ru/_races/190510/190510_res.htm","date_from":"запись","sha256":"db3d3233ef6e3caa","parser":"sfr","converter":3,"software":"SFR","title":"Рогейн. Рогейн на Холмах Яппиля, 10.05.2019. Протокол результатов.",
 "classes":[
 {"name":"Б _М","results":[
 {"last":"Шанцев","first":"ДМИТРИЙ","team":"History Race","bib":"1","status":"OK","place":1,"time":13481},

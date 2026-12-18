@@ -5,7 +5,7 @@
 "date":"2022-10-08",
 "name":"Мемориал А. Окинчица",
 "split":[
-{"date":"2022-10-08","source":"https://o-site.spb.ru/_races/221008_MO/results_okinchits_22.htm","local":"o-site.spb.ru/_races/221008_MO/results_okinchits_22.htm","date_from":"запись","sha256":"d3ec63ee10c9ea35","parser":"sfr","converter":2,"software":"SFR","title":"Окинчиц. Лосево, 08.10.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-10-08","source":"https://o-site.spb.ru/_races/221008_MO/results_okinchits_22.htm","local":"o-site.spb.ru/_races/221008_MO/results_okinchits_22.htm","date_from":"запись","sha256":"d3ec63ee10c9ea35","parser":"sfr","converter":3,"software":"SFR","title":"Окинчиц. Лосево, 08.10.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"4МА","controls":[31,32,33,34,52,35,36,48,38,39,40,41,46,42,43,44,45,100],"results":[
 {"name":"КОРНЕВ ИЛЬЯ","team":"КЕХИК","bib":"103","status":"OK","place":1,"time":9901,"splits":[246,897,1234,1498,2170,2454,2890,3559,4288,5571,6104,6505,6825,7734,8259,8889,9522,9871]},

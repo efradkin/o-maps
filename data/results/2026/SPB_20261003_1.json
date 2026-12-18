@@ -5,7 +5,7 @@
 "date":"2026-10-03",
 "name":"54-й Мемориал Анатолия Окинчица",
 "split":[
-{"date":"2026-10-03","source":"http://touristclub.ru/wp-content/uploads/2026/10/Okin2026_split.html","local":"touristclub.ru/wp-content/uploads/2026/10/Okin2026_split.html","date_from":"запись","sha256":"c4cbd470afe3e167","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал Окинчица - 2026 - Ночное - 03.10.2026",
+{"date":"2026-10-03","source":"http://touristclub.ru/wp-content/uploads/2026/10/Okin2026_split.html","local":"touristclub.ru/wp-content/uploads/2026/10/Okin2026_split.html","date_from":"запись","sha256":"c4cbd470afe3e167","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Окинчица - 2026 - Ночное - 03.10.2026",
 "classes":[
 {"name":"2Ж","controls":[32,37,38,60,46,47,48,49,51,39,43,42,57,59,90],"results":[
 {"name":"Дробот Вера, Иванова Евгения","team":"Peaches Team","bib":"108","status":"OK","place":1,"time":4330,"splits":[330,825,983,1452,1692,2410,2586,2750,2857,3352,3583,3766,4041,4220,4292]},
@@ -726,7 +726,7 @@
 ]}
 ],
 "res":[
-{"date":"2026-10-03","source":"http://touristclub.ru/wp-content/uploads/2026/10/Okin2026_res.html","local":"touristclub.ru/wp-content/uploads/2026/10/Okin2026_res.html","date_from":"запись","sha256":"82668a9f803d8a74","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал Окинчица - 2026 - Ночное - 03.10.2026",
+{"date":"2026-10-03","source":"http://touristclub.ru/wp-content/uploads/2026/10/Okin2026_res.html","local":"touristclub.ru/wp-content/uploads/2026/10/Okin2026_res.html","date_from":"запись","sha256":"82668a9f803d8a74","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Окинчица - 2026 - Ночное - 03.10.2026",
 "classes":[
 {"name":"2Ж","results":[
 {"name":"Дробот Вера, Иванова Евгения","team":"Peaches Team","bib":"108","status":"OK","place":1,"time":4330},

@@ -5,7 +5,7 @@
 "date":"2024-07-07",
 "name":"Петяярви Рогейн + ориентирование",
 "split":[
-{"date":"2024-07-07","source":"https://o-site.spb.ru/_races/240707_rogaine/240707_split.htm","local":"o-site.spb.ru/_races/240707_rogaine/240707_split.htm","date_from":"запись","sha256":"e07f94c777143e5f","parser":"sfr","converter":2,"software":"SFR","title":"Петяярви Рогейн. рогейн, 07.07.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-07-07","source":"https://o-site.spb.ru/_races/240707_rogaine/240707_split.htm","local":"o-site.spb.ru/_races/240707_rogaine/240707_split.htm","date_from":"запись","sha256":"e07f94c777143e5f","parser":"sfr","converter":3,"software":"SFR","title":"Петяярви Рогейн. рогейн, 07.07.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ориент, ЖА","controls":[16,23,33,24,41,40,36,34,35,25,13,20,18,21,17,12,11],"results":[
 {"name":"Дойникова Екатерина","bib":"122","status":"OK","place":1,"time":4144,"splits":[209,538,705,860,1155,1407,1672,1928,2243,2572,2734,2919,3111,3362,3660,3992,4058]},

@@ -5,7 +5,7 @@
 "date":"2013-10-05",
 "name":"Чемпионат и Первенство СПб по вело-О, спринт",
 "split":[
-{"date":"2013-10-05","source":"https://o-site.spb.ru/_races/131005/131005_split.htm","local":"o-site.spb.ru/_races/131005/131005_split.htm","date_from":"запись","sha256":"dbbe6c24c130f167","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство СПб по велоориентированию. Велокросс - спринт, 05.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-05","source":"https://o-site.spb.ru/_races/131005/131005_split.htm","local":"o-site.spb.ru/_races/131005/131005_split.htm","date_from":"запись","sha256":"dbbe6c24c130f167","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СПб по велоориентированию. Велокросс - спринт, 05.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M до15","controls":[41,32,38,39,33,31,43,44,45],"results":[
 {"last":"АНИКИН","first":"ОЛЕГ","year":1999,"team":"СДЮШОР ЭКРАН-П","bib":"3","rank":"2р","status":"OK","place":1,"time":1156,"splits":[180,302,378,556,675,819,908,1061,1132]},

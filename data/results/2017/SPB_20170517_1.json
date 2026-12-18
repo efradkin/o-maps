@@ -5,7 +5,7 @@
 "date":"2017-05-17",
 "name":"Спортивное ориентирование - в школу, Калининский р-он",
 "split":[
-{"date":"2017-05-17","source":"https://o-site.spb.ru/_races/170517/170517_split.htm","local":"o-site.spb.ru/_races/170517/170517_split.htm","date_from":"запись","sha256":"93248b80f7bf139d","parser":"sfr","converter":2,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 17.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-17","source":"https://o-site.spb.ru/_races/170517/170517_split.htm","local":"o-site.spb.ru/_races/170517/170517_split.htm","date_from":"запись","sha256":"93248b80f7bf139d","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 17.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,37,47,40,42,44,46,100],"results":[
 {"last":"КОРЫХАЛОВ","first":"ЕГОР","team":"КАЛИНКА ИВС","bib":"564","status":"OK","place":1,"time":117,"splits":[8,19,28,40,53,83,95,108]},

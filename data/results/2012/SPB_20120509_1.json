@@ -5,7 +5,7 @@
 "date":"2012-05-09",
 "name":"Соревнования, посвящённые Дню Победы",
 "split":[
-{"date":"2012-05-09","source":"https://o-site.spb.ru/_races/120509_Az/120509_split_.htm","local":"o-site.spb.ru/_races/120509_Az/120509_split_.htm","date_from":"запись","sha256":"76ef84afaca00476","parser":"sfr","converter":2,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Классика40, 09.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-09","source":"https://o-site.spb.ru/_races/120509_Az/120509_split_.htm","local":"o-site.spb.ru/_races/120509_Az/120509_split_.htm","date_from":"запись","sha256":"76ef84afaca00476","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Классика40, 09.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[32,33,34,35,36,37,38,39,40,41,42,59,56,43,44,45,46,47,48,49,31],"results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","team":"ALKO-STOP","bib":"141","status":"OK","place":1,"time":2900,"splits":[36,189,359,430,576,709,902,1025,1163,1349,1444,1563,1707,1824,1941,2144,2267,2409,2581,2712,2858]},
@@ -409,7 +409,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-05-09","source":"https://o-site.spb.ru/_races/120509_Az/120509_res_.htm","local":"o-site.spb.ru/_races/120509_Az/120509_res_.htm","date_from":"запись","sha256":"f358df45903b0830","parser":"sfr","converter":2,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Классика40, 09.05.2012. Протокол результатов.",
+{"date":"2012-05-09","source":"https://o-site.spb.ru/_races/120509_Az/120509_res_.htm","local":"o-site.spb.ru/_races/120509_Az/120509_res_.htm","date_from":"запись","sha256":"f358df45903b0830","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования, посвящённые Дню Победы. Классика40, 09.05.2012. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","year":1986,"team":"ALKO-STOP","bib":"141","rank":"мс","status":"OK","place":1,"time":2900},

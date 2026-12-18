@@ -5,7 +5,7 @@
 "date":"2018-04-07",
 "name":"Кубок Белых Ночей 2017/18, 11 этап",
 "split":[
-{"date":"2018-04-07","source":"http://o-site.spb.ru/_races/2018WN/180407_split.htm","local":"o-site.spb.ru/_races/2018WN/180407_split.htm","date_from":"запись","sha256":"34fa2da1b2dcb23d","parser":"sfr","converter":2,"software":"SFR","title":"кубок БН 11 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2018-04-07","source":"http://o-site.spb.ru/_races/2018WN/180407_split.htm","local":"o-site.spb.ru/_races/2018WN/180407_split.htm","date_from":"запись","sha256":"34fa2da1b2dcb23d","parser":"sfr","converter":3,"software":"SFR","title":"кубок БН 11 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,34,32,33,35,36,37,46,38,39,40,41,42,54,51,45,46,36,32,50,47,53,48,49,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","bib":"501","status":"OK","place":1,"time":3210,"splits":[430,552,665,724,865,921,978,1050,1157,1258,1570,1689,1779,1883,1963,2095,2219,2344,2533,2623,2807,2928,3004,3106,3193]},
@@ -174,7 +174,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-04-07","source":"http://o-site.spb.ru/_races/2018WN/180407_res.htm","local":"o-site.spb.ru/_races/2018WN/180407_res.htm","date_from":"запись","sha256":"75201d40dcd23933","parser":"sfr","converter":2,"software":"SFR","title":"кубок БН 11 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2018-04-07","source":"http://o-site.spb.ru/_races/2018WN/180407_res.htm","local":"o-site.spb.ru/_races/2018WN/180407_res.htm","date_from":"запись","sha256":"75201d40dcd23933","parser":"sfr","converter":3,"software":"SFR","title":"кубок БН 11 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","bib":"501","status":"OK","place":1,"time":3210},

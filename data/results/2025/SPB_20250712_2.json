@@ -5,7 +5,7 @@
 "date":"2025-07-12",
 "name":"Dлительная серия №5",
 "split":[
-{"date":"2025-07-12","source":"https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_split.htm","local":"o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_split.htm","date_from":"запись","sha256":"adf1eaccf0fd3c2b","parser":"sfr","converter":2,"software":"SFR","title":"Dлительная серия. Кросс - классика (0830021811Я), 12.07.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-07-12","source":"https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_split.htm","local":"o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_split.htm","date_from":"запись","sha256":"adf1eaccf0fd3c2b","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия. Кросс - классика (0830021811Я), 12.07.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,32,40,41,42,43,44,45,46,47,48,49],"results":[
 {"name":"Поляков Дмитрий","bib":"217","status":"OK","place":1,"time":3646,"splits":[214,290,464,591,730,880,1001,1386,1615,1817,1991,2343,2625,2790,2870,2991,3099,3276,3424,3587]},
@@ -127,7 +127,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-07-12","source":"https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_result.htm","local":"o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_result.htm","date_from":"запись","sha256":"969bfb3b474e0b0f","parser":"sfr","converter":2,"software":"SFR","title":"Dлительная серия. Кросс - классика (0830021811Я), 12.07.2025. Протокол результатов.",
+{"date":"2025-07-12","source":"https://o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_result.htm","local":"o-site.spb.ru/_races/250712_Dlit_5/250712_Dlit5_result.htm","date_from":"запись","sha256":"969bfb3b474e0b0f","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия. Кросс - классика (0830021811Я), 12.07.2025. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"Поляков Дмитрий","bib":"217","status":"OK","place":1,"time":3646},

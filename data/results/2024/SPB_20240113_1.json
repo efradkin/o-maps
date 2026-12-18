@@ -6,7 +6,7 @@
 "endDate":"2024-01-14",
 "name":"Чемпионат и Первенство Санкт-Петербурга",
 "split":[
-{"date":"2024-01-14","source":"https://o-site.spb.ru/_races/240114/split2.htm","local":"reskeep.ru/event/download/results-file_id-640.html","date_from":"заголовок","sha256":"4ea70b3ca0bae56c","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Лыжная гонка - классика - общий старт (0830293811Я), 14.01.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-01-14","source":"https://o-site.spb.ru/_races/240114/split2.htm","local":"reskeep.ru/event/download/results-file_id-640.html","date_from":"заголовок","sha256":"4ea70b3ca0bae56c","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Лыжная гонка - классика - общий старт (0830293811Я), 14.01.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,34,50,33,39,36,48,100],"results":[
 {"name":"ЗДЕБЛОВСКИЙ СЕМЕН","year":2014,"team":"НОРД ВЕСТ СШОР № 2","bib":"112","status":"OK","place":1,"time":1683,"splits":[177,290,659,725,863,1168,1383,1593]},

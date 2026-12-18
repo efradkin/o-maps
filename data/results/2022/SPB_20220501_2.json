@@ -5,7 +5,7 @@
 "date":"2022-05-01",
 "name":"Кубок Белых Ночей #7",
 "split":[
-{"date":"2022-05-01","source":"http://o-site.spb.ru/_races/2022BN/220501_split.htm","local":"o-site.spb.ru/_races/2022BN/220501_split.htm","date_from":"запись","sha256":"bc22abe6f6c7bed1","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 7 этап. классика, 12:52:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2022-05-01","source":"http://o-site.spb.ru/_races/2022BN/220501_split.htm","local":"o-site.spb.ru/_races/2022BN/220501_split.htm","date_from":"запись","sha256":"bc22abe6f6c7bed1","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 7 этап. классика, 12:52:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[42,38,39,40,43,44,41,45,46,47,36,35,48,34,32,49,50,31,51,100],"results":[
 {"name":"ПОПОВ Игорь","bib":"300","status":"OK","place":1,"time":2580,"splits":[124,222,360,575,660,720,1014,1225,1479,1678,1803,1890,1975,2053,2137,2215,2306,2403,2494,2571]},

@@ -5,7 +5,7 @@
 "date":"2013-05-14",
 "name":"Ориентир-5",
 "split":[
-{"date":"2013-05-14","source":"http://o-site.spb.ru/_races/130331_OR/130514_split.htm","local":"o-site.spb.ru/_races/130331_OR/130514_split.htm","date_from":"запись","sha256":"bd1da635ee46d7ee","parser":"sfr","converter":2,"software":"SFR","title":"Первенство СПбГЛТУ -Ориентир-5. Спринт, 14.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-14","source":"http://o-site.spb.ru/_races/130331_OR/130514_split.htm","local":"o-site.spb.ru/_races/130331_OR/130514_split.htm","date_from":"запись","sha256":"bd1da635ee46d7ee","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПбГЛТУ -Ориентир-5. Спринт, 14.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,100],"results":[
 {"last":"РОСТОВ","first":"РОБЕРТ","team":"КУЗЬМОЛОВО 110%","bib":"249","status":"OK","place":1,"time":908,"splits":[118,236,270,319,374,395,434,669,757,804,850,897]},
@@ -102,7 +102,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-05-14","source":"http://o-site.spb.ru/_races/130331_OR/130514_res.htm","local":"o-site.spb.ru/_races/130331_OR/130514_res.htm","date_from":"запись","sha256":"859acda8d7dac7bd","parser":"sfr","converter":2,"software":"SFR","title":"Первенство СПбГЛТУ -Ориентир-5. Спринт, 14.05.2013. Протокол результатов.",
+{"date":"2013-05-14","source":"http://o-site.spb.ru/_races/130331_OR/130514_res.htm","local":"o-site.spb.ru/_races/130331_OR/130514_res.htm","date_from":"запись","sha256":"859acda8d7dac7bd","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПбГЛТУ -Ориентир-5. Спринт, 14.05.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"РОСТОВ","first":"РОБЕРТ","year":1996,"team":"КУЗЬМОЛОВО 110%","bib":"249","rank":"кмс","status":"OK","place":1,"time":908},

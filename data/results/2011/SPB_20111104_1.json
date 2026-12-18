@@ -5,7 +5,7 @@
 "date":"2011-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2011-11-04","source":"https://o-site.spb.ru/_races/111104_Az/111104_split.htm","local":"o-site.spb.ru/_races/111104_Az/111104_split.htm","date_from":"запись","sha256":"c36ba6daf175f114","parser":"sfr","converter":2,"software":"SFR","title":"Осенний марафон. Удлинённая дист., 04.11.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-11-04","source":"https://o-site.spb.ru/_races/111104_Az/111104_split.htm","local":"o-site.spb.ru/_races/111104_Az/111104_split.htm","date_from":"запись","sha256":"c36ba6daf175f114","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дист., 04.11.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21_12","controls":[32,34,36,37,39,40,41,38,42,35,33,31,63,100,44,45,50,52,54,57,58,59,60,56,61,62,55,51,48,47,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"ЯРКИЙ МИР","bib":"137","status":"OK","place":1,"time":4722,"splits":[107,255,442,580,859,1005,1103,1236,1452,1635,1831,1950,2024,2068,2286,2385,2506,2616,2775,3075,3194,3436,3526,3703,3887,3978,4081,4258,4398,4541,4702]},
@@ -372,7 +372,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-11-04","source":"https://o-site.spb.ru/_races/111104_Az/111104_res.htm","local":"o-site.spb.ru/_races/111104_Az/111104_res.htm","date_from":"запись","sha256":"7e0e609798dfc2bd","parser":"sfr","converter":2,"software":"SFR","title":"Осенний марафон. Удлинённая дист., 04.11.2011. Протокол результатов.",
+{"date":"2011-11-04","source":"https://o-site.spb.ru/_races/111104_Az/111104_res.htm","local":"o-site.spb.ru/_races/111104_Az/111104_res.htm","date_from":"запись","sha256":"7e0e609798dfc2bd","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дист., 04.11.2011. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"ЯРКИЙ, МИР","bib":"137","rank":"мс","status":"OK","place":1,"time":4722},

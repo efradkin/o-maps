@@ -6,7 +6,7 @@
 "endDate":"2009-06-21",
 "name":"Петербургский Фестиваль Ориентирования",
 "split":[
-{"date":"2009-06-16","source":"http://www.o-site.spb.ru/_races/09061621/090616_split.htm","local":"o-site.spb.ru/_races/09061621/090616_split.htm","date_from":"имя файла","sha256":"5b421db63f2f4026","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль ориентирования. 1 день, 16.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-16","source":"http://www.o-site.spb.ru/_races/09061621/090616_split.htm","local":"o-site.spb.ru/_races/09061621/090616_split.htm","date_from":"имя файла","sha256":"5b421db63f2f4026","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль ориентирования. 1 день, 16.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,100],"results":[
 {"last":"ШЛЫКОВА","first":"МАРИЯ","team":"Москомпас-Ориента","bib":"867","rank":"2ю","status":"OK","place":1,"time":665,"splits":[45,100,317,500,650]},
@@ -1088,7 +1088,7 @@
 {"last":"ФЕДОРОВА","first":"НАТАЛЬЯ","team":"31кп_deafsport","bib":"175","rank":"3ю","status":"MP","splits":[290,500,1108,1886,4102,4535,5582,7062,7509,null,null,null]}
 ]}
 ]},
-{"date":"2009-06-17","source":"http://www.o-site.spb.ru/_races/09061621/090617_split.htm","local":"o-site.spb.ru/_races/09061621/090617_split.htm","date_from":"имя файла","sha256":"46cfc3a4c2b9ad3a","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль ориентирования. 2 день, 17.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-17","source":"http://www.o-site.spb.ru/_races/09061621/090617_split.htm","local":"o-site.spb.ru/_races/09061621/090617_split.htm","date_from":"имя файла","sha256":"46cfc3a4c2b9ad3a","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль ориентирования. 2 день, 17.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[51,61,53,54,55,56,80,100],"results":[
 {"last":"КАЛИНИНА","first":"НИКА","team":"Ориента-Тропа","bib":"980","rank":"3р","status":"OK","place":1,"time":1679,"splits":[51,157,318,628,890,1139,1565,1654]},
@@ -2159,7 +2159,7 @@
 {"last":"КОНОВАЛОВ","first":"ИГОРЬ","team":"Экран","bib":"120","status":"OK","place":8,"time":9824,"splits":[311,707,3492,4153,4673,5237,5745,6249,6716,7242,7561,8760,9065,9583,9793]}
 ]}
 ]},
-{"date":"2009-06-18","source":"http://www.o-site.spb.ru/_races/09061621/090618_split.htm","local":"o-site.spb.ru/_races/09061621/090618_split.htm","date_from":"имя файла","sha256":"48ed404521abc915","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль ориентирования. 3 день, 18.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-18","source":"http://www.o-site.spb.ru/_races/09061621/090618_split.htm","local":"o-site.spb.ru/_races/09061621/090618_split.htm","date_from":"имя файла","sha256":"48ed404521abc915","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль ориентирования. 3 день, 18.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,63,35,65,100],"results":[
 {"last":"КАЛИНИНА","first":"НИКА","team":"Ориента-Тропа","bib":"980","rank":"3р","status":"OK","place":1,"time":1429,"splits":[403,540,767,1058,1173,1261,1339,1418]},
@@ -3187,7 +3187,7 @@
 {"last":"КАРПЕНКОВА","first":"ЕЛЕНА","team":"лично","bib":"1442","status":"MP","splits":[null,null,null,null,null,null,null,690,1168,1841,2301,2557]}
 ]}
 ]},
-{"date":"2009-06-19","source":"http://www.o-site.spb.ru/_races/09061621/090619_split.htm","local":"o-site.spb.ru/_races/09061621/090619_split.htm","date_from":"имя файла","sha256":"20a511a8cd36a61f","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль ориентирования. 4 день, 19.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-19","source":"http://www.o-site.spb.ru/_races/09061621/090619_split.htm","local":"o-site.spb.ru/_races/09061621/090619_split.htm","date_from":"имя файла","sha256":"20a511a8cd36a61f","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль ориентирования. 4 день, 19.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[56,62,63,73,100],"results":[
 {"last":"КАЛИНИНА","first":"НИКА","team":"Ориента-Тропа","bib":"980","rank":"3р","status":"OK","place":1,"time":807,"splits":[173,360,408,720,794]},
@@ -4395,7 +4395,7 @@
 {"last":"ФЕДОРОВА","first":"НАТАЛЬЯ","team":"31кп_deafsport","bib":"175","rank":"3ю","status":"MP","splits":[203,1031,6288,6729,7138,7353,7525,7951,8300,8994,11215,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2009-06-20","source":"http://www.o-site.spb.ru/_races/09061621/090620_split.htm","local":"o-site.spb.ru/_races/09061621/090620_split.htm","date_from":"имя файла","sha256":"5a7c0e7b43330356","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль ориентирования. 5 день, 20.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-20","source":"http://www.o-site.spb.ru/_races/09061621/090620_split.htm","local":"o-site.spb.ru/_races/09061621/090620_split.htm","date_from":"имя файла","sha256":"5a7c0e7b43330356","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль ориентирования. 5 день, 20.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[65,67,63,59,100],"results":[
 {"last":"КАЛИНИНА","first":"НИКА","team":"Ориента-Тропа","bib":"980","rank":"3р","status":"OK","place":1,"time":695,"splits":[190,317,296,618,712],"invalid":"накопленные времена убывают; время на КП 712 с больше результата 695 с"},
@@ -5732,7 +5732,7 @@
 {"last":"ДОРОШКО","first":"МИХАИЛ","team":"ЛИАП","bib":"738","rank":"2р","status":"MP","splits":[null,null,3032,null,4006,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2009-06-21","source":"http://www.o-site.spb.ru/_races/09061621/090621_split.htm","local":"o-site.spb.ru/_races/09061621/090621_split.htm","date_from":"имя файла","sha256":"905a2deba837776e","parser":"sfr","converter":2,"software":"SFR","title":"Фестиваль ориентирования. 6 день, 21.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-21","source":"http://www.o-site.spb.ru/_races/09061621/090621_split.htm","local":"o-site.spb.ru/_races/09061621/090621_split.htm","date_from":"имя файла","sha256":"905a2deba837776e","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль ориентирования. 6 день, 21.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[38,43,44,46,48,100],"results":[
 {"last":"КАЛИНИНА","first":"НИКА","team":"Ориента-Тропа","bib":"980","rank":"3р","status":"OK","place":1,"time":820,"splits":[289,469,550,638,730,797]},

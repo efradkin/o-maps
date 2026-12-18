@@ -5,7 +5,7 @@
 "date":"2011-12-11",
 "name":"Снежная Тропа, 2 этап",
 "split":[
-{"date":"2011-12-11","source":"https://o-site.spb.ru/_races/111211/111211_split.htm","local":"o-site.spb.ru/_races/111211/111211_split.htm","date_from":"запись","sha256":"261cc8a829164892","parser":"sfr","converter":2,"software":"SFR","title":"СНЕЖНАЯ ТРОПА 2012 2 этап. СПРИНТ зад.направление, 11.12.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-12-11","source":"https://o-site.spb.ru/_races/111211/111211_split.htm","local":"o-site.spb.ru/_races/111211/111211_split.htm","date_from":"запись","sha256":"261cc8a829164892","parser":"sfr","converter":3,"software":"SFR","title":"СНЕЖНАЯ ТРОПА 2012 2 этап. СПРИНТ зад.направление, 11.12.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[34,36,44,54,100],"results":[
 {"last":"УЖИЦКИЙ","first":"СЕРГЕЙ","team":"03ABC ЦФК","bib":"257","status":"OK","place":1,"time":758,"splits":[143,275,413,623,748]},

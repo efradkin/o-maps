@@ -5,7 +5,7 @@
 "date":"2019-12-29",
 "name":"Новогодний Маркир",
 "split":[
-{"date":"2019-12-29","source":"https://reskeep.ru/event/download/results-file?id=295","local":"reskeep.ru/event/download/results-file_id-295.html","date_from":"запись","sha256":"2736a8599fb41421","parser":"sfr","converter":2,"software":"SFR","title":"\"Новогодний Маркир 2020\". Маркир Д, 29.12.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-12-29","source":"https://reskeep.ru/event/download/results-file?id=295","local":"reskeep.ru/event/download/results-file_id-295.html","date_from":"запись","sha256":"2736a8599fb41421","parser":"sfr","converter":3,"software":"SFR","title":"\"Новогодний Маркир 2020\". Маркир Д, 29.12.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[132,33,34,35,36,137,38,139,140,41,42,43,44,45,146],"results":[
 {"last":"ШАНЦЕВ","first":"ДМИТРИЙ","year":1986,"team":"БЕЛЫЕ НОЧИ Всеволожская СШОР","bib":"329","status":"OK","place":1,"time":2119,"splits":[410,650,690,848,945,1035,1386,1522,1621,1690,1784,1858,1950,2007,2090]},
@@ -243,7 +243,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-12-29","source":"http://markir.spb.ru/results/191229_res.htm","local":"markir.spb.ru/results/191229_res.htm","date_from":"запись","sha256":"44ec7eba3fb68496","parser":"sfr","converter":2,"software":"SFR","title":"\"Новогодний Маркир 2020\". Маркир Д, 29.12.2019. Протокол результатов.",
+{"date":"2019-12-29","source":"http://markir.spb.ru/results/191229_res.htm","local":"markir.spb.ru/results/191229_res.htm","date_from":"запись","sha256":"44ec7eba3fb68496","parser":"sfr","converter":3,"software":"SFR","title":"\"Новогодний Маркир 2020\". Маркир Д, 29.12.2019. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ШАНЦЕВ","first":"ДМИТРИЙ","year":1986,"team":"БЕЛЫЕ НОЧИ Всеволожская СШОР","bib":"329","status":"OK","place":1,"time":2119},

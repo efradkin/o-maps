@@ -5,7 +5,7 @@
 "date":"2022-04-30",
 "name":"Техника и Тактика",
 "split":[
-{"date":"2022-04-30","source":"https://o-site.spb.ru/_races/2022TT/220430TT_split.htm","local":"o-site.spb.ru/_races/2022TT/220430TT_split.htm","date_from":"запись","sha256":"ee735fce5e3ad7a9","parser":"sfr","converter":2,"software":"SFR","title":"Техника и Тактика. тренировка, 30.04.2022, Энколово. Протокол результатов (промежуточные времена).",
+{"date":"2022-04-30","source":"https://o-site.spb.ru/_races/2022TT/220430TT_split.htm","local":"o-site.spb.ru/_races/2022TT/220430TT_split.htm","date_from":"запись","sha256":"ee735fce5e3ad7a9","parser":"sfr","converter":3,"software":"SFR","title":"Техника и Тактика. тренировка, 30.04.2022, Энколово. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"зн-2,3км*9кп","controls":[31,33,38,44,37,45,56,55,36],"results":[
 {"name":"Головлев Илия","year":2010,"team":"Звезда","bib":"136","status":"OK","place":1,"time":2829,"splits":[418,820,1145,1797,2045,2458,2573,2795,2881],"invalid":"время на КП 2881 с больше результата 2829 с"},

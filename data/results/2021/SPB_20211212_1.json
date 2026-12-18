@@ -5,7 +5,7 @@
 "date":"2021-12-12",
 "name":"Снежная тропа, парк Интернационалистов",
 "split":[
-{"date":"2021-12-12","source":"https://o-site.spb.ru/_races/211212_ST/211212_split.htm","local":"o-site.spb.ru/_races/211212_ST/211212_split.htm","date_from":"запись","sha256":"9b325c374e9f5a56","parser":"sfr","converter":2,"software":"SFR","title":"Снежная тропа, 3 этап. Парк интернационалистов, 12.12.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-12-12","source":"https://o-site.spb.ru/_races/211212_ST/211212_split.htm","local":"o-site.spb.ru/_races/211212_ST/211212_split.htm","date_from":"запись","sha256":"9b325c374e9f5a56","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа, 3 этап. Парк интернационалистов, 12.12.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж09","controls":[55,32,36,52,53,54,56,57,100],"results":[
 {"name":"НОВОКШЕНОВА Мария","year":2012,"team":"КУЗЬМОЛОВО","bib":"1090","status":"OK","place":1,"time":706,"splits":[90,164,347,389,413,489,643,664,691]},

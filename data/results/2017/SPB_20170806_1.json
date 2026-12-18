@@ -5,7 +5,7 @@
 "date":"2017-08-06",
 "name":"Перспектива, 3 этап",
 "split":[
-{"date":"2017-08-06","source":"https://o-site.spb.ru/_races/170806_Per/170806_split.htm","local":"o-site.spb.ru/_races/170806_Per/170806_split.htm","date_from":"запись","sha256":"0ebdbbec5ba7a9d1","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. 3-й этап, 06.08.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-08-06","source":"https://o-site.spb.ru/_races/170806_Per/170806_split.htm","local":"o-site.spb.ru/_races/170806_Per/170806_split.htm","date_from":"запись","sha256":"0ebdbbec5ba7a9d1","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. 3-й этап, 06.08.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[36,43,48,41,44,52,51,54,53,100],"results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","bib":"243","status":"OK","place":1,"time":2104,"splits":[154,431,607,1228,1532,1610,1691,1764,1964,2050]},
@@ -175,7 +175,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-08-06","source":"https://o-site.spb.ru/_races/170806_Per/170806_res.htm","local":"o-site.spb.ru/_races/170806_Per/170806_res.htm","date_from":"запись","sha256":"2ce3809ca809a5ea","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. 3-й этап, 06.08.2017. Протокол результатов.",
+{"date":"2017-08-06","source":"https://o-site.spb.ru/_races/170806_Per/170806_res.htm","local":"o-site.spb.ru/_races/170806_Per/170806_res.htm","date_from":"запись","sha256":"2ce3809ca809a5ea","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. 3-й этап, 06.08.2017. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","bib":"243","status":"OK","place":1,"time":2104},

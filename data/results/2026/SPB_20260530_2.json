@@ -5,7 +5,7 @@
 "date":"2026-05-30",
 "name":"BikeAdventure, TrailAdventure",
 "split":[
-{"date":"2026-05-30","source":"https://www.bikeadventure.ru/upload/files/arhiv-2026-1/BA26_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2026-1/BA26_s.htm","date_from":"запись","sha256":"3ed9b21ae6e6dacd","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure весна 2026. Рогейн, 30.05.2026. Протокол результатов (промежуточные времена).",
+{"date":"2026-05-30","source":"https://www.bikeadventure.ru/upload/files/arhiv-2026-1/BA26_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2026-1/BA26_s.htm","date_from":"запись","sha256":"3ed9b21ae6e6dacd","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure весна 2026. Рогейн, 30.05.2026. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"BA-Ж-12","results":[
 {"name":"Рожкова Алексан Постоленко Дарь","team":"Гравийка 35+, р-н Приморский","bib":"86","status":"OK","place":1,"time":40211,"punches":[[24,693],[74,3206],[55,4864],[84,7034],[82,8786],[77,11091],[91,13111],[70,15471],[75,18210],[66,21044],[56,23479],[76,25305],[73,28940],[51,30780],[57,32962],[83,35076],[22,36681],[21,37740],[20,38335],[23,39649]]},

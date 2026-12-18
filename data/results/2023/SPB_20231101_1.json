@@ -6,7 +6,7 @@
 "endDate":"2023-11-03",
 "name":"Тренировочный сбор на каникулах",
 "split":[
-{"date":"2023-11-01","source":"https://o-site.spb.ru/_races/231103_P/231101_split.htm","local":"o-site.spb.ru/_races/231103_P/231101_split.htm","date_from":"имя файла","sha256":"c35115f66f775bdb","parser":"sfr","converter":2,"software":"SFR","title":"1. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D Выбор A",
+{"date":"2023-11-01","source":"https://o-site.spb.ru/_races/231103_P/231101_split.htm","local":"o-site.spb.ru/_races/231103_P/231101_split.htm","date_from":"имя файла","sha256":"c35115f66f775bdb","parser":"sfr","converter":3,"software":"SFR","title":"1. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D Выбор A",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,42,43,44,45],"results":[
 {"name":"Лукин Максим","team":"СШОР СпрртТур АЕА","bib":"115","status":"OK","place":1,"time":2866,"splits":[125,196,395,609,713,856,1090,1292,1475,1636,1962,2106,2459,2549]},
@@ -85,7 +85,7 @@
 {"name":"Выбор","controls":[32,44,45,39,38],"results":[
 ]}
 ]},
-{"date":"2023-11-02","source":"https://o-site.spb.ru/_races/231103_P/231102_split.htm","local":"o-site.spb.ru/_races/231103_P/231102_split.htm","date_from":"имя файла","sha256":"816214fa894cf921","parser":"sfr","converter":2,"software":"SFR","title":"Сбор день 2. классика, 12:47:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru D C B A D",
+{"date":"2023-11-02","source":"https://o-site.spb.ru/_races/231103_P/231102_split.htm","local":"o-site.spb.ru/_races/231103_P/231102_split.htm","date_from":"имя файла","sha256":"816214fa894cf921","parser":"sfr","converter":3,"software":"SFR","title":"Сбор день 2. классика, 12:47:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru D C B A D",
 "classes":[
 {"name":"D","controls":[46,45,32,33,34,35],"results":[
 {"name":"Шевченко Роман","team":"Петродворцовый ДДТ","bib":"289","status":"OK","place":1,"time":1051,"splits":[115,308,471,537,678,887]},
@@ -208,7 +208,7 @@
 {"name":"31 Control","team":"point","bib":"288","status":"OK","place":15,"time":41846}
 ]}
 ]},
-{"date":"2023-11-03","source":"https://o-site.spb.ru/_races/231103_P/231103_split.htm","local":"o-site.spb.ru/_races/231103_P/231103_split.htm","date_from":"имя файла","sha256":"09190c5c7a43935b","parser":"sfr","converter":2,"software":"SFR","title":"231103 Орлиная сбор. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2023-11-03","source":"https://o-site.spb.ru/_races/231103_P/231103_split.htm","local":"o-site.spb.ru/_races/231103_P/231103_split.htm","date_from":"имя файла","sha256":"09190c5c7a43935b","parser":"sfr","converter":3,"software":"SFR","title":"231103 Орлиная сбор. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[33,35,32,38,39,44,37,31,36,38,41,46,34,43,42,45],"results":[
 {"name":"Андреев Андрей","team":"Спортивный туризм","bib":"105","status":"OK","place":1,"time":3137,"splits":[185,502,657,776,1123,1276,1335,1650,1979,2077,2312,2390,2545,2672,2843,3010]},

@@ -5,7 +5,7 @@
 "date":"2019-07-28",
 "name":"Кубок коротких рогейнов",
 "split":[
-{"date":"2019-07-28","source":"http://o-site.spb.ru/_races/190728/190728_split.htm","local":"o-site.spb.ru/_races/190728/190728_split.htm","date_from":"запись","sha256":"6119b4919ebf9686","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 28.07.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-07-28","source":"http://o-site.spb.ru/_races/190728/190728_split.htm","local":"o-site.spb.ru/_races/190728/190728_split.htm","date_from":"запись","sha256":"6119b4919ebf9686","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 28.07.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МО","results":[
 {"last":"РАМАЗАНОВ","first":"АЛЕКСАНДР","team":"Mipt-o-team","bib":"137","status":"OK","place":1,"time":8702,"punches":[[12,296],[64,610],[46,862],[81,946],[83,1340],[71,1631],[23,1848],[91,2109],[52,2241],[53,2477],[56,2704],[54,2931],[99,3246],[47,3563],[55,4009],[98,4467],[11,4818],[73,5020],[21,5247],[85,5653],[42,5973],[51,6324],[84,6683],[61,7083],[43,7512],[41,7845]]},
@@ -93,7 +93,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-07-28","source":"http://o-site.spb.ru/_races/190728/190728_res.htm","local":"o-site.spb.ru/_races/190728/190728_res.htm","date_from":"запись","sha256":"62518358bcc4729f","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 28.07.2019. Протокол результатов.",
+{"date":"2019-07-28","source":"http://o-site.spb.ru/_races/190728/190728_res.htm","local":"o-site.spb.ru/_races/190728/190728_res.htm","date_from":"запись","sha256":"62518358bcc4729f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 3 этап, 28.07.2019. Протокол результатов.",
 "classes":[
 {"name":"МО","results":[
 {"last":"РАМАЗАНОВ","first":"АЛЕКСАНДР","team":"Mipt-o-team","bib":"137","status":"OK","place":1,"time":8702},

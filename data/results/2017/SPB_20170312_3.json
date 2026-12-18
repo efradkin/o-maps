@@ -5,7 +5,7 @@
 "date":"2017-03-12",
 "name":"Кубок Белых Ночей 2016/17, 9 этап",
 "split":[
-{"date":"2017-03-12","source":"http://o-site.spb.ru/_races/2017WN/170312_split.htm","local":"o-site.spb.ru/_races/2017WN/170312_split.htm","date_from":"запись","sha256":"c5885f2575d1af85","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 9 этап. классика, 0:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-03-12","source":"http://o-site.spb.ru/_races/2017WN/170312_split.htm","local":"o-site.spb.ru/_races/2017WN/170312_split.htm","date_from":"запись","sha256":"c5885f2575d1af85","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 9 этап. классика, 0:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[37,32,39,51,57,50,49,48,52,41,53,56,38,34,44,42,43,46,35,55,36,45,100],"results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"143","status":"OK","place":1,"time":2789,"splits":[163,244,392,651,826,952,1125,1221,1395,1598,1673,1738,1795,1936,2115,2173,2241,2351,2453,2541,2631,2662,2762]},
@@ -400,7 +400,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-03-12","source":"http://o-site.spb.ru/_races/2017WN/170312_res.htm","local":"o-site.spb.ru/_races/2017WN/170312_res.htm","date_from":"запись","sha256":"4cad848f4ade358f","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 9 этап. классика, 0:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-03-12","source":"http://o-site.spb.ru/_races/2017WN/170312_res.htm","local":"o-site.spb.ru/_races/2017WN/170312_res.htm","date_from":"запись","sha256":"4cad848f4ade358f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 9 этап. классика, 0:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"143","status":"OK","place":1,"time":2789},

@@ -5,7 +5,7 @@
 "date":"2019-08-18",
 "name":"Яркий Кубок 2019/2020, 1 этап",
 "split":[
-{"date":"2019-08-18","source":"http://www.o-site.spb.ru/_races/2019YC/190818_split.htm","local":"o-site.spb.ru/_races/2019YC/190818_split.htm","date_from":"запись","sha256":"a1d51ce0b1305d8a","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. сезон 19/20гг, 1 этап, 18.08.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-08-18","source":"http://www.o-site.spb.ru/_races/2019YC/190818_split.htm","local":"o-site.spb.ru/_races/2019YC/190818_split.htm","date_from":"запись","sha256":"a1d51ce0b1305d8a","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. сезон 19/20гг, 1 этап, 18.08.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"Гусак","first":"Марья","year":2009,"team":"лично","bib":"483","status":"OK","place":1,"time":1574,"splits":[163,335,741,923,1292,1463,1563]},

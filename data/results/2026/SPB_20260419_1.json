@@ -5,7 +5,7 @@
 "date":"2026-04-19",
 "name":"Перспектива",
 "split":[
-{"date":"2026-04-19","source":"https://o-site.spb.ru/_races/260419_p/260419_split.htm","local":"reskeep.ru/event/download/results-file_id-876.html","date_from":"запись","sha256":"21d84f20c04342db","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива. , . Промежуточные времена",
+{"date":"2026-04-19","source":"https://o-site.spb.ru/_races/260419_p/260419_split.htm","local":"reskeep.ru/event/download/results-file_id-876.html","date_from":"запись","sha256":"21d84f20c04342db","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , . Промежуточные времена",
 "classes":[
 {"name":"Ж КОНТРОЛЬНЫЙ","controls":[45,49,51,54,39,100,37,38,46,43,50,100,52,53,40,33,38,44,100,32,55,37,34,35,36,100],"results":[
 {"name":"Белякова АНастасия","team":"Dлительный","bib":"403","status":"OK","place":1,"time":2969,"splits":[84,275,519,655,784,861,1004,1073,1147,1290,1501,1613,1720,1829,1908,2031,2130,2194,2347,2437,2533,2619,2684,2798,2891,2942]},

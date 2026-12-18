@@ -5,7 +5,7 @@
 "date":"2014-12-06",
 "name":"Кубок Белых Ночей 2014/15, 4 этап",
 "res":[
-{"date":"2014-12-06","source":"http://o-site.spb.ru/_races/WNC2015/141206_res.htm","local":"o-site.spb.ru/_races/WNC2015/141206_res.htm","date_from":"запись","sha256":"04a3298d1d89a8f3","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей 4 этап. классика, 4:58 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖА ЖВ ЖС ЖD MA-рельеф MB-рельеф MC-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф MA",
+{"date":"2014-12-06","source":"http://o-site.spb.ru/_races/WNC2015/141206_res.htm","local":"o-site.spb.ru/_races/WNC2015/141206_res.htm","date_from":"запись","sha256":"04a3298d1d89a8f3","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 4 этап. классика, 4:58 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖА ЖВ ЖС ЖD MA-рельеф MB-рельеф MC-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф MA",
 "classes":[
 {"name":"MA","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"110","status":"OK","place":1,"time":2407},

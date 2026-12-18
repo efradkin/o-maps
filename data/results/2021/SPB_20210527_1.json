@@ -5,7 +5,7 @@
 "date":"2021-05-27",
 "name":"Открытая тренировка МТБО",
 "split":[
-{"date":"2021-05-27","source":"https://o-site.spb.ru/_races/210527_mtbo/210527_rez.htm","local":"o-site.spb.ru/_races/210527_mtbo/210527_rez.htm","date_from":"запись","sha256":"3c704d3fcd88fb8b","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка МТВО, Осиновая Роща, 27.05.2021 г. , 18:15:03 Состояние на 23:21:12",
+{"date":"2021-05-27","source":"https://o-site.spb.ru/_races/210527_mtbo/210527_rez.htm","local":"o-site.spb.ru/_races/210527_mtbo/210527_rez.htm","date_from":"запись","sha256":"3c704d3fcd88fb8b","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка МТВО, Осиновая Роща, 27.05.2021 г. , 18:15:03 Состояние на 23:21:12",
 "classes":[
 {"name":"A","controls":[41,43,42,39,36,37,38,31,34,35,46,33,32,44,40,41,42,43,38,39,34,46],"results":[
 {"name":"ЛОГВИНЧУК ЕВГЕНИЙ","year":1992,"team":"Сестрорецк А.С.","bib":"110","rank":"мс","status":"OK","place":1,"time":1780,"splits":[165,202,243,365,449,488,544,728,811,872,963,1030,1069,1180,1236,1332,1354,1394,1454,1518,1658,1769]},

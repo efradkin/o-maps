@@ -5,7 +5,7 @@
 "date":"2022-04-10",
 "name":"Чемпионат и Первенство ЛО (спринт)",
 "res":[
-{"date":"2022-04-10","source":"https://o-site.spb.ru/_races/220410/220410_ress.htm","local":"o-site.spb.ru/_races/220410/220410_ress.htm","date_from":"запись","sha256":"975aa95ba79b3570","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство ЛО . Спринт, 10.04.2022. Протокол результатов.",
+{"date":"2022-04-10","source":"https://o-site.spb.ru/_races/220410/220410_ress.htm","local":"o-site.spb.ru/_races/220410/220410_ress.htm","date_from":"запись","sha256":"975aa95ba79b3570","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство ЛО . Спринт, 10.04.2022. Протокол результатов.",
 "classes":[
 {"name":"Ж12","results":[
 {"name":"Ковалева София","year":2010,"team":"Delta","bib":"144","status":"OK","place":1,"time":490},

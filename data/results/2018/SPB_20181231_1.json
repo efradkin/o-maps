@@ -5,7 +5,7 @@
 "date":"2018-12-31",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2018-12-31","source":"https://o-site.spb.ru/_races/181231/181231_split.htm","local":"o-site.spb.ru/_races/181231/181231_split.htm","date_from":"запись","sha256":"a4f4b3dd98fed734","parser":"sfr","converter":2,"software":"SFR","title":"FoxTeam New Year. , 11:08:12 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru 2018 2019 2018",
+{"date":"2018-12-31","source":"https://o-site.spb.ru/_races/181231/181231_split.htm","local":"o-site.spb.ru/_races/181231/181231_split.htm","date_from":"запись","sha256":"a4f4b3dd98fed734","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam New Year. , 11:08:12 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru 2018 2019 2018",
 "classes":[
 {"name":"2018","controls":[36,35,33,32,47,31,44,42,43,41,48,37,49,38],"results":[
 {"last":"НЕГИН","first":"СЕРГЕЙ","year":1954,"bib":"21","status":"OK","place":1,"time":2602,"splits":[245,374,488,660,769,896,1450,1579,1708,1839,1902,2063,2132,2366]},

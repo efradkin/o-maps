@@ -5,7 +5,7 @@
 "date":"2021-08-07",
 "name":"Яркий Кубок #6",
 "split":[
-{"date":"2021-08-07","source":"https://o-site.spb.ru/_races/2021YC/210807_split.htm","local":"o-site.spb.ru/_races/2021YC/210807_split.htm","date_from":"запись","sha256":"adc673f3a7d67162","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. последний этап, 07.08.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-08-07","source":"https://o-site.spb.ru/_races/2021YC/210807_split.htm","local":"o-site.spb.ru/_races/2021YC/210807_split.htm","date_from":"запись","sha256":"adc673f3a7d67162","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. последний этап, 07.08.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[35,34,33,36,32,37,38,100],"results":[
 {"name":"Кузьмина Варвара","year":2011,"team":"Изнакурнож","bib":"627","status":"OK","place":1,"time":4604,"splits":[474,900,1573,2040,2948,3900,4290,4572]}

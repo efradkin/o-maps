@@ -5,7 +5,7 @@
 "date":"2014-02-15",
 "name":"Рогейн «Энергия Снега»",
 "res":[
-{"date":"2014-02-15","source":"https://o-site.spb.ru/_races/140215/140215_res.htm","local":"o-site.spb.ru/_races/140215/140215_res.htm","date_from":"запись","sha256":"be462bcb43938443","parser":"sfr","converter":2,"software":"SFR","title":"Рогейн \"Энергия снега\". , Ломова И.А. Протокол результатов.",
+{"date":"2014-02-15","source":"https://o-site.spb.ru/_races/140215/140215_res.htm","local":"o-site.spb.ru/_races/140215/140215_res.htm","date_from":"запись","sha256":"be462bcb43938443","parser":"sfr","converter":3,"software":"SFR","title":"Рогейн \"Энергия снега\". , Ломова И.А. Протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"БАРОНАС","first":"ИГОРЬ","bib":"271","status":"OK","place":1,"time":4054},

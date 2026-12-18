@@ -5,7 +5,7 @@
 "date":"2021-09-05",
 "name":"Кубок Белых Ночей - 2020/21, 20 этап",
 "split":[
-{"date":"2021-09-05","source":"https://o-site.spb.ru/_races/2021BN/210905_split.htm","local":"o-site.spb.ru/_races/2021BN/210905_split.htm","date_from":"запись","sha256":"c40ad18f5a4ae60a","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 20 этап. классика, 14:20:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2021-09-05","source":"https://o-site.spb.ru/_races/2021BN/210905_split.htm","local":"o-site.spb.ru/_races/2021BN/210905_split.htm","date_from":"запись","sha256":"c40ad18f5a4ae60a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 20 этап. классика, 14:20:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[32,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,35,55,36,37,100],"results":[
 {"name":"КОМАРОВ Кирилл","team":"КАЛИНКА ИВС","bib":"356","status":"OK","place":1,"time":2850,"splits":[155,350,524,609,682,878,932,1025,1200,1311,1433,1534,1681,1821,1927,2169,2397,2464,2551,2671,2741,2783,2836]},
@@ -311,7 +311,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-09-05","source":"https://o-site.spb.ru/_races/2021BN/210905_res.htm","local":"o-site.spb.ru/_races/2021BN/210905_res.htm","date_from":"запись","sha256":"72d6d44c0e7514e2","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 20 этап. классика, 14:20:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2021-09-05","source":"https://o-site.spb.ru/_races/2021BN/210905_res.htm","local":"o-site.spb.ru/_races/2021BN/210905_res.htm","date_from":"запись","sha256":"72d6d44c0e7514e2","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 20 этап. классика, 14:20:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"КОМАРОВ Кирилл","team":"КАЛИНКА ИВС","bib":"356","status":"OK","place":1,"time":2850},

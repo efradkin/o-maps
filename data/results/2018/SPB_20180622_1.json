@@ -6,7 +6,7 @@
 "endDate":"2018-06-24",
 "name":"Мемориал Михаила Святкина",
 "split":[
-{"date":"2018-06-22","source":"https://o-site.spb.ru/_races/180622mms/1split.htm","local":"o-site.spb.ru/_races/180622mms/1split.htm","date_from":"заголовок","sha256":"3fb5ee63df411584","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал Михаила Святкина 2018. Спринт, 22.06.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-06-22","source":"https://o-site.spb.ru/_races/180622mms/1split.htm","local":"o-site.spb.ru/_races/180622mms/1split.htm","date_from":"заголовок","sha256":"3fb5ee63df411584","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина 2018. Спринт, 22.06.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[42,54,55,41,48,43,44],"results":[
 {"last":"ТЕПЕРЕВ","first":"ПАВЕЛ","team":"Ленинградская:Теперева А","bib":"1261","status":"OK","place":1,"time":805,"splits":[107,196,242,452,500,716,769]},
@@ -1274,7 +1274,7 @@
 {"last":"ТРУНОВ","first":"МАТВЕЙ","team":"ЛИЧНО","bib":"2601","status":"OK","place":20,"time":67056,"splits":[64082,64505,64975,65135,65978,66781,67009]}
 ]}
 ]},
-{"date":"2018-06-24","source":"https://o-site.spb.ru/_races/180622mms/split3.htm","local":"o-site.spb.ru/_races/180622mms/split3.htm","date_from":"заголовок","sha256":"bbea25602cb75266","parser":"sfr","converter":2,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - ФИНАЛ. , 24.06.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-06-24","source":"https://o-site.spb.ru/_races/180622mms/split3.htm","local":"o-site.spb.ru/_races/180622mms/split3.htm","date_from":"заголовок","sha256":"bbea25602cb75266","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - ФИНАЛ. , 24.06.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[68,70,46,47,71,72,73,100],"results":[
 {"last":"ФЁДОРОВ","first":"АНТОН","year":2008,"team":"Санкт-Петербург:Егоров А","bib":"3012","rank":"2ю","status":"OK","place":1,"time":1291,"splits":[120,226,344,514,697,834,981,1257]},
@@ -2595,7 +2595,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-06-22","source":"https://o-site.spb.ru/_races/180622mms/1rez.htm","local":"o-site.spb.ru/_races/180622mms/1rez.htm","date_from":"заголовок","sha256":"b8b070ad9b0a7621","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал Михаила Святкина 2018. Спринт, 22.06.2018. Протокол результатов.",
+{"date":"2018-06-22","source":"https://o-site.spb.ru/_races/180622mms/1rez.htm","local":"o-site.spb.ru/_races/180622mms/1rez.htm","date_from":"заголовок","sha256":"b8b070ad9b0a7621","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина 2018. Спринт, 22.06.2018. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ТЕПЕРЕВ","first":"ПАВЕЛ","team":"Ленинградская:Теперева А","bib":"1261","status":"OK","place":1,"time":805},
@@ -3863,7 +3863,7 @@
 {"last":"ТРУНОВ","first":"МАТВЕЙ","team":"ЛИЧНО","bib":"2601","status":"OK","place":20,"time":67056}
 ]}
 ]},
-{"date":"2018-06-24","source":"https://o-site.spb.ru/_races/180622mms/res3.htm","local":"o-site.spb.ru/_races/180622mms/res3.htm","date_from":"заголовок","sha256":"66a97d6e9e24d654","parser":"sfr","converter":2,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - ФИНАЛ. , 24.06.2018. Протокол результатов.",
+{"date":"2018-06-24","source":"https://o-site.spb.ru/_races/180622mms/res3.htm","local":"o-site.spb.ru/_races/180622mms/res3.htm","date_from":"заголовок","sha256":"66a97d6e9e24d654","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - ФИНАЛ. , 24.06.2018. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ФЁДОРОВ","first":"АНТОН","year":2008,"team":"Санкт-Петербург:Егоров А","bib":"3012","rank":"2ю","status":"OK","place":1,"time":1291},

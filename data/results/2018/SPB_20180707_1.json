@@ -6,7 +6,7 @@
 "endDate":"2018-07-08",
 "name":"Летнее Первенство Белых Ночей",
 "split":[
-{"date":"2018-07-07","source":"https://o-site.spb.ru/_races/18070708/180707_split.htm","local":"o-site.spb.ru/_races/18070708/180707_split.htm","date_from":"имя файла","sha256":"685d147798ecec1c","parser":"sfr","converter":2,"software":"SFR","title":"Летнее Первенство Белых Ночей 2018. классика, 07.07.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-07-07","source":"https://o-site.spb.ru/_races/18070708/180707_split.htm","local":"o-site.spb.ru/_races/18070708/180707_split.htm","date_from":"имя файла","sha256":"685d147798ecec1c","parser":"sfr","converter":3,"software":"SFR","title":"Летнее Первенство Белых Ночей 2018. классика, 07.07.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,100],"results":[
 {"last":"БОРЕВИЧ","first":"АЛИК","year":2008,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"186","rank":"2ю","status":"OK","place":1,"time":1370,"splits":[184,750,1051,1281,1354]},
@@ -224,7 +224,7 @@
 {"last":"ВЕЙКО","first":"ЕКАТЕРИНА","team":"ЛИЧНО","bib":"332","status":"MP","splits":[507,625,721,880,1103,1254,2604,3242,3706,3844,5248,5452,null,null,7290,7430,7485]}
 ]}
 ]},
-{"date":"2018-07-08","source":"https://o-site.spb.ru/_races/18070708/180708_split.htm","local":"o-site.spb.ru/_races/18070708/180708_split.htm","date_from":"имя файла","sha256":"b47a5b19eecdee5d","parser":"sfr","converter":2,"software":"SFR","title":"Летнее Первенство Белых Ночей 2018. классика, 08.07.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-07-08","source":"https://o-site.spb.ru/_races/18070708/180708_split.htm","local":"o-site.spb.ru/_races/18070708/180708_split.htm","date_from":"имя файла","sha256":"b47a5b19eecdee5d","parser":"sfr","converter":3,"software":"SFR","title":"Летнее Первенство Белых Ночей 2018. классика, 08.07.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"last":"БОРЕВИЧ","first":"АЛИК","year":2008,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"186","rank":"2ю","status":"OK","place":1,"time":1169,"splits":[149,606,691,892,1038,1138]}
@@ -462,7 +462,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-07-07","source":"https://o-site.spb.ru/_races/18070708/180707_res.htm","local":"o-site.spb.ru/_races/18070708/180707_res.htm","date_from":"имя файла","sha256":"96fff3d7a986d770","parser":"sfr","converter":2,"software":"SFR","title":"Летнее Первенство Белых Ночей 2018. классика, 07.07.2018. Протокол результатов.",
+{"date":"2018-07-07","source":"https://o-site.spb.ru/_races/18070708/180707_res.htm","local":"o-site.spb.ru/_races/18070708/180707_res.htm","date_from":"имя файла","sha256":"96fff3d7a986d770","parser":"sfr","converter":3,"software":"SFR","title":"Летнее Первенство Белых Ночей 2018. классика, 07.07.2018. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БОРЕВИЧ","first":"АЛИК","year":2008,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"186","rank":"2ю","status":"OK","place":1,"time":1370},

@@ -5,7 +5,7 @@
 "date":"2019-06-12",
 "name":"Яркий Кубок 2018/2019, 6 этап",
 "split":[
-{"date":"2019-06-12","source":"http://www.o-site.spb.ru/_races/2019YC/190612_split.htm","local":"o-site.spb.ru/_races/2019YC/190612_split.htm","date_from":"запись","sha256":"8ab446d34ef25259","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. 6 этап, выбор, 12.06.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-06-12","source":"http://www.o-site.spb.ru/_races/2019YC/190612_split.htm","local":"o-site.spb.ru/_races/2019YC/190612_split.htm","date_from":"запись","sha256":"8ab446d34ef25259","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 6 этап, выбор, 12.06.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Кузнецова","first":"Дарина","year":2009,"team":"Школа-512","bib":"406","status":"OK","place":1,"time":972,"punches":[[54,62],[56,158],[46,231],[35,506],[31,670],[32,821],[100,956]]},

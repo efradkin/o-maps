@@ -5,7 +5,7 @@
 "date":"2017-03-19",
 "name":"Весенняя тропа от FoxTeam",
 "split":[
-{"date":"2017-03-19","source":"https://o-site.spb.ru/_races/170319_FoxTeam/170319_splitsFT.htm","local":"o-site.spb.ru/_races/170319_FoxTeam/170319_splitsFT.htm","date_from":"запись","sha256":"9eb48a2b11cb47e7","parser":"sfr","converter":2,"software":"SFR","title":"Весеняя тропа. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М12 М14 М16 М18 М21 М40 М50 М60 Ж12 Ж14 Ж16 Ж18 Ж21 Ж40 Ж50 Ж60 М12",
+{"date":"2017-03-19","source":"https://o-site.spb.ru/_races/170319_FoxTeam/170319_splitsFT.htm","local":"o-site.spb.ru/_races/170319_FoxTeam/170319_splitsFT.htm","date_from":"запись","sha256":"9eb48a2b11cb47e7","parser":"sfr","converter":3,"software":"SFR","title":"Весеняя тропа. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М12 М14 М16 М18 М21 М40 М50 М60 Ж12 Ж14 Ж16 Ж18 Ж21 Ж40 Ж50 Ж60 М12",
 "classes":[
 {"name":"М12","results":[
 {"last":"ШАДРИН","first":"МИХАИЛ","team":"Лично","bib":"175","status":"OK","place":1,"time":2938,"punches":[[33,217],[34,457],[35,632],[36,1215],[43,1936],[39,2147],[50,2527],[45,2685],[42,2838]]},
@@ -124,7 +124,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-03-19","source":"https://o-site.spb.ru/_races/170319_FoxTeam/170319_rezFT.htm","local":"o-site.spb.ru/_races/170319_FoxTeam/170319_rezFT.htm","date_from":"запись","sha256":"d84c62758a05a49d","parser":"sfr","converter":2,"software":"SFR","title":"Весеняя тропа. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М12 М14 М16 М18 М21 М40 М50 М60 Ж12 Ж14 Ж16 Ж18 Ж21 Ж40 Ж50 Ж60 М12",
+{"date":"2017-03-19","source":"https://o-site.spb.ru/_races/170319_FoxTeam/170319_rezFT.htm","local":"o-site.spb.ru/_races/170319_FoxTeam/170319_rezFT.htm","date_from":"запись","sha256":"d84c62758a05a49d","parser":"sfr","converter":3,"software":"SFR","title":"Весеняя тропа. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М12 М14 М16 М18 М21 М40 М50 М60 Ж12 Ж14 Ж16 Ж18 Ж21 Ж40 Ж50 Ж60 М12",
 "classes":[
 {"name":"М12","results":[
 {"last":"ШАДРИН","first":"МИХАИЛ","team":"Лично","bib":"175","status":"OK","place":1,"time":2938},

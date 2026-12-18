@@ -5,7 +5,7 @@
 "date":"2015-09-27",
 "name":"Марафон на холмах Яппиля",
 "split":[
-{"date":"2015-09-27","source":"https://o-site.spb.ru/_races/150927/150927_split.htm","local":"o-site.spb.ru/_races/150927/150927_split.htm","date_from":"запись","sha256":"9ee7d0e5318e0d6c","parser":"sfr","converter":2,"software":"SFR","title":"Марафон на холмах Яппиля 2015. Марафон, 27.09.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-09-27","source":"https://o-site.spb.ru/_races/150927/150927_split.htm","local":"o-site.spb.ru/_races/150927/150927_split.htm","date_from":"запись","sha256":"9ee7d0e5318e0d6c","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля 2015. Марафон, 27.09.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[101,106,107,60,88,108,200],"results":[
 {"last":"БЕБИК","first":"ЯРОСЛАВ","year":2005,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"556","status":"OK","place":1,"time":1263,"splits":[311,505,705,786,1033,1176,1244]},
@@ -659,7 +659,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-09-27","source":"https://o-site.spb.ru/_races/150927/150927_res.htm","local":"o-site.spb.ru/_races/150927/150927_res.htm","date_from":"запись","sha256":"10f1a362577faaac","parser":"sfr","converter":2,"software":"SFR","title":"Марафон на холмах Яппиля 2015. Марафон, 27.09.2015. Протокол результатов.",
+{"date":"2015-09-27","source":"https://o-site.spb.ru/_races/150927/150927_res.htm","local":"o-site.spb.ru/_races/150927/150927_res.htm","date_from":"запись","sha256":"10f1a362577faaac","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля 2015. Марафон, 27.09.2015. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БЕБИК","first":"ЯРОСЛАВ","year":2005,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"556","status":"OK","place":1,"time":1263},

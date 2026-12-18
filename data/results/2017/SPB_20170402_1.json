@@ -5,7 +5,7 @@
 "date":"2017-04-02",
 "name":"Кубок Белых Ночей 2016/17, 12 этап",
 "split":[
-{"date":"2017-04-02","source":"http://o-site.spb.ru/_races/2017WN/170402_split.htm","local":"o-site.spb.ru/_races/2017WN/170402_split.htm","date_from":"запись","sha256":"21e32d1da3409f95","parser":"sfr","converter":2,"software":"SFR","title":"Кубок белых ночей. Классика, 02.04.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-04-02","source":"http://o-site.spb.ru/_races/2017WN/170402_split.htm","local":"o-site.spb.ru/_races/2017WN/170402_split.htm","date_from":"запись","sha256":"21e32d1da3409f95","parser":"sfr","converter":3,"software":"SFR","title":"Кубок белых ночей. Классика, 02.04.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,49,38,39,40,41,50,51,42,43,44,45,46,47,55,48,56,100],"results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"102","status":"OK","place":1,"time":3306,"splits":[119,392,528,571,638,781,918,1003,1124,1282,1383,1722,1832,2028,2125,2300,2531,2588,2794,2979,3046,3132,3239,3281]},
@@ -135,7 +135,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-04-02","source":"http://o-site.spb.ru/_races/2017WN/170402_res.htm","local":"o-site.spb.ru/_races/2017WN/170402_res.htm","date_from":"запись","sha256":"b512160ef68ff914","parser":"sfr","converter":2,"software":"SFR","title":"Кубок белых ночей. Классика, 02.04.2017. Протокол результатов.",
+{"date":"2017-04-02","source":"http://o-site.spb.ru/_races/2017WN/170402_res.htm","local":"o-site.spb.ru/_races/2017WN/170402_res.htm","date_from":"запись","sha256":"b512160ef68ff914","parser":"sfr","converter":3,"software":"SFR","title":"Кубок белых ночей. Классика, 02.04.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"102","status":"OK","place":1,"time":3306},

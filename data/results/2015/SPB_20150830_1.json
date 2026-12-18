@@ -5,7 +5,7 @@
 "date":"2015-08-30",
 "name":"Яркий Кубок 2015, 6 этап",
 "split":[
-{"date":"2015-08-30","source":"http://www.o-site.spb.ru/_races/2015CupYM/150830_split.htm","local":"o-site.spb.ru/_races/2015CupYM/150830_split.htm","date_from":"запись","sha256":"08b8d7bf05d77a78","parser":"sfr","converter":2,"software":"SFR","title":"ЯркийКубок. 6-й этап, общий старт, 30.08.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-08-30","source":"http://www.o-site.spb.ru/_races/2015CupYM/150830_split.htm","local":"o-site.spb.ru/_races/2015CupYM/150830_split.htm","date_from":"запись","sha256":"08b8d7bf05d77a78","parser":"sfr","converter":3,"software":"SFR","title":"ЯркийКубок. 6-й этап, общий старт, 30.08.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,63,64,33,100],"results":[
 {"last":"Юсупова","first":"Анастасия","team":"БалтийскийБерег-110","bib":"541","rank":"2ю","status":"OK","place":1,"time":2035,"splits":[266,532,846,5036,1608,2025],"invalid":"накопленные времена убывают"},

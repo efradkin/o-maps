@@ -5,7 +5,7 @@
 "date":"2008-11-04",
 "name":"Кубок Ладоги, 1 этап",
 "split":[
-{"date":"2008-11-04","source":"https://o-site.spb.ru/_races/081104/081104_split.zip","local":"o-site.spb.ru/_races/081104/081104_split.zip.unpacked/081104_split.htm","date_from":"запись","sha256":"6600b1ef89b687ca","parser":"sfr","converter":2,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-11-04","source":"https://o-site.spb.ru/_races/081104/081104_split.zip","local":"o-site.spb.ru/_races/081104/081104_split.zip.unpacked/081104_split.htm","date_from":"запись","sha256":"6600b1ef89b687ca","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"М10","controls":[58,56,59,100],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"ЛАДОГА","bib":"107","status":"OK","place":1,"time":906,"splits":[355,570,716,875]},
@@ -365,7 +365,7 @@
 ]}
 ],
 "res":[
-{"date":"2008-11-04","source":"https://o-site.spb.ru/_races/081104/081104_res.htm","local":"o-site.spb.ru/_races/081104/081104_res.htm","date_from":"запись","sha256":"fccad5aba1dd4a53","parser":"sfr","converter":2,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-11-04","source":"https://o-site.spb.ru/_races/081104/081104_res.htm","local":"o-site.spb.ru/_races/081104/081104_res.htm","date_from":"запись","sha256":"fccad5aba1dd4a53","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"М10","results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","year":2000,"team":"ЛАДОГА","bib":"107","status":"OK","place":1,"time":906},

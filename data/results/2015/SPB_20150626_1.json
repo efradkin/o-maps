@@ -6,7 +6,7 @@
 "endDate":"2015-06-28",
 "name":"Мемориал Михаила Святкина",
 "split":[
-{"date":"2015-06-26","source":"https://o-site.spb.ru/_races/15062628/150626_SPLIT.htm","local":"o-site.spb.ru/_races/15062628/150626_SPLIT.htm","date_from":"имя файла","sha256":"648c734e1ce500d6","parser":"sfr","converter":2,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Спринт, 26.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-26","source":"https://o-site.spb.ru/_races/15062628/150626_SPLIT.htm","local":"o-site.spb.ru/_races/15062628/150626_SPLIT.htm","date_from":"имя файла","sha256":"648c734e1ce500d6","parser":"sfr","converter":3,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Спринт, 26.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,35,48,51,57,160,165],"results":[
 {"last":"БЕБИК","first":"ЯРОСЛАВ","year":2005,"team":"СПб БЕЛЫЕ НОЧИ Вс.ДЮСШ","bib":"550","rank":"3ю","status":"OK","place":1,"time":972,"splits":[129,265,443,544,716,893,948]},
@@ -1148,7 +1148,7 @@
 {"last":"ТРОФИМОВ","first":"АЛЕКСАНДР","year":1977,"team":"КУЗЬМОЛОВО 110","bib":"2015","rank":"1р","status":"MP","splits":[72,170,352,455,584,null,874,1067,1438,1674,1928,2071,2130,2337,2532]}
 ]}
 ]},
-{"date":"2015-06-27","source":"https://o-site.spb.ru/_races/15062628/150627_SPLIT.htm","local":"o-site.spb.ru/_races/15062628/150627_SPLIT.htm","date_from":"имя файла","sha256":"ec5be0c95f138e93","parser":"sfr","converter":2,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Полуфинал, 27.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-27","source":"https://o-site.spb.ru/_races/15062628/150627_SPLIT.htm","local":"o-site.spb.ru/_races/15062628/150627_SPLIT.htm","date_from":"имя файла","sha256":"ec5be0c95f138e93","parser":"sfr","converter":3,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Полуфинал, 27.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[60,61,109,94,97,107,160,165],"results":[
 {"last":"ТАЙМАНОВ","first":"АЛЕКСАНДР","team":"МОСКВА Тайманов","bib":"554","status":"OK","place":1,"time":959,"splits":[81,156,328,481,627,781,868,922]},
@@ -2556,7 +2556,7 @@
 {"last":"КУДИНОВ","first":"АЛЕКСЕЙ","team":"ЛИЧНО","bib":"2046","status":"MP","splits":[465,779,1540,1648,null,2176,2404,2737,2995,3314,3793,4079,4376,4512,4678,4769]}
 ]}
 ]},
-{"date":"2015-06-28","source":"https://o-site.spb.ru/_races/15062628/150628_SPLIT.htm","local":"o-site.spb.ru/_races/15062628/150628_SPLIT.htm","date_from":"имя файла","sha256":"92b88bb7a955dfd2","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, 28.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-28","source":"https://o-site.spb.ru/_races/15062628/150628_SPLIT.htm","local":"o-site.spb.ru/_races/15062628/150628_SPLIT.htm","date_from":"имя файла","sha256":"92b88bb7a955dfd2","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, 28.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21Э","controls":[112,118,144,129,132,133,136,137,141,83,108,142,143,116,125,126,145,89,90,98,148,150,151,157,165],"results":[
 {"last":"ДЕТКОВ","first":"СЕРГЕЙ","team":"С-ПЕТЕРБУРГ Детков","bib":"1327","status":"OK","place":1,"time":4091,"splits":[53,169,310,626,727,772,880,1063,1428,1527,1828,1886,1967,2047,2188,2281,2655,3130,3213,3380,3665,3782,3870,3990,4068]},
@@ -3934,7 +3934,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-06-26","source":"https://o-site.spb.ru/_races/15062628/150626_RES.htm","local":"o-site.spb.ru/_races/15062628/150626_RES.htm","date_from":"имя файла","sha256":"1c7ab85f8e1f53a6","parser":"sfr","converter":2,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Спринт, 26.06.2015. Протокол результатов.",
+{"date":"2015-06-26","source":"https://o-site.spb.ru/_races/15062628/150626_RES.htm","local":"o-site.spb.ru/_races/15062628/150626_RES.htm","date_from":"имя файла","sha256":"1c7ab85f8e1f53a6","parser":"sfr","converter":3,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Спринт, 26.06.2015. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БЕБИК","first":"ЯРОСЛАВ","year":2005,"team":"СПб БЕЛЫЕ НОЧИ Вс.ДЮСШ","bib":"550","rank":"3ю","status":"OK","place":1,"time":972},
@@ -5363,7 +5363,7 @@
 {"last":"САДКОВ","first":"МИХАИЛ","year":1982,"team":"ЛИЧНО","bib":"2019","status":"DNS"}
 ]}
 ]},
-{"date":"2015-06-27","source":"https://o-site.spb.ru/_races/15062628/150627_RES.htm","local":"o-site.spb.ru/_races/15062628/150627_RES.htm","date_from":"имя файла","sha256":"317a5d2492616685","parser":"sfr","converter":2,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Полуфинал, 27.06.2015. Протокол результатов.",
+{"date":"2015-06-27","source":"https://o-site.spb.ru/_races/15062628/150627_RES.htm","local":"o-site.spb.ru/_races/15062628/150627_RES.htm","date_from":"имя файла","sha256":"317a5d2492616685","parser":"sfr","converter":3,"software":"SFR","title":"XXIII Мемориал Михаила Святкина-2015. Полуфинал, 27.06.2015. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ТАЙМАНОВ","first":"АЛЕКСАНДР","year":2005,"team":"МОСКВА Тайманов","bib":"554","rank":"3р","status":"OK","place":1,"time":959},
@@ -6721,7 +6721,7 @@
 {"last":"ЦЫПКИНА","first":"ГАЛИНА","year":1935,"team":"С-ПЕТЕРБУРГ Азимут","bib":"1980","rank":"мс","status":"DNS"}
 ]}
 ]},
-{"date":"2015-06-28","source":"https://o-site.spb.ru/_races/15062628/150628_RES.htm","local":"o-site.spb.ru/_races/15062628/150628_RES.htm","date_from":"имя файла","sha256":"68f290ea5d978d77","parser":"sfr","converter":2,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, 28.06.2015. Протокол результатов.",
+{"date":"2015-06-28","source":"https://o-site.spb.ru/_races/15062628/150628_RES.htm","local":"o-site.spb.ru/_races/15062628/150628_RES.htm","date_from":"имя файла","sha256":"68f290ea5d978d77","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, 28.06.2015. Протокол результатов.",
 "classes":[
 {"name":"М21Э","results":[
 {"last":"ДЕТКОВ","first":"СЕРГЕЙ","year":1979,"team":"С-ПЕТЕРБУРГ Детков","bib":"1327","rank":"мсмк","status":"OK","place":1,"time":4091},

@@ -5,7 +5,7 @@
 "date":"2026-07-25",
 "name":"Тренировочный старт Выборг",
 "res":[
-{"date":"2026-07-25","source":"https://o-site.spb.ru/_races/260725_V/260725_vyborg_res.htm","local":"o-site.spb.ru/_races/260725_V/260725_vyborg_res.htm","date_from":"запись","sha256":"88a3a55b9f696da0","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка 25.07.2026 Красный Холм. Кросс-классика, 19:41:14 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЖА МЖВ МЖС МЖД МЖА",
+{"date":"2026-07-25","source":"https://o-site.spb.ru/_races/260725_V/260725_vyborg_res.htm","local":"o-site.spb.ru/_races/260725_V/260725_vyborg_res.htm","date_from":"запись","sha256":"88a3a55b9f696da0","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка 25.07.2026 Красный Холм. Кросс-классика, 19:41:14 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЖА МЖВ МЖС МЖД МЖА",
 "classes":[
 {"name":"МЖА","results":[
 {"last":"Артемов","first":"ЕВГЕНИЙ","team":"Выборг","bib":"24","status":"OK","place":1,"time":3938},

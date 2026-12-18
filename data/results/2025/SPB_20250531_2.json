@@ -5,7 +5,7 @@
 "date":"2025-05-31",
 "name":"BikeAdventure",
 "split":[
-{"date":"2025-05-31","source":"https://www.bikeadventure.ru/upload/files/arhiv-2025-1/BA25_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2025-1/BA25_s.htm","date_from":"запись","sha256":"f60c1ca5c12214de","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventure 2025 весна. Рогейн, 18:25:07 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru BikeAdvent Ж 6 BikeAdvent М 6 BikeAdvent МЖ 6 BikeAdvent Ж 24 BikeAdvent М 24 BikeAdvent МЖ24 Рогейн 24Ж-Бег Рогейн 24М-Бег Рогейн 6Ж-Бег Рогейн 6М-Бег Рогейн 6МЖ-Бег абсолют BikeAdvent Ж 6",
+{"date":"2025-05-31","source":"https://www.bikeadventure.ru/upload/files/arhiv-2025-1/BA25_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2025-1/BA25_s.htm","date_from":"запись","sha256":"f60c1ca5c12214de","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventure 2025 весна. Рогейн, 18:25:07 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru BikeAdvent Ж 6 BikeAdvent М 6 BikeAdvent МЖ 6 BikeAdvent Ж 24 BikeAdvent М 24 BikeAdvent МЖ24 Рогейн 24Ж-Бег Рогейн 24М-Бег Рогейн 6Ж-Бег Рогейн 6М-Бег Рогейн 6МЖ-Бег абсолют BikeAdvent Ж 6",
 "classes":[
 {"name":"BikeAdvent Ж 6","results":[
 {"name":"Мироновская Мария","team":"я не договорила, Санкт-Петербур","bib":"19","status":"OK","place":1,"time":21099,"punches":[[40,226],[30,1285],[25,2054],[62,3870],[82,5295],[59,7750],[81,9819],[71,11956],[94,13360],[32,14452],[80,15704],[56,17445],[29,18596],[24,20140]]},

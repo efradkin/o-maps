@@ -5,7 +5,7 @@
 "date":"2019-11-03",
 "name":"Кубок коротких рогейнов, 6 этап",
 "split":[
-{"date":"2019-11-03","source":"https://o-site.spb.ru/_races/191103/191103_split.htm","local":"o-site.spb.ru/_races/191103/191103_split.htm","date_from":"запись","sha256":"ca43ef6c151af4d1","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 6 этап, 03.11.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-11-03","source":"https://o-site.spb.ru/_races/191103/191103_split.htm","local":"o-site.spb.ru/_races/191103/191103_split.htm","date_from":"запись","sha256":"ca43ef6c151af4d1","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 6 этап, 03.11.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МО","results":[
 {"last":"РАМАЗАНОВ","first":"АЛЕКСАНДР","team":"Mipt-o-team","bib":"141","status":"OK","place":1,"time":10538,"punches":[[11,226],[31,658],[45,983],[22,1396],[35,1824],[36,2374],[44,2636],[32,2994],[51,3354],[72,4075],[52,4606],[41,4997],[71,5241],[85,5554],[42,5811],[34,6224],[61,6836],[98,7381],[79,8321],[62,9004],[55,9638],[33,9987]]},
@@ -107,7 +107,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-11-03","source":"https://o-site.spb.ru/_races/191103/191103_res.htm","local":"o-site.spb.ru/_races/191103/191103_res.htm","date_from":"запись","sha256":"2c4dc39a5313bddb","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Коротких Рогейнов. 6 этап, 03.11.2019. Протокол результатов.",
+{"date":"2019-11-03","source":"https://o-site.spb.ru/_races/191103/191103_res.htm","local":"o-site.spb.ru/_races/191103/191103_res.htm","date_from":"запись","sha256":"2c4dc39a5313bddb","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов. 6 этап, 03.11.2019. Протокол результатов.",
 "classes":[
 {"name":"МО","results":[
 {"last":"РАМАЗАНОВ","first":"АЛЕКСАНДР","team":"Mipt-o-team","bib":"141","status":"OK","place":1,"time":10538},

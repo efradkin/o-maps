@@ -5,7 +5,7 @@
 "date":"2009-05-31",
 "name":"Кубок Яркого Мира 2009, 5 этап",
 "split":[
-{"date":"2009-05-31","source":"http://www.o-site.spb.ru/_races/09cupYM/090531_split.htm","local":"o-site.spb.ru/_races/09cupYM/090531_split.htm","date_from":"запись","sha256":"3f9ffd5281d18b4c","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира 4,5 этапв. средняя дистанция з/н, 31.05.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-05-31","source":"http://www.o-site.spb.ru/_races/09cupYM/090531_split.htm","local":"o-site.spb.ru/_races/09cupYM/090531_split.htm","date_from":"запись","sha256":"3f9ffd5281d18b4c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира 4,5 этапв. средняя дистанция з/н, 31.05.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"last":"ТИТОВА","first":"МАРИЯ","team":"БелыеНочи-КДЮСШ","bib":"453","rank":"2ю","status":"OK","place":1,"time":2520,"splits":[153,580,708,2022,2250,2509]},

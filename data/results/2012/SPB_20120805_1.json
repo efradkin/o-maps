@@ -5,7 +5,7 @@
 "date":"2012-08-05",
 "name":"Ориентир-6",
 "split":[
-{"date":"2012-08-05","source":"http://o-site.spb.ru/_races/120325_Or/120805_split.htm","local":"o-site.spb.ru/_races/120325_Or/120805_split.htm","date_from":"запись","sha256":"79688229360c5a52","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-6. Классика40, 05.08.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-08-05","source":"http://o-site.spb.ru/_races/120325_Or/120805_split.htm","local":"o-site.spb.ru/_races/120325_Or/120805_split.htm","date_from":"запись","sha256":"79688229360c5a52","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-6. Классика40, 05.08.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,33,36,39,42,43,45,32,34,35,37,50,38,40,49,46,47,48,100],"results":[
 {"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","team":"ЯРКИЙ МИР","bib":"44","status":"OK","place":1,"time":3211,"splits":[132,320,543,789,870,1050,1172,1408,1559,1659,1859,2010,2098,2403,2707,2891,2956,3056,3157]},
@@ -148,7 +148,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-08-05","source":"http://o-site.spb.ru/_races/120325_Or/120805_res.htm","local":"o-site.spb.ru/_races/120325_Or/120805_res.htm","date_from":"запись","sha256":"ae7e0df428e8afb3","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-6. Классика40, 05.08.2012. Протокол результатов.",
+{"date":"2012-08-05","source":"http://o-site.spb.ru/_races/120325_Or/120805_res.htm","local":"o-site.spb.ru/_races/120325_Or/120805_res.htm","date_from":"запись","sha256":"ae7e0df428e8afb3","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-6. Классика40, 05.08.2012. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","year":1980,"team":"ЯРКИЙ МИР","bib":"44","rank":"кмс","status":"OK","place":1,"time":3211},

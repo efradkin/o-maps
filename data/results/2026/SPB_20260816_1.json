@@ -5,7 +5,7 @@
 "date":"2026-08-16",
 "name":"Tokma-maps",
 "split":[
-{"date":"2026-08-16","source":"https://o-site.spb.ru/_races/260816_Tokma/split.html","local":"reskeep.ru/event/download/results-file_id-911.html","date_from":"запись","sha256":"e7fdad0af1ba92de","parser":"sfr","converter":2,"software":"SFR","title":"Tokma-maps - Кросс - классика (0830021811Я) - 16.08.2026",
+{"date":"2026-08-16","source":"https://o-site.spb.ru/_races/260816_Tokma/split.html","local":"reskeep.ru/event/download/results-file_id-911.html","date_from":"запись","sha256":"e7fdad0af1ba92de","parser":"sfr","converter":3,"software":"SFR","title":"Tokma-maps - Кросс - классика (0830021811Я) - 16.08.2026",
 "classes":[
 {"name":"ЖA","controls":[37,33,40,41,42,43,36,47,45,48,49,50,44,46,51,52,53,54,100],"results":[
 {"name":"ПЛАТОНОВА ИРИНА","bib":"240","status":"OK","place":1,"time":4092,"splits":[322,544,844,934,1020,1212,1531,2199,2291,2411,2530,2597,2702,2876,3236,3370,3533,3922,4075]},

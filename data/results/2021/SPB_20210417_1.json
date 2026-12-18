@@ -5,7 +5,7 @@
 "date":"2021-04-17",
 "name":"Адмиралтейский азимут (спринт)",
 "split":[
-{"date":"2021-04-17","source":"https://o-site.spb.ru/_races/210417_az_sprint/210417_splits.htm","local":"o-site.spb.ru/_races/210417_az_sprint/210417_splits.htm","date_from":"запись","sha256":"fe73cd302df7bb8a","parser":"sfr","converter":2,"software":"SFR","title":"Кубок. , 10:13:52 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
+{"date":"2021-04-17","source":"https://o-site.spb.ru/_races/210417_az_sprint/210417_splits.htm","local":"o-site.spb.ru/_races/210417_az_sprint/210417_splits.htm","date_from":"запись","sha256":"fe73cd302df7bb8a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок. , 10:13:52 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
 "classes":[
 {"name":"A","controls":[34,49,35,33,32,31,41,40,39,38,47,36,37,45,42,46,100],"results":[
 {"last":"ЧУДЛЕНОВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"144","status":"OK","place":1,"time":919,"splits":[38,110,208,228,293,362,398,473,529,547,602,623,752,772,787,823,855]},
@@ -78,7 +78,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-04-17","source":"https://o-site.spb.ru/_races/210417_az_sprint/210417_results.htm","local":"o-site.spb.ru/_races/210417_az_sprint/210417_results.htm","date_from":"запись","sha256":"a48cf557aa43a0bb","parser":"sfr","converter":2,"software":"SFR","title":"Кубок. , 10:13:52 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
+{"date":"2021-04-17","source":"https://o-site.spb.ru/_races/210417_az_sprint/210417_results.htm","local":"o-site.spb.ru/_races/210417_az_sprint/210417_results.htm","date_from":"запись","sha256":"a48cf557aa43a0bb","parser":"sfr","converter":3,"software":"SFR","title":"Кубок. , 10:13:52 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
 "classes":[
 {"name":"A","results":[
 {"last":"ЧУДЛЕНОВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"144","status":"OK","place":1,"time":919},

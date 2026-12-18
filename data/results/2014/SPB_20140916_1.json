@@ -5,7 +5,7 @@
 "date":"2014-09-16",
 "name":"Ориентир-9",
 "split":[
-{"date":"2014-09-16","source":"http://o-site.spb.ru/_races/140323_OR/140916_split.htm","local":"o-site.spb.ru/_races/140323_OR/140916_split.htm","date_from":"запись","sha256":"69667bfc384e70dc","parser":"sfr","converter":2,"software":"SFR","title":"ОРИЕНТИР-9 - П-во Фрунзенского р-на. Укороченная дист., 16.09.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-09-16","source":"http://o-site.spb.ru/_races/140323_OR/140916_split.htm","local":"o-site.spb.ru/_races/140323_OR/140916_split.htm","date_from":"запись","sha256":"69667bfc384e70dc","parser":"sfr","converter":3,"software":"SFR","title":"ОРИЕНТИР-9 - П-во Фрунзенского р-на. Укороченная дист., 16.09.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М11","controls":[33,37,39,41,36,34,46],"results":[
 {"last":"ФИЛИППОВ","first":"АЛЕКСЕЙ","team":"ГБОУ № 311-1","bib":"283","status":"OK","place":1,"time":433,"splits":[63,122,156,232,310,379,419]},
@@ -416,7 +416,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-09-16","source":"http://o-site.spb.ru/_races/140323_OR/140916_res.htm","local":"o-site.spb.ru/_races/140323_OR/140916_res.htm","date_from":"запись","sha256":"d802f748491bd8c1","parser":"sfr","converter":2,"software":"SFR","title":"ОРИЕНТИР-9 - П-во Фрунзенского р-на. Укороченная дист., 16.09.2014. Протокол результатов.",
+{"date":"2014-09-16","source":"http://o-site.spb.ru/_races/140323_OR/140916_res.htm","local":"o-site.spb.ru/_races/140323_OR/140916_res.htm","date_from":"запись","sha256":"d802f748491bd8c1","parser":"sfr","converter":3,"software":"SFR","title":"ОРИЕНТИР-9 - П-во Фрунзенского р-на. Укороченная дист., 16.09.2014. Протокол результатов.",
 "classes":[
 {"name":"М11","results":[
 {"last":"ФИЛИППОВ","first":"АЛЕКСЕЙ","year":2003,"team":"ГБОУ № 311-1","bib":"283","status":"OK","place":1,"time":433},

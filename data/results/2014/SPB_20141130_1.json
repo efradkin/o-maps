@@ -5,7 +5,7 @@
 "date":"2014-11-30",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2014-11-30","source":"http://o-site.spb.ru/_races/140323_OR/141130_split.htm","local":"o-site.spb.ru/_races/140323_OR/141130_split.htm","date_from":"запись","sha256":"1b8935137b832094","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Трен. дистанция, 30.11.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-11-30","source":"http://o-site.spb.ru/_races/140323_OR/141130_split.htm","local":"o-site.spb.ru/_races/140323_OR/141130_split.htm","date_from":"запись","sha256":"1b8935137b832094","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Трен. дистанция, 30.11.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,52,34,35,36,37,38,39,40,60,41,42,43,52,44,45,46,100],"results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","team":"СДЮСШОР Балтийский берег Peterho","bib":"208","status":"OK","place":1,"time":1778,"splits":[47,114,185,261,363,502,null,579,670,700,901,1021,1098,1151,1237,1315,1429,1538,1671,1759]},
@@ -288,7 +288,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-11-30","source":"http://o-site.spb.ru/_races/140323_OR/141130_res.htm","local":"o-site.spb.ru/_races/140323_OR/141130_res.htm","date_from":"запись","sha256":"ab59a9f0d1462cae","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Трен. дистанция, 30.11.2014. Протокол результатов.",
+{"date":"2014-11-30","source":"http://o-site.spb.ru/_races/140323_OR/141130_res.htm","local":"o-site.spb.ru/_races/140323_OR/141130_res.htm","date_from":"запись","sha256":"ab59a9f0d1462cae","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Трен. дистанция, 30.11.2014. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","year":1994,"team":"СДЮСШОР Балтийский берег Peterho","bib":"208","status":"OK","place":1,"time":1778},

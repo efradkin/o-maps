@@ -6,7 +6,7 @@
 "endDate":"2024-02-18",
 "name":"Зимние старты в Зеркальном",
 "split":[
-{"date":"2024-02-17","source":"https://o-site.spb.ru/_races/240218/240217_split.htm","local":"o-site.spb.ru/_races/240218/240217_split.htm","date_from":"имя файла","sha256":"5e8f7feeccd071ec","parser":"sfr","converter":2,"software":"SFR","title":"\"ЗИМНИЕ СТАРТЫ В ЗЕРКАЛЬНОМ\". Лыжная гонка - классика (0830143811Я), 17.02.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-02-17","source":"https://o-site.spb.ru/_races/240218/240217_split.htm","local":"o-site.spb.ru/_races/240218/240217_split.htm","date_from":"имя файла","sha256":"5e8f7feeccd071ec","parser":"sfr","converter":3,"software":"SFR","title":"\"ЗИМНИЕ СТАРТЫ В ЗЕРКАЛЬНОМ\". Лыжная гонка - классика (0830143811Я), 17.02.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[50,51,36,52,53,54,100],"results":[
 {"name":"ЭДУАРДОВ ТИМУР","year":2014,"team":"КАЛИНКА ИВС","bib":"319","rank":"3ю","status":"OK","place":1,"time":1088,"splits":[138,302,641,723,802,957,1074]},
@@ -300,7 +300,7 @@
 {"name":"ЖУМАНОВА ОЛЬГА","year":1984,"team":"ДЮНЫ-Сестрорецк","bib":"613","status":"OK","place":2,"time":4820,"splits":[214,714,950,1254,1425,1665,1878,2400,2773,3307,3806,4302,4796]}
 ]}
 ]},
-{"date":"2024-02-18","source":"https://o-site.spb.ru/_races/240218/240218-split.htm","local":"o-site.spb.ru/_races/240218/240218-split.htm","date_from":"имя файла","sha256":"76af29b2d7ebfc50","parser":"sfr","converter":2,"software":"SFR","title":"\"ЗИМНИЕ СТАРТЫ В ЗЕРКАЛЬНОМ\". Лыжная гонка - маркированная трасса (0830203811Я), 18.02.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-02-18","source":"https://o-site.spb.ru/_races/240218/240218-split.htm","local":"o-site.spb.ru/_races/240218/240218-split.htm","date_from":"имя файла","sha256":"76af29b2d7ebfc50","parser":"sfr","converter":3,"software":"SFR","title":"\"ЗИМНИЕ СТАРТЫ В ЗЕРКАЛЬНОМ\". Лыжная гонка - маркированная трасса (0830203811Я), 18.02.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"name":"ЗДЕБЛОВСКИЙ СЕМЕН","year":2014,"team":"НОРД ВЕСТ СШОР № 2","bib":"256","rank":"2ю","status":"OK","place":1,"time":1241,"punches":[[31,361],[132,454],[134,707],[43,823],[44,1172]]},

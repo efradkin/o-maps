@@ -5,7 +5,7 @@
 "date":"2022-05-07",
 "name":"Кубок Белых Ночей 2021/22, 9 этап",
 "split":[
-{"date":"2022-05-07","source":"http://o-site.spb.ru/_races/2022BN/220507_split.htm","local":"o-site.spb.ru/_races/2022BN/220507_split.htm","date_from":"запись","sha256":"a54697340042326f","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 9 этап. классика, 11:42:42 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
+{"date":"2022-05-07","source":"http://o-site.spb.ru/_races/2022BN/220507_split.htm","local":"o-site.spb.ru/_races/2022BN/220507_split.htm","date_from":"запись","sha256":"a54697340042326f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 9 этап. классика, 11:42:42 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[38,39,40,41,34,42,33,43,44,45,46,47,48,49,50,32,51,36,52,37,53,100],"results":[
 {"name":"ЦВЕТКОВ Дмитрий","bib":"234","status":"OK","place":1,"time":2408,"splits":[100,223,306,362,506,593,668,715,853,935,1137,1267,1357,1559,1685,1900,2072,2181,2222,2297,2334,2399]},
@@ -161,7 +161,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-05-07","source":"http://o-site.spb.ru/_races/2022BN/220507_res.htm","local":"o-site.spb.ru/_races/2022BN/220507_res.htm","date_from":"запись","sha256":"ad5e1e25a47e19f5","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 9 этап. классика, 11:42:42 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
+{"date":"2022-05-07","source":"http://o-site.spb.ru/_races/2022BN/220507_res.htm","local":"o-site.spb.ru/_races/2022BN/220507_res.htm","date_from":"запись","sha256":"ad5e1e25a47e19f5","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 9 этап. классика, 11:42:42 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"ЦВЕТКОВ Дмитрий","bib":"234","status":"OK","place":1,"time":2408},

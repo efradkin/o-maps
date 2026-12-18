@@ -5,7 +5,7 @@
 "date":"2018-12-23",
 "name":"Новогодний ориентир",
 "split":[
-{"date":"2018-12-23","source":"https://o-site.spb.ru/_races/181223_NO/181223_split.htm","local":"o-site.spb.ru/_races/181223_NO/181223_split.htm","date_from":"запись","sha256":"495e3adccd727460","parser":"sfr","converter":2,"software":"SFR","title":"«Новогодний ориентир». кросс-классика, 23.12.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-12-23","source":"https://o-site.spb.ru/_races/181223_NO/181223_split.htm","local":"o-site.spb.ru/_races/181223_NO/181223_split.htm","date_from":"запись","sha256":"495e3adccd727460","parser":"sfr","converter":3,"software":"SFR","title":"«Новогодний ориентир». кросс-классика, 23.12.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","controls":[55,51,44,100],"results":[
 {"last":"АРТЕМЕНКО","first":"РАТМИР","team":"ИНГРИЯ МБУ ВСШОР","bib":"262","status":"OK","place":1,"time":371,"splits":[123,186,312,358]},
@@ -304,7 +304,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-12-23","source":"https://o-site.spb.ru/_races/181223_NO/181223_res.htm","local":"o-site.spb.ru/_races/181223_NO/181223_res.htm","date_from":"запись","sha256":"7ba6f30a47abecb3","parser":"sfr","converter":2,"software":"SFR","title":"«Новогодний ориентир». кросс-классика, 23.12.2018. Протокол результатов.",
+{"date":"2018-12-23","source":"https://o-site.spb.ru/_races/181223_NO/181223_res.htm","local":"o-site.spb.ru/_races/181223_NO/181223_res.htm","date_from":"запись","sha256":"7ba6f30a47abecb3","parser":"sfr","converter":3,"software":"SFR","title":"«Новогодний ориентир». кросс-классика, 23.12.2018. Протокол результатов.",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"АРТЕМЕНКО","first":"РАТМИР","year":2011,"team":"ИНГРИЯ МБУ ВСШОР","bib":"262","status":"OK","place":1,"time":371},

@@ -5,7 +5,7 @@
 "date":"2015-09-12",
 "name":"Горный кросс-48",
 "split":[
-{"date":"2015-09-12","source":"https://o-site.spb.ru/_races/150912R/150912R_split.htm","local":"o-site.spb.ru/_races/150912R/150912R_split.htm","date_from":"запись","sha256":"d2d9afd6b1e64620","parser":"sfr","converter":2,"software":"SFR","title":"ГорныйКросс-48. рогейн, 12.09.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-09-12","source":"https://o-site.spb.ru/_races/150912R/150912R_split.htm","local":"o-site.spb.ru/_races/150912R/150912R_split.htm","date_from":"запись","sha256":"d2d9afd6b1e64620","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-48. рогейн, 12.09.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ru2-M","results":[
 {"name":"СтароверовНикол","team":"МВАА","bib":"151","status":"OK","place":1,"time":6408,"points":16,"punches":[[25,2107],[37,2519],[30,3299],[24,4333],[23,4986],[20,5930]]},

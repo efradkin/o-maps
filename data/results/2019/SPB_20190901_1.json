@@ -5,7 +5,7 @@
 "date":"2019-09-01",
 "name":"Кубок Белых Ночей - 2018/19",
 "split":[
-{"date":"2019-09-01","source":"http://o-site.spb.ru/_races/201819_BN/190901_split.htm","local":"o-site.spb.ru/_races/201819_BN/190901_split.htm","date_from":"запись","sha256":"9e626a0746698993","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 19-й этап. классика, 14:21:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2019-09-01","source":"http://o-site.spb.ru/_races/201819_BN/190901_split.htm","local":"o-site.spb.ru/_races/201819_BN/190901_split.htm","date_from":"запись","sha256":"9e626a0746698993","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 19-й этап. классика, 14:21:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,33,36,37,38,39,40,41,39,42,43,44,45,46,47,48,49,100],"results":[
 {"last":"МАСЛОВСКИЙ","first":"ДМИТРИЙ","team":"Белгородская область","bib":"171","status":"OK","place":1,"time":3158,"splits":[80,153,284,331,364,402,621,685,992,1084,1172,1212,1279,1344,1547,1986,2156,2201,2449,2651,2972,3149]},
@@ -233,7 +233,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-09-01","source":"http://o-site.spb.ru/_races/201819_BN/190901_res.htm","local":"o-site.spb.ru/_races/201819_BN/190901_res.htm","date_from":"запись","sha256":"ccb96d41aacb4916","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 19-й этап. классика, 14:21:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2019-09-01","source":"http://o-site.spb.ru/_races/201819_BN/190901_res.htm","local":"o-site.spb.ru/_races/201819_BN/190901_res.htm","date_from":"запись","sha256":"ccb96d41aacb4916","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 19-й этап. классика, 14:21:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"МАСЛОВСКИЙ","first":"ДМИТРИЙ","team":"Белгородская область","bib":"171","status":"OK","place":1,"time":3158},

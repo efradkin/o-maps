@@ -5,7 +5,7 @@
 "date":"2019-10-13",
 "name":"Чемпионат и Первенство Санкт-Петербурга - эстафета - 2 человека",
 "split":[
-{"date":"2019-10-13","source":"https://o-site.spb.ru/_races/191013/split.htm","local":"o-site.spb.ru/_races/191013/split.htm","date_from":"запись","sha256":"c3a2eda5aad7b28e","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Спб. Эстафета - 2 человека, 13.10.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-10-13","source":"https://o-site.spb.ru/_races/191013/split.htm","local":"o-site.spb.ru/_races/191013/split.htm","date_from":"запись","sha256":"c3a2eda5aad7b28e","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Спб. Эстафета - 2 человека, 13.10.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"КАШИН","first":"ДАНИИЛ","year":1998,"team":"Лично","bib":"391.4","rank":"мс","status":"OK","place":1,"time":519,"punches":[[50,84],[51,148],[53,210],[55,259],[57,280],[58,336],[47,386],[59,432],[60,451],[61,470],[80,483],[100,496]]},

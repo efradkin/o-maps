@@ -5,7 +5,7 @@
 "date":"2017-05-07",
 "name":"Классика от FoxTeam",
 "split":[
-{"date":"2017-05-07","source":"https://o-site.spb.ru/_races/170507FT/170507_split.htm","local":"o-site.spb.ru/_races/170507FT/170507_split.htm","date_from":"запись","sha256":"a94c29dcc9d4c3af","parser":"sfr","converter":2,"software":"SFR","title":"НАЧАЛО СТАРТА В 14:00!!! БУДЬТЕ ВНИМАТЕЛЬНЫ, ПАРАЛЛЕЛЬНО ПРОХОДИТ ВЕЛОМАРАФОН. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A A рельеф B B рельеф C C рельеф D A",
+{"date":"2017-05-07","source":"https://o-site.spb.ru/_races/170507FT/170507_split.htm","local":"o-site.spb.ru/_races/170507FT/170507_split.htm","date_from":"запись","sha256":"a94c29dcc9d4c3af","parser":"sfr","converter":3,"software":"SFR","title":"НАЧАЛО СТАРТА В 14:00!!! БУДЬТЕ ВНИМАТЕЛЬНЫ, ПАРАЛЛЕЛЬНО ПРОХОДИТ ВЕЛОМАРАФОН. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A A рельеф B B рельеф C C рельеф D A",
 "classes":[
 {"name":"A","controls":[31,32,33,34,47,35,48,36,37,38,39,40,41,42,43,44,45,46],"results":[
 {"last":"ПОПОВ","first":"АРТЕМ","year":1991,"team":"Северный-Ветер,INOV-8","bib":"84","rank":"мс","status":"OK","place":1,"time":2458,"splits":[79,208,376,453,559,1140,957,1068,1452,1565,1645,1835,1916,1942,2035,2095,2213,2362],"invalid":"накопленные времена убывают"},
@@ -137,7 +137,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-05-07","source":"https://o-site.spb.ru/_races/170507FT/170507_res.htm","local":"o-site.spb.ru/_races/170507FT/170507_res.htm","date_from":"запись","sha256":"12e3abd206fc044d","parser":"sfr","converter":2,"software":"SFR","title":"НАЧАЛО СТАРТА В 14:00!!! БУДЬТЕ ВНИМАТЕЛЬНЫ, ПАРАЛЛЕЛЬНО ПРОХОДИТ ВЕЛОМАРАФОН. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A A рельеф B B рельеф C C рельеф D A",
+{"date":"2017-05-07","source":"https://o-site.spb.ru/_races/170507FT/170507_res.htm","local":"o-site.spb.ru/_races/170507FT/170507_res.htm","date_from":"запись","sha256":"12e3abd206fc044d","parser":"sfr","converter":3,"software":"SFR","title":"НАЧАЛО СТАРТА В 14:00!!! БУДЬТЕ ВНИМАТЕЛЬНЫ, ПАРАЛЛЕЛЬНО ПРОХОДИТ ВЕЛОМАРАФОН. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A A рельеф B B рельеф C C рельеф D A",
 "classes":[
 {"name":"A","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","year":1991,"team":"Северный-Ветер,INOV-8","bib":"84","rank":"мс","status":"OK","place":1,"time":2458},

@@ -6,7 +6,7 @@
 "endDate":"2015-10-25",
 "name":"Осенние скалы",
 "split":[
-{"date":"2015-10-24","source":"https://o-site.spb.ru/_races/15102425/151024_split.htm","local":"o-site.spb.ru/_races/15102425/151024_split.htm","date_from":"имя файла","sha256":"6aa1c0e3967982f9","parser":"sfr","converter":2,"software":"SFR","title":"Осенние скалы. средняя, 24.10.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-10-24","source":"https://o-site.spb.ru/_races/15102425/151024_split.htm","local":"o-site.spb.ru/_races/15102425/151024_split.htm","date_from":"имя файла","sha256":"6aa1c0e3967982f9","parser":"sfr","converter":3,"software":"SFR","title":"Осенние скалы. средняя, 24.10.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,37,100],"results":[
 {"last":"Юсупова","first":"Анастасия","year":2006,"team":"БалтийскийБерег-110","bib":"422","rank":"2ю","status":"OK","place":1,"time":964,"splits":[237,456,703,899,978],"invalid":"время на КП 978 с больше результата 964 с"},
@@ -382,7 +382,7 @@
 {"last":"Тучак","first":"Вячеслав","year":1990,"team":"БелыеНочи","bib":"960","status":"MP","splits":[null,null,52615,null,54515,null,null,54585,null,57214,null,null,57544,null,57869,57902]}
 ]}
 ]},
-{"date":"2015-10-25","source":"https://o-site.spb.ru/_races/15102425/151025_split.htm","local":"o-site.spb.ru/_races/15102425/151025_split.htm","date_from":"имя файла","sha256":"18a2e96c218d98d3","parser":"sfr","converter":2,"software":"SFR","title":"Осенние скалы. классическая, 25.10.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-10-25","source":"https://o-site.spb.ru/_races/15102425/151025_split.htm","local":"o-site.spb.ru/_races/15102425/151025_split.htm","date_from":"имя файла","sha256":"18a2e96c218d98d3","parser":"sfr","converter":3,"software":"SFR","title":"Осенние скалы. классическая, 25.10.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,100],"results":[
 {"last":"Дойникова","first":"Екатерина","year":2006,"team":"БалтийскийБерег-ОЕ","bib":"430","rank":"1ю","status":"OK","place":1,"time":1180,"splits":[230,500,732,924,1147]},

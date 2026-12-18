@@ -5,7 +5,7 @@
 "date":"2009-04-26",
 "name":"Кубок Яркого Мира 2009, 2 этап",
 "split":[
-{"date":"2009-04-26","source":"http://www.o-site.spb.ru/_races/09cupYM/090426_split.htm","local":"o-site.spb.ru/_races/09cupYM/090426_split.htm","date_from":"запись","sha256":"594ff62b9e677db4","parser":"sfr","converter":2,"software":"SFR","title":"1-2 этапы Кубка Яркого Мира 2009. средняя дистанция, 26.04.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-04-26","source":"http://www.o-site.spb.ru/_races/09cupYM/090426_split.htm","local":"o-site.spb.ru/_races/09cupYM/090426_split.htm","date_from":"запись","sha256":"594ff62b9e677db4","parser":"sfr","converter":3,"software":"SFR","title":"1-2 этапы Кубка Яркого Мира 2009. средняя дистанция, 26.04.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,33,34,35,36,37,50,100],"results":[
 {"last":"МУРАВНИК","first":"МАРИЯ","team":"БалтийскийБерег-БАП","bib":"448","status":"OK","place":1,"time":1976,"splits":[108,332,469,790,1009,1469,1824,1973]},

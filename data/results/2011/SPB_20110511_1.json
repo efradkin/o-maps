@@ -5,7 +5,7 @@
 "date":"2011-05-11",
 "name":"Ориентир-4",
 "split":[
-{"date":"2011-05-11","source":"http://o-site.spb.ru/_races/110327_Or/110511_split.htm","local":"o-site.spb.ru/_races/110327_Or/110511_split.htm","date_from":"запись","sha256":"bdd56633ef541a32","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-4. Заданное направление, 11.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-11","source":"http://o-site.spb.ru/_races/110327_Or/110511_split.htm","local":"o-site.spb.ru/_races/110327_Or/110511_split.htm","date_from":"запись","sha256":"bdd56633ef541a32","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4. Заданное направление, 11.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,36,39,41,44,48,49,34,100,31,46,42,43,45,40,35,37,38,47,50,33,100],"results":[
 {"last":"ШЕИН","first":"АЛЕКСАНДР","team":"КУЗЬМОЛОВО-110%","bib":"22","status":"OK","place":1,"time":4324,"splits":[118,299,537,606,703,1072,1123,1252,1506,1611,2038,2130,2233,2376,2695,2920,3071,3181,3575,4007,4204,4313]},
@@ -89,7 +89,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-05-11","source":"http://o-site.spb.ru/_races/110327_Or/110511_res.htm","local":"o-site.spb.ru/_races/110327_Or/110511_res.htm","date_from":"запись","sha256":"862e4debedb1f3fb","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-4. Заданное направление, 11.05.2011. Протокол результатов.",
+{"date":"2011-05-11","source":"http://o-site.spb.ru/_races/110327_Or/110511_res.htm","local":"o-site.spb.ru/_races/110327_Or/110511_res.htm","date_from":"запись","sha256":"862e4debedb1f3fb","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4. Заданное направление, 11.05.2011. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ШЕИН","first":"АЛЕКСАНДР","year":1979,"team":"КУЗЬМОЛОВО-110%","bib":"22","status":"OK","place":1,"time":4324},

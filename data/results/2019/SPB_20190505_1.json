@@ -5,7 +5,7 @@
 "date":"2019-05-05",
 "name":"Яркий Кубок 2018/2019, 5 этап",
 "split":[
-{"date":"2019-05-05","source":"http://www.o-site.spb.ru/_races/2019YC/190505_split.htm","local":"o-site.spb.ru/_races/2019YC/190505_split.htm","date_from":"запись","sha256":"02fdfecab5169252","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок - 2018/2019. 5-й этап. классика-кросс, 05.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-05","source":"http://www.o-site.spb.ru/_races/2019YC/190505_split.htm","local":"o-site.spb.ru/_races/2019YC/190505_split.htm","date_from":"запись","sha256":"02fdfecab5169252","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 2018/2019. 5-й этап. классика-кросс, 05.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[38,39,32,36,56,43,57,65,100],"results":[
 {"last":"Васильева","first":"Ева","year":2009,"team":"СШОР Пушкинского р-на","bib":"222","rank":"2ю","status":"OK","place":1,"time":1155,"splits":[115,202,269,374,490,578,794,908,1134]},

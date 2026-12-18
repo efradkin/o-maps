@@ -5,7 +5,7 @@
 "date":"2020-12-20",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2020-12-20","source":"https://o-site.spb.ru/_races/201220_bn/201220_split.htm","local":"o-site.spb.ru/_races/201220_bn/201220_split.htm","date_from":"запись","sha256":"1ade7da7199ef084","parser":"sfr","converter":2,"software":"SFR","title":"Приз Деда Мороза 2020. классика, 20.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-20","source":"https://o-site.spb.ru/_races/201220_bn/201220_split.htm","local":"o-site.spb.ru/_races/201220_bn/201220_split.htm","date_from":"запись","sha256":"1ade7da7199ef084","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза 2020. классика, 20.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"КОЗЛОВА","first":"МАРИЯ","team":"ВИФК спортактив","bib":"277","status":"OK","place":1,"time":902,"splits":[114,262,306,468,623,732,886]},
@@ -454,7 +454,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-20","source":"https://o-site.spb.ru/_races/201220_bn/201220_res.htm","local":"o-site.spb.ru/_races/201220_bn/201220_res.htm","date_from":"запись","sha256":"8522b33736c57c18","parser":"sfr","converter":2,"software":"SFR","title":"Приз Деда Мороза 2020. классика, 20.12.2020. Протокол результатов.",
+{"date":"2020-12-20","source":"https://o-site.spb.ru/_races/201220_bn/201220_res.htm","local":"o-site.spb.ru/_races/201220_bn/201220_res.htm","date_from":"запись","sha256":"8522b33736c57c18","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза 2020. классика, 20.12.2020. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"КОЗЛОВА","first":"МАРИЯ","team":"ВИФК спортактив","bib":"277","status":"OK","place":1,"time":902},

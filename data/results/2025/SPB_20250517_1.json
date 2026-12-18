@@ -5,7 +5,7 @@
 "date":"2025-05-17",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2025-05-17","source":"https://o-site.spb.ru/_races/250517_LO/res_sprint.htm","local":"o-site.spb.ru/_races/250517_LO/res_sprint.htm","date_from":"запись","sha256":"54774ac4edbaa6ae","parser":"sfr","converter":2,"software":"SFR","title":"Всеволожский спринт. Кросс - спринт (0830011811Я), 17.05.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-05-17","source":"https://o-site.spb.ru/_races/250517_LO/res_sprint.htm","local":"o-site.spb.ru/_races/250517_LO/res_sprint.htm","date_from":"запись","sha256":"54774ac4edbaa6ae","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожский спринт. Кросс - спринт (0830011811Я), 17.05.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[41,32,44,35,39,37,45,50,52,53,100],"results":[
 {"name":"САВИН АЛЕКСАНДР","year":2014,"team":"Кириши","bib":"353","rank":"3ю","status":"OK","place":1,"time":804,"splits":[111,134,175,332,404,460,559,633,696,724,780]},

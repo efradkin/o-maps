@@ -6,7 +6,7 @@
 "endDate":"2025-07-13",
 "name":"Летнее Первенство Белых Ночей",
 "split":[
-{"date":"2025-07-12","source":"https://o-site.spb.ru/_races/250712_bn/250712_res.htm","local":"reskeep.ru/event/download/results-file_id-739.html","date_from":"имя файла","sha256":"12d204a079b9a1f6","parser":"sfr","converter":2,"software":"SFR","title":". классика, 12.07.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-07-12","source":"https://o-site.spb.ru/_races/250712_bn/250712_res.htm","local":"reskeep.ru/event/download/results-file_id-739.html","date_from":"имя файла","sha256":"12d204a079b9a1f6","parser":"sfr","converter":3,"software":"SFR","title":". классика, 12.07.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[36,46,45,38,41,42,35,34,39,40,50,51,33,49,32,43,44,37,31,48,47,100],"results":[
 {"name":"Пашков Михаил","team":"Калинка ИВС","bib":"600","status":"OK","place":1,"time":2389,"splits":[44,184,325,393,532,627,745,826,959,999,1055,1151,1201,1302,1400,1489,1633,1827,2029,2112,2264,2365]},
@@ -177,7 +177,7 @@
 {"name":"Пономарев Артем","year":1986,"team":"р-н Выборгский, лично","bib":"217","status":"OK","place":1,"time":4295,"splits":[75,533,759,867,1597,1760,1915,2041,2232,2295,2397,2551,2624,2778,2920,3049,3250,3511,3759,3862,4132,4260]}
 ]}
 ]},
-{"date":"2025-07-13","source":"https://o-site.spb.ru/_races/250712_bn/250713_res.htm","local":"reskeep.ru/event/download/results-file_id-740.html","date_from":"имя файла","sha256":"3a306b9eb179a35d","parser":"sfr","converter":2,"software":"SFR","title":". классика, 13.07.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-07-13","source":"https://o-site.spb.ru/_races/250712_bn/250713_res.htm","local":"reskeep.ru/event/download/results-file_id-740.html","date_from":"имя файла","sha256":"3a306b9eb179a35d","parser":"sfr","converter":3,"software":"SFR","title":". классика, 13.07.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,32,39,40,31,41,42,43,44,45,46,47,48,33,34,49,50,51,52,53,36,37,100],"results":[
 {"name":"Яганов Алексей","bib":"556","status":"OK","place":1,"time":2795,"splits":[187,276,390,466,538,618,807,937,1114,1173,1288,1441,1478,1578,1718,1818,1964,2046,2304,2487,2582,2722,2769]},

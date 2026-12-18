@@ -5,7 +5,7 @@
 "date":"2019-06-02",
 "name":"ЧиП СПб, лонг",
 "split":[
-{"date":"2019-06-02","source":"https://o-site.spb.ru/_races/190602/split.htm","local":"o-site.spb.ru/_races/190602/split.htm","date_from":"запись","sha256":"96cdc342d9e1e7d0","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство СПб. Кросс-лонг (0830031811Я), 02.06.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-06-02","source":"https://o-site.spb.ru/_races/190602/split.htm","local":"o-site.spb.ru/_races/190602/split.htm","date_from":"запись","sha256":"96cdc342d9e1e7d0","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СПб. Кросс-лонг (0830031811Я), 02.06.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,35,36,37,38,100],"results":[
 {"last":"ЖИЛИНА","first":"ПОЛИНА","year":2009,"team":"СШОР Пушкинского р-на","bib":"740","rank":"2ю","status":"OK","place":1,"time":1041,"splits":[99,217,529,642,774,943,1022]},

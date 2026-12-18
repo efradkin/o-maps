@@ -5,7 +5,7 @@
 "date":"2023-12-03",
 "name":"Кубок Белых Ночей, 5 этап",
 "split":[
-{"date":"2023-12-03","source":"https://o-site.spb.ru/_races/kbn_2024/231203_res.htm","local":"o-site.spb.ru/_races/kbn_2024/231203_res.htm","date_from":"запись","sha256":"8a48b0e4c236ec36","parser":"sfr","converter":2,"software":"SFR","title":"КБН5. , 03.12.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-12-03","source":"https://o-site.spb.ru/_races/kbn_2024/231203_res.htm","local":"o-site.spb.ru/_races/kbn_2024/231203_res.htm","date_from":"запись","sha256":"8a48b0e4c236ec36","parser":"sfr","converter":3,"software":"SFR","title":"КБН5. , 03.12.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[33,32,37,38,39,40,41,34,42,43,44,45,46,47,48,35,49,36,100],"results":[
 {"name":"Тихонов Николай","year":1995,"team":"ВКА им. А. Ф. Можайского","bib":"153","rank":"3ю","status":"OK","place":1,"time":3494,"splits":[210,357,429,549,894,1057,1299,1644,1762,1937,2021,2449,2558,2879,2971,3161,3305,3404,3476]},

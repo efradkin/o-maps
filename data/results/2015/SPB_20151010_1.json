@@ -5,7 +5,7 @@
 "date":"2015-10-10",
 "name":"Мемориал Анатолия Окинчица",
 "split":[
-{"date":"2015-10-10","source":"http://www.touristclub.ru/files/SPLITS2015.htm","local":"touristclub.ru/files/SPLITS2015.htm","date_from":"запись","sha256":"4cb0c8490f6610ed","parser":"sfr","converter":2,"software":"SFR","title":"XLIV ночные соревнования памяти А. Окинчица. озеро Зеркальное (район Яппиля), 10.10.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-10-10","source":"http://www.touristclub.ru/files/SPLITS2015.htm","local":"touristclub.ru/files/SPLITS2015.htm","date_from":"запись","sha256":"4cb0c8490f6610ed","parser":"sfr","converter":3,"software":"SFR","title":"XLIV ночные соревнования памяти А. Окинчица. озеро Зеркальное (район Яппиля), 10.10.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА4","controls":[31,32,33,34,35,36,37,38,39,40,41,42,59,60,61,45,48,63,57,56,49,58,50,51,52,53,54,55,44,100],"results":[
 {"last":"РОДИОНОВ","first":"ИВАН","team":"NORD WEST","bib":"690","status":"OK","place":1,"time":5815,"splits":[413,545,656,905,1678,1813,1893,2181,2392,2573,2729,3219,3292,3410,3522,3674,4357,4035,4220,4392,4601,4771,4911,5009,5076,5187,5450,5639,5744,5798],"invalid":"накопленные времена убывают"},
@@ -1089,7 +1089,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-10-10","source":"http://www.touristclub.ru/files/Results2015.htm","local":"touristclub.ru/files/Results2015.htm","date_from":"запись","sha256":"f505d4e870d2a26d","parser":"sfr","converter":2,"software":"SFR","title":"XLIV ночные соревнования памяти А. Окинчица. озеро Зеркальное (район Яппиля), 10.10.2015. Протокол результатов.",
+{"date":"2015-10-10","source":"http://www.touristclub.ru/files/Results2015.htm","local":"touristclub.ru/files/Results2015.htm","date_from":"запись","sha256":"f505d4e870d2a26d","parser":"sfr","converter":3,"software":"SFR","title":"XLIV ночные соревнования памяти А. Окинчица. озеро Зеркальное (район Яппиля), 10.10.2015. Протокол результатов.",
 "classes":[
 {"name":"МА4","results":[
 {"last":"РОДИОНОВ","first":"ИВАН","team":"NORD WEST","bib":"690","status":"OK","place":1,"time":5815},

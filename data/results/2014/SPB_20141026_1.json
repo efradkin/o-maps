@@ -5,7 +5,7 @@
 "date":"2014-10-26",
 "name":"Соревнования памяти Димы Лисового",
 "split":[
-{"date":"2014-10-26","source":"https://o-site.spb.ru/_races/141026_DL/141026_split.htm","local":"o-site.spb.ru/_races/141026_DL/141026_split.htm","date_from":"запись","sha256":"8b7ed4aa5c2bf21f","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Лисового. Выбор, 26.10.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-10-26","source":"https://o-site.spb.ru/_races/141026_DL/141026_split.htm","local":"o-site.spb.ru/_races/141026_DL/141026_split.htm","date_from":"запись","sha256":"8b7ed4aa5c2bf21f","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Лисового. Выбор, 26.10.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"СЕМЁНОВ","first":"ЯРОСЛАВ","team":"БЕЛЫЕ НОЧИ","bib":"765","status":"OK","place":1,"time":632,"punches":[[42,81],[32,158],[33,338],[34,437],[35,513]]},
@@ -132,7 +132,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-10-26","source":"https://o-site.spb.ru/_races/141026_DL/141026_res.htm","local":"o-site.spb.ru/_races/141026_DL/141026_res.htm","date_from":"запись","sha256":"dff23edb8f1a0c64","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Лисового. Выбор, 26.10.2014. Протокол результатов.",
+{"date":"2014-10-26","source":"https://o-site.spb.ru/_races/141026_DL/141026_res.htm","local":"o-site.spb.ru/_races/141026_DL/141026_res.htm","date_from":"запись","sha256":"dff23edb8f1a0c64","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Лисового. Выбор, 26.10.2014. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"СЕМЁНОВ","first":"ЯРОСЛАВ","year":2004,"team":"БЕЛЫЕ НОЧИ","bib":"765","status":"OK","place":1,"time":632},

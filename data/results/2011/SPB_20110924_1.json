@@ -5,7 +5,7 @@
 "date":"2011-09-24",
 "name":"Золотые кольца (Свадебные)",
 "split":[
-{"date":"2011-09-24","source":"https://o-site.spb.ru/_races/110924_ZK/110924_split.htm","local":"o-site.spb.ru/_races/110924_ZK/110924_split.htm","date_from":"запись","sha256":"ec071aa52f8f5183","parser":"sfr","converter":2,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 24.09.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-09-24","source":"https://o-site.spb.ru/_races/110924_ZK/110924_split.htm","local":"o-site.spb.ru/_races/110924_ZK/110924_split.htm","date_from":"запись","sha256":"ec071aa52f8f5183","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 24.09.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"last":"ГИКЛОВА Н.","first":"ГИКЛ Т.","bib":"192","status":"OK","time":3354,"punches":[[34,252],[40,411],[41,521],[42,626],[35,792],[33,900],[100,1151],[31,1699],[32,1783],[36,1949],[37,2032],[38,2097],[39,2202],[46,2472],[45,2744],[43,2968]]},
@@ -42,7 +42,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-09-24","source":"https://o-site.spb.ru/_races/110924_ZK/110924_res.htm","local":"o-site.spb.ru/_races/110924_ZK/110924_res.htm","date_from":"запись","sha256":"736e9ee3d2b05371","parser":"sfr","converter":2,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 24.09.2011. Протокол результатов.",
+{"date":"2011-09-24","source":"https://o-site.spb.ru/_races/110924_ZK/110924_res.htm","local":"o-site.spb.ru/_races/110924_ZK/110924_res.htm","date_from":"запись","sha256":"736e9ee3d2b05371","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 24.09.2011. Протокол результатов.",
 "classes":[
 {"name":"A60","results":[
 {"last":"ГИКЛОВА Н.","first":"ГИКЛ Т.","bib":"192","status":"OK","time":3354},

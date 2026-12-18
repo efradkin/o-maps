@@ -6,7 +6,7 @@
 "endDate":"2026-10-11",
 "name":"Золотая осень, ЧиП ЛО",
 "split":[
-{"date":"2026-10-10","source":"https://o-site.spb.ru/_races/vyb_zo/split1.html","local":"reskeep.ru/event/download/results-file_id-938.html","date_from":"заголовок","sha256":"f08e6a0296fb04f9","parser":"sfr","converter":2,"software":"SFR","title":"Золотая осень им.Б.В.Фролова - Спринт - 10.10.2026",
+{"date":"2026-10-10","source":"https://o-site.spb.ru/_races/vyb_zo/split1.html","local":"reskeep.ru/event/download/results-file_id-938.html","date_from":"заголовок","sha256":"f08e6a0296fb04f9","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень им.Б.В.Фролова - Спринт - 10.10.2026",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,38,39,100],"results":[
 {"name":"Болдина Мария","team":"78_ГБУ ДО СШ Экран Дельта","bib":"602","status":"OK","place":1,"time":566,"splits":[52,103,191,252,300,331,395,452,531,552]},
@@ -500,7 +500,7 @@
 {"name":"Поляков Александр","team":"47_Филиал №8","bib":"385","status":"MP","splits":[116,311,576,1001,1141,1210,1325,1443,null,2271,2336,2691,2737,3160,3353,3431,3554,3625,4213,4303,4329]}
 ]}
 ]},
-{"date":"2026-10-11","source":"https://o-site.spb.ru/_races/vyb_zo/split2.html","local":"reskeep.ru/event/download/results-file_id-939.html","date_from":"заголовок","sha256":"e3bde3b2f19e18c1","parser":"sfr","converter":2,"software":"SFR","title":"Золотая осень им.Б.В.Фролова - Классика - 11.10.2026",
+{"date":"2026-10-11","source":"https://o-site.spb.ru/_races/vyb_zo/split2.html","local":"reskeep.ru/event/download/results-file_id-939.html","date_from":"заголовок","sha256":"e3bde3b2f19e18c1","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень им.Б.В.Фролова - Классика - 11.10.2026",
 "classes":[
 {"name":"Ж10","controls":[31,32,34,35,41,37,38,39,100],"results":[
 {"name":"Забойкина Дарья","team":"78_СШОР БАЛТИЙСКИЙ БЕРЕГ","bib":"834","status":"OK","place":1,"time":1037,"splits":[72,143,238,465,616,780,887,998,1028]},

@@ -5,7 +5,7 @@
 "date":"2020-12-13",
 "name":"Кубок Белых Ночей, 10 этап",
 "split":[
-{"date":"2020-12-13","source":"http://o-site.spb.ru/_races/2021BN/201213_split.htm","local":"o-site.spb.ru/_races/2021BN/201213_split.htm","date_from":"запись","sha256":"3e3055098ccb255b","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 10-й этап. классика, 12:57:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2020-12-13","source":"http://o-site.spb.ru/_races/2021BN/201213_split.htm","local":"o-site.spb.ru/_races/2021BN/201213_split.htm","date_from":"запись","sha256":"3e3055098ccb255b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10-й этап. классика, 12:57:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,55,33,53,54,34,35,47,48,49,33,39,45,40,41,42,46,32,51,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","bib":"197","status":"OK","place":1,"time":3041,"splits":[104,242,353,466,663,787,941,1050,1119,1330,1471,1753,1858,1910,2057,2290,2572,2724,2937,3018]},

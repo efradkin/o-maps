@@ -5,7 +5,7 @@
 "date":"2022-05-11",
 "name":"Открытая тренировка МТБО",
 "split":[
-{"date":"2022-05-11","source":"https://o-site.spb.ru/_races/220511_MTBO/220511_spl.htm","local":"o-site.spb.ru/_races/220511_MTBO/220511_spl.htm","date_from":"запись","sha256":"ea57b9892917d90e","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка МТБО - 2й этап Осиновая роща. спринт+, 11.05.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-05-11","source":"https://o-site.spb.ru/_races/220511_MTBO/220511_spl.htm","local":"o-site.spb.ru/_races/220511_MTBO/220511_spl.htm","date_from":"запись","sha256":"ea57b9892917d90e","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка МТБО - 2й этап Осиновая роща. спринт+, 11.05.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЕДЕМСКИЙ","first":"АНДРЕЙ","year":1981,"team":"СШОР им. В. Коренькова - лично","bib":"74","rank":"кмс","status":"OK","place":1,"time":1660,"punches":[[35,95],[43,151],[38,232],[47,292],[39,349],[40,439],[32,567],[41,638],[46,742],[34,842],[42,981],[45,1075],[43,1156],[48,1277],[47,1316],[32,1453],[44,1532],[36,1587],[37,1643]]},
@@ -98,7 +98,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-05-11","source":"https://o-site.spb.ru/_races/220511_MTBO/220511_res.htm","local":"o-site.spb.ru/_races/220511_MTBO/220511_res.htm","date_from":"запись","sha256":"522e460a7e670efe","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка МТБО - 2й этап Осиновая роща. спринт+, 11.05.2022. Протокол результатов.",
+{"date":"2022-05-11","source":"https://o-site.spb.ru/_races/220511_MTBO/220511_res.htm","local":"o-site.spb.ru/_races/220511_MTBO/220511_res.htm","date_from":"запись","sha256":"522e460a7e670efe","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка МТБО - 2й этап Осиновая роща. спринт+, 11.05.2022. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЕДЕМСКИЙ","first":"АНДРЕЙ","year":1981,"team":"СШОР им. В. Коренькова - лично","bib":"74","rank":"кмс","status":"OK","place":1,"time":1660},

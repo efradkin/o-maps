@@ -5,7 +5,7 @@
 "date":"2021-06-19",
 "name":"Индивидуальная тренировка MTBO BondCup",
 "split":[
-{"date":"2021-06-19","source":"https://o-site.spb.ru/_races/210619_mtbo/210619_split.htm","local":"o-site.spb.ru/_races/210619_mtbo/210619_split.htm","date_from":"запись","sha256":"f35def7b075910d3","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка МТБО - Сосново. тренировка, 19.06.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-06-19","source":"https://o-site.spb.ru/_races/210619_mtbo/210619_split.htm","local":"o-site.spb.ru/_races/210619_mtbo/210619_split.htm","date_from":"запись","sha256":"f35def7b075910d3","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка МТБО - Сосново. тренировка, 19.06.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[34,31,39,38,35,31,37,38,32,35,36,37,33],"results":[
 {"name":"ЛОГВИНЧУК ЕВГЕНИЙ","team":"Сестрорецк А.С.","bib":"18","status":"OK","place":1,"time":4306,"splits":[261,589,1030,1259,1678,2089,2411,2522,2837,3027,3508,3793,4097]},
@@ -33,7 +33,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-06-19","source":"https://o-site.spb.ru/_races/210619_mtbo/210619_res.htm","local":"o-site.spb.ru/_races/210619_mtbo/210619_res.htm","date_from":"запись","sha256":"68a9ebf99a0942f4","parser":"sfr","converter":2,"software":"SFR","title":"Тренировка МТБО - Сосново. тренировка, 19.06.2021. Протокол результатов.",
+{"date":"2021-06-19","source":"https://o-site.spb.ru/_races/210619_mtbo/210619_res.htm","local":"o-site.spb.ru/_races/210619_mtbo/210619_res.htm","date_from":"запись","sha256":"68a9ebf99a0942f4","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка МТБО - Сосново. тренировка, 19.06.2021. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"ЛОГВИНЧУК ЕВГЕНИЙ","team":"Сестрорецк А.С.","bib":"18","status":"OK","place":1,"time":4306},

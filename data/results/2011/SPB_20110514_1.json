@@ -5,7 +5,7 @@
 "date":"2011-05-14",
 "name":"Памяти друзей",
 "split":[
-{"date":"2011-05-14","source":"https://o-site.spb.ru/_races/110514_Az/110514_split.htm","local":"o-site.spb.ru/_races/110514_Az/110514_split.htm","date_from":"запись","sha256":"063aeef6e609ee50","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Выбор, 14.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-14","source":"https://o-site.spb.ru/_races/110514_Az/110514_split.htm","local":"o-site.spb.ru/_races/110514_Az/110514_split.htm","date_from":"запись","sha256":"063aeef6e609ee50","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Выбор, 14.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"167","status":"OK","time":1238,"punches":[[35,31],[34,79],[48,143],[45,177],[46,221],[47,267],[49,405],[50,447],[51,487],[52,514],[33,569],[32,657],[31,695],[38,770],[41,814],[42,886],[43,919],[40,998],[39,1035],[44,1092],[37,1177],[36,1202]]},
@@ -214,7 +214,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-05-14","source":"https://o-site.spb.ru/_races/110514_Az/110514_res.htm","local":"o-site.spb.ru/_races/110514_Az/110514_res.htm","date_from":"запись","sha256":"879186e2a1c83be3","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Выбор, 14.05.2011. Протокол результатов.",
+{"date":"2011-05-14","source":"https://o-site.spb.ru/_races/110514_Az/110514_res.htm","local":"o-site.spb.ru/_races/110514_Az/110514_res.htm","date_from":"запись","sha256":"879186e2a1c83be3","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Выбор, 14.05.2011. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","year":1987,"team":"Калинка","bib":"167","rank":"мс","status":"OK","time":1238},

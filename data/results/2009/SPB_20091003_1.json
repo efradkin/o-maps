@@ -5,7 +5,7 @@
 "date":"2009-10-03",
 "name":"50-летие секции ориентирования «ЭКРАН»",
 "split":[
-{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003/091003_split.htm","local":"o-site.spb.ru/_races/091003/091003_split.htm","date_from":"запись","sha256":"f91efdc20f4c69a8","parser":"sfr","converter":2,"software":"SFR","title":"50-летие секции спортивного ориентирования ЭКРАН. Заданное направление, 03.10.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003/091003_split.htm","local":"o-site.spb.ru/_races/091003/091003_split.htm","date_from":"запись","sha256":"f91efdc20f4c69a8","parser":"sfr","converter":3,"software":"SFR","title":"50-летие секции спортивного ориентирования ЭКРАН. Заданное направление, 03.10.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[45,43,44,41,40,31,32,33,34,35,37,38,36,39,48,46,47,49],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Яркий_Мир","bib":"122","status":"OK","place":1,"time":1784,"splits":[84,167,249,357,420,521,611,738,764,901,1040,1155,1243,1310,1550,1642,1699,1756]},
@@ -116,7 +116,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003/091003_res.htm","local":"o-site.spb.ru/_races/091003/091003_res.htm","date_from":"запись","sha256":"f0fbc904074c6daf","parser":"sfr","converter":2,"software":"SFR","title":"50-летие секции спортивного ориентирования ЭКРАН. Заданное направление, 03.10.2009. Протокол результатов.",
+{"date":"2009-10-03","source":"https://o-site.spb.ru/_races/091003/091003_res.htm","local":"o-site.spb.ru/_races/091003/091003_res.htm","date_from":"запись","sha256":"f0fbc904074c6daf","parser":"sfr","converter":3,"software":"SFR","title":"50-летие секции спортивного ориентирования ЭКРАН. Заданное направление, 03.10.2009. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Яркий_Мир","bib":"122","status":"OK","place":1,"time":1784},

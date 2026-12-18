@@ -5,7 +5,7 @@
 "date":"2022-10-22",
 "name":"Кубок Белых Ночей #2",
 "split":[
-{"date":"2022-10-22","source":"http://o-site.spb.ru/_races/2023_bn/221022_split.htm","local":"o-site.spb.ru/_races/2023_bn/221022_split.htm","date_from":"запись","sha256":"180a85d51ec20906","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 2 этап. классика, 10:00:44 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2022-10-22","source":"http://o-site.spb.ru/_races/2023_bn/221022_split.htm","local":"o-site.spb.ru/_races/2023_bn/221022_split.htm","date_from":"запись","sha256":"180a85d51ec20906","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 2 этап. классика, 10:00:44 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[37,46,51,37,45,42,52,41,37,40,35,44,53,54,34,48,49,56,33,32,56,57,55,56,39,38,50,100],"results":[
 {"name":"БОРЕВИЧ Алексей","bib":"218","status":"OK","place":1,"time":3282,"splits":[113,179,259,378,506,533,649,699,734,877,952,1274,1682,1672,1791,1883,2104,2227,2411,2533,2646,2773,2854,2982,3036,3091,3171,3269],"invalid":"накопленные времена убывают"},

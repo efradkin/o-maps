@@ -5,7 +5,7 @@
 "date":"2016-05-14",
 "name":"Весенний Марш-бросок",
 "res":[
-{"date":"2016-05-14","source":"https://kandid.ru/?p=5_2016","local":"kandid.ru/index_p-5_2016.html","date_from":"запись","sha256":"8e14bd598b615e7f","parser":"sfr","converter":2,"software":"SFR","title":"Весенний Марш-Бросок 14-15.05.2016. Протокол результатов.",
+{"date":"2016-05-14","source":"https://kandid.ru/?p=5_2016","local":"kandid.ru/index_p-5_2016.html","date_from":"запись","sha256":"8e14bd598b615e7f","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 14-15.05.2016. Протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"Тампель","first":"Антон","year":1977,"team":"Мокрый Праздник","bib":"197","status":"OK","place":1,"time":24226},

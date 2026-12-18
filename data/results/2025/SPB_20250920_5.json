@@ -6,7 +6,7 @@
 "endDate":"2025-09-21",
 "name":"Гран-при Владимира Алексеева",
 "split":[
-{"date":"2025-09-20","source":"https://o-site.spb.ru/_races/250921/split1.htm","local":"reskeep.ru/event/download/results-file_id-797.html","date_from":"заголовок","sha256":"e4105194b2340834","parser":"sfr","converter":2,"software":"SFR","title":"Гран-При Владимира Алексеева. суббота, 20.09.2025. Промежуточные времена",
+{"date":"2025-09-20","source":"https://o-site.spb.ru/_races/250921/split1.htm","local":"reskeep.ru/event/download/results-file_id-797.html","date_from":"заголовок","sha256":"e4105194b2340834","parser":"sfr","converter":3,"software":"SFR","title":"Гран-При Владимира Алексеева. суббота, 20.09.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[52,53,54,51,45,55,100],"results":[
 {"name":"Лахманова Екатерина","bib":"1396","status":"OK","place":1,"time":938,"splits":[133,273,463,514,613,819,920]},
@@ -577,7 +577,7 @@
 {"name":"Соловьев Григорий","bib":"1958","status":"MP"}
 ]}
 ]},
-{"date":"2025-09-21","source":"https://o-site.spb.ru/_races/250921/split2.htm","local":"reskeep.ru/event/download/results-file_id-798.html","date_from":"заголовок","sha256":"e33d55cb6df92f00","parser":"sfr","converter":2,"software":"SFR","title":"Гран-При Владимира Алексеева. воскресенье, 21.09.2025. Промежуточные времена",
+{"date":"2025-09-21","source":"https://o-site.spb.ru/_races/250921/split2.htm","local":"reskeep.ru/event/download/results-file_id-798.html","date_from":"заголовок","sha256":"e33d55cb6df92f00","parser":"sfr","converter":3,"software":"SFR","title":"Гран-При Владимира Алексеева. воскресенье, 21.09.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[59,60,61,62,43,44,100],"results":[
 {"name":"Раева Елена","year":2015,"team":"78_NORD WEST-СДЮШ ОР№2","bib":"1510","rank":"1ю","status":"OK","place":1,"time":621,"splits":[102,147,187,254,395,527,607]},

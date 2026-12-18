@@ -5,7 +5,7 @@
 "date":"2016-10-29",
 "name":"Хэлоуин-Рэйс",
 "res":[
-{"date":"2016-10-29","source":"https://o-site.spb.ru/_races/161029/161029_res.htm","local":"o-site.spb.ru/_races/161029/161029_res.htm","date_from":"запись","sha256":"f40ef2e70e6cbffb","parser":"sfr","converter":2,"software":"SFR","title":"Halloween-Race_2016. з/н, 29.10.2016. Протокол результатов.",
+{"date":"2016-10-29","source":"https://o-site.spb.ru/_races/161029/161029_res.htm","local":"o-site.spb.ru/_races/161029/161029_res.htm","date_from":"запись","sha256":"f40ef2e70e6cbffb","parser":"sfr","converter":3,"software":"SFR","title":"Halloween-Race_2016. з/н, 29.10.2016. Протокол результатов.",
 "classes":[
 {"name":"М-Э","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный ветер СДЮСШОР2","bib":"70","status":"OK","place":1,"time":1325},

@@ -5,7 +5,7 @@
 "date":"2012-05-07",
 "name":"Кубок Яркого Мира 2012, 2 этап",
 "split":[
-{"date":"2012-05-07","source":"http://www.o-site.spb.ru/_races/2012CupYM/120507_split.htm","local":"o-site.spb.ru/_races/2012CupYM/120507_split.htm","date_from":"запись","sha256":"49a1958bdc73c9a8","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Яркого Мира. 2 этап, 07.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-07","source":"http://www.o-site.spb.ru/_races/2012CupYM/120507_split.htm","local":"o-site.spb.ru/_races/2012CupYM/120507_split.htm","date_from":"запись","sha256":"49a1958bdc73c9a8","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 2 этап, 07.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[52,53,34,54,45,42,55,100],"results":[
 {"last":"Авласевич","first":"Юлия","team":"БалтийскийБерег-ИВ","bib":"228","rank":"3ю","status":"OK","place":1,"time":1181,"splits":[82,248,376,554,744,863,1084,1164]},

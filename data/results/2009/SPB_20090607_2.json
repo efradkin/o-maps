@@ -5,7 +5,7 @@
 "date":"2009-06-07",
 "name":"Чемпионат СПб, классика",
 "split":[
-{"date":"2009-06-07","source":"https://o-site.spb.ru/_races/090607/090607_split.htm","local":"o-site.spb.ru/_races/090607/090607_split.htm","date_from":"запись","sha256":"8a60b9e106b49f8e","parser":"sfr","converter":2,"software":"SFR","title":"51-й Чемпионат и Первенство Санкт-Петербурга. Классическая дистанция, оз.Медное, 07.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-07","source":"https://o-site.spb.ru/_races/090607/090607_split.htm","local":"o-site.spb.ru/_races/090607/090607_split.htm","date_from":"запись","sha256":"8a60b9e106b49f8e","parser":"sfr","converter":3,"software":"SFR","title":"51-й Чемпионат и Первенство Санкт-Петербурга. Классическая дистанция, оз.Медное, 07.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,35,38,39,43,100],"results":[
 {"last":"СМИРНОВ","first":"ДЕНИС","team":"БН-КДЮСШ-К","bib":"634","status":"OK","place":1,"time":1039,"splits":[49,150,519,633,851,1006]},
@@ -581,7 +581,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-06-07","source":"https://o-site.spb.ru/_races/090607/090607_res.htm","local":"o-site.spb.ru/_races/090607/090607_res.htm","date_from":"запись","sha256":"71262c23ea359226","parser":"sfr","converter":2,"software":"SFR","title":"51-й Чемпионат и Первенство Санкт-Петербурга. Классическая дистанция, оз.Медное, 07.06.2009. Протокол результатов.",
+{"date":"2009-06-07","source":"https://o-site.spb.ru/_races/090607/090607_res.htm","local":"o-site.spb.ru/_races/090607/090607_res.htm","date_from":"запись","sha256":"71262c23ea359226","parser":"sfr","converter":3,"software":"SFR","title":"51-й Чемпионат и Первенство Санкт-Петербурга. Классическая дистанция, оз.Медное, 07.06.2009. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"СМИРНОВ","first":"ДЕНИС","year":2000,"team":"БН-КДЮСШ-К","bib":"634","rank":"1ю","status":"OK","place":1,"time":1039,"points":10000},

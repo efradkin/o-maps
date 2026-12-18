@@ -5,7 +5,7 @@
 "date":"2018-08-05",
 "name":"Кубок Белых Ночей 2017/18, 18 этап",
 "split":[
-{"date":"2018-08-05","source":"http://o-site.spb.ru/_races/2018WN/180805_split.htm","local":"o-site.spb.ru/_races/2018WN/180805_split.htm","date_from":"запись","sha256":"4c2079a3e22e5568","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. классика, 05.08.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-08-05","source":"http://o-site.spb.ru/_races/2018WN/180805_split.htm","local":"o-site.spb.ru/_races/2018WN/180805_split.htm","date_from":"запись","sha256":"4c2079a3e22e5568","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. классика, 05.08.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[41,33,34,43,44,45,46,47,48,49,50,51,52,53,36,54,37,42,39,38,32,31,100],"results":[
 {"last":"ФЕДОСИН","first":"АНТОН","team":"Zenmoney.ru","bib":"198","status":"OK","place":1,"time":3348,"splits":[167,300,402,474,841,1088,1214,1367,1515,1634,1745,null,2081,2380,2576,2724,2840,2927,2983,3040,3142,3208,3330]},
@@ -155,7 +155,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-08-05","source":"http://o-site.spb.ru/_races/2018WN/180805_res.htm","local":"o-site.spb.ru/_races/2018WN/180805_res.htm","date_from":"запись","sha256":"9553e86016137e35","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. классика, 05.08.2018. Протокол результатов.",
+{"date":"2018-08-05","source":"http://o-site.spb.ru/_races/2018WN/180805_res.htm","local":"o-site.spb.ru/_races/2018WN/180805_res.htm","date_from":"запись","sha256":"9553e86016137e35","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. классика, 05.08.2018. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ФЕДОСИН","first":"АНТОН","team":"Zenmoney.ru","bib":"198","status":"OK","place":1,"time":3348},

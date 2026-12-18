@@ -5,7 +5,7 @@
 "date":"2014-09-21",
 "name":"Классика Белых Ночей",
 "split":[
-{"date":"2014-09-21","source":"https://o-site.spb.ru/_races/140921/140921_split.htm","local":"o-site.spb.ru/_races/140921/140921_split.htm","date_from":"запись","sha256":"1ca56e711e4aefcc","parser":"sfr","converter":2,"software":"SFR","title":"Классика \"Белых ночей\". Классическая дистанция, 21.09.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-09-21","source":"https://o-site.spb.ru/_races/140921/140921_split.htm","local":"o-site.spb.ru/_races/140921/140921_split.htm","date_from":"запись","sha256":"1ca56e711e4aefcc","parser":"sfr","converter":3,"software":"SFR","title":"Классика \"Белых ночей\". Классическая дистанция, 21.09.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[55,59,83,76,75,80,81,73,67,51,72,58,62,65,61,60,82,78,49,57,45,32,33,100],"results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"160","status":"OK","place":1,"time":3357,"splits":[270,404,617,728,896,1139,1312,1396,1542,1774,1963,2039,2117,2202,2310,2515,2536,2718,2831,2998,3084,3200,3247,3345]},
@@ -591,7 +591,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-09-21","source":"https://o-site.spb.ru/_races/140921/140921_res.htm","local":"o-site.spb.ru/_races/140921/140921_res.htm","date_from":"запись","sha256":"cd44926437367500","parser":"sfr","converter":2,"software":"SFR","title":"Классика \"Белых ночей\". Классическая дистанция, 21.09.2014. Протокол результатов.",
+{"date":"2014-09-21","source":"https://o-site.spb.ru/_races/140921/140921_res.htm","local":"o-site.spb.ru/_races/140921/140921_res.htm","date_from":"запись","sha256":"cd44926437367500","parser":"sfr","converter":3,"software":"SFR","title":"Классика \"Белых ночей\". Классическая дистанция, 21.09.2014. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","year":1991,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"160","rank":"мсмк","status":"OK","place":1,"time":3357},

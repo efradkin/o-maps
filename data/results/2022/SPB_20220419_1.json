@@ -5,7 +5,7 @@
 "date":"2022-04-19",
 "name":"Перспектива Middle Cup",
 "split":[
-{"date":"2022-04-19","source":"https://o-site.spb.ru/_races/220604_PMC/220419_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220419_split.htm","date_from":"запись","sha256":"07897c8294a122b5","parser":"sfr","converter":2,"software":"SFR","title":"220419 Middle Cup 3 этап. , 00:55:32 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA MB ЖB MC ЖC MD ЖD MA",
+{"date":"2022-04-19","source":"https://o-site.spb.ru/_races/220604_PMC/220419_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220419_split.htm","date_from":"запись","sha256":"07897c8294a122b5","parser":"sfr","converter":3,"software":"SFR","title":"220419 Middle Cup 3 этап. , 00:55:32 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA MB ЖB MC ЖC MD ЖD MA",
 "classes":[
 {"name":"MA","controls":[31,32,33,34,35,36,37,38,39,40,38,41,34,42,43,44,45,46,47,48,49],"results":[
 {"name":"Попов Игорь","team":"Белые ночи","bib":"175","status":"OK","place":1,"time":2505,"splits":[117,185,313,419,532,590,670,832,938,998,1083,1182,1252,1311,1490,1754,1906,1989,2141,2259,2440]},

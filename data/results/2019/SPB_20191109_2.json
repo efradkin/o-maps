@@ -5,7 +5,7 @@
 "date":"2019-11-09",
 "name":"Памяти 7 ноября",
 "split":[
-{"date":"2019-11-09","source":"https://o-site.spb.ru/_races/191109/191109_split.htm","local":"o-site.spb.ru/_races/191109/191109_split.htm","date_from":"запись","sha256":"c4a2a6234746c6e7","parser":"sfr","converter":2,"software":"SFR","title":"В память о 7 ноября. Открытое первенство Всеволожского района, 09.11.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-11-09","source":"https://o-site.spb.ru/_races/191109/191109_split.htm","local":"o-site.spb.ru/_races/191109/191109_split.htm","date_from":"запись","sha256":"c4a2a6234746c6e7","parser":"sfr","converter":3,"software":"SFR","title":"В память о 7 ноября. Открытое первенство Всеволожского района, 09.11.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А-М","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,100],"results":[
 {"last":"Лахманов","first":"Алескей","team":"Ижора ДТДиМ","bib":"158","status":"OK","place":1,"time":1150,"splits":[48,99,156,237,362,386,410,499,551,626,647,773,809,899,1006,1070,1110,1134]},
@@ -173,7 +173,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-11-09","source":"https://o-site.spb.ru/_races/191109/191109_res.htm","local":"o-site.spb.ru/_races/191109/191109_res.htm","date_from":"запись","sha256":"032f617d2babacdf","parser":"sfr","converter":2,"software":"SFR","title":"В память о 7 ноября. Открытое первенство Всеволожского района, 09.11.2019. Протокол результатов.",
+{"date":"2019-11-09","source":"https://o-site.spb.ru/_races/191109/191109_res.htm","local":"o-site.spb.ru/_races/191109/191109_res.htm","date_from":"запись","sha256":"032f617d2babacdf","parser":"sfr","converter":3,"software":"SFR","title":"В память о 7 ноября. Открытое первенство Всеволожского района, 09.11.2019. Протокол результатов.",
 "classes":[
 {"name":"А-М","results":[
 {"last":"Лахманов","first":"Алескей","team":"Ижора ДТДиМ","bib":"158","status":"OK","place":1,"time":1150},

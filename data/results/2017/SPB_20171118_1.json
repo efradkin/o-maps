@@ -5,7 +5,7 @@
 "date":"2017-11-18",
 "name":"Горный кросс-60",
 "split":[
-{"date":"2017-11-18","source":"https://o-site.spb.ru/_races/171118R/171118R_split.htm","local":"o-site.spb.ru/_races/171118R/171118R_split.htm","date_from":"запись","sha256":"1d05e275a5b67edf","parser":"sfr","converter":2,"software":"SFR","title":"ГорныйКросс-60. рогейн, 18.11.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-11-18","source":"https://o-site.spb.ru/_races/171118R/171118R_split.htm","local":"o-site.spb.ru/_races/171118R/171118R_split.htm","date_from":"запись","sha256":"1d05e275a5b67edf","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-60. рогейн, 18.11.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"3-Ru","results":[
 {"name":"Мамонтов-Евгени","team":"Galaxy","bib":"280","status":"OK","place":1,"time":10690,"points":33,"punches":[[40,493],[30,1523],[60,2550],[61,4652],[52,5780],[26,6200],[36,7596],[25,8427],[12,9947],[11,10412]]},

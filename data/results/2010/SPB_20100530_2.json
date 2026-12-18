@@ -5,7 +5,7 @@
 "date":"2010-05-30",
 "name":"Российский Азимут СПб",
 "split":[
-{"date":"2010-05-30","source":"https://o-site.spb.ru/_races/10RA_SPb/100530_split.htm","local":"o-site.spb.ru/_races/10RA_SPb/100530_split.htm","date_from":"запись","sha256":"dd1a9c40f5977933","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - 2010. Санкт-Петербург, парк \"Сосновка\", 30.05.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-05-30","source":"https://o-site.spb.ru/_races/10RA_SPb/100530_split.htm","local":"o-site.spb.ru/_races/10RA_SPb/100530_split.htm","date_from":"запись","sha256":"dd1a9c40f5977933","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2010. Санкт-Петербург, парк \"Сосновка\", 30.05.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","team":"Курортный (СДЮСШОР Курортн. O-S)","bib":"7009","status":"OK","place":1,"time":1109,"punches":[[37,116],[36,217],[33,304],[31,424],[32,487],[34,579],[35,701],[40,847],[41,968],[50,1103]]},
@@ -1206,7 +1206,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-05-30","source":"https://o-site.spb.ru/_races/10RA_SPb/100530_res.htm","local":"o-site.spb.ru/_races/10RA_SPb/100530_res.htm","date_from":"запись","sha256":"05e150a4759f6ad0","parser":"sfr","converter":2,"software":"SFR","title":"Российский Азимут - 2010. Санкт-Петербург, парк \"Сосновка\", 30.05.2010. Протокол результатов.",
+{"date":"2010-05-30","source":"https://o-site.spb.ru/_races/10RA_SPb/100530_res.htm","local":"o-site.spb.ru/_races/10RA_SPb/100530_res.htm","date_from":"запись","sha256":"05e150a4759f6ad0","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2010. Санкт-Петербург, парк \"Сосновка\", 30.05.2010. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","year":1999,"team":"Курортный (СДЮСШОР Курортн. O-S)","bib":"7009","status":"OK","place":1,"time":1109},

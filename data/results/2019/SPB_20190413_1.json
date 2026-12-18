@@ -5,7 +5,7 @@
 "date":"2019-04-13",
 "name":"Кубок Коротких Рогейнов, 1 этап",
 "split":[
-{"date":"2019-04-13","source":"https://o-site.spb.ru/_races/190413/190413_split_1.htm","local":"o-site.spb.ru/_races/190413/190413_split_1.htm","date_from":"запись","sha256":"53ea7ba22ad5a9f9","parser":"sfr","converter":2,"software":"SFR","title":"ККР 1 этап . 1 этап , 13.04.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-04-13","source":"https://o-site.spb.ru/_races/190413/190413_split_1.htm","local":"o-site.spb.ru/_races/190413/190413_split_1.htm","date_from":"запись","sha256":"53ea7ba22ad5a9f9","parser":"sfr","converter":3,"software":"SFR","title":"ККР 1 этап . 1 этап , 13.04.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МО","results":[
 {"last":"ТВОРОГОВ","first":"МАКСИМ","year":2000,"team":"ВИФК","bib":"194","status":"OK","place":1,"time":10097,"punches":[[38,193],[29,547],[47,825],[27,1135],[30,1452],[51,1843],[41,2316],[50,2723],[34,3049],[45,3450],[49,3962],[61,4384],[43,5004],[26,5591],[87,6182],[58,6708],[31,7261],[52,8129],[32,8623],[48,9001],[37,9712]]},
@@ -176,7 +176,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-04-13","source":"https://o-site.spb.ru/_races/190413/190413_res_1.htm","local":"o-site.spb.ru/_races/190413/190413_res_1.htm","date_from":"запись","sha256":"ffe7d80f6d6a532d","parser":"sfr","converter":2,"software":"SFR","title":"ККР 1 этап . 1 этап , 13.04.2019. Протокол результатов.",
+{"date":"2019-04-13","source":"https://o-site.spb.ru/_races/190413/190413_res_1.htm","local":"o-site.spb.ru/_races/190413/190413_res_1.htm","date_from":"запись","sha256":"ffe7d80f6d6a532d","parser":"sfr","converter":3,"software":"SFR","title":"ККР 1 этап . 1 этап , 13.04.2019. Протокол результатов.",
 "classes":[
 {"name":"МО","results":[
 {"last":"ТВОРОГОВ","first":"МАКСИМ","year":2000,"team":"ВИФК","bib":"194","status":"OK","place":1,"time":10097},

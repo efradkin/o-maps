@@ -5,7 +5,7 @@
 "date":"2014-05-20",
 "name":"Ориентир-5",
 "split":[
-{"date":"2014-05-20","source":"http://o-site.spb.ru/_races/140323_OR/140520_split.htm","local":"o-site.spb.ru/_races/140323_OR/140520_split.htm","date_from":"запись","sha256":"06d523a8e572f409","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-5. Классика, 11:13:0 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС D МА",
+{"date":"2014-05-20","source":"http://o-site.spb.ru/_races/140323_OR/140520_split.htm","local":"o-site.spb.ru/_races/140323_OR/140520_split.htm","date_from":"запись","sha256":"06d523a8e572f409","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-5. Классика, 11:13:0 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС D МА",
 "classes":[
 {"name":"МА","controls":[43,46,47,38,48,50,51,35,36,39,40,41,34,49,31,42,45,44],"results":[
 {"last":"ГЛЕБОВ","first":"СЕРГЕЙ","year":1986,"team":"Алко-Стоп","bib":"110","rank":"кмс","status":"OK","place":1,"time":2922,"splits":[134,382,453,579,655,716,791,1150,1398,1714,1983,2097,2286,2360,2570,2662,2764,2858]},
@@ -109,7 +109,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-05-20","source":"http://o-site.spb.ru/_races/140323_OR/140520_res.htm","local":"o-site.spb.ru/_races/140323_OR/140520_res.htm","date_from":"запись","sha256":"ab4eec7c7433116d","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир-5. Классика, 11:13:0 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС D МА",
+{"date":"2014-05-20","source":"http://o-site.spb.ru/_races/140323_OR/140520_res.htm","local":"o-site.spb.ru/_races/140323_OR/140520_res.htm","date_from":"запись","sha256":"ab4eec7c7433116d","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-5. Классика, 11:13:0 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС D МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГЛЕБОВ","first":"СЕРГЕЙ","year":1986,"team":"Алко-Стоп","bib":"110","rank":"кмс","status":"OK","place":1,"time":2922},

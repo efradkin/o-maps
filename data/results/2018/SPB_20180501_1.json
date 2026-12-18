@@ -5,7 +5,7 @@
 "date":"2018-05-01",
 "name":"Горный кросс-62",
 "split":[
-{"date":"2018-05-01","source":"https://o-site.spb.ru/_races/180501R/180501R_split.htm","local":"o-site.spb.ru/_races/180501R/180501R_split.htm","date_from":"запись","sha256":"2060cb12c80b1d40","parser":"sfr","converter":2,"software":"SFR","title":"ГорныйКросс-62. рогейн, 01.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-01","source":"https://o-site.spb.ru/_races/180501R/180501R_split.htm","local":"o-site.spb.ru/_races/180501R/180501R_split.htm","date_from":"запись","sha256":"2060cb12c80b1d40","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-62. рогейн, 01.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"2-Ru","results":[
 {"name":"Викулин-Вадим","team":"МВАА","bib":"127","status":"OK","place":1,"time":6645,"points":20,"punches":[[20,306],[23,798],[24,1222],[39,2323],[31,3248],[32,3917],[30,5387],[21,6124]]},

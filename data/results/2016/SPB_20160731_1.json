@@ -5,7 +5,7 @@
 "date":"2016-07-31",
 "name":"Летний Кубок клуба Белые Ночи",
 "split":[
-{"date":"2016-07-31","source":"https://o-site.spb.ru/_races/160731_WN/160731_split.htm","local":"o-site.spb.ru/_races/160731_WN/160731_split.htm","date_from":"запись","sha256":"5b2ab6fa9cb5ddda","parser":"sfr","converter":2,"software":"SFR","title":"Летний Кубок клуба Белые Ночи. Классика, 31.07.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-07-31","source":"https://o-site.spb.ru/_races/160731_WN/160731_split.htm","local":"o-site.spb.ru/_races/160731_WN/160731_split.htm","date_from":"запись","sha256":"5b2ab6fa9cb5ddda","parser":"sfr","converter":3,"software":"SFR","title":"Летний Кубок клуба Белые Ночи. Классика, 31.07.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[38,37,32,39,33,40,41,36,42,100],"results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"122","status":"OK","place":1,"time":1241,"splits":[90,316,436,498,545,630,806,1076,1177,1223]},
@@ -188,7 +188,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-07-31","source":"https://o-site.spb.ru/_races/160731_WN/160731_res.htm","local":"o-site.spb.ru/_races/160731_WN/160731_res.htm","date_from":"запись","sha256":"0ed99fc2e2b9b9fd","parser":"sfr","converter":2,"software":"SFR","title":"Летний Кубок клуба Белые Ночи. Классика, 31.07.2016. Протокол результатов.",
+{"date":"2016-07-31","source":"https://o-site.spb.ru/_races/160731_WN/160731_res.htm","local":"o-site.spb.ru/_races/160731_WN/160731_res.htm","date_from":"запись","sha256":"0ed99fc2e2b9b9fd","parser":"sfr","converter":3,"software":"SFR","title":"Летний Кубок клуба Белые Ночи. Классика, 31.07.2016. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","year":2005,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"122","rank":"1ю","status":"OK","place":1,"time":1241},

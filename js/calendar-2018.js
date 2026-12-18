@@ -167,6 +167,8 @@ let events2018 = [
         name: 'Соревнования ко Дню снятия Блокады',
         res: 'https://o-site.spb.ru/_races/180128/180128_res.pdf',
         split: 'https://o-site.spb.ru/_races/180128/180128_split.htm',
+        starters: 362,
+        finishers: 333,
         video: 'https://www.youtube.com/watch?v=vPXrpVjzDlQ',
         info: 'Проходят при поддержке ОАО "Фацер"',
         o_site: '180128',
@@ -847,6 +849,8 @@ let events2018 = [
         o_reg: 883,
         res: ['https://o-site.spb.ru/_races/180513/180513_res.htm', 'https://o-site.spb.ru/_races/180513/180513_res_kids.htm'],
         split: ['https://o-site.spb.ru/_races/180513/180513_split.htm', 'https://o-site.spb.ru/_races/180513/180513_split_kids.htm'],
+        starters: {'2018-05-13 180513_split': 239, '2018-05-13 180513_split_kids': 103},
+        finishers: {'2018-05-13 180513_split': 239, '2018-05-13 180513_split_kids': 97},
         info: 'ВНИМАНИЕ! При заявке на этот старт продолжает тестироваться новая версия сайта o-reg.spb.ru "Старые" логин и пароль на новом сайте работают! Если возникают проблемы с заявкой - пишите на электронную почту гл. секретаря или звоните ему (см. информацию о старте).',
         o_site: '180513',
         bulletin: 'https://o-site.spb.ru/_races/180513/180513_info3.pdf',
@@ -975,8 +979,8 @@ let events2018 = [
             'https://o-site.spb.ru/_races/180524-26/180526_res.htm',
             'https://o-site.spb.ru/_races/180524-26/180526_split.htm'
         ],
-        starters: 179,
-        finishers: 162,
+        starters: {'2018-05-25': 179, '2018-05-26': 83},
+        finishers: {'2018-05-25': 162, '2018-05-26': 77},
         o_site: '180524-26'
     },
     {
@@ -2265,8 +2269,8 @@ let events2018 = [
         o_reg: 951,
         res: ['https://o-site.spb.ru/_races/181020/res1.htm', 'https://o-site.spb.ru/_races/181020/res2.htm'],
         split: ['https://o-site.spb.ru/_races/181020/split1.htm', 'https://o-site.spb.ru/_races/181020/split2.htm'],
-        starters: 583,
-        finishers: 565,
+        starters: {'2018-10-20': 242, '2018-10-21': 583},
+        finishers: {'2018-10-20': 221, '2018-10-21': 565},
         video: ['https://www.youtube.com/watch?v=Exf5pftDSBk','https://www.youtube.com/watch?v=tvYLbNkshfc'],
         owner: 'VYBORG',
         o_site: '181020',
@@ -2752,6 +2756,8 @@ let events2018 = [
             'https://o-site.spb.ru/_races/181216/1812162_res.htm'
         ],
         split: 'https://o-site.spb.ru/_races/181216/split161218.htm',
+        starters: 1167,
+        finishers: 1056,
         o_site: '181216',
         bulletin: 'https://o-site.spb.ru/_races/181216/181216_info2.pdf',
         reskeep: 101,

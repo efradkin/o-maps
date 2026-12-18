@@ -5,7 +5,7 @@
 "date":"2023-06-01",
 "name":"Контрольный старт",
 "split":[
-{"date":"2023-06-01","source":"https://o-site.spb.ru/_races/23_KS_s/230601_split.htm","local":"o-site.spb.ru/_races/23_KS_s/230601_split.htm","date_from":"запись","sha256":"b5956617cee0a4fb","parser":"sfr","converter":2,"software":"SFR","title":"Контрольный старт. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Дист 1 Дист 2 Дист 3 Дист 4 Дист 1",
+{"date":"2023-06-01","source":"https://o-site.spb.ru/_races/23_KS_s/230601_split.htm","local":"o-site.spb.ru/_races/23_KS_s/230601_split.htm","date_from":"запись","sha256":"b5956617cee0a4fb","parser":"sfr","converter":3,"software":"SFR","title":"Контрольный старт. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Дист 1 Дист 2 Дист 3 Дист 4 Дист 1",
 "classes":[
 {"name":"Дист 1","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,46,47,48,45],"results":[
 {"name":"Котов Вячеслав","team":"Кузьмолово JP","bib":"3333","status":"OK","place":1,"time":2240,"splits":[144,242,359,658,715,814,899,1161,1308,1410,1442,1697,1796,1867,1945,2092,2144,2207]},

@@ -5,7 +5,7 @@
 "date":"2024-05-26",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2024-05-26","source":"https://o-site.spb.ru/_races/240526/240516_split.htm","local":"reskeep.ru/event/download/results-file_id-656.html","date_from":"запись","sha256":"a0a2f462f2cf2249","parser":"sfr","converter":2,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - эстафета - 3 человека (0830071811Я), 26.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-26","source":"https://o-site.spb.ru/_races/240526/240516_split.htm","local":"reskeep.ru/event/download/results-file_id-656.html","date_from":"запись","sha256":"a0a2f462f2cf2249","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - эстафета - 3 человека (0830071811Я), 26.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"ЛАХМАНОВА Екатерина","team":"DELTA","bib":"198.3","status":"OK","place":1,"time":837,"punches":[[37,229],[56,369],[34,481],[50,575],[76,651],[52,783],[100,811]]},

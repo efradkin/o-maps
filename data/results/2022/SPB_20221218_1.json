@@ -5,7 +5,7 @@
 "date":"2022-12-18",
 "name":"White Nights Middle #7",
 "split":[
-{"date":"2022-12-18","source":"https://o-site.spb.ru/_races/220702/221218_split.htm","local":"o-site.spb.ru/_races/220702/221218_split.htm","date_from":"запись","sha256":"2e689ba043b79e9c","parser":"sfr","converter":2,"software":"SFR","title":"White Nights Middle. , 03:32:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
+{"date":"2022-12-18","source":"https://o-site.spb.ru/_races/220702/221218_split.htm","local":"o-site.spb.ru/_races/220702/221218_split.htm","date_from":"запись","sha256":"2e689ba043b79e9c","parser":"sfr","converter":3,"software":"SFR","title":"White Nights Middle. , 03:32:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48],"results":[
 {"name":"Иванов Павел","bib":"301","status":"OK","place":1,"time":2796,"splits":[6479,227,602,717,819,1060,1158,1396,1491,1799,1925,1988,2039,2125,2252,2399,2545,2689],"invalid":"накопленные времена убывают"},
@@ -140,7 +140,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-12-18","source":"https://o-site.spb.ru/_races/220702/221218_res.htm","local":"o-site.spb.ru/_races/220702/221218_res.htm","date_from":"запись","sha256":"135ef795430bc0c5","parser":"sfr","converter":2,"software":"SFR","title":"White Nights Middle. , 03:32:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
+{"date":"2022-12-18","source":"https://o-site.spb.ru/_races/220702/221218_res.htm","local":"o-site.spb.ru/_races/220702/221218_res.htm","date_from":"запись","sha256":"135ef795430bc0c5","parser":"sfr","converter":3,"software":"SFR","title":"White Nights Middle. , 03:32:30 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"Иванов Павел","bib":"301","status":"OK","place":1,"time":2796},

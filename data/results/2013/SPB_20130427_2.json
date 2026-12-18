@@ -5,7 +5,7 @@
 "date":"2013-04-27",
 "name":"П-во Всеволожского р-на, Кубок Яркого Мира 2013, 1 этап",
 "split":[
-{"date":"2013-04-27","source":"http://www.o-site.spb.ru/_races/2013CupYM/130427_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130427_split.htm","date_from":"запись","sha256":"03afd9ce51a7a5a7","parser":"sfr","converter":2,"software":"SFR","title":"КубокЯркогоМира. 1-й этап, 27.04.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-04-27","source":"http://www.o-site.spb.ru/_races/2013CupYM/130427_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130427_split.htm","date_from":"запись","sha256":"03afd9ce51a7a5a7","parser":"sfr","converter":3,"software":"SFR","title":"КубокЯркогоМира. 1-й этап, 27.04.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[49,61,44,35,32,52,33,100],"results":[
 {"last":"Засимовская","first":"Ксения","year":2003,"team":"БалтийскийБерег-Ф","bib":"344","rank":"2ю","status":"OK","place":1,"time":1123,"splits":[29,74,291,465,628,800,1073,1123]},

@@ -5,7 +5,7 @@
 "date":"2016-09-24",
 "name":"Осенний марш-бросок",
 "res":[
-{"date":"2016-09-24","source":"https://kandid.ru/?p=5_2016a","local":"kandid.ru/index_p-5_2016a.html","date_from":"запись","sha256":"2ed5285b1fa87aca","parser":"sfr","converter":2,"software":"SFR","title":"Осенний Марш-Бросок 2016. Протокол результатов.",
+{"date":"2016-09-24","source":"https://kandid.ru/?p=5_2016a","local":"kandid.ru/index_p-5_2016a.html","date_from":"запись","sha256":"2ed5285b1fa87aca","parser":"sfr","converter":3,"software":"SFR","title":"Осенний Марш-Бросок 2016. Протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"ЯКИМОВ","first":"СЕМЁН","team":"Проклятые жёнами","bib":"7","status":"OK","place":1,"time":37865},

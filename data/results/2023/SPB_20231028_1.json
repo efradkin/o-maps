@@ -5,7 +5,7 @@
 "date":"2023-10-28",
 "name":"«Техника и Тактика - 2»",
 "split":[
-{"date":"2023-10-28","source":"https://o-site.spb.ru/_races/231028TT/231028TT_split.htm","local":"o-site.spb.ru/_races/231028TT/231028TT_split.htm","date_from":"запись","sha256":"592396de704485f4","parser":"sfr","converter":2,"software":"SFR","title":"Техника и Тактика - 2. тренировка, 28.10.2023. Мельничный ручей. Протокол результатов (промежуточные времена).",
+{"date":"2023-10-28","source":"https://o-site.spb.ru/_races/231028TT/231028TT_split.htm","local":"o-site.spb.ru/_races/231028TT/231028TT_split.htm","date_from":"запись","sha256":"592396de704485f4","parser":"sfr","converter":3,"software":"SFR","title":"Техника и Тактика - 2. тренировка, 28.10.2023. Мельничный ручей. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Class-1","controls":[51,44,53,54,55,52,56,46,48,47,49,32,35,37,31,42],"results":[
 {"name":"Мельников Антон","year":2003,"team":"ВАС им Буденного","bib":"123","status":"OK","place":1,"time":3325,"splits":[411,697,952,1214,1438,2103,2246,2424,2569,2619,2661,2879,2963,3046,3163,3299]},

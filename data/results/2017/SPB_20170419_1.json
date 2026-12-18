@@ -5,7 +5,7 @@
 "date":"2017-04-19",
 "name":"Спортивное ориентирование - в школу, Пушкинский р-н",
 "split":[
-{"date":"2017-04-19","source":"https://o-site.spb.ru/_races/170419/170419_split.htm","local":"o-site.spb.ru/_races/170419/170419_split.htm","date_from":"запись","sha256":"b6d7c79f4c831626","parser":"sfr","converter":2,"software":"SFR","title":"Ориентирование - в школу. Спринт до 25 мин., 19.04.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-04-19","source":"https://o-site.spb.ru/_races/170419/170419_split.htm","local":"o-site.spb.ru/_races/170419/170419_split.htm","date_from":"запись","sha256":"b6d7c79f4c831626","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование - в школу. Спринт до 25 мин., 19.04.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,34,35,40,38,100],"results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","team":"Северный ветер","bib":"1233","status":"OK","place":1,"time":106,"splits":[13,29,46,62,92,103]},

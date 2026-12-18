@@ -5,7 +5,7 @@
 "date":"2020-12-06",
 "name":"Индивидуальная тренировка «Техника и Тактика»",
 "split":[
-{"date":"2020-12-06","source":"https://o-site.spb.ru/_races/2020TT/201206_split3.htm","local":"o-site.spb.ru/_races/2020TT/201206_split3.htm","date_from":"запись","sha256":"c1ed69e9f12a1946","parser":"sfr","converter":2,"software":"SFR","title":"Индивидуальная тренировка \"Техника и Тактика - 9\", Гарболово, 06.12.2020. СПЛИТЫ. (финальная версия)",
+{"date":"2020-12-06","source":"https://o-site.spb.ru/_races/2020TT/201206_split3.htm","local":"o-site.spb.ru/_races/2020TT/201206_split3.htm","date_from":"запись","sha256":"c1ed69e9f12a1946","parser":"sfr","converter":3,"software":"SFR","title":"Индивидуальная тренировка \"Техника и Тактика - 9\", Гарболово, 06.12.2020. СПЛИТЫ. (финальная версия)",
 "classes":[
 {"name":"SoloSprint","controls":[31,32,33,34,35,36,37,39],"results":[
 {"last":"Кузнецов","first":"Александр","year":2007,"team":"БалтийскийБерег-339","bib":"107","rank":"1ю","status":"OK","place":1,"time":3188,"splits":[188,1150,1316,1492,1566,2477,2552,3136]},

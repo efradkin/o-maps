@@ -5,7 +5,7 @@
 "date":"2011-11-06",
 "name":"Соревнования по MTБO памяти Бориса Панкратьева",
 "split":[
-{"date":"2011-11-06","source":"https://o-site.spb.ru/_races/111106/111106_split.htm","local":"o-site.spb.ru/_races/111106/111106_split.htm","date_from":"запись","sha256":"0e5f151155a2b50b","parser":"sfr","converter":2,"software":"SFR","title":"Соревнования по MTБO памяти Бориса Панкратьева. Классическая дистанция, 06.11.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-11-06","source":"https://o-site.spb.ru/_races/111106/111106_split.htm","local":"o-site.spb.ru/_races/111106/111106_split.htm","date_from":"запись","sha256":"0e5f151155a2b50b","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования по MTБO памяти Бориса Панкратьева. Классическая дистанция, 06.11.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М","controls":[31,32,33,34,35,36,37,38,39,41,40,42],"results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный Ветер","bib":"212","status":"OK","place":1,"time":5015,"splits":[417,762,1554,1669,1769,2500,3066,3315,4010,4509,4700,4993]},
@@ -42,7 +42,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-11-06","source":"https://o-site.spb.ru/_races/111106/111106_res.htm","local":"o-site.spb.ru/_races/111106/111106_res.htm","date_from":"запись","sha256":"8575e8e6fe457ba7","parser":"sfr","converter":2,"software":"SFR","title":"Соревнования по MTБO памяти Бориса Панкратьева. Классическая дистанция, 06.11.2011. Протокол результатов.",
+{"date":"2011-11-06","source":"https://o-site.spb.ru/_races/111106/111106_res.htm","local":"o-site.spb.ru/_races/111106/111106_res.htm","date_from":"запись","sha256":"8575e8e6fe457ba7","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования по MTБO памяти Бориса Панкратьева. Классическая дистанция, 06.11.2011. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный Ветер","bib":"212","status":"OK","place":1,"time":5015},

@@ -5,7 +5,7 @@
 "date":"2018-10-21",
 "name":"Памяти Зои Викторовны Пятаковой",
 "res":[
-{"date":"2018-10-21","source":"https://o-site.spb.ru/_races/181021_/181021_res_PZV.htm","local":"o-site.spb.ru/_races/181021_/181021_res_PZV.htm","date_from":"запись","sha256":"be3db4a250e2db59","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Зои Викторовны Пятаковой. КРОСС-КЛАССИКА 35-60 мин., 21.10.2018. Протокол результатов.",
+{"date":"2018-10-21","source":"https://o-site.spb.ru/_races/181021_/181021_res_PZV.htm","local":"o-site.spb.ru/_races/181021_/181021_res_PZV.htm","date_from":"запись","sha256":"be3db4a250e2db59","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Зои Викторовны Пятаковой. КРОСС-КЛАССИКА 35-60 мин., 21.10.2018. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БЕЛОГРУДОВ","first":"ИЛЬЯ","year":2008,"team":"Сестрорецк А.С.","bib":"288","rank":"1ю","status":"OK","place":1,"time":1343},

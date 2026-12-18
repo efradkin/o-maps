@@ -5,7 +5,7 @@
 "date":"2025-07-05",
 "name":"Горный кросс",
 "split":[
-{"date":"2025-07-05","source":"https://o-site.spb.ru/_races/250705R/250705R_split.htm","local":"o-site.spb.ru/_races/250705R/250705R_split.htm","date_from":"запись","sha256":"fd72967d51bf751e","parser":"sfr","converter":2,"software":"SFR","title":"Горный Кросс - 108, рогейн, 05.07.2025, Лемболово-Орехово.",
+{"date":"2025-07-05","source":"https://o-site.spb.ru/_races/250705R/250705R_split.htm","local":"o-site.spb.ru/_races/250705R/250705R_split.htm","date_from":"запись","sha256":"fd72967d51bf751e","parser":"sfr","converter":3,"software":"SFR","title":"Горный Кросс - 108, рогейн, 05.07.2025, Лемболово-Орехово.",
 "classes":[
 {"name":"6-Ru","results":[
 {"name":"Варфоломеев Алексей","team":"лично","bib":"162","status":"OK","place":1,"time":21813,"punches":[[12,857],[35,3201],[71,2994],[94,5021],[70,7809],[93,8727],[60,9791],[32,12732],[10,13656],[31,14212],[30,14708],[43,15489],[44,16210],[42,16916],[40,17557],[41,18335],[25,20328]],"invalid":"накопленные времена убывают"},

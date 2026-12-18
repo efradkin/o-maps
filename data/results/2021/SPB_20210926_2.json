@@ -5,7 +5,7 @@
 "date":"2021-09-26",
 "name":"Чемпионат и Первенство СПб — спорт глухих, классика",
 "split":[
-{"date":"2021-09-26","source":"https://o-site.spb.ru/_races/210926_deaf/210926_splits.htm","local":"o-site.spb.ru/_races/210926_deaf/210926_splits.htm","date_from":"запись","sha256":"f4fb47079acb9c4d","parser":"sfr","converter":2,"software":"SFR","title":"ЧиП СПб по спортивному ориентированию - спорт глухих. кросс - классика, 26.09.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-09-26","source":"https://o-site.spb.ru/_races/210926_deaf/210926_splits.htm","local":"o-site.spb.ru/_races/210926_deaf/210926_splits.htm","date_from":"запись","sha256":"f4fb47079acb9c4d","parser":"sfr","converter":3,"software":"SFR","title":"ЧиП СПб по спортивному ориентированию - спорт глухих. кросс - классика, 26.09.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МУЖ","controls":[35,32,34,48,41,47,38,39,36,37,43,42,38,45,49,100],"results":[
 {"last":"БИБИЧ","first":"ПАВЕЛ","team":"\"31КП\"-СЕСТРОРЕЦК","bib":"126","status":"OK","place":1,"time":1183,"splits":[55,157,281,348,415,480,516,610,722,752,841,941,981,1091,1147,1175]},
@@ -63,7 +63,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-09-26","source":"https://o-site.spb.ru/_races/210926_deaf/210926_results.htm","local":"o-site.spb.ru/_races/210926_deaf/210926_results.htm","date_from":"запись","sha256":"c9f1f4e1145d34f6","parser":"sfr","converter":2,"software":"SFR","title":"ЧиП СПб по спортивному ориентированию - спорт глухих. кросс - классика, 26.09.2021. Протокол результатов.",
+{"date":"2021-09-26","source":"https://o-site.spb.ru/_races/210926_deaf/210926_results.htm","local":"o-site.spb.ru/_races/210926_deaf/210926_results.htm","date_from":"запись","sha256":"c9f1f4e1145d34f6","parser":"sfr","converter":3,"software":"SFR","title":"ЧиП СПб по спортивному ориентированию - спорт глухих. кросс - классика, 26.09.2021. Протокол результатов.",
 "classes":[
 {"name":"МУЖ","results":[
 {"last":"БИБИЧ","first":"ПАВЕЛ","team":"\"31КП\"-СЕСТРОРЕЦК","bib":"126","status":"OK","place":1,"time":1183},

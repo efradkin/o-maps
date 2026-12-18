@@ -5,7 +5,7 @@
 "date":"2020-11-28",
 "name":"White Nights middle, 2 этап",
 "split":[
-{"date":"2020-11-28","source":"http://o-site.spb.ru/_races/2020WN/201128_split.htm","local":"o-site.spb.ru/_races/2020WN/201128_split.htm","date_from":"запись","sha256":"f568b1bf5c9e6881","parser":"sfr","converter":2,"software":"SFR","title":"White Nights middle #1. middle, 19:05:58 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2020-11-28","source":"http://o-site.spb.ru/_races/2020WN/201128_split.htm","local":"o-site.spb.ru/_races/2020WN/201128_split.htm","date_from":"запись","sha256":"f568b1bf5c9e6881","parser":"sfr","converter":3,"software":"SFR","title":"White Nights middle #1. middle, 19:05:58 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[38,39,35,40,41,42,43,44,34,32,45,33,46,47,48,49,50,51,52,53,54,31,55,37,36,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ Горбатенковы","bib":"214","status":"OK","place":1,"time":2467,"splits":[35,142,243,544,586,633,715,792,941,1048,1094,1173,1247,1344,1465,1577,1654,1731,1797,2039,2055,2131,2193,2323,2411,2460]},

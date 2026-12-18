@@ -5,7 +5,7 @@
 "date":"2010-03-14",
 "name":"Снежная Тропа, 2 этап",
 "split":[
-{"date":"2010-03-14","source":"https://o-site.spb.ru/_races/100315/100314_split.htm","local":"o-site.spb.ru/_races/100315/100314_split.htm","date_from":"запись","sha256":"45c4f88781afe5c2","parser":"sfr","converter":2,"software":"SFR","title":"Снежная тропа 2010 2 этап. , 14.03.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-03-14","source":"https://o-site.spb.ru/_races/100315/100314_split.htm","local":"o-site.spb.ru/_races/100315/100314_split.htm","date_from":"запись","sha256":"45c4f88781afe5c2","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа 2010 2 этап. , 14.03.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ЛУКАШЕВИЧ","first":"АНТОН","team":"03 Веста-Приозерск","bib":"315","status":"OK","time":1450,"punches":[[34,540],[44,914],[37,1151],[100,1430]]},

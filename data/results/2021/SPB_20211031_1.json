@@ -5,7 +5,7 @@
 "date":"2021-10-31",
 "name":"Перспектива индивидуальная тренировка",
 "split":[
-{"date":"2021-10-31","source":"https://o-site.spb.ru/_races/211031P/211031_split.htm","local":"o-site.spb.ru/_races/211031P/211031_split.htm","date_from":"запись","sha256":"388bd484b2ed40c5","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива 2. , 13:22:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
+{"date":"2021-10-31","source":"https://o-site.spb.ru/_races/211031P/211031_split.htm","local":"o-site.spb.ru/_races/211031P/211031_split.htm","date_from":"запись","sha256":"388bd484b2ed40c5","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива 2. , 13:22:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
 "classes":[
 {"name":"MA","controls":[32,40,50,42,35,38,37,36,39,41,33,46,47,34,44,43,31,49,48,31],"results":[
 {"name":"ЛАХМАНОВ АЛЕКСЕЙ","year":1984,"team":"Ижора ДТДиМ Колпино","bib":"142","status":"OK","place":1,"time":2674,"splits":[304,466,554,620,786,869,997,1041,1167,1432,1653,1798,1871,1960,1996,2206,2339,2444,2505,2574]},
@@ -108,7 +108,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-10-31","source":"https://o-site.spb.ru/_races/211031P/211031_res.htm","local":"o-site.spb.ru/_races/211031P/211031_res.htm","date_from":"запись","sha256":"936334ab6411cdc7","parser":"sfr","converter":2,"software":"SFR","title":"Перспектива 2. , 13:22:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
+{"date":"2021-10-31","source":"https://o-site.spb.ru/_races/211031P/211031_res.htm","local":"o-site.spb.ru/_races/211031P/211031_res.htm","date_from":"запись","sha256":"936334ab6411cdc7","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива 2. , 13:22:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD ЖA ЖB ЖC ЖD MA",
 "classes":[
 {"name":"MA","results":[
 {"name":"ЛАХМАНОВ АЛЕКСЕЙ","year":1984,"team":"Ижора ДТДиМ Колпино","bib":"142","status":"OK","place":1,"time":2674},

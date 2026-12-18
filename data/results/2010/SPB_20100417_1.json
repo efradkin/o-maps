@@ -6,7 +6,7 @@
 "endDate":"2010-04-18",
 "name":"Сосновоборские дюны",
 "split":[
-{"date":"2010-04-17","source":"https://o-site.spb.ru/_races/100417_sb/100417_split.zip","local":"o-site.spb.ru/_races/100417_sb/100417_split.zip.unpacked/100417_split.htm","date_from":"имя файла","sha256":"88ab8afb5fd606da","parser":"sfr","converter":2,"software":"SFR","title":"\"Сосновоборсике Дюны\". спринт, 17.04.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-04-17","source":"https://o-site.spb.ru/_races/100417_sb/100417_split.zip","local":"o-site.spb.ru/_races/100417_sb/100417_split.zip.unpacked/100417_split.htm","date_from":"имя файла","sha256":"88ab8afb5fd606da","parser":"sfr","converter":3,"software":"SFR","title":"\"Сосновоборсике Дюны\". спринт, 17.04.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,36,41,39,35,33,100],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"NORD WEST","bib":"13","status":"OK","place":1,"time":1190,"splits":[74,252,487,570,901,1003,1107]},
@@ -480,7 +480,7 @@
 {"last":"МОСОКИН","first":"ВЛАДИМИР","team":"Балтийский Берег ЛЛ","bib":"127","status":"MP","splits":[102,341,641,698,842,null,1320,1457,1598]}
 ]}
 ]},
-{"date":"2010-04-18","source":"https://o-site.spb.ru/_races/100417_sb/100418_split.htm","local":"o-site.spb.ru/_races/100417_sb/100418_split.htm","date_from":"имя файла","sha256":"f158f2f68fbc6d29","parser":"sfr","converter":2,"software":"SFR","title":"\"Сосновоборсике Дюны\". классика, 18.04.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-04-18","source":"https://o-site.spb.ru/_races/100417_sb/100418_split.htm","local":"o-site.spb.ru/_races/100417_sb/100418_split.htm","date_from":"имя файла","sha256":"f158f2f68fbc6d29","parser":"sfr","converter":3,"software":"SFR","title":"\"Сосновоборсике Дюны\". классика, 18.04.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[50,36,39,42,44,34,33,90],"results":[
 {"last":"БОЙЦОВ","first":"РОМАН","team":"NORD WEST","bib":"12","status":"OK","place":1,"time":1076,"splits":[173,253,333,528,618,709,805,1022]},
@@ -1105,7 +1105,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-04-17","source":"https://o-site.spb.ru/_races/100417_sb/100417_res.htm","local":"o-site.spb.ru/_races/100417_sb/100417_res.htm","date_from":"имя файла","sha256":"7fa52935c79db1bf","parser":"sfr","converter":2,"software":"SFR","title":"\"Сосновоборсике Дюны\". спринт, 17.04.2010. Протокол результатов.",
+{"date":"2010-04-17","source":"https://o-site.spb.ru/_races/100417_sb/100417_res.htm","local":"o-site.spb.ru/_races/100417_sb/100417_res.htm","date_from":"имя файла","sha256":"7fa52935c79db1bf","parser":"sfr","converter":3,"software":"SFR","title":"\"Сосновоборсике Дюны\". спринт, 17.04.2010. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","year":2000,"team":"NORD WEST","bib":"13","rank":"1ю","status":"OK","place":1,"time":1190},
@@ -1579,7 +1579,7 @@
 {"last":"МОСОКИН","first":"ВЛАДИМИР","team":"Балтийский Берег ЛЛ","bib":"127","status":"MP"}
 ]}
 ]},
-{"date":"2010-04-18","source":"https://o-site.spb.ru/_races/100417_sb/100418_res.htm","local":"o-site.spb.ru/_races/100417_sb/100418_res.htm","date_from":"имя файла","sha256":"4b95a92471f39063","parser":"sfr","converter":2,"software":"SFR","title":"\"Сосновоборсике Дюны\". классика, 18.04.2010. Протокол результатов.",
+{"date":"2010-04-18","source":"https://o-site.spb.ru/_races/100417_sb/100418_res.htm","local":"o-site.spb.ru/_races/100417_sb/100418_res.htm","date_from":"имя файла","sha256":"4b95a92471f39063","parser":"sfr","converter":3,"software":"SFR","title":"\"Сосновоборсике Дюны\". классика, 18.04.2010. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БОЙЦОВ","first":"РОМАН","year":2000,"team":"NORD WEST","bib":"12","rank":"1ю","status":"OK","place":1,"time":1076},

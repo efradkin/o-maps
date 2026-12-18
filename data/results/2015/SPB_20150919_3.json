@@ -5,7 +5,7 @@
 "date":"2015-09-19",
 "name":"BikeAdventure",
 "split":[
-{"date":"2015-09-19","source":"https://www.bikeadventure.ru/upload/files/arhiv-2015-2/bal2015_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2015-2/bal2015_s.htm","date_from":"запись","sha256":"5084077e8c947858","parser":"sfr","converter":2,"software":"SFR","title":"BikeAdventureLite, 21.09.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-09-19","source":"https://www.bikeadventure.ru/upload/files/arhiv-2015-2/bal2015_s.htm","local":"bikeadventure.ru/upload/files/arhiv-2015-2/bal2015_s.htm","date_from":"запись","sha256":"5084077e8c947858","parser":"sfr","converter":3,"software":"SFR","title":"BikeAdventureLite, 21.09.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М","results":[
 {"last":"Мельников","first":"Олег","bib":"875","status":"OK","place":1,"time":15468,"punches":[[31,311],[43,711],[61,1081],[41,1799],[81,2438],[91,4099],[51,5085],[70,5568],[80,6177],[40,7412],[60,7992],[35,8918],[53,9311],[63,9555],[50,9834],[71,10412],[90,11323],[62,12140],[52,12676],[82,13356],[72,13866],[33,14279],[42,14683],[34,15054],[32,15340]]},

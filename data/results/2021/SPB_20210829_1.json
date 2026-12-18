@@ -5,7 +5,7 @@
 "date":"2021-08-29",
 "name":"Яркий Кубок, приз газеты «Всеволожские вести»",
 "split":[
-{"date":"2021-08-29","source":"https://o-site.spb.ru/_races/2021YC/210829_split.htm","local":"o-site.spb.ru/_races/2021YC/210829_split.htm","date_from":"запись","sha256":"4e2bc3a95ec716df","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок - 1, приз газеты \"Всеволожские Вести\". средняя, 29.08.2021. СПЛИТЫ.",
+{"date":"2021-08-29","source":"https://o-site.spb.ru/_races/2021YC/210829_split.htm","local":"o-site.spb.ru/_races/2021YC/210829_split.htm","date_from":"запись","sha256":"4e2bc3a95ec716df","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 1, приз газеты \"Всеволожские Вести\". средняя, 29.08.2021. СПЛИТЫ.",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"name":"Кононова Варвара","year":2011,"team":"СДЮСШОР Балт.Берег","bib":"635","rank":"2ю","status":"OK","place":1,"time":2260,"splits":[117,252,469,634,1565,1945,2250]},

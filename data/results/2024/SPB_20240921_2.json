@@ -5,7 +5,7 @@
 "date":"2024-09-21",
 "name":"Золотые кольца",
 "split":[
-{"date":"2024-09-21","source":"https://o-site.spb.ru/_races/240921/240921_split.htm","local":"o-site.spb.ru/_races/240921/240921_split.htm","date_from":"запись","sha256":"d5bee1563ec7e681","parser":"sfr","converter":2,"software":"SFR","title":"Золотые Кольца 2024, Командный выбор, 21.09.2024, Гарболово.",
+{"date":"2024-09-21","source":"https://o-site.spb.ru/_races/240921/240921_split.htm","local":"o-site.spb.ru/_races/240921/240921_split.htm","date_from":"запись","sha256":"d5bee1563ec7e681","parser":"sfr","converter":3,"software":"SFR","title":"Золотые Кольца 2024, Командный выбор, 21.09.2024, Гарболово.",
 "classes":[
 {"name":"A60","results":[
 {"name":"Малетин Глеб","year":1994,"team":"Будущие чемпионы","bib":"202","status":"OK","time":2612,"punches":[[92,569],[93,904],[87,1064],[85,1442],[84,1540],[83,1768],[82,1885],[79,2319],[78,2531]]},

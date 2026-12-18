@@ -5,7 +5,7 @@
 "date":"2011-12-04",
 "name":"День Выборов от клуба Белые Ночи",
 "split":[
-{"date":"2011-12-04","source":"https://o-site.spb.ru/_races/111204/111204_split.htm","local":"o-site.spb.ru/_races/111204/111204_split.htm","date_from":"запись","sha256":"9ffc630444dbc2ef","parser":"sfr","converter":2,"software":"SFR","title":"День выборов 2011. Классическая дистанция, 04.12.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-12-04","source":"https://o-site.spb.ru/_races/111204/111204_split.htm","local":"o-site.spb.ru/_races/111204/111204_split.htm","date_from":"запись","sha256":"9ffc630444dbc2ef","parser":"sfr","converter":3,"software":"SFR","title":"День выборов 2011. Классическая дистанция, 04.12.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МA","controls":[41,32,39,59,43,44,58,57,56,55,53,52,51,50,46,47,48,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"лично","bib":"112","status":"OK","place":1,"time":2713,"splits":[134,193,393,580,720,812,1190,1358,1472,1559,1870,1988,2088,2232,2438,2546,2649,2689]},
@@ -402,7 +402,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-12-04","source":"https://o-site.spb.ru/_races/111204/111204_res.htm","local":"o-site.spb.ru/_races/111204/111204_res.htm","date_from":"запись","sha256":"17f3dbe6f7bd4770","parser":"sfr","converter":2,"software":"SFR","title":"День выборов 2011. Классическая дистанция, 04.12.2011. Протокол результатов.",
+{"date":"2011-12-04","source":"https://o-site.spb.ru/_races/111204/111204_res.htm","local":"o-site.spb.ru/_races/111204/111204_res.htm","date_from":"запись","sha256":"17f3dbe6f7bd4770","parser":"sfr","converter":3,"software":"SFR","title":"День выборов 2011. Классическая дистанция, 04.12.2011. Протокол результатов.",
 "classes":[
 {"name":"МA","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"лично","bib":"112","status":"OK","place":1,"time":2713},

@@ -5,7 +5,7 @@
 "date":"2015-12-05",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2015-12-05","source":"https://o-site.spb.ru/_races/151205/151205_split.htm","local":"o-site.spb.ru/_races/151205/151205_split.htm","date_from":"запись","sha256":"298e483ca587d5f5","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 05.12.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-12-05","source":"https://o-site.spb.ru/_races/151205/151205_split.htm","local":"o-site.spb.ru/_races/151205/151205_split.htm","date_from":"запись","sha256":"298e483ca587d5f5","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 05.12.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[33,34,37,36,46,40,49,43,100],"results":[
 {"last":"НОВИКОВ","first":"ПАВЕЛ","team":"Orient NESW","bib":"200","status":"OK","place":1,"time":2440,"splits":[149,845,918,1258,1327,1561,2052,2242,2429]},
@@ -237,7 +237,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-12-05","source":"https://o-site.spb.ru/_races/151205/151205_res.htm","local":"o-site.spb.ru/_races/151205/151205_res.htm","date_from":"запись","sha256":"002ea6021378cb48","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 05.12.2015. Протокол результатов.",
+{"date":"2015-12-05","source":"https://o-site.spb.ru/_races/151205/151205_res.htm","local":"o-site.spb.ru/_races/151205/151205_res.htm","date_from":"запись","sha256":"002ea6021378cb48","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Трен.дистанция, 05.12.2015. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"НОВИКОВ","first":"ПАВЕЛ","year":1992,"team":"Orient, NESW","bib":"200","rank":"кмс","status":"OK","place":1,"time":2440},

@@ -5,7 +5,7 @@
 "date":"2013-04-14",
 "name":"Ориентир-3 Подснежник",
 "split":[
-{"date":"2013-04-14","source":"http://o-site.spb.ru/_races/130331_OR/130414_split.htm","local":"o-site.spb.ru/_races/130331_OR/130414_split.htm","date_from":"запись","sha256":"5141693235c7427d","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"Подснежник\". Средняя дистанция, 14.04.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-04-14","source":"http://o-site.spb.ru/_races/130331_OR/130414_split.htm","local":"o-site.spb.ru/_races/130331_OR/130414_split.htm","date_from":"запись","sha256":"5141693235c7427d","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"Подснежник\". Средняя дистанция, 14.04.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,35,34,40,42,43,44,45,47,48,49,50,51,52,54,55,56,57,58,59],"results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"СЕВЕРНЫЙ ВЕТЕР","bib":"262","status":"OK","place":1,"time":1518,"splits":[85,123,204,277,344,442,513,590,672,712,730,751,803,875,914,1061,1182,1241,1289,1398,1433,1503]},
@@ -246,7 +246,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-04-14","source":"http://o-site.spb.ru/_races/130331_OR/130414_res.htm","local":"o-site.spb.ru/_races/130331_OR/130414_res.htm","date_from":"запись","sha256":"3b433bc075b20ad0","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"Подснежник\". Средняя дистанция, 14.04.2013. Протокол результатов.",
+{"date":"2013-04-14","source":"http://o-site.spb.ru/_races/130331_OR/130414_res.htm","local":"o-site.spb.ru/_races/130331_OR/130414_res.htm","date_from":"запись","sha256":"3b433bc075b20ad0","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"Подснежник\". Средняя дистанция, 14.04.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","year":1991,"team":"СЕВЕРНЫЙ ВЕТЕР","bib":"262","rank":"мс","status":"OK","place":1,"time":1518},

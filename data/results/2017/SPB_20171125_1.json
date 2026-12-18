@@ -5,7 +5,7 @@
 "date":"2017-11-25",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2017-11-25","source":"https://o-site.spb.ru/_races/2017_Orientir/171125_split.htm","local":"o-site.spb.ru/_races/2017_Orientir/171125_split.htm","date_from":"запись","sha256":"4e77bd2f67ac00ae","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-11-25","source":"https://o-site.spb.ru/_races/2017_Orientir/171125_split.htm","local":"o-site.spb.ru/_races/2017_Orientir/171125_split.htm","date_from":"запись","sha256":"4e77bd2f67ac00ae","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[51,42,43,54,35,46,47,44,57,39,50,56,62,48,59,100],"results":[
 {"last":"БАГРЕЦОВ","first":"СЕМЕН","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"151","status":"OK","place":1,"time":2370,"splits":[62,139,194,256,337,420,585,896,1186,1700,1799,2008,2155,2235,2326,2361]},
@@ -302,7 +302,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-11-25","source":"https://o-site.spb.ru/_races/2017_Orientir/171125_res.htm","local":"o-site.spb.ru/_races/2017_Orientir/171125_res.htm","date_from":"запись","sha256":"da577b9f221f1849","parser":"sfr","converter":2,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2017. Протокол результатов.",
+{"date":"2017-11-25","source":"https://o-site.spb.ru/_races/2017_Orientir/171125_res.htm","local":"o-site.spb.ru/_races/2017_Orientir/171125_res.htm","date_from":"запись","sha256":"da577b9f221f1849","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"БАГРЕЦОВ","first":"СЕМЕН","year":1995,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"151","rank":"кмс","status":"OK","place":1,"time":2370},

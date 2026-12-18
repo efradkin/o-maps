@@ -5,7 +5,7 @@
 "date":"2021-04-17",
 "name":"Кубок Белых Ночей, 12 этап",
 "split":[
-{"date":"2021-04-17","source":"http://o-site.spb.ru/_races/2021BN/210417_split.htm","local":"o-site.spb.ru/_races/2021BN/210417_split.htm","date_from":"запись","sha256":"08ba2cc009c8bb27","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 12 этап. классика, 15:21:36 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2021-04-17","source":"http://o-site.spb.ru/_races/2021BN/210417_split.htm","local":"o-site.spb.ru/_races/2021BN/210417_split.htm","date_from":"запись","sha256":"08ba2cc009c8bb27","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 12 этап. классика, 15:21:36 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[39,40,32,37,41,42,43,44,54,45,46,47,55,33,50,51,52,48,49,53,38,34,35,36,100],"results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","bib":"300","status":"OK","place":1,"time":2631,"splits":[66,138,192,292,370,452,535,771,850,914,989,1083,1212,1280,1420,1585,1680,1779,1857,2003,2102,2174,2318,2481,2618]},

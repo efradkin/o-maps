@@ -5,7 +5,7 @@
 "date":"2016-05-08",
 "name":"Яркий Кубок 2016, 2 этап",
 "split":[
-{"date":"2016-05-08","source":"http://www.o-site.spb.ru/_races/2016YC/160508_split.htm","local":"o-site.spb.ru/_races/2016YC/160508_split.htm","date_from":"запись","sha256":"55d422ff904fe5f8","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. 2 этап, 08.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-08","source":"http://www.o-site.spb.ru/_races/2016YC/160508_split.htm","local":"o-site.spb.ru/_races/2016YC/160508_split.htm","date_from":"запись","sha256":"55d422ff904fe5f8","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 2 этап, 08.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,34,36,41,37,38,39,35,100],"results":[
 {"last":"Канаева","first":"Анна","team":"Веста","bib":"478","status":"OK","place":1,"time":3470,"splits":[213,493,996,1151,1540,2070,2267,3278,3456]},

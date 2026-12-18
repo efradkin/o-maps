@@ -5,7 +5,7 @@
 "date":"2013-10-26",
 "name":"Петербургская осень - Открытое первенство КСО Азимут",
 "split":[
-{"date":"2013-10-26","source":"https://o-site.spb.ru/_races/131026_Az/131026_split.htm","local":"o-site.spb.ru/_races/131026_Az/131026_split.htm","date_from":"запись","sha256":"3ecb378d79f84e77","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень - Открытое п-во КСО Азимут. Классика50, 26.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-26","source":"https://o-site.spb.ru/_races/131026_Az/131026_split.htm","local":"o-site.spb.ru/_races/131026_Az/131026_split.htm","date_from":"запись","sha256":"3ecb378d79f84e77","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень - Открытое п-во КСО Азимут. Классика50, 26.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[57,39,31,48,43,50,46,44,60,47,36,52,53,54,32,40,56,55,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"119","status":"OK","place":1,"time":3670,"splits":[234,429,788,1165,1412,1507,1618,1837,1943,2056,2280,2436,2550,2842,3035,3201,3279,3459,3650]},
@@ -272,7 +272,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-10-26","source":"https://o-site.spb.ru/_races/131026_Az/131026_res.htm","local":"o-site.spb.ru/_races/131026_Az/131026_res.htm","date_from":"запись","sha256":"77f0341cc1d10780","parser":"sfr","converter":2,"software":"SFR","title":"Петербургская осень - Открытое п-во КСО Азимут. Классика50, 26.10.2013. Протокол результатов.",
+{"date":"2013-10-26","source":"https://o-site.spb.ru/_races/131026_Az/131026_res.htm","local":"o-site.spb.ru/_races/131026_Az/131026_res.htm","date_from":"запись","sha256":"77f0341cc1d10780","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень - Открытое п-во КСО Азимут. Классика50, 26.10.2013. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","year":1992,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"119","rank":"мс","status":"OK","place":1,"time":3670},

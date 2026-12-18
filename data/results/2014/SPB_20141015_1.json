@@ -5,7 +5,7 @@
 "date":"2014-10-15",
 "name":"Спортивное ориентирование - в школу, (Выборгский р-н)",
 "split":[
-{"date":"2014-10-15","source":"https://o-site.spb.ru/_races/141015/141015_split.htm","local":"o-site.spb.ru/_races/141015/141015_split.htm","date_from":"запись","sha256":"fbab193d37939d8d","parser":"sfr","converter":2,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт25 код 0830011511Я, 15.10.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-10-15","source":"https://o-site.spb.ru/_races/141015/141015_split.htm","local":"o-site.spb.ru/_races/141015/141015_split.htm","date_from":"запись","sha256":"fbab193d37939d8d","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт25 код 0830011511Я, 15.10.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,43,40,31,39,33,34,100],"results":[
 {"last":"ЕЛКИН","first":"ЯКОВ","team":"ШСК Юный десантник","bib":"577","status":"OK","place":1,"time":342,"splits":[24,108,156,177,220,267,311,333]},

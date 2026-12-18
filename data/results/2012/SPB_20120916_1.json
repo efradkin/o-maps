@@ -5,7 +5,7 @@
 "date":"2012-09-16",
 "name":"Открытое п-во КСО Азимут",
 "split":[
-{"date":"2012-09-16","source":"https://o-site.spb.ru/_races/120916_Az/120916_split.htm","local":"o-site.spb.ru/_races/120916_Az/120916_split.htm","date_from":"запись","sha256":"8a75ba5d9d0a0e4a","parser":"sfr","converter":2,"software":"SFR","title":"Открытое п-во КСО Азимут. Классика50, 16.09.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-09-16","source":"https://o-site.spb.ru/_races/120916_Az/120916_split.htm","local":"o-site.spb.ru/_races/120916_Az/120916_split.htm","date_from":"запись","sha256":"8a75ba5d9d0a0e4a","parser":"sfr","converter":3,"software":"SFR","title":"Открытое п-во КСО Азимут. Классика50, 16.09.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52],"results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"Яркий мир","bib":"122","status":"OK","place":1,"time":3374,"splits":[83,262,428,596,703,867,991,1245,1401,1477,1683,1853,2044,2209,2387,2529,2700,2799,2899,3027,3185,3309]},
@@ -443,7 +443,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-09-16","source":"https://o-site.spb.ru/_races/120916_Az/120916_res.htm","local":"o-site.spb.ru/_races/120916_Az/120916_res.htm","date_from":"запись","sha256":"6e9b1db43a3ee0ba","parser":"sfr","converter":2,"software":"SFR","title":"Открытое п-во КСО Азимут. Классика50, 16.09.2012. Протокол результатов.",
+{"date":"2012-09-16","source":"https://o-site.spb.ru/_races/120916_Az/120916_res.htm","local":"o-site.spb.ru/_races/120916_Az/120916_res.htm","date_from":"запись","sha256":"6e9b1db43a3ee0ba","parser":"sfr","converter":3,"software":"SFR","title":"Открытое п-во КСО Азимут. Классика50, 16.09.2012. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","year":1970,"team":"Яркий мир","bib":"122","rank":"мс","status":"OK","place":1,"time":3374},

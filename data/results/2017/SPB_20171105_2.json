@@ -5,7 +5,7 @@
 "date":"2017-11-05",
 "name":"Старт памяти 7 ноября",
 "split":[
-{"date":"2017-11-05","source":"https://o-site.spb.ru/_races/171107/171105_split2.htm","local":"o-site.spb.ru/_races/171107/171105_split2.htm","date_from":"запись","sha256":"53fd4e380d79c193","parser":"sfr","converter":2,"software":"SFR","title":"Памяти 7го ноября. г.Всеволожск, 05.11.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-11-05","source":"https://o-site.spb.ru/_races/171107/171105_split2.htm","local":"o-site.spb.ru/_races/171107/171105_split2.htm","date_from":"запись","sha256":"53fd4e380d79c193","parser":"sfr","converter":3,"software":"SFR","title":"Памяти 7го ноября. г.Всеволожск, 05.11.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"D - Ж","results":[
 {"last":"Вахитова","first":"Анна","team":"СДЮСШОР Экран","bib":"126","status":"OK","place":1,"time":2591,"punches":[[19,312],[65,412],[18,571],[26,696],[17,762],[16,823],[50,917],[13,1031],[11,1165],[8,1210],[10,1293],[7,1560],[25,1620],[6,1776],[15,1878],[3,1933],[64,2055],[2,2172],[28,2256],[27,2344],[58,2388],[54,2463],[100,2573]]},
@@ -72,7 +72,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-11-05","source":"https://o-site.spb.ru/_races/171107/171105_res2.htm","local":"o-site.spb.ru/_races/171107/171105_res2.htm","date_from":"запись","sha256":"98fc4b497be4d0e5","parser":"sfr","converter":2,"software":"SFR","title":"Памяти 7го ноября. г.Всеволожск, 05.11.2017. Протокол результатов.",
+{"date":"2017-11-05","source":"https://o-site.spb.ru/_races/171107/171105_res2.htm","local":"o-site.spb.ru/_races/171107/171105_res2.htm","date_from":"запись","sha256":"98fc4b497be4d0e5","parser":"sfr","converter":3,"software":"SFR","title":"Памяти 7го ноября. г.Всеволожск, 05.11.2017. Протокол результатов.",
 "classes":[
 {"name":"D - Ж","results":[
 {"last":"Вахитова","first":"Анна","team":"СДЮСШОР Экран","bib":"126","status":"OK","place":1,"time":2591},

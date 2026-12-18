@@ -5,7 +5,7 @@
 "date":"2020-09-20",
 "name":"Кубок Белых Ночей 2020/21, 1 этап",
 "split":[
-{"date":"2020-09-20","source":"http://o-site.spb.ru/_races/2021BN/200920_split.htm","local":"o-site.spb.ru/_races/2021BN/200920_split.htm","date_from":"запись","sha256":"76a45778db9e9cb9","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. классика, 22:56:16 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2020-09-20","source":"http://o-site.spb.ru/_races/2021BN/200920_split.htm","local":"o-site.spb.ru/_races/2021BN/200920_split.htm","date_from":"запись","sha256":"76a45778db9e9cb9","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. классика, 22:56:16 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[42,39,54,33,43,53,45,50,48,46,55,51,56,52,44,32,38,37,34,41,36,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ","bib":"162","status":"OK","place":1,"time":2965,"splits":[137,333,391,563,807,910,1144,1343,1509,1611,1752,1964,2069,2150,2251,2330,2464,2536,2670,2813,2880,2956]},
@@ -355,7 +355,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-09-20","source":"http://o-site.spb.ru/_races/2021BN/200920_res.htm","local":"o-site.spb.ru/_races/2021BN/200920_res.htm","date_from":"запись","sha256":"d92426acf225e9eb","parser":"sfr","converter":2,"software":"SFR","title":"Кубок Белых Ночей. классика, 22:56:16 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2020-09-20","source":"http://o-site.spb.ru/_races/2021BN/200920_res.htm","local":"o-site.spb.ru/_races/2021BN/200920_res.htm","date_from":"запись","sha256":"d92426acf225e9eb","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. классика, 22:56:16 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ","bib":"162","status":"OK","place":1,"time":2965},

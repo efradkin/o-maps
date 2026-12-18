@@ -5,7 +5,7 @@
 "date":"2015-10-18",
 "name":"Соревнования памяти Димы Лисового",
 "split":[
-{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018_S/151018_split.htm","local":"o-site.spb.ru/_races/151018_S/151018_split.htm","date_from":"запись","sha256":"6016d38e611554d1","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Лисоового. Спринт, 18.10.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018_S/151018_split.htm","local":"o-site.spb.ru/_races/151018_S/151018_split.htm","date_from":"запись","sha256":"6016d38e611554d1","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Лисоового. Спринт, 18.10.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41],"results":[
 {"last":"ГОРЕВ","first":"ДАНИИЛ","team":"МУРАВЕЙНИК","bib":"793","status":"OK","place":1,"time":580,"splits":[20,61,111,178,214,240,304,350,454,507,530]},
@@ -121,7 +121,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018_S/151018_res.htm","local":"o-site.spb.ru/_races/151018_S/151018_res.htm","date_from":"запись","sha256":"f874a862eede5078","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Лисоового. Спринт, 18.10.2015. Протокол результатов.",
+{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018_S/151018_res.htm","local":"o-site.spb.ru/_races/151018_S/151018_res.htm","date_from":"запись","sha256":"f874a862eede5078","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Лисоового. Спринт, 18.10.2015. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГОРЕВ","first":"ДАНИИЛ","year":1995,"team":"МУРАВЕЙНИК","bib":"793","status":"OK","place":1,"time":580},

@@ -5,7 +5,7 @@
 "date":"2017-09-26",
 "name":"Weekly Orient, 1 этап",
 "split":[
-{"date":"2017-09-26","source":"http://o-site.spb.ru/_races/2017_W_Or/170926_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/170926_split.htm","date_from":"запись","sha256":"6c712863f8b8e74b","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient 1 этап. классика, 8:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ ЖА ЖС МА",
+{"date":"2017-09-26","source":"http://o-site.spb.ru/_races/2017_W_Or/170926_split.htm","local":"o-site.spb.ru/_races/2017_W_Or/170926_split.htm","date_from":"запись","sha256":"6c712863f8b8e74b","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient 1 этап. классика, 8:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ ЖА ЖС МА",
 "classes":[
 {"name":"МА","controls":[31,37,39,49,32,34,35,36,42,41,38,50,44,40,46,39,48,43,37,45,49,100],"results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"СПБПУ Петра Великого","bib":"119","status":"OK","place":1,"time":2646,"splits":[235,353,460,590,656,780,null,1126,1357,1450,1631,1717,1802,1907,1993,2051,2103,2190,2326,2478,2542,2637]},
@@ -31,7 +31,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-09-26","source":"http://o-site.spb.ru/_races/2017_W_Or/170926_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/170926_res.htm","date_from":"запись","sha256":"da542ef20853ac25","parser":"sfr","converter":2,"software":"SFR","title":"Weekly Orient 1 этап. классика, 8:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ ЖА ЖС МА",
+{"date":"2017-09-26","source":"http://o-site.spb.ru/_races/2017_W_Or/170926_res.htm","local":"o-site.spb.ru/_races/2017_W_Or/170926_res.htm","date_from":"запись","sha256":"da542ef20853ac25","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient 1 этап. классика, 8:20 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ ЖА ЖС МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"СПБПУ Петра Великого","bib":"119","status":"OK","place":1,"time":2646},

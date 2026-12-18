@@ -5,7 +5,7 @@
 "date":"2012-05-13",
 "name":"Памяти друзей",
 "split":[
-{"date":"2012-05-13","source":"https://o-site.spb.ru/_races/120513_Az/120513_split.htm","local":"o-site.spb.ru/_races/120513_Az/120513_split.htm","date_from":"запись","sha256":"8108b397497be5e2","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Классика40, 13.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-13","source":"https://o-site.spb.ru/_races/120513_Az/120513_split.htm","local":"o-site.spb.ru/_races/120513_Az/120513_split.htm","date_from":"запись","sha256":"8108b397497be5e2","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Классика40, 13.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,44,37,38,43,39,47,45,46,40,44,41,42,56,100],"results":[
 {"last":"ПАЛАДИЕВ","first":"ЕВГЕНИЙ","team":"NORD WEST","bib":"119","status":"OK","place":1,"time":2626,"splits":[92,277,485,609,724,845,1041,1195,1408,1507,1607,1703,1789,2017,2145,2224,2371,2510,2588,2610]},
@@ -427,7 +427,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-05-13","source":"https://o-site.spb.ru/_races/120513_Az/120513_res.htm","local":"o-site.spb.ru/_races/120513_Az/120513_res.htm","date_from":"запись","sha256":"85ee8434d4891146","parser":"sfr","converter":2,"software":"SFR","title":"Памяти друзей. Классика40, 13.05.2012. Протокол результатов.",
+{"date":"2012-05-13","source":"https://o-site.spb.ru/_races/120513_Az/120513_res.htm","local":"o-site.spb.ru/_races/120513_Az/120513_res.htm","date_from":"запись","sha256":"85ee8434d4891146","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей. Классика40, 13.05.2012. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ПАЛАДИЕВ","first":"ЕВГЕНИЙ","year":1987,"team":"NORD WEST","bib":"119","rank":"мс","status":"OK","place":1,"time":2626},

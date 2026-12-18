@@ -5,7 +5,7 @@
 "date":"2015-05-30",
 "name":"Весенний марш-бросок",
 "res":[
-{"date":"2015-05-30","source":"https://kandid.ru/?p=5_2015","local":"kandid.ru/index_p-5_2015.html","date_from":"запись","sha256":"041a341f90aafe2e","parser":"sfr","converter":2,"software":"SFR","title":"Весенний Марш-Бросок 2015.",
+{"date":"2015-05-30","source":"https://kandid.ru/?p=5_2015","local":"kandid.ru/index_p-5_2015.html","date_from":"запись","sha256":"041a341f90aafe2e","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 2015.",
 "classes":[
 {"name":"M","results":[
 {"last":"ТАМПЕЛЬ","first":"АНТОН","team":"Мокрый Праздник","bib":"677","status":"OK","place":1,"time":35821},

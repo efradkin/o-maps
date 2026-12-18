@@ -5,7 +5,7 @@
 "date":"2021-10-31",
 "name":"Кубок Белых Ночей #1",
 "split":[
-{"date":"2021-10-31","source":"http://o-site.spb.ru/_races/2022BN/211031_split.htm","local":"o-site.spb.ru/_races/2022BN/211031_split.htm","date_from":"запись","sha256":"f4a84adcf692a534","parser":"sfr","converter":2,"software":"SFR","title":"Кубок БН 1 этап. классика, 15:24:55 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2021-10-31","source":"http://o-site.spb.ru/_races/2022BN/211031_split.htm","local":"o-site.spb.ru/_races/2022BN/211031_split.htm","date_from":"запись","sha256":"f4a84adcf692a534","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 1 этап. классика, 15:24:55 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[38,33,39,40,41,32,42,43,44,35,45,46,47,49,50,51,52,53,54,56,48,100],"results":[
 {"name":"ПОПОВ ТЁМА","team":"TEMASPORT","bib":"263","status":"OK","place":1,"time":2998,"splits":[155,247,428,526,602,683,792,981,1051,1112,1235,1406,1568,1611,1998,2227,2425,2469,2629,2788,2886,2981]},

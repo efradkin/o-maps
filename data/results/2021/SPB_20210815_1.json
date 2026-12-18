@@ -5,7 +5,7 @@
 "date":"2021-08-15",
 "name":"Индивидуальная тренировка от клуба ИНГРИЯ",
 "split":[
-{"date":"2021-08-15","source":"https://o-site.spb.ru/_races/210815/210815_split.htm","local":"o-site.spb.ru/_races/210815/210815_split.htm","date_from":"запись","sha256":"593582b6dddf3286","parser":"sfr","converter":2,"software":"SFR","title":"inCUP 2021 1STAGE. Кросс-классика , 15.08.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-08-15","source":"https://o-site.spb.ru/_races/210815/210815_split.htm","local":"o-site.spb.ru/_races/210815/210815_split.htm","date_from":"запись","sha256":"593582b6dddf3286","parser":"sfr","converter":3,"software":"SFR","title":"inCUP 2021 1STAGE. Кросс-классика , 15.08.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"XL","controls":[31,32,34,33,35,46,36,37,38,47,39,40,41,42,43,44,100],"results":[
 {"name":"Новиков Павел","team":"Ориент-Заря","bib":"173","status":"OK","place":1,"time":2065,"splits":[126,233,475,707,828,894,940,1029,1162,1254,1366,1603,1712,1743,1795,1931,2046]},
@@ -110,7 +110,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-08-15","source":"https://o-site.spb.ru/_races/210815/210815_res.htm","local":"o-site.spb.ru/_races/210815/210815_res.htm","date_from":"запись","sha256":"80af1ece509e3ab5","parser":"sfr","converter":2,"software":"SFR","title":"inCUP 2021 1STAGE. Кросс-классика , 15.08.2021. Протокол результатов.",
+{"date":"2021-08-15","source":"https://o-site.spb.ru/_races/210815/210815_res.htm","local":"o-site.spb.ru/_races/210815/210815_res.htm","date_from":"запись","sha256":"80af1ece509e3ab5","parser":"sfr","converter":3,"software":"SFR","title":"inCUP 2021 1STAGE. Кросс-классика , 15.08.2021. Протокол результатов.",
 "classes":[
 {"name":"XL","results":[
 {"name":"Новиков Павел","team":"Ориент-Заря","bib":"173","status":"OK","place":1,"time":2065},

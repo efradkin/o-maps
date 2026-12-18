@@ -5,7 +5,7 @@
 "date":"2014-05-04",
 "name":"Яркий Кубок 2014, 3 этап",
 "split":[
-{"date":"2014-05-04","source":"http://www.o-site.spb.ru/_races/2014CupYM/140504_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140504_split.htm","date_from":"запись","sha256":"94dbee4cdb90d4bf","parser":"sfr","converter":2,"software":"SFR","title":"Яркий Кубок. 3-й этап, 04.05.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-05-04","source":"http://www.o-site.spb.ru/_races/2014CupYM/140504_split.htm","local":"o-site.spb.ru/_races/2014CupYM/140504_split.htm","date_from":"запись","sha256":"94dbee4cdb90d4bf","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 3-й этап, 04.05.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[102,105,104,106,56,107,100],"results":[
 {"last":"Гуленкова","first":"Софья","team":"ШСК-ВЕГА-шк-217","bib":"451","rank":"3ю","status":"OK","place":1,"time":1147,"splits":[94,279,622,718,970,1043,1133]},

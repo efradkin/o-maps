@@ -5,7 +5,7 @@
 "date":"2025-09-27",
 "name":"Памяти Димы Фатидинова",
 "split":[
-{"date":"2025-09-27","source":"https://o-site.spb.ru/_races/250927/250927_split.htm","local":"o-site.spb.ru/_races/250927/250927_split.htm","date_from":"запись","sha256":"1bff1c72e055432d","parser":"sfr","converter":2,"software":"SFR","title":"Памяти Димы Фатидинова. Кросс - классика (0830021811Я), SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2025-09-27","source":"https://o-site.spb.ru/_races/250927/250927_split.htm","local":"o-site.spb.ru/_races/250927/250927_split.htm","date_from":"запись","sha256":"1bff1c72e055432d","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Димы Фатидинова. Кросс - классика (0830021811Я), SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51],"results":[
 {"name":"Найдионова Антонина","year":1990,"team":"NORD WEST","bib":"6","status":"OK","place":1,"time":3400,"splits":[51,309,422,1047,1161,1223,1348,1564,1797,1835,1992,2173,2468,2550,2654,2796,2850,2957,3072,3168,3347]},
