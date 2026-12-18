@@ -194,6 +194,7 @@
 
     <script src="js/map-build.js?v=89"></script>
     <script src="js/main.js?v=98"></script>
+    <script src="js/start-participants.js?v=1"></script>
     <script>
         if ('VOLKOV_A' === START_NAME_PARAM) {
             location.href = 'volkov_av.html';
@@ -311,6 +312,10 @@
         if (eventsHtml && hasMapTiles && urlParams.get('tab') === 'maps') {
             activateMapsTab(); // ?tab=maps - сразу на карты (tab=calendar - и так по умолчанию)
         }
+        // Вкладка «Участники»: диаграмма посещаемости (js/start-participants.js).
+        if (starts[START_NAME_PARAM] && initStartParticipants(START_NAME_PARAM) && urlParams.get('tab') === 'participants') {
+            activateStartParticipantsTab();
+        }
         updateStartViewSwitch();
         // вкладку переключили - переключатель ведёт на неё же в подробном представлении
         document.addEventListener('shown.bs.tab', updateStartViewSwitch);
@@ -320,7 +325,8 @@
             if (!starts[START_NAME_PARAM]) {
                 return;
             }
-            const tab = document.getElementById('maps-tab').classList.contains('active') ? 'maps' : 'calendar';
+            const tab = document.getElementById('maps-tab').classList.contains('active') ? 'maps'
+                : document.getElementById('participants-tab')?.classList.contains('active') ? 'participants' : 'calendar';
             document.getElementById('start_view_switch').href =
                 'start-details.html?start=' + encodeURIComponent(START_NAME_PARAM) + '&tab=' + tab;
         }

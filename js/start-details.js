@@ -69,6 +69,8 @@ function updateStartViewSwitch() {
         href += '&tab=calendar';
     } else if (active?.id === 'maps-tab') {
         href += '&tab=maps';
+    } else if (active?.id === 'participants-tab') {
+        href += '&tab=participants';
     }
     document.getElementById('start_view_switch').href = href;
 }
@@ -285,6 +287,7 @@ function buildStartEventSection(evt, level, idx, children, idOf) {
     html += startDetailsLine('Организаторы', buildOwners(evt, true));
     html += startDetailsLine('Страница на O-Site', buildOSiteInfo(evt));
     html += startDetailsLine('Результаты', buildEventResults(evt));
+    html += startDetailsLine('Участники', buildEventParticipantsDetails(evt));
     html += startDetailsLine('Планирование дистанций', buildPlanners(evt, null, true));
     html += startDetailsLine('GPS-трансляция', buildGpsLinksForEvents([evt], 'o-gps.gif'));
     html += startDetailsLine('Фото и видео', buildEventReports(evt, false));
@@ -504,7 +507,8 @@ const START_DETAILS_TABS = {
     calendar: 'events-tab',
     maps: 'maps-tab',
     posters: 'posters-tab',
-    documents: 'docs-tab'
+    documents: 'docs-tab',
+    participants: 'participants-tab'
 };
 
 // Открыть вкладку из ?tab=, если она видна; иначе, если активная вкладка
@@ -579,6 +583,9 @@ renderStartPosters();
 renderStartDocs();
 if (!renderStartEvents()) {
     document.getElementById('events-tab-item').style.display = 'none';
+}
+if (startDetailsKnown) {
+    initStartParticipants(START_DETAILS_CODE); // вкладка «Участники» (js/start-participants.js)
 }
 activateInitialTab();
 updateStartViewSwitch();

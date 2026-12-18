@@ -3134,6 +3134,120 @@ function buildOneEventResult(r, title) {
     return buildLink(r, ` <img src="./images/${downloadIconExt(r)}-file.png" alt="${label}" title="${label}" class="sheet-icon" />`);
 }
 
+// --- Число участников: поля starters / finishers записи календаря ----------------
+// (ставит tools/convert_results.py). starters - сколько вышло на старт,
+// finishers - сколько с результатом (в зачёте и вне конкурса со временем).
+// Значение - число (один старт) или объект по стартам: {'2025-07-02': 212, ...},
+// при двух стартах в день {'2025-07-02 Пролог': 120, ...}, '?' - дата неизвестна.
+// Сайт ничего не пересчитывает, только складывает дни для краткой записи.
+
+const PARTICIPANTS_MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня',
+    'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+
+// Ключ старта -> подпись: '2025-07-02' -> '2 июля', '2025-07-02 Пролог' -> '2 июля, Пролог',
+// '?' -> 'дата неизвестна'. withYear - с годом ('2 июля 2025').
+function participantsKeyLabel(key, withYear) {
+    if (key === null || key === undefined || key === '') return '';
+    const m = /^(\d{4})-(\d{2})-(\d{2})\s*(.*)$/.exec(String(key));
+    if (!m) {
+        return String(key).trim() === '?' ? 'дата неизвестна' : String(key).replace(/^\?\s*/, '');
+    }
+    let s = Number(m[3]) + ' ' + PARTICIPANTS_MONTHS[Number(m[2]) - 1] + (withYear ? ' ' + m[1] : '');
+    if (m[4]) s += ', ' + m[4];
+    return s;
+}
+
+function hasEventParticipants(evt) {
+    return !!evt && (evt.starters !== undefined && evt.starters !== null ||
+        evt.finishers !== undefined && evt.finishers !== null);
+}
+
+// Строки по стартам: [{key, date, race, starters, finishers}] (числа - null, если нет),
+// по возрастанию ключа. У числа (один старт) key = null, date - дата записи.
+function eventParticipantsRows(evt) {
+    if (!hasEventParticipants(evt)) return [];
+    const rows = new Map();
+    const put = (field, value) => {
+        if (value === undefined || value === null) return;
+        const entries = isObject(value) ? Object.entries(value) : [[null, value]];
+        for (const [key, n] of entries) {
+            if (typeof n !== 'number') continue;
+            if (!rows.has(key)) {
+                const m = key ? /^(\d{4}-\d{2}-\d{2})\s*(.*)$/.exec(key) : null;
+                rows.set(key, {
+                    key: key,
+                    date: m ? m[1] : (key === null ? (evt.date ?? null) : null),
+                    race: m ? m[2] : '',
+                    starters: null,
+                    finishers: null
+                });
+            }
+            rows.get(key)[field] = n;
+        }
+    };
+    put('starters', evt.starters);
+    put('finishers', evt.finishers);
+    return [...rows.values()].sort((a, b) =>
+        String(a.key ?? '').localeCompare(String(b.key ?? '')));
+}
+
+// Сумма по стартам: {starters, finishers} (null - поля нет ни у одного старта).
+function sumParticipants(rows) {
+    const sum = field => rows.some(r => r[field] !== null)
+        ? rows.reduce((acc, r) => acc + (r[field] ?? 0), 0) : null;
+    return {starters: sum('starters'), finishers: sum('finishers')};
+}
+
+// '212 / 198', одно число - если второго нет.
+function formatParticipants(p) {
+    if (p.starters !== null && p.finishers !== null) return p.starters + ' / ' + p.finishers;
+    return String(p.starters ?? p.finishers ?? '');
+}
+
+// 'стартовало 212, с результатом 198' (только то, что есть).
+function describeParticipants(p) {
+    const parts = [];
+    if (p.starters !== null) parts.push('стартовало ' + p.starters);
+    if (p.finishers !== null) parts.push('с результатом ' + p.finishers);
+    return parts.join(', ');
+}
+
+// Подсказка: итог и, если стартов несколько, разбивка по ним.
+function eventParticipantsTitle(evt) {
+    const rows = eventParticipantsRows(evt);
+    if (!rows.length) return '';
+    const total = sumParticipants(rows);
+    let title = capitalize(describeParticipants(total));
+    if (rows.length > 1 || rows[0].key !== null) {
+        title += (rows.length > 1 ? ' (всего)' : '') + '\n' +
+            rows.map(r => participantsKeyLabel(r.key) + ': ' + formatParticipants(r)).join('\n');
+    }
+    return title;
+}
+
+// Кратко для строк календаря и списков событий: «👥 212» - только сколько стартовало
+// (решение Triton), подсказка - оба числа и разбивка по стартам. Нет starters -
+// пустая строка. Внешний вид - .ev-participants (css/theme.css).
+function buildEventParticipants(evt) {
+    const rows = eventParticipantsRows(evt);
+    const total = sumParticipants(rows);
+    if (total.starters === null) return '';
+    const multi = rows.length > 1 || rows[0].key !== null;
+    // у разбивки по стартам - пояснение к «212 / 198»
+    const title = htmlEscape(eventParticipantsTitle(evt) + (multi ? '\n(стартовало / с результатом)' : ''));
+    return ` <span class="ev-participants" title="${title}">👥\u00a0${total.starters}</span>`;
+}
+
+// Подробно для страниц события и старта: один старт - строкой,
+// несколько - списком «2 июля, Пролог — стартовало 120, с результатом 60».
+function buildEventParticipantsDetails(evt) {
+    const rows = eventParticipantsRows(evt);
+    if (!rows.length) return '';
+    if (rows.length === 1 && rows[0].key === null) return describeParticipants(rows[0]);
+    return '<ul class="ev-participants-list">' + rows.map(r =>
+        `<li>${htmlEscape(participantsKeyLabel(r.key))} — ${describeParticipants(r)}</li>`).join('') + '</ul>';
+}
+
 function buildEventResults(evt) {
     let res = '';
     for (const r of getEventResultLinks(evt)) {
