@@ -6,7 +6,7 @@
 "endDate":"2022-08-07",
 "name":"Кубок Белых Ночей - 2021/22 - 17-й и 18-й этапы",
 "split":[
-{"date":"2022-08-06","source":"https://o-site.spb.ru/_races/2022BN/220806_split.htm","local":"o-site.spb.ru/_races/2022BN/220806_split.htm","date_from":"имя файла","sha256":"fac45a154db2c70b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. клвссика, 12:24:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-редьеф ЖС-рельеф МА",
+{"date":"2022-08-06","source":"https://o-site.spb.ru/_races/2022BN/220806_split.htm","local":"o-site.spb.ru/_races/2022BN/220806_split.htm","date_from":"имя файла","sha256":"fac45a154db2c70b","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. клвссика, 12:24:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-редьеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[38,31,32,39,33,40,41,42,43,44,45,46,47,48,49,50,35,51,52,34,53,36,54,100],"results":[
 {"name":"Масловский Дмитрий","team":"Белгород, лично","bib":"172","status":"OK","place":1,"time":2235,"splits":[138,252,421,518,617,660,811,899,998,1049,1166,1447,1561,1657,1724,1795,1856,1974,2015,2111,2144,2211,null,null]},
@@ -133,7 +133,7 @@
 {"name":"Брюшинина Екатерина","team":"р-н Калининский, лично","bib":"109","status":"OK","place":1,"time":2669,"splits":[180,266,372,449,805,1103,1193,1327,1516,1783,2113,2257,2429,2515]}
 ]}
 ]},
-{"date":"2022-08-07","source":"https://o-site.spb.ru/_races/2022BN/220807_split.htm","local":"o-site.spb.ru/_races/2022BN/220807_split.htm","date_from":"имя файла","sha256":"abfe11828a8371c3","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. классика, 07.08.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-08-07","source":"https://o-site.spb.ru/_races/2022BN/220807_split.htm","local":"o-site.spb.ru/_races/2022BN/220807_split.htm","date_from":"имя файла","sha256":"abfe11828a8371c3","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. классика, 07.08.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,31,32,39,33,40,41,42,43,44,45,46,47,48,49,50,35,51,52,34,53,36,54,100],"results":[
 {"name":"Цветков Игорь","bib":"242","status":"OK","place":1,"time":2617,"splits":[64,137,223,305,404,839,888,1009,1133,1188,1276,1472,1537,1621,1750,1946,2027,2127,2193,2284,2405,2430,2547,2599]},
@@ -275,7 +275,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-08-06","source":"https://o-site.spb.ru/_races/2022BN/220806_res.htm","local":"o-site.spb.ru/_races/2022BN/220806_res.htm","date_from":"имя файла","sha256":"2608ce29df6326f5","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. клвссика, 12:24:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-редьеф ЖС-рельеф МА",
+{"date":"2022-08-06","source":"https://o-site.spb.ru/_races/2022BN/220806_res.htm","local":"o-site.spb.ru/_races/2022BN/220806_res.htm","date_from":"имя файла","sha256":"2608ce29df6326f5","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. клвссика, 12:24:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-редьеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"Масловский Дмитрий","team":"Белгород, лично","bib":"172","status":"OK","place":1,"time":2235},
@@ -402,7 +402,7 @@
 {"name":"Брюшинина Екатерина","team":"р-н Калининский, лично","bib":"109","status":"OK","place":1,"time":2669}
 ]}
 ]},
-{"date":"2022-08-07","source":"https://o-site.spb.ru/_races/2022BN/220807_res.htm","local":"o-site.spb.ru/_races/2022BN/220807_res.htm","date_from":"имя файла","sha256":"58b614856a684d91","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. классика, 07.08.2022. Протокол результатов.",
+{"date":"2022-08-07","source":"https://o-site.spb.ru/_races/2022BN/220807_res.htm","local":"o-site.spb.ru/_races/2022BN/220807_res.htm","date_from":"имя файла","sha256":"58b614856a684d91","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 17-18 этапы. классика, 07.08.2022. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"Цветков Игорь","bib":"242","status":"OK","place":1,"time":2617},

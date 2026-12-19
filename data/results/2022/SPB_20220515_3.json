@@ -5,7 +5,7 @@
 "date":"2022-05-15",
 "name":"Соревнования Памяти друзей",
 "split":[
-{"date":"2022-05-15","source":"https://o-site.spb.ru/_races/220515_AZ/220515_split_PD.htm","local":"o-site.spb.ru/_races/220515_AZ/220515_split_PD.htm","date_from":"запись","sha256":"3602a6c704270efe","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей.. кросс-классика, 15.05.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-05-15","source":"https://o-site.spb.ru/_races/220515_AZ/220515_split_PD.htm","local":"o-site.spb.ru/_races/220515_AZ/220515_split_PD.htm","date_from":"запись","sha256":"3602a6c704270efe","parser":"sfr","converter":4,"software":"SFR","title":"Памяти друзей.. кросс-классика, 15.05.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[58,57,47,51,61,48,45,100],"results":[
 {"last":"ОРЛОВ","first":"МАКАР","team":"ВЕСТА - ПРИОЗЕРСК","bib":"146","status":"OK","place":1,"time":755,"splits":[110,209,285,447,491,546,691,741]},
@@ -355,7 +355,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-05-15","source":"https://o-site.spb.ru/_races/220515_AZ/220515_res_PD.htm","local":"o-site.spb.ru/_races/220515_AZ/220515_res_PD.htm","date_from":"запись","sha256":"1542c081e557c851","parser":"sfr","converter":3,"software":"SFR","title":"Памяти друзей.. кросс-классика, 15.05.2022. Протокол результатов.",
+{"date":"2022-05-15","source":"https://o-site.spb.ru/_races/220515_AZ/220515_res_PD.htm","local":"o-site.spb.ru/_races/220515_AZ/220515_res_PD.htm","date_from":"запись","sha256":"1542c081e557c851","parser":"sfr","converter":4,"software":"SFR","title":"Памяти друзей.. кросс-классика, 15.05.2022. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ОРЛОВ","first":"МАКАР","year":2012,"team":"ВЕСТА - ПРИОЗЕРСК","bib":"146","rank":"3ю","status":"OK","place":1,"time":755},

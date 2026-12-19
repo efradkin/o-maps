@@ -6,7 +6,7 @@
 "endDate":"2022-10-10",
 "name":"Всероссийские соревнования, Фестиваль «Невский спринт»",
 "split":[
-{"date":"2022-10-07","source":"https://o-site.spb.ru/_races/221010_vseros/split1.htm","local":"o-site.spb.ru/_races/221010_vseros/split1.htm","date_from":"заголовок","sha256":"bbf3110f1e28f6bf","parser":"sfr","converter":3,"software":"SFR","title":"Невский спринт. Пушкин, 07.10.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-10-07","source":"https://o-site.spb.ru/_races/221010_vseros/split1.htm","local":"o-site.spb.ru/_races/221010_vseros/split1.htm","date_from":"заголовок","sha256":"bbf3110f1e28f6bf","parser":"sfr","converter":4,"software":"SFR","title":"Невский спринт. Пушкин, 07.10.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М14","controls":[37,43,48,51,57,59,61,67,69,65,100],"results":[
 {"name":"ЕВГЕНОВ Сергей","year":2008,"team":"78_КАЛИНКА Санкт-Петербург","bib":"1522","rank":"1р","status":"OK","place":1,"time":599,"splits":[72,129,173,243,275,306,388,439,492,563,586]},
@@ -611,7 +611,7 @@
 {"name":"СУХОВСКИЙ Дамир","year":2006,"team":"78_464 школа","bib":"4167","status":"MP","splits":[79,197,336,713,null,null,null,null,null,null,858,1589,null,null,1783]}
 ]}
 ]},
-{"date":"2022-10-08","source":"https://o-site.spb.ru/_races/221010_vseros/221008_split.htm","local":"o-site.spb.ru/_races/221010_vseros/221008_split.htm","date_from":"имя файла","sha256":"adb5b1e4396f096a","parser":"sfr","converter":3,"software":"SFR","title":"Невский спринт. Дюны, 08.10.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-10-08","source":"https://o-site.spb.ru/_races/221010_vseros/221008_split.htm","local":"o-site.spb.ru/_races/221010_vseros/221008_split.htm","date_from":"имя файла","sha256":"adb5b1e4396f096a","parser":"sfr","converter":4,"software":"SFR","title":"Невский спринт. Дюны, 08.10.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М14","controls":[31,64,70,38,43,58,46,71,39,60,52,53,100],"results":[
 {"name":"ЕВГЕНОВ Сергей","team":"78_КАЛИНКА Санкт-Петербург","bib":"1522","status":"OK","place":1,"time":725,"splits":[47,69,135,192,257,332,371,455,514,574,624,654,689]},
@@ -1486,7 +1486,7 @@
 {"name":"РУСАКОВА Лариса","team":"78_Азимут","bib":"4160","status":"MP","splits":[676,961,1125,1233,1459,1921,2115,2412,2870,3104,3363,3672,4212,4566,4701,4955,null,null]}
 ]}
 ]},
-{"date":"2022-10-09","source":"https://o-site.spb.ru/_races/221010_vseros/res3fest.htm","local":"o-site.spb.ru/_races/221010_vseros/res3fest.htm","date_from":"заголовок","sha256":"c77889c8dc2ddcab","parser":"sfr","converter":3,"software":"SFR","title":"Невский спринт. Ласковый, 09.10.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-10-09","source":"https://o-site.spb.ru/_races/221010_vseros/res3fest.htm","local":"o-site.spb.ru/_races/221010_vseros/res3fest.htm","date_from":"заголовок","sha256":"c77889c8dc2ddcab","parser":"sfr","converter":4,"software":"SFR","title":"Невский спринт. Ласковый, 09.10.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[61,40,85,45,71,87,48,93,90,92,80,100],"results":[
 {"name":"КОЖИН Андрей","year":2012,"team":"67_О-Реадовка, Смоленск","bib":"2137","rank":"1ю","status":"OK","place":1,"time":585,"splits":[59,91,151,233,290,327,389,429,467,501,523,560]},

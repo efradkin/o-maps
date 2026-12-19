@@ -6,7 +6,7 @@
 "endDate":"2022-07-03",
 "name":"Горный кросс-89",
 "split":[
-{"date":"2022-07-02","source":"https://o-site.spb.ru/_races/2022_GK_89/220702R_split.htm","local":"o-site.spb.ru/_races/2022_GK_89/220702R_split.htm","date_from":"имя файла","sha256":"6a89c3b1a31be3e2","parser":"sfr","converter":3,"software":"SFR","title":"Горный Кросс - 89. рогейн, Себеж, 02.07.2022. Протокол результатов без фото-кп.",
+{"date":"2022-07-02","source":"https://o-site.spb.ru/_races/2022_GK_89/220702R_split.htm","local":"o-site.spb.ru/_races/2022_GK_89/220702R_split.htm","date_from":"имя файла","sha256":"6a89c3b1a31be3e2","parser":"sfr","converter":4,"software":"SFR","title":"Горный Кросс - 89. рогейн, Себеж, 02.07.2022. Протокол результатов без фото-кп.",
 "classes":[
 {"name":"06-Kayak","results":[
 {"name":"Васильев-Антон Горбань-Антон","team":"СПб","bib":"181","status":"OK","place":1,"time":20947,"points":18,"punches":[[60,9546],[40,13199],[31,15460],[30,16821],[16,19805],[10,20450]]},

@@ -5,7 +5,7 @@
 "date":"2022-06-05",
 "name":"Кубок Белых Ночей #14",
 "split":[
-{"date":"2022-06-05","source":"http://o-site.spb.ru/_races/2022BN/220605_split.htm","local":"o-site.spb.ru/_races/2022BN/220605_split.htm","date_from":"запись","sha256":"653637f4034e4855","parser":"sfr","converter":3,"software":"SFR","title":"КБН14. Кросс-классика, 18:05:16 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD ЖВ-Рельеф ЖС-Рельеф МА",
+{"date":"2022-06-05","source":"http://o-site.spb.ru/_races/2022BN/220605_split.htm","local":"o-site.spb.ru/_races/2022BN/220605_split.htm","date_from":"запись","sha256":"653637f4034e4855","parser":"sfr","converter":4,"software":"SFR","title":"КБН14. Кросс-классика, 18:05:16 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD ЖВ-Рельеф ЖС-Рельеф МА",
 "classes":[
 {"name":"МА","controls":[46,54,47,50,55,56,49,48,57,42,52,58,51,53,41,44,40,39,33,38,35,36,37,32,31,100],"results":[
 {"name":"МАЛЫШЕВ ВЛАДИСЛАВ","team":"Бордюков team","bib":"174","status":"OK","place":1,"time":2636,"splits":[149,418,582,751,829,942,988,1111,1171,1390,1429,1583,1621,1667,1790,1853,1944,2050,2227,2263,2318,2394,2475,2515,2570,2624]},

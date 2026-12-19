@@ -5,7 +5,7 @@
 "date":"2022-07-31",
 "name":"Кубок Белых Ночей, 16 этап",
 "split":[
-{"date":"2022-07-31","source":"http://o-site.spb.ru/_races/2022BN/220731_split.htm","local":"o-site.spb.ru/_races/2022BN/220731_split.htm","date_from":"запись","sha256":"eea3063ae2e52011","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 15 и 16 этапы. классика, ??????????. Протокол результатов (промежуточные времена).",
+{"date":"2022-07-31","source":"http://o-site.spb.ru/_races/2022BN/220731_split.htm","local":"o-site.spb.ru/_races/2022BN/220731_split.htm","date_from":"запись","sha256":"eea3063ae2e52011","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 15 и 16 этапы. классика, ??????????. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,35,36,37,100],"results":[
 {"name":"Попов Артем","bib":"256","status":"OK","place":1,"time":2156,"splits":[87,183,265,411,595,685,793,937,1010,1111,1180,1247,1335,1448,1618,1656,1721,1918,1984,2096,2138]},

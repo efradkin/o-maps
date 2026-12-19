@@ -5,7 +5,7 @@
 "date":"2022-04-16",
 "name":"Перспектива Middle Cup",
 "split":[
-{"date":"2022-04-16","source":"https://o-site.spb.ru/_races/220604_PMC/220416_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220416_split.htm","date_from":"запись","sha256":"5e2a7e1783370a8c","parser":"sfr","converter":3,"software":"SFR","title":"220416 Мидл Кубок 2 этап. , 16.04.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-04-16","source":"https://o-site.spb.ru/_races/220604_PMC/220416_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220416_split.htm","date_from":"запись","sha256":"5e2a7e1783370a8c","parser":"sfr","converter":4,"software":"SFR","title":"220416 Мидл Кубок 2 этап. , 16.04.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"MA","controls":[32,34,45,37,40,33,41,46,31,43,48,35,38,49,39,50,42,44,47,36],"results":[
 {"name":"КЛАДИЕНКО ОЛЕГ","year":2003,"team":"ВА МТО","bib":"138","status":"OK","place":1,"time":1958,"splits":[115,153,217,316,474,583,674,775,817,911,986,1151,1219,1268,1378,1447,1521,1692,1809,1892]},

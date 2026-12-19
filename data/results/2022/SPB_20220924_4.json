@@ -5,7 +5,7 @@
 "date":"2022-09-24",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2022-09-24","source":"https://o-site.spb.ru/_races/220924_Z/220924_split.htm","local":"o-site.spb.ru/_races/220924_Z/220924_split.htm","date_from":"запись","sha256":"431fcbb9f13d02f8","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика (0830021811Я), 24.09.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-09-24","source":"https://o-site.spb.ru/_races/220924_Z/220924_split.htm","local":"o-site.spb.ru/_races/220924_Z/220924_split.htm","date_from":"запись","sha256":"431fcbb9f13d02f8","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика (0830021811Я), 24.09.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,40,46,100],"results":[
 {"name":"УЛЬЯНОВ МАКСИМ","team":"ДТ Пушкин","bib":"133","status":"OK","place":1,"time":567,"splits":[181,268,448,542]},

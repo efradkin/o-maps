@@ -5,7 +5,7 @@
 "date":"2022-04-17",
 "name":"Открытие сезона",
 "split":[
-{"date":"2022-04-17","source":"https://o-site.spb.ru/_races/220417/220417_splits.htm","local":"o-site.spb.ru/_races/220417/220417_splits.htm","date_from":"запись","sha256":"0805d458e47ef601","parser":"sfr","converter":3,"software":"SFR","title":"Открытие сезона. кросс-классика, 17.04.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-04-17","source":"https://o-site.spb.ru/_races/220417/220417_splits.htm","local":"o-site.spb.ru/_races/220417/220417_splits.htm","date_from":"запись","sha256":"0805d458e47ef601","parser":"sfr","converter":4,"software":"SFR","title":"Открытие сезона. кросс-классика, 17.04.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[52,31,33,42,55,46,61,100],"results":[
 {"name":"Тихоненко Алексей","year":2012,"team":"Полярная звезда","bib":"5074","rank":"3ю","status":"OK","place":1,"time":840,"splits":[102,141,243,340,428,557,715,820]},

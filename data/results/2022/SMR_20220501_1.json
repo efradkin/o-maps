@@ -1,0 +1,19 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20220501_1",
+"date":"2022-05-01",
+"name":"вв п в",
+"res":[
+{"date":"2022-05-01","local":"orgeo.ru/20511/1_2022-05-01.json","date_from":"orgeo","sha256":"ce0432a975d63fda","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"JHTY","results":[
+{"name":"Елена Викторовна Каюкова","team":"студент","bib":"3","status":"OK","place":1,"time":50,"invalid":"результат 50 с — меньше минуты"},
+{"name":"Анна Викторовна Каюкова","team":"МБУ ДО ДСЦ\"Саксор\"","bib":"2","status":"OK","place":2,"time":81},
+{"name":"УВАУАУ","team":"МБУ ДО ДСЦ\"Саксор\"","bib":"5","status":"OK","place":3,"time":124},
+{"name":"АУАУАУ","team":"студент","bib":"4","status":"OK","place":4,"time":133},
+{"name":"Илья Викторович Каюков","team":"МБУ ДО ДСЦ\"Саксор\"","bib":"1","status":"OK","place":5,"time":3818}
+]}
+]}
+]
+}

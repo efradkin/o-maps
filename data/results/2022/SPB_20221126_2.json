@@ -5,7 +5,7 @@
 "date":"2022-11-26",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2022-11-26","source":"https://o-site.spb.ru/_races/2022_Orientir/SPLIT_221126.htm","local":"o-site.spb.ru/_races/2022_Orientir/SPLIT_221126.htm","date_from":"запись","sha256":"79da70395730aa52","parser":"sfr","converter":3,"software":"SFR","title":"Тренировочный старт \"НатАлка\". кросс-классика, 26.11.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-11-26","source":"https://o-site.spb.ru/_races/2022_Orientir/SPLIT_221126.htm","local":"o-site.spb.ru/_races/2022_Orientir/SPLIT_221126.htm","date_from":"запись","sha256":"79da70395730aa52","parser":"sfr","converter":4,"software":"SFR","title":"Тренировочный старт \"НатАлка\". кросс-классика, 26.11.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МA","controls":[31,35,32,42,34,33,36,43,41,44,38,40,39,37,45],"results":[
 {"name":"ГУМЕННИКОВ Александр","year":2002,"team":"НОРД ВЕСТ","bib":"274","status":"OK","place":1,"time":1813,"splits":[119,275,362,460,596,773,867,1032,1126,1179,1263,1432,1563,1707,1785]},
@@ -230,7 +230,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-11-26","source":"https://o-site.spb.ru/_races/2022_Orientir/Res_221126.htm","local":"o-site.spb.ru/_races/2022_Orientir/Res_221126.htm","date_from":"запись","sha256":"efde00137f0b3a42","parser":"sfr","converter":3,"software":"SFR","title":"Тренировочный старт \"НатАлка\". кросс-классика, 26.11.2022. Протокол результатов.",
+{"date":"2022-11-26","source":"https://o-site.spb.ru/_races/2022_Orientir/Res_221126.htm","local":"o-site.spb.ru/_races/2022_Orientir/Res_221126.htm","date_from":"запись","sha256":"efde00137f0b3a42","parser":"sfr","converter":4,"software":"SFR","title":"Тренировочный старт \"НатАлка\". кросс-классика, 26.11.2022. Протокол результатов.",
 "classes":[
 {"name":"МA","results":[
 {"name":"ГУМЕННИКОВ Александр","year":2002,"team":"НОРД ВЕСТ","bib":"274","status":"OK","place":1,"time":1813},

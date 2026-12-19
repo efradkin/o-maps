@@ -5,7 +5,7 @@
 "date":"2022-05-24",
 "name":"Перспектива Middle Cup",
 "split":[
-{"date":"2022-05-24","source":"https://o-site.spb.ru/_races/220604_PMC/220524_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220524_split.htm","date_from":"запись","sha256":"6b6a593dff7974ae","parser":"sfr","converter":3,"software":"SFR","title":"220524 7 этап. , 00:44:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA ЖB MC ЖC МD MA",
+{"date":"2022-05-24","source":"https://o-site.spb.ru/_races/220604_PMC/220524_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220524_split.htm","date_from":"запись","sha256":"6b6a593dff7974ae","parser":"sfr","converter":4,"software":"SFR","title":"220524 7 этап. , 00:44:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA ЖB MC ЖC МD MA",
 "classes":[
 {"name":"MA","controls":[31,35,39,40,41,42,45,47,49,44,43,41,50,48,46,36,34,33,32,37,38],"results":[
 {"name":"ВЕРНИЧЕСКО АНТОН","team":"лично","bib":"115","status":"OK","place":1,"time":2081,"splits":[30,124,248,323,414,495,596,699,873,986,1079,1120,1249,1371,1480,1668,1800,1856,1906,1993,2036]},

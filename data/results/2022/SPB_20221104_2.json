@@ -5,7 +5,7 @@
 "date":"2022-11-04",
 "name":"Первенство клуба Forest Team",
 "split":[
-{"date":"2022-11-04","source":"https://o-site.spb.ru/_races/221104/221104_split.htm","local":"o-site.spb.ru/_races/221104/221104_split.htm","date_from":"запись","sha256":"4bc3eb53f875cdd6","parser":"sfr","converter":3,"software":"SFR","title":"Первенство клуба Forest Team. Кросс-сприн - общий старт, 04.11.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-11-04","source":"https://o-site.spb.ru/_races/221104/221104_split.htm","local":"o-site.spb.ru/_races/221104/221104_split.htm","date_from":"запись","sha256":"4bc3eb53f875cdd6","parser":"sfr","converter":4,"software":"SFR","title":"Первенство клуба Forest Team. Кросс-сприн - общий старт, 04.11.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М8","results":[
 {"last":"МАКОВСКИЙ","first":"АНДРЕЙ","year":2015,"team":"FOREST TEAM","bib":"119","status":"OK","place":1,"time":539,"punches":[[31,63],[40,139],[46,245],[53,312],[54,433],[32,495],[100,544]],"invalid":"время на КП 544 с больше результата 539 с"},
@@ -133,6 +133,138 @@
 {"last":"МАРКОВ","first":"НИК","year":2017,"team":"ЭПС (Метрополитен)","bib":"1006","status":"OK","place":1,"time":1410,"punches":[[39,176],[36,196],[38,217],[35,300],[37,372],[41,483],[40,566],[42,613],[43,666],[45,716],[46,842],[53,930],[54,1055],[47,1181],[33,1226],[32,1335],[50,85762],[100,85920]],"invalid":"время на КП 85920 с больше результата 1410 с"},
 {"last":"ВОЛКОВА","first":"ВЕРОНИКА","year":2012,"team":"СШОР Экран-В","bib":"1005","status":"OK","place":2,"time":85096,"punches":[[31,357],[32,596],[47,763],[33,833],[53,1588],[54,1997],[100,2197]]},
 {"last":"БОГДАНОВА","first":"ВАЛЕРИЯ","year":2012,"team":"СШОР Экран-В","bib":"1004","status":"OK","place":3,"time":85140,"punches":[[31,367],[32,594],[47,769],[33,838],[53,1596],[54,2004],[100,2239]]}
+]}
+]}
+],
+"res":[
+{"date":"2022-11-04","source":"https://o-site.spb.ru/_races/221104/221104_rez.htm","local":"o-site.spb.ru/_races/221104/221104_rez.htm","date_from":"запись","sha256":"4d6914c15afec5e4","parser":"sfr","converter":4,"software":"SFR","title":"Первенство клуба Forest Team. Кросс-сприн - общий старт, 04.11.2022. Протокол результатов.",
+"classes":[
+{"name":"М8","results":[
+{"name":"МАКОВСКИЙ АНДРЕЙ","year":2015,"team":"FOREST TEAM","bib":"119","status":"OK","place":1,"time":539},
+{"name":"ФУКАЛОВ ИВАН","year":2014,"team":"FOREST TEAM","bib":"120","status":"OK","place":2,"time":555},
+{"name":"ШИШКИН Михаил","year":2011,"team":"FOREST TEAM","bib":"135","status":"OK","place":3,"time":963},
+{"name":"ДЗИТИЕВ МАКСИМ","year":2014,"team":"СШОР Экран-В","bib":"122","status":"OK","place":4,"time":2620}
+]},
+{"name":"Ж8","results":[
+{"name":"ШИШКИНА ДАРЬЯ","year":2014,"team":"FOREST TEAM","bib":"118","status":"OK","place":1,"time":600},
+{"name":"БРОНОВИЦКАЯ СОФИЯ","year":2014,"team":"FOREST TEAM","bib":"117","status":"OK","place":2,"time":605}
+]},
+{"name":"М10","results":[
+{"name":"ЛАНТУХОВ АЛЕКСЕЙ","year":2012,"team":"FOREST TEAM","bib":"108","status":"OK","place":1,"time":407},
+{"name":"ЛОПАЕВ КИРИЛЛ","year":2013,"team":"FOREST TEAM","bib":"109","status":"OK","place":2,"time":441},
+{"name":"УЛЬЯНОВ МАКСИМ","year":2012,"team":"FOREST TEAM","bib":"114","status":"OK","place":3,"time":462},
+{"name":"СЕМЕНОВ МИХАИЛ","year":2012,"team":"FOREST TEAM","bib":"113","status":"OK","place":4,"time":479},
+{"name":"ШМЕДЫК АРКАДИЙ","year":2012,"team":"FOREST TEAM","bib":"115","status":"OK","place":5,"time":536},
+{"name":"ЗАГАРОВ ПЛАТОН","year":2012,"team":"FOREST TEAM","bib":"107","status":"OK","place":6,"time":551},
+{"name":"СЕЛЕЗНЁВ МАКСИМ","year":2012,"team":"FOREST TEAM","bib":"112","status":"OK","place":7,"time":559},
+{"name":"НОВИКОВ ГЕОРГИЙ","year":2013,"team":"FOREST TEAM","bib":"111","status":"OK","place":8,"time":677},
+{"name":"АРТЕМЬЕВ МАКАР","year":2013,"team":"FOREST TEAM","bib":"104","status":"OK","place":9,"time":678},
+{"name":"МАРТЫНОВ ГЕОРГИЙ","year":2013,"team":"FOREST TEAM","bib":"110","status":"OK","place":10,"time":689},
+{"name":"АФАНАСЬЕВ АРТЁМ","year":2012,"team":"FOREST TEAM","bib":"105","status":"OK","place":11,"time":692},
+{"name":"ПАХУНОВ Андрей","year":2012,"team":"ШСК Рекорд","bib":"102","status":"OK","place":12,"time":812},
+{"name":"ГАБИТОВ ЭМИЛЬ","year":2013,"team":"FOREST TEAM","bib":"106","status":"OK","place":13,"time":1165}
+]},
+{"name":"Ж10","results":[
+{"name":"ЕГОРОВА ТАТЬЯНА","year":2012,"team":"FOREST TEAM","bib":"101","status":"OK","place":1,"time":473},
+{"name":"ФРУМУСАКИ ОТРАДА","year":2013,"team":"FOREST TEAM","bib":"103","status":"MP"}
+]},
+{"name":"М12","results":[
+{"name":"МАРКОСЯН АНДРЕЙ","year":2010,"team":"FOREST TEAM","bib":"132","rank":"1ю","status":"OK","place":1,"time":1086},
+{"name":"КРЮЧКОВСКИЙ АЛЕКСЕЙ","year":2011,"team":"FOREST TEAM","bib":"129","rank":"3ю","status":"OK","place":2,"time":1207},
+{"name":"БЕСПАЛОВ МАКСИМ","year":2010,"team":"FOREST TEAM","bib":"128","rank":"3ю","status":"OK","place":3,"time":1433},
+{"name":"НИКОЛАЕНКОВ ТИМОФЕЙ","year":2011,"team":"FOREST TEAM","bib":"134","status":"OK","place":4,"time":1600},
+{"name":"МАКОВСКИЙ ОЛЕГ","year":2011,"team":"FOREST TEAM","bib":"131","status":"OK","place":5,"time":1689},
+{"name":"ЯКОВЛЕВ ЯРОСВЕТ","year":2010,"team":"FOREST TEAM","bib":"137","status":"MP"},
+{"name":"НИКОЛАЕНКОВ СЕВАСТЬЯН","year":2011,"team":"FOREST TEAM","bib":"133","status":"MP"},
+{"name":"ТИЗЯЕВ ИВАН","year":2010,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"138","rank":"2ю","status":"MP"}
+]},
+{"name":"Ж12","results":[
+{"name":"ПУШКИНА УЛЬЯНА","year":2010,"team":"FOREST TEAM","bib":"126","rank":"1ю","status":"OK","place":1,"time":1170},
+{"name":"МАРТЫНОВА НИНА","year":2011,"team":"FOREST TEAM","bib":"125","status":"OK","place":2,"time":1421},
+{"name":"ГАБИТОВА АГНИЯ","year":2011,"team":"FOREST TEAM","bib":"123","status":"OK","place":3,"time":1483},
+{"name":"ШИШКИНА КРИСТИНА","year":2011,"team":"FOREST TEAM","bib":"127","rank":"3ю","status":"OK","place":4,"time":1485}
+]},
+{"name":"М14","results":[
+{"name":"ЕВГЕНОВ Сергей","year":2009,"team":"КАЛИНКА","bib":"153","status":"OK","place":1,"time":1014},
+{"name":"ЕГОРОВ ВЛАДИСЛАВ","year":2008,"team":"FOREST TEAM","bib":"140","rank":"1р","status":"OK","place":2,"time":1058},
+{"name":"ОРЛОВ МАТВЕЙ","year":2009,"team":"ВЕСТА - ПРИОЗЕРСК","bib":"147","rank":"3р","status":"OK","place":3,"time":1117},
+{"name":"КОРЧАГИН ВЛАДИМИР","year":2008,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"148","rank":"1ю","status":"OK","place":4,"time":1120},
+{"name":"ФЁДОРОВ АНТОН","year":2008,"team":"FOREST TEAM","bib":"145","rank":"1р","status":"OK","place":5,"time":1140},
+{"name":"УФНАРОВСКИЙ ПЕТР","year":2008,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"151","rank":"1ю","status":"OK","place":6,"time":1186},
+{"name":"МАРАНЬЯ ЛЕМУС ДМИТРИЙ","year":2008,"team":"FOREST TEAM","bib":"142","status":"OK","place":7,"time":1244},
+{"name":"СЕМЁНОВ ЯРОСЛАВ","year":2009,"team":"FOREST TEAM","bib":"144","rank":"1ю","status":"OK","place":8,"time":1286},
+{"name":"ХРИПУН ДМИТРИЙ","year":2008,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"152","rank":"2р","status":"OK","place":9,"time":1320},
+{"name":"СЕВАСТЕЕВ ЕГОР","year":2009,"team":"FOREST TEAM","bib":"143","status":"OK","place":10,"time":1570},
+{"name":"ПАВЛОВ ДМИТРИЙ","year":2009,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"150","status":"OK","place":11,"time":1899},
+{"name":"МАКОВСКИЙ АЛЕКСЕЙ","year":2009,"team":"FOREST TEAM","bib":"141","rank":"1ю","status":"OK","place":12,"time":2109},
+{"name":"МАЕРОВ АРСЕНИЙ","year":2008,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"149","rank":"1р","status":"MP"}
+]},
+{"name":"Ж14","results":[
+{"name":"СЕМЕНИСТАЯ ПРАСКОВЬЯ","year":2008,"team":"FOREST TEAM","bib":"154","rank":"1ю","status":"OK","place":1,"time":1730},
+{"name":"ШМЕДЫК ВЕРОНИКА","year":2009,"team":"FOREST TEAM","bib":"155","rank":"1ю","status":"OK","place":2,"time":1920},
+{"name":"КЛАДИЕНКО ПОЛИНА","year":2009,"team":"ВЕСТА - ПРИОЗЕРСК","bib":"156","rank":"2р","status":"MP"}
+]},
+{"name":"М16","results":[
+{"name":"ЕГОРОВ ЛЕОНИД","year":2006,"team":"FOREST TEAM","bib":"188","rank":"кмс","status":"OK","place":1,"time":1130},
+{"name":"КУЗНЕЦОВ ЯРОСЛАВ","year":2006,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"192","rank":"1р","status":"OK","place":2,"time":1200},
+{"name":"КШЕВЕЦКИЙ АНДРЕЙ","year":2006,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"193","rank":"1р","status":"OK","place":3,"time":1340},
+{"name":"ОЛИФИР ЛЕОНИД","year":2007,"team":"SATUREAL","bib":"190","status":"OK","place":4,"time":1360},
+{"name":"ЛАНТУХОВ ЕГОР","year":2007,"team":"FOREST TEAM","bib":"189","status":"OK","place":5,"time":1639},
+{"name":"МАЛЬЧИКОВ ВИКТОР","year":2007,"team":"Отрадное","bib":"191","status":"OK","place":6,"time":2082}
+]},
+{"name":"Ж16","results":[
+{"name":"ПЕСОЦКАЯ ВАСИЛИССА","year":2007,"team":"FOREST TEAM","bib":"161","rank":"2р","status":"OK","place":1,"time":1412}
+]},
+{"name":"М18","results":[
+{"name":"ХРИПУН АЛЕКСЕЙ","year":2005,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"194","rank":"2р","status":"MP"}
+]},
+{"name":"Ж18","results":[
+{"name":"СЫЗОНЕНКО СОФИЯ","year":2005,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"179","rank":"1р","status":"MP"}
+]},
+{"name":"М21","results":[
+{"name":"ЛОГИНОВ ВЛАДИСЛАВ","year":2003,"team":"FOREST TEAM","bib":"168","rank":"кмс","status":"OK","place":1,"time":1016},
+{"name":"МУРАШКО ДЕНИС","year":1994,"team":"Балтийский Берег Петродворец","bib":"169","rank":"мс","status":"OK","place":2,"time":1041},
+{"name":"ПЫХОВ ДМИТРИЙ","year":2003,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"172","rank":"кмс","status":"OK","place":3,"time":1099},
+{"name":"БАГРЕЦОВ ТИМОФЕЙ","year":2003,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"171","rank":"кмс","status":"OK","place":4,"time":1234},
+{"name":"ЕГОРОВ КОНСТАНТИН","year":2003,"team":"FOREST TEAM","bib":"167","rank":"кмс","status":"OK","place":5,"time":1239},
+{"name":"ВАЛЬКОВСКИЙ ВЛАДИСЛАВ","year":1988,"team":"СШОР Экран-В","bib":"173","rank":"мс","status":"OK","place":6,"time":1285},
+{"name":"БАГРЕЦОВ СЕМЕН","year":1995,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"170","rank":"кмс","status":"OK","place":7,"time":1330}
+]},
+{"name":"Ж21","results":[
+{"name":"ГАВРИНА НАДЕЖДА","year":2003,"team":"FOREST TEAM","bib":"181","rank":"кмс","status":"OK","place":1,"time":1425},
+{"name":"СЫЗОРЕНКО София","year":2001,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"182","rank":"мс","status":"OK","place":2,"time":1445},
+{"name":"ГАБИТОВА АНАСТАСИЯ","year":1989,"team":"FOREST TEAM","bib":"180","status":"OK","place":3,"time":1728}
+]},
+{"name":"М35","results":[
+{"name":"МАЛЬЧИКОВ ВАДИМ","year":1980,"team":"Отрадное","bib":"176","status":"OK","place":1,"time":995},
+{"name":"ПЬЯНКОВ ДАНИИЛ","year":1980,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"177","rank":"кмс","status":"OK","place":2,"time":1218},
+{"name":"МАРКОВ АЛЕКСЕЙ","year":1987,"team":"ЭПС (Метрополитен)","bib":"178","status":"OK","place":3,"time":1311},
+{"name":"НИКОНОРОВ ВИТАЛИЙ","year":1983,"team":"Gatchina","bib":"174","status":"OK","place":4,"time":1555},
+{"name":"ДАРГИС АЛЕКСАНДР","year":1978,"team":"Карапузики","bib":"175","rank":"3р","status":"OK","place":5,"time":1651}
+]},
+{"name":"Ж35","results":[
+{"name":"ОРЛОВА ТАИСИЯ","year":1979,"team":"ВЕСТА - ПРИОЗЕРСК","bib":"183","status":"OK","place":1,"time":1656},
+{"name":"ТАЛЬЗИ ЕКАТЕРИНА","year":1983,"team":"ПУШКИН","bib":"186","status":"OK","place":2,"time":2313},
+{"name":"КОСТЫЛЕВА МАРИАННА","year":1981,"team":"ЦФиЗ Красногвардейского р-на","bib":"187","status":"MP"}
+]},
+{"name":"М45","results":[
+{"name":"АРТЕМЬЕВ АЛЕКСАНДР","year":1972,"team":"FOREST TEAM","bib":"157","status":"OK","place":1,"time":1446}
+]},
+{"name":"М55","results":[
+{"name":"ПИГАРЕВ КОНСТАНТИН","year":1964,"team":"Пигаревы","bib":"160","rank":"1р","status":"OK","place":1,"time":1874},
+{"name":"ГУРЕЕВ МАКСИМ","year":1963,"team":"Балтийский-Берег-Mile-Sport","bib":"159","status":"MP"}
+]},
+{"name":"Ж55","results":[
+{"name":"ПИГАРЕВА ГАЛИНА","year":1966,"team":"Пигаревы","bib":"165","rank":"1р","status":"OK","place":1,"time":1888},
+{"name":"ГУРЕЕВА ОЛЬГА","year":1963,"team":"Балтийский-Берег-Mile-Sport","bib":"164","status":"OK","place":2,"time":2085}
+]},
+{"name":"М75","results":[
+{"name":"ПЛОСКИЙ ВЛАДИМИР","year":1943,"team":"Евро-Прим","bib":"139","rank":"кмс","status":"OK","place":1,"time":3000}
+]},
+{"name":"ФИТНЕС","results":[
+{"name":"МАРКОВ НИК","year":2017,"team":"ЭПС (Метрополитен)","bib":"1006","status":"OK","place":1,"time":1410},
+{"name":"ВОЛКОВА ВЕРОНИКА","year":2012,"team":"СШОР Экран-В","bib":"1005","status":"OK","place":2,"time":85096},
+{"name":"БОГДАНОВА ВАЛЕРИЯ","year":2012,"team":"СШОР Экран-В","bib":"1004","status":"OK","place":3,"time":85140}
 ]}
 ]}
 ]

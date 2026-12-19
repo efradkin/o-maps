@@ -1,0 +1,141 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20220924_5",
+"date":"2022-09-24",
+"name":"Чемпионат и Первенство Санкт-Петербурга, велокросс- эстафета 2 чел",
+"res":[
+{"date":"2022-09-24","manual":true,"source":"https://o-site.spb.ru/_races/220924_MTBO/220924_MTBO_rez.htm","local":"o-site.spb.ru/_races/220924_MTBO/220924_MTBO_rez.htm","sha256":"71e9422756f88157","parser":"winorient","converter":2,"software":"WinOrient","title":"Чемпионат и Первенство Санкт-Петербурга по спортивному ориентированию 2022 велокросс — эстафета 2 человека (0830281811Я) 24.09.22 Форт Красная горка ПРОТОКОЛ РЕЗУЛЬТАТОВ ЭСТАФЕТЫ",
+"classes":[
+{"name":"Ждо12","results":[
+{"name":"Ковалева Таисия","year":2011,"team":"Сестрорецк А.С.","rank":"IIю","bib":"60101","status":"OK","time":1123,"leg":1,"team_time":1123,"team_place":1},
+{"name":"Иванова Анастасия","year":2011,"team":"Сестрорецк А.С.","rank":"Iю","bib":"60102","status":"OK","time":1335,"leg":2,"team_time":2458,"team_place":1},
+{"name":"Фролова Анастасия","year":2011,"team":"Сестрорецк А.С.","rank":"IIю","bib":"60201","status":"OK","time":2498,"leg":1,"team_time":2498,"team_place":2},
+{"name":"Мельникова Варвара","year":2011,"team":"Сестрорецк А.С.","rank":"IIIю","bib":"60202","status":"OK","time":1849,"leg":2,"team_time":4348,"team_place":2}
+]},
+{"name":"Ждо15","results":[
+{"name":"Кузнецова Анна","year":2008,"team":"Сестрорецк А.С.","rank":"II","bib":"50101","status":"OK","time":894,"leg":1,"team_time":894,"team_place":1},
+{"name":"Кузнецова Вероника","year":2008,"team":"Сестрорецк А.С.","rank":"I","bib":"50102","status":"OK","time":1083,"leg":2,"team_time":1977,"team_place":1},
+{"name":"Кузнецова Анна","year":2008,"team":"Сестрорецк А.С.","rank":"II","bib":"50103","status":"OK","time":1036,"leg":3,"team_time":3014,"team_place":1},
+{"name":"Кузнецова Вероника","year":2008,"team":"Сестрорецк А.С.","rank":"I","bib":"50104","status":"OK","time":948,"leg":4,"team_time":3962,"team_place":1},
+{"name":"Титаренко Лада","year":2010,"team":"Сестрорецк А.С.","rank":"II","bib":"50201","status":"OK","time":1498,"leg":1,"team_time":1498,"team_place":2},
+{"name":"Трошина Мария","year":2010,"team":"Сестрорецк А.С.","rank":"I","bib":"50202","status":"OK","time":1325,"leg":2,"team_time":2823,"team_place":2},
+{"name":"Титаренко Лада","year":2010,"team":"Сестрорецк А.С.","rank":"II","bib":"50203","status":"OK","time":834,"leg":3,"team_time":3658,"team_place":2},
+{"name":"Трошина Мария","year":2010,"team":"Сестрорецк А.С.","rank":"I","bib":"50204","status":"OK","time":1144,"leg":4,"team_time":4802,"team_place":2},
+{"name":"Кафарова Дарья","year":2010,"team":"Сестрорецк А.С.","rank":"Iю","bib":"50301","status":"OK","time":2154,"leg":1,"team_time":2154,"team_place":3},
+{"name":"Малышева Виктория","year":2010,"team":"Сестрорецк А.С.","rank":"II","bib":"50302","status":"OK","time":1292,"leg":2,"team_time":3447,"team_place":3},
+{"name":"Кафарова Дарья","year":2010,"team":"Сестрорецк А.С.","rank":"Iю","bib":"50303","status":"OK","time":974,"leg":3,"team_time":4421,"team_place":3},
+{"name":"Малышева Виктория","year":2010,"team":"Сестрорецк А.С.","rank":"II","bib":"50304","status":"OK","time":871,"leg":4,"team_time":5292,"team_place":3},
+{"name":"Клепукова Вероника","year":2010,"team":"Сестрорецк А.С.","rank":"Iю","bib":"50402","status":"OK","time":2228,"leg":1,"team_place":4}
+]},
+{"name":"Ждо18","results":[
+{"name":"Брючко Ульяна","year":2005,"team":"СШОР Экран","rank":"КМС","bib":"40101","status":"OK","time":769,"leg":1,"team_time":769,"team_place":1},
+{"name":"Семеняко Диана","year":2007,"team":"СШОР Экран","rank":"КМС","bib":"40102","status":"OK","time":905,"leg":2,"team_time":1674,"team_place":1},
+{"name":"Брючко Ульяна","year":2005,"team":"СШОР Экран","rank":"КМС","bib":"40103","status":"OK","time":695,"leg":3,"team_time":2370,"team_place":1},
+{"name":"Семеняко Диана","year":2007,"team":"СШОР Экран","rank":"КМС","bib":"40104","status":"OK","time":928,"leg":4,"team_time":3299,"team_place":1},
+{"name":"Сазонова Анна","year":2005,"team":"Сестрорецк А.С.","rank":"КМС","bib":"40301","status":"OK","time":993,"leg":1,"team_time":993,"team_place":2},
+{"name":"Трегубова Александра","year":2007,"team":"Сестрорецк А.С.","rank":"КМС","bib":"40302","status":"OK","time":910,"leg":2,"team_time":1904,"team_place":2},
+{"name":"Сазонова Анна","year":2005,"team":"Сестрорецк А.С.","rank":"КМС","bib":"40303","status":"OK","time":1047,"leg":3,"team_time":2951,"team_place":2},
+{"name":"Трегубова Александра","year":2007,"team":"Сестрорецк А.С.","rank":"КМС","bib":"40304","status":"OK","time":947,"leg":4,"team_time":3898,"team_place":2},
+{"name":"Игнатьева София","year":2005,"team":"Сестрорецк А.С.","rank":"КМС","bib":"40201","status":"OK","time":1478,"leg":1,"team_place":3},
+{"name":"Игнатьева София","year":2005,"team":"Сестрорецк А.С.","rank":"КМС","bib":"40203","status":"OK","time":780,"leg":2,"team_place":3}
+]},
+{"name":"Ждо21","results":[
+{"name":"Кожанова Полина","year":2002,"team":"Сестрорецк А.С.","rank":"КМС","bib":"25101","status":"OK","time":1465,"leg":1,"team_time":1465,"team_place":1},
+{"name":"Ландграф Екатерина","year":2002,"team":"Сестрорецк А.С.","rank":"МС","bib":"25102","status":"OK","time":1035,"leg":2,"team_time":2500,"team_place":1},
+{"name":"Кожанова Полина","year":2002,"team":"Сестрорецк А.С.","rank":"КМС","bib":"25103","status":"OK","time":1643,"leg":3,"team_time":4143,"team_place":1},
+{"name":"Ландграф Екатерина","year":2002,"team":"Сестрорецк А.С.","rank":"МС","bib":"25104","status":"OK","time":1161,"leg":4,"team_time":5304,"team_place":1}
+]},
+{"name":"Женщины","results":[
+{"name":"Вахитова Анна","year":2004,"team":"СШОР Экран","rank":"КМС","bib":"20101","status":"OK","time":1301,"leg":1,"team_time":1301,"team_place":1},
+{"name":"Аксёнова Алёна","year":2001,"team":"СШОР Экран","rank":"МС","bib":"20102","status":"OK","time":1097,"leg":2,"team_time":2399,"team_place":1},
+{"name":"Вахитова Анна","year":2004,"team":"СШОР Экран","rank":"КМС","bib":"20103","status":"OK","time":1442,"leg":3,"team_time":3842,"team_place":1},
+{"name":"Аксёнова Алёна","year":2001,"team":"СШОР Экран","rank":"МС","bib":"20104","status":"OK","time":1082,"leg":4,"team_time":4924,"team_place":1},
+{"name":"Салихова Диана","year":1984,"team":"100X24.RU","rank":"КМС","bib":"20201","status":"OK","time":1215,"leg":1,"team_time":1215,"team_place":2},
+{"name":"Марченко Анна","year":1984,"team":"Сестрорецк А.С.","rank":"Iю","bib":"20202","status":"OK","time":2243,"leg":2,"team_time":3458,"team_place":2},
+{"name":"Салихова Диана","year":1984,"team":"100X24.RU","rank":"КМС","bib":"20203","status":"OK","time":1195,"leg":3,"team_time":4654,"team_place":2},
+{"name":"Марченко Анна","year":1984,"team":"Сестрорецк А.С.","rank":"Iю","bib":"20204","status":"OK","time":1821,"leg":4,"team_time":6476,"team_place":2}
+]},
+{"name":"Мдо12","results":[
+{"name":"Григорьев Глеб","year":2011,"team":"Сестрорецк А.С.","rank":"IIIю","bib":"55201","status":"OK","time":2562,"leg":1,"team_time":2562,"team_place":1},
+{"name":"Сыч Максим","year":2012,"team":"Сестрорецк А.С.","bib":"55202","status":"OK","time":1604,"leg":2,"team_time":4166,"team_place":1},
+{"name":"Луканов Всеволод","year":2012,"team":"Сестрорецк А.С.","rank":"IIIю","bib":"55101","status":"OK","time":1440,"leg":1,"team_place":2}
+]},
+{"name":"Мдо15","results":[
+{"name":"Марченко Евгений","year":2008,"team":"Сестрорецк А.С.","rank":"I","bib":"45301","status":"OK","time":913,"leg":1,"team_time":913,"team_place":1},
+{"name":"Алексеев Илья","year":2008,"team":"Сестрорецк А.С.","rank":"II","bib":"45302","status":"OK","time":1309,"leg":2,"team_time":2222,"team_place":1},
+{"name":"Марченко Евгений","year":2008,"team":"Сестрорецк А.С.","rank":"I","bib":"45303","status":"OK","time":959,"leg":3,"team_time":3182,"team_place":1},
+{"name":"Алексеев Илья","year":2008,"team":"Сестрорецк А.С.","rank":"II","bib":"45304","status":"OK","time":926,"leg":4,"team_time":4108,"team_place":1},
+{"name":"Белогрудов Илья","year":2008,"team":"Сестрорецк А.С.","rank":"I","bib":"45201","status":"OK","time":1458,"leg":1,"team_time":1458,"team_place":2},
+{"name":"Демидов Николай","year":2009,"team":"Сестрорецк А.С.","rank":"I","bib":"45202","status":"OK","time":944,"leg":2,"team_time":2403,"team_place":2},
+{"name":"Белогрудов Илья","year":2008,"team":"Сестрорецк А.С.","rank":"I","bib":"45203","status":"OK","time":1100,"leg":3,"team_time":3503,"team_place":2},
+{"name":"Демидов Николай","year":2009,"team":"Сестрорецк А.С.","rank":"I","bib":"45204","status":"OK","time":708,"leg":4,"team_time":4211,"team_place":2},
+{"name":"Гладков Иван","year":2010,"team":"Сестрорецк А.С.","rank":"Iю","bib":"45501","status":"OK","time":1103,"leg":1,"team_time":1103,"team_place":3},
+{"name":"Сыч Александр","year":2008,"team":"Сестрорецк А.С.","bib":"45502","status":"OK","time":1029,"leg":2,"team_time":2132,"team_place":3},
+{"name":"Гладков Иван","year":2010,"team":"Сестрорецк А.С.","rank":"Iю","bib":"45503","status":"OK","time":1607,"leg":3,"team_time":3739,"team_place":3},
+{"name":"Сыч Александр","year":2008,"team":"Сестрорецк А.С.","bib":"45504","status":"OK","time":955,"leg":4,"team_time":4694,"team_place":3},
+{"name":"Игнатьев Матвей","year":2009,"team":"сестрорецк -1","bib":"45101","status":"OK","time":1279,"leg":1,"team_place":4},
+{"name":"Игнатьев Матвей","year":2009,"team":"сестрорецк -1","bib":"45103","status":"OK","time":1385,"leg":2,"team_place":4},
+{"name":"Горбунов Арсений","year":2009,"team":"Сестрорецк А.С.","rank":"III","bib":"45401","status":"OK","time":2412,"leg":1,"team_place":5},
+{"name":"Горбунов Арсений","year":2009,"team":"Сестрорецк А.С.","rank":"III","bib":"45402","status":"OK","time":4067,"leg":2,"team_place":5}
+]},
+{"name":"Мдо18","results":[
+{"name":"Павловский Глеб","year":2006,"team":"Балт.берег-Сев.ветер","rank":"КМС","bib":"30101","status":"OK","time":1091,"leg":1,"team_time":1091,"team_place":1},
+{"name":"Белов Михаил","year":2006,"team":"Балт.берег-Сев.ветер","rank":"КМС","bib":"30102","status":"OK","time":1190,"leg":2,"team_time":2282,"team_place":1},
+{"name":"Павловский Глеб","year":2006,"team":"Балт.берег-Сев.ветер","rank":"КМС","bib":"30103","status":"OK","time":990,"leg":3,"team_time":3272,"team_place":1},
+{"name":"Белов Михаил","year":2006,"team":"Балт.берег-Сев.ветер","rank":"КМС","bib":"30104","status":"OK","time":963,"leg":4,"team_time":4235,"team_place":1},
+{"name":"Матреничев Семен","year":2007,"team":"СШОР Экран","rank":"I","bib":"30501","status":"OK","time":1256,"leg":1,"team_time":1256,"team_place":2},
+{"name":"Сылкин Егор","year":2007,"team":"СШОР Экран","rank":"КМС","bib":"30502","status":"OK","time":1012,"leg":2,"team_time":2268,"team_place":2},
+{"name":"Матреничев Семен","year":2007,"team":"СШОР Экран","rank":"I","bib":"30503","status":"OK","time":1160,"leg":3,"team_time":3429,"team_place":2},
+{"name":"Сылкин Егор","year":2007,"team":"СШОР Экран","rank":"КМС","bib":"30504","status":"OK","time":1092,"leg":4,"team_time":4521,"team_place":2},
+{"name":"Антонов Роман","year":2006,"team":"Сестрорецк А.С.","rank":"I","bib":"30301","status":"OK","time":1165,"leg":1,"team_time":1165,"team_place":3},
+{"name":"Шаврин Радимир","year":2007,"team":"Сестрорецк А.С.","rank":"КМС","bib":"30302","status":"OK","time":1235,"leg":2,"team_time":2401,"team_place":3},
+{"name":"Антонов Роман","year":2006,"team":"Сестрорецк А.С.","rank":"I","bib":"30303","status":"OK","time":1392,"leg":3,"team_time":3793,"team_place":3},
+{"name":"Шаврин Радимир","year":2007,"team":"Сестрорецк А.С.","rank":"КМС","bib":"30304","status":"OK","time":1016,"leg":4,"team_time":4809,"team_place":3},
+{"name":"Камышев Даниил","year":2007,"team":"Сестрорецк А.С.","rank":"I","bib":"30401","status":"OK","time":1217,"leg":1,"team_time":1217,"team_place":4},
+{"name":"Сапелов Алексей","year":2006,"team":"Сестрорецк А.С.","rank":"КМС","bib":"30402","status":"OK","time":1457,"leg":2,"team_time":2675,"team_place":4},
+{"name":"Камышев Даниил","year":2007,"team":"Сестрорецк А.С.","rank":"I","bib":"30403","status":"OK","time":1120,"leg":3,"team_time":3796,"team_place":4},
+{"name":"Сапелов Алексей","year":2006,"team":"Сестрорецк А.С.","rank":"КМС","bib":"30404","status":"OK","time":1163,"leg":4,"team_time":4959,"team_place":4},
+{"name":"Белов Денис","year":2007,"team":"О-СЕСТРОРЕЦК","rank":"КМС","bib":"30201","status":"OK","time":1358,"leg":1,"team_place":5},
+{"name":"Белов Никита","year":2007,"team":"О-СЕСТРОРЕЦК","rank":"КМС","bib":"30202","status":"OK","time":1331,"leg":2,"team_place":5},
+{"name":"Белов Никита","year":2007,"team":"О-СЕСТРОРЕЦК","rank":"КМС","bib":"30204","status":"OK","time":1264,"leg":3,"team_place":5}
+]},
+{"name":"Мдо21","results":[
+{"name":"Яковлев Даниил","year":2004,"team":"Сестрорецк А.С.","rank":"КМС","bib":"15101","status":"OK","time":1303,"leg":1,"team_place":1},
+{"name":"Апатенков Никита","year":2004,"team":"Сестрорецк А.С.","rank":"КМС","bib":"15102","status":"OK","time":1276,"leg":2,"team_place":1},
+{"name":"Яковлев Даниил","year":2004,"team":"Сестрорецк А.С.","rank":"КМС","bib":"15103","status":"OK","time":1293,"leg":3,"team_place":1}
+]},
+{"name":"Мужчины","results":[
+{"name":"Зволянский Максим","year":2003,"team":"СШОР им В.Коренькова","rank":"КМС","bib":"10201","status":"OK","time":1130,"leg":1,"team_time":1130,"team_place":1},
+{"name":"Едемский Андрей","year":1981,"team":"СШОР им В.Коренькова","rank":"КМС","bib":"10202","status":"OK","time":1195,"leg":2,"team_time":2325,"team_place":1},
+{"name":"Зволянский Максим","year":2003,"team":"СШОР им В.Коренькова","rank":"КМС","bib":"10203","status":"OK","time":1105,"leg":3,"team_time":3431,"team_place":1},
+{"name":"Едемский Андрей","year":1981,"team":"СШОР им В.Коренькова","rank":"КМС","bib":"10204","status":"OK","time":1089,"leg":4,"team_time":4520,"team_place":1},
+{"name":"Колтунов Владимир","year":1974,"team":"mtbo.org","bib":"10301","status":"OK","time":1205,"leg":1,"team_time":1205,"team_place":2},
+{"name":"Бондаренко Игорь","year":1968,"team":"mtbo.org","rank":"КМС","bib":"10302","status":"OK","time":1179,"leg":2,"team_time":2385,"team_place":2},
+{"name":"Колтунов Владимир","year":1974,"team":"mtbo.org","bib":"10303","status":"OK","time":1240,"leg":3,"team_time":3626,"team_place":2},
+{"name":"Бондаренко Игорь","year":1968,"team":"mtbo.org","rank":"КМС","bib":"10304","status":"OK","time":1062,"leg":4,"team_time":4688,"team_place":2},
+{"name":"Лаптев Юрий","year":1994,"team":"Норд-Вест/Fox","rank":"II","bib":"10101","status":"OK","time":1345,"leg":1,"team_time":1345,"team_place":3},
+{"name":"Семеняко Дмитрий","year":1981,"team":"Норд-Вест/Fox","rank":"КМС","bib":"10102","status":"OK","time":1342,"leg":2,"team_time":2688,"team_place":3},
+{"name":"Лаптев Юрий","year":1994,"team":"Норд-Вест/Fox","rank":"II","bib":"10103","status":"OK","time":1249,"leg":3,"team_time":3937,"team_place":3},
+{"name":"Семеняко Дмитрий","year":1981,"team":"Норд-Вест/Fox","rank":"КМС","bib":"10104","status":"OK","time":1164,"leg":4,"team_time":5101,"team_place":3},
+{"name":"Апатенков Сергей","year":1980,"team":"100X24.RU","rank":"МС","bib":"10401","status":"OK","time":1176,"leg":1,"team_time":1176,"team_place":4},
+{"name":"Марченко Павел","year":1982,"team":"Сестрорецк А.С.","rank":"III","bib":"10402","status":"OK","time":1556,"leg":2,"team_time":2733,"team_place":4},
+{"name":"Апатенков Сергей","year":1980,"team":"100X24.RU","rank":"МС","bib":"10403","status":"OK","time":1369,"leg":3,"team_time":4102,"team_place":4},
+{"name":"Марченко Павел","year":1982,"team":"Сестрорецк А.С.","rank":"III","bib":"10404","status":"OK","time":1760,"leg":4,"team_time":5862,"team_place":4}
+]},
+{"name":"М45","results":[
+{"name":"Артамошин Григорий","year":1977,"team":"Лемур","bib":"35101","status":"OK","time":1351,"leg":1,"team_time":1351,"team_place":1},
+{"name":"Муравник Дмитрий","year":1972,"team":"Лемур","bib":"35102","status":"OK","time":1527,"leg":2,"team_time":2878,"team_place":1},
+{"name":"Артамошин Григорий","year":1977,"team":"Лемур","bib":"35103","status":"OK","time":1459,"leg":3,"team_time":4337,"team_place":1},
+{"name":"Муравник Дмитрий","year":1972,"team":"Лемур","bib":"35104","status":"OK","time":1284,"leg":4,"team_time":5621,"team_place":1},
+{"name":"Ушанов Вадим","year":1959,"team":"Азимут","bib":"35202","status":"OK","time":166345,"leg":1,"team_place":2},
+{"name":"Ушанов Вадим","year":1959,"team":"Азимут","bib":"35203","status":"OK","time":3303,"leg":2,"team_place":2}
+]},
+{"name":"Фитнес Д","results":[
+{"name":"Курчакова Елена","bib":"70300","status":"OK","time":2324,"leg":1,"team_time":2324,"team_place":1},
+{"name":"Брючко Мария","year":1975,"team":"лично","bib":"70100","status":"OK","time":3000,"leg":1,"team_time":3000,"team_place":2},
+{"name":"Аксенов Игорь","year":1968,"team":"69 км","bib":"70200","status":"OK","time":2275,"leg":1,"team_time":2275,"team_place":3}
+]}
+]}
+]
+}

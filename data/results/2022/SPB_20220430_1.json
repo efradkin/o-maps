@@ -5,7 +5,7 @@
 "date":"2022-04-30",
 "name":"Кубок Белых Ночей #6",
 "split":[
-{"date":"2022-04-30","source":"http://o-site.spb.ru/_races/2022BN/220430_split.htm","local":"o-site.spb.ru/_races/2022BN/220430_split.htm","date_from":"запись","sha256":"3da584e078c900ce","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 6 этап. классика, 30.04.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-04-30","source":"http://o-site.spb.ru/_races/2022BN/220430_split.htm","local":"o-site.spb.ru/_races/2022BN/220430_split.htm","date_from":"запись","sha256":"3da584e078c900ce","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 6 этап. классика, 30.04.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,34,35,39,40,41,42,43,44,45,46,47,48,49,32,33,37,100],"results":[
 {"name":"ЦВЕТКОВ ДМИТРИЙ","team":"Белые Ночи","bib":"119","status":"OK","place":1,"time":2384,"splits":[184,270,384,524,701,926,996,1118,1336,1436,1553,1702,1811,2003,2121,2190,2311,2375]},

@@ -5,7 +5,7 @@
 "date":"2022-02-23",
 "name":"Праздничный маркир",
 "split":[
-{"date":"2022-02-23","source":"https://o-site.spb.ru/_races/220223/220223_split.htm","local":"o-site.spb.ru/_races/220223/220223_split.htm","date_from":"запись","sha256":"cbec6bac11ade813","parser":"sfr","converter":3,"software":"SFR","title":"ПРАЗДНИЧНЫЙ МАРКИР. Лыжная гонка-маркированная трасса, 23.02.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-02-23","source":"https://o-site.spb.ru/_races/220223/220223_split.htm","local":"o-site.spb.ru/_races/220223/220223_split.htm","date_from":"запись","sha256":"cbec6bac11ade813","parser":"sfr","converter":4,"software":"SFR","title":"ПРАЗДНИЧНЫЙ МАРКИР. Лыжная гонка-маркированная трасса, 23.02.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М11","controls":[131,32,33,134,35,136],"results":[
 {"name":"ЛАНТУХОВ Алексей","year":2012,"team":"Лично","bib":"218","status":"OK","place":1,"time":1583,"penalty":3,"splits":[null,null,440,604,null,997]},

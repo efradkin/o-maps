@@ -5,7 +5,7 @@
 "date":"2022-05-09",
 "name":"Соревнования, посвященные Дню Победы",
 "split":[
-{"date":"2022-05-09","source":"https://o-site.spb.ru/_races/220509/Split_090522.htm","local":"o-site.spb.ru/_races/220509/Split_090522.htm","date_from":"запись","sha256":"4f444778cc01763e","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования посвященные Дню Победы. кросс -- классика - 50, 09.05.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-05-09","source":"https://o-site.spb.ru/_races/220509/Split_090522.htm","local":"o-site.spb.ru/_races/220509/Split_090522.htm","date_from":"запись","sha256":"4f444778cc01763e","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования посвященные Дню Победы. кросс -- классика - 50, 09.05.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[38,39,33,40,65,100],"results":[
 {"last":"ПАЛАДИЕВ","first":"АНТОН","year":2012,"team":"_NORD WEST_Pallada","bib":"662","status":"OK","place":1,"time":774,"splits":[133,304,411,593,719,790],"invalid":"время на КП 790 с больше результата 774 с"},

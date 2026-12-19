@@ -1,0 +1,21 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20220905_1",
+"date":"2022-09-05",
+"name":"Соревнования по спортивному ориентированию",
+"split":[
+{"date":"2022-09-05","local":"orgeo.ru/23833/1_2022-09-05.json","date_from":"orgeo","sha256":"a076575127ee45bf","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"1 Классы","controls":[32,34,39,41,43],"results":[
+{"name":"1 В Класс","team":"Лицей №1 Спутник","bib":"3","status":"OK","place":1,"time":320,"splits":[43,133,197,252,307]},
+{"name":"1.4 Класс","team":"Лицей №1 Спутник","bib":"7","status":"OK","place":2,"time":338,"splits":[30,119,195,267,319]},
+{"name":"1.3 Класс","team":"Лицей №1 Спутник","bib":"6","status":"OK","place":3,"time":387,"splits":[41,143,246,318,374]},
+{"name":"1.1 Класс","team":"Лицей №1 Спутник","bib":"4","status":"OK","place":4,"time":392,"splits":[30,124,207,295,368]},
+{"name":"1 Б Класс","team":"Лицей №1 Спутник","bib":"2","status":"OK","place":5,"time":399,"splits":[60,188,278,332,384]},
+{"name":"1 А Класс","team":"Лицей №1 Спутник","bib":"1","status":"OK","place":6,"time":453,"splits":[41,172,288,370,436]},
+{"name":"1.2 Класс","team":"Лицей №1 Спутник","bib":"5","status":"OK","place":7,"time":545,"splits":[40,183,342,416,528]}
+]}
+]}
+]
+}

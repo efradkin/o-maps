@@ -5,7 +5,7 @@
 "date":"2022-04-09",
 "name":"Перспектива Middle Cup #1",
 "split":[
-{"date":"2022-04-09","source":"https://o-site.spb.ru/_races/220604_PMC/220409_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220409_split.htm","date_from":"запись","sha256":"14162296d0c42c96","parser":"sfr","converter":3,"software":"SFR","title":"220409 Middle Cup 1 этап. , 20:25:37 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA MB ЖB MC ЖC MD ЖD MA",
+{"date":"2022-04-09","source":"https://o-site.spb.ru/_races/220604_PMC/220409_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220409_split.htm","date_from":"запись","sha256":"14162296d0c42c96","parser":"sfr","converter":4,"software":"SFR","title":"220409 Middle Cup 1 этап. , 20:25:37 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA MB ЖB MC ЖC MD ЖD MA",
 "classes":[
 {"name":"MA","controls":[32,33,34,35,36,37,41,36,39,44,38,42,40,50,52,44,46,47,48,49,45,51,43,53],"results":[
 {"name":"КОМАРОВ КИРИЛЛ","team":"HardRunClub","bib":"139","status":"OK","place":1,"time":2752,"splits":[123,252,289,447,524,630,749,840,949,1044,1251,1340,1461,1550,1668,1734,1914,2026,2090,2179,2306,2384,2522,2648]},

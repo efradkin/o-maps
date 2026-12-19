@@ -5,7 +5,7 @@
 "date":"2022-04-24",
 "name":"Царскосельский азимут",
 "split":[
-{"date":"2022-04-24","source":"https://o-site.spb.ru/_races/220424_/220424_split_tsa.htm","local":"o-site.spb.ru/_races/220424_/220424_split_tsa.htm","date_from":"запись","sha256":"fa86c00527f01adf","parser":"sfr","converter":3,"software":"SFR","title":"Царскосельский азимут - 2022. Кросс-выбор (0830121811Я), 24.04.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-04-24","source":"https://o-site.spb.ru/_races/220424_/220424_split_tsa.htm","local":"o-site.spb.ru/_races/220424_/220424_split_tsa.htm","date_from":"запись","sha256":"fa86c00527f01adf","parser":"sfr","converter":4,"software":"SFR","title":"Царскосельский азимут - 2022. Кросс-выбор (0830121811Я), 24.04.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"name":"Семенов Михаил","team":"ГБУ ДО ДТ Пушкинского района","bib":"217","status":"OK","place":1,"time":1230,"punches":[[54,305],[47,353],[48,403],[43,510],[51,587],[45,798],[49,875],[46,1024],[53,1141],[100,1209]]},

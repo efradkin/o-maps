@@ -5,7 +5,7 @@
 "date":"2022-11-05",
 "name":"Кубок Белых Ночей 2022/23, 4 этап",
 "split":[
-{"date":"2022-11-05","source":"http://o-site.spb.ru/_races/2023_bn/221105_split.htm","local":"o-site.spb.ru/_races/2023_bn/221105_split.htm","date_from":"запись","sha256":"15e30df6b98e7f42","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых ночей 5 этап. , 14:26:46 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
+{"date":"2022-11-05","source":"http://o-site.spb.ru/_races/2023_bn/221105_split.htm","local":"o-site.spb.ru/_races/2023_bn/221105_split.htm","date_from":"запись","sha256":"15e30df6b98e7f42","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых ночей 5 этап. , 14:26:46 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
 "classes":[
 {"name":"МА","controls":[36,38,32,33,39,40,41,42,43,51,44,45,46,47,48,49,34,50,37,100],"results":[
 {"name":"ДОЛИНИН ВЛАДИМИР","bib":"165","status":"OK","place":1,"time":3962,"splits":[122,365,536,612,829,956,1265,1503,1618,1853,2131,2417,2570,2645,2894,3217,3370,3541,3836,3919]},
@@ -71,7 +71,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-11-05","source":"http://o-site.spb.ru/_races/2023_bn/221105_res.htm","local":"o-site.spb.ru/_races/2023_bn/221106_split.htm","date_from":"запись","sha256":"db50e341943bc123","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 4 этап. , 15:42:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС MD ЖD МА-рельеф Мс-рельеф МА",
+{"date":"2022-11-05","source":"http://o-site.spb.ru/_races/2023_bn/221105_res.htm","local":"o-site.spb.ru/_races/2023_bn/221106_split.htm","date_from":"запись","sha256":"db50e341943bc123","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 4 этап. , 15:42:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС MD ЖD МА-рельеф Мс-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"Долинин Владимир","bib":"178","status":"OK","place":1,"time":4360},

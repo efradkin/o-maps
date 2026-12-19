@@ -6,7 +6,7 @@
 "endDate":"2022-02-06",
 "name":"VII Всероссийская Зимняя Универсиада",
 "split":[
-{"date":"2022-02-05","source":"https://o-site.spb.ru/_races/210206/split1.htm","local":"o-site.spb.ru/_races/210206/split1.htm","date_from":"заголовок","sha256":"ccc46a5286ff4af4","parser":"sfr","converter":3,"software":"SFR","title":"Тур де Лемболово - 2022. Лыжная гонка-спринт, 05.02.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-02-05","source":"https://o-site.spb.ru/_races/210206/split1.htm","local":"o-site.spb.ru/_races/210206/split1.htm","date_from":"заголовок","sha256":"ccc46a5286ff4af4","parser":"sfr","converter":4,"software":"SFR","title":"Тур де Лемболово - 2022. Лыжная гонка-спринт, 05.02.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М-СТУД","controls":[31,32,33,34,35,36,37,38,39,40,100],"results":[
 {"name":"БЕЛЯКОВ МИХАИЛ","year":2002,"team":"НГУ им.Лесгафта","bib":"197","status":"OK","place":1,"time":934,"splits":[50,119,191,315,376,433,625,678,770,859,908]},
@@ -95,7 +95,7 @@
 {"name":"ПОНИКАРОВСКАЯ ЕЛИЗАВЕТА","year":2003,"team":"СПХФУ","bib":"90","status":"MP","splits":[385,606,null,null,1770,2610,2892,null,null]}
 ]}
 ]},
-{"date":"2022-02-06","source":"https://o-site.spb.ru/_races/210206/220206_split_STUD.htm","local":"o-site.spb.ru/_races/210206/220206_split_STUD.htm","date_from":"имя файла","sha256":"bf4cacc24e7fdc6f","parser":"sfr","converter":3,"software":"SFR","title":"Тур де Лемболово - 2022. Лыжная гонка-классика, 06.02.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-02-06","source":"https://o-site.spb.ru/_races/210206/220206_split_STUD.htm","local":"o-site.spb.ru/_races/210206/220206_split_STUD.htm","date_from":"имя файла","sha256":"bf4cacc24e7fdc6f","parser":"sfr","converter":4,"software":"SFR","title":"Тур де Лемболово - 2022. Лыжная гонка-классика, 06.02.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М-СТУД","controls":[31,32,43,44,46,41,40,48,100],"results":[
 {"name":"БЕЛЯКОВ МИХАИЛ","team":"НГУ им.Лесгафта","bib":"197","status":"OK","place":1,"time":1184,"splits":[190,341,511,632,719,854,968,1111,1158]},

@@ -5,7 +5,7 @@
 "date":"2022-11-12",
 "name":"Кубок Белых Ночей 2022/23, 6 этап",
 "split":[
-{"date":"2022-11-12","source":"http://o-site.spb.ru/_races/2023_bn/221112_split.htm","local":"o-site.spb.ru/_races/2023_bn/221112_split.htm","date_from":"запись","sha256":"c49ab40d0b9feb23","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 6 этап. Петяярви, 12.11.22. , 17:02:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
+{"date":"2022-11-12","source":"http://o-site.spb.ru/_races/2023_bn/221112_split.htm","local":"o-site.spb.ru/_races/2023_bn/221112_split.htm","date_from":"запись","sha256":"c49ab40d0b9feb23","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 6 этап. Петяярви, 12.11.22. , 17:02:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,37,35,38,39,40,41,42,43,44,45,46,47,48,49,36,32,50,51,100],"results":[
 {"name":"Верническо АНТОН","bib":"277","status":"OK","place":1,"time":3838,"splits":[66,182,354,473,1108,1284,1443,1743,2005,2138,2294,2486,2758,2986,3065,3218,3513,3630,3731,3825]},
@@ -101,7 +101,7 @@
 ]}
 ],
 "res":[
-{"date":"2022-11-12","source":"http://o-site.spb.ru/_races/2023_bn/221112_res.htm","local":"o-site.spb.ru/_races/2023_bn/221112_res.htm","date_from":"запись","sha256":"3147665be2bd17b7","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 6 этап. Петяярви, 12.11.22. , 17:02:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
+{"date":"2022-11-12","source":"http://o-site.spb.ru/_races/2023_bn/221112_res.htm","local":"o-site.spb.ru/_races/2023_bn/221112_res.htm","date_from":"запись","sha256":"3147665be2bd17b7","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 6 этап. Петяярви, 12.11.22. , 17:02:19 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"Верническо АНТОН","bib":"277","status":"OK","place":1,"time":3838},

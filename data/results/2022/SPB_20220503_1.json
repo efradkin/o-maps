@@ -5,7 +5,7 @@
 "date":"2022-05-03",
 "name":"Кубок Белых Ночей #8",
 "split":[
-{"date":"2022-05-03","source":"http://o-site.spb.ru/_races/2022BN/220503_split.htm","local":"o-site.spb.ru/_races/2022BN/220503_split.htm","date_from":"запись","sha256":"d783c2956eaa1ad6","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 8 этап. классика, 09:58:03 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖС-рельеф МА",
+{"date":"2022-05-03","source":"http://o-site.spb.ru/_races/2022BN/220503_split.htm","local":"o-site.spb.ru/_races/2022BN/220503_split.htm","date_from":"запись","sha256":"d783c2956eaa1ad6","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 8 этап. классика, 09:58:03 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[38,35,39,34,33,40,41,42,43,44,45,46,47,48,49,50,51,52,37,36,53,54,100],"results":[
 {"name":"ЦВЕТКОВ Дмитрий","bib":"168","status":"OK","place":1,"time":2793,"splits":[149,247,430,542,606,783,861,930,1003,1224,1351,1440,1592,1730,1795,1930,2000,2076,2262,2397,2486,2700,2784]},

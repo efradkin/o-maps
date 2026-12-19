@@ -5,7 +5,7 @@
 "date":"2022-05-21",
 "name":"Российский Азимут - Лен. область",
 "split":[
-{"date":"2022-05-21","source":"https://o-site.spb.ru/_races/220521LO/220521LO_split.htm","local":"o-site.spb.ru/_races/220521LO/220521LO_split.htm","date_from":"запись","sha256":"af69632b8bb05213","parser":"sfr","converter":3,"software":"SFR","title":"\"Российский Азимут 2022\", Ленинградская область",
+{"date":"2022-05-21","source":"https://o-site.spb.ru/_races/220521LO/220521LO_split.htm","local":"o-site.spb.ru/_races/220521LO/220521LO_split.htm","date_from":"запись","sha256":"af69632b8bb05213","parser":"sfr","converter":4,"software":"SFR","title":"\"Российский Азимут 2022\", Ленинградская область",
 "classes":[
 {"name":"Ж10 - 7кп","results":[
 {"name":"Гомзякова Александра","year":2012,"team":"МАУ ВЦФКС Кузьмолово","bib":"446","status":"OK","place":1,"time":461,"punches":[[33,98],[37,179],[50,226],[54,307],[34,359],[57,419],[100,452]]},

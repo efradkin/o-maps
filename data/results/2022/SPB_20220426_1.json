@@ -5,7 +5,7 @@
 "date":"2022-04-26",
 "name":"Перспектива Middle Cup",
 "split":[
-{"date":"2022-04-26","source":"https://o-site.spb.ru/_races/220604_PMC/220426_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220426_split.htm","date_from":"запись","sha256":"ba6b6fcb410038e0","parser":"sfr","converter":3,"software":"SFR","title":"220426 Мидл Кубок Перспектива 4 этап. , 17:03:17 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA MB ЖB MC ЖC MD ЖD MA",
+{"date":"2022-04-26","source":"https://o-site.spb.ru/_races/220604_PMC/220426_split.htm","local":"o-site.spb.ru/_races/220604_PMC/220426_split.htm","date_from":"запись","sha256":"ba6b6fcb410038e0","parser":"sfr","converter":4,"software":"SFR","title":"220426 Мидл Кубок Перспектива 4 этап. , 17:03:17 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA ЖA MB ЖB MC ЖC MD ЖD MA",
 "classes":[
 {"name":"MA","controls":[31,32,38,49,39,50,47,48,43,32,46,42,37,32,45,33,40,36,34,41,35],"results":[
 {"name":"ПАВЛОВ Андрей","team":"Лично","bib":"105","status":"OK","place":1,"time":2123,"splits":[63,124,283,340,405,511,787,893,957,1172,1254,1307,1332,1416,1567,1651,1708,1746,1915,2023,2086]},

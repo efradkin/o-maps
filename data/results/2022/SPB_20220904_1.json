@@ -5,7 +5,7 @@
 "date":"2022-09-04",
 "name":"Мемориал Владимира Алексеева",
 "split":[
-{"date":"2022-09-04","source":"https://o-site.spb.ru/_races/220904/220904_split.htm","local":"o-site.spb.ru/_races/220904/220904_split.htm","date_from":"запись","sha256":"c06ab8584991a893","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Владимира Алексеева. Кросс-классика (0830021811Я), 04.09.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-09-04","source":"https://o-site.spb.ru/_races/220904/220904_split.htm","local":"o-site.spb.ru/_races/220904/220904_split.htm","date_from":"запись","sha256":"c06ab8584991a893","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Владимира Алексеева. Кросс-классика (0830021811Я), 04.09.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"Орлов","first":"Макар","team":"Веста Приозерск","bib":"376","status":"OK","place":1,"time":635,"splits":[75,142,210,385,442,524,618]},

@@ -6,7 +6,7 @@
 "endDate":"2022-11-03",
 "name":"Тренировочный сбор на каникулах",
 "split":[
-{"date":"2022-10-31","source":"https://o-site.spb.ru/_races/221103/221031_split.htm","local":"o-site.spb.ru/_races/221103/221031_split.htm","date_from":"имя файла","sha256":"2160aca8c891f81e","parser":"sfr","converter":3,"software":"SFR","title":"УТС осенние каникулы. , 12:19:00 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2022-10-31","source":"https://o-site.spb.ru/_races/221103/221031_split.htm","local":"o-site.spb.ru/_races/221103/221031_split.htm","date_from":"имя файла","sha256":"2160aca8c891f81e","parser":"sfr","converter":4,"software":"SFR","title":"УТС осенние каникулы. , 12:19:00 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","results":[
 {"name":"Мальшинов Ярослав","team":"ЦФК АВС","bib":"110","status":"OK","place":1,"time":3109,"punches":[[38,142],[31,389],[34,497],[32,948],[45,1120],[44,1322],[40,1527],[41,1720],[36,1841],[42,2105],[39,2282],[35,2517],[43,2631],[33,2815],[37,2988]]},
@@ -75,7 +75,7 @@
 {"name":"Булатников Виктор","team":"СДЮСШОР Балтийский берег","bib":"184","status":"OK","place":14,"time":44559,"punches":[[38,42138],[37,42494],[33,43185],[31,43966]]}
 ]}
 ]},
-{"date":"2022-11-01","race":"221101_split_mar","source":"https://o-site.spb.ru/_races/221103/221101_split_mar.htm","local":"o-site.spb.ru/_races/221103/221101_split_mar.htm","date_from":"имя файла","sha256":"573b0712eb886735","parser":"sfr","converter":3,"software":"SFR","title":"УТС осенние каникулы. Маркир, 01.11.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-11-01","race":"221101_split_mar","source":"https://o-site.spb.ru/_races/221103/221101_split_mar.htm","local":"o-site.spb.ru/_races/221103/221101_split_mar.htm","date_from":"имя файла","sha256":"573b0712eb886735","parser":"sfr","converter":4,"software":"SFR","title":"УТС осенние каникулы. Маркир, 01.11.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44],"results":[
 {"name":"Конанов Дмитрий","team":"ЛСР","bib":"245","status":"OK","place":1,"time":2892,"splits":[427,631,1024,1121,1382,1534,1731,1877,2023,2349,2470,2559,2700,2826]},
@@ -173,7 +173,7 @@
 {"name":"Базиль Ева","team":"КАЛИНКА Санкт-Петербург","bib":"183","status":"MP","splits":[1352,3584,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2022-11-01","race":"221101_split_zad","source":"https://o-site.spb.ru/_races/221103/221101_split_zad.htm","local":"o-site.spb.ru/_races/221103/221101_split_zad.htm","date_from":"имя файла","sha256":"88f4dc9c5e6eb4ea","parser":"sfr","converter":3,"software":"SFR","title":"УТС осенние каникулы. Заданное направление, 01.11.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-11-01","race":"221101_split_zad","source":"https://o-site.spb.ru/_races/221103/221101_split_zad.htm","local":"o-site.spb.ru/_races/221103/221101_split_zad.htm","date_from":"имя файла","sha256":"88f4dc9c5e6eb4ea","parser":"sfr","converter":4,"software":"SFR","title":"УТС осенние каникулы. Заданное направление, 01.11.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[40,41,42,34,36,37,38,35,33,32,43,31,44],"results":[
 {"name":"Тимофеев Иван","team":"МАУ ВЦФКС Кузьмолово","bib":"221","status":"OK","place":1,"time":2598,"splits":[575,648,729,911,1307,1507,1577,1765,2016,2187,2331,2432,2550]},
@@ -232,7 +232,7 @@
 {"name":"Никифоров Роман","team":"ЦФК АВС","bib":"164","status":"MP"}
 ]}
 ]},
-{"date":"2022-11-02","source":"https://o-site.spb.ru/_races/221103/221102_split.htm","local":"o-site.spb.ru/_races/221103/221102_split.htm","date_from":"имя файла","sha256":"53cb2dc927c2694f","parser":"sfr","converter":3,"software":"SFR","title":"УТС осенние каникулы. , 20:55:00 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D ЗН от тренера A",
+{"date":"2022-11-02","source":"https://o-site.spb.ru/_races/221103/221102_split.htm","local":"o-site.spb.ru/_races/221103/221102_split.htm","date_from":"имя файла","sha256":"53cb2dc927c2694f","parser":"sfr","converter":4,"software":"SFR","title":"УТС осенние каникулы. , 20:55:00 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D ЗН от тренера A",
 "classes":[
 {"name":"A","results":[
 {"name":"Евгенов Сергей","year":2008,"team":"КАЛИНКА Санкт-Петербург","bib":"106","status":"OK","place":1,"time":1724,"punches":[[43,644],[45,726],[41,780],[36,846],[37,990],[33,1052],[39,1114],[32,1183],[40,1239],[34,1284],[38,1349],[35,1454],[31,1549],[42,1622],[44,1674]]},
@@ -375,7 +375,7 @@
 {"name":"Бушманова Вика","bib":"991","status":"MP","punches":[[42,700],[43,1031],[45,1479],[41,1778],[36,2022],[35,2613],[31,2836],[44,3030]]}
 ]}
 ]},
-{"date":"2022-11-03","source":"https://o-site.spb.ru/_races/221103/221103_split.htm","local":"o-site.spb.ru/_races/221103/221103_split.htm","date_from":"имя файла","sha256":"5f0986e516e6665c","parser":"sfr","converter":3,"software":"SFR","title":"УТС осенние каникулы. , 03.11.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-11-03","source":"https://o-site.spb.ru/_races/221103/221103_split.htm","local":"o-site.spb.ru/_races/221103/221103_split.htm","date_from":"имя файла","sha256":"5f0986e516e6665c","parser":"sfr","converter":4,"software":"SFR","title":"УТС осенние каникулы. , 03.11.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45],"results":[
 {"name":"Мальшинов Ярослав","team":"ЦФК АВС","bib":"110","status":"OK","place":1,"time":999,"splits":[162,201,279,436,483,520,550,587,626,716,760,870,927,946,963]},

@@ -5,7 +5,7 @@
 "date":"2022-05-21",
 "name":"Российский Азимут",
 "split":[
-{"date":"2022-05-21","source":"https://o-site.spb.ru/_races/220521/220521-split.htm","local":"o-site.spb.ru/_races/220521/220521-split.htm","date_from":"запись","sha256":"a748637959951624","parser":"sfr","converter":3,"software":"SFR","title":"Российский азимут - 2022. Парк 300-летия С-Петербурга, 21.05.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-05-21","source":"https://o-site.spb.ru/_races/220521/220521-split.htm","local":"o-site.spb.ru/_races/220521/220521-split.htm","date_from":"запись","sha256":"a748637959951624","parser":"sfr","converter":4,"software":"SFR","title":"Российский азимут - 2022. Парк 300-летия С-Петербурга, 21.05.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[32,34,38,39,40,44,46,51,56,100],"results":[
 {"name":"РАЕВ Евгений","year":2010,"team":"НОРД ВЕСТ 2","bib":"5313","status":"OK","place":1,"time":555,"splits":[119,143,231,270,296,351,396,453,519,547]},

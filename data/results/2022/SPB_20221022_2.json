@@ -144,5 +144,35 @@
 {"name":"Кондратьев Артём","year":1986,"bib":"503","status":"NR","punches":[[67,299],[49,396],[46,671],[55,887],[57,1412],[56,1586]]}
 ]}
 ]}
+],
+"res":[
+{"date":"2022-10-22","source":"https://o-site.spb.ru/_races/221022_50Verst/result_50_Voyrst_2022.pdf","local":"o-site.spb.ru/_races/221022_50Verst/result_50_Voyrst_2022.pdf","date_from":"заголовок","sha256":"8ecceeed2660eab1","parser":"official-pdf","converter":1,"software":"официальный протокол (Word)","title":"1. III КЛУБНАЯ НОЧНАЯ ЭСТАФЕТА. 50 ВЁРСТ. 22.10.2022. Цвелодубово. Женщины",
+"classes":[
+{"name":"Фитнес 4","results":[
+{"name":"Хлызов Дмитрий","year":1992,"team":"HSE","bib":"202","status":"NR"},
+{"name":"Касплер Ольга","year":1981,"bib":"205","status":"NR"}
+]},
+{"name":"Фитнес 6","results":[
+{"name":"Кононов Иван","year":1973,"team":"KONONOV","bib":"309","rank":"МС","status":"NR"},
+{"name":"Вилькс Илья","year":1988,"team":"Санкт Петербург","bib":"302","status":"NR"},
+{"name":"Голубева Виктория","year":1979,"team":"Neva-Fox","bib":"304","rank":"КМС","status":"NR"},
+{"name":"Тучин Станислав","year":1989,"bib":"316","status":"NR"},
+{"name":"Калинин Евгений","year":1983,"team":"Санкт-Петербург","bib":"307","status":"NR"},
+{"name":"Семеняко Диана","year":2004,"team":"Fox","bib":"313","rank":"КМС","status":"NR"},
+{"name":"Соколов Николай","year":1973,"team":"CN","bib":"315","status":"NR"},
+{"name":"Белякова Анастасия","year":2004,"team":"Тамбов","bib":"301","rank":"КМС","status":"NR"},
+{"name":"Яхновский Кирилл","year":1988,"bib":"317","status":"NR"},
+{"name":"Куприенко Ольга","year":1978,"team":"О-сайт","bib":"310","rank":"МС","status":"NR"},
+{"name":"Колобов Андрей","year":1973,"team":"CN","bib":"308","rank":"МС","status":"NR"},
+{"name":"Золкина Мария","year":2002,"bib":"306","status":"NR"},
+{"name":"Золкин Антон","year":1969,"bib":"305","status":"NR"},
+{"name":"Семеняко Дмитрий","year":1981,"team":"Fox","bib":"314","rank":"КМС","status":"MP"}
+]},
+{"name":"Фитнес 10","results":[
+{"name":"Аверичев Дмитрий","year":1972,"team":"Каякеры","bib":"501","status":"NR"},
+{"name":"Волков Александр","year":1971,"bib":"502","status":"NR"},
+{"name":"Кондратьев Артём","year":1986,"bib":"503","status":"MP"}
+]}
+]}
 ]
 }

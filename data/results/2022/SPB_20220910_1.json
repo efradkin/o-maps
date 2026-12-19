@@ -5,7 +5,7 @@
 "date":"2022-09-10",
 "name":"Кубок Белых Ночей #1",
 "split":[
-{"date":"2022-09-10","source":"http://o-site.spb.ru/_races/2023_bn/220910_split.htm","local":"o-site.spb.ru/_races/2023_bn/220910_split.htm","date_from":"запись","sha256":"6a9cc0df0fb21218","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. 1 этап, 15:00:23 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф ЖА-рельеф ЖС-рельеф МА",
+{"date":"2022-09-10","source":"http://o-site.spb.ru/_races/2023_bn/220910_split.htm","local":"o-site.spb.ru/_races/2023_bn/220910_split.htm","date_from":"запись","sha256":"6a9cc0df0fb21218","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей. 1 этап, 15:00:23 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф ЖА-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[32,38,39,40,33,41,35,42,43,46,47,48,49,50,51,52,45,44,37,100],"results":[
 {"name":"ЗЕМЛЯКОВ АЛЕКСЕЙ","team":"КУЗЬМОЛОВО","bib":"122","status":"OK","place":1,"time":3097,"splits":[124,255,464,550,790,917,1012,1163,1481,1621,1922,2103,2196,2411,2512,2638,2779,2932,3016,3074]},

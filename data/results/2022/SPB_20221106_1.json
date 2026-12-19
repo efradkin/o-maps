@@ -5,7 +5,7 @@
 "date":"2022-11-06",
 "name":"Перспектива 100 КП",
 "split":[
-{"date":"2022-11-06","source":"https://o-site.spb.ru/_races/221106_100kp/221106_100_split.htm","local":"o-site.spb.ru/_races/221106_100kp/221106_100_split.htm","date_from":"запись","sha256":"4b90c07cd0e3c645","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива 100 КП. , 12:40:59 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЮ ЖЮ МЭ ЖЭ МВ ЖВ МЮ",
+{"date":"2022-11-06","source":"https://o-site.spb.ru/_races/221106_100kp/221106_100_split.htm","local":"o-site.spb.ru/_races/221106_100kp/221106_100_split.htm","date_from":"запись","sha256":"4b90c07cd0e3c645","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива 100 КП. , 12:40:59 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЮ ЖЮ МЭ ЖЭ МВ ЖВ МЮ",
 "classes":[
 {"name":"МЮ","results":[
 {"name":"Мулинов Кирилл","year":2008,"team":"'Ингрия' МАУ ВЦФКС","bib":"260","status":"OK","place":1,"time":1537,"punches":[[133,35],[60,102],[67,139],[42,183],[128,215],[56,256],[125,347],[57,389],[110,449],[87,483],[127,499],[45,564],[136,667],[39,725],[64,801],[135,856],[126,1052],[131,1090],[118,1163],[46,1204],[59,1257],[117,1312],[109,1346],[129,1448],[130,1512]]},

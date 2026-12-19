@@ -5,7 +5,7 @@
 "date":"2022-07-30",
 "name":"Кубок Белых Ночей, 15 этап",
 "split":[
-{"date":"2022-07-30","source":"http://o-site.spb.ru/_races/2022BN/220730_split.htm","local":"o-site.spb.ru/_races/2022BN/220730_split.htm","date_from":"запись","sha256":"12c9aed483f4fb91","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 15 и 16 этапы. классика, 13:10:35 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2022-07-30","source":"http://o-site.spb.ru/_races/2022BN/220730_split.htm","local":"o-site.spb.ru/_races/2022BN/220730_split.htm","date_from":"запись","sha256":"12c9aed483f4fb91","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 15 и 16 этапы. классика, 13:10:35 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[39,31,40,35,36,41,42,43,33,44,45,34,46,47,48,37,38,49,50,51,52,53,54,100],"results":[
 {"name":"Цветков Дмитрий","bib":"301","status":"OK","place":1,"time":2855,"splits":[140,228,339,544,801,865,1062,1182,1255,1356,1435,1579,1720,1812,1919,1994,2084,2196,2307,2376,2537,2657,2760,2841]},

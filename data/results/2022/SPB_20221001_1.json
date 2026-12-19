@@ -5,7 +5,7 @@
 "date":"2022-10-01",
 "name":"Петербургская осень",
 "split":[
-{"date":"2022-10-01","source":"https://o-site.spb.ru/_races/221001/Split_221001.htm","local":"o-site.spb.ru/_races/221001/Split_221001.htm","date_from":"запись","sha256":"4a68a9b95f842da6","parser":"sfr","converter":3,"software":"SFR","title":"ПЕТЕРБУРГСКАЯ ОСЕНЬ. Кросс-классика (0830021811Я), 01.10.2022. Протокол результатов (промежуточные времена).",
+{"date":"2022-10-01","source":"https://o-site.spb.ru/_races/221001/Split_221001.htm","local":"o-site.spb.ru/_races/221001/Split_221001.htm","date_from":"запись","sha256":"4a68a9b95f842da6","parser":"sfr","converter":4,"software":"SFR","title":"ПЕТЕРБУРГСКАЯ ОСЕНЬ. Кросс-классика (0830021811Я), 01.10.2022. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,38,100],"results":[
 {"name":"ПАЛАДИЕВ АНТОН","team":"NORD WEST_Pallada","bib":"418","status":"OK","place":1,"time":591,"splits":[97,263,353,387,524,578]},
