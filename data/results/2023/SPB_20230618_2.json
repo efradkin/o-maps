@@ -5,7 +5,7 @@
 "date":"2023-06-18",
 "name":"Черноозерская средняя",
 "split":[
-{"date":"2023-06-18","source":"https://o-site.spb.ru/_races/ch_m_2023/230618_split.htm","local":"o-site.spb.ru/_races/ch_m_2023/230618_split.htm","date_from":"запись","sha256":"720cb3a6f6a920c2","parser":"sfr","converter":3,"software":"SFR","title":"Черноозерская средняя. классика, 22:28:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2023-06-18","source":"https://o-site.spb.ru/_races/ch_m_2023/230618_split.htm","local":"o-site.spb.ru/_races/ch_m_2023/230618_split.htm","date_from":"запись","sha256":"720cb3a6f6a920c2","parser":"sfr","converter":4,"software":"SFR","title":"Черноозерская средняя. классика, 22:28:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,36,37,38,39,40,41,42,52,43,44,46,45,47,48,49],"results":[
 {"name":"Симанов Александр","team":"Team SPIRIT","bib":"249","status":"OK","place":1,"time":3387,"splits":[73,211,388,579,673,782,1119,1208,1421,1522,1734,1812,1895,2105,2253,2362,2952,3106,3299]},
@@ -246,7 +246,7 @@
 ]}
 ],
 "res":[
-{"date":"2023-06-18","source":"https://o-site.spb.ru/_races/ch_m_2023/230618_res.htm","local":"o-site.spb.ru/_races/ch_m_2023/230618_res.htm","date_from":"запись","sha256":"9e2d03a32b86871d","parser":"sfr","converter":3,"software":"SFR","title":"Черноозерская средняя. классика, 22:28:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2023-06-18","source":"https://o-site.spb.ru/_races/ch_m_2023/230618_res.htm","local":"o-site.spb.ru/_races/ch_m_2023/230618_res.htm","date_from":"запись","sha256":"9e2d03a32b86871d","parser":"sfr","converter":4,"software":"SFR","title":"Черноозерская средняя. классика, 22:28:49 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"name":"Симанов Александр","team":"Team SPIRIT","bib":"249","status":"OK","place":1,"time":3387},

@@ -5,7 +5,7 @@
 "date":"2023-09-16",
 "name":"Эстафета «Змей Горыныч»",
 "split":[
-{"date":"2023-09-16","race":"split1","source":"https://o-site.spb.ru/_races/230916_zg_relay/split1.htm","local":"o-site.spb.ru/_races/230916_zg_relay/split1.htm","date_from":"запись","sha256":"fdd9ca4be2e72119","parser":"sfr","converter":3,"software":"SFR","title":"Змей Горыныч. Пролог, 16.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-16","race":"split1","source":"https://o-site.spb.ru/_races/230916_zg_relay/split1.htm","local":"o-site.spb.ru/_races/230916_zg_relay/split1.htm","date_from":"запись","sha256":"fdd9ca4be2e72119","parser":"sfr","converter":4,"software":"SFR","title":"Змей Горыныч. Пролог, 16.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мальчики","results":[
 {"name":"Здебловский Костя","year":2011,"team":"NORD WEST","bib":"611","rank":"1р","status":"OK","place":1,"time":505,"punches":[[70,172],[76,231],[63,325],[67,397],[200,467]]},
@@ -164,7 +164,7 @@
 {"name":"Карпенкова Елена","year":1968,"team":"Customs","bib":"1061","rank":"3ю","status":"MP","splits":[755,1048,1335,2148,2913,3561,3968,null,null,null,null,null,null,null,4676]}
 ]}
 ]},
-{"date":"2023-09-16","race":"split2","source":"https://o-site.spb.ru/_races/230916_zg_relay/split2.htm","local":"o-site.spb.ru/_races/230916_zg_relay/split2.htm","date_from":"запись","sha256":"d9813fa2b764e26b","parser":"sfr","converter":3,"software":"SFR","title":"Змей Горыныч. Финал, 16.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-16","race":"split2","source":"https://o-site.spb.ru/_races/230916_zg_relay/split2.htm","local":"o-site.spb.ru/_races/230916_zg_relay/split2.htm","date_from":"запись","sha256":"d9813fa2b764e26b","parser":"sfr","converter":4,"software":"SFR","title":"Змей Горыныч. Финал, 16.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мальчики","results":[
 {"name":"Раев Евгений","year":2010,"team":"NORD WEST","bib":"61.2","rank":"1р","status":"OK","place":1,"time":1099,"punches":[[103,89],[63,152],[95,260],[96,318],[97,358],[111,520],[124,568],[113,636],[120,711],[156,759],[162,773],[163,777],[166,791],[155,804],[160,835],[167,845],[121,868],[74,956],[115,1022],[200,1066]]},

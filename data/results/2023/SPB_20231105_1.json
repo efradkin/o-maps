@@ -5,7 +5,7 @@
 "date":"2023-11-05",
 "name":"Перспектива",
 "split":[
-{"date":"2023-11-05","source":"https://o-site.spb.ru/_races/231105_P/231105_split1.htm","local":"o-site.spb.ru/_races/231105_P/231105_split1.htm","date_from":"запись","sha256":"16b7ae3097d213c1","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , повторной SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МA ЖА МB ЖВ МC МD ЖС ЖD МA",
+{"date":"2023-11-05","source":"https://o-site.spb.ru/_races/231105_P/231105_split1.htm","local":"o-site.spb.ru/_races/231105_P/231105_split1.htm","date_from":"запись","sha256":"16b7ae3097d213c1","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. , повторной SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МA ЖА МB ЖВ МC МD ЖС ЖD МA",
 "classes":[
 {"name":"МA","controls":[41,47,45,42,44,40,39,35,33,36,43,38,46,34,31,37,32],"results":[
 {"name":"Квасков Дмитрий","year":2006,"team":"р-н Василеостровский, лично","bib":"108","status":"OK","place":1,"time":2568,"splits":[130,201,295,553,592,633,731,845,1260,1328,1618,1715,1932,1986,2223,2372,2553]},

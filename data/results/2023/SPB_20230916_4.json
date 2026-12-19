@@ -6,7 +6,7 @@
 "endDate":"2023-09-17",
 "name":"Чемпионат и Первенство СПб — спорт глухих",
 "split":[
-{"date":"2023-09-16","race":"230916_split_open","source":"https://o-site.spb.ru/_races/230916_gl/230916_split_open.htm","local":"o-site.spb.ru/_races/230916_gl/230916_split_open.htm","date_from":"имя файла","sha256":"fa89a99ba6dabb2e","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга по спорту глухих - спортивное орШиринян . кросс-спринт (1142091711Я), 16.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-16","race":"230916_split_open","source":"https://o-site.spb.ru/_races/230916_gl/230916_split_open.htm","local":"o-site.spb.ru/_races/230916_gl/230916_split_open.htm","date_from":"имя файла","sha256":"fa89a99ba6dabb2e","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга по спорту глухих - спортивное орШиринян . кросс-спринт (1142091711Я), 16.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[40,39,38,44,34,41,100],"results":[
 {"name":"БОЛЬШАКОВ АЛЕКСАНДР","team":"АВС","bib":"107","status":"OK","place":1,"time":503,"splits":[104,182,286,345,449,479,494]},
@@ -65,7 +65,7 @@
 {"name":"БЕЛИК Роман","team":"Северный ветер","bib":"10005","status":"MP","splits":[71,116,182,250,318,442,546,620,680,759,847,null,970,1024]}
 ]}
 ]},
-{"date":"2023-09-16","race":"Split_16.09.23","source":"https://o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm","local":"o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm","date_from":"имя файла","sha256":"67230ceff83889fb","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга по спорту глухих - спортивное орШиринян . кросс-спринт (1142091711Я), 16.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-16","race":"Split_16.09.23","source":"https://o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm","local":"o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm","date_from":"имя файла","sha256":"67230ceff83889fb","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга по спорту глухих - спортивное орШиринян . кросс-спринт (1142091711Я), 16.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мужчины","controls":[31,33,34,35,36,37,38,39,40,41,42,43,44,100],"results":[
 {"name":"ЯРОШОВЕЦ РОМАН","team":"31КП-СЕСТРОРЕЦК","bib":"30","status":"OK","place":1,"time":817,"splits":[38,67,114,171,219,318,419,487,536,585,666,681,768,811]},
@@ -132,7 +132,7 @@
 {"name":"ЧЕКАВАЯ УЛЬЯНА","team":"31КП-СЕСТРОРЕЦК","bib":"71","status":"MP","splits":[247,368,772,938,1089,1135,null]}
 ]}
 ]},
-{"date":"2023-09-17","race":"230917_split_open","source":"https://o-site.spb.ru/_races/230916_gl/230917_split_open.htm","local":"o-site.spb.ru/_races/230916_gl/230917_split_open.htm","date_from":"имя файла","sha256":"7eb6f9240f69c090","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга спорт глухих - спортивное ориентирование. кросс-классика, 17.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-17","race":"230917_split_open","source":"https://o-site.spb.ru/_races/230916_gl/230917_split_open.htm","local":"o-site.spb.ru/_races/230916_gl/230917_split_open.htm","date_from":"имя файла","sha256":"7eb6f9240f69c090","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга спорт глухих - спортивное ориентирование. кросс-классика, 17.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[39,45,42,36,100],"results":[
 {"name":"ПИЛОСЬЯН ОЛЬА","team":"DELTA","bib":"126","status":"OK","place":1,"time":867,"splits":[195,410,549,788,859]},
@@ -190,7 +190,7 @@
 {"name":"МАЙНМСТ Никита","team":"DELTA","bib":"175","status":"MP","splits":[301,750,null,3013,3248,null,null,null,null,null,null,null,5359]}
 ]}
 ]},
-{"date":"2023-09-17","race":"Split_17.09.23","source":"https://o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm","local":"o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm","date_from":"имя файла","sha256":"0b8e4e7377d77b93","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга спорт глухих - спортивное ориентирование. кросс-классика, 17.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-17","race":"Split_17.09.23","source":"https://o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm","local":"o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm","date_from":"имя файла","sha256":"0b8e4e7377d77b93","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга спорт глухих - спортивное ориентирование. кросс-классика, 17.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мужчины","controls":[46,38,31,32,33,34,35,43,40,41,42,36,100],"results":[
 {"name":"БИБИЧ ПАВЕЛ","team":"31КП-СЕСТРОРЕЦК","bib":"28","status":"OK","place":1,"time":2012,"splits":[69,197,399,561,636,912,1088,1126,1423,1574,1879,1976,2007]},

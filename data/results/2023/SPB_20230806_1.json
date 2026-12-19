@@ -5,7 +5,7 @@
 "date":"2023-08-06",
 "name":"Перспектива",
 "split":[
-{"date":"2023-08-06","source":"https://o-site.spb.ru/_races/230806/230806_split.htm","local":"o-site.spb.ru/_races/230806/230806_split.htm","date_from":"запись","sha256":"5a2347e6a6829afc","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. кросс-классика, 11:33:36 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МA МB МC МD ЖА ЖВ ЖС ЖD МA",
+{"date":"2023-08-06","source":"https://o-site.spb.ru/_races/230806/230806_split.htm","local":"o-site.spb.ru/_races/230806/230806_split.htm","date_from":"запись","sha256":"5a2347e6a6829afc","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. кросс-классика, 11:33:36 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МA МB МC МD ЖА ЖВ ЖС ЖD МA",
 "classes":[
 {"name":"МA","controls":[31,32,40,38,44,45,43,42,41,49,47,46,38,33,37,36,34],"results":[
 {"name":"Масловский Дмитрий","team":"Kuzmolovo JP","bib":"107","status":"OK","place":1,"time":1974,"splits":[49,174,235,455,598,735,823,921,1028,1111,1319,1362,1450,1657,1809,1885,1941]},

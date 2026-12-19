@@ -5,7 +5,7 @@
 "date":"2023-07-16",
 "name":"Перспектива",
 "split":[
-{"date":"2023-07-16","source":"https://o-site.spb.ru/_races/230716/230716_split.htm","local":"o-site.spb.ru/_races/230716/230716_split.htm","date_from":"запись","sha256":"ff473234ad5fc648","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. кросс-классика, 16.07.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-07-16","source":"https://o-site.spb.ru/_races/230716/230716_split.htm","local":"o-site.spb.ru/_races/230716/230716_split.htm","date_from":"запись","sha256":"ff473234ad5fc648","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. кросс-классика, 16.07.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МA","controls":[31,33,34,35,36,38,40,41,42,43,44,45,46,47,48,49,50,32],"results":[
 {"name":"Родионов Богдан","bib":"300","status":"OK","place":1,"time":2133,"splits":[122,246,334,419,613,688,760,884,1042,1194,1306,1373,1464,1730,1875,1950,2019,2093]},

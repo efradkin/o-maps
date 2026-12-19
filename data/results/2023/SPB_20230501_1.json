@@ -5,7 +5,7 @@
 "date":"2023-05-01",
 "name":"Яркий Кубок",
 "split":[
-{"date":"2023-05-01","source":"https://o-site.spb.ru/_races/230501/230501_split.htm","local":"o-site.spb.ru/_races/230501/230501_split.htm","date_from":"запись","sha256":"1c522506864d6af7","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок, 1 этап. кросс-классика, 01.05.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-05-01","source":"https://o-site.spb.ru/_races/230501/230501_split.htm","local":"o-site.spb.ru/_races/230501/230501_split.htm","date_from":"запись","sha256":"1c522506864d6af7","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок, 1 этап. кросс-классика, 01.05.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[33,49,45,59,34,37,47,31,100],"results":[
 {"name":"Филимонова София","year":2013,"team":"Белые Ночи","bib":"317","status":"OK","place":1,"time":3008,"splits":[89,170,270,333,1622,2444,2629,2942,2991]},

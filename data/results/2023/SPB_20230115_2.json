@@ -5,7 +5,7 @@
 "date":"2023-01-15",
 "name":"Чемпионат и Первенство ЛО, лыжная гонка - спринт",
 "split":[
-{"date":"2023-01-15","local":"orgeo.ru/25884/4_2023-01-15.json","date_from":"orgeo","sha256":"a7b6697567cee083","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2023-01-15","local":"orgeo.ru/25884/4_2023-01-15.json","date_from":"orgeo","sha256":"a7b6697567cee083","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж11","controls":[53,50,51,52,60,100],"results":[
 {"name":"Трушкова Вероника","team":"Эверест","bib":"240","status":"OK","place":1,"time":696,"splits":[107,235,322,442,550,677]},

@@ -5,7 +5,7 @@
 "date":"2023-11-11",
 "name":"Маркир 110%",
 "split":[
-{"date":"2023-11-11","source":"https://o-site.spb.ru/_races/231111/231111_split.htm","local":"o-site.spb.ru/_races/231111/231111_split.htm","date_from":"запись","sha256":"83a63629608be290","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110%. Орехово, 13:00:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
+{"date":"2023-11-11","source":"https://o-site.spb.ru/_races/231111/231111_split.htm","local":"o-site.spb.ru/_races/231111/231111_split.htm","date_from":"запись","sha256":"83a63629608be290","parser":"sfr","converter":4,"software":"SFR","title":"Маркир 110%. Орехово, 13:00:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Рудная Анастасия","year":1990,"team":"РЕЗЕРВ","bib":"801","status":"OK","place":1,"time":3192,"punches":[[131,99],[132,208],[133,376],[34,514],[35,658],[136,1130],[37,1285],[38,1387],[139,1551],[140,1958],[41,2260],[142,2402],[43,2779],[144,3096]]},
@@ -328,7 +328,7 @@
 ]}
 ],
 "res":[
-{"date":"2023-11-11","source":"https://o-site.spb.ru/_races/231111/231111_res.htm","local":"o-site.spb.ru/_races/231111/231111_res.htm","date_from":"запись","sha256":"88229cd3edf14bc1","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110%. Орехово, 13:00:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
+{"date":"2023-11-11","source":"https://o-site.spb.ru/_races/231111/231111_res.htm","local":"o-site.spb.ru/_races/231111/231111_res.htm","date_from":"запись","sha256":"88229cd3edf14bc1","parser":"sfr","converter":4,"software":"SFR","title":"Маркир 110%. Орехово, 13:00:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖA ЖB ЖC ЖD ЖE МA МB МC МD МE ЖA",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Рудная Анастасия","year":1990,"team":"РЕЗЕРВ","bib":"801","status":"OK","place":1,"time":3192},

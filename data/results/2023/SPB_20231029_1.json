@@ -5,7 +5,7 @@
 "date":"2023-10-29",
 "name":"Петербургская осень",
 "split":[
-{"date":"2023-10-29","source":"https://o-site.spb.ru/_races/231029/Split1_231029.htm","local":"o-site.spb.ru/_races/231029/Split1_231029.htm","date_from":"запись","sha256":"0c63ce9a1248b20a","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. кросс-классика, 29.10.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-10-29","source":"https://o-site.spb.ru/_races/231029/Split1_231029.htm","local":"o-site.spb.ru/_races/231029/Split1_231029.htm","date_from":"запись","sha256":"0c63ce9a1248b20a","parser":"sfr","converter":4,"software":"SFR","title":"Петербургская осень. кросс-классика, 29.10.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[60,63,31,43,45,59,56,57,100],"results":[
 {"name":"ВОЛОХОВ ИВАН","year":2013,"team":"Балтийский Берег-339","bib":"196","rank":"2ю","status":"OK","place":1,"time":1234,"splits":[109,167,243,421,537,914,1010,1166,1214]},

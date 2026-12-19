@@ -5,7 +5,7 @@
 "date":"2023-03-08",
 "name":"Снежная тропа",
 "split":[
-{"date":"2023-03-08","source":"https://o-site.spb.ru/_races/230308_st/230308_split.htm","local":"o-site.spb.ru/_races/230308_st/230308_split.htm","date_from":"запись","sha256":"3665fde300155414","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Спринт, 08.03.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-03-08","source":"https://o-site.spb.ru/_races/230308_st/230308_split.htm","local":"o-site.spb.ru/_races/230308_st/230308_split.htm","date_from":"запись","sha256":"3665fde300155414","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа. Спринт, 08.03.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж09","controls":[31,34,45,46,58,60,100],"results":[
 {"name":"НАЙДИОНОВА Ронья","team":"СДЮШОР 2 НОРД ВЕСТ","bib":"2892","status":"OK","place":1,"time":1541,"splits":[106,188,958,1110,1348,1430,1518]},

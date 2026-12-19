@@ -5,7 +5,7 @@
 "date":"2023-09-23",
 "name":"Золотые кольца",
 "split":[
-{"date":"2023-09-23","race":"230923SV_split","source":"https://o-site.spb.ru/_races/230923/230923SV_split.htm","local":"o-site.spb.ru/_races/230923/230923SV_split.htm","date_from":"запись","sha256":"840a240744a2a541","parser":"sfr","converter":3,"software":"SFR","title":"Золотые Кольца. командный выбор, 23.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-23","race":"230923SV_split","source":"https://o-site.spb.ru/_races/230923/230923SV_split.htm","local":"o-site.spb.ru/_races/230923/230923SV_split.htm","date_from":"запись","sha256":"840a240744a2a541","parser":"sfr","converter":4,"software":"SFR","title":"Золотые Кольца. командный выбор, 23.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"name":"Радомская Анастасия","year":1999,"team":"БН","bib":"101","status":"OK","place":1,"time":3880,"punches":[[37,1626],[41,1918],[42,2155],[44,2547],[45,2663],[43,2827],[40,3258],[38,3443],[39,3584]]},
@@ -80,7 +80,7 @@
 {"name":"Никитин Михаил","year":1945,"team":"лично","bib":"304","status":"OK","place":12,"time":7491,"punches":[[39,647],[38,819],[40,1200],[42,4252],[41,4625],[36,5369]]}
 ]}
 ]},
-{"date":"2023-09-23","race":"230923TT_split","source":"https://o-site.spb.ru/_races/230923/230923TT_split.htm","local":"o-site.spb.ru/_races/230923/230923TT_split.htm","date_from":"запись","sha256":"db3fc025ae02081d","parser":"sfr","converter":3,"software":"SFR","title":"Техника и Тактика. тренировка, 23.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-23","race":"230923TT_split","source":"https://o-site.spb.ru/_races/230923/230923TT_split.htm","local":"o-site.spb.ru/_races/230923/230923TT_split.htm","date_from":"запись","sha256":"db3fc025ae02081d","parser":"sfr","converter":4,"software":"SFR","title":"Техника и Тактика. тренировка, 23.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"D","controls":[54,56,57,58,60,52,65,31,48,54],"results":[
 {"name":"Новокшенова Мария","year":2012,"team":"Nord West","bib":"437","rank":"2р","status":"OK","place":1,"time":2094,"splits":[546,759,865,921,1132,1231,1700,1589,1678,1950],"invalid":"накопленные времена убывают"},

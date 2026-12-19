@@ -6,7 +6,7 @@
 "endDate":"2023-09-25",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2023-09-22","source":"https://o-site.spb.ru/_races/230925/230922_split.htm","local":"o-site.spb.ru/_races/230925/230922_split.htm","date_from":"имя файла","sha256":"d0103175b32831b6","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. Кросс-выбор (0830121811Я), 22.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-22","source":"https://o-site.spb.ru/_races/230925/230922_split.htm","local":"o-site.spb.ru/_races/230925/230922_split.htm","date_from":"имя файла","sha256":"d0103175b32831b6","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-выбор (0830121811Я), 22.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"name":"ЗДЕБЛОВСКИЙ СЕМЕН","year":2014,"team":"НОРД ВЕСТ 2","bib":"197","rank":"3ю","status":"OK","place":1,"time":473,"punches":[[53,32],[32,80],[34,110],[54,189],[47,206],[55,217],[56,273],[57,334],[38,437],[100,468]]},
@@ -222,7 +222,7 @@
 {"name":"ПРУСКАЯ Арина","year":2011,"team":"Сафонова Наталия Алексеевна","bib":"316","status":"MP","punches":[[53,244],[33,303],[34,348],[54,496],[47,551],[55,575],[56,666]]}
 ]}
 ]},
-{"date":"2023-09-23","source":"https://o-site.spb.ru/_races/230925/230923_split.htm","local":"o-site.spb.ru/_races/230925/230923_split.htm","date_from":"имя файла","sha256":"99c2461bdaf9420c","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика (0830021811Я), 23.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-23","source":"https://o-site.spb.ru/_races/230925/230923_split.htm","local":"o-site.spb.ru/_races/230925/230923_split.htm","date_from":"имя файла","sha256":"99c2461bdaf9420c","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика (0830021811Я), 23.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[53,32,34,35,36,100],"results":[
 {"name":"ЗАБОЙКИН АРТЁМ","year":2013,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"191","rank":"3ю","status":"OK","place":1,"time":620,"splits":[120,219,309,385,493,574]},
@@ -487,7 +487,7 @@
 {"bib":"2222","status":"OK","place":2,"time":1954,"splits":[240,401,559,647,892,1033,1314,1389,1437,1614,1692,1902]}
 ]}
 ]},
-{"date":"2023-09-25","source":"https://o-site.spb.ru/_races/230925/230925_split.htm","local":"o-site.spb.ru/_races/230925/230925_split.htm","date_from":"имя файла","sha256":"b8ac51aec2e650cf","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. Кросс-спринт (0830011811Я), 25.09.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-09-25","source":"https://o-site.spb.ru/_races/230925/230925_split.htm","local":"o-site.spb.ru/_races/230925/230925_split.htm","date_from":"имя файла","sha256":"b8ac51aec2e650cf","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-спринт (0830011811Я), 25.09.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,41,35,37,38,39,100],"results":[
 {"name":"АРТЕМЬЕВ МАКАР","team":"FOREST TEAM","bib":"177","status":"OK","place":1,"time":563,"splits":[52,86,153,201,327,429,485,521,554]},

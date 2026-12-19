@@ -5,7 +5,7 @@
 "date":"2023-05-09",
 "name":"Соревнования, посвященные Дню Победы",
 "split":[
-{"date":"2023-05-09","source":"https://o-site.spb.ru/_races/230509/Split_230509.htm","local":"o-site.spb.ru/_races/230509/Split_230509.htm","date_from":"запись","sha256":"a9a9757b5754f2f1","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования посвященные Дню Победы. кросс-классика, 09.05.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-05-09","source":"https://o-site.spb.ru/_races/230509/Split_230509.htm","local":"o-site.spb.ru/_races/230509/Split_230509.htm","date_from":"запись","sha256":"a9a9757b5754f2f1","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования посвященные Дню Победы. кросс-классика, 09.05.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,41,35,69,100],"results":[
 {"name":"ЛАХМАНОВА ЕКАТЕРИНА","year":2014,"team":"Ижора ДТДиМ Колпино","bib":"144","status":"OK","place":1,"time":1033,"splits":[266,393,694,740,881,957,992]},

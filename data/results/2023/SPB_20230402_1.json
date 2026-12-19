@@ -5,7 +5,7 @@
 "date":"2023-04-02",
 "name":"Перспектива. Мини рогейн",
 "res":[
-{"date":"2023-04-02","source":"https://o-site.spb.ru/_races/230402/230402_res.htm","local":"o-site.spb.ru/_races/230402/230402_res.htm","date_from":"запись","sha256":"c7d271545480ce30","parser":"sfr","converter":3,"software":"SFR","title":"Мини рогейн. , 02.04.2023. Протокол результатов.",
+{"date":"2023-04-02","source":"https://o-site.spb.ru/_races/230402/230402_res.htm","local":"o-site.spb.ru/_races/230402/230402_res.htm","date_from":"запись","sha256":"c7d271545480ce30","parser":"sfr","converter":4,"software":"SFR","title":"Мини рогейн. , 02.04.2023. Протокол результатов.",
 "classes":[
 {"name":"Ждо14","results":[
 {"name":"Фоменкова Маргарита","team":"Ингрия","bib":"185","status":"OK","place":1,"time":2677}

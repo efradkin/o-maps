@@ -1,0 +1,28 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20230211_1",
+"date":"2023-02-11",
+"endDate":"2023-02-18",
+"name":"Обучение",
+"res":[
+{"date":"2023-02-18","local":"orgeo.ru/26917/1_2023-02-18.json","date_from":"orgeo","sha256":"313dd9bea7c8171d","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"КОМАНДЫ","results":[
+{"name":"Аверкова Александра","team":"ArtRun","bib":"346","status":"OK","place":1,"time":9791},
+{"name":"Гарифзянов Рамиль","team":"NikerovTeam - 1","bib":"347","status":"OK","place":1,"time":9791},
+{"name":"Долгов Федор","team":"NikerovTeam - 1","bib":"354","status":"OK","place":1,"time":9791},
+{"name":"Участник 2","team":"NikerovTeam - 3","bib":"348","status":"OK","place":1,"time":9791},
+{"name":"Участник 4","team":"TrailSamara","bib":"345","status":"OK","place":1,"time":9791},
+{"name":"Каштанова Лада","team":"ArtRun","bib":"351","status":"DNS"},
+{"name":"Кулешов Иван","team":"OneTeam","bib":"350","status":"DNS"},
+{"name":"Моисеенко Александр","team":"OneTeam","bib":"349","status":"DNS"},
+{"name":"Участник 3","team":"TaBiteam","bib":"352","status":"DNS"},
+{"name":"Участник 3","team":"TrailSamara","bib":"353","status":"DNS"}
+]},
+{"name":"Т5 Мужчины","results":[
+{"name":"Терехов Алексей","team":"ДОДО ПИЦЦА","bib":"656","status":"DNS"}
+]}
+]}
+]
+}

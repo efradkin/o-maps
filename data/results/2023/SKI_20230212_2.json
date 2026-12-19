@@ -1,0 +1,201 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SKI_20230212_2",
+"date":"2023-02-12",
+"name":"Лыжня Заневки-2023",
+"res":[
+{"date":"2023-02-12","race":"день 2","local":"orgeo.ru/26452/2_2023-02-12.json","date_from":"orgeo","sha256":"f0b5cda963cd1212","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"EMPTY","results":[
+{"bib":"159","status":"OK","place":1,"time":218},
+{"bib":"185","status":"OK","place":2,"time":221},
+{"bib":"194","status":"OK","place":3,"time":224},
+{"bib":"191","status":"OK","place":4,"time":256},
+{"bib":"160","status":"OK","place":5,"time":265},
+{"bib":"201","status":"OK","place":5,"time":265},
+{"bib":"135","status":"OK","place":7,"time":268},
+{"bib":"150","status":"OK","place":8,"time":279},
+{"bib":"200","status":"OK","place":9,"time":295},
+{"bib":"190","status":"OK","place":10,"time":334},
+{"bib":"186","status":"OK","place":10,"time":334},
+{"bib":"203","status":"OK","place":12,"time":336},
+{"bib":"199","status":"OK","place":12,"time":336},
+{"bib":"151","status":"OK","place":14,"time":353},
+{"bib":"205","status":"OK","place":15,"time":354},
+{"bib":"163","status":"OK","place":15,"time":354},
+{"bib":"149","status":"OK","place":17,"time":362},
+{"bib":"102","status":"OK","place":18,"time":365},
+{"bib":"212","status":"OK","place":19,"time":384},
+{"bib":"155","status":"OK","place":20,"time":387},
+{"bib":"131","status":"OK","place":21,"time":391},
+{"bib":"152","status":"OK","place":22,"time":410},
+{"bib":"175","status":"OK","place":23,"time":420},
+{"bib":"103","status":"OK","place":24,"time":422},
+{"bib":"169","status":"OK","place":25,"time":430},
+{"bib":"101","status":"OK","place":26,"time":434},
+{"bib":"154","status":"OK","place":27,"time":443},
+{"bib":"146","status":"OK","place":28,"time":447},
+{"bib":"157","status":"OK","place":29,"time":458},
+{"bib":"127","status":"OK","place":30,"time":462},
+{"bib":"141","status":"OK","place":31,"time":465},
+{"bib":"170","status":"OK","place":32,"time":487},
+{"bib":"153","status":"OK","place":33,"time":499},
+{"bib":"132","status":"OK","place":34,"time":500},
+{"bib":"162","status":"OK","place":35,"time":502},
+{"bib":"134","status":"OK","place":36,"time":515},
+{"bib":"181","status":"OK","place":37,"time":522},
+{"bib":"130","status":"OK","place":38,"time":523},
+{"bib":"214","status":"OK","place":39,"time":525},
+{"bib":"161","status":"OK","place":40,"time":549},
+{"bib":"142","status":"OK","place":41,"time":551},
+{"bib":"166","status":"OK","place":42,"time":558},
+{"bib":"210","status":"OK","place":43,"time":561},
+{"bib":"158","status":"OK","place":44,"time":571},
+{"bib":"112","status":"OK","place":45,"time":594},
+{"bib":"108","status":"OK","place":46,"time":599},
+{"bib":"111","status":"OK","place":47,"time":602},
+{"bib":"168","status":"OK","place":47,"time":602},
+{"bib":"117","status":"OK","place":49,"time":603},
+{"bib":"215","status":"OK","place":50,"time":612},
+{"bib":"165","status":"OK","place":51,"time":616},
+{"bib":"118","status":"OK","place":52,"time":617},
+{"bib":"213","status":"OK","place":53,"time":618},
+{"bib":"137","status":"OK","place":54,"time":649},
+{"bib":"216","status":"OK","place":55,"time":653},
+{"bib":"122","status":"OK","place":56,"time":654},
+{"bib":"138","status":"OK","place":57,"time":686},
+{"bib":"180","status":"OK","place":58,"time":691},
+{"bib":"173","status":"OK","place":59,"time":692},
+{"bib":"121","status":"OK","place":60,"time":730},
+{"bib":"116","status":"OK","place":61,"time":742},
+{"bib":"136","status":"OK","place":62,"time":755},
+{"bib":"109","status":"OK","place":63,"time":770},
+{"bib":"139","status":"OK","place":64,"time":775},
+{"bib":"114","status":"OK","place":65,"time":825},
+{"bib":"119","status":"OK","place":66,"time":897},
+{"bib":"110","status":"OK","place":67,"time":905},
+{"bib":"174","status":"OK","place":68,"time":935},
+{"bib":"211","status":"OK","place":69,"time":939},
+{"bib":"164","status":"OK","place":70,"time":985},
+{"bib":"167","status":"OK","place":71,"time":1043},
+{"bib":"115","status":"OK","place":72,"time":1105},
+{"bib":"113","status":"OK","place":73,"time":1125},
+{"bib":"193","status":"OK","place":74,"time":3618}
+]},
+{"name":"Ж6-8","results":[
+{"name":"Белякова Алина","year":2015,"team":"Всеволожский р-н, лично","bib":"1","status":"DNS"},
+{"name":"Богданова Милана","year":2017,"team":"Заневская спортивная школа","bib":"2","status":"DNS"},
+{"name":"Лебедева Милана","year":2015,"team":"Всеволожский р-н, лично","bib":"3","status":"DNS"},
+{"name":"Морозова Арина","year":2015,"team":"Всеволожский р-н, лично","bib":"4","status":"DNS"}
+]},
+{"name":"Ж9-12","results":[
+{"name":"Андреева Анна","year":2012,"team":"Всеволожский р-н, лично","bib":"5","status":"DNS"},
+{"name":"Байсангурова Диана","year":2014,"team":"Всеволожский р-н, лично","bib":"6","status":"DNS"},
+{"name":"Боковина Ева","year":2014,"team":"Всеволожский р-н, лично","bib":"7","status":"DNS"},
+{"name":"Должанская Юлия","year":2014,"team":"Всеволожский р-н, лично","bib":"8","status":"DNS"},
+{"name":"Илларионова София","year":2011,"team":"Всеволожский р-н, лично","bib":"9","status":"DNS"},
+{"name":"Кожина Мария","year":2014,"team":"Всеволожский р-н, лично","bib":"10","status":"DNS"},
+{"name":"Кузьмина Ярослава","year":2014,"team":"Заневская спортивная школа","bib":"11","status":"DNS"},
+{"name":"Левагина Вероника","year":2014,"team":"ЦО Кудрово","bib":"12","status":"DNS"},
+{"name":"Лукина Арина","year":2014,"team":"Всеволожский р-н, лично","bib":"13","status":"DNS"},
+{"name":"Мамонтова Юлия","year":2011,"team":"Всеволожский р-н, лично","bib":"14","status":"DNS"},
+{"name":"Марчук Алиса","year":2014,"team":"Всеволожский р-н, лично","bib":"15","status":"DNS"},
+{"name":"Мурадян Александра","year":2014,"team":"Всеволожский р-н, лично","bib":"16","status":"DNS"},
+{"name":"Островская Маргарита","year":2013,"team":"Заневская спортивная школа","bib":"17","status":"DNS"},
+{"name":"Сергеенкова Анастасия","year":2011,"team":"ЦО Кудрово","bib":"18","status":"DNS"},
+{"name":"Хомутова Алена","year":2014,"team":"Всеволожский р-н, лично","bib":"19","status":"DNS"}
+]},
+{"name":"Ж13-15","results":[
+{"name":"Копылова Дарья","year":2009,"team":"Всеволожский р-н, лично","bib":"20","status":"DNS"}
+]},
+{"name":"Ж19-39","results":[
+{"name":"Богданова Анна","year":1989,"team":"Заневская спортивная школа","bib":"21","status":"DNS"},
+{"name":"Ларионова Дарья","year":1997,"team":"Россия, лично","bib":"22","status":"DNS"},
+{"name":"Островская Марина","year":1987,"team":"Заневская спортивная школа","bib":"23","status":"DNS"},
+{"name":"Хомутова Яна","year":1985,"team":"Всеволожский р-н, лично","bib":"24","status":"DNS"},
+{"name":"Яскеляйнен Анна","year":2000,"team":"Всеволожский р-н, лично","bib":"25","status":"DNS"}
+]},
+{"name":"Ж40-49","results":[
+{"name":"Антропова Юлия","year":1980,"team":"Всеволожский р-н, лично","bib":"26","status":"DNS"},
+{"name":"Кургузкина Юлия","year":1977,"team":"Заневская спортивная школа","bib":"27","status":"DNS"},
+{"name":"Метла Светлана","year":1976,"team":"р-н Выборгский, лично","bib":"28","status":"DNS"},
+{"name":"Нургалиева Олеся","year":1976,"team":"Всеволожский р-н, лично","bib":"29","status":"DNS"},
+{"name":"Третьяк Елена","year":1975,"team":"Всеволожский р-н, лично","bib":"30","status":"DNS"},
+{"name":"Федулова Надежда","year":1979,"team":"Всеволожский р-н, лично","bib":"31","status":"DNS"}
+]},
+{"name":"Ж50-59","results":[
+{"name":"Зелепукина Олеся","year":1973,"team":"Всеволожский р-н, лично","bib":"32","status":"DNS"},
+{"name":"Мамонтова Инна","year":1972,"team":"Всеволожский р-н, лично","bib":"33","status":"DNS"},
+{"name":"Потемкина Лариса","year":1965,"team":"Князь Потемкин","bib":"34","status":"DNS"},
+{"name":"Румянцева Галина","year":1966,"team":"Всеволожский р-н, лично","bib":"35","status":"DNS"},
+{"name":"Тазова Надежда","year":1964,"team":"Всеволожский р-н, лично","bib":"36","status":"DNS"}
+]},
+{"name":"Ж60+","results":[
+{"name":"Яскеляйнен Людмила","year":1957,"team":"Всеволожский р-н, лично","bib":"37","status":"DNS"}
+]},
+{"name":"М6-8","results":[
+{"name":"Алешин Степан","year":2016,"team":"Всеволожский р-н, лично","bib":"38","status":"DNS"},
+{"name":"Барсуков Денис","year":2015,"team":"ЦО Кудрово","bib":"39","status":"DNS"},
+{"name":"Вахитов Артур","year":2015,"team":"Всеволожский р-н, лично","bib":"40","status":"DNS"},
+{"name":"Войшко Федор","year":2016,"team":"Всеволожский р-н, лично","bib":"41","status":"DNS"},
+{"name":"Гришуков Михаил","year":2016,"team":"Всеволожский р-н, лично","bib":"42","status":"DNS"},
+{"name":"Кательников Владимир","year":2016,"team":"Всеволожский р-н, лично","bib":"43","status":"DNS"},
+{"name":"Кондалов Максим","year":2016,"team":"Заневская спортивная школа","bib":"44","status":"DNS"},
+{"name":"Островский Константин","year":2017,"team":"Заневская спортивная школа","bib":"45","status":"DNS"},
+{"name":"Тарасенко Александр","year":2015,"team":"Всеволожский р-н, лично","bib":"46","status":"DNS"},
+{"name":"Усов Арсений","year":2015,"team":"Всеволожский р-н, лично","bib":"47","status":"DNS"},
+{"name":"Федотов Егор","year":2015,"team":"Снежный барс","bib":"48","status":"DNS"},
+{"name":"Швейкин Герман","year":2015,"team":"Всеволожский р-н, лично","bib":"49","status":"DNS"}
+]},
+{"name":"М9-12","results":[
+{"name":"Байсангуров Кирилл","year":2012,"team":"Всеволожский р-н, лично","bib":"50","status":"DNS"},
+{"name":"Барсуков Максим","year":2012,"team":"ЦО Кудрово","bib":"51","status":"DNS"},
+{"name":"Бахмуров Иван","year":2013,"team":"р-н Невский, лично","bib":"52","status":"DNS"},
+{"name":"Белов Матвей","year":2012,"team":"Заневская спортивная школа","bib":"53","status":"DNS"},
+{"name":"Богданов Артём","year":2014,"team":"Заневская спортивная школа","bib":"54","status":"DNS"},
+{"name":"Васин Яков","year":2011,"team":"ЦО Кудрово","bib":"55","status":"DNS"},
+{"name":"Гришуков Владислав","year":2014,"team":"Всеволожский р-н, лично","bib":"56","status":"DNS"},
+{"name":"Ким Александр","year":2013,"team":"Заневская спортивная школа","bib":"57","status":"DNS"},
+{"name":"Коробенков Александр","year":2012,"team":"Всеволожский р-н, лично","bib":"58","status":"DNS"},
+{"name":"Москва Михаил","year":2013,"team":"ЦО Кудрово","bib":"59","status":"DNS"},
+{"name":"Мурадян Арсений","year":2011,"team":"Всеволожский р-н, лично","bib":"60","status":"DNS"},
+{"name":"Напольских Богдан","year":2013,"team":"Заневская спортивная школа","bib":"61","status":"DNS"},
+{"name":"Серков Иван","year":2012,"team":"Всеволожский р-н, лично","bib":"62","status":"DNS"},
+{"name":"Сидоров Иван","year":2014,"team":"Заневская спортивная школа","bib":"63","status":"DNS"},
+{"name":"Федотов Святослав","year":2011,"team":"Снежный барс","bib":"64","status":"DNS"}
+]},
+{"name":"М13-15","results":[
+{"name":"Александров Дмитрий","year":2009,"team":"Всеволожский р-н, лично","bib":"65","status":"DNS"},
+{"name":"Должанский Андрей","year":2010,"team":"Всеволожский р-н, лично","bib":"66","status":"DNS"},
+{"name":"Мамонтов Андрей Андреевич","year":2008,"team":"Всеволожский р-н, лично","bib":"67","status":"DNS"}
+]},
+{"name":"М16-18","results":[
+{"name":"Метла Дмитрий","year":2007,"team":"р-н Выборгский, лично","bib":"68","status":"DNS"},
+{"name":"Федотов Никита","year":2007,"team":"Снежный барс","bib":"69","status":"DNS"}
+]},
+{"name":"М19-39","results":[
+{"name":"Алешин Андрей","year":1987,"team":"Всеволожский р-н, лично","bib":"70","status":"DNS"},
+{"name":"Беляков Вячеслав","year":1987,"team":"Всеволожский р-н, лично","bib":"71","status":"DNS"},
+{"name":"Долгополов Игорь","year":1989,"team":"р-н Калининский, лично","bib":"72","status":"DNS"},
+{"name":"Кургузкин Виктор","year":1998,"team":"Заневская спортивная школа","bib":"73","status":"DNS"},
+{"name":"Лукин Максим","year":1985,"team":"Всеволожский р-н, лично","bib":"74","status":"DNS"}
+]},
+{"name":"М40-49","results":[
+{"name":"Богданов Юрий","year":1981,"team":"Заневская спортивная школа","bib":"75","status":"DNS"},
+{"name":"Коробенков Алексей","year":1980,"team":"Всеволожский р-н, лично","bib":"76","status":"DNS"},
+{"name":"Мамонтов Андрей Викторович","year":1974,"team":"Всеволожский р-н, лично","bib":"77","status":"DNS"},
+{"name":"Метла Сергей","year":1978,"team":"р-н Выборгский, лично","bib":"78","status":"DNS"},
+{"name":"Островский Иван","year":1983,"team":"Заневская спортивная школа","bib":"79","status":"DNS"}
+]},
+{"name":"М50-59","results":[
+{"name":"Бобыкин Анатолий","year":1970,"team":"Всеволожский р-н, лично","bib":"80","status":"DNS"},
+{"name":"Коломейцев Станислав","year":1973,"team":"р-н Красногвардейский, лично","bib":"81","status":"DNS"},
+{"name":"Тазов Юрий","year":1965,"team":"Всеволожский р-н, лично","bib":"82","status":"DNS"}
+]},
+{"name":"М60+","results":[
+{"name":"Соколов Вячеслав","year":1961,"team":"р-н Калининский, лично","bib":"83","status":"DNS"}
+]}
+]}
+]
+}

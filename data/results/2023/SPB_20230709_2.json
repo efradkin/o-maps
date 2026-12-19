@@ -5,7 +5,7 @@
 "date":"2023-07-09",
 "name":"Тренировочный старт",
 "split":[
-{"date":"2023-07-09","local":"orgeo.ru/29431/3_2023-07-09.json","date_from":"orgeo","sha256":"19f55149e70f95e6","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2023-07-09","local":"orgeo.ru/29431/3_2023-07-09.json","date_from":"orgeo","sha256":"19f55149e70f95e6","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,36,34,40,41,42,43,44,46,45,47,90],"results":[
 {"name":"Масловский Дмитрий","team":"Kuzmolovo JP","bib":"12","status":"OK","place":1,"time":2565,"splits":[124,196,529,609,661,760,943,1003,1126,1256,1366,1642,1713,1765,1996,2118,2172,2313,2440,2526]},

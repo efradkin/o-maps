@@ -6,7 +6,7 @@
 "endDate":"2023-08-20",
 "name":"HARD ADVENTURE RACE",
 "res":[
-{"source":"http://hardrogaine.ru/HARD_ADVENTURE_RACE_results.htm","local":"hardrogaine.ru/HARD_ADVENTURE_RACE_results.htm","sha256":"f877604785fe10e7","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE | ROCK и HARD ADVENTURE RACE, 19-20.08.2023. Протокол результатов.",
+{"source":"http://hardrogaine.ru/HARD_ADVENTURE_RACE_results.htm","local":"hardrogaine.ru/HARD_ADVENTURE_RACE_results.htm","sha256":"f877604785fe10e7","parser":"sfr","converter":4,"software":"SFR","title":"HARD ROGAINE | ROCK и HARD ADVENTURE RACE, 19-20.08.2023. Протокол результатов.",
 "classes":[
 {"name":"6ч Вело Ж","results":[
 {"last":"Бессонова","first":"Юлия","team":"лично","bib":"236","status":"OK","place":1,"time":21634},

@@ -5,7 +5,7 @@
 "date":"2023-02-19",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2023-02-19","source":"https://o-site.spb.ru/_races/230219/230219_split.htm","local":"o-site.spb.ru/_races/230219/230219_split.htm","date_from":"запись","sha256":"95c48a7aa523c0e3","parser":"sfr","converter":3,"software":"SFR","title":"ЗИМНИЕ СТАРТЫ В ЗЕРКАЛЬНОМ. Лыжная гонка-классика, 19.02.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-02-19","source":"https://o-site.spb.ru/_races/230219/230219_split.htm","local":"o-site.spb.ru/_races/230219/230219_split.htm","date_from":"запись","sha256":"95c48a7aa523c0e3","parser":"sfr","converter":4,"software":"SFR","title":"ЗИМНИЕ СТАРТЫ В ЗЕРКАЛЬНОМ. Лыжная гонка-классика, 19.02.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,35,36,37,38,100],"results":[
 {"name":"ЭДУАРДОВ ТИМУР","team":"КАЛИНКА ИВС","bib":"422","status":"OK","place":1,"time":1151,"splits":[258,543,670,916,1063,1116]},

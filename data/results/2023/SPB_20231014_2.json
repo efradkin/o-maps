@@ -5,7 +5,7 @@
 "date":"2023-10-14",
 "name":"Первенство ГБУ СШОР им.В.Коренькова «Памяти З.В.Пятаковой»",
 "split":[
-{"date":"2023-10-14","local":"orgeo.ru/30823/1_2023-10-14.json","date_from":"orgeo","sha256":"bab3e38853bec754","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2023-10-14","local":"orgeo.ru/30823/1_2023-10-14.json","date_from":"orgeo","sha256":"bab3e38853bec754","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"EMPTY","results":[
 {"bib":"143","status":"OK","place":1,"time":681,"punches":[[47,61],[35,127],[31,150],[39,211],[33,269],[44,311],[46,391],[34,427],[48,550],[36,587],[45,637],[100,669]]},

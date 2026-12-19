@@ -6,7 +6,7 @@
 "endDate":"2023-06-29",
 "name":"Спортивный фестиваль «Яркий Мир»",
 "split":[
-{"date":"2023-06-26","source":"https://o-site.spb.ru/_races/23062629/230626_split.htm","local":"o-site.spb.ru/_races/23062629/230626_split.htm","date_from":"имя файла","sha256":"77e273da1b2ca51a","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Яркий Мир\". спринт 1, 26.06.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-06-26","source":"https://o-site.spb.ru/_races/23062629/230626_split.htm","local":"o-site.spb.ru/_races/23062629/230626_split.htm","date_from":"имя файла","sha256":"77e273da1b2ca51a","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Яркий Мир\". спринт 1, 26.06.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,34,35,36,100],"results":[
 {"name":"Козлова Анастасия","year":2013,"team":"СДЮСШОР №2 (ГЕН)","bib":"274","rank":"3ю","status":"OK","place":1,"time":1984,"splits":[712,1144,1642,1759,1957]},
@@ -331,7 +331,7 @@
 {"name":"Петрова Арина","year":2000,"team":"лично ЛО","bib":"122","status":"OK","place":4,"time":5733,"splits":[1312,1699,1837,2109,2720,3043,3150,3407,3524,3619,4892,5151,5433,5687]}
 ]}
 ]},
-{"date":"2023-06-28","source":"https://o-site.spb.ru/_races/23062629/230628_split.htm","local":"o-site.spb.ru/_races/23062629/230628_split.htm","date_from":"имя файла","sha256":"e70988063109c23f","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Яркий Мир\". классика, 28.06.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-06-28","source":"https://o-site.spb.ru/_races/23062629/230628_split.htm","local":"o-site.spb.ru/_races/23062629/230628_split.htm","date_from":"имя файла","sha256":"e70988063109c23f","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Яркий Мир\". классика, 28.06.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,41,100],"results":[
 {"name":"Мусатова Варвара","year":2013,"team":"БалтийскийБерег-339","bib":"191","status":"OK","place":1,"time":2285,"splits":[331,625,981,1425,1648,2242,2266]},
@@ -655,7 +655,7 @@
 {"name":"Коновалова Мария","year":1967,"team":"лично СПб","bib":"492","status":"OK","place":6,"time":6926,"splits":[177,467,888,990,1336,1123,1940,2488,2995,3324,3896,4586,4813,5146,5705,6456,6007,6901],"invalid":"накопленные времена убывают"}
 ]}
 ]},
-{"date":"2023-06-29","source":"https://o-site.spb.ru/_races/23062629/230629_split.htm","local":"o-site.spb.ru/_races/23062629/230629_split.htm","date_from":"имя файла","sha256":"ddcb67a7722bfff6","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Яркий Мир\". выбор, 29.06.2023. Протокол результатов (промежуточные времена).",
+{"date":"2023-06-29","source":"https://o-site.spb.ru/_races/23062629/230629_split.htm","local":"o-site.spb.ru/_races/23062629/230629_split.htm","date_from":"имя файла","sha256":"ddcb67a7722bfff6","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Яркий Мир\". выбор, 29.06.2023. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"Куприенко Юлия","year":2015,"team":"Delta","bib":"442","rank":"3ю","status":"OK","place":1,"time":927,"punches":[[31,204],[42,381],[50,493],[38,591],[37,702],[36,779],[44,854],[100,906]]},

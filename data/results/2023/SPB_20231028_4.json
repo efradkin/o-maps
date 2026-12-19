@@ -5,7 +5,7 @@
 "date":"2023-10-28",
 "name":"Ночной рогейн",
 "split":[
-{"date":"2023-10-28","local":"orgeo.ru/31158/1_2023-10-28.json","date_from":"orgeo","sha256":"ba4ca9758a64f115","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2023-10-28","local":"orgeo.ru/31158/1_2023-10-28.json","date_from":"orgeo","sha256":"ba4ca9758a64f115","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"EMPTY","results":[
 {"bib":"700","status":"OK","place":1,"time":432,"punches":[[37,53],[32,86444],[34,172838],[31,172854],[48,172871],[52,172882],[35,259265],[51,259292]],"invalid":"время на КП 259292 с больше результата 432 с"},

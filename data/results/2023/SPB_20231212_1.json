@@ -5,7 +5,7 @@
 "date":"2023-12-12",
 "name":"Соревнования Колпинского р-на по спортивному ориентированию (лабиринт)",
 "split":[
-{"date":"2023-12-12","source":"https://o-site.spb.ru/_races/231212_labirint/231212_split.htm","local":"o-site.spb.ru/_races/231212_labirint/231212_split.htm","date_from":"запись","sha256":"803121d5f21749f5","parser":"sfr","converter":3,"software":"SFR","title":"«Соревнования Колпинского района Санкт-Петербурга по спортивному ориенти. кросс-спринт (лабиринт), SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М10 Ж10 М12 Ж12 М14 Ж14 М16 Ж16 М18 Ж18 OPEN М10",
+{"date":"2023-12-12","source":"https://o-site.spb.ru/_races/231212_labirint/231212_split.htm","local":"o-site.spb.ru/_races/231212_labirint/231212_split.htm","date_from":"запись","sha256":"803121d5f21749f5","parser":"sfr","converter":4,"software":"SFR","title":"«Соревнования Колпинского района Санкт-Петербурга по спортивному ориенти. кросс-спринт (лабиринт), SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М10 Ж10 М12 Ж12 М14 Ж14 М16 Ж16 М18 Ж18 OPEN М10",
 "classes":[
 {"name":"М10","controls":[43,42,36,34,48,40,41,50],"results":[
 {"name":"Малышев Гордей","team":"Ижора ДТДиМ","bib":"230","status":"OK","place":1,"time":86,"splits":[11,18,38,47,55,64,72,81]},

@@ -5,7 +5,7 @@
 "date":"2023-08-27",
 "name":"Перспектива",
 "split":[
-{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_infop/230827_split_p.htm","local":"o-site.spb.ru/_races/230827_infop/230827_split_p.htm","date_from":"запись","sha256":"4f5571c3a7520949","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖА МA ЖВ МB ЖС МC МD ЖD ЖА",
+{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_infop/230827_split_p.htm","local":"o-site.spb.ru/_races/230827_infop/230827_split_p.htm","date_from":"запись","sha256":"4f5571c3a7520949","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖА МA ЖВ МB ЖС МC МD ЖD ЖА",
 "classes":[
 {"name":"ЖА","controls":[101,112,102,113,116,117,118,104,108,107,106,114,105,104,109,110,111,118,115,119],"results":[
 {"name":"Суворкина Татьяна","bib":"134","status":"OK","place":1,"time":3776,"splits":[147,248,308,642,824,914,1112,1362,1526,1691,1782,2131,2277,2412,2712,2800,2887,3204,3571,3701]},
@@ -92,7 +92,7 @@
 ]}
 ],
 "res":[
-{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_infop/230708_res_p.htm","local":"o-site.spb.ru/_races/230827_infop/230708_res_p.htm","date_from":"запись","sha256":"9e1e43de07ae08e7","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖА МA ЖВ МB ЖС МC МD ЖD ЖА",
+{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_infop/230708_res_p.htm","local":"o-site.spb.ru/_races/230827_infop/230708_res_p.htm","date_from":"запись","sha256":"9e1e43de07ae08e7","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ЖА МA ЖВ МB ЖС МC МD ЖD ЖА",
 "classes":[
 {"name":"ЖА","results":[
 {"name":"Суворкина Татьяна","year":1999,"team":"Балтийский берег - Звезда","bib":"134","status":"OK","place":1,"time":3776},

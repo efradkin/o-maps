@@ -5,7 +5,7 @@
 "date":"2023-08-27",
 "name":"Ржевский рогейн",
 "split":[
-{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_R/230827_split_r.htm","local":"o-site.spb.ru/_races/230827_R/230827_split_r.htm","date_from":"запись","sha256":"36460f1c797638a6","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж М Ж Вело М Вело МВ-р ЖВ-р Ж",
+{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_R/230827_split_r.htm","local":"o-site.spb.ru/_races/230827_R/230827_split_r.htm","date_from":"запись","sha256":"36460f1c797638a6","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж М Ж Вело М Вело МВ-р ЖВ-р Ж",
 "classes":[
 {"name":"Ж","results":[
 {"name":"Королева Мария","bib":"210","status":"OK","place":1,"time":10690,"points":120,"punches":[[40,229],[71,644],[31,969],[51,1542],[43,1776],[89,1986],[91,4103],[56,4576],[53,4893],[83,5467],[62,5787],[52,6402],[81,7276],[88,7648],[61,8172],[82,8650],[87,9209],[36,9538],[55,9917],[57,10308]]},
@@ -77,7 +77,7 @@
 ]}
 ],
 "res":[
-{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_R/230827_res.htm","local":"o-site.spb.ru/_races/230827_R/230827_res.htm","date_from":"запись","sha256":"92d2b7e237cf2b7c","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж М Ж Вело М Вело МВ-р ЖВ-р Ж",
+{"date":"2023-08-27","source":"https://o-site.spb.ru/_races/230827_R/230827_res.htm","local":"o-site.spb.ru/_races/230827_R/230827_res.htm","date_from":"запись","sha256":"92d2b7e237cf2b7c","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж М Ж Вело М Вело МВ-р ЖВ-р Ж",
 "classes":[
 {"name":"Ж","results":[
 {"name":"Королева Мария","team":"Аврора","bib":"210","status":"OK","place":1,"time":10690,"points":120},

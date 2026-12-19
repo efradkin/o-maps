@@ -5,7 +5,7 @@
 "date":"2023-07-22",
 "name":"HARD ROGAINE | Ladoga II",
 "res":[
-{"date":"2023-07-22","source":"http://hardrogaine.ru/HR_Ladoga_2_2023_rez.htm","local":"hardrogaine.ru/HR_Ladoga_2_2023_rez.htm","date_from":"запись","sha256":"09d84b08d418cfeb","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE 2023 | LADOGA II. День 1, 22.07.2023. Протокол результатов.",
+{"date":"2023-07-22","source":"http://hardrogaine.ru/HR_Ladoga_2_2023_rez.htm","local":"hardrogaine.ru/HR_Ladoga_2_2023_rez.htm","date_from":"запись","sha256":"09d84b08d418cfeb","parser":"sfr","converter":4,"software":"SFR","title":"HARD ROGAINE 2023 | LADOGA II. День 1, 22.07.2023. Протокол результатов.",
 "classes":[
 {"name":"6Ж","results":[
 {"last":"Пушка","first":"Полина","team":"р-н Курортный, лично","bib":"101","status":"OK","place":1,"time":21616,"penalty":1},
