@@ -5,7 +5,7 @@
 "date":"2011-07-31",
 "name":"Ориентир-7",
 "split":[
-{"date":"2011-07-31","source":"http://o-site.spb.ru/_races/110327_Or/110731_split.htm","local":"o-site.spb.ru/_races/110327_Or/110731_split.htm","date_from":"запись","sha256":"93707eb712cac6c5","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-7. Заданное направление, 31.07.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-07-31","source":"http://o-site.spb.ru/_races/110327_Or/110731_split.htm","local":"o-site.spb.ru/_races/110327_Or/110731_split.htm","date_from":"запись","sha256":"93707eb712cac6c5","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-7. Заданное направление, 31.07.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46],"results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"КАЛИНКА","bib":"41","status":"OK","place":1,"time":2873,"splits":[313,393,562,705,853,1108,1295,1579,1838,1993,2174,2305,2429,2541,2714,2794]},
@@ -108,7 +108,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-07-31","source":"http://o-site.spb.ru/_races/110327_Or/110731_res.htm","local":"o-site.spb.ru/_races/110327_Or/110731_res.htm","date_from":"запись","sha256":"ee204816a5466771","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-7. Заданное направление, 31.07.2011. Протокол результатов.",
+{"date":"2011-07-31","source":"http://o-site.spb.ru/_races/110327_Or/110731_res.htm","local":"o-site.spb.ru/_races/110327_Or/110731_res.htm","date_from":"запись","sha256":"ee204816a5466771","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-7. Заданное направление, 31.07.2011. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","year":1988,"team":"КАЛИНКА","bib":"41","rank":"мс","status":"OK","place":1,"time":2873},

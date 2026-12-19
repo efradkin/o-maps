@@ -5,7 +5,7 @@
 "date":"2011-05-09",
 "name":"Соревнования, посвящённые Дню Победы",
 "split":[
-{"date":"2011-05-09","source":"https://o-site.spb.ru/_races/110509_/110509_split.htm","local":"o-site.spb.ru/_races/2011CupYM/110509_split.htm","date_from":"запись","sha256":"7ba809ca66e0d5f9","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования, посвященные Дню Победы. классика, 09.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-09","source":"https://o-site.spb.ru/_races/110509_/110509_split.htm","local":"o-site.spb.ru/_races/2011CupYM/110509_split.htm","date_from":"запись","sha256":"7ba809ca66e0d5f9","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования, посвященные Дню Победы. классика, 09.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,100],"results":[
 {"last":"ЗОТОВА","first":"КСЕНИЯ","team":"Калинка","bib":"400","rank":"1ю","status":"OK","place":1,"time":2242,"splits":[286,469,1016,1823,1948,2017,2199,2309],"invalid":"время на КП 2309 с больше результата 2242 с"},

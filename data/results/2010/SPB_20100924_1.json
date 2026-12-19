@@ -6,7 +6,7 @@
 "endDate":"2010-09-27",
 "name":"Юношеская многодневка в Зеркальном, Марафон На Холмах Яппиля",
 "split":[
-{"date":"2010-09-24","source":"https://o-site.spb.ru/_races/10092427/100924_split.htm","local":"o-site.spb.ru/_races/10092427/100924_split.htm","date_from":"имя файла","sha256":"91fa405367790cb5","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. выбор, 24.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-24","source":"https://o-site.spb.ru/_races/10092427/100924_split.htm","local":"o-site.spb.ru/_races/10092427/100924_split.htm","date_from":"имя файла","sha256":"91fa405367790cb5","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. выбор, 24.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ВИКЕНТЬЕВ","first":"ВЛАДИСЛАВ","team":"КАЛИНКА","bib":"635","status":"OK","place":1,"time":833,"punches":[[32,167],[33,382],[34,530],[35,697],[100,813]]},
@@ -276,7 +276,7 @@
 {"last":"СИЗОВА","first":"ЕКАТЕРИНА","team":"ФорМуЛа_239","bib":"750","status":"OK","place":8,"time":4494,"punches":[[43,348],[32,581],[31,744],[40,3109]]}
 ]}
 ]},
-{"date":"2010-09-25","source":"https://o-site.spb.ru/_races/10092427/100925_split.htm","local":"o-site.spb.ru/_races/10092427/100925_split.htm","date_from":"имя файла","sha256":"e6fee403cae786c3","parser":"sfr","converter":3,"software":"SFR","title":"Кубок ЗЦ \"Зеркальный\". спринт, 25.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-25","source":"https://o-site.spb.ru/_races/10092427/100925_split.htm","local":"o-site.spb.ru/_races/10092427/100925_split.htm","date_from":"имя файла","sha256":"e6fee403cae786c3","parser":"sfr","converter":4,"software":"SFR","title":"Кубок ЗЦ \"Зеркальный\". спринт, 25.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,35,36,40,61,63,64,58,100],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"СДЮСШОР№2 NORD WEST","bib":"685","status":"OK","place":1,"time":554,"splits":[66,null,181,252,296,383,422,486,552]},
@@ -616,7 +616,7 @@
 {"last":"ХАБАНОВА","first":"РИММА","team":"КАЛИНКА","bib":"800","status":"OK","place":1,"time":1116,"splits":[130,193,334,407,469,524,642,742,793,892,962,1022,1106]}
 ]}
 ]},
-{"date":"2010-09-26","source":"https://o-site.spb.ru/_races/10092427/100926_split.htm","local":"o-site.spb.ru/_races/10092427/100926_split.htm","date_from":"имя файла","sha256":"3bd996d2e13a0a18","parser":"sfr","converter":3,"software":"SFR","title":"\"Марафон на холмах Яппиля\" - 2010. Удлиненная дистанция, 26.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-26","source":"https://o-site.spb.ru/_races/10092427/100926_split.htm","local":"o-site.spb.ru/_races/10092427/100926_split.htm","date_from":"имя файла","sha256":"3bd996d2e13a0a18","parser":"sfr","converter":4,"software":"SFR","title":"\"Марафон на холмах Яппиля\" - 2010. Удлиненная дистанция, 26.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[101,95,97,103,100],"results":[
 {"last":"ЯКОВЛЕВ","first":"ЗАХАР","team":"ДДЮТ Выборгского р-на","bib":"620","status":"OK","place":1,"time":1031,"splits":[192,446,647,920,993]},
@@ -1198,7 +1198,7 @@
 {"last":"ИВАНОВА","first":"ТАТЬЯНА","team":"Яркий Мир","bib":"305","status":"MP","splits":[2226,2876,3218,3641,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2010-09-27","source":"https://o-site.spb.ru/_races/10092427/100927_split.htm","local":"o-site.spb.ru/_races/10092427/100927_split.htm","date_from":"имя файла","sha256":"06235bd5c4675bde","parser":"sfr","converter":3,"software":"SFR","title":"Надежда Европы 2010. классика 35 мин, 27.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-27","source":"https://o-site.spb.ru/_races/10092427/100927_split.htm","local":"o-site.spb.ru/_races/10092427/100927_split.htm","date_from":"имя файла","sha256":"06235bd5c4675bde","parser":"sfr","converter":4,"software":"SFR","title":"Надежда Европы 2010. классика 35 мин, 27.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,33,36,62,100],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"СДЮСШОР№2 NORD WEST","bib":"685","status":"OK","place":1,"time":568,"splits":[73,175,239,514,562]},

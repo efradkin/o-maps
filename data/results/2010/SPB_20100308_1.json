@@ -5,7 +5,7 @@
 "date":"2010-03-08",
 "name":"Мартовская восьмёрка",
 "split":[
-{"date":"2010-03-08","source":"https://o-site.spb.ru/_races/100308_Y/100308_split.htm","local":"o-site.spb.ru/_races/100308_Y/100308_split.htm","date_from":"запись","sha256":"d641147d48ea32af","parser":"sfr","converter":3,"software":"SFR","title":"Мартовская восьмёрка. Спринт в з.н., 08.03.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-03-08","source":"https://o-site.spb.ru/_races/100308_Y/100308_split.htm","local":"o-site.spb.ru/_races/100308_Y/100308_split.htm","date_from":"запись","sha256":"d641147d48ea32af","parser":"sfr","converter":4,"software":"SFR","title":"Мартовская восьмёрка. Спринт в з.н., 08.03.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[39,33,88,42,37,80],"results":[
 {"last":"АБРАМОВ","first":"АРТЕМ","team":"Сестрорецк-КТС","bib":"165","status":"OK","place":1,"time":810,"splits":[75,279,426,551,696,754]},
@@ -102,7 +102,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-03-08","source":"https://o-site.spb.ru/_races/100308_Y/100308_res.htm","local":"o-site.spb.ru/_races/100308_Y/100308_res.htm","date_from":"запись","sha256":"5341adb893117e0b","parser":"sfr","converter":3,"software":"SFR","title":"Мартовская восьмёрка. Спринт в з.н., 08.03.2010. Протокол результатов.",
+{"date":"2010-03-08","source":"https://o-site.spb.ru/_races/100308_Y/100308_res.htm","local":"o-site.spb.ru/_races/100308_Y/100308_res.htm","date_from":"запись","sha256":"5341adb893117e0b","parser":"sfr","converter":4,"software":"SFR","title":"Мартовская восьмёрка. Спринт в з.н., 08.03.2010. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"АБРАМОВ","first":"АРТЕМ","year":1998,"team":"Сестрорецк-КТС","bib":"165","rank":"2р","status":"OK","place":1,"time":810},

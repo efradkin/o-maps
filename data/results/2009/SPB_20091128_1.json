@@ -5,7 +5,7 @@
 "date":"2009-11-28",
 "name":"Горный кросс-17",
 "split":[
-{"date":"2009-11-28","source":"https://o-site.spb.ru/_races/091128/091128_split.htm","local":"o-site.spb.ru/_races/091128/091128_split.htm","date_from":"запись","sha256":"1548e9663175caab","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс. РОГЕЙН, 28.11.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-11-28","source":"https://o-site.spb.ru/_races/091128/091128_split.htm","local":"o-site.spb.ru/_races/091128/091128_split.htm","date_from":"запись","sha256":"1548e9663175caab","parser":"sfr","converter":4,"software":"SFR","title":"Горный кросс. РОГЕЙН, 28.11.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"8M","results":[
 {"last":"КУПРИЕНКО Д.","first":"КЛЕПЧА ИГ.","year":1971,"team":"Кант/O-site","bib":"123","status":"OK","time":28231,"punches":[[30,577],[101,2006],[55,3382],[57,4259],[56,4968],[100,5850],[58,7440],[63,8648],[61,9612],[62,10391],[60,11408],[53,12184],[59,13153],[52,14201],[42,14969],[51,16075],[40,17097],[26,18202],[33,18660],[32,19441],[41,20308],[54,21797],[31,23002],[20,24155],[21,24602],[25,25534],[24,26216],[23,26779],[22,27334]]},
@@ -151,7 +151,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-11-28","source":"https://o-site.spb.ru/_races/091128/091128_res.htm","local":"o-site.spb.ru/_races/091128/091128_res.htm","date_from":"запись","sha256":"e08e240e822e964d","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс. РОГЕЙН, 28.11.2009. Протокол результатов.",
+{"date":"2009-11-28","source":"https://o-site.spb.ru/_races/091128/091128_res.htm","local":"o-site.spb.ru/_races/091128/091128_res.htm","date_from":"запись","sha256":"e08e240e822e964d","parser":"sfr","converter":4,"software":"SFR","title":"Горный кросс. РОГЕЙН, 28.11.2009. Протокол результатов.",
 "classes":[
 {"name":"8M","results":[
 {"last":"КУПРИЕНКО Д.","first":"КЛЕПЧА ИГ.","year":1971,"team":"Кант/O-site","bib":"123","status":"OK","time":28231},

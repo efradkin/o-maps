@@ -5,7 +5,7 @@
 "date":"2009-09-06",
 "name":"Кубок Яркого Мира 2009, 8 этап",
 "split":[
-{"date":"2009-09-06","source":"http://www.o-site.spb.ru/_races/09cupYM/090906_split.htm","local":"o-site.spb.ru/_races/09cupYM/090906_split.htm","date_from":"запись","sha256":"14fdd083cac97846","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира 7,8 этапы. средняя дистанция з/н, общий старт, 06.09.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-09-06","source":"http://www.o-site.spb.ru/_races/09cupYM/090906_split.htm","local":"o-site.spb.ru/_races/09cupYM/090906_split.htm","date_from":"запись","sha256":"14fdd083cac97846","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира 7,8 этапы. средняя дистанция з/н, общий старт, 06.09.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[36,52,54,51,59,100],"results":[
 {"last":"АРТАМОНОВА","first":"ТАТЬЯНА","team":"БалтийскийБерег-Ф","bib":"220","rank":"1ю","status":"OK","place":1,"time":1524,"splits":[314,588,923,1058,1286,1509]},

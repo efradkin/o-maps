@@ -6,7 +6,7 @@
 "endDate":"2010-06-20",
 "name":"Фестиваль «Белые Ночи-2010»",
 "split":[
-{"date":"2010-06-15","source":"https://o-site.spb.ru/_races/10061520/10061520_split1.htm","local":"o-site.spb.ru/_races/10061520/10061520_split1.htm","date_from":"заголовок","sha256":"c8b57fd5581069ae","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2010. 1 день, 15.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-15","source":"https://o-site.spb.ru/_races/10061520/10061520_split1.htm","local":"o-site.spb.ru/_races/10061520/10061520_split1.htm","date_from":"заголовок","sha256":"c8b57fd5581069ae","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2010. 1 день, 15.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,35,36,37,33,100],"results":[
 {"last":"ЗОТОВА","first":"КСЕНИЯ","team":"Калинка","bib":"659","rank":"1ю","status":"OK","place":1,"time":1664,"splits":[209,673,844,1100,1515,1618]},
@@ -819,7 +819,7 @@
 {"last":"САМЫЛОВ","first":"ВЛАДИМИР","team":"ЛДП-СРП","bib":"784","status":"MP","splits":[690,null,null,null,null,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2010-06-16","source":"https://o-site.spb.ru/_races/10061520/10061520_split2.htm","local":"o-site.spb.ru/_races/10061520/10061520_split2.htm","date_from":"заголовок","sha256":"ad7ec6dc71a10e80","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2010. 2 день, 16.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-16","source":"https://o-site.spb.ru/_races/10061520/10061520_split2.htm","local":"o-site.spb.ru/_races/10061520/10061520_split2.htm","date_from":"заголовок","sha256":"ad7ec6dc71a10e80","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2010. 2 день, 16.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,100],"results":[
 {"last":"БЛИНОВА","first":"МАРИЯ","team":"БелыеНочиКДЮСШ-К","bib":"557","rank":"1ю","status":"OK","place":1,"time":2069,"splits":[213,754,1074,1369,1533,1898,1999,2025]},
@@ -1665,7 +1665,7 @@
 {"last":"ДАВЫДОВ","first":"ОЛЕГ","team":"Курорт_СДЮСШОР-31кп","bib":"767","status":"MP","splits":[623,966,1159,1432,2132,2398,2701,3623,null,4780,4802]}
 ]}
 ]},
-{"date":"2010-06-17","source":"https://o-site.spb.ru/_races/10061520/10061520_split3.htm","local":"o-site.spb.ru/_races/10061520/10061520_split3.htm","date_from":"заголовок","sha256":"d5cdac824f9b56e5","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2010. 3 день, 17.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-17","source":"https://o-site.spb.ru/_races/10061520/10061520_split3.htm","local":"o-site.spb.ru/_races/10061520/10061520_split3.htm","date_from":"заголовок","sha256":"d5cdac824f9b56e5","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2010. 3 день, 17.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,35,36,37,38,100],"results":[
 {"last":"БЛИНОВА","first":"МАРИЯ","team":"БелыеНочиКДЮСШ-К","bib":"557","rank":"1ю","status":"OK","place":1,"time":1307,"splits":[118,337,653,841,1094,1261]},
@@ -2501,7 +2501,7 @@
 {"last":"САМЫЛОВ","first":"ВЛАДИМИР","team":"ЛДП-СРП","bib":"784","status":"MP","splits":[671,1123,1841,4347,5710,7207,7311,null,null,10656,10739,10986]}
 ]}
 ]},
-{"date":"2010-06-18","source":"https://o-site.spb.ru/_races/10061520/10061520_split4.htm","local":"o-site.spb.ru/_races/10061520/10061520_split4.htm","date_from":"заголовок","sha256":"b9c8267f9ac66083","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2010. 4 день, 18.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-18","source":"https://o-site.spb.ru/_races/10061520/10061520_split4.htm","local":"o-site.spb.ru/_races/10061520/10061520_split4.htm","date_from":"заголовок","sha256":"b9c8267f9ac66083","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2010. 4 день, 18.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,41,77,100],"results":[
 {"last":"ЛЕДУС","first":"ВЕРА","team":"БалтийскиийБерег-Ф","bib":"491","rank":"1ю","status":"OK","place":1,"time":695,"splits":[77,266,569,677]},
@@ -3522,7 +3522,7 @@
 {"last":"ТВЕРДОХЛЕБОВ","first":"ДМИТРИЙ","team":"Колпино-ДТДиМ-шк258","bib":"734","status":"MP","splits":[653,1490,1599,null,null,null,null,null,null,2535,null,4123,null,5791]}
 ]}
 ]},
-{"date":"2010-06-19","source":"https://o-site.spb.ru/_races/10061520/10061520_split5.htm","local":"o-site.spb.ru/_races/10061520/10061520_split5.htm","date_from":"заголовок","sha256":"ae138eb078e85116","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2010. 5 день, 19.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-19","source":"https://o-site.spb.ru/_races/10061520/10061520_split5.htm","local":"o-site.spb.ru/_races/10061520/10061520_split5.htm","date_from":"заголовок","sha256":"ae138eb078e85116","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2010. 5 день, 19.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[44,47,50,54,100],"results":[
 {"last":"БЛИНОВА","first":"МАРИЯ","team":"БелыеНочиКДЮСШ-К","bib":"557","rank":"1ю","status":"OK","place":1,"time":842,"splits":[80,257,508,703,796]},
@@ -4616,7 +4616,7 @@
 {"last":"ДОРОШКО","first":"ОЛЬГА","team":"ЛИАП","bib":"794","status":"MP","splits":[425,1211,3339,null,null,null,4954,5383,6093,7243,7498,8156,8551,8844]}
 ]}
 ]},
-{"date":"2010-06-20","source":"https://o-site.spb.ru/_races/10061520/10061520_split6.htm","local":"o-site.spb.ru/_races/10061520/10061520_split6.htm","date_from":"заголовок","sha256":"73424cde7698ed51","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2010. 6 день, 20.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-20","source":"https://o-site.spb.ru/_races/10061520/10061520_split6.htm","local":"o-site.spb.ru/_races/10061520/10061520_split6.htm","date_from":"заголовок","sha256":"73424cde7698ed51","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2010. 6 день, 20.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,100],"results":[
 {"last":"АКИМОВА","first":"ЕЛИЗАВЕТА","team":"Калинка","bib":"646","rank":"1ю","status":"OK","place":1,"time":640,"splits":[186,335,458,540,623]},

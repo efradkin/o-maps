@@ -6,7 +6,7 @@
 "endDate":"2011-06-13",
 "name":"Невский Азимут",
 "split":[
-{"date":"2011-06-11","source":"https://o-site.spb.ru/_races/11061012_NA/110611_split.htm","local":"o-site.spb.ru/_races/11061012_NA/110611_split.htm","date_from":"имя файла","sha256":"3fcca71c7a565ad7","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Спринт, 11.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-11","source":"https://o-site.spb.ru/_races/11061012_NA/110611_split.htm","local":"o-site.spb.ru/_races/11061012_NA/110611_split.htm","date_from":"имя файла","sha256":"3fcca71c7a565ad7","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Спринт, 11.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[40,46,42,43,47,48,36,37,50,51,53,56,57,54,58,39,55,100],"results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"Яркий Мир","bib":"105","status":"OK","place":1,"time":2421,"splits":[111,198,304,362,532,668,797,860,1019,1158,1408,1673,1781,1893,null,2160,2344,2390]},
@@ -361,7 +361,7 @@
 {"last":"КИСЛЫЙ","first":"АНДРЕЙ","team":"Азимут","bib":"546","status":"MP","splits":[null,null,null,9258,9541]}
 ]}
 ]},
-{"date":"2011-06-12","source":"https://o-site.spb.ru/_races/11061012_NA/110612_split.htm","local":"o-site.spb.ru/_races/11061012_NA/110612_split.htm","date_from":"имя файла","sha256":"b0e13cc95552c52c","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика, 12.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-12","source":"https://o-site.spb.ru/_races/11061012_NA/110612_split.htm","local":"o-site.spb.ru/_races/11061012_NA/110612_split.htm","date_from":"имя файла","sha256":"b0e13cc95552c52c","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Классика, 12.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[37,38,39,40,55,46,45,41,53,43,48,49,50,51,52,58,59,60,61,62,100],"results":[
 {"last":"КИРГЕТОВ","first":"МИХАИЛ","team":"лично","bib":"103","status":"OK","place":1,"time":3669,"splits":[227,386,438,588,854,1249,1313,1573,1829,1996,2123,2251,2334,2401,2495,3025,3149,3265,3437,3584,3628]},
@@ -731,7 +731,7 @@
 {"last":"КОДЫШ","first":"СОФЬЯ","team":"ЛИЧНО","bib":"552","status":"MP","splits":[529,946,null,1309,null,2159,2455]}
 ]}
 ]},
-{"date":"2011-06-13","source":"https://o-site.spb.ru/_races/11061012_NA/110613_split.htm","local":"o-site.spb.ru/_races/11061012_NA/110613_split.htm","date_from":"имя файла","sha256":"66946346d8195e8d","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика, 13.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-13","source":"https://o-site.spb.ru/_races/11061012_NA/110613_split.htm","local":"o-site.spb.ru/_races/11061012_NA/110613_split.htm","date_from":"имя файла","sha256":"66946346d8195e8d","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Классика, 13.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[45,44,42,41,39,46,47,49,37,36,51,52,53,56,57,34,32,61,62,100],"results":[
 {"last":"КИРГЕТОВ","first":"МИХАИЛ","team":"лично","bib":"1001","status":"OK","place":1,"time":4101,"splits":[556,763,1178,1288,1516,1975,2053,2295,2474,2741,3005,3144,3184,3453,3552,3764,3836,3968,4016,4056]},
@@ -1098,7 +1098,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-06-12","source":"https://o-site.spb.ru/_races/11061012_NA/110612_res.htm","local":"o-site.spb.ru/_races/11061012_NA/110612_res.htm","date_from":"имя файла","sha256":"e367f7c8fa3c372e","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика, 12.06.2011. Протокол результатов.",
+{"date":"2011-06-12","source":"https://o-site.spb.ru/_races/11061012_NA/110612_res.htm","local":"o-site.spb.ru/_races/11061012_NA/110612_res.htm","date_from":"имя файла","sha256":"e367f7c8fa3c372e","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Классика, 12.06.2011. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"КИРГЕТОВ","first":"МИХАИЛ","year":1970,"team":"лично","bib":"103","rank":"кмс","status":"OK","place":1,"time":3669},

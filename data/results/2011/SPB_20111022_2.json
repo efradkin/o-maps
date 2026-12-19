@@ -6,7 +6,7 @@
 "endDate":"2011-10-23",
 "name":"Золотая Осень",
 "split":[
-{"date":"2011-10-22","source":"https://o-site.spb.ru/_races/11102223/221011split.htm","local":"o-site.spb.ru/_races/11102223/221011split.htm","date_from":"имя файла","sha256":"3505d020ca3a6ac8","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень 2011. Эстафета, 22.10.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-10-22","source":"https://o-site.spb.ru/_races/11102223/221011split.htm","local":"o-site.spb.ru/_races/11102223/221011split.htm","date_from":"имя файла","sha256":"3505d020ca3a6ac8","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень 2011. Эстафета, 22.10.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"КРАСОВ","first":"АЛЕКСЕЙ","year":2001,"team":"Балтийский Берег-339","bib":"185.1","rank":"3ю","status":"OK","place":1,"time":1112,"punches":[[31,348],[32,473],[49,549],[50,687],[51,993],[100,1070]]},
@@ -198,7 +198,7 @@
 {"last":"ЯШУКОВА","first":"НАТАЛЬЯ","year":1956,"team":"Азимут","bib":"153.2","rank":"1р","status":"OK","place":4,"time":3412,"punches":[[32,286],[33,556],[34,719],[40,1725],[42,1991],[43,2155],[46,2352],[47,2489],[49,2797],[51,3264],[100,3362]]}
 ]}
 ]},
-{"date":"2011-10-23","source":"https://o-site.spb.ru/_races/11102223/111023_split.htm","local":"o-site.spb.ru/_races/11102223/111023_split.htm","date_from":"имя файла","sha256":"163d93eefb88c54a","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень 2011. Классика, 23.10.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-10-23","source":"https://o-site.spb.ru/_races/11102223/111023_split.htm","local":"o-site.spb.ru/_races/11102223/111023_split.htm","date_from":"имя файла","sha256":"163d93eefb88c54a","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень 2011. Классика, 23.10.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[48,49,51,46,100],"results":[
 {"last":"РЫЖОВ","first":"ДАНИЛ","year":2002,"team":"Балтийский Берег-ИВ","bib":"142","rank":"3ю","status":"OK","place":1,"time":1262,"splits":[87,220,519,808,1205]},
@@ -722,7 +722,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-10-22","source":"https://o-site.spb.ru/_races/11102223/221011res.htm","local":"o-site.spb.ru/_races/11102223/221011res.htm","date_from":"имя файла","sha256":"9028cb6641f91c57","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень 2011. Эстафета, 22.10.2011. Протокол результатов.",
+{"date":"2011-10-22","source":"https://o-site.spb.ru/_races/11102223/221011res.htm","local":"o-site.spb.ru/_races/11102223/221011res.htm","date_from":"имя файла","sha256":"9028cb6641f91c57","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень 2011. Эстафета, 22.10.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"АЛЛИКА КОЧАГОВ","first":"ЭРИК ДЕНИС","team":"Выборг-Ориентир ДДЮТ, Выборг-Ориентир ДДЮТ","bib":"183","status":"OK","place":1,"time":2684},
@@ -845,7 +845,7 @@
 {"last":"ПАВЛОВА ЯШУКОВА","first":"МАРИНА НАТАЛЬЯ","team":"Азимут, Азимут","bib":"153","rank":"3р, 1р","status":"OK","place":2,"time":6492}
 ]}
 ]},
-{"date":"2011-10-23","source":"https://o-site.spb.ru/_races/11102223/111023_res.htm","local":"o-site.spb.ru/_races/11102223/111023_res.htm","date_from":"имя файла","sha256":"578b96e6d9f267d4","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень 2011. Классика, 23.10.2011. Протокол результатов.",
+{"date":"2011-10-23","source":"https://o-site.spb.ru/_races/11102223/111023_res.htm","local":"o-site.spb.ru/_races/11102223/111023_res.htm","date_from":"имя файла","sha256":"578b96e6d9f267d4","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень 2011. Классика, 23.10.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"РЫЖОВ","first":"ДАНИЛ","year":2002,"team":"Балтийский Берег-ИВ","bib":"142","rank":"3ю","status":"OK","place":1,"time":1262},

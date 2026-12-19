@@ -5,7 +5,7 @@
 "date":"2009-09-20",
 "name":"Шестиэтапные эстафеты",
 "split":[
-{"date":"2009-09-20","race":"090920_split","source":"https://o-site.spb.ru/_races/090920/090920_split.htm","local":"o-site.spb.ru/_races/090920/090920_split.htm","date_from":"запись","sha256":"bff578b39d0bfeaa","parser":"sfr","converter":3,"software":"SFR","title":"Шестиэтапные клубные эстафеты. Эстафета, 20.09.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-09-20","race":"090920_split","source":"https://o-site.spb.ru/_races/090920/090920_split.htm","local":"o-site.spb.ru/_races/090920/090920_split.htm","date_from":"запись","sha256":"bff578b39d0bfeaa","parser":"sfr","converter":4,"software":"SFR","title":"Шестиэтапные клубные эстафеты. Эстафета, 20.09.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Mix-21","results":[
 {"last":"СМИРНОВ","first":"СЕРГЕЙ","team":"ГОЛЬФСТРИМ","bib":"5.6","status":"OK","place":1,"time":1237,"punches":[[53,342],[33,471],[39,561],[37,753],[35,855],[34,1091],[100,1197]]},
@@ -288,7 +288,7 @@
 {"last":"ТАРАСОВ","first":"БОРИС","team":"Азимут","bib":"73.3","status":"MP","punches":[[32,1071],[62,1457],[36,1766],[58,2242],[57,3165]]}
 ]}
 ]},
-{"date":"2009-09-20","race":"090920_split_tren","source":"https://o-site.spb.ru/_races/090920/090920_split_tren.htm","local":"o-site.spb.ru/_races/090920/090920_split_tren.htm","date_from":"запись","sha256":"bdd39dbda072d5c4","parser":"sfr","converter":3,"software":"SFR","title":"Тренировочный старт. Заданное направление, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ТРЕН ТРЕН3 ТРЕН5 ТРЕН6 ТРЕН7 ТРЕН8 ТРЕН9 ТРЕН",
+{"date":"2009-09-20","race":"090920_split_tren","source":"https://o-site.spb.ru/_races/090920/090920_split_tren.htm","local":"o-site.spb.ru/_races/090920/090920_split_tren.htm","date_from":"запись","sha256":"bdd39dbda072d5c4","parser":"sfr","converter":4,"software":"SFR","title":"Тренировочный старт. Заданное направление, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ТРЕН ТРЕН3 ТРЕН5 ТРЕН6 ТРЕН7 ТРЕН8 ТРЕН9 ТРЕН",
 "classes":[
 {"name":"ТРЕН","controls":[46,62,36,45,38,33,49,34,56,100],"results":[
 {"last":"САВИНА","first":"АЛЁНА","team":"Северный_Ветер","bib":"105","status":"MP","splits":[894,3069,3590,4592,null,null,null,null,null,null]},

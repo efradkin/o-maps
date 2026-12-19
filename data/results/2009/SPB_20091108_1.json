@@ -5,7 +5,7 @@
 "date":"2009-11-08",
 "name":"Спринт на Щучьем",
 "split":[
-{"date":"2009-11-08","source":"https://o-site.spb.ru/_races/091108_az/091108_split.htm","local":"o-site.spb.ru/_races/091108_az/091108_split.htm","date_from":"запись","sha256":"b9dd379813013b0b","parser":"sfr","converter":3,"software":"SFR","title":"Спринт на Щучьем. Спринт, 08.11.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-11-08","source":"https://o-site.spb.ru/_races/091108_az/091108_split.htm","local":"o-site.spb.ru/_races/091108_az/091108_split.htm","date_from":"запись","sha256":"b9dd379813013b0b","parser":"sfr","converter":4,"software":"SFR","title":"Спринт на Щучьем. Спринт, 08.11.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А","controls":[44,35,47,36,44,34,37,52,40,42,31,39,44,48,46,53,54,41,50,55],"results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"ЯРКИЙ_МИР","bib":"156","status":"OK","place":1,"time":2148,"splits":[117,161,225,325,362,420,520,615,663,836,911,1085,1250,1328,1492,1609,1682,1787,1967,2075]},
@@ -87,7 +87,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-11-08","source":"https://o-site.spb.ru/_races/091108_az/091108_res.htm","local":"o-site.spb.ru/_races/091108_az/091108_res.htm","date_from":"запись","sha256":"29f22fa1b7083e9a","parser":"sfr","converter":3,"software":"SFR","title":"Спринт на Щучьем. Спринт, 08.11.2009. Протокол результатов.",
+{"date":"2009-11-08","source":"https://o-site.spb.ru/_races/091108_az/091108_res.htm","local":"o-site.spb.ru/_races/091108_az/091108_res.htm","date_from":"запись","sha256":"29f22fa1b7083e9a","parser":"sfr","converter":4,"software":"SFR","title":"Спринт на Щучьем. Спринт, 08.11.2009. Протокол результатов.",
 "classes":[
 {"name":"А","results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"ЯРКИЙ_МИР","bib":"156","rank":"мс","status":"OK","place":1,"time":2148},

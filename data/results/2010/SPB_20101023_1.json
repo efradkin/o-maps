@@ -6,7 +6,7 @@
 "endDate":"2010-10-24",
 "name":"Золотая Осень, Финал Кубка СПб и ЛО",
 "split":[
-{"date":"2010-10-24","source":"https://o-site.spb.ru/_races/10102324/101024_split.htm","local":"o-site.spb.ru/_races/10102324/101024_split.htm","date_from":"имя файла","sha256":"d8c0451f245cffbf","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - 2010. Классическая дистанция, пос.Таммисуо, 24.10.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-10-24","source":"https://o-site.spb.ru/_races/10102324/101024_split.htm","local":"o-site.spb.ru/_races/10102324/101024_split.htm","date_from":"имя файла","sha256":"d8c0451f245cffbf","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - 2010. Классическая дистанция, пос.Таммисуо, 24.10.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[43,57,44,58,59],"results":[
 {"last":"ЛУКАШЕВИЧ","first":"АНТОН","team":"СДЮСШОР №2 & Веста","bib":"331","status":"OK","place":1,"time":658,"splits":[170,212,347,562,638]},

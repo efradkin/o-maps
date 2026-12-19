@@ -6,7 +6,7 @@
 "endDate":"2011-05-08",
 "name":"Сосновоборские Дюны",
 "split":[
-{"date":"2011-05-07","source":"https://o-site.spb.ru/_races/11041617/110507_split.htm","local":"o-site.spb.ru/_races/11041617/110507_split.htm","date_from":"имя файла","sha256":"9c22b04cc17ec5f6","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны. Спринт, 07.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-07","source":"https://o-site.spb.ru/_races/11041617/110507_split.htm","local":"o-site.spb.ru/_races/11041617/110507_split.htm","date_from":"имя файла","sha256":"9c22b04cc17ec5f6","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские Дюны. Спринт, 07.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[97,50,35,37,58,61,33,100],"results":[
 {"last":"ВИКЕНТЬЕВ","first":"ВЛАДИСЛАВ","team":"Калинка","bib":"244","status":"OK","place":1,"time":944,"splits":[65,133,226,367,588,745,880,931]},
@@ -474,7 +474,7 @@
 {"last":"ГАРШИНА","first":"ЛЮДМИЛА","team":"сосновый бор","bib":"637","status":"OK","place":3,"time":7230,"splits":[526,691,1099,1659,3361,3852,6339,6619,6901,7194]}
 ]}
 ]},
-{"date":"2011-05-08","source":"https://o-site.spb.ru/_races/11041617/110508_split.htm","local":"o-site.spb.ru/_races/11041617/110508_split.htm","date_from":"имя файла","sha256":"fa33c6e209e537d9","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны. Классика, 08.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-08","source":"https://o-site.spb.ru/_races/11041617/110508_split.htm","local":"o-site.spb.ru/_races/11041617/110508_split.htm","date_from":"имя файла","sha256":"fa33c6e209e537d9","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские Дюны. Классика, 08.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,105,38,55,75,72,79,94,100],"results":[
 {"last":"УШАКОВ","first":"МИХАИЛ","team":"С_Бор_Ювента","bib":"531","status":"OK","place":1,"time":1428,"splits":[180,373,636,791,871,1019,1134,1376,1410]},

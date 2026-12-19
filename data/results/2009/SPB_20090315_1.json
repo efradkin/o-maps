@@ -5,7 +5,7 @@
 "date":"2009-03-15",
 "name":"Снежная Тропа, финал",
 "split":[
-{"date":"2009-03-15","source":"https://o-site.spb.ru/_races/090315/090315_splits.htm","local":"o-site.spb.ru/_races/090315/090315_splits.htm","date_from":"запись","sha256":"66e0f75da8358f36","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Санкт-Петербурга \"Снежная тропа\". Финал, 15.03.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-03-15","source":"https://o-site.spb.ru/_races/090315/090315_splits.htm","local":"o-site.spb.ru/_races/090315/090315_splits.htm","date_from":"запись","sha256":"66e0f75da8358f36","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Санкт-Петербурга \"Снежная тропа\". Финал, 15.03.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10А","controls":[43,31,51,49,47,100],"results":[
 {"last":"ПЕТРОВ","first":"МИХАИЛ","team":"13 ВЕСТА-ПРИОЗЕРСК","bib":"723","status":"OK","place":1,"time":913,"splits":[242,360,529,770,804,894]},

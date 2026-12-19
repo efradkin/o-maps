@@ -5,7 +5,7 @@
 "date":"2009-05-09",
 "name":"День Победы, 1 этап Кубка СПб",
 "split":[
-{"date":"2009-05-09","source":"https://o-site.spb.ru/_races/090509/090509_split.htm","local":"o-site.spb.ru/_races/090509/090509_split.htm","date_from":"запись","sha256":"93b7ec010d34b161","parser":"sfr","converter":3,"software":"SFR","title":"День Победы - 1-й этап Кубка СПб. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М21 Ж21 М21К Ж21К М35 Ж35 М40 Ж40 М45 Ж45 М50 Ж50 М55 Ж55 М60 Ж60 М65 Ж65 М70 Ж70 М75 М80 М20 Ж20 М18 Ж18 М16 Ж16 М14 Ж14 М12 Ж12 М10 Ж10 Ф1 Ф2 Ф3 ДТР М21",
+{"date":"2009-05-09","source":"https://o-site.spb.ru/_races/090509/090509_split.htm","local":"o-site.spb.ru/_races/090509/090509_split.htm","date_from":"запись","sha256":"93b7ec010d34b161","parser":"sfr","converter":4,"software":"SFR","title":"День Победы - 1-й этап Кубка СПб. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М21 Ж21 М21К Ж21К М35 Ж35 М40 Ж40 М45 Ж45 М50 Ж50 М55 Ж55 М60 Ж60 М65 Ж65 М70 Ж70 М75 М80 М20 Ж20 М18 Ж18 М16 Ж16 М14 Ж14 М12 Ж12 М10 Ж10 Ф1 Ф2 Ф3 ДТР М21",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,100],"results":[
 {"last":"ГОРОХОВ","first":"СЕРГЕЙ","team":"Норд Вест","bib":"156","status":"OK","place":1,"time":2453,"splits":[116,264,314,395,483,522,551,595,676,714,794,872,1089,1212,1273,1315,1384,1533,1616,1714,1809,1879,1930,2012,2150,2185,2282,2343,2403,2445]},

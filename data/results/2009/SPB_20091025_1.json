@@ -5,7 +5,7 @@
 "date":"2009-10-25",
 "name":"Финал Кубка ФСО",
 "split":[
-{"date":"2009-10-25","source":"https://o-site.spb.ru/_races/091025/091025_split.htm","local":"o-site.spb.ru/_races/091025/091025_split.htm","date_from":"запись","sha256":"583dfc88afb98dd7","parser":"sfr","converter":3,"software":"SFR","title":"Финал Кубка СПб. Заданное направление, 25.10.2009. Протокол результатов (промежуточные времена).","duplicates":[{"source":"https://o-site.spb.ru/_races/091025/091025_split.zip","local":"o-site.spb.ru/_races/091025/091025_split.zip.unpacked/091025_split.htm","sha256":"583dfc88afb98dd7"}],
+{"date":"2009-10-25","source":"https://o-site.spb.ru/_races/091025/091025_split.htm","local":"o-site.spb.ru/_races/091025/091025_split.htm","date_from":"запись","sha256":"583dfc88afb98dd7","parser":"sfr","converter":4,"software":"SFR","title":"Финал Кубка СПб. Заданное направление, 25.10.2009. Протокол результатов (промежуточные времена).","duplicates":[{"source":"https://o-site.spb.ru/_races/091025/091025_split.zip","local":"o-site.spb.ru/_races/091025/091025_split.zip.unpacked/091025_split.htm","sha256":"583dfc88afb98dd7"}],
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,100],"results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный_ветер","bib":"118","status":"OK","place":1,"time":2568,"splits":[106,193,307,472,536,596,703,792,875,934,1334,1454,1475,1664,1771,1898,2022,2104,2202,2420,2476,2543]},

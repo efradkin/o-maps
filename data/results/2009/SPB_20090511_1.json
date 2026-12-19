@@ -5,7 +5,7 @@
 "date":"2009-05-11",
 "name":"Пер-во СДЮСШОР Курортного р-на по вело-О",
 "split":[
-{"date":"2009-05-11","source":"https://o-site.spb.ru/_races/090511/090511_split.htm","local":"o-site.spb.ru/_races/090511/090511_split.htm","date_from":"запись","sha256":"62f3be286dd74273","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШ ОР Курортного р-на по велоориентированию. средняя, 11.05.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-05-11","source":"https://o-site.spb.ru/_races/090511/090511_split.htm","local":"o-site.spb.ru/_races/090511/090511_split.htm","date_from":"запись","sha256":"62f3be286dd74273","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШ ОР Курортного р-на по велоориентированию. средняя, 11.05.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52],"results":[
 {"last":"ЗДЕБЛОВСКИЙ","first":"АЛЕКСЕЙ","team":"лично","bib":"55","status":"OK","place":1,"time":4661,"splits":[396,775,1009,1269,1344,1503,1689,1891,2166,2307,2425,2702,2951,3174,3298,3526,3675,3770,4023,4310,4414,4606]},
@@ -72,7 +72,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-05-11","source":"https://o-site.spb.ru/_races/090511/090511_res.htm","local":"o-site.spb.ru/_races/090511/090511_res.htm","date_from":"запись","sha256":"a0b08eedf9b8aff4","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШ ОР Курортного р-на по велоориентированию. средняя, 11.05.2009. Протокол результатов.",
+{"date":"2009-05-11","source":"https://o-site.spb.ru/_races/090511/090511_res.htm","local":"o-site.spb.ru/_races/090511/090511_res.htm","date_from":"запись","sha256":"a0b08eedf9b8aff4","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШ ОР Курортного р-на по велоориентированию. средняя, 11.05.2009. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЗДЕБЛОВСКИЙ","first":"АЛЕКСЕЙ","year":1973,"team":"лично","bib":"55","rank":"мс","status":"OK","place":1,"time":4661},

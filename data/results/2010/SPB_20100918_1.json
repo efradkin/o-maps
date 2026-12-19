@@ -5,7 +5,7 @@
 "date":"2010-09-18",
 "name":"Открытое п-во КСО Азимут",
 "split":[
-{"date":"2010-09-18","source":"https://o-site.spb.ru/_races/100918_Az/100918_split.htm","local":"o-site.spb.ru/_races/100918_Az/100918_split.htm","date_from":"запись","sha256":"8d876b57ec7b4086","parser":"sfr","converter":3,"software":"SFR","title":"Открытое первенство КСО Азимут. Спринт, 18.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-18","source":"https://o-site.spb.ru/_races/100918_Az/100918_split.htm","local":"o-site.spb.ru/_races/100918_Az/100918_split.htm","date_from":"запись","sha256":"8d876b57ec7b4086","parser":"sfr","converter":4,"software":"SFR","title":"Открытое первенство КСО Азимут. Спринт, 18.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,46,47,48],"results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","team":"ALKO-STOP","bib":"131","status":"OK","place":1,"time":1437,"splits":[66,237,311,457,513,599,678,751,899,932,1025,1093,1146,1219,1285,1330,1401]},
@@ -187,7 +187,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-09-18","source":"https://o-site.spb.ru/_races/100918_Az/100918_res.htm","local":"o-site.spb.ru/_races/100918_Az/100918_res.htm","date_from":"запись","sha256":"bbc2b228250b5ef8","parser":"sfr","converter":3,"software":"SFR","title":"Открытое первенство КСО Азимут. Спринт, 18.09.2010. Протокол результатов.",
+{"date":"2010-09-18","source":"https://o-site.spb.ru/_races/100918_Az/100918_res.htm","local":"o-site.spb.ru/_races/100918_Az/100918_res.htm","date_from":"запись","sha256":"bbc2b228250b5ef8","parser":"sfr","converter":4,"software":"SFR","title":"Открытое первенство КСО Азимут. Спринт, 18.09.2010. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"КУЗЬМИН","first":"ВАСИЛИЙ","year":1986,"team":"ALKO-STOP","bib":"131","rank":"мс","status":"OK","place":1,"time":1437},

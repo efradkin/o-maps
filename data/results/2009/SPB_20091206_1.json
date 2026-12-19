@@ -5,7 +5,7 @@
 "date":"2009-12-06",
 "name":"Снежная Тропа, 1 этап",
 "split":[
-{"date":"2009-12-06","source":"https://o-site.spb.ru/_races/091122/091206_split.htm","local":"o-site.spb.ru/_races/091122/091206_split.htm","date_from":"запись","sha256":"fece943e1e411892","parser":"sfr","converter":3,"software":"SFR","title":"СНЕЖНАЯ ТРОПА-2010, 1 этап. заданное направление, 06.12.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-12-06","source":"https://o-site.spb.ru/_races/091122/091206_split.htm","local":"o-site.spb.ru/_races/091122/091206_split.htm","date_from":"запись","sha256":"fece943e1e411892","parser":"sfr","converter":4,"software":"SFR","title":"СНЕЖНАЯ ТРОПА-2010, 1 этап. заданное направление, 06.12.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[51,36,49,46,100],"results":[
 {"last":"КУЗЬМЕНКО","first":"ВАДИМ","year":2000,"team":"85 СДЮСШОР2 Гольфстрим","bib":"1293","rank":"1ю","status":"OK","place":1,"time":938,"splits":[271,337,673,857,924]},

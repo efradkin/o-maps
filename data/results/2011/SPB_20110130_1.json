@@ -5,7 +5,7 @@
 "date":"2011-01-30",
 "name":"Зимний Кубок ФСО СПб и ЛО. Спартакиада учащихся СПб и ЛО",
 "split":[
-{"date":"2011-01-30","source":"https://o-site.spb.ru/_races/11012930/110130_split1.htm","local":"o-site.spb.ru/_races/11012930/110130_split1.htm","date_from":"запись","sha256":"11a39c29f8d1d865","parser":"sfr","converter":3,"software":"SFR","title":"Спартакиада учащихся СПб и ЛО. Лыжная гонка, класика 35 мин., 30.01.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-01-30","source":"https://o-site.spb.ru/_races/11012930/110130_split1.htm","local":"o-site.spb.ru/_races/11012930/110130_split1.htm","date_from":"запись","sha256":"11a39c29f8d1d865","parser":"sfr","converter":4,"software":"SFR","title":"Спартакиада учащихся СПб и ЛО. Лыжная гонка, класика 35 мин., 30.01.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[31,35,51,32,54,34,100],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"Nord-West","bib":"106","status":"OK","place":1,"time":1035,"splits":[92,231,487,575,819,912,1011]},

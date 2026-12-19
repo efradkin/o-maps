@@ -5,7 +5,7 @@
 "date":"2010-01-30",
 "name":"Невская карусель, 1 этап",
 "res":[
-{"date":"2010-01-30","source":"https://o-site.spb.ru/_races/100130/100130_res.htm","local":"o-site.spb.ru/_races/100130/100130_res.htm","date_from":"запись","sha256":"a19f14803cfc0e67","parser":"sfr","converter":3,"software":"SFR","title":"НЕВСКАЯ КАРУСЕЛЬ. Эстафеты, 30.01.2010. Протокол результатов.",
+{"date":"2010-01-30","source":"https://o-site.spb.ru/_races/100130/100130_res.htm","local":"o-site.spb.ru/_races/100130/100130_res.htm","date_from":"запись","sha256":"a19f14803cfc0e67","parser":"sfr","converter":4,"software":"SFR","title":"НЕВСКАЯ КАРУСЕЛЬ. Эстафеты, 30.01.2010. Протокол результатов.",
 "classes":[
 {"name":"М14","results":[
 {"last":"КРАСИЛЬНИКОВ РУДЕНКО ИВЧЕНКО","first":"СЕРГЕЙ ДМИТРИЙ ЛЕОНИД","team":"ПОЛЯРНАЯ ЗВЕЗДА, ПОЛЯРНАЯ ЗВЕЗДА, ПОЛЯРНАЯ ЗВЕЗДА","bib":"17","rank":"2р, 2р, 3р","status":"OK","place":1,"time":7534},

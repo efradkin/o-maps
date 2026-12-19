@@ -5,7 +5,7 @@
 "date":"2011-10-12",
 "name":"Первенство Калининского района",
 "split":[
-{"date":"2011-10-12","source":"https://o-site.spb.ru/_races/111012/111012_split.htm","local":"o-site.spb.ru/_races/111012/111012_split.htm","date_from":"запись","sha256":"12b7176492a4b024","parser":"sfr","converter":3,"software":"SFR","title":"Первенство Калининского района, по спортивному ориентированию. Ориентирование по выбору, 12.10.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-10-12","source":"https://o-site.spb.ru/_races/111012/111012_split.htm","local":"o-site.spb.ru/_races/111012/111012_split.htm","date_from":"запись","sha256":"12b7176492a4b024","parser":"sfr","converter":4,"software":"SFR","title":"Первенство Калининского района, по спортивному ориентированию. Ориентирование по выбору, 12.10.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М7","results":[
 {"last":"ПЕТРОВ","first":"АРТЕМ","team":"КАЛИНКА","bib":"524","status":"OK","place":1,"time":759,"punches":[[31,107],[32,300],[43,417],[44,552],[51,729],[52,742]]},
@@ -443,7 +443,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-10-12","source":"https://o-site.spb.ru/_races/111012/111012_res.htm","local":"o-site.spb.ru/_races/111012/111012_res.htm","date_from":"запись","sha256":"ace7ef769fbac925","parser":"sfr","converter":3,"software":"SFR","title":"Первенство Калининского района, по спортивному ориентированию. Ориентирование по выбору, 12.10.2011. Протокол результатов.",
+{"date":"2011-10-12","source":"https://o-site.spb.ru/_races/111012/111012_res.htm","local":"o-site.spb.ru/_races/111012/111012_res.htm","date_from":"запись","sha256":"ace7ef769fbac925","parser":"sfr","converter":4,"software":"SFR","title":"Первенство Калининского района, по спортивному ориентированию. Ориентирование по выбору, 12.10.2011. Протокол результатов.",
 "classes":[
 {"name":"М7","results":[
 {"last":"ПЕТРОВ","first":"АРТЕМ","year":2004,"team":"КАЛИНКА","bib":"524","status":"OK","place":1,"time":759},

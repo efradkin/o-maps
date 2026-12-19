@@ -5,7 +5,7 @@
 "date":"2009-09-13",
 "name":"Чемпионат СПб - марафон",
 "split":[
-{"date":"2009-09-13","source":"https://o-site.spb.ru/_races/090913/090913_split.htm","local":"o-site.spb.ru/_races/090913/090913_split.htm","date_from":"запись","sha256":"e3c45ee8568a5b25","parser":"sfr","converter":3,"software":"SFR","title":"51-й Чемпионат и Первенство Санкт-Петербурга. Марафон, 13.09.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-09-13","source":"https://o-site.spb.ru/_races/090913/090913_split.htm","local":"o-site.spb.ru/_races/090913/090913_split.htm","date_from":"запись","sha256":"e3c45ee8568a5b25","parser":"sfr","converter":4,"software":"SFR","title":"51-й Чемпионат и Первенство Санкт-Петербурга. Марафон, 13.09.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,33,32,58,100],"results":[
 {"last":"БЕСКРОВНЫЙ","first":"АРТЁМ","team":"СЕСТРОРЕЦК МПС-КТС","bib":"849","status":"OK","place":1,"time":736,"splits":[228,345,459,617,696]},

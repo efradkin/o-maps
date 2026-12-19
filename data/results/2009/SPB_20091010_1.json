@@ -5,7 +5,7 @@
 "date":"2009-10-10",
 "name":"XXXVIII Соревнования по ночному ориентированию памяти А. Окинчица",
 "split":[
-{"date":"2009-10-10","source":"https://o-site.spb.ru/_races/091010/091010_split.htm","local":"o-site.spb.ru/_races/091010/091010_split.htm","date_from":"запись","sha256":"0d2376b5255787ba","parser":"sfr","converter":3,"software":"SFR","title":"XXXVIII НОЧНЫЕ СОРЕВНОВАНИЯ ПАМЯТИ А.ОКИНЧИЦА. пос. Ягодное, 10.10.2009. Протокол результатов (промежуточные времена).","duplicates":[{"source":"https://o-site.spb.ru/_races/091010/091010_split.zip","local":"o-site.spb.ru/_races/091010/091010_split.zip.unpacked/091010_split.htm","sha256":"0d2376b5255787ba"}],
+{"date":"2009-10-10","source":"https://o-site.spb.ru/_races/091010/091010_split.htm","local":"o-site.spb.ru/_races/091010/091010_split.htm","date_from":"запись","sha256":"0d2376b5255787ba","parser":"sfr","converter":4,"software":"SFR","title":"XXXVIII НОЧНЫЕ СОРЕВНОВАНИЯ ПАМЯТИ А.ОКИНЧИЦА. пос. Ягодное, 10.10.2009. Протокол результатов (промежуточные времена).","duplicates":[{"source":"https://o-site.spb.ru/_races/091010/091010_split.zip","local":"o-site.spb.ru/_races/091010/091010_split.zip.unpacked/091010_split.htm","sha256":"0d2376b5255787ba"}],
 "classes":[
 {"name":"МА4","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,100],"results":[
 {"last":"ЗАБОЙКИН","first":"АНДРЕЙ","team":"ГОЛЬФСТРИМ","bib":"972","status":"OK","place":1,"time":7087,"splits":[214,605,867,1003,1380,1684,1959,2371,2654,2836,2931,3326,3588,3864,4132,4430,4680,4893,5138,5473,5831,5929,6086,6391,6588,6799,6961,7079]},
@@ -1153,7 +1153,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-10-10","source":"https://o-site.spb.ru/_races/091010/091010_res.htm","local":"o-site.spb.ru/_races/091010/091010_res.htm","date_from":"запись","sha256":"9a2ea775305b40ac","parser":"sfr","converter":3,"software":"SFR","title":"XXXVIII НОЧНЫЕ СОРЕВНОВАНИЯ ПАМЯТИ А.ОКИНЧИЦА. пос. Ягодное, 10.10.2009. Протокол результатов.",
+{"date":"2009-10-10","source":"https://o-site.spb.ru/_races/091010/091010_res.htm","local":"o-site.spb.ru/_races/091010/091010_res.htm","date_from":"запись","sha256":"9a2ea775305b40ac","parser":"sfr","converter":4,"software":"SFR","title":"XXXVIII НОЧНЫЕ СОРЕВНОВАНИЯ ПАМЯТИ А.ОКИНЧИЦА. пос. Ягодное, 10.10.2009. Протокол результатов.",
 "classes":[
 {"name":"МА4","results":[
 {"last":"ЗАБОЙКИН","first":"АНДРЕЙ","team":"ГОЛЬФСТРИМ","bib":"972","status":"OK","place":1,"time":7087},

@@ -6,7 +6,7 @@
 "endDate":"2011-05-02",
 "name":"Чемпионат и Первенство ЛО",
 "split":[
-{"date":"2011-04-30","source":"https://o-site.spb.ru/_races/11043002/110430_split.htm","local":"o-site.spb.ru/_races/11043002/110430_split.htm","date_from":"имя файла","sha256":"19892303b3642d9f","parser":"sfr","converter":3,"software":"SFR","title":"Чем-т и П-во ЛО. городской спринт 0830011811Я, 30.04.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-04-30","source":"https://o-site.spb.ru/_races/11043002/110430_split.htm","local":"o-site.spb.ru/_races/11043002/110430_split.htm","date_from":"имя файла","sha256":"19892303b3642d9f","parser":"sfr","converter":4,"software":"SFR","title":"Чем-т и П-во ЛО. городской спринт 0830011811Я, 30.04.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,38,100],"results":[
 {"last":"БРУСОВА","first":"ЕЛЕНА","year":2002,"team":"СеверныйВетер","bib":"721","rank":"2ю","status":"OK","place":1,"time":971,"splits":[126,208,420,511,668,845,892,938]},
@@ -490,7 +490,7 @@
 {"last":"КОЧЕВОЙ","first":"НИКОЛАЙ","year":2002,"team":"БелыеНочи","bib":"445","status":"MP","splits":[116,261,335,367,null,1018,1187,1434,1652,1905,1964,2071,2146,2220,2305,2447]}
 ]}
 ]},
-{"date":"2011-05-01","source":"https://o-site.spb.ru/_races/11043002/110501_split.htm","local":"o-site.spb.ru/_races/11043002/110501_split.htm","date_from":"имя файла","sha256":"b501b3bfd2bdbdad","parser":"sfr","converter":3,"software":"SFR","title":"Чем-т и П-во ЛО. классика 0830031811Я, 01.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-01","source":"https://o-site.spb.ru/_races/11043002/110501_split.htm","local":"o-site.spb.ru/_races/11043002/110501_split.htm","date_from":"имя файла","sha256":"b501b3bfd2bdbdad","parser":"sfr","converter":4,"software":"SFR","title":"Чем-т и П-во ЛО. классика 0830031811Я, 01.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,70,36,37,32,33,100],"results":[
 {"last":"ЗОТОВА","first":"КСЕНИЯ","year":2001,"team":"Калинка","bib":"563","rank":"1ю","status":"OK","place":1,"time":1162,"splits":[170,284,579,728,1046,1124,1154]},
@@ -1222,7 +1222,7 @@
 {"last":"ГЕРАСИМОВА","first":"ЕКАТЕРИНА","year":1988,"team":"AlkoStop","bib":"180","rank":"3ю","status":"MP","splits":[191,438,1400,1789,1995,null,3950,4528,4634]}
 ]}
 ]},
-{"date":"2011-05-02","source":"https://o-site.spb.ru/_races/11043002/110502_split.htm","local":"o-site.spb.ru/_races/11043002/110502_split.htm","date_from":"имя файла","sha256":"6c867720f91f259a","parser":"sfr","converter":3,"software":"SFR","title":"Чем-т и П-во ЛО. классика 0830031811Я, 02.05.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-05-02","source":"https://o-site.spb.ru/_races/11043002/110502_split.htm","local":"o-site.spb.ru/_races/11043002/110502_split.htm","date_from":"имя файла","sha256":"6c867720f91f259a","parser":"sfr","converter":4,"software":"SFR","title":"Чем-т и П-во ЛО. классика 0830031811Я, 02.05.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,35,36,38,39,32,33,100],"results":[
 {"last":"ЗОТОВА","first":"КСЕНИЯ","year":2001,"team":"Калинка","bib":"563","rank":"1ю","status":"OK","place":1,"time":972,"splits":[104,190,373,507,627,821,876,966]},

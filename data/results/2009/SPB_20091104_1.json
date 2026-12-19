@@ -5,7 +5,7 @@
 "date":"2009-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2009-11-04","source":"https://o-site.spb.ru/_races/091104_az/091104_split.htm","local":"o-site.spb.ru/_races/091104_az/091104_split.htm","date_from":"запись","sha256":"50887b0f455d0a43","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Заданное направление, 04.11.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-11-04","source":"https://o-site.spb.ru/_races/091104_az/091104_split.htm","local":"o-site.spb.ru/_races/091104_az/091104_split.htm","date_from":"запись","sha256":"50887b0f455d0a43","parser":"sfr","converter":4,"software":"SFR","title":"Осенний марафон. Заданное направление, 04.11.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,36,58,44,42,34,37,41,38,39,40,43,45,46,47,48,49,51,52,50,54,55,56,57,60,100],"results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"102","status":"OK","place":1,"time":6447,"splits":[130,253,478,600,821,987,1122,1294,1578,1814,2088,2309,2591,3165,3460,3589,3801,4016,4175,4359,4558,5080,5577,5893,6076,6285,6424]},
@@ -226,7 +226,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-11-04","source":"https://o-site.spb.ru/_races/091104_az/091104_res.htm","local":"o-site.spb.ru/_races/091104_az/091104_res.htm","date_from":"запись","sha256":"ff49787469b93ef6","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Заданное направление, 04.11.2009. Протокол результатов.",
+{"date":"2009-11-04","source":"https://o-site.spb.ru/_races/091104_az/091104_res.htm","local":"o-site.spb.ru/_races/091104_az/091104_res.htm","date_from":"запись","sha256":"ff49787469b93ef6","parser":"sfr","converter":4,"software":"SFR","title":"Осенний марафон. Заданное направление, 04.11.2009. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"102","rank":"мс","status":"OK","place":1,"time":6447},

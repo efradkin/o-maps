@@ -5,7 +5,7 @@
 "date":"2011-02-23",
 "name":"Открытое пер-во ВИФК",
 "split":[
-{"date":"2011-02-23","source":"https://o-site.spb.ru/_races/110223/110223_split.htm","local":"o-site.spb.ru/_races/110223/110223_split.htm","date_from":"запись","sha256":"2b764201078a3161","parser":"sfr","converter":3,"software":"SFR","title":"Открытое Первенство ВИФК - Спортивная линия. Масс-старт, пос.Токсово, 23.02.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-02-23","source":"https://o-site.spb.ru/_races/110223/110223_split.htm","local":"o-site.spb.ru/_races/110223/110223_split.htm","date_from":"запись","sha256":"2b764201078a3161","parser":"sfr","converter":4,"software":"SFR","title":"Открытое Первенство ВИФК - Спортивная линия. Масс-старт, пос.Токсово, 23.02.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[40,41,39,50,100],"results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","team":"калинка-Б","bib":"100","status":"OK","place":1,"time":1510,"splits":[435,733,1081,1318,1485]},
@@ -231,7 +231,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-02-23","source":"https://o-site.spb.ru/_races/110223/110223_res.htm","local":"o-site.spb.ru/_races/110223/110223_res.htm","date_from":"запись","sha256":"d20b8022ca6d8291","parser":"sfr","converter":3,"software":"SFR","title":"Открытое Первенство ВИФК - Спортивная линия. Масс-старт, пос.Токсово, 23.02.2011. Протокол результатов.",
+{"date":"2011-02-23","source":"https://o-site.spb.ru/_races/110223/110223_res.htm","local":"o-site.spb.ru/_races/110223/110223_res.htm","date_from":"запись","sha256":"d20b8022ca6d8291","parser":"sfr","converter":4,"software":"SFR","title":"Открытое Первенство ВИФК - Спортивная линия. Масс-старт, пос.Токсово, 23.02.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","year":2003,"team":"калинка-Б","bib":"100","rank":"1ю","status":"OK","place":1,"time":1510},

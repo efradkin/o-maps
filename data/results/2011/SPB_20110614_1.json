@@ -6,7 +6,7 @@
 "endDate":"2011-06-19",
 "name":"Фестиваль «Белые Ночи-2011»",
 "split":[
-{"date":"2011-06-14","source":"https://o-site.spb.ru/_races/11061419/110614_split.htm","local":"o-site.spb.ru/_races/11061419/110614_split.htm","date_from":"имя файла","sha256":"f08277a98e20d158","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 1 день, 14.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-14","source":"https://o-site.spb.ru/_races/11061419/110614_split.htm","local":"o-site.spb.ru/_races/11061419/110614_split.htm","date_from":"имя файла","sha256":"f08277a98e20d158","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 1 день, 14.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"last":"ГОЛОД","first":"АЛЕКСАНДРА","team":"БалтийскийБерег-Ф","bib":"407","status":"OK","place":1,"time":973,"splits":[111,314,468,719,875,957]},
@@ -832,7 +832,7 @@
 {"last":"СОРОКИН","first":"ВАЛЕРИЙ","team":"ВыборгскийДДЮТ","bib":"518","status":"MP","splits":[384,965,7731,null,8560,10736,11136,11750,11951]}
 ]}
 ]},
-{"date":"2011-06-15","source":"https://o-site.spb.ru/_races/11061419/110615_split.htm","local":"o-site.spb.ru/_races/11061419/110615_split.htm","date_from":"имя файла","sha256":"5bde10b453f41cd5","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 2 день, 15.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-15","source":"https://o-site.spb.ru/_races/11061419/110615_split.htm","local":"o-site.spb.ru/_races/11061419/110615_split.htm","date_from":"имя файла","sha256":"5bde10b453f41cd5","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 2 день, 15.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,37,35,34,100],"results":[
 {"last":"ЗОТОВА","first":"КСЕНИЯ","team":"Калинка","bib":"588","status":"OK","place":1,"time":1559,"splits":[164,501,722,1164,1502,1549]},
@@ -1692,7 +1692,7 @@
 {"last":"ИВАНОВА","first":"ЕКАТЕРИНА","team":"ВыборгскийДДЮТ","bib":"502","status":"MP","splits":[212,967,1519,null,2395,3089,3872,3928]}
 ]}
 ]},
-{"date":"2011-06-16","source":"https://o-site.spb.ru/_races/11061419/110616_split.htm","local":"o-site.spb.ru/_races/11061419/110616_split.htm","date_from":"имя файла","sha256":"cd9736410aa3f584","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 3 день, 16.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-16","source":"https://o-site.spb.ru/_races/11061419/110616_split.htm","local":"o-site.spb.ru/_races/11061419/110616_split.htm","date_from":"имя файла","sha256":"cd9736410aa3f584","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 3 день, 16.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"last":"БАРАНОВА","first":"АЛЁНА","team":"Легенда","bib":"708","status":"OK","place":1,"time":1293,"splits":[226,464,658,1110,1190,1278]},
@@ -2537,7 +2537,7 @@
 {"last":"КИСЕЛЕВ","first":"ЕГОР","team":"ФорМуЛа_239","bib":"1094","status":"MP","splits":[184,958,1499,1680,1791,2043,null,2562,2881,2957]}
 ]}
 ]},
-{"date":"2011-06-17","source":"https://o-site.spb.ru/_races/11061419/110617_split.htm","local":"o-site.spb.ru/_races/11061419/110617_split.htm","date_from":"имя файла","sha256":"a9c7377c92735132","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 4 день, 17.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-17","source":"https://o-site.spb.ru/_races/11061419/110617_split.htm","local":"o-site.spb.ru/_races/11061419/110617_split.htm","date_from":"имя файла","sha256":"a9c7377c92735132","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 4 день, 17.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,35,36,37,100],"results":[
 {"last":"РЫБАЧЕНКО","first":"МАРИЯ","team":"Петродворец","bib":"898","status":"OK","place":1,"time":1094,"splits":[315,494,746,872,1077]},
@@ -3463,7 +3463,7 @@
 {"last":"РУЦКО","first":"ОЛЕГ","team":"СПб-СОШ-186","bib":"1028","status":"MP","splits":[816,1324,1548,null,null,null,null,null,4877]}
 ]}
 ]},
-{"date":"2011-06-18","source":"https://o-site.spb.ru/_races/11061419/110618_split.htm","local":"o-site.spb.ru/_races/11061419/110618_split.htm","date_from":"имя файла","sha256":"6287a0075ee40e99","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 5 день, 18.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-18","source":"https://o-site.spb.ru/_races/11061419/110618_split.htm","local":"o-site.spb.ru/_races/11061419/110618_split.htm","date_from":"имя файла","sha256":"6287a0075ee40e99","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 5 день, 18.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[38,39,34,40,36,37,41,100],"results":[
 {"last":"ЗОТОВА","first":"КСЕНИЯ","team":"Калинка","bib":"588","status":"OK","place":1,"time":1305,"splits":[100,474,590,793,973,1103,1231,1295]},
@@ -4411,7 +4411,7 @@
 {"last":"ГОЛОВИНА","first":"АНАСТАСИЯ","team":"ФорМуЛа_239","bib":"1089","status":"MP","splits":[720,1513,1672,1998,2546,3022,3511,3585,3888,null,4105]}
 ]}
 ]},
-{"date":"2011-06-19","source":"https://o-site.spb.ru/_races/11061419/110619_split.htm","local":"o-site.spb.ru/_races/11061419/110619_split.htm","date_from":"имя файла","sha256":"83fde6d330fc4ccb","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 6 день, 19.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-19","source":"https://o-site.spb.ru/_races/11061419/110619_split.htm","local":"o-site.spb.ru/_races/11061419/110619_split.htm","date_from":"имя файла","sha256":"83fde6d330fc4ccb","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2011\". 6 день, 19.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[35,36,37,38,39,40,100],"results":[
 {"last":"ПАНКРАТОВА","first":"МАРИНА","team":"Кириши-Кинеф","bib":"629","status":"OK","place":1,"time":1367,"splits":[173,290,809,918,1051,1237,1351]},

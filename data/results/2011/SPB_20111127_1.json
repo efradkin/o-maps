@@ -5,7 +5,7 @@
 "date":"2011-11-27",
 "name":"Снежная Тропа, 1 этап",
 "split":[
-{"date":"2011-11-27","source":"https://o-site.spb.ru/_races/111127/111127_SPLIT1.htm","local":"o-site.spb.ru/_races/111127/111127_SPLIT1.htm","date_from":"запись","sha256":"8c751fbc9066d9ce","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа 2012 1 этап. Ориентирование по выбору, 27.11.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-11-27","source":"https://o-site.spb.ru/_races/111127/111127_SPLIT1.htm","local":"o-site.spb.ru/_races/111127/111127_SPLIT1.htm","date_from":"запись","sha256":"8c751fbc9066d9ce","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа 2012 1 этап. Ориентирование по выбору, 27.11.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","team":"Охта-Сестрорецк","bib":"1013","status":"OK","place":1,"time":1092,"punches":[[31,161],[32,258],[34,448],[39,559],[41,821],[42,916],[100,1070]]},

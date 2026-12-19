@@ -5,7 +5,7 @@
 "date":"2010-06-05",
 "name":"Чемпионат СПб, спринт",
 "split":[
-{"date":"2010-06-05","source":"https://o-site.spb.ru/_races/100605_SPb/100605_split_.htm","local":"o-site.spb.ru/_races/100605_SPb/100605_split_.htm","date_from":"запись","sha256":"6c749cd797e8df6c","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и п-во СПб, спринт. Спринт, 05.06.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-06-05","source":"https://o-site.spb.ru/_races/100605_SPb/100605_split_.htm","local":"o-site.spb.ru/_races/100605_SPb/100605_split_.htm","date_from":"запись","sha256":"6c749cd797e8df6c","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и п-во СПб, спринт. Спринт, 05.06.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,100],"results":[
 {"last":"ГОРОХОВ","first":"СЕРГЕЙ","team":"NORD WEST","bib":"136","status":"OK","place":1,"time":1451,"splits":[41,125,269,302,384,466,514,548,605,645,692,841,868,1000,1070,1100,1144,1236,1301,1392,1427]},

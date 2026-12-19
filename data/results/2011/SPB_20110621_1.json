@@ -6,7 +6,7 @@
 "endDate":"2011-06-26",
 "name":"Мемориал Михаила Святкина",
 "split":[
-{"date":"2011-06-21","source":"https://o-site.spb.ru/_races/11062126/110621_split.htm","local":"o-site.spb.ru/_races/11062126/110621_split.htm","date_from":"имя файла","sha256":"df5e44081f0e73e9","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 21.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-21","source":"https://o-site.spb.ru/_races/11062126/110621_split.htm","local":"o-site.spb.ru/_races/11062126/110621_split.htm","date_from":"имя файла","sha256":"df5e44081f0e73e9","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 21.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,38,39,51,53,58,60],"results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","team":"СПб,ДДЮТ Выборгского р-на-М","bib":"2298","status":"OK","place":1,"time":708,"splits":[115,231,307,372,497,604,698]},
@@ -1506,7 +1506,7 @@
 {"last":"НИКИТИНА","first":"ЕВГЕНИЯ","team":"ЛИЧНО","bib":"8001","status":"OK","place":12,"time":4162,"splits":[275,413,1052,2163,2716,2991,3406,3855,4105,4152]}
 ]}
 ]},
-{"date":"2011-06-22","source":"https://o-site.spb.ru/_races/11062126/110622_split.htm","local":"o-site.spb.ru/_races/11062126/110622_split.htm","date_from":"имя файла","sha256":"decc03fd14295504","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 22.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-22","source":"https://o-site.spb.ru/_races/11062126/110622_split.htm","local":"o-site.spb.ru/_races/11062126/110622_split.htm","date_from":"имя файла","sha256":"decc03fd14295504","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 22.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[36,35,60,62,78,65,67,77,80],"results":[
 {"last":"УШАКОВ","first":"МИХАИЛ","team":"ЛО Сосновый Бор,Ювента","bib":"1201","status":"OK","place":1,"time":809,"splits":[95,169,293,393,460,532,591,697,783]},
@@ -3058,7 +3058,7 @@
 {"last":"КОЛОДЯЖНЫЙ","first":"АНТОН","team":"ЛИЧНО","bib":"8004","status":"MP","splits":[187,370,532,972,1101,1208,null,2332,2529,null,3038]}
 ]}
 ]},
-{"date":"2011-06-23","source":"https://o-site.spb.ru/_races/11062126/110623_split.htm","local":"o-site.spb.ru/_races/11062126/110623_split.htm","date_from":"имя файла","sha256":"b34b90e3302c5bf1","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 23.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-23","source":"https://o-site.spb.ru/_races/11062126/110623_split.htm","local":"o-site.spb.ru/_races/11062126/110623_split.htm","date_from":"имя файла","sha256":"b34b90e3302c5bf1","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 23.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[71,37,40,41,57,61,65,72],"results":[
 {"last":"УШАКОВ","first":"МИХАИЛ","team":"ЛО Сосновый Бор,Ювента","bib":"1201","status":"OK","place":1,"time":1135,"splits":[137,251,368,498,725,873,984,1112]},
@@ -4544,7 +4544,7 @@
 {"last":"СОЛОВЬЕВА","first":"НОННА","team":"СПб,АЗИМУТ","bib":"3089","status":"MP","splits":[726,1496,4785,7056,null,null,null,null,17052]}
 ]}
 ]},
-{"date":"2011-06-24","source":"https://o-site.spb.ru/_races/11062126/110624_split.htm","local":"o-site.spb.ru/_races/11062126/110624_split.htm","date_from":"имя файла","sha256":"47e0f724f8e2a078","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 24.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-24","source":"https://o-site.spb.ru/_races/11062126/110624_split.htm","local":"o-site.spb.ru/_races/11062126/110624_split.htm","date_from":"имя файла","sha256":"47e0f724f8e2a078","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 24.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[34,37,39,46,60,65],"results":[
 {"last":"ВИКЕНТЬЕВ","first":"ВЛАДИСЛАВ","team":"СПб,КАЛИНКА","bib":"2341","status":"OK","place":1,"time":509,"splits":[112,216,286,385,461,501]},
@@ -6320,7 +6320,7 @@
 {"last":"ШОСТАК","first":"НИКИТА","team":"ЛИЧНО","bib":"8030","status":"MP","splits":[63,107,194,448,606,1136,null,1955,2163,2243]}
 ]}
 ]},
-{"date":"2011-06-25","source":"https://o-site.spb.ru/_races/11062126/110625_split.htm","local":"o-site.spb.ru/_races/11062126/110625_split.htm","date_from":"имя файла","sha256":"14c02d9e40a7f5a7","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 25.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-25","source":"https://o-site.spb.ru/_races/11062126/110625_split.htm","local":"o-site.spb.ru/_races/11062126/110625_split.htm","date_from":"имя файла","sha256":"14c02d9e40a7f5a7","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 25.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[75,89,84,79,86,90],"results":[
 {"last":"УШАКОВ","first":"МИХАИЛ","team":"ЛО Сосновый Бор,Ювента","bib":"1201","status":"OK","place":1,"time":954,"splits":[146,236,522,704,868,943]},
@@ -8333,7 +8333,7 @@
 {"last":"ХАЙКАРА","first":"ЛИДИЯ","team":"ЛИЧНО","bib":"8072","status":"MP","splits":[137,378,612,993,1775,2128,2487,2962,null,null,null,null]}
 ]}
 ]},
-{"date":"2011-06-26","race":"110626_splitA","source":"https://o-site.spb.ru/_races/11062126/110626_splitA.htm","local":"o-site.spb.ru/_races/11062126/110626_splitA.htm","date_from":"имя файла","sha256":"187a07bec55a7fed","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, пос.Лемболово, 26.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-26","race":"110626_splitA","source":"https://o-site.spb.ru/_races/11062126/110626_splitA.htm","local":"o-site.spb.ru/_races/11062126/110626_splitA.htm","date_from":"имя файла","sha256":"187a07bec55a7fed","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, пос.Лемболово, 26.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10А","controls":[32,89,64,66,71,74,68,84,87,90],"results":[
 {"last":"ГОЛУБЕВ","first":"МИХАИЛ","team":"Петрозаводск,Экстрим","bib":"1879","status":"OK","place":1,"time":1079,"splits":[94,176,321,433,549,634,782,919,1038,1071]},
@@ -9189,7 +9189,7 @@
 {"last":"СЕМЁНОВА","first":"АННА","team":"СПб,АЗИМУТ","bib":"2050","status":"OK","place":4,"time":6583,"splits":[619,1575,2678,3986,4406,4816,5427,5882,6438,6562]}
 ]}
 ]},
-{"date":"2011-06-26","race":"110626_splitB","source":"https://o-site.spb.ru/_races/11062126/110626_splitB.htm","local":"o-site.spb.ru/_races/11062126/110626_splitB.htm","date_from":"имя файла","sha256":"a60b0880e2739cc5","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, пос.Лемболово, 26.06.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-06-26","race":"110626_splitB","source":"https://o-site.spb.ru/_races/11062126/110626_splitB.htm","local":"o-site.spb.ru/_races/11062126/110626_splitB.htm","date_from":"имя файла","sha256":"a60b0880e2739cc5","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Финал, пос.Лемболово, 26.06.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10Б","controls":[32,89,64,66,71,74,68,84,87,90],"results":[
 {"last":"УЛЬКИН","first":"НИКИТА","team":"МО Долгопрудный,","bib":"1317","status":"OK","place":1,"time":1076,"splits":[110,192,345,460,570,657,805,937,1021,1064]},
@@ -10311,7 +10311,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-06-21","source":"https://o-site.spb.ru/_races/11062126/110621_res.htm","local":"o-site.spb.ru/_races/11062126/110621_res.htm","date_from":"имя файла","sha256":"97900e1247a08765","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 21.06.2011. Протокол результатов.",
+{"date":"2011-06-21","source":"https://o-site.spb.ru/_races/11062126/110621_res.htm","local":"o-site.spb.ru/_races/11062126/110621_res.htm","date_from":"имя файла","sha256":"97900e1247a08765","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 21.06.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","year":2002,"team":"СПб,ДДЮТ Выборгского р-на-М","bib":"2298","rank":"1ю","status":"OK","place":1,"time":708},
@@ -11811,7 +11811,7 @@
 {"last":"НИКИТИНА","first":"ЕВГЕНИЯ","year":1976,"team":"ЛИЧНО","bib":"8001","rank":"3р","status":"OK","place":12,"time":4162}
 ]}
 ]},
-{"date":"2011-06-22","source":"https://o-site.spb.ru/_races/11062126/110622_res.htm","local":"o-site.spb.ru/_races/11062126/110622_res.htm","date_from":"имя файла","sha256":"da40fa91ccc75649","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 22.06.2011. Протокол результатов.",
+{"date":"2011-06-22","source":"https://o-site.spb.ru/_races/11062126/110622_res.htm","local":"o-site.spb.ru/_races/11062126/110622_res.htm","date_from":"имя файла","sha256":"da40fa91ccc75649","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 22.06.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"УШАКОВ","first":"МИХАИЛ","year":2001,"team":"ЛО Сосновый Бор,Ювента","bib":"1201","rank":"1ю","status":"OK","place":1,"time":809},
@@ -13363,7 +13363,7 @@
 {"last":"КОЛОДЯЖНЫЙ","first":"АНТОН","year":1999,"team":"ЛИЧНО","bib":"8004","status":"MP"}
 ]}
 ]},
-{"date":"2011-06-24","source":"https://o-site.spb.ru/_races/11062126/110624_res.htm","local":"o-site.spb.ru/_races/11062126/110624_res.htm","date_from":"имя файла","sha256":"b5cd5b094fc6f00a","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 24.06.2011. Протокол результатов.",
+{"date":"2011-06-24","source":"https://o-site.spb.ru/_races/11062126/110624_res.htm","local":"o-site.spb.ru/_races/11062126/110624_res.htm","date_from":"имя файла","sha256":"b5cd5b094fc6f00a","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Спринт, 24.06.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ВИКЕНТЬЕВ","first":"ВЛАДИСЛАВ","year":2001,"team":"СПб,КАЛИНКА","bib":"2341","rank":"1ю","status":"OK","place":1,"time":509},
@@ -15139,7 +15139,7 @@
 {"last":"ШОСТАК","first":"НИКИТА","year":1991,"team":"ЛИЧНО","bib":"8030","status":"MP"}
 ]}
 ]},
-{"date":"2011-06-25","source":"https://o-site.spb.ru/_races/11062126/110625_res.htm","local":"o-site.spb.ru/_races/11062126/110625_res.htm","date_from":"имя файла","sha256":"b8d2adf8266f758d","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 25.06.2011. Протокол результатов.",
+{"date":"2011-06-25","source":"https://o-site.spb.ru/_races/11062126/110625_res.htm","local":"o-site.spb.ru/_races/11062126/110625_res.htm","date_from":"имя файла","sha256":"b8d2adf8266f758d","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина. Классическая дистанция, 25.06.2011. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"УШАКОВ","first":"МИХАИЛ","year":2001,"team":"ЛО Сосновый Бор,Ювента","bib":"1201","rank":"1ю","status":"OK","place":1,"time":954},

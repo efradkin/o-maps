@@ -5,7 +5,7 @@
 "date":"2009-05-10",
 "name":"Кубок Яркого Мира 2009, 3 этап",
 "split":[
-{"date":"2009-05-10","source":"http://www.o-site.spb.ru/_races/09cupYM/090510_split.htm","local":"o-site.spb.ru/_races/09cupYM/090510_split.htm","date_from":"запись","sha256":"b48c45f01b924075","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира 3-й этап. средняя дистанция, з/напр, 10.05.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-05-10","source":"http://www.o-site.spb.ru/_races/09cupYM/090510_split.htm","local":"o-site.spb.ru/_races/09cupYM/090510_split.htm","date_from":"запись","sha256":"b48c45f01b924075","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира 3-й этап. средняя дистанция, з/напр, 10.05.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,38,39,100],"results":[
 {"last":"МУРАВНИК","first":"МАРИЯ","team":"БалтийскийБерег-БАП","bib":"355","rank":"1ю","status":"OK","place":1,"time":1386,"splits":[128,229,439,556,625,804,961,1150,1239,1350]},

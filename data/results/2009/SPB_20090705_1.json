@@ -5,7 +5,7 @@
 "date":"2009-07-05",
 "name":"Кубок Яркого Мира 2009, 6 этап",
 "split":[
-{"date":"2009-07-05","source":"http://www.o-site.spb.ru/_races/09cupYM/090705_split.htm","local":"o-site.spb.ru/_races/09cupYM/090705_split.htm","date_from":"запись","sha256":"bf164c7d30dd154a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира 6-й этап. средняя дистанция, з/напр, 05.07.2009. Сплиты (время 1-го перегона вычтено из результата, сплит 1-го перегона обнулен).",
+{"date":"2009-07-05","source":"http://www.o-site.spb.ru/_races/09cupYM/090705_split.htm","local":"o-site.spb.ru/_races/09cupYM/090705_split.htm","date_from":"запись","sha256":"bf164c7d30dd154a","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира 6-й этап. средняя дистанция, з/напр, 05.07.2009. Сплиты (время 1-го перегона вычтено из результата, сплит 1-го перегона обнулен).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,100],"results":[
 {"last":"МУРАВНИК","first":"МАРИЯ","team":"БалтийскийБерег-БАП","bib":"534","rank":"1ю","status":"OK","place":1,"time":1633,"splits":[0,247,1212,1438,1606]},

@@ -6,7 +6,7 @@
 "endDate":"2009-06-28",
 "name":"Мемориал Святкина",
 "split":[
-{"date":"2009-06-26","source":"https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip","local":"o-site.spb.ru/_races/09062628/svyatkin2009_res.zip.unpacked/090627results/090626split.htm","date_from":"имя файла","sha256":"ef25acb42f31d88a","parser":"sfr","converter":3,"software":"SFR","title":"XVII Мемориал Михаила Святкина. Спринт, 26.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-26","source":"https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip","local":"o-site.spb.ru/_races/09062628/svyatkin2009_res.zip.unpacked/090627results/090626split.htm","date_from":"имя файла","sha256":"ef25acb42f31d88a","parser":"sfr","converter":4,"software":"SFR","title":"XVII Мемориал Михаила Святкина. Спринт, 26.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,37,40,80,39,88,110],"results":[
 {"last":"КАСАТКИН","first":"АРТЕМ","team":"МОСКВА ОРИЕНТА-КУНЦЕВО","bib":"4703","status":"OK","place":1,"time":660,"splits":[131,157,267,339,506,580,651]},
@@ -1644,7 +1644,7 @@
 {"last":"ДОРОХОВА","first":"СВЕТЛАНА","team":"СПБ ЛИЧНО","bib":"3278","status":"OK","place":17,"time":6392,"splits":[1055,2394,3075,3602,3954,4169,4370,5150,5386,5678,5996,6221,6372]}
 ]}
 ]},
-{"date":"2009-06-27","source":"https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip","local":"o-site.spb.ru/_races/09062628/svyatkin2009_res.zip.unpacked/090627results/090627split.htm","date_from":"имя файла","sha256":"359fcc401da82b60","parser":"sfr","converter":3,"software":"SFR","title":"XVII Мемориал Михаила Святкина. Полуфинал, 27.06.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-06-27","source":"https://o-site.spb.ru/_races/09062628/svyatkin2009_res.zip","local":"o-site.spb.ru/_races/09062628/svyatkin2009_res.zip.unpacked/090627results/090627split.htm","date_from":"имя файла","sha256":"359fcc401da82b60","parser":"sfr","converter":4,"software":"SFR","title":"XVII Мемориал Михаила Святкина. Полуфинал, 27.06.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[55,56,60,85,93,94,106,111,117,110],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","team":"СПБ NORD WEST","bib":"4673","status":"OK","place":1,"time":1444,"splits":[57,100,260,363,620,676,819,944,1290,1431]},
@@ -3581,7 +3581,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-06-28","source":"https://o-site.spb.ru/_races/09062628/090628_res.htm","local":"o-site.spb.ru/_races/09062628/090628_res.htm","date_from":"имя файла","sha256":"79102a630cdf611d","parser":"sfr","converter":3,"software":"SFR","title":"XVII МЕМОРИАЛ МИХАИЛА СВЯТКИНА. Финал, 28.06.2009. Протокол результатов.",
+{"date":"2009-06-28","source":"https://o-site.spb.ru/_races/09062628/090628_res.htm","local":"o-site.spb.ru/_races/09062628/090628_res.htm","date_from":"имя файла","sha256":"79102a630cdf611d","parser":"sfr","converter":4,"software":"SFR","title":"XVII МЕМОРИАЛ МИХАИЛА СВЯТКИНА. Финал, 28.06.2009. Протокол результатов.",
 "classes":[
 {"name":"М21Е","results":[
 {"last":"ГЛАЗУНОВ","first":"ДЕНИС","year":1986,"team":"МОСКВА КАРАПУЗЫ","bib":"10","rank":"мс","status":"OK","place":1,"time":5463},

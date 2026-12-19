@@ -5,7 +5,7 @@
 "date":"2009-04-25",
 "name":"Кубок Яркого Мира 2009, 1 этап",
 "split":[
-{"date":"2009-04-25","source":"http://www.o-site.spb.ru/_races/09cupYM/090425_split.htm","local":"o-site.spb.ru/_races/09cupYM/090425_split.htm","date_from":"запись","sha256":"69373c1030558a1f","parser":"sfr","converter":3,"software":"SFR","title":"1-2 этапы Кубка Яркого Мира 2009. спринт, 25.04.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-04-25","source":"http://www.o-site.spb.ru/_races/09cupYM/090425_split.htm","local":"o-site.spb.ru/_races/09cupYM/090425_split.htm","date_from":"запись","sha256":"69373c1030558a1f","parser":"sfr","converter":4,"software":"SFR","title":"1-2 этапы Кубка Яркого Мира 2009. спринт, 25.04.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"АКИМОВА","first":"ЕЛИЗАВЕТА","team":"ЦВР-МАУГЛИ","bib":"803","rank":"2ю","status":"OK","place":1,"time":1200,"punches":[[32,168],[33,209],[34,502],[55,636],[36,993],[37,1128],[100,1194]]},

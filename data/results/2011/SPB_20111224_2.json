@@ -5,7 +5,7 @@
 "date":"2011-12-24",
 "name":"Открытые тренировки на ЮЗ",
 "split":[
-{"date":"2011-12-24","source":"https://o-site.spb.ru/_races/111224_SW/111224_split.htm","local":"o-site.spb.ru/_races/111224_SW/111224_split.htm","date_from":"запись","sha256":"743796c1d7c4eced","parser":"sfr","converter":3,"software":"SFR","title":"24.12 открытая тренировка Александрино. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru а в а",
+{"date":"2011-12-24","source":"https://o-site.spb.ru/_races/111224_SW/111224_split.htm","local":"o-site.spb.ru/_races/111224_SW/111224_split.htm","date_from":"запись","sha256":"743796c1d7c4eced","parser":"sfr","converter":4,"software":"SFR","title":"24.12 открытая тренировка Александрино. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru а в а",
 "classes":[
 {"name":"а","results":[
 {"last":"МАСЛОВСКИЙ","first":"ДМИТРИЙ","team":"Петродворец","bib":"1","status":"OK","place":1,"time":1632,"punches":[[31,117],[32,170],[33,330],[34,427],[37,765],[38,806],[40,975],[41,1080],[42,1144],[43,1224],[44,1299],[45,1373],[46,1474],[47,1557]]},
@@ -37,7 +37,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-12-24","source":"https://o-site.spb.ru/_races/111224_SW/111224_res.htm","local":"o-site.spb.ru/_races/111224_SW/111224_res.htm","date_from":"запись","sha256":"c9b0e8d81d24ac8f","parser":"sfr","converter":3,"software":"SFR","title":"24.12 открытая тренировка Александрино. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru а в а",
+{"date":"2011-12-24","source":"https://o-site.spb.ru/_races/111224_SW/111224_res.htm","local":"o-site.spb.ru/_races/111224_SW/111224_res.htm","date_from":"запись","sha256":"c9b0e8d81d24ac8f","parser":"sfr","converter":4,"software":"SFR","title":"24.12 открытая тренировка Александрино. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru а в а",
 "classes":[
 {"name":"а","results":[
 {"last":"МАСЛОВСКИЙ","first":"ДМИТРИЙ","year":1991,"team":"Петродворец","bib":"1","rank":"мс","status":"OK","place":1,"time":1632},

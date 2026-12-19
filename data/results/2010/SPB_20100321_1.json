@@ -5,7 +5,7 @@
 "date":"2010-03-21",
 "name":"Кубок ОК Гольфстрим, 3 этап",
 "split":[
-{"date":"2010-03-21","source":"https://o-site.spb.ru/_races/100321/100321_split.htm","local":"o-site.spb.ru/_races/100321/100321_split.htm","date_from":"запись","sha256":"834501c6364b3174","parser":"sfr","converter":3,"software":"SFR","title":"Кубок ОК Гольфстрим, 3 этап. Маркированная трасса, 21.03.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-03-21","source":"https://o-site.spb.ru/_races/100321/100321_split.htm","local":"o-site.spb.ru/_races/100321/100321_split.htm","date_from":"запись","sha256":"834501c6364b3174","parser":"sfr","converter":4,"software":"SFR","title":"Кубок ОК Гольфстрим, 3 этап. Маркированная трасса, 21.03.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[31,40,41,42,43],"results":[
 {"last":"БЕСКРОВНЫЙ","first":"АРТЁМ","team":"сестрорецк","bib":"333","status":"OK","place":1,"time":2107,"penalty":2,"splits":[408,816,1314,1579,1761]},
@@ -199,7 +199,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-03-21","source":"https://o-site.spb.ru/_races/100321/100321_res.htm","local":"o-site.spb.ru/_races/100321/100321_res.htm","date_from":"запись","sha256":"64e964d0affc188d","parser":"sfr","converter":3,"software":"SFR","title":"Кубок ОК Гольфстрим, 3 этап. Маркированная трасса, 21.03.2010. Протокол результатов.",
+{"date":"2010-03-21","source":"https://o-site.spb.ru/_races/100321/100321_res.htm","local":"o-site.spb.ru/_races/100321/100321_res.htm","date_from":"запись","sha256":"64e964d0affc188d","parser":"sfr","converter":4,"software":"SFR","title":"Кубок ОК Гольфстрим, 3 этап. Маркированная трасса, 21.03.2010. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"БЕСКРОВНЫЙ","first":"АРТЁМ","year":1999,"team":"сестрорецк","bib":"333","rank":"3р","status":"OK","place":1,"time":2107,"penalty":2},

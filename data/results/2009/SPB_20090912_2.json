@@ -5,7 +5,7 @@
 "date":"2009-09-12",
 "name":"Первенство клуба «Азимут»",
 "split":[
-{"date":"2009-09-12","source":"https://o-site.spb.ru/_races/090912_az/090912_split.htm","local":"o-site.spb.ru/_races/090912_az/090912_split.htm","date_from":"запись","sha256":"547daa76dc91d3c0","parser":"sfr","converter":3,"software":"SFR","title":"П-во КСО \"Азимут\" и СДЮСШОР Курортн.р-на. Заданное напр., 12.09.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-09-12","source":"https://o-site.spb.ru/_races/090912_az/090912_split.htm","local":"o-site.spb.ru/_races/090912_az/090912_split.htm","date_from":"запись","sha256":"547daa76dc91d3c0","parser":"sfr","converter":4,"software":"SFR","title":"П-во КСО \"Азимут\" и СДЮСШОР Курортн.р-на. Заданное напр., 12.09.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,49,48,41,32,52,54,35,32,51,50,42,43,45,39,44,37,32,34,36,53,100],"results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"116","status":"OK","place":1,"time":1735,"splits":[51,186,236,291,435,475,515,560,593,616,703,844,931,1054,1099,1144,1371,1462,1504,1583,1627,1726]},
@@ -271,7 +271,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-09-12","source":"https://o-site.spb.ru/_races/090912_az/090912_res.htm","local":"o-site.spb.ru/_races/090912_az/090912_res.htm","date_from":"запись","sha256":"99285feab611632a","parser":"sfr","converter":3,"software":"SFR","title":"П-во КСО \"Азимут\" и СДЮСШОР Курортн.р-на. Заданное напр., 12.09.2009. Протокол результатов.",
+{"date":"2009-09-12","source":"https://o-site.spb.ru/_races/090912_az/090912_res.htm","local":"o-site.spb.ru/_races/090912_az/090912_res.htm","date_from":"запись","sha256":"99285feab611632a","parser":"sfr","converter":4,"software":"SFR","title":"П-во КСО \"Азимут\" и СДЮСШОР Курортн.р-на. Заданное напр., 12.09.2009. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка","bib":"116","rank":"мс","status":"OK","place":1,"time":1735},

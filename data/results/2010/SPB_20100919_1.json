@@ -5,7 +5,7 @@
 "date":"2010-09-19",
 "name":"Чемпионат СПб, марафон",
 "split":[
-{"date":"2010-09-19","source":"https://o-site.spb.ru/_races/100919/100919_split-1.htm","local":"o-site.spb.ru/_races/100919/100919_split-1.htm","date_from":"запись","sha256":"b27dd8116f1dc37b","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СПб. марафон, 19.09.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-09-19","source":"https://o-site.spb.ru/_races/100919/100919_split-1.htm","local":"o-site.spb.ru/_races/100919/100919_split-1.htm","date_from":"запись","sha256":"b27dd8116f1dc37b","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство СПб. марафон, 19.09.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж11до","controls":[55,48,50,53,52,59,35,46,100],"results":[
 {"last":"БЛИНОВА","first":"МАРИЯ","year":2000,"team":"БН-ВсевДЮСШ-К","bib":"559","rank":"1ю","status":"OK","place":1,"time":2212,"splits":[52,864,1083,1308,1562,1681,1948,2150,2200]},

@@ -5,7 +5,7 @@
 "date":"2010-12-05",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2010-12-05","source":"https://o-site.spb.ru/_races/101205_Az/101205_split.htm","local":"o-site.spb.ru/_races/101205_Az/101205_split.htm","date_from":"запись","sha256":"4686b1518111f381","parser":"sfr","converter":3,"software":"SFR","title":"НатАЛка. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
+{"date":"2010-12-05","source":"https://o-site.spb.ru/_races/101205_Az/101205_split.htm","local":"o-site.spb.ru/_races/101205_Az/101205_split.htm","date_from":"запись","sha256":"4686b1518111f381","parser":"sfr","converter":4,"software":"SFR","title":"НатАЛка. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
 "classes":[
 {"name":"А","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,45],"results":[
 {"last":"БОЖКО","first":"ПАВЕЛ","team":"О-СЕСТРОРЕЦК","bib":"10","status":"OK","place":1,"time":2965,"penalty":4,"splits":[74,163,282,496,846,954,1324,1540,1842,1990,2048,2235,2429,2560]},
@@ -102,7 +102,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-12-05","source":"https://o-site.spb.ru/_races/101205_Az/101205_res.htm","local":"o-site.spb.ru/_races/101205_Az/101205_res.htm","date_from":"запись","sha256":"6be0fc2cf4888fd5","parser":"sfr","converter":3,"software":"SFR","title":"НатАЛка. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
+{"date":"2010-12-05","source":"https://o-site.spb.ru/_races/101205_Az/101205_res.htm","local":"o-site.spb.ru/_races/101205_Az/101205_res.htm","date_from":"запись","sha256":"6be0fc2cf4888fd5","parser":"sfr","converter":4,"software":"SFR","title":"НатАЛка. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
 "classes":[
 {"name":"А","results":[
 {"last":"БОЖКО","first":"ПАВЕЛ","year":1988,"team":"О-СЕСТРОРЕЦК","bib":"10","rank":"кмс","status":"OK","place":1,"time":2965,"penalty":4},

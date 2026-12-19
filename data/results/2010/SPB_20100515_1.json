@@ -5,7 +5,7 @@
 "date":"2010-05-15",
 "name":"Клубные эстафеты (2+1)",
 "split":[
-{"date":"2010-05-15","race":"100515_split","source":"https://o-site.spb.ru/_races/100515_est/100515_split.htm","local":"o-site.spb.ru/_races/100515_est/100515_split.htm","date_from":"запись","sha256":"782c2affdfe8574a","parser":"sfr","converter":3,"software":"SFR","title":"Эстафеты 2М1Ж. Эстафета, 15.05.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-05-15","race":"100515_split","source":"https://o-site.spb.ru/_races/100515_est/100515_split.htm","local":"o-site.spb.ru/_races/100515_est/100515_split.htm","date_from":"запись","sha256":"782c2affdfe8574a","parser":"sfr","converter":4,"software":"SFR","title":"Эстафеты 2М1Ж. Эстафета, 15.05.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЖ21","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный ветер","bib":"1.1","status":"OK","place":1,"time":1738,"punches":[[32,45],[34,159],[35,235],[38,347],[39,440],[40,597],[41,730],[42,879],[45,943],[46,1022],[47,1175],[48,1404],[49,1487],[52,1583],[53,1634],[54,1722]]},
@@ -248,7 +248,7 @@
 {"last":"ТАРАСОВ","first":"БОРИС","team":"Азимут","bib":"101.1","status":"MP","punches":[[49,778],[53,993],[54,1173]]}
 ]}
 ]},
-{"date":"2010-05-15","race":"100515_split_fit","source":"https://o-site.spb.ru/_races/100515_est/100515_split_fit.htm","local":"o-site.spb.ru/_races/100515_est/100515_split_fit.htm","date_from":"запись","sha256":"380165c3232f9f3d","parser":"sfr","converter":3,"software":"SFR","title":"Эстафеты 2М1Ж. Эстафета, 15.05.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-05-15","race":"100515_split_fit","source":"https://o-site.spb.ru/_races/100515_est/100515_split_fit.htm","local":"o-site.spb.ru/_races/100515_est/100515_split_fit.htm","date_from":"запись","sha256":"380165c3232f9f3d","parser":"sfr","converter":4,"software":"SFR","title":"Эстафеты 2М1Ж. Эстафета, 15.05.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ф21","results":[
 {"last":"ФЕДОСИН","first":"АНТОН","team":"ФИТНЕС","bib":"30.1","status":"OK","place":1,"time":2708,"punches":[[33,145],[34,259],[35,430],[38,594],[39,745],[40,987],[41,1192],[43,1453],[45,1543],[46,1672],[47,1844],[48,2194],[49,2309],[52,2479],[53,2540],[54,2681]]},
@@ -270,7 +270,7 @@
 ]}
 ],
 "res":[
-{"date":"2010-05-15","source":"https://o-site.spb.ru/_races/100515_est/100515_res.htm","local":"o-site.spb.ru/_races/100515_est/100515_res.htm","date_from":"запись","sha256":"6f77c0718e576790","parser":"sfr","converter":3,"software":"SFR","title":"Эстафеты 2М1Ж. Эстафета, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЖ21 МЖ18 МЖ14 V120 V150 МЖ21",
+{"date":"2010-05-15","source":"https://o-site.spb.ru/_races/100515_est/100515_res.htm","local":"o-site.spb.ru/_races/100515_est/100515_res.htm","date_from":"запись","sha256":"6f77c0718e576790","parser":"sfr","converter":4,"software":"SFR","title":"Эстафеты 2М1Ж. Эстафета, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МЖ21 МЖ18 МЖ14 V120 V150 МЖ21",
 "classes":[
 {"name":"МЖ21","results":[
 {"last":"КУПРИЕНКО ЧЕПАЕВА ГОРБАТЕНКОВ","first":"ДЕНИС НАТАЛЬЯ ИГОРЬ","team":"Белые ночи, Белые ночи, Белые ночи","bib":"11","rank":"мс","status":"OK","place":1,"time":5578},

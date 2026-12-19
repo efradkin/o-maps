@@ -5,7 +5,7 @@
 "date":"2009-07-12",
 "name":"Открытое п-во ОК судостроения",
 "split":[
-{"date":"2009-07-12","source":"https://o-site.spb.ru/_races/090712_Az/090712_split.htm","local":"o-site.spb.ru/_races/090712_Az/090712_split.htm","date_from":"запись","sha256":"06f5f4051a3287e4","parser":"sfr","converter":3,"software":"SFR","title":"Открытое п-во ОК судостроения. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
+{"date":"2009-07-12","source":"https://o-site.spb.ru/_races/090712_Az/090712_split.htm","local":"o-site.spb.ru/_races/090712_Az/090712_split.htm","date_from":"запись","sha256":"06f5f4051a3287e4","parser":"sfr","converter":4,"software":"SFR","title":"Открытое п-во ОК судостроения. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
 "classes":[
 {"name":"А","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56],"results":[
 {"last":"КАРПЕЛЬСОН","first":"АЛЕКСАНДР","team":"Яркий Мир","bib":"255","status":"OK","place":1,"time":5773,"splits":[247,525,842,964,1302,1454,1654,1814,2058,2356,2725,3084,3288,3500,3768,4079,4191,4421,4630,4838,5015,5203,5353,5518,5630,5758]},
@@ -89,7 +89,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-07-12","source":"https://o-site.spb.ru/_races/090712_Az/090712_res.htm","local":"o-site.spb.ru/_races/090712_Az/090712_res.htm","date_from":"запись","sha256":"618ea755106307dc","parser":"sfr","converter":3,"software":"SFR","title":"Открытое п-во ОК судостроения. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
+{"date":"2009-07-12","source":"https://o-site.spb.ru/_races/090712_Az/090712_res.htm","local":"o-site.spb.ru/_races/090712_Az/090712_res.htm","date_from":"запись","sha256":"618ea755106307dc","parser":"sfr","converter":4,"software":"SFR","title":"Открытое п-во ОК судостроения. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В С А",
 "classes":[
 {"name":"А","results":[
 {"last":"КАРПЕЛЬСОН","first":"АЛЕКСАНДР","team":"Яркий Мир","bib":"255","rank":"кмс","status":"OK","place":1,"time":5773},

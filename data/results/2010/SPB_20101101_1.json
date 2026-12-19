@@ -6,7 +6,7 @@
 "endDate":"2010-11-07",
 "name":"УТС в «Мечте»",
 "split":[
-{"date":"2010-11-06","source":"https://o-site.spb.ru/_races/10110107/101106_split.htm","local":"o-site.spb.ru/_races/10110107/101106_split.htm","date_from":"имя файла","sha256":"6c356ad7e5cf6a5b","parser":"sfr","converter":3,"software":"SFR","title":"Приз осенних каникул. з/н, 06.11.2010. Протокол результатов (промежуточные времена).",
+{"date":"2010-11-06","source":"https://o-site.spb.ru/_races/10110107/101106_split.htm","local":"o-site.spb.ru/_races/10110107/101106_split.htm","date_from":"имя файла","sha256":"6c356ad7e5cf6a5b","parser":"sfr","converter":4,"software":"SFR","title":"Приз осенних каникул. з/н, 06.11.2010. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,55,34,100],"results":[
 {"last":"БЛИНОВА","first":"МАРИЯ","team":"БелыеНочи","bib":"318","rank":"1ю","status":"OK","place":1,"time":1135,"splits":[272,499,792,994,1126]},

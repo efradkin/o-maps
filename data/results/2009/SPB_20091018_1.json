@@ -5,7 +5,7 @@
 "date":"2009-10-18",
 "name":"Петербургская осень",
 "split":[
-{"date":"2009-10-18","source":"https://o-site.spb.ru/_races/091018_az/091018_split.htm","local":"o-site.spb.ru/_races/091018_az/091018_split.htm","date_from":"запись","sha256":"312a1ef4bf1a5be0","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. Заданное направление, 18.10.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-10-18","source":"https://o-site.spb.ru/_races/091018_az/091018_split.htm","local":"o-site.spb.ru/_races/091018_az/091018_split.htm","date_from":"запись","sha256":"312a1ef4bf1a5be0","parser":"sfr","converter":4,"software":"SFR","title":"Петербургская осень. Заданное направление, 18.10.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,35,36,43,60,45,46,47,34,48,49,50,51,52,53,37,54,100],"results":[
 {"last":"ЕДЕМСКИЙ","first":"АНДРЕЙ","team":"ALKO-STOP","bib":"109","status":"OK","place":1,"time":6320,"splits":[283,561,813,1664,1763,2024,2383,2991,3278,3445,4245,4507,4804,4905,5106,5301,5603,5934,6073,6279]},

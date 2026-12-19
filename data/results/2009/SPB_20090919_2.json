@@ -5,7 +5,7 @@
 "date":"2009-09-19",
 "name":"Золотые Кольца",
 "split":[
-{"date":"2009-09-19","source":"https://o-site.spb.ru/_races/090919/090919_split.htm","local":"o-site.spb.ru/_races/090919/090919_split.htm","date_from":"запись","sha256":"13a099966817b71b","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца - 2009. Выбор, 19.09.2009. Протокол результатов (промежуточные времена).",
+{"date":"2009-09-19","source":"https://o-site.spb.ru/_races/090919/090919_split.htm","local":"o-site.spb.ru/_races/090919/090919_split.htm","date_from":"запись","sha256":"13a099966817b71b","parser":"sfr","converter":4,"software":"SFR","title":"Золотые кольца - 2009. Выбор, 19.09.2009. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"last":"А.КУЛИКОВА","first":"О.МАКСИМОВ","team":"Кузьмолово","bib":"11","status":"OK","time":5405,"punches":[[46,252],[34,529],[33,883],[32,1132],[35,1443],[36,1608],[45,2070],[100,2238],[44,3042],[43,3256],[42,3402],[41,3816],[40,4059],[39,4486],[37,4633],[38,4956]]},
@@ -69,7 +69,7 @@
 ]}
 ],
 "res":[
-{"date":"2009-09-19","source":"https://o-site.spb.ru/_races/090919/090919_res.htm","local":"o-site.spb.ru/_races/090919/090919_res.htm","date_from":"запись","sha256":"446d749d80477866","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца - 2009. Выбор, 19.09.2009. Протокол результатов.",
+{"date":"2009-09-19","source":"https://o-site.spb.ru/_races/090919/090919_res.htm","local":"o-site.spb.ru/_races/090919/090919_res.htm","date_from":"запись","sha256":"446d749d80477866","parser":"sfr","converter":4,"software":"SFR","title":"Золотые кольца - 2009. Выбор, 19.09.2009. Протокол результатов.",
 "classes":[
 {"name":"A60","results":[
 {"last":"А.КУЛИКОВА","first":"О.МАКСИМОВ","team":"Кузьмолово","bib":"11","status":"OK","time":5405},

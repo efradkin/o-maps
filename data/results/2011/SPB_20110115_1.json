@@ -6,7 +6,7 @@
 "endDate":"2011-01-16",
 "name":"Первенство ЛО, приз газеты Всеволожские вести",
 "split":[
-{"date":"2011-01-15","source":"https://o-site.spb.ru/_races/11011516/110115_split.htm","local":"o-site.spb.ru/_races/11011516/110115_split.htm","date_from":"имя файла","sha256":"dfd2326aaf232480","parser":"sfr","converter":3,"software":"SFR","title":"Традиционные соревнования на приз газеты \"Всеволожские вести\". маркированная трасса, 15.01.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-01-15","source":"https://o-site.spb.ru/_races/11011516/110115_split.htm","local":"o-site.spb.ru/_races/11011516/110115_split.htm","date_from":"имя файла","sha256":"dfd2326aaf232480","parser":"sfr","converter":4,"software":"SFR","title":"Традиционные соревнования на приз газеты \"Всеволожские вести\". маркированная трасса, 15.01.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[71,72,70,110],"results":[
 {"last":"МУДРЕНОВ","first":"ДМИТРИЙ","year":1999,"team":"МО г. Кириши","bib":"245","rank":"3р","status":"OK","place":1,"time":1048,"penalty":0,"splits":[117,318,605,985]},
@@ -253,7 +253,7 @@
 {"last":"ШЕВЧЕНКО","first":"ТАТЬЯНА","year":1950,"team":"Азимут","bib":"40","rank":"кмс","status":"MP","penalty":0,"splits":[217,null,1142,1336,1926]}
 ]}
 ]},
-{"date":"2011-01-16","source":"https://o-site.spb.ru/_races/11011516/110116_split.htm","local":"o-site.spb.ru/_races/11011516/110116_split.htm","date_from":"имя файла","sha256":"acc4a903ec5065b9","parser":"sfr","converter":3,"software":"SFR","title":"Традиционные соревнования на приз газеты \"Всеволожские вести\". заданное направление, 16.01.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-01-16","source":"https://o-site.spb.ru/_races/11011516/110116_split.htm","local":"o-site.spb.ru/_races/11011516/110116_split.htm","date_from":"имя файла","sha256":"acc4a903ec5065b9","parser":"sfr","converter":4,"software":"SFR","title":"Традиционные соревнования на приз газеты \"Всеволожские вести\". заданное направление, 16.01.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[47,37,44,52,110],"results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","year":1999,"team":"NORD WEST Всеволожский р-н","bib":"27","status":"OK","place":1,"time":814,"splits":[162,296,509,721,777]},
@@ -637,7 +637,7 @@
 ]}
 ],
 "res":[
-{"date":"2011-01-16","source":"https://o-site.spb.ru/_races/11011516/110116_res.htm","local":"o-site.spb.ru/_races/11011516/110116_res.htm","date_from":"имя файла","sha256":"5c93ad72b3339c5f","parser":"sfr","converter":3,"software":"SFR","title":"Традиционные соревнования на приз газеты \"Всеволожские вести\". заданное направление, 16.01.2011. Протокол результатов.",
+{"date":"2011-01-16","source":"https://o-site.spb.ru/_races/11011516/110116_res.htm","local":"o-site.spb.ru/_races/11011516/110116_res.htm","date_from":"имя файла","sha256":"5c93ad72b3339c5f","parser":"sfr","converter":4,"software":"SFR","title":"Традиционные соревнования на приз газеты \"Всеволожские вести\". заданное направление, 16.01.2011. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"МЕЛЬНИЦКИЙ","first":"ДАНИИЛ","year":1999,"team":"NORD WEST Всеволожский р-н","bib":"27","status":"OK","place":1,"time":814},

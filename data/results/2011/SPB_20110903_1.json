@@ -5,7 +5,7 @@
 "date":"2011-09-03",
 "name":"Кубок Яркого Мира 2011, 6 этап",
 "split":[
-{"date":"2011-09-03","source":"http://www.o-site.spb.ru/_races/2011CupYM/110903_split.htm","local":"o-site.spb.ru/_races/2011CupYM/110903_split.htm","date_from":"запись","sha256":"368027ad6ae6fba1","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 6 этап, 03.09.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-09-03","source":"http://www.o-site.spb.ru/_races/2011CupYM/110903_split.htm","local":"o-site.spb.ru/_races/2011CupYM/110903_split.htm","date_from":"запись","sha256":"368027ad6ae6fba1","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира. 6 этап, 03.09.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"last":"ЕГОРОВА","first":"ЕКАТЕРИНА","team":"СеверныйВетер","bib":"409","rank":"1ю","status":"OK","place":1,"time":1403,"splits":[177,383,675,979,1198,1381]},

@@ -5,7 +5,7 @@
 "date":"2011-11-26",
 "name":"Горный кросс-28",
 "split":[
-{"date":"2011-11-26","source":"https://o-site.spb.ru/_races/111126/111126_split.htm","local":"o-site.spb.ru/_races/111126/111126_split.htm","date_from":"запись","sha256":"053a27c2d02834a2","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - 28. рогейн, 26.11.2011. Протокол результатов (промежуточные времена).",
+{"date":"2011-11-26","source":"https://o-site.spb.ru/_races/111126/111126_split.htm","local":"o-site.spb.ru/_races/111126/111126_split.htm","date_from":"запись","sha256":"053a27c2d02834a2","parser":"sfr","converter":4,"software":"SFR","title":"Горный кросс - 28. рогейн, 26.11.2011. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"8-VELO","results":[
 {"last":"МАСЛОВА-ТАТЬЯНА","first":"-","team":"__","bib":"768","status":"OK","place":1,"time":18545,"points":25,"punches":[[26,2367],[46,3507],[29,4962],[37,5619],[47,7239],[36,10303],[42,13150],[39,16437]]}
