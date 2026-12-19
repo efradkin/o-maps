@@ -5,7 +5,7 @@
 "date":"2016-09-03",
 "name":"Яркий Кубок 2016, 7 этап",
 "split":[
-{"date":"2016-09-03","source":"http://www.o-site.spb.ru/_races/2016YC/160903_split.htm","local":"o-site.spb.ru/_races/2016YC/160903_split.htm","date_from":"запись","sha256":"585e8d1edf5d3fa6","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 7 этап, 03.09.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-09-03","source":"http://www.o-site.spb.ru/_races/2016YC/160903_split.htm","local":"o-site.spb.ru/_races/2016YC/160903_split.htm","date_from":"запись","sha256":"585e8d1edf5d3fa6","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок. 7 этап, 03.09.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[43,35,36,37,42,71,38,100],"results":[
 {"last":"Юсупова","first":"Анастасия","team":"БалтийскийБерег-ОЕ","bib":"495","rank":"1ю","status":"OK","place":1,"time":1156,"splits":[93,180,437,635,802,850,927,1137]},

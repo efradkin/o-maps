@@ -5,7 +5,7 @@
 "date":"2016-01-16",
 "name":"Горный кросс-50",
 "split":[
-{"date":"2016-01-16","source":"https://o-site.spb.ru/_races/160116/160116R_split.htm","local":"o-site.spb.ru/_races/160116/160116R_split.htm","date_from":"запись","sha256":"c689f97ca07b9f24","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-50. рогейн, 16.01.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-01-16","source":"https://o-site.spb.ru/_races/160116/160116R_split.htm","local":"o-site.spb.ru/_races/160116/160116R_split.htm","date_from":"запись","sha256":"c689f97ca07b9f24","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-50. рогейн, 16.01.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"3-Ru-M","results":[
 {"name":"РадайкинИгорь","team":"МВАА","bib":"110","status":"OK","place":1,"time":9679,"points":11,"punches":[[23,1862],[28,3811],[32,5118],[41,6461]]},

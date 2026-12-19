@@ -5,7 +5,7 @@
 "date":"2016-10-22",
 "name":"Петербургская осень",
 "split":[
-{"date":"2016-10-22","source":"https://o-site.spb.ru/_races/161022_/161022_split.htm","local":"o-site.spb.ru/_races/161022_/161022_split.htm","date_from":"запись","sha256":"afdac2528a5908af","parser":"sfr","converter":3,"software":"SFR","title":"\"Петербургская осень\". Классика (30-60 мин.), 22.10.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-10-22","source":"https://o-site.spb.ru/_races/161022_/161022_split.htm","local":"o-site.spb.ru/_races/161022_/161022_split.htm","date_from":"запись","sha256":"afdac2528a5908af","parser":"sfr","converter":4,"software":"SFR","title":"\"Петербургская осень\". Классика (30-60 мин.), 22.10.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[73,47,74,75,32,60,57,69,40,41,48,42,43,35,50,76,71,63,36,59,72,58,100],"results":[
 {"last":"ТИХОНОВ","first":"НИКОЛАЙ","team":"ВАС им. С.М. Буденного","bib":"117","status":"OK","place":1,"time":2887,"splits":[107,186,301,417,490,711,783,928,1229,1329,1411,1492,1649,1919,2003,2161,2233,2497,2570,2667,2754,2844,2873]},
@@ -242,7 +242,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-10-22","source":"https://o-site.spb.ru/_races/161022_/161022_res.htm","local":"o-site.spb.ru/_races/161022_/161022_res.htm","date_from":"запись","sha256":"e3ea3e121018e841","parser":"sfr","converter":3,"software":"SFR","title":"\"Петербургская осень\". Классика (30-60 мин.), 22.10.2016. Протокол результатов.",
+{"date":"2016-10-22","source":"https://o-site.spb.ru/_races/161022_/161022_res.htm","local":"o-site.spb.ru/_races/161022_/161022_res.htm","date_from":"запись","sha256":"e3ea3e121018e841","parser":"sfr","converter":4,"software":"SFR","title":"\"Петербургская осень\". Классика (30-60 мин.), 22.10.2016. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ТИХОНОВ","first":"НИКОЛАЙ","year":1995,"team":"ВАС им. С.М. Буденного","bib":"117","rank":"кмс","status":"OK","place":1,"time":2887},

@@ -5,7 +5,7 @@
 "date":"2016-02-14",
 "name":"Кубок Белых Ночей 2015/16, 6 этап",
 "split":[
-{"date":"2016-02-14","source":"http://o-site.spb.ru/_races/151107wn/160214_split.htm","local":"o-site.spb.ru/_races/151107wn/160214_split.htm","date_from":"запись","sha256":"48b745b2ef3c9649","parser":"sfr","converter":3,"software":"SFR","title":"КУБОК БЕЛЫХ НОЧЕЙ . классика, 14.02.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-02-14","source":"http://o-site.spb.ru/_races/151107wn/160214_split.htm","local":"o-site.spb.ru/_races/151107wn/160214_split.htm","date_from":"запись","sha256":"48b745b2ef3c9649","parser":"sfr","converter":4,"software":"SFR","title":"КУБОК БЕЛЫХ НОЧЕЙ . классика, 14.02.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[35,38,52,53,54,55,38,56,45,39,38,34,47,40,36,34,57,31,37,46,34,41,51,50,33,49,48,32,41,42,43,44,45,100],"results":[
 {"last":"ПОПВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"327","status":"OK","place":1,"time":1732,"splits":[41,93,115,209,223,288,313,358,379,457,529,626,655,706,769,807,848,898,954,991,1008,1070,1114,1193,1260,1303,1333,1449,1489,1540,1598,1637,1713,1729]},
@@ -311,7 +311,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-02-14","source":"http://o-site.spb.ru/_races/151107wn/160214_res.htm","local":"o-site.spb.ru/_races/151107wn/160214_res.htm","date_from":"запись","sha256":"017a1d6e626c5865","parser":"sfr","converter":3,"software":"SFR","title":"КУБОК БЕЛЫХ НОЧЕЙ . классика, 14.02.2016. Протокол результатов.",
+{"date":"2016-02-14","source":"http://o-site.spb.ru/_races/151107wn/160214_res.htm","local":"o-site.spb.ru/_races/151107wn/160214_res.htm","date_from":"запись","sha256":"017a1d6e626c5865","parser":"sfr","converter":4,"software":"SFR","title":"КУБОК БЕЛЫХ НОЧЕЙ . классика, 14.02.2016. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"327","status":"OK","place":1,"time":1732},

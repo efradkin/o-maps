@@ -5,7 +5,7 @@
 "date":"2017-03-25",
 "name":"Кубок Белых Ночей 2016/17, 11 этап",
 "split":[
-{"date":"2017-03-25","source":"http://o-site.spb.ru/_races/2017WN/170325_split.htm","local":"o-site.spb.ru/_races/2017WN/170325_split.htm","date_from":"запись","sha256":"0111d36feb688330","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. классика, аWq\u0002\u0010зo\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС МD ЖD МА",
+{"date":"2017-03-25","source":"http://o-site.spb.ru/_races/2017WN/170325_split.htm","local":"o-site.spb.ru/_races/2017WN/170325_split.htm","date_from":"запись","sha256":"0111d36feb688330","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей. классика, аWq\u0002\u0010зo\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС МD ЖD МА",
 "classes":[
 {"name":"МА","controls":[36,33,31,32,37,47,54,34,35,39,52,41,42,48,55,53,40,43,50,56,45,51,49,46,38,44,100],"results":[
 {"last":"МЕДЯНЦЕВ","first":"ВЛАДИМИР","team":"ВИФК","bib":"191","status":"OK","place":1,"time":3403,"splits":[161,302,379,503,617,739,850,943,1091,1171,1312,1446,1645,1726,1805,1897,1973,2131,2212,2326,2510,2726,2874,3001,3180,3332,3386]},
@@ -183,7 +183,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-03-25","source":"http://o-site.spb.ru/_races/2017WN/170325_res.htm","local":"o-site.spb.ru/_races/2017WN/170325_res.htm","date_from":"запись","sha256":"d2e59b4de7bbe6a2","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. классика, аWq\u0002\u0010зo\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС МD ЖD МА",
+{"date":"2017-03-25","source":"http://o-site.spb.ru/_races/2017WN/170325_res.htm","local":"o-site.spb.ru/_races/2017WN/170325_res.htm","date_from":"запись","sha256":"d2e59b4de7bbe6a2","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей. классика, аWq\u0002\u0010зo\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА МВ МВ-рельеф ЖВ ЖВ-рельеф МС МС-рельеф ЖС МD ЖD МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"МЕДЯНЦЕВ","first":"ВЛАДИМИР","team":"ВИФК","bib":"191","status":"OK","place":1,"time":3403},

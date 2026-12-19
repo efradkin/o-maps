@@ -5,7 +5,7 @@
 "date":"2017-12-31",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2017-12-31","source":"https://o-site.spb.ru/_races/171231_/171231_split.htm","local":"o-site.spb.ru/_races/171231_/171231_split.htm","date_from":"запись","sha256":"9fd433e6e7163821","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Заданное направление, 31.12.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-12-31","source":"https://o-site.spb.ru/_races/171231_/171231_split.htm","local":"o-site.spb.ru/_races/171231_/171231_split.htm","date_from":"запись","sha256":"9fd433e6e7163821","parser":"sfr","converter":4,"software":"SFR","title":"FoxTeam. Заданное направление, 31.12.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,33,32,34,35,36,40,39,38,44,42,41,44,43,45],"results":[
 {"last":"ШМАРОВ","first":"ИВАН","team":"СЕСТРОРЕЦК СДЮСШОР","bib":"59","status":"OK","place":1,"time":1329,"splits":[68,125,198,216,293,326,546,586,677,767,879,927,980,1020,1043]},
@@ -70,7 +70,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-12-31","source":"https://o-site.spb.ru/_races/171231_/171231_res.htm","local":"o-site.spb.ru/_races/171231_/171231_res.htm","date_from":"запись","sha256":"d358aa011dd96576","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Заданное направление, 31.12.2017. Протокол результатов.",
+{"date":"2017-12-31","source":"https://o-site.spb.ru/_races/171231_/171231_res.htm","local":"o-site.spb.ru/_races/171231_/171231_res.htm","date_from":"запись","sha256":"d358aa011dd96576","parser":"sfr","converter":4,"software":"SFR","title":"FoxTeam. Заданное направление, 31.12.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ШМАРОВ","first":"ИВАН","year":1998,"team":"СЕСТРОРЕЦК СДЮСШОР","bib":"59","status":"OK","place":1,"time":1329},

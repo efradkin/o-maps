@@ -5,7 +5,7 @@
 "date":"2016-12-29",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2016-12-29","source":"https://o-site.spb.ru/_races/161229_trenir/161229_split.htm","local":"o-site.spb.ru/_races/161229_trenir/161229_split.htm","date_from":"запись","sha256":"0bada2c5ecbdb839","parser":"sfr","converter":3,"software":"SFR","title":"Спринт FoxTeam. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
+{"date":"2016-12-29","source":"https://o-site.spb.ru/_races/161229_trenir/161229_split.htm","local":"o-site.spb.ru/_races/161229_trenir/161229_split.htm","date_from":"запись","sha256":"0bada2c5ecbdb839","parser":"sfr","converter":4,"software":"SFR","title":"Спринт FoxTeam. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
 "classes":[
 {"name":"A","controls":[31,32,33,45,34,35,36,37,38,39,40,41,43,42,47,46],"results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","team":"Гольфстрим","bib":"39","status":"OK","place":1,"time":1382,"splits":[87,150,293,335,423,541,591,671,725,775,871,983,1104,1136,1268,1348]},
@@ -52,7 +52,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-12-29","source":"https://o-site.spb.ru/_races/161229_trenir/161229_rez.htm","local":"o-site.spb.ru/_races/161229_trenir/161229_rez.htm","date_from":"запись","sha256":"c61f86f5528fee0a","parser":"sfr","converter":3,"software":"SFR","title":"Спринт FoxTeam. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
+{"date":"2016-12-29","source":"https://o-site.spb.ru/_races/161229_trenir/161229_rez.htm","local":"o-site.spb.ru/_races/161229_trenir/161229_rez.htm","date_from":"запись","sha256":"c61f86f5528fee0a","parser":"sfr","converter":4,"software":"SFR","title":"Спринт FoxTeam. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C A",
 "classes":[
 {"name":"A","results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","team":"Гольфстрим","bib":"39","status":"OK","place":1,"time":1382},

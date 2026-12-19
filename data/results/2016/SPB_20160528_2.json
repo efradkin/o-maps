@@ -5,7 +5,7 @@
 "date":"2016-05-28",
 "name":"Кубок Белых Ночей - 2015/16",
 "split":[
-{"date":"2016-05-28","source":"http://o-site.spb.ru/_races/151107wn/160528_split.htm","local":"o-site.spb.ru/_races/151107wn/160528_split.htm","date_from":"запись","sha256":"65cbdf0de5ffac81","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 13 этап. классика, аTg\u0002\u0010_e\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2016-05-28","source":"http://o-site.spb.ru/_races/151107wn/160528_split.htm","local":"o-site.spb.ru/_races/151107wn/160528_split.htm","date_from":"запись","sha256":"65cbdf0de5ffac81","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 13 этап. классика, аTg\u0002\u0010_e\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[32,37,38,39,40,41,42,43,46,47,48,49,50,51,52,53,44,54,45,100],"results":[
 {"last":"МУЖИЛКО","first":"ЕГОР","team":"IngPromTeam","bib":"12","status":"OK","place":1,"time":3142,"splits":[123,324,483,569,677,763,1082,1286,1358,1811,1982,2113,2250,2355,2641,2904,3054,3072,3093,3126]},
@@ -168,7 +168,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-05-28","source":"http://o-site.spb.ru/_races/151107wn/160528_res.htm","local":"o-site.spb.ru/_races/151107wn/160528_res.htm","date_from":"запись","sha256":"344779b4850de1a5","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 13 этап. классика, аTg\u0002\u0010_e\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2016-05-28","source":"http://o-site.spb.ru/_races/151107wn/160528_res.htm","local":"o-site.spb.ru/_races/151107wn/160528_res.htm","date_from":"запись","sha256":"344779b4850de1a5","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 13 этап. классика, аTg\u0002\u0010_e\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"МУЖИЛКО","first":"ЕГОР","team":"IngPromTeam","bib":"12","status":"OK","place":1,"time":3142},

@@ -5,7 +5,7 @@
 "date":"2016-05-14",
 "name":"Кубок Белых Ночей 2015/16, 12 этап",
 "split":[
-{"date":"2016-05-14","source":"http://o-site.spb.ru/_races/151107wn/160514_split.htm","local":"o-site.spb.ru/_races/151107wn/160514_split.htm","date_from":"запись","sha256":"b95b2eceefdef3a0","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых ночей - 12 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2016-05-14","source":"http://o-site.spb.ru/_races/151107wn/160514_split.htm","local":"o-site.spb.ru/_races/151107wn/160514_split.htm","date_from":"запись","sha256":"b95b2eceefdef3a0","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых ночей - 12 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[55,36,32,45,37,38,46,42,40,41,57,47,48,49,56,50,51,52,41,53,39,43,44,54,35,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Лично","bib":"205","status":"OK","place":1,"time":3882,"splits":[219,270,380,523,773,897,1029,1215,1373,1498,1695,1776,1970,2192,2256,2404,2606,2698,2743,2797,2903,3065,3450,3688,3785,3875]},
@@ -134,7 +134,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-05-14","source":"http://o-site.spb.ru/_races/151107wn/160514_res.htm","local":"o-site.spb.ru/_races/151107wn/160514_res.htm","date_from":"запись","sha256":"f98c3e428bfe8584","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых ночей - 12 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2016-05-14","source":"http://o-site.spb.ru/_races/151107wn/160514_res.htm","local":"o-site.spb.ru/_races/151107wn/160514_res.htm","date_from":"запись","sha256":"f98c3e428bfe8584","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых ночей - 12 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Лично","bib":"205","status":"OK","place":1,"time":3882},

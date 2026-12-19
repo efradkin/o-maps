@@ -5,7 +5,7 @@
 "date":"2017-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2017-11-04","source":"https://o-site.spb.ru/_races/171004_OM/171104_split_.htm","local":"o-site.spb.ru/_races/171004_OM/171104_split_.htm","date_from":"запись","sha256":"92168fe08e44f47a","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-11-04","source":"https://o-site.spb.ru/_races/171004_OM/171104_split_.htm","local":"o-site.spb.ru/_races/171004_OM/171104_split_.htm","date_from":"запись","sha256":"92168fe08e44f47a","parser":"sfr","converter":4,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,55,67,33,34,37,38,44,39,36,47,35,40,48,41,50,43,60,69,45,32,65,55,62,59,57,61,54,53,63,52,51,100],"results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","team":"КУЗЬМОЛОВО","bib":"141","status":"OK","place":1,"time":5516,"splits":[135,415,585,796,915,1364,1548,1682,1768,1976,2067,2158,2241,2347,2464,2642,2870,2977,3155,3344,3537,3568,3703,3975,4313,4473,4782,4965,5045,5122,5263,5358,5499]},
@@ -358,7 +358,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-11-04","source":"https://o-site.spb.ru/_races/171004_OM/171104_res_.htm","local":"o-site.spb.ru/_races/171004_OM/171104_res_.htm","date_from":"запись","sha256":"4fe7089139884ee9","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2017. Протокол результатов.",
+{"date":"2017-11-04","source":"https://o-site.spb.ru/_races/171004_OM/171104_res_.htm","local":"o-site.spb.ru/_races/171004_OM/171104_res_.htm","date_from":"запись","sha256":"4fe7089139884ee9","parser":"sfr","converter":4,"software":"SFR","title":"Осенний марафон. Удлинённая дистанция, 04.11.2017. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","year":1995,"team":"КУЗЬМОЛОВО","bib":"141","rank":"мс","status":"OK","place":1,"time":5516},

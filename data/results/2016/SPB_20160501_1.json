@@ -5,7 +5,7 @@
 "date":"2016-05-01",
 "name":"Горный кросс-51",
 "split":[
-{"date":"2016-05-01","source":"https://o-site.spb.ru/_races/160501R/160501R_split.htm","local":"o-site.spb.ru/_races/160501R/160501R_split.htm","date_from":"запись","sha256":"e758586adee7faba","parser":"sfr","converter":3,"software":"SFR","title":"Горный Кросс - 51. рогейн, 01.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-01","source":"https://o-site.spb.ru/_races/160501R/160501R_split.htm","local":"o-site.spb.ru/_races/160501R/160501R_split.htm","date_from":"запись","sha256":"e758586adee7faba","parser":"sfr","converter":4,"software":"SFR","title":"Горный Кросс - 51. рогейн, 01.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"2-Ru-M","results":[
 {"name":"ПлетяныйНиколай","team":"-","bib":"183","status":"OK","place":1,"time":7015,"points":31,"punches":[[31,501],[32,946],[41,1713],[42,2237],[34,2887],[40,3445],[30,4823],[39,5692],[20,6449],[21,6781]]},

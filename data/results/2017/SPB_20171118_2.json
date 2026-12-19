@@ -5,7 +5,7 @@
 "date":"2017-11-18",
 "name":"Кубок Белых Ночей 2017/18, 4 этап",
 "split":[
-{"date":"2017-11-18","source":"http://o-site.spb.ru/_races/2018WN/171118_split.htm","local":"o-site.spb.ru/_races/2018WN/171118_split.htm","date_from":"запись","sha256":"1036c37d9daff912","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 4 этап. классика, 22:28:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-11-18","source":"http://o-site.spb.ru/_races/2018WN/171118_split.htm","local":"o-site.spb.ru/_races/2018WN/171118_split.htm","date_from":"запись","sha256":"1036c37d9daff912","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 4 этап. классика, 22:28:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[83,72,91,80,72,79,71,77,76,70,88,72,93,92,84,81,74,90,87,85,94,95,100],"results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка-Кузьмолово","bib":"230","status":"OK","place":1,"time":3130,"splits":[212,370,494,554,694,850,982,1122,1212,1419,1647,1741,1863,1997,2066,2164,2292,2490,2589,2718,2884,3025,3109]},
@@ -230,7 +230,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-11-18","source":"http://o-site.spb.ru/_races/2018WN/171118_res.htm","local":"o-site.spb.ru/_races/2018WN/171118_res.htm","date_from":"запись","sha256":"3574ea03ca71db6f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 4 этап. классика, 22:28:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-11-18","source":"http://o-site.spb.ru/_races/2018WN/171118_res.htm","local":"o-site.spb.ru/_races/2018WN/171118_res.htm","date_from":"запись","sha256":"3574ea03ca71db6f","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 4 этап. классика, 22:28:50 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","team":"Калинка-Кузьмолово","bib":"230","status":"OK","place":1,"time":3130},

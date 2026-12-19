@@ -5,7 +5,7 @@
 "date":"2017-10-15",
 "name":"Петербургская осень",
 "split":[
-{"date":"2017-10-15","source":"https://o-site.spb.ru/_races/171014_Az/171015_split__.htm","local":"o-site.spb.ru/_races/171014_Az/171015_split__.htm","date_from":"запись","sha256":"5a5e64d07491995c","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. Кросс - классика, 15.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-15","source":"https://o-site.spb.ru/_races/171014_Az/171015_split__.htm","local":"o-site.spb.ru/_races/171014_Az/171015_split__.htm","date_from":"запись","sha256":"5a5e64d07491995c","parser":"sfr","converter":4,"software":"SFR","title":"Петербургская осень. Кросс - классика, 15.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,100],"results":[
 {"last":"МУЖИЛКО","first":"ЕГОР","team":"_ЛИЧНО","bib":"131","status":"OK","place":1,"time":2916,"splits":[53,328,409,640,886,1045,1092,1234,1314,1393,1478,1656,1744,1831,1914,2087,2192,2356,2515,2635,2690,2787,2908]},
@@ -493,7 +493,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-10-15","source":"https://o-site.spb.ru/_races/171014_Az/171015_res__.htm","local":"o-site.spb.ru/_races/171014_Az/171015_res__.htm","date_from":"запись","sha256":"94879b232adfb658","parser":"sfr","converter":3,"software":"SFR","title":"Петербургская осень. Кросс - классика, 15.10.2017. Протокол результатов.",
+{"date":"2017-10-15","source":"https://o-site.spb.ru/_races/171014_Az/171015_res__.htm","local":"o-site.spb.ru/_races/171014_Az/171015_res__.htm","date_from":"запись","sha256":"94879b232adfb658","parser":"sfr","converter":4,"software":"SFR","title":"Петербургская осень. Кросс - классика, 15.10.2017. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"МУЖИЛКО","first":"ЕГОР","year":1990,"team":"_ЛИЧНО","bib":"131","rank":"кмс","status":"OK","place":1,"time":2916},

@@ -6,7 +6,7 @@
 "endDate":"2016-04-17",
 "name":"Сосновоборские Дюны",
 "split":[
-{"date":"2016-04-16","source":"https://o-site.spb.ru/_races/16041617/160416_split.htm","local":"o-site.spb.ru/_races/16041617/160416_split.htm","date_from":"имя файла","sha256":"d046febb9061de00","parser":"sfr","converter":3,"software":"SFR","title":"Областные соревнования \"Сосновоборские Дюны\". Спринт 0830011811Я, 16.04.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-04-16","source":"https://o-site.spb.ru/_races/16041617/160416_split.htm","local":"o-site.spb.ru/_races/16041617/160416_split.htm","date_from":"имя файла","sha256":"d046febb9061de00","parser":"sfr","converter":4,"software":"SFR","title":"Областные соревнования \"Сосновоборские Дюны\". Спринт 0830011811Я, 16.04.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,56,58,60,65,80,83,100],"results":[
 {"last":"УСПЕНСКИЙ","first":"АРТЕМ","team":"ЮВЕНТА_СОСНОВЫЙ БОР","bib":"594","status":"OK","place":1,"time":1071,"splits":[63,231,384,503,574,847,930,1063]},
@@ -515,7 +515,7 @@
 {"last":"СОСЕДКОВА","first":"СОФЬЯ","team":"СЕСТРОРЕЦК ВС","bib":"358","status":"MP","splits":[341,null,553,947,1380,null,2308]}
 ]}
 ]},
-{"date":"2016-04-17","source":"https://o-site.spb.ru/_races/16041617/160417_split.htm","local":"o-site.spb.ru/_races/16041617/160417_split.htm","date_from":"имя файла","sha256":"192f80f8e1f55c83","parser":"sfr","converter":3,"software":"SFR","title":"Областные соревнования \"Сосновоборские Дюны-2016\". Классика 0830021811Я, 17.04.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-04-17","source":"https://o-site.spb.ru/_races/16041617/160417_split.htm","local":"o-site.spb.ru/_races/16041617/160417_split.htm","date_from":"имя файла","sha256":"192f80f8e1f55c83","parser":"sfr","converter":4,"software":"SFR","title":"Областные соревнования \"Сосновоборские Дюны-2016\". Классика 0830021811Я, 17.04.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,35,59,94,61,62,70,84,82,87,100],"results":[
 {"last":"ЮСУПОВА","first":"АНАСТАСИЯ","team":"Балтийский Берег - ОЕ","bib":"253","status":"OK","place":1,"time":1487,"splits":[42,168,499,534,609,675,888,964,1203,1411,1479]},
@@ -1586,7 +1586,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-04-17","source":"https://o-site.spb.ru/_races/16041617/160417_res.htm","local":"o-site.spb.ru/_races/16041617/160417_res.htm","date_from":"имя файла","sha256":"24d70d599aa9bcbe","parser":"sfr","converter":3,"software":"SFR","title":"Областные соревнования \"Сосновоборские Дюны-2016\". Классика 0830021811Я, 17.04.2016. Протокол результатов.",
+{"date":"2016-04-17","source":"https://o-site.spb.ru/_races/16041617/160417_res.htm","local":"o-site.spb.ru/_races/16041617/160417_res.htm","date_from":"имя файла","sha256":"24d70d599aa9bcbe","parser":"sfr","converter":4,"software":"SFR","title":"Областные соревнования \"Сосновоборские Дюны-2016\". Классика 0830021811Я, 17.04.2016. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"ЮСУПОВА","first":"АНАСТАСИЯ","year":2007,"team":"Балтийский Берег - ОЕ","bib":"253","rank":"1ю","status":"OK","place":1,"time":1487},

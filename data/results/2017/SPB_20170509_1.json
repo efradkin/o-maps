@@ -5,7 +5,7 @@
 "date":"2017-05-09",
 "name":"Соревнования, посвящённые Дню Победы",
 "split":[
-{"date":"2017-05-09","source":"https://o-site.spb.ru/_races/170509/170509_split.htm","local":"o-site.spb.ru/_races/170509/170509_split.htm","date_from":"запись","sha256":"052519fca9fd0146","parser":"sfr","converter":3,"software":"SFR","title":"День Победы. Классика-60, 09.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-09","source":"https://o-site.spb.ru/_races/170509/170509_split.htm","local":"o-site.spb.ru/_races/170509/170509_split.htm","date_from":"запись","sha256":"052519fca9fd0146","parser":"sfr","converter":4,"software":"SFR","title":"День Победы. Классика-60, 09.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[37,35,39,40,46,47,50,56,51,52,45,41,54,59,43,44,33,58,49,100],"results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"139","status":"OK","place":1,"time":2719,"splits":[117,169,261,473,727,872,981,1070,1179,1313,1560,1785,1854,1912,2063,2237,2359,2475,2566,2688]},
@@ -294,7 +294,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-05-09","source":"https://o-site.spb.ru/_races/170509/170509_res.htm","local":"o-site.spb.ru/_races/170509/170509_res.htm","date_from":"запись","sha256":"ace5a292ff1fa33d","parser":"sfr","converter":3,"software":"SFR","title":"День Победы. Классика-60, 09.05.2017. Протокол результатов.",
+{"date":"2017-05-09","source":"https://o-site.spb.ru/_races/170509/170509_res.htm","local":"o-site.spb.ru/_races/170509/170509_res.htm","date_from":"запись","sha256":"ace5a292ff1fa33d","parser":"sfr","converter":4,"software":"SFR","title":"День Победы. Классика-60, 09.05.2017. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СОМОВ","first":"НИКИТА","year":1992,"team":"КУЗЬМОЛОВО","bib":"139","rank":"кмс","status":"OK","place":1,"time":2719},

@@ -5,7 +5,7 @@
 "date":"2017-03-19",
 "name":"Кубок Белых Ночей 2016/17, 10 этап",
 "split":[
-{"date":"2017-03-19","source":"http://o-site.spb.ru/_races/2017WN/170319_split.htm","local":"o-site.spb.ru/_races/2017WN/170319_split.htm","date_from":"запись","sha256":"9741b22ca46976c5","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10 этап. классика, 3:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-03-19","source":"http://o-site.spb.ru/_races/2017WN/170319_split.htm","local":"o-site.spb.ru/_races/2017WN/170319_split.htm","date_from":"запись","sha256":"9741b22ca46976c5","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 10 этап. классика, 3:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,32,35,33,34,36,37,38,39,40,41,42,54,43,44,52,46,45,56,47,48,49,53,50,51,100],"results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"226","status":"OK","place":1,"time":2735,"splits":[107,263,456,553,638,717,844,986,1238,1312,1441,1510,1598,1719,1855,1935,2061,2151,2242,2327,2451,2536,2596,2643,2691,2720]},
@@ -246,7 +246,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-03-19","source":"http://o-site.spb.ru/_races/2017WN/170319_res.htm","local":"o-site.spb.ru/_races/2017WN/170319_res.htm","date_from":"запись","sha256":"2bb5d11e7c92cd78","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10 этап. классика, 3:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2017-03-19","source":"http://o-site.spb.ru/_races/2017WN/170319_res.htm","local":"o-site.spb.ru/_races/2017WN/170319_res.htm","date_from":"запись","sha256":"2bb5d11e7c92cd78","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 10 этап. классика, 3:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"КИРЬЯНОВ","first":"ЮРИЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"226","status":"OK","place":1,"time":2735},

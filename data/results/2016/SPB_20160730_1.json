@@ -5,7 +5,7 @@
 "date":"2016-07-30",
 "name":"RedFox мультирогейн, RedFox мульти-kids",
 "split":[
-{"date":"2016-07-30","race":"160730_split","source":"https://o-site.spb.ru/_races/160731/160730_split.htm","local":"o-site.spb.ru/_races/160731/160730_split.htm","date_from":"запись","sha256":"d961d9799a51dd84","parser":"sfr","converter":3,"software":"SFR","title":"redfox мультирогейн. рогейн, 30.07.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-07-30","race":"160730_split","source":"https://o-site.spb.ru/_races/160731/160730_split.htm","local":"o-site.spb.ru/_races/160731/160730_split.htm","date_from":"запись","sha256":"d961d9799a51dd84","parser":"sfr","converter":4,"software":"SFR","title":"redfox мультирогейн. рогейн, 30.07.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"MR-4_M","results":[
 {"last":"ПЯДЫШЕВ","first":"ЕВГЕНИЙ","year":1981,"team":"Ювента-Пядышев","bib":"22","rank":"кмс","status":"OK","place":1,"time":14345,"punches":[[21,89],[60,538],[51,938],[45,1284],[29,1476],[34,1771],[52,1958],[26,2193],[57,2997],[23,3657],[40,3922],[30,4564],[44,4878],[20,5174],[46,5547],[28,5847],[42,6245],[33,6776],[61,7176],[53,8186],[54,8476],[48,8719],[35,8977],[41,9583],[36,10044],[55,10566],[56,10904],[38,11108],[22,11632],[47,12033],[25,12560],[69,13083],[49,13274],[59,13409]]},
@@ -105,7 +105,7 @@
 {"last":"СОЛОВЬЕВ","first":"ВАСИЛИЙ","year":1949,"team":"Азимут","bib":"63","status":"OK","place":24,"time":6777,"punches":[[21,214],[34,833],[52,1274],[26,1810],[60,2253],[51,2980],[29,3554],[45,4020],[24,5813],[31,6154]]}
 ]}
 ]},
-{"date":"2016-07-30","race":"160730_split_kids_","source":"https://o-site.spb.ru/_races/160731/160730_split_kids_.htm","local":"o-site.spb.ru/_races/160731/160730_split_kids_.htm","date_from":"запись","sha256":"6bb44fa7a373154a","parser":"sfr","converter":3,"software":"SFR","title":"RedFox_мульти-kids. Мультирогейн, 30.07.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-07-30","race":"160730_split_kids_","source":"https://o-site.spb.ru/_races/160731/160730_split_kids_.htm","local":"o-site.spb.ru/_races/160731/160730_split_kids_.htm","date_from":"запись","sha256":"6bb44fa7a373154a","parser":"sfr","converter":4,"software":"SFR","title":"RedFox_мульти-kids. Мультирогейн, 30.07.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Kids_12-14","controls":[73,74,75,76,77,78,80,81],"results":[
 {"last":"ВАХИТОВА","first":"АННА","team":"СДЮСШОР Экран Веста","bib":"102","status":"OK","place":1,"time":1510,"splits":[152,222,382,481,588,777,984,1147]},

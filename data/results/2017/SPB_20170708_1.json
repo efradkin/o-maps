@@ -5,7 +5,7 @@
 "date":"2017-07-08",
 "name":"Мини-рогейн «Четверть Века»",
 "split":[
-{"date":"2017-07-08","source":"https://o-site.spb.ru/_races/170708/splits.htm","local":"o-site.spb.ru/_races/170708/splits.htm","date_from":"запись","sha256":"f0554113dd55a11d","parser":"sfr","converter":3,"software":"SFR","title":"Мини рогейн \"Четверть Века\". рогейн, 08.07.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-07-08","source":"https://o-site.spb.ru/_races/170708/splits.htm","local":"o-site.spb.ru/_races/170708/splits.htm","date_from":"запись","sha256":"f0554113dd55a11d","parser":"sfr","converter":4,"software":"SFR","title":"Мини рогейн \"Четверть Века\". рогейн, 08.07.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М","results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","year":1984,"team":"ВЫБОРГ","bib":"103","rank":"мс","status":"OK","place":1,"time":4562,"punches":[[56,131],[39,350],[23,440],[38,560],[45,656],[42,863],[31,990],[41,1134],[34,1246],[57,1511],[37,1674],[55,1770],[43,1865],[51,1994],[53,2059],[44,2190],[52,2335],[36,2645],[35,2828],[21,3072],[54,3133],[33,3264],[32,3560],[46,3784],[72,4140],[22,4445]]},
@@ -108,7 +108,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-07-08","source":"https://o-site.spb.ru/_races/170708/results.htm","local":"o-site.spb.ru/_races/170708/results.htm","date_from":"запись","sha256":"8e2db94494e5a8a7","parser":"sfr","converter":3,"software":"SFR","title":"Мини рогейн \"Четверть Века\". рогейн, 08.07.2017. Протокол результатов.",
+{"date":"2017-07-08","source":"https://o-site.spb.ru/_races/170708/results.htm","local":"o-site.spb.ru/_races/170708/results.htm","date_from":"запись","sha256":"8e2db94494e5a8a7","parser":"sfr","converter":4,"software":"SFR","title":"Мини рогейн \"Четверть Века\". рогейн, 08.07.2017. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","year":1984,"team":"ВЫБОРГ","bib":"103","rank":"мс","status":"OK","place":1,"time":4562},

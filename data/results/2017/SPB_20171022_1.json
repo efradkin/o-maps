@@ -6,7 +6,7 @@
 "endDate":"2017-10-22",
 "name":"Золотая осень",
 "split":[
-{"date":"2017-10-21","source":"https://o-site.spb.ru/_races/17102122/171021_split.htm","local":"o-site.spb.ru/_races/17102122/171021_split.htm","date_from":"имя файла","sha256":"6c09ba5f81c3c84b","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - 2017, Классика - общий старт. г.Выборг, 21.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-21","source":"https://o-site.spb.ru/_races/17102122/171021_split.htm","local":"o-site.spb.ru/_races/17102122/171021_split.htm","date_from":"имя файла","sha256":"6c09ba5f81c3c84b","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - 2017, Классика - общий старт. г.Выборг, 21.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[49,50,51,52,53,55,100],"results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","year":2008,"team":"Северный ветер Пушкин","bib":"247","rank":"1ю","status":"OK","place":1,"time":806,"splits":[104,172,327,451,524,709,764]},
@@ -310,7 +310,7 @@
 {"last":"ЖИЛИН","first":"Алексей","team":"Лично","bib":"610","status":"MP","splits":[276,1642,2034,2239,2441,2566,2758,3963,5838,6302,6597,null,7199]}
 ]}
 ]},
-{"date":"2017-10-22","source":"https://o-site.spb.ru/_races/17102122/171022_split.htm","local":"o-site.spb.ru/_races/17102122/171022_split.htm","date_from":"имя файла","sha256":"b88c488841a2cfc4","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - 2017, Кросс. г.Выборг, 22.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-22","source":"https://o-site.spb.ru/_races/17102122/171022_split.htm","local":"o-site.spb.ru/_races/17102122/171022_split.htm","date_from":"имя файла","sha256":"b88c488841a2cfc4","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - 2017, Кросс. г.Выборг, 22.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,100],"results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","year":2008,"team":"Северный ветер Пушкин","bib":"927","status":"OK","place":1,"time":1120,"splits":[305,465,694,934,1084]},
@@ -1013,7 +1013,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-10-21","source":"https://o-site.spb.ru/_races/17102122/171021_res.htm","local":"o-site.spb.ru/_races/17102122/171021_res.htm","date_from":"имя файла","sha256":"8d89952c1eeb0709","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - 2017, Классика - общий старт. г.Выборг, 21.10.2017. Протокол результатов.",
+{"date":"2017-10-21","source":"https://o-site.spb.ru/_races/17102122/171021_res.htm","local":"o-site.spb.ru/_races/17102122/171021_res.htm","date_from":"имя файла","sha256":"8d89952c1eeb0709","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - 2017, Классика - общий старт. г.Выборг, 21.10.2017. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","year":2008,"team":"Северный ветер Пушкин","bib":"247","rank":"1ю","status":"OK","place":1,"time":806},
@@ -1359,7 +1359,7 @@
 {"last":"ЗАЯЦ","first":"Алексей","team":"Лично","bib":"609","status":"DNS"}
 ]}
 ]},
-{"date":"2017-10-22","source":"https://o-site.spb.ru/_races/17102122/171022_res.htm","local":"o-site.spb.ru/_races/17102122/171022_res.htm","date_from":"имя файла","sha256":"0d92064b8fe36072","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - 2017, Кросс. г.Выборг, 22.10.2017. Протокол результатов.",
+{"date":"2017-10-22","source":"https://o-site.spb.ru/_races/17102122/171022_res.htm","local":"o-site.spb.ru/_races/17102122/171022_res.htm","date_from":"имя файла","sha256":"0d92064b8fe36072","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - 2017, Кросс. г.Выборг, 22.10.2017. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","year":2008,"team":"Северный ветер Пушкин","bib":"927","rank":"1ю","status":"OK","place":1,"time":1120},

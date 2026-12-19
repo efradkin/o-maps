@@ -5,7 +5,7 @@
 "date":"2017-05-08",
 "name":"Яркий Кубок 2017, 1 этап",
 "split":[
-{"date":"2017-05-08","source":"http://www.o-site.spb.ru/_races/2017YC/170508_split.htm","local":"o-site.spb.ru/_races/2017YC/170508_split.htm","date_from":"запись","sha256":"b58f5f5c5c889684","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 2017. 1 этап, 08.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-08","source":"http://www.o-site.spb.ru/_races/2017YC/170508_split.htm","local":"o-site.spb.ru/_races/2017YC/170508_split.htm","date_from":"запись","sha256":"b58f5f5c5c889684","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок - 2017. 1 этап, 08.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,37,38,39,40,32,34,35,200],"results":[
 {"last":"Юсупова","first":"Анастасия","team":"Кузьмолово","bib":"221","rank":"1ю","status":"OK","place":1,"time":1606,"splits":[102,533,694,778,929,1037,1149,1231,1573]},

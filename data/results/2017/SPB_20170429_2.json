@@ -5,7 +5,7 @@
 "date":"2017-04-29",
 "name":"Горный кросс-55",
 "split":[
-{"date":"2017-04-29","source":"https://o-site.spb.ru/_races/170429/170429GK_split.htm","local":"o-site.spb.ru/_races/170429/170429GK_split.htm","date_from":"запись","sha256":"588a0d236bbc1415","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-55. рогейн, 29.04.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-04-29","source":"https://o-site.spb.ru/_races/170429/170429GK_split.htm","local":"o-site.spb.ru/_races/170429/170429GK_split.htm","date_from":"запись","sha256":"588a0d236bbc1415","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-55. рогейн, 29.04.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"2-Ru-M","results":[
 {"name":"СергеевАлексей","team":"лично","bib":"134","status":"OK","place":1,"time":7128,"points":25,"punches":[[20,274],[31,892],[23,1812],[38,2253],[41,3327],[32,4608],[42,5222],[21,5732],[22,6626]]},

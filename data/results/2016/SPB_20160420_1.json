@@ -5,7 +5,7 @@
 "date":"2016-04-20",
 "name":"Спортивное ориентирование - в школу, Пушкинский р-н",
 "split":[
-{"date":"2016-04-20","source":"https://o-site.spb.ru/_races/160420/160420_split.htm","local":"o-site.spb.ru/_races/160420/160420_split.htm","date_from":"запись","sha256":"c860b96b1e84de7a","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 20.04.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-04-20","source":"https://o-site.spb.ru/_races/160420/160420_split.htm","local":"o-site.spb.ru/_races/160420/160420_split.htm","date_from":"запись","sha256":"c860b96b1e84de7a","parser":"sfr","converter":4,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 20.04.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[38,31,49,32,39,33,45,35,44,46,100],"results":[
 {"last":"ЕГОРОВ","first":"ЛЕОНИД","team":"ДДЮТ Пушкин","bib":"753","status":"OK","place":1,"time":213,"splits":[11,18,31,50,69,91,126,167,184,193,205]},

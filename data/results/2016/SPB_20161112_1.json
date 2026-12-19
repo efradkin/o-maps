@@ -5,7 +5,7 @@
 "date":"2016-11-12",
 "name":"Горный кросс-54",
 "split":[
-{"date":"2016-11-12","source":"https://o-site.spb.ru/_races/161112R/161112R_split.htm","local":"o-site.spb.ru/_races/161112R/161112R_split.htm","date_from":"запись","sha256":"dc46ef00d8727e78","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-54. рогейн, 12.11.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-11-12","source":"https://o-site.spb.ru/_races/161112R/161112R_split.htm","local":"o-site.spb.ru/_races/161112R/161112R_split.htm","date_from":"запись","sha256":"dc46ef00d8727e78","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-54. рогейн, 12.11.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"3-Ru-M","results":[
 {"name":"ПядышевЕвгений","team":"Сосновый Бор","bib":"196","status":"OK","place":1,"time":9943,"points":35,"punches":[[20,442],[23,1106],[30,2077],[50,3021],[40,4250],[41,5357],[51,6856],[42,7367],[24,8803],[22,9095],[21,9508]]},

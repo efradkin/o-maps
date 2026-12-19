@@ -5,7 +5,7 @@
 "date":"2016-04-24",
 "name":"Кубок Белых Ночей 2015/16, 10 этап",
 "split":[
-{"date":"2016-04-24","source":"http://o-site.spb.ru/_races/151107wn/160424_split.htm","local":"o-site.spb.ru/_races/151107wn/160424_split.htm","date_from":"запись","sha256":"68d96a455bc7ef5b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10 Этап. классика, аTj\u0002\u0010_h\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2016-04-24","source":"http://o-site.spb.ru/_races/151107wn/160424_split.htm","local":"o-site.spb.ru/_races/151107wn/160424_split.htm","date_from":"запись","sha256":"68d96a455bc7ef5b","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 10 Этап. классика, аTj\u0002\u0010_h\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[36,32,31,39,41,40,42,33,43,44,48,49,50,51,52,53,54,56,35,37,38,46,55,34,100],"results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"Белые Ночи","bib":"77","status":"OK","place":1,"time":2924,"splits":[193,328,391,493,601,643,780,882,1058,1209,1270,1492,1577,1693,1938,2031,2134,2328,2465,2556,2683,2741,2804,2865,2907]},
@@ -251,7 +251,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-04-24","source":"http://o-site.spb.ru/_races/151107wn/160424_res.htm","local":"o-site.spb.ru/_races/151107wn/160424_res.htm","date_from":"запись","sha256":"8f91b5e4c5dbfb93","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 10 Этап. классика, аTj\u0002\u0010_h\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2016-04-24","source":"http://o-site.spb.ru/_races/151107wn/160424_res.htm","local":"o-site.spb.ru/_races/151107wn/160424_res.htm","date_from":"запись","sha256":"8f91b5e4c5dbfb93","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 10 Этап. классика, аTj\u0002\u0010_h\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"Белые Ночи","bib":"77","status":"OK","place":1,"time":2924},

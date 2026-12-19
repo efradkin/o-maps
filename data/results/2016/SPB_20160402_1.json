@@ -5,7 +5,7 @@
 "date":"2016-04-02",
 "name":"Тренировка от Стрекозаек",
 "split":[
-{"date":"2016-04-02","source":"https://o-site.spb.ru/_races/160402_Streko/160402_split.htm","local":"o-site.spb.ru/_races/160402_Streko/160402_split.htm","date_from":"запись","sha256":"98112db21c7dc62c","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти и по выбору, 02.04.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-04-02","source":"https://o-site.spb.ru/_races/160402_Streko/160402_split.htm","local":"o-site.spb.ru/_races/160402_Streko/160402_split.htm","date_from":"запись","sha256":"98112db21c7dc62c","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти и по выбору, 02.04.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МАВ","controls":[50,100],"results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","team":"ПЕТРОДВОРЕЦ","bib":"182","status":"OK","place":1,"time":3279,"splits":[1839,3271]},
@@ -173,7 +173,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-04-02","source":"https://o-site.spb.ru/_races/160402_Streko/160402_res.htm","local":"o-site.spb.ru/_races/160402_Streko/160402_res.htm","date_from":"запись","sha256":"847b666d7e167db9","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти и по выбору, 02.04.2016. Протокол результатов.",
+{"date":"2016-04-02","source":"https://o-site.spb.ru/_races/160402_Streko/160402_res.htm","local":"o-site.spb.ru/_races/160402_Streko/160402_res.htm","date_from":"запись","sha256":"847b666d7e167db9","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка от Стрекозаек. По памяти и по выбору, 02.04.2016. Протокол результатов.",
 "classes":[
 {"name":"МАВ","results":[
 {"last":"СЕРГЕЕВ","first":"ДАНИЭЛ","team":"ПЕТРОДВОРЕЦ","bib":"182","status":"OK","place":1,"time":3279},

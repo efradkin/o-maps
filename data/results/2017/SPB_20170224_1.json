@@ -5,7 +5,7 @@
 "date":"2017-02-24",
 "name":"Кубок Белых Ночей 2016/17, 7 этап",
 "split":[
-{"date":"2017-02-24","source":"http://o-site.spb.ru/_races/2017WN/170224_split.htm","local":"o-site.spb.ru/_races/2017WN/170224_split.htm","date_from":"запись","sha256":"83308d9087c6d78a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 7-этап. классика, 24.02.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-02-24","source":"http://o-site.spb.ru/_races/2017WN/170224_split.htm","local":"o-site.spb.ru/_races/2017WN/170224_split.htm","date_from":"запись","sha256":"83308d9087c6d78a","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 7-этап. классика, 24.02.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[35,42,36,37,43,44,45,46,47,48,49,50,51,41,52,40,53,100],"results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"271","status":"OK","place":1,"time":4217,"splits":[242,463,574,832,1041,1225,1364,1502,1695,1974,2214,2415,2835,3137,3483,3699,3917,4193]},
@@ -207,7 +207,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-02-24","source":"http://o-site.spb.ru/_races/2017WN/170224_res.htm","local":"o-site.spb.ru/_races/2017WN/170224_res.htm","date_from":"запись","sha256":"699c96afcc364f44","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 7-этап. классика, 24.02.2017. Протокол результатов.",
+{"date":"2017-02-24","source":"http://o-site.spb.ru/_races/2017WN/170224_res.htm","local":"o-site.spb.ru/_races/2017WN/170224_res.htm","date_from":"запись","sha256":"699c96afcc364f44","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 7-этап. классика, 24.02.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"271","status":"OK","place":1,"time":4217},

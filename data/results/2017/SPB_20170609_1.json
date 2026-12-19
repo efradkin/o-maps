@@ -6,7 +6,7 @@
 "endDate":"2017-06-11",
 "name":"XXVII многодневка «Невский Азимут»",
 "split":[
-{"date":"2017-06-09","source":"https://o-site.spb.ru/_races/17060911/170609_split.htm","local":"o-site.spb.ru/_races/17060911/170609_split.htm","date_from":"имя файла","sha256":"c4b208341200d979","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Спринт, 09.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-09","source":"https://o-site.spb.ru/_races/17060911/170609_split.htm","local":"o-site.spb.ru/_races/17060911/170609_split.htm","date_from":"имя файла","sha256":"c4b208341200d979","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Спринт, 09.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[40,41,42,43,44,45,46,47,48,49,50,51,52,36,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Белые ночи МБУ ВСШОР-К","bib":"117","status":"OK","place":1,"time":1580,"splits":[69,241,352,488,670,849,1009,1107,1174,1242,1303,1374,1437,1487,1563]},
@@ -509,7 +509,7 @@
 {"last":"РЫЖИКОВ","first":"МИХАИЛ","team":"ШСК ВЕГА шк 217","bib":"1094","status":"MP","splits":[474,1078,null,1375,1506]}
 ]}
 ]},
-{"date":"2017-06-10","race":"170610_split_","source":"https://o-site.spb.ru/_races/17060911/170610_split_.htm","local":"o-site.spb.ru/_races/17060911/170610_split_.htm","date_from":"имя файла","sha256":"b24ca7e907c84a76","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика, 10.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-10","race":"170610_split_","source":"https://o-site.spb.ru/_races/17060911/170610_split_.htm","local":"o-site.spb.ru/_races/17060911/170610_split_.htm","date_from":"имя файла","sha256":"b24ca7e907c84a76","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Классика, 10.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[36,39,40,42,44,45,49,50,51,48,43,41,46,53,54,55,60,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Белые ночи МБУ ВСШОР-К","bib":"117","status":"OK","place":1,"time":3362,"splits":[286,555,679,885,1115,1308,1486,1555,1735,2006,2125,2228,2430,2574,2703,2896,3243,3342]},
@@ -951,7 +951,7 @@
 {"last":"ШИЛОВ","first":"ЕВГЕНИЙ","team":"ВАПОРОНЕ","bib":"2102","status":"MP","splits":[727,1754,2299,3075,3603,4539,5316,5848,6520,7184,null,7654]}
 ]}
 ]},
-{"date":"2017-06-10","race":"170610_split_kids","source":"https://o-site.spb.ru/_races/17060911/170610_split_kids.htm","local":"o-site.spb.ru/_races/17060911/170610_split_kids.htm","date_from":"имя файла","sha256":"a64150cf2d760932","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Классика, 10.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-10","race":"170610_split_kids","source":"https://o-site.spb.ru/_races/17060911/170610_split_kids.htm","local":"o-site.spb.ru/_races/17060911/170610_split_kids.htm","date_from":"имя файла","sha256":"a64150cf2d760932","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Классика, 10.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж75","controls":[37,45,43,46,34,44,38,100],"results":[
 {"last":"ЖУКОВА","first":"ВАЛЕНТИНА","team":"Азимут","bib":"396","status":"OK","place":1,"time":2644,"splits":[106,390,655,1017,1663,2021,2450,2612]},
@@ -1157,7 +1157,7 @@
 {"last":"СОКОЛОВСКИЙ","first":"ЕВГЕНИЙ","team":"31КП-СЕСТРОРЕЦК","bib":"1098","status":"MP","splits":[128,383,527,813,1087,null,1492]}
 ]}
 ]},
-{"date":"2017-06-11","race":"170611_split_g","source":"https://o-site.spb.ru/_races/17060911/170611_split_g.htm","local":"o-site.spb.ru/_races/17060911/170611_split_g.htm","date_from":"имя файла","sha256":"231a24172a532c35","parser":"sfr","converter":3,"software":"SFR","title":"\"Невский Азимут\". Гандикап, 11.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-11","race":"170611_split_g","source":"https://o-site.spb.ru/_races/17060911/170611_split_g.htm","local":"o-site.spb.ru/_races/17060911/170611_split_g.htm","date_from":"имя файла","sha256":"231a24172a532c35","parser":"sfr","converter":4,"software":"SFR","title":"\"Невский Азимут\". Гандикап, 11.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[42,43,44,45,46,47,48,49,50,51,52,53,32,54,55,56,39,57,58,59,60,61,100],"results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","team":"ВЫБОРГ","bib":"102","status":"OK","place":1,"time":3993,"splits":[328,390,577,772,919,1101,1247,1525,1695,1859,2018,2110,2252,2429,2631,2825,2977,3217,3469,3587,3820,3958,3982]},
@@ -1422,7 +1422,7 @@
 {"last":"АРТЁМОВА","first":"КСЕНИЯ","team":"ВЫБОРГ","bib":"602","status":"MP","splits":[null,401,1169,1515,1977,2151]}
 ]}
 ]},
-{"date":"2017-06-11","race":"170611_split_ut","source":"https://o-site.spb.ru/_races/17060911/170611_split_ut.htm","local":"o-site.spb.ru/_races/17060911/170611_split_ut.htm","date_from":"имя файла","sha256":"f6cfecac650b3423","parser":"sfr","converter":3,"software":"SFR","title":"\"Невский Азимут\". Гандикап, 11.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-11","race":"170611_split_ut","source":"https://o-site.spb.ru/_races/17060911/170611_split_ut.htm","local":"o-site.spb.ru/_races/17060911/170611_split_ut.htm","date_from":"имя файла","sha256":"f6cfecac650b3423","parser":"sfr","converter":4,"software":"SFR","title":"\"Невский Азимут\". Гандикап, 11.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21У","controls":[42,43,44,45,46,47,48,49,50,51,52,53,32,54,55,56,39,57,58,59,60,61,100],"results":[
 {"last":"ЕМЕЛЬЯНОВ","first":"ВКТОР","team":"Звезда","bib":"121","status":"OK","place":1,"time":4036,"splits":[191,257,468,672,822,1036,1173,1464,1630,1859,2002,2101,2230,2509,2764,2998,3149,3266,3487,3622,3852,3996,4028]},
@@ -1855,7 +1855,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-06-09","source":"https://o-site.spb.ru/_races/17060911/170609_res.htm","local":"o-site.spb.ru/_races/17060911/170609_res.htm","date_from":"имя файла","sha256":"d8876dc3779e8930","parser":"sfr","converter":3,"software":"SFR","title":"Невский Азимут. Спринт, 09.06.2017. Протокол результатов.",
+{"date":"2017-06-09","source":"https://o-site.spb.ru/_races/17060911/170609_res.htm","local":"o-site.spb.ru/_races/17060911/170609_res.htm","date_from":"имя файла","sha256":"d8876dc3779e8930","parser":"sfr","converter":4,"software":"SFR","title":"Невский Азимут. Спринт, 09.06.2017. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","year":1983,"team":"Белые ночи МБУ ВСШОР-К","bib":"117","rank":"мс","status":"OK","place":1,"time":1580},

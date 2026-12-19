@@ -5,7 +5,7 @@
 "date":"2016-12-10",
 "name":"Кубок Белых Ночей 2016/17, 3 этап",
 "split":[
-{"date":"2016-12-10","source":"http://o-site.spb.ru/_races/2017WN/161210_split.htm","local":"o-site.spb.ru/_races/2017WN/161210_split.htm","date_from":"запись","sha256":"9e9d75a9b5628993","parser":"sfr","converter":3,"software":"SFR","title":"классика. классика, 3:05 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖА-рельеф МА",
+{"date":"2016-12-10","source":"http://o-site.spb.ru/_races/2017WN/161210_split.htm","local":"o-site.spb.ru/_races/2017WN/161210_split.htm","date_from":"запись","sha256":"9e9d75a9b5628993","parser":"sfr","converter":4,"software":"SFR","title":"классика. классика, 3:05 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖА-рельеф МА",
 "classes":[
 {"name":"МА","controls":[45,40,43,47,41,42,33,35,57,48,37,31,32,39,31,46,38,50,55,52,53,54,51,56,100],"results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"Гольфстрим","bib":"37","status":"OK","place":1,"time":3166,"splits":[58,165,318,514,616,718,829,964,1052,1155,1318,1503,1650,1753,1881,2026,2130,2334,2463,2664,2753,2796,2895,3043,3141]},
@@ -83,7 +83,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-12-10","source":"http://o-site.spb.ru/_races/2017WN/161210_res.htm","local":"o-site.spb.ru/_races/2017WN/161210_res.htm","date_from":"запись","sha256":"01d04424d0f245ac","parser":"sfr","converter":3,"software":"SFR","title":"классика. классика, 3:05 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖА-рельеф МА",
+{"date":"2016-12-10","source":"http://o-site.spb.ru/_races/2017WN/161210_res.htm","local":"o-site.spb.ru/_races/2017WN/161210_res.htm","date_from":"запись","sha256":"01d04424d0f245ac","parser":"sfr","converter":4,"software":"SFR","title":"классика. классика, 3:05 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖА-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"Гольфстрим","bib":"37","status":"OK","place":1,"time":3166},

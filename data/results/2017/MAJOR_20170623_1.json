@@ -1,0 +1,61 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MAJOR_20170623_1",
+"date":"2017-06-23",
+"name":"Чемпионат России, спринт",
+"res":[
+{"date":"2017-06-23","source":"https://rufso.ru/wp-content/uploads/2017/12/ЧР-Велокросс-спринт.pdf","local":"rufso.ru/wp-content/uploads/2017/12/ЧР-Велокросс-спринт.pdf","date_from":"запись","sha256":"bf2202f8f4d749a1","parser":"official-pdf","converter":1,"software":"официальный протокол (Word)","title":"ЧЕМПИОНАТ РОССИИ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ. ВЕЛОКРОСС – спринт (20-30 мин) 0830231811Я. 23 июня 2017г., Владимирская область, г. Ковров. Контрольное время – 120 мин.",
+"classes":[
+{"name":"МУЖЧИНЫ","results":[
+{"name":"Фолифоров Антон","year":1987,"team":"Владимирская область","bib":"24","rank":"ЗМС","status":"OK","place":1,"time":1805},
+{"name":"Медведев Григорий","year":1992,"team":"Москва","bib":"27","rank":"МСМК","status":"OK","place":2,"time":1838},
+{"name":"Грицан Руслан","year":1978,"team":"Москва","bib":"29","rank":"ЗМС","status":"OK","place":3,"time":1858},
+{"name":"Глухов Валерий","year":1988,"team":"Москва","bib":"21","rank":"ЗМС","status":"OK","place":4,"time":1887},
+{"name":"Кузьмин Дмитрий","year":1981,"team":"Москва","bib":"22","rank":"МС","status":"OK","place":5,"time":1911},
+{"name":"Цветков Леонид","year":1996,"team":"Нижегородская област","bib":"23","rank":"МС","status":"OK","place":6,"time":1951},
+{"name":"Емельянчик Владимир","year":1994,"team":"Нижегородская област","bib":"20","rank":"МС","status":"OK","place":7,"time":1960},
+{"name":"Корнев Андрей","year":1986,"team":"Москва","bib":"28","rank":"МС","status":"OK","place":8,"time":2010},
+{"name":"Панов Иван","year":1994,"team":"Москва","bib":"25","rank":"МС","status":"OK","place":9,"time":2059},
+{"name":"Гладилин Дмитрий","year":1986,"team":"Москва","bib":"18","rank":"КМС","status":"OK","place":10,"time":2072},
+{"name":"Журкин Максим","year":1971,"team":"Москва","bib":"19","rank":"ЗМС","status":"OK","place":11,"time":2118},
+{"name":"Корчагин Виктор","year":1967,"team":"Москва","bib":"16","rank":"ЗМС","status":"OK","place":12,"time":2125},
+{"name":"Кармышов Вадим","year":1996,"team":"Владимирская область","bib":"17","rank":"КМС","status":"OK","place":13,"time":2175},
+{"name":"Логвинчук Евгений","year":1992,"team":"Санкт-Петербург","bib":"26","rank":"МС","status":"OK","place":14,"time":2183},
+{"name":"Капитонов Максим","year":1986,"team":"Москва","bib":"178","rank":"МС","status":"OK","place":15,"time":2188},
+{"name":"Сухов Артём","year":1987,"team":"Москва","bib":"15","rank":"МС","status":"OK","place":16,"time":2250},
+{"name":"Касаткин Дмитрий","year":1984,"team":"Нижегородская област","bib":"14","rank":"КМС","status":"OK","place":17,"time":2308},
+{"name":"Белов Сергей","year":1978,"team":"Санкт-Петербург","bib":"3","rank":"КМС","status":"OK","place":18,"time":2331},
+{"name":"Будкин Алексей","year":1983,"team":"Санкт-Петербург","bib":"10","rank":"МС","status":"OK","place":19,"time":2364},
+{"name":"Шевелёв Александр","year":1985,"team":"Нижегородская област","bib":"12","rank":"МС","status":"OK","place":20,"time":2427},
+{"name":"Митерёв Егор","year":1987,"team":"Москва","bib":"7","rank":"МС","status":"OK","place":21,"time":2479},
+{"name":"Суслов Роман","year":1983,"team":"Владимирская область","bib":"183","rank":"I","status":"OK","place":22,"time":2507},
+{"name":"Апатенков Сергей","year":1980,"team":"Санкт-Петербург","bib":"5","rank":"МС","status":"OK","place":23,"time":2580},
+{"name":"Дементьев Павел","year":1984,"team":"Санкт-Петербург","bib":"1","rank":"I","status":"OK","place":24,"time":2616},
+{"name":"Тарасов Денис","year":1989,"team":"Московская область","bib":"182","rank":"КМС","status":"OK","place":25,"time":2641},
+{"name":"Коробов Александр","year":1974,"team":"Москва","bib":"13","rank":"I","status":"OK","place":26,"time":2691},
+{"name":"Елфимов Борис","year":1961,"team":"Москва","bib":"11","rank":"КМС","status":"OK","place":27,"time":2815},
+{"name":"Прохоров Юрий","year":1990,"team":"Санкт-Петербург","bib":"8","rank":"КМС","status":"OK","place":28,"time":3344},
+{"name":"Юрчиков Алексей","year":1965,"team":"Москва","bib":"2","rank":"I","status":"MP"},
+{"name":"Голованов Пётр","year":1996,"team":"Москва","bib":"9","rank":"КМС","status":"MP"}
+]},
+{"name":"ЖЕНЩИНЫ","results":[
+{"name":"Свирь Анастасия","year":1990,"team":"Московская область","bib":"93","rank":"МСМК","status":"OK","place":2,"time":1772},
+{"name":"Поверина Светлана","year":1993,"team":"Москва","bib":"95","rank":"МСМК","status":"OK","place":3,"time":1884},
+{"name":"Большова Анастасия","year":1991,"team":"Москва","bib":"91","rank":"МСМК","status":"OK","place":4,"time":1901},
+{"name":"Репина Татьяна","year":1991,"team":"Москва","bib":"88","rank":"ЗМС","status":"OK","place":5,"time":1952},
+{"name":"Димова Александра","year":1996,"team":"Новосибирская област","bib":"94","rank":"МС","status":"OK","place":6,"time":1962},
+{"name":"Черных Ксения","year":1971,"team":"Москва","bib":"87","rank":"ЗМС","status":"OK","place":7,"time":1971},
+{"name":"Салихова Диана","year":1984,"team":"Санкт-Петербург","bib":"92","rank":"КМС","status":"OK","place":8,"time":1980},
+{"name":"Трифиленкова Анастасия","year":1995,"team":"Москва","bib":"184","rank":"МС","status":"OK","place":9,"time":2001},
+{"name":"Немченко Елена","year":1981,"team":"Московская область","bib":"90","rank":"МС","status":"OK","place":10,"time":2177},
+{"name":"Прасолова Мария","year":1985,"team":"Новосибирская област","bib":"96","rank":"МС","status":"OK","place":11,"time":2193},
+{"name":"Исхакова Марина","year":1978,"team":"Калужская область","bib":"181","rank":"МС","status":"OK","place":12,"time":2197},
+{"name":"Бурнаева Анна","year":1989,"team":"Москва","bib":"83","rank":"III","status":"OK","place":13,"time":2408},
+{"name":"Гладилина Анна","year":1985,"team":"Москва","bib":"85","rank":"КМС","status":"OK","place":14,"time":2816},
+{"name":"Митерева Галина","year":1962,"team":"Москва","bib":"84","rank":"I","status":"OK","place":15,"time":3259},
+{"name":"Прохорова Екатерина","year":1991,"team":"Санкт-Петербург","bib":"86","rank":"МС","status":"MP"}
+]}
+]}
+]
+}

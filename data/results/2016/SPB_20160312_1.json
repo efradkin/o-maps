@@ -5,7 +5,7 @@
 "date":"2016-03-12",
 "name":"Кубок Белых Ночей 2015/16, 8 этап",
 "split":[
-{"date":"2016-03-12","source":"http://o-site.spb.ru/_races/151107wn/160312_split.htm","local":"o-site.spb.ru/_races/151107wn/160312_split.htm","date_from":"запись","sha256":"c366375f35bc5c8e","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС ЖС ЖС-рельеф МD ЖD МА",
+{"date":"2016-03-12","source":"http://o-site.spb.ru/_races/151107wn/160312_split.htm","local":"o-site.spb.ru/_races/151107wn/160312_split.htm","date_from":"запись","sha256":"c366375f35bc5c8e","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС ЖС ЖС-рельеф МD ЖD МА",
 "classes":[
 {"name":"МА","controls":[45,39,36,40,34,41,42,43,46,47,48,49,52,50,51,33,32,35,44,37,100],"results":[
 {"last":"ЖИТУХИН","first":"ДМИТРИЙ","team":"NORD WEST","bib":"131","status":"OK","place":1,"time":3514,"splits":[87,217,394,585,755,867,1029,1189,1374,1635,1940,2006,2102,2258,2495,2658,2809,3047,3262,3388,3497]},
@@ -157,7 +157,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-03-12","source":"http://o-site.spb.ru/_races/151107wn/160312_res.htm","local":"o-site.spb.ru/_races/151107wn/160312_res.htm","date_from":"запись","sha256":"fa7ba6e016e29779","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС ЖС ЖС-рельеф МD ЖD МА",
+{"date":"2016-03-12","source":"http://o-site.spb.ru/_races/151107wn/160312_res.htm","local":"o-site.spb.ru/_races/151107wn/160312_res.htm","date_from":"запись","sha256":"fa7ba6e016e29779","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МА-рельеф ЖА ЖА-рельеф МВ МВ-рельеф ЖВ ЖВ-рельеф МС ЖС ЖС-рельеф МD ЖD МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЖИТУХИН","first":"ДМИТРИЙ","team":"NORD WEST","bib":"131","status":"OK","place":1,"time":3514},

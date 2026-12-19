@@ -5,7 +5,7 @@
 "date":"2016-11-26",
 "name":"День Матери",
 "split":[
-{"date":"2016-11-26","source":"https://o-site.spb.ru/_races/161126/161126_split.htm","local":"o-site.spb.ru/_races/161126/161126_split.htm","date_from":"запись","sha256":"1ac9577d37879ada","parser":"sfr","converter":3,"software":"SFR","title":"День Матери . Заданное направление, 26.11.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-11-26","source":"https://o-site.spb.ru/_races/161126/161126_split.htm","local":"o-site.spb.ru/_races/161126/161126_split.htm","date_from":"запись","sha256":"1ac9577d37879ada","parser":"sfr","converter":4,"software":"SFR","title":"День Матери . Заданное направление, 26.11.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[35,47,32,40,42,37,44,39],"results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","team":"ГБОУ лицей 150","bib":"59","status":"OK","place":1,"time":353,"splits":[39,72,107,156,221,262,286,331]},

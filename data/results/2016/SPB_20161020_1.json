@@ -5,7 +5,7 @@
 "date":"2016-10-20",
 "name":"Открытое первенство ЦДЮТТ ОХТА",
 "split":[
-{"date":"2016-10-20","source":"https://o-site.spb.ru/_races/161020/161020_split.htm","local":"o-site.spb.ru/_races/161020/161020_split.htm","date_from":"запись","sha256":"d0d6d9a8045a75eb","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень. Городской спринт, 20.10.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-10-20","source":"https://o-site.spb.ru/_races/161020/161020_split.htm","local":"o-site.spb.ru/_races/161020/161020_split.htm","date_from":"запись","sha256":"d0d6d9a8045a75eb","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень. Городской спринт, 20.10.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"1 К(9-11КЛ)","controls":[31,36,37,38,42,40,41,33,32,34,35],"results":[
 {"last":"ГЛУХОВ","first":"МАКСИМ","team":"ГОУ СОШ №664","bib":"294","status":"OK","place":1,"time":302,"splits":[6,43,71,95,114,158,175,202,226,255,282]},
@@ -199,7 +199,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-10-20","source":"https://o-site.spb.ru/_races/161020/161020_res.htm","local":"o-site.spb.ru/_races/161020/161020_res.htm","date_from":"запись","sha256":"a0fa9e0edda6b15e","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень. Городской спринт, 20.10.2016. Протокол результатов.",
+{"date":"2016-10-20","source":"https://o-site.spb.ru/_races/161020/161020_res.htm","local":"o-site.spb.ru/_races/161020/161020_res.htm","date_from":"запись","sha256":"a0fa9e0edda6b15e","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень. Городской спринт, 20.10.2016. Протокол результатов.",
 "classes":[
 {"name":"1 К(9-11КЛ)","results":[
 {"last":"ГЛУХОВ","first":"МАКСИМ","team":"ГОУ СОШ №664","bib":"294","status":"OK","place":1,"time":302},

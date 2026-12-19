@@ -5,7 +5,7 @@
 "date":"2016-10-30",
 "name":"6 этап Кубка Всеволожского района по рогейну",
 "split":[
-{"date":"2016-10-30","source":"https://o-site.spb.ru/_races/160910_rogain/161030_split.htm","local":"o-site.spb.ru/_races/160910_rogain/161030_split.htm","date_from":"запись","sha256":"38caf655d9d78f56","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Всеволожского района по рогейну (6 этап). п.Гарболово, 30.10.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-10-30","source":"https://o-site.spb.ru/_races/160910_rogain/161030_split.htm","local":"o-site.spb.ru/_races/160910_rogain/161030_split.htm","date_from":"запись","sha256":"38caf655d9d78f56","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Всеволожского района по рогейну (6 этап). п.Гарболово, 30.10.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж","results":[
 {"last":"Пономарева","first":"Вера","team":"ПЕДАЛЬКИ","bib":"27","status":"OK","place":1,"time":14071,"punches":[[31,242],[33,508],[51,1108],[52,1644],[67,2167],[48,3096],[47,3534],[53,3891],[72,4399],[54,4786],[43,5470],[73,5834],[49,6241],[63,6950],[75,7768],[57,8016],[74,8700],[76,9422],[55,9955],[64,10818],[36,11374],[91,11854],[46,12525],[42,12180],[35,13525]],"invalid":"накопленные времена убывают"},
@@ -87,7 +87,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-10-30","source":"https://o-site.spb.ru/_races/160910_rogain/161030_res.htm","local":"o-site.spb.ru/_races/160910_rogain/161030_res.htm","date_from":"запись","sha256":"10ed17fb8db87287","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Всеволожского района по рогейну (6 этап). п.Гарболово, 30.10.2016. Протокол результатов.",
+{"date":"2016-10-30","source":"https://o-site.spb.ru/_races/160910_rogain/161030_res.htm","local":"o-site.spb.ru/_races/160910_rogain/161030_res.htm","date_from":"запись","sha256":"10ed17fb8db87287","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Всеволожского района по рогейну (6 этап). п.Гарболово, 30.10.2016. Протокол результатов.",
 "classes":[
 {"name":"Ж","results":[
 {"last":"Пономарева","first":"Вера","team":"ПЕДАЛЬКИ","bib":"27","status":"OK","place":1,"time":14071},

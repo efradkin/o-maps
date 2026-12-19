@@ -1,0 +1,55 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MAJOR_20170624_1",
+"date":"2017-06-24",
+"name":"Чемпионат России, лонг",
+"res":[
+{"date":"2017-06-24","source":"https://rufso.ru/wp-content/uploads/2017/12/ЧР-Велокросс-лонг.pdf","local":"rufso.ru/wp-content/uploads/2017/12/ЧР-Велокросс-лонг.pdf","date_from":"запись","sha256":"2468ece717d90a7d","parser":"official-pdf","converter":1,"software":"официальный протокол (Word)","title":"ЧЕМПИОНАТ РОССИИ ПО СПОРТИВНОМУ ОРИЕНТИРОВАНИЮ. ВЕЛОКРОСС – ЛОНГ (90-110 мин) 0830251811Я. 24 июня 2017г., Владимирская область, г. Ковров. Контрольное время – 300 мин.",
+"classes":[
+{"name":"МУЖЧИНЫ","results":[
+{"name":"Грицан Руслан","year":1978,"team":"Москва","bib":"29","rank":"ЗМС","status":"OK","place":1,"time":4867},
+{"name":"Глухов Валерий","year":1988,"team":"Москва","bib":"21","rank":"ЗМС","status":"OK","place":2,"time":4879},
+{"name":"Фолифоров Антон","year":1987,"team":"Владимирская область","bib":"24","rank":"ЗМС","status":"OK","place":3,"time":4932},
+{"name":"Медведев Григорий","year":1992,"team":"Москва","bib":"27","rank":"МСМК","status":"OK","place":4,"time":5024},
+{"name":"Голованов Пётр","year":1996,"team":"Москва","bib":"9","rank":"КМС","status":"OK","place":5,"time":5108},
+{"name":"Кузьмин Дмитрий","year":1981,"team":"Москва","bib":"22","rank":"МС","status":"OK","place":6,"time":5310},
+{"name":"Цветков Леонид","year":1996,"team":"Нижегородская област","bib":"23","rank":"МС","status":"OK","place":7,"time":5357},
+{"name":"Логвинчук Евгений","year":1992,"team":"Санкт-Петербург","bib":"26","rank":"МС","status":"OK","place":8,"time":5391},
+{"name":"Гладилин Дмитрий","year":1986,"team":"Москва","bib":"18","rank":"КМС","status":"OK","place":9,"time":5408},
+{"name":"Будкин Алексей","year":1983,"team":"Санкт-Петербург","bib":"10","rank":"МС","status":"OK","place":10,"time":5527},
+{"name":"Корнев Андрей","year":1986,"team":"Москва","bib":"28","rank":"МС","status":"OK","place":11,"time":5552},
+{"name":"Емельянчик Владимир","year":1994,"team":"Нижегородская област","bib":"20","rank":"МС","status":"OK","place":12,"time":5584},
+{"name":"Цаун Сергей","year":1985,"team":"Москва","bib":"6","rank":"МС","status":"OK","place":13,"time":5655},
+{"name":"Панов Иван","year":1994,"team":"Москва","bib":"25","rank":"МС","status":"OK","place":14,"time":5679},
+{"name":"Дементьев Павел","year":1984,"team":"Санкт-Петербург","bib":"1","rank":"I","status":"OK","place":15,"time":5748},
+{"name":"Белов Сергей","year":1978,"team":"Санкт-Петербург","bib":"3","rank":"КМС","status":"OK","place":16,"time":5961},
+{"name":"Журкин Максим","year":1971,"team":"Москва","bib":"19","rank":"ЗМС","status":"OK","place":17,"time":6039},
+{"name":"Касаткин Дмитрий","year":1984,"team":"Нижегородская област","bib":"14","rank":"КМС","status":"OK","place":18,"time":6214},
+{"name":"Шевелёв Александр","year":1985,"team":"Нижегородская област","bib":"12","rank":"МС","status":"OK","place":19,"time":6590},
+{"name":"Апатенков Сергей","year":1980,"team":"Санкт-Петербург","bib":"5","rank":"МС","status":"OK","place":20,"time":6673},
+{"name":"Сухов Артём","year":1987,"team":"Москва","bib":"15","rank":"МС","status":"OK","place":21,"time":6685},
+{"name":"Кармышов Вадим","year":1996,"team":"Владимирская область","bib":"17","rank":"КМС","status":"OK","place":22,"time":6794},
+{"name":"Елфимов Борис","year":1961,"team":"Москва","bib":"11","rank":"КМС","status":"OK","place":24,"time":7226},
+{"name":"Прохоров Юрий","year":1990,"team":"Санкт-Петербург","bib":"8","rank":"КМС","status":"OK","place":25,"time":8313}
+]},
+{"name":"ЖЕНЩИНЫ","results":[
+{"name":"Большова Анастасия","year":1991,"team":"Москва","bib":"91","rank":"МСМК","status":"OK","place":2,"time":5065},
+{"name":"Поверина Светлана","year":1993,"team":"Москва","bib":"95","rank":"МСМК","status":"OK","place":3,"time":5223},
+{"name":"Свирь Анастасия","year":1990,"team":"Московская область","bib":"93","rank":"МСМК","status":"OK","place":4,"time":5270},
+{"name":"Черных Ксения","year":1971,"team":"Москва","bib":"87","rank":"ЗМС","status":"OK","place":5,"time":5474},
+{"name":"Трифиленкова Анастасия","year":1995,"team":"Москва","bib":"184","rank":"МС","status":"OK","place":6,"time":5477},
+{"name":"Исхакова Марина","year":1978,"team":"Калужская область","bib":"181","rank":"МС","status":"OK","place":7,"time":5479},
+{"name":"Димова Александра","year":1996,"team":"Новосибирская област","bib":"94","rank":"МС","status":"OK","place":8,"time":5570},
+{"name":"Репина Татьяна","year":1991,"team":"Москва","bib":"88","rank":"ЗМС","status":"OK","place":9,"time":5743},
+{"name":"Салихова Диана","year":1984,"team":"Санкт-Петербург","bib":"92","rank":"КМС","status":"OK","place":10,"time":5811},
+{"name":"Прасолова Мария","year":1985,"team":"Новосибирская област","bib":"96","rank":"МС","status":"OK","place":11,"time":5889},
+{"name":"Бурнаева Анна","year":1989,"team":"Москва","bib":"83","rank":"III","status":"OK","place":12,"time":6786},
+{"name":"Прохорова Екатерина","year":1991,"team":"Санкт-Петербург","bib":"86","rank":"МС","status":"OK","place":13,"time":7778},
+{"name":"Гладилина Анна","year":1985,"team":"Москва","bib":"85","rank":"КМС","status":"OK","place":14,"time":8004},
+{"name":"Немченко Елена","year":1981,"team":"Московская область","bib":"90","rank":"МС","status":"OK","place":15,"time":8011},
+{"name":"Митерева Галина","year":1962,"team":"Москва","bib":"84","rank":"I","status":"MP"}
+]}
+]}
+]
+}

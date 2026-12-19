@@ -5,7 +5,7 @@
 "date":"2017-07-23",
 "name":"Перспектива, 2 этап",
 "res":[
-{"date":"2017-07-23","source":"https://o-site.spb.ru/_races/170723/170723_res.htm","local":"o-site.spb.ru/_races/170723/170723_res.htm","date_from":"запись","sha256":"02e71f2a5844bba2","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива 2017. 2й этап,выбор, 23.07.2017. Протокол результатов.",
+{"date":"2017-07-23","source":"https://o-site.spb.ru/_races/170723/170723_res.htm","local":"o-site.spb.ru/_races/170723/170723_res.htm","date_from":"запись","sha256":"02e71f2a5844bba2","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива 2017. 2й этап,выбор, 23.07.2017. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ИВАНОВ","first":"КИРИЛЛ","year":2006,"team":"КАЛИНКА ИВС","bib":"128","rank":"1ю","status":"OK","place":1,"time":2024},

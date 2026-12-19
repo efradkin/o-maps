@@ -5,7 +5,7 @@
 "date":"2017-12-09",
 "name":"Кубок Белых Ночей 2017/18, 6 этап",
 "split":[
-{"date":"2017-12-09","source":"http://o-site.spb.ru/_races/2018WN/171209_split.htm","local":"o-site.spb.ru/_races/2018WN/171209_split.htm","date_from":"запись","sha256":"73338aac4d8fdec4","parser":"sfr","converter":3,"software":"SFR","title":"6 этап Кубка Белых Ночей. Классика , 09.12.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-12-09","source":"http://o-site.spb.ru/_races/2018WN/171209_split.htm","local":"o-site.spb.ru/_races/2018WN/171209_split.htm","date_from":"запись","sha256":"73338aac4d8fdec4","parser":"sfr","converter":4,"software":"SFR","title":"6 этап Кубка Белых Ночей. Классика , 09.12.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[57,32,36,35,44,34,43,50,41,33,40,38,53,31,39,45,46,40,48,54,42,51,41,49,56,55,47,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"214","status":"OK","place":1,"time":2655,"splits":[61,162,279,387,500,660,718,788,869,976,1039,1142,1221,1379,1421,1513,1576,1692,1775,1817,1897,1990,2098,2226,2306,2376,2612,2638]},
@@ -156,7 +156,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-12-09","source":"http://o-site.spb.ru/_races/2018WN/171209_res.htm","local":"o-site.spb.ru/_races/2018WN/171209_res.htm","date_from":"запись","sha256":"1f617a92e7fe8140","parser":"sfr","converter":3,"software":"SFR","title":"6 этап Кубка Белых Ночей. Классика , 09.12.2017. Протокол результатов.",
+{"date":"2017-12-09","source":"http://o-site.spb.ru/_races/2018WN/171209_res.htm","local":"o-site.spb.ru/_races/2018WN/171209_res.htm","date_from":"запись","sha256":"1f617a92e7fe8140","parser":"sfr","converter":4,"software":"SFR","title":"6 этап Кубка Белых Ночей. Классика , 09.12.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"214","status":"OK","place":1,"time":2655},

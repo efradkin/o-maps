@@ -5,7 +5,7 @@
 "date":"2016-05-29",
 "name":"58-й летний Чемпионат и Первенство СПб, лонг",
 "split":[
-{"date":"2016-05-29","source":"https://o-site.spb.ru/_races/160529/160529_split.htm","local":"o-site.spb.ru/_races/160529/160529_split.htm","date_from":"запись","sha256":"7371544f3e7173ce","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс, 29.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-29","source":"https://o-site.spb.ru/_races/160529/160529_split.htm","local":"o-site.spb.ru/_races/160529/160529_split.htm","date_from":"запись","sha256":"7371544f3e7173ce","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс, 29.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо11","controls":[71,72,73,74,75,76,77,100],"results":[
 {"last":"ПАВЛОВСКИЙ","first":"ГЛЕБ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"107","status":"OK","place":1,"time":1461,"splits":[102,377,415,843,909,1080,1291,1428]},

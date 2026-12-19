@@ -5,7 +5,7 @@
 "date":"2017-02-13",
 "name":"ТМ в Зеркальном",
 "res":[
-{"date":"2017-02-13","source":"https://o-site.spb.ru/_races/170203-13/170212_res.htm","local":"o-site.spb.ru/_races/170203-13/170212_res.htm","date_from":"запись","sha256":"45cf282a7045e713","parser":"sfr","converter":3,"software":"SFR","title":"Парковый СПРИТ. кросс-спринт, 12.02.2017. Протокол результатов.",
+{"date":"2017-02-13","source":"https://o-site.spb.ru/_races/170203-13/170212_res.htm","local":"o-site.spb.ru/_races/170203-13/170212_res.htm","date_from":"запись","sha256":"45cf282a7045e713","parser":"sfr","converter":4,"software":"SFR","title":"Парковый СПРИТ. кросс-спринт, 12.02.2017. Протокол результатов.",
 "classes":[
 {"name":"М9","results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","year":2008,"team":"ДДТ Пушкинского р-на","bib":"440","rank":"2ю","status":"OK","place":1,"time":423},

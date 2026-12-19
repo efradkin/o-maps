@@ -6,7 +6,7 @@
 "endDate":"2017-09-25",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2017-09-23","source":"https://o-site.spb.ru/_races/170922-25/170923_split.htm","local":"o-site.spb.ru/_races/170922-25/170923_split.htm","date_from":"имя файла","sha256":"cb666d18bcffd275","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. Кросс-выбор, 23.09.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-09-23","source":"https://o-site.spb.ru/_races/170922-25/170923_split.htm","local":"o-site.spb.ru/_races/170922-25/170923_split.htm","date_from":"имя файла","sha256":"cb666d18bcffd275","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-выбор, 23.09.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"КОЛТУНОВА","first":"АНАСТАСИЯ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"110","status":"OK","place":1,"time":879,"punches":[[31,91],[41,260],[35,353],[44,496],[42,743],[100,856]]},
@@ -236,7 +236,7 @@
 {"last":"ЕРШОВ","first":"НИКОЛАЙ","team":"КАЛИНИНСКАЯ ДЮСШ","bib":"325","status":"OK","place":13,"time":5934,"punches":[[31,503],[37,716],[41,921],[39,1891],[34,2050],[32,2877],[36,3062],[40,3289],[35,4150],[42,4843]]}
 ]}
 ]},
-{"date":"2017-09-25","source":"https://o-site.spb.ru/_races/170922-25/170925_split.htm","local":"o-site.spb.ru/_races/170922-25/170925_split.htm","date_from":"имя файла","sha256":"1cb1f5219eb46a60","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном 2017 . Кросс-спринт, 25.09.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-09-25","source":"https://o-site.spb.ru/_races/170922-25/170925_split.htm","local":"o-site.spb.ru/_races/170922-25/170925_split.htm","date_from":"имя файла","sha256":"1cb1f5219eb46a60","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном 2017 . Кросс-спринт, 25.09.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М8","controls":[37,32,33,34,35,100],"results":[
 {"last":"ГУЛАКОВ","first":"МИХАИЛ","team":"СДЮСШОР Экран- Белов","bib":"217","status":"OK","place":1,"time":924,"splits":[119,223,402,549,740,916]},
@@ -466,7 +466,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-09-25","source":"https://o-site.spb.ru/_races/170922-25/170925_res.htm","local":"o-site.spb.ru/_races/170922-25/170925_res.htm","date_from":"имя файла","sha256":"5480624acaa5d7d9","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном 2017 . Кросс-спринт, 25.09.2017. Протокол результатов.",
+{"date":"2017-09-25","source":"https://o-site.spb.ru/_races/170922-25/170925_res.htm","local":"o-site.spb.ru/_races/170922-25/170925_res.htm","date_from":"имя файла","sha256":"5480624acaa5d7d9","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном 2017 . Кросс-спринт, 25.09.2017. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"ГУЛАКОВ","first":"МИХАИЛ","year":2009,"team":"СДЮСШОР Экран- Белов","bib":"217","rank":"3ю","status":"OK","place":1,"time":924},

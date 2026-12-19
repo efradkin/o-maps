@@ -5,7 +5,7 @@
 "date":"2016-04-16",
 "name":"Яркий Кубок 2016, 1 этап",
 "split":[
-{"date":"2016-04-16","source":"http://www.o-site.spb.ru/_races/2016YC/160416_split.htm","local":"o-site.spb.ru/_races/2016YC/160416_split.htm","date_from":"запись","sha256":"81b0017cc137699f","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 2016. 1 этап, 16.04.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-04-16","source":"http://www.o-site.spb.ru/_races/2016YC/160416_split.htm","local":"o-site.spb.ru/_races/2016YC/160416_split.htm","date_from":"запись","sha256":"81b0017cc137699f","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок - 2016. 1 этап, 16.04.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,35,36,34,100],"results":[
 {"last":"Колтунова","first":"Анастасия","team":"БалтийскийБерег-Ф","bib":"417","rank":"2ю","status":"OK","place":1,"time":1772,"splits":[102,533,881,1048,1390,1625,1768]}

@@ -5,7 +5,7 @@
 "date":"2017-04-29",
 "name":"Weekly Orient",
 "split":[
-{"date":"2017-04-29","source":"https://o-site.spb.ru/_races/170429_WOr/170429_split.htm","local":"o-site.spb.ru/_races/170429_WOr/170429_split.htm","date_from":"запись","sha256":"be55bec75225dae1","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient 1 этап. классика, 12:42:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф МА",
+{"date":"2017-04-29","source":"https://o-site.spb.ru/_races/170429_WOr/170429_split.htm","local":"o-site.spb.ru/_races/170429_WOr/170429_split.htm","date_from":"запись","sha256":"be55bec75225dae1","parser":"sfr","converter":4,"software":"SFR","title":"Weekly Orient 1 этап. классика, 12:42:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,49,50,34,35,51,36,37,38,39,40,41,42,43,44,45,46,47,48,100],"results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"243","status":"OK","place":1,"time":3311,"splits":[152,257,419,548,653,845,931,1113,1202,1282,1435,1646,1924,2012,2246,2383,2561,2811,2913,3058,3201,3291]},
@@ -147,7 +147,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-04-29","source":"https://o-site.spb.ru/_races/170429_WOr/170429_res.htm","local":"o-site.spb.ru/_races/170429_WOr/170429_res.htm","date_from":"запись","sha256":"507c9a545850bac7","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient 1 этап. классика, 12:42:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф МА",
+{"date":"2017-04-29","source":"https://o-site.spb.ru/_races/170429_WOr/170429_res.htm","local":"o-site.spb.ru/_races/170429_WOr/170429_res.htm","date_from":"запись","sha256":"507c9a545850bac7","parser":"sfr","converter":4,"software":"SFR","title":"Weekly Orient 1 этап. классика, 12:42:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"СОМОВ","first":"НИКИТА","team":"КУЗЬМОЛОВО","bib":"243","status":"OK","place":1,"time":3311},

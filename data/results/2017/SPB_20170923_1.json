@@ -5,7 +5,7 @@
 "date":"2017-09-23",
 "name":"П-во Красногвардейского р-на",
 "split":[
-{"date":"2017-09-23","source":"https://o-site.spb.ru/_races/170923/170923_split.htm","local":"o-site.spb.ru/_races/170923/170923_split.htm","date_from":"запись","sha256":"2013134adbf85f46","parser":"sfr","converter":3,"software":"SFR","title":"Первенство Красногвардейского р-на СПб. Кросс - спринт, 23.09.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-09-23","source":"https://o-site.spb.ru/_races/170923/170923_split.htm","local":"o-site.spb.ru/_races/170923/170923_split.htm","date_from":"запись","sha256":"2013134adbf85f46","parser":"sfr","converter":4,"software":"SFR","title":"Первенство Красногвардейского р-на СПб. Кросс - спринт, 23.09.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,34,37,39,42,43,41,46],"results":[
 {"last":"ВАРЕЖНИКОВ","first":"ЕГОР","team":"КСО Nord West","bib":"297","status":"OK","place":1,"time":535,"splits":[75,119,205,298,327,390,472,521]},

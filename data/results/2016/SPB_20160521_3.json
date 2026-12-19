@@ -6,7 +6,7 @@
 "endDate":"2016-05-22",
 "name":"TrailAdventure + Ночной Рогейн",
 "split":[
-{"date":"2016-05-21","source":"https://o-site.spb.ru/_races/160423/TA210516_split.htm","local":"o-site.spb.ru/_races/160423/TA210516_split.htm","date_from":"имя файла","sha256":"a641cec1d65fefc7","parser":"sfr","converter":3,"software":"SFR","title":"TA, 21-22.05.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-05-21","source":"https://o-site.spb.ru/_races/160423/TA210516_split.htm","local":"o-site.spb.ru/_races/160423/TA210516_split.htm","date_from":"имя файла","sha256":"a641cec1d65fefc7","parser":"sfr","converter":4,"software":"SFR","title":"TA, 21-22.05.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M21","results":[
 {"last":"Золотых","first":"Андрей","team":"GoldTeam","bib":"7","status":"OK","place":1,"time":15489,"punches":[[31,468],[32,780],[34,1349],[43,2158],[45,2791],[53,3342],[60,3806],[38,4156],[39,4556],[55,4960],[36,5340],[52,5779],[46,6236],[61,6980],[63,7656],[44,8132],[47,8484],[54,9004],[56,9590],[37,10151],[62,10753],[51,11533],[50,12050],[40,12623],[41,13053],[42,13671],[35,14248],[33,14926]]},
@@ -94,7 +94,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-05-21","source":"https://o-site.spb.ru/_races/160423/TA210516_res.htm","local":"o-site.spb.ru/_races/160423/TA210516_res.htm","date_from":"имя файла","sha256":"21d29522444ecf74","parser":"sfr","converter":3,"software":"SFR","title":"TA 21-22.05.2016. Протокол результатов.",
+{"date":"2016-05-21","source":"https://o-site.spb.ru/_races/160423/TA210516_res.htm","local":"o-site.spb.ru/_races/160423/TA210516_res.htm","date_from":"имя файла","sha256":"21d29522444ecf74","parser":"sfr","converter":4,"software":"SFR","title":"TA 21-22.05.2016. Протокол результатов.",
 "classes":[
 {"name":"M21","results":[
 {"last":"Золотых","first":"Андрей","team":"GoldTeam","bib":"7","status":"OK","place":1,"time":15489},

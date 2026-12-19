@@ -5,7 +5,7 @@
 "date":"2017-12-17",
 "name":"Снежная тропа, 4 этап",
 "split":[
-{"date":"2017-12-17","source":"https://o-site.spb.ru/_races/171217/171217_split.htm","local":"o-site.spb.ru/_races/171217/171217_split.htm","date_from":"запись","sha256":"ac9905f710274765","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа 2017 финал. Кросс-классика, 17.12.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-12-17","source":"https://o-site.spb.ru/_races/171217/171217_split.htm","local":"o-site.spb.ru/_races/171217/171217_split.htm","date_from":"запись","sha256":"ac9905f710274765","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа 2017 финал. Кросс-классика, 17.12.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[51,53,54,57,55,41,100],"results":[
 {"last":"КОРЫХАЛОВ","first":"ЕГОР","team":"039 КАЛИНКА ИВС","bib":"501","status":"OK","place":1,"time":777,"splits":[115,245,361,524,558,641,759]},

@@ -5,7 +5,7 @@
 "date":"2017-09-02",
 "name":"Яркий Кубок 2017, 7 этап",
 "split":[
-{"date":"2017-09-02","source":"http://www.o-site.spb.ru/_races/2017YC/170902_split.htm","local":"o-site.spb.ru/_races/2017YC/170902_split.htm","date_from":"запись","sha256":"6aac6b48a098e6f6","parser":"sfr","converter":3,"software":"SFR","title":"ЯркийКубок. 7этап, 02.09.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-09-02","source":"http://www.o-site.spb.ru/_races/2017YC/170902_split.htm","local":"o-site.spb.ru/_races/2017YC/170902_split.htm","date_from":"запись","sha256":"6aac6b48a098e6f6","parser":"sfr","converter":4,"software":"SFR","title":"ЯркийКубок. 7этап, 02.09.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"Юсупова","first":"Анастасия","year":2007,"team":"Кузьмолово","bib":"198","rank":"1ю","status":"OK","place":1,"time":1112,"splits":[144,481,656,756,888,954,1086]},

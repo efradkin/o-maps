@@ -6,7 +6,7 @@
 "endDate":"2016-07-10",
 "name":"Летнее первенство клуба Белые Ночи",
 "split":[
-{"date":"2016-07-09","source":"https://o-site.spb.ru/_races/16071011/160709_split.htm","local":"o-site.spb.ru/_races/16071011/160709_split.htm","date_from":"имя файла","sha256":"6468aa00b1536b6a","parser":"sfr","converter":3,"software":"SFR","title":"Летнее Первенство Белых Ночей. классика, 09.07.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-07-09","source":"https://o-site.spb.ru/_races/16071011/160709_split.htm","local":"o-site.spb.ru/_races/16071011/160709_split.htm","date_from":"имя файла","sha256":"6468aa00b1536b6a","parser":"sfr","converter":4,"software":"SFR","title":"Летнее Первенство Белых Ночей. классика, 09.07.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"МАЛХАСЬЯН","first":"АРСЕН","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"78","status":"OK","place":1,"time":1383,"splits":[106,224,561,696,908,1244,1363]},
@@ -271,7 +271,7 @@
 {"last":"ЕГОРОВА","first":"ТАТЬЯНА","team":"СЕВЕРНЫЙ ВЕТЕР","bib":"317","status":"OK","place":1,"time":3487,"splits":[994,1357,1787,1996,2367,3076,3209,3421]}
 ]}
 ]},
-{"date":"2016-07-10","source":"https://o-site.spb.ru/_races/16071011/160710_split.htm","local":"o-site.spb.ru/_races/16071011/160710_split.htm","date_from":"имя файла","sha256":"55235656bbeb4cbf","parser":"sfr","converter":3,"software":"SFR","title":"Летнее Первенство Белых Ночей. классика, 10.07.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-07-10","source":"https://o-site.spb.ru/_races/16071011/160710_split.htm","local":"o-site.spb.ru/_races/16071011/160710_split.htm","date_from":"имя файла","sha256":"55235656bbeb4cbf","parser":"sfr","converter":4,"software":"SFR","title":"Летнее Первенство Белых Ночей. классика, 10.07.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,37,34,35,36,100],"results":[
 {"last":"МАЛХАСЬЯН","first":"АРСЕН","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"78","status":"OK","place":1,"time":1309,"splits":[166,365,426,590,724,893,1160,1295]},
@@ -534,7 +534,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-07-09","source":"https://o-site.spb.ru/_races/16071011/160709_res.htm","local":"o-site.spb.ru/_races/16071011/160709_res.htm","date_from":"имя файла","sha256":"836d76e92c0b7fcb","parser":"sfr","converter":3,"software":"SFR","title":"Летнее Первенство Белых Ночей. классика, 09.07.2016. Протокол результатов.",
+{"date":"2016-07-09","source":"https://o-site.spb.ru/_races/16071011/160709_res.htm","local":"o-site.spb.ru/_races/16071011/160709_res.htm","date_from":"имя файла","sha256":"836d76e92c0b7fcb","parser":"sfr","converter":4,"software":"SFR","title":"Летнее Первенство Белых Ночей. классика, 09.07.2016. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"МАЛХАСЬЯН","first":"АРСЕН","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"78","status":"OK","place":1,"time":1383},

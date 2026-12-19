@@ -5,7 +5,7 @@
 "date":"2016-11-06",
 "name":"Соревнования в память о 7 ноября. Открытое первенство Всеволожского района",
 "split":[
-{"date":"2016-11-06","source":"https://o-site.spb.ru/_races/161106/161106_split.htm","local":"o-site.spb.ru/_races/161106/161106_split.htm","date_from":"запись","sha256":"c9b76e3ca45832e7","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования в память о 7 ноября. г.Всеволожск, п.Орово, 06.11.2016. Протокол результатов (промежуточные времена).",
+{"date":"2016-11-06","source":"https://o-site.spb.ru/_races/161106/161106_split.htm","local":"o-site.spb.ru/_races/161106/161106_split.htm","date_from":"запись","sha256":"c9b76e3ca45832e7","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования в память о 7 ноября. г.Всеволожск, п.Орово, 06.11.2016. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A-men","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,100],"results":[
 {"last":"Паляков","first":"Дмитрий","bib":"16","status":"OK","place":1,"time":2008,"splits":[67,164,265,373,597,721,873,982,1205,1276,1432,1158,1681,1787,1999],"invalid":"накопленные времена убывают"},
@@ -110,7 +110,7 @@
 ]}
 ],
 "res":[
-{"date":"2016-11-06","source":"https://o-site.spb.ru/_races/161106/161106_res.htm","local":"o-site.spb.ru/_races/161106/161106_res.htm","date_from":"запись","sha256":"88ae4c4dc194f11d","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования в память о 7 ноября. г.Всеволожск, п.Орово, 06.11.2016. Протокол результатов.",
+{"date":"2016-11-06","source":"https://o-site.spb.ru/_races/161106/161106_res.htm","local":"o-site.spb.ru/_races/161106/161106_res.htm","date_from":"запись","sha256":"88ae4c4dc194f11d","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования в память о 7 ноября. г.Всеволожск, п.Орово, 06.11.2016. Протокол результатов.",
 "classes":[
 {"name":"A-men","results":[
 {"last":"Паляков","first":"Дмитрий","bib":"16","status":"OK","place":1,"time":2008},

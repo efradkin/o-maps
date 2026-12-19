@@ -6,7 +6,7 @@
 "endDate":"2017-06-18",
 "name":"Спортивный фестиваль «Яркий Мир»",
 "split":[
-{"date":"2017-06-12","race":"170612S_split","source":"https://o-site.spb.ru/_races/17061218/170612S_split.htm","local":"o-site.spb.ru/_races/17061218/170612S_split.htm","date_from":"имя файла","sha256":"981d7cafcf576fe8","parser":"sfr","converter":3,"software":"SFR","title":"`. городской спринт, 12.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-12","race":"170612S_split","source":"https://o-site.spb.ru/_races/17061218/170612S_split.htm","local":"o-site.spb.ru/_races/17061218/170612S_split.htm","date_from":"имя файла","sha256":"981d7cafcf576fe8","parser":"sfr","converter":4,"software":"SFR","title":"`. городской спринт, 12.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж18","controls":[57,54,72,58,59,60,53,61,65,67,71,64,52,75,200],"results":[
 {"last":"Есельсон","first":"Анна","year":2000,"team":"31КП-Сестрорецк","bib":"96","rank":"кмс","status":"OK","place":1,"time":1186,"splits":[205,252,323,465,573,616,638,694,758,827,909,1063,1119,1165,1180]},
@@ -155,7 +155,7 @@
 {"last":"Карпельсон","first":"Леонид","team":"Карпельсоны","bib":"169","status":"OK","place":1,"time":600,"splits":[63,110,162,239,342,396,459,487,516,579,594]}
 ]}
 ]},
-{"date":"2017-06-12","race":"170612V_split","source":"https://o-site.spb.ru/_races/17061218/170612V_split.htm","local":"o-site.spb.ru/_races/17061218/170612V_split.htm","date_from":"имя файла","sha256":"d55236a0f5b18f68","parser":"sfr","converter":3,"software":"SFR","title":"Ч-т и П-во ЛО по Велоориентированию. гонка, 12.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-12","race":"170612V_split","source":"https://o-site.spb.ru/_races/17061218/170612V_split.htm","local":"o-site.spb.ru/_races/17061218/170612V_split.htm","date_from":"имя файла","sha256":"d55236a0f5b18f68","parser":"sfr","converter":4,"software":"SFR","title":"Ч-т и П-во ЛО по Велоориентированию. гонка, 12.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ВК","controls":[44,32,45,39,41,40,43,46,200],"results":[
 {"last":"Макаров","first":"Дмитрий","year":1987,"team":"ВелоОхта","bib":"81","status":"OK","place":1,"time":3145,"splits":[588,918,1212,1509,1917,2152,2826,3010,3117]},
@@ -236,7 +236,7 @@
 {"last":"Прохоров","first":"Юрий","year":1990,"team":"Лично","bib":"15","rank":"кмс","status":"OK","place":13,"time":5421,"splits":[404,518,835,1042,1243,1999,2606,2873,3420,3925,4479,4757,4992,5150,5399]}
 ]}
 ]},
-{"date":"2017-06-13","source":"https://o-site.spb.ru/_races/17061218/170613_split.htm","local":"o-site.spb.ru/_races/17061218/170613_split.htm","date_from":"имя файла","sha256":"56096e302a39ae68","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. 1 день, 13.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-13","source":"https://o-site.spb.ru/_races/17061218/170613_split.htm","local":"o-site.spb.ru/_races/17061218/170613_split.htm","date_from":"имя файла","sha256":"56096e302a39ae68","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. 1 день, 13.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,39,32,42,40,36,37,41,34,35,200],"results":[
 {"last":"БАРИНОВ","first":"ИЛЬЯ","year":2008,"team":"лично","bib":"756","status":"OK","place":1,"time":1999,"splits":[195,308,535,767,1059,1115,1295,1483,1592,1864,1977]},
@@ -721,7 +721,7 @@
 {"last":"ИВАХНЕНКО","first":"ЕЛИЗАВЕТА","team":"UA5A","bib":"795","status":"MP","splits":[null,899,1466,1802,2129,2241,2957,3670,4445,4642,5060]}
 ]}
 ]},
-{"date":"2017-06-14","source":"https://o-site.spb.ru/_races/17061218/170614_split.htm","local":"o-site.spb.ru/_races/17061218/170614_split.htm","date_from":"имя файла","sha256":"3e44faf669a36cab","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. 2 день, выбор, 14.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-14","source":"https://o-site.spb.ru/_races/17061218/170614_split.htm","local":"o-site.spb.ru/_races/17061218/170614_split.htm","date_from":"имя файла","sha256":"3e44faf669a36cab","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. 2 день, выбор, 14.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","results":[
 {"last":"БАРИНОВ","first":"ИЛЬЯ","year":2008,"team":"лично","bib":"756","status":"OK","place":1,"time":2535,"punches":[[42,575],[50,954],[49,1136],[34,1281],[40,1563],[41,1698],[56,1864],[39,1990],[59,2264],[200,2507]]},
@@ -1219,7 +1219,7 @@
 {"last":"СОЛЯНКО","first":"ВИКТОРИЯ","year":2002,"team":"31КП-Сестрорецк","bib":"721","status":"OK","place":17,"time":2235,"punches":[[41,1045],[200,2172]]}
 ]}
 ]},
-{"date":"2017-06-16","source":"https://o-site.spb.ru/_races/17061218/170616_split.htm","local":"o-site.spb.ru/_races/17061218/170616_split.htm","date_from":"имя файла","sha256":"91073f415d517717","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. 4 день, 16.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-16","source":"https://o-site.spb.ru/_races/17061218/170616_split.htm","local":"o-site.spb.ru/_races/17061218/170616_split.htm","date_from":"имя файла","sha256":"91073f415d517717","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. 4 день, 16.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,52,40,33,54,35,37,200],"results":[
 {"last":"Коробко","first":"Константин","team":"лично","bib":"778","status":"OK","place":1,"time":1456,"splits":[260,422,542,753,916,1066,1308,1449]},
@@ -1610,7 +1610,7 @@
 {"last":"Стрелков","first":"Кирилл","year":2001,"team":"СпортТурСПб","bib":"752","status":"MP","splits":[212,304,720,1022,1245,null,null,null,null,null,null,5049]}
 ]}
 ]},
-{"date":"2017-06-17","source":"https://o-site.spb.ru/_races/17061218/170617_split.htm","local":"o-site.spb.ru/_races/17061218/170617_split.htm","date_from":"имя файла","sha256":"185bdf0f35d9ec91","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. 5 день, 17.06.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-06-17","source":"https://o-site.spb.ru/_races/17061218/170617_split.htm","local":"o-site.spb.ru/_races/17061218/170617_split.htm","date_from":"имя файла","sha256":"185bdf0f35d9ec91","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. 5 день, 17.06.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[38,43,35,44,39,40,41,42,45,200],"results":[
 {"last":"Коротеев","first":"Семен","year":2010,"team":"ФорМуЛа_239","bib":"755","status":"OK","place":1,"time":2653,"splits":[208,590,869,946,1116,1594,1944,2319,2415,2644]},

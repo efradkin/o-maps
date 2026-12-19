@@ -5,7 +5,7 @@
 "date":"2017-10-28",
 "name":"Кубок Белых Ночей 2017/18, 2 этап",
 "split":[
-{"date":"2017-10-28","source":"http://o-site.spb.ru/_races/2018WN/171028_split.htm","local":"o-site.spb.ru/_races/2018WN/171028_split.htm","date_from":"запись","sha256":"075649e30b32c04b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 2 этап. классика, 28.10.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-10-28","source":"http://o-site.spb.ru/_races/2018WN/171028_split.htm","local":"o-site.spb.ru/_races/2018WN/171028_split.htm","date_from":"запись","sha256":"075649e30b32c04b","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 2 этап. классика, 28.10.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[54,41,53,42,55,34,33,32,31,52,37,47,48,49,50,51,45,36,40,38,39,31,35,100],"results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"286","status":"OK","place":1,"time":2713,"splits":[91,136,275,310,410,441,584,646,796,875,962,1207,1357,1437,1590,1683,1902,2037,2141,2267,2362,2533,2652,2695]},
@@ -192,7 +192,7 @@
 ]}
 ],
 "res":[
-{"date":"2017-10-28","source":"http://o-site.spb.ru/_races/2018WN/171028_res.htm","local":"o-site.spb.ru/_races/2018WN/171028_res.htm","date_from":"запись","sha256":"05aaf046a062ff3f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 2 этап. классика, 28.10.2017. Протокол результатов.",
+{"date":"2017-10-28","source":"http://o-site.spb.ru/_races/2018WN/171028_res.htm","local":"o-site.spb.ru/_races/2018WN/171028_res.htm","date_from":"запись","sha256":"05aaf046a062ff3f","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 2 этап. классика, 28.10.2017. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"286","status":"OK","place":1,"time":2713},

@@ -6,7 +6,7 @@
 "endDate":"2017-05-01",
 "name":"Первенство СДЮСШОР №2",
 "split":[
-{"date":"2017-04-30","source":"https://o-site.spb.ru/_races/170430-0501_gdtu/170430_split.htm","local":"o-site.spb.ru/_races/170430-0501_gdtu/170430_split.htm","date_from":"имя файла","sha256":"d4e71a31bbb30849","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШ ОР №2 СПБ ГДТЮ. Кросс-классика, 30.04.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-04-30","source":"https://o-site.spb.ru/_races/170430-0501_gdtu/170430_split.htm","local":"o-site.spb.ru/_races/170430-0501_gdtu/170430_split.htm","date_from":"имя файла","sha256":"d4e71a31bbb30849","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШ ОР №2 СПБ ГДТЮ. Кросс-классика, 30.04.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[71,73,77,86,100],"results":[
 {"last":"ВАРЕЖНИКОВ","first":"ЕГОР","team":"СДЮСШОР №2 Норд Вест","bib":"269","status":"OK","place":1,"time":732,"splits":[87,285,456,596,694]},
@@ -289,7 +289,7 @@
 {"last":"ЯШУКОВА","first":"НАТАЛЬЯ","team":"Азимут","bib":"118","status":"OK","place":1,"time":4093,"splits":[300,506,1032,1468,2329,2862,3788,3997]}
 ]}
 ]},
-{"date":"2017-05-01","source":"https://o-site.spb.ru/_races/170430-0501_gdtu/170501_split.htm","local":"o-site.spb.ru/_races/170430-0501_gdtu/170501_split.htm","date_from":"имя файла","sha256":"6e1b0de0a3c566de","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШ ОР№2 СПБ ГДТЮ. Кросс- спринт, 01.05.2017. Протокол результатов (промежуточные времена).",
+{"date":"2017-05-01","source":"https://o-site.spb.ru/_races/170430-0501_gdtu/170501_split.htm","local":"o-site.spb.ru/_races/170430-0501_gdtu/170501_split.htm","date_from":"имя файла","sha256":"6e1b0de0a3c566de","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШ ОР№2 СПБ ГДТЮ. Кросс- спринт, 01.05.2017. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[79,82,80,100],"results":[
 {"last":"СЫЛКИН","first":"ЕГОР","team":"СДЮСШОР Экран Веста","bib":"527","status":"OK","place":1,"time":556,"splits":[192,311,393,534]},
