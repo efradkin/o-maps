@@ -6825,7 +6825,7 @@ let samaraEvents2026 = [
         place: 'Мемориал Меляшинского',
         coord: [53.583866, 49.937283],
         orgeo: [44759, 46247],
-        orgeo_live: 46247,
+        orgeo_live: true,
         endReg: '2025-09-11 20:00',
         bulletin: ['https://orgeo.ru/files/event/file/44759_afdaae085c.pdf','https://orgeo.ru/files/event/file/46247_880196a5c6.jpg'],
         starters: 238,

@@ -620,7 +620,7 @@ def local_rel(url, ext):
 # складываются в один HTML (таблицы tb_print подряд); по нему — вид и разбор (convert_results.py).
 SI_OL_RE = re.compile(r'^(https?)://(?:www\.)?sportident\.online/(ol(?:_new)?)/?\?(?:[^#]*&)?id=(\d+)', re.I)
 SI_TABLE_RE = re.compile(r"""<table[^>]*class=['"]tb_print['"].*?</table>""", re.S | re.I)
-SI_VERSION = 1          # смена — события sportident.online скачиваются заново
+SI_VERSION = 2          # смена — события sportident.online скачиваются заново (2 — /ol/ через /ol_new/)
 
 
 SI_WORKERS = 4         # групп одного события параллельно (пауза на сайт в Net всё равно соблюдается)
@@ -633,13 +633,19 @@ def si_event(net, url):
     одна группа — ошибка (неполный протокол не сохраняется, в другой раз — заново)."""
     m = SI_OL_RE.match(url)
     base = '%s://sportident.online/%s/?id=%s' % (m.group(1).lower(), m.group(2).lower(), m.group(3))
-    key = '%s/%s' % (m.group(2).lower(), m.group(3))     # http и https — одно событие
+    key = m.group(3)                        # http и https, /ol/ и /ol_new/ — одно событие
     with _SI_LOCK:
         lock = _SI_DONE.setdefault(key, threading.Lock())
     with lock:                              # вторая ссылка того же события ждёт первую и берёт её результат
         got = _SI_DONE.get(key + '#resp')
         if got is None:
-            got = _SI_DONE[key + '#resp'] = _si_fetch(net, base, m.group(3))
+            got = _si_fetch(net, base, m.group(3))
+            if m.group(2).lower() == 'ol' and (not got.ok or b'tb_print' not in got.data):
+                # старый вид /ol/ устроен иначе; то же событие открывается и в /ol_new/
+                alt = _si_fetch(net, base.replace('/ol/', '/ol_new/'), m.group(3))
+                if alt.ok and b'tb_print' in alt.data:
+                    got = alt
+            _SI_DONE[key + '#resp'] = got
     return Resp(url, status=got.status, data=got.data, final=got.final, charset=got.charset, error=got.error)
 
 

@@ -16256,6 +16256,7 @@ let fsorEvents = [
             'https://vk.com/wall-38525488_4717',
             'https://orgeo.ru/live/#/39231/3'
         ],
+        orgeo_live: 39231,
         video: 'https://t.me/lamporient/6083',
         start: 'SKI_RUS'
     },
@@ -16285,6 +16286,7 @@ let fsorEvents = [
             'https://vk.com/wall-38525488_4717',
             'https://orgeo.ru/live/#/39231/7'
         ],
+        orgeo_live: 39231,
         video: 'https://t.me/lamporient/6102',
         start: 'SKI_RUS'
     },

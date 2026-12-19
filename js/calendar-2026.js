@@ -2407,8 +2407,8 @@ let events2026 = [
         link: 'https://o-nw.ru/kkp',
         reg: 'https://sportident.online/entry/?id=6854',
         split: 'https://sportident.online/ol_new/?id=2829',
-        starters: 24,
-        finishers: 23,
+        starters: 358,
+        finishers: 332,
         o_gps: {
             'М1':25329,
             'М2':25331,

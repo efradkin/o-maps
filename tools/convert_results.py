@@ -290,7 +290,7 @@ PARSER_VERSIONS = OrderedDict([
     ('orgeo', 3),           # JSON и CSV orgeo (3 — эстафеты)
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
     ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
-    ('sportident', 1),      # sportident.online: все группы события (sync_results.py складывает в один HTML)
+    ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
 STATUS_VERSION = 2      # вид convert-status.json
 
@@ -2479,18 +2479,56 @@ def si_individual(gname: str, head: List[str], ctrls: List[Optional[int]], rows)
                 times = SI_TIME_RE.findall(cell_text(body))
                 sp.append(seconds(times[-1]) if times else None)
             o['splits'] = sp + [None] * (len(ctrls) - len(sp))
+        else:
+            # колонок КП в заголовке нет (общий старт, рассеивание): ячейки «перегон(код)» /
+            # накопленное, «(fin)» — финиш, «.» — отметки нет
+            p = []
+            for _, body in row[n:]:
+                pm = SI_PUNCH_RE.search(cell_text(body))
+                if pm and pm.group(1).lower() != 'fin':
+                    p.append([int(pm.group(1)), seconds(pm.group(2))])
+            o['_p'] = p
         out.append(o)
     if not out:
         return None
-    return OrderedDict([('name', gname), ('controls', list(ctrls) if ctrls else None), ('results', out)])
+    if ctrls:
+        return OrderedDict([('name', gname), ('controls', list(ctrls)), ('results', out)])
+    # дистанция — самая частая последовательность КП у финишировавших (если она у половины и
+    # больше); у кого отметки другие (рассеивание, ошибки) — punches
+    seqs = Counter(tuple(c for c, _ in o['_p']) for o in out if o['status'] == 'OK' and o['_p'])
+    controls = None
+    if seqs:
+        seq, k = seqs.most_common(1)[0]
+        if k * 2 >= sum(seqs.values()):
+            controls = list(seq)
+    for o in out:
+        p = o.pop('_p')
+        if not p:
+            continue
+        if controls is not None and [c for c, _ in p] == controls:
+            o['splits'] = [t for _, t in p]
+        else:
+            o['punches'] = p
+    return OrderedDict([('name', gname), ('controls', controls), ('results', out)])
+
+
+SI_PUNCH_RE = re.compile(r'\(\s*(\d+|fin)\s*\)\s*\n\s*(\d{1,4}:\d{2}(?::\d{2})?)', re.I)
 
 
 def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
+    """Эстафета. После колонок заголовка у этапа бывают ячейки отметок без заголовков:
+    «перегон(код КП)» и под ней время от старта команды; «(fin)» — финиш, «.» — отметки нет.
+    Отметки — punches [код, время от старта этапа] (как у эстафет orgeo/WinOrient): из времени
+    вычитается время команды после прошлого этапа (не известно — время команды минус время
+    этапа; и его нет — null). Время этапа —
+    разность времени команды с предыдущим этапом (в ячейке «на этапе» бывает мусор), иначе ячейка."""
     teams: List[List[OrderedDict]] = []
+    prev: Optional[int] = 0
     for row in rows:
         texts = [cell_text(b) for _, b in row]
         if len(row) == 1:                   # строка команды (номер по порядку, не место)
             teams.append([])
+            prev = 0
             continue
         f = {k: v for k, v in zip(head, texts) if k}
         m = re.fullmatch(r'(\d+)\.(\d+)', f.get('no') or texts[1] if len(texts) > 1 else '')
@@ -2501,6 +2539,10 @@ def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
         if m:
             o['bib'] = f.get('no') or m.group(0)
         leg_t, cum = seconds(f.get('leg') or ''), seconds(f.get('cum') or '')
+        if cum is not None and prev is not None and cum >= prev and (leg_t is not None or prev):
+            leg_t = cum - prev
+        elif leg_t is not None and cum is not None and leg_t > cum:
+            leg_t = None                    # этап дольше всей команды — мусор в ячейке
         word = si_status(f.get('cum')) or si_status(f.get('leg')) or si_status(f.get('info'))
         if leg_t is not None and word in (None, 'NC'):
             st = word or 'OK'
@@ -2514,6 +2556,21 @@ def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
         o['leg'] = int(m.group(2)) if m else None
         o['team_time'] = cum if st in ('OK', 'NC') else None
         o['team_place'] = None
+        start = prev if prev is not None else (cum - leg_t if cum is not None and leg_t is not None else None)
+        punches = []
+        for t in texts[len(head):]:
+            pm = SI_PUNCH_RE.search(t)
+            if not pm or pm.group(1).lower() == 'fin':
+                continue
+            pt = seconds(pm.group(2))       # время от старта команды
+            if pt is not None:
+                pt = pt - start if start is not None and pt >= start else None   # -> от старта этапа
+            if pt is not None and o['time'] is not None and pt > o['time']:
+                pt = None                   # больше времени этапа — мусор (время суток)
+            punches.append([int(pm.group(1)), pt])
+        if punches:
+            o['punches'] = punches
+        prev = cum if st in ('OK', 'NC') and cum is not None else None
         teams[-1].append(o)
     teams = [t for t in teams if t]
     ok = [t for t in teams if all(x['status'] == 'OK' for x in t) and t[-1]['team_time'] is not None]

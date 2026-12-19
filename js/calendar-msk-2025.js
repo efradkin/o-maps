@@ -15384,6 +15384,7 @@ let mskEvents2025 = [
         type: "ORIENT",
         coord: [55.985748, 37.209106],
         orgeo: 43295,
+        orgeo_live: true,
         endReg: "2025-05-09 15:00",
         bulletin: "https://docs.google.com/document/d/1XK39tm0RneaAP_OwYtMqlhcgYKxA7yIj-OAtWdDI6sI/edit?usp=sharing"
     },
@@ -16794,6 +16795,7 @@ let mskEvents2025 = [
         fmt: "начало старта формата рогейн и семейный рогейн",
         coord: [55.764282, 37.773182],
         orgeo: 46111,
+        orgeo_live: true,
         endReg: "2025-09-16 23:55"
     },
     {
