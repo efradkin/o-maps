@@ -5,7 +5,7 @@
 "date":"2026-07-12",
 "name":"Dлительная серия #2",
 "split":[
-{"date":"2026-07-12","source":"https://reskeep.ru/event/download/results-file?id=906","local":"reskeep.ru/event/download/results-file_id-906.html","date_from":"запись","sha256":"a198d959d6ff746b","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия - этап 2. Кросс - классика (0830021811Я), 12.07.2026. Промежуточные времена",
+{"date":"2026-07-12","source":"https://reskeep.ru/event/download/results-file?id=906","local":"reskeep.ru/event/download/results-file_id-906.html","date_from":"запись","sha256":"a198d959d6ff746b","parser":"sfr","converter":4,"software":"SFR","title":"Dлительная серия - этап 2. Кросс - классика (0830021811Я), 12.07.2026. Промежуточные времена",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52],"results":[
 {"name":"Евгенов Сергей","team":"Dлительный","bib":"159","status":"OK","place":1,"time":4152,"splits":[189,270,429,490,644,790,898,1047,1217,1405,1527,1910,2012,2148,2575,2729,2891,3288,3512,3636,3826,4119]},

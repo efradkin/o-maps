@@ -5,7 +5,7 @@
 "date":"2026-05-02",
 "name":"Мемориал Ирины Вилениновны Степановой",
 "split":[
-{"date":"2026-05-02","source":"https://o-site.spb.ru/_races/260502/260502_splits_list.html","local":"reskeep.ru/event/download/results-file_id-882.html","date_from":"запись","sha256":"e927eb45dafcce1a","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Степановой Ирины Вилениновны - Кросс - классика (0830021811Я) - 02.05.2026",
+{"date":"2026-05-02","source":"https://o-site.spb.ru/_races/260502/260502_splits_list.html","local":"reskeep.ru/event/download/results-file_id-882.html","date_from":"запись","sha256":"e927eb45dafcce1a","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Степановой Ирины Вилениновны - Кросс - классика (0830021811Я) - 02.05.2026",
 "classes":[
 {"name":"Open пр","controls":[32,33,62,43,55,42,56,40,34,71,60,59,100],"results":[
 {"name":"Акимова Елизавета","bib":"824","status":"OK","place":1,"time":2009,"splits":[63,152,320,503,786,998,1208,1413,1634,1703,1827,1929,1992]},

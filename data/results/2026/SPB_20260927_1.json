@@ -5,7 +5,7 @@
 "date":"2026-09-27",
 "name":"Марафон на холмах Яппиля, ЧиП СПб",
 "split":[
-{"date":"2026-09-27","source":"https://o-site.spb.ru/_races/260927/260927_SPLIT.html","local":"o-site.spb.ru/_races/260927/260927_SPLIT.html","date_from":"запись","sha256":"57ef3cb543e27ab5","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - марафон (0830041811Л) - 27.09.2026",
+{"date":"2026-09-27","source":"https://o-site.spb.ru/_races/260927/260927_SPLIT.html","local":"o-site.spb.ru/_races/260927/260927_SPLIT.html","date_from":"запись","sha256":"57ef3cb543e27ab5","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - марафон (0830041811Л) - 27.09.2026",
 "classes":[
 {"name":"ДТР","controls":[31,33,34,36,88,90,92,94,97,58,100],"results":[
 {"name":"СЕМЕНОВА ВЕСТА","bib":"888","status":"OK","place":1,"time":1277,"splits":[168,262,394,455,541,690,770,890,977,1192,1257]},

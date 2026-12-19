@@ -6,7 +6,7 @@
 "endDate":"2026-01-25",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2026-01-24","local":"orgeo.ru/49275/2_2026-01-24.json","date_from":"orgeo","sha256":"e3f7d2c2b83f552d","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-01-24","local":"orgeo.ru/49275/2_2026-01-24.json","date_from":"orgeo","sha256":"e3f7d2c2b83f552d","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[62,51,59,52,48,60,100],"results":[
 {"name":"Кириллова Арина","year":2016,"team":"47_Кировский район","bib":"160","status":"OK","place":1,"time":998,"splits":[261,416,545,630,722,849,955]},
@@ -334,7 +334,7 @@
 {"name":"Шадрин Владимир","year":1953,"team":"78_Экстремум","bib":"267","status":"MP","punches":[[55,1150],[56,1355],[32,1824],[57,2336],[35,2745],[40,3091],[52,3539],[44,4134],[45,4409],[46,4816],[47,4930],[60,5066]]}
 ]}
 ]},
-{"date":"2026-01-25","local":"orgeo.ru/49275/4_2026-01-25.json","date_from":"orgeo","sha256":"17d7cd8a0e777280","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-01-25","local":"orgeo.ru/49275/4_2026-01-25.json","date_from":"orgeo","sha256":"17d7cd8a0e777280","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[57,61,55,62,58,59,100],"results":[
 {"name":"Кириллова Арина","year":2016,"team":"47_Кировский район","bib":"160","status":"OK","place":1,"time":815,"splits":[130,210,292,433,524,717,790]},

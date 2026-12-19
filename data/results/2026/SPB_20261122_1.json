@@ -5,7 +5,7 @@
 "date":"2026-11-22",
 "name":"Снежная тропа",
 "split":[
-{"date":"2026-11-22","source":"https://o-site.spb.ru/_races/261122_st/split.html","local":"o-site.spb.ru/_races/261122_st/split.html","date_from":"запись","sha256":"573f2e09c4d091a2","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа - Спринт - 22.11.2026",
+{"date":"2026-11-22","source":"https://o-site.spb.ru/_races/261122_st/split.html","local":"o-site.spb.ru/_races/261122_st/split.html","date_from":"запись","sha256":"573f2e09c4d091a2","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа - Спринт - 22.11.2026",
 "classes":[
 {"name":"Ж09","controls":[31,37,50,51,33,44,90],"results":[
 {"name":"Сюткина Екатерина","bib":"1117","status":"OK","place":1,"time":527,"splits":[64,160,241,266,370,452,510]},

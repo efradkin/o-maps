@@ -5,7 +5,7 @@
 "date":"2026-11-28",
 "name":"День матери",
 "split":[
-{"date":"2026-11-28","source":"https://o-site.spb.ru/_races/2611280/261128_split.html","local":"o-site.spb.ru/_races/2611280/261128_split.html","date_from":"запись","sha256":"212b6ed03f57bde9","parser":"sfr","converter":3,"software":"SFR","title":"День матери - Кросс - спринт (0830011811Я) - 28.11.2026",
+{"date":"2026-11-28","source":"https://o-site.spb.ru/_races/2611280/261128_split.html","local":"o-site.spb.ru/_races/2611280/261128_split.html","date_from":"запись","sha256":"212b6ed03f57bde9","parser":"sfr","converter":4,"software":"SFR","title":"День матери - Кросс - спринт (0830011811Я) - 28.11.2026",
 "classes":[
 {"name":"Ж10","controls":[31,35,36,39,44,45,46,100],"results":[
 {"name":"Повинская Анастасия","bib":"340","status":"OK","place":1,"time":441,"splits":[45,100,162,210,281,325,385,424]},

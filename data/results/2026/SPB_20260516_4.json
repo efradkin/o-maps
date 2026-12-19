@@ -5,7 +5,7 @@
 "date":"2026-05-16",
 "name":"По Саблинским тропам Козьмы",
 "split":[
-{"date":"2026-05-16","source":"https://o-site.spb.ru/_races/260516/260516_split.html","local":"o-site.spb.ru/_races/260516/260516_split.html","date_from":"запись","sha256":"078af3f83c41450c","parser":"sfr","converter":3,"software":"SFR","title":"По Саблинским тропам Козьмы - Кросс - спринт (0830011811Я) - 16.05.2026",
+{"date":"2026-05-16","source":"https://o-site.spb.ru/_races/260516/260516_split.html","local":"o-site.spb.ru/_races/260516/260516_split.html","date_from":"запись","sha256":"078af3f83c41450c","parser":"sfr","converter":4,"software":"SFR","title":"По Саблинским тропам Козьмы - Кросс - спринт (0830011811Я) - 16.05.2026",
 "classes":[
 {"name":"ДТР","controls":[35,34,36,42,49,48,100],"results":[
 {"name":"Габитова Тея","bib":"733","status":"OK","place":1,"time":1065,"splits":[84,177,256,369,565,676,1040]},

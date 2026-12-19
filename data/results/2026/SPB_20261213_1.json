@@ -5,7 +5,7 @@
 "date":"2026-12-13",
 "name":"Снежная тропа",
 "split":[
-{"date":"2026-12-13","source":"https://o-site.spb.ru/_races/261213_st/split.html","local":"o-site.spb.ru/_races/261213_st/split.html","date_from":"запись","sha256":"49a1709e99b888ba","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа - Удельный парк - Кросс - спринт (0830011811Я) - 13.12.2026",
+{"date":"2026-12-13","source":"https://o-site.spb.ru/_races/261213_st/split.html","local":"o-site.spb.ru/_races/261213_st/split.html","date_from":"запись","sha256":"49a1709e99b888ba","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа - Удельный парк - Кросс - спринт (0830011811Я) - 13.12.2026",
 "classes":[
 {"name":"Ж09","controls":[63,34,40,92,59,90],"results":[
 {"name":"Трифанова Софья","team":"Кириши","bib":"1004","status":"OK","place":1,"time":545,"splits":[110,218,365,427,485,522]},

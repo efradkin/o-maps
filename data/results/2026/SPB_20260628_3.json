@@ -5,7 +5,7 @@
 "date":"2026-06-28",
 "name":"Лучший ориентировщик",
 "split":[
-{"date":"2026-06-28","local":"orgeo.ru/53852/1_2026-06-28.json","date_from":"orgeo","sha256":"42d232dd8fe873df","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-06-28","local":"orgeo.ru/53852/1_2026-06-28.json","date_from":"orgeo","sha256":"42d232dd8fe873df","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"1","controls":[31,32,33,34,35,36,37,38,40,41,42],"results":[
 {"name":"Гостилицы","team":"Команда 12","bib":"112","status":"OK","place":1,"time":295,"splits":[3,31,71,87,113,149,171,201,238,262,279]},
@@ -18,25 +18,6 @@
 {"name":"Ропша","team":"Команда 6","bib":"106","status":"OK","place":8,"time":458,"splits":[7,47,100,165,225,273,300,334,376,410,442]},
 {"name":"Оржицы","team":"Команда 4","bib":"104","status":"OK","place":9,"time":526,"splits":[9,47,99,126,226,274,293,325,397,483,509]},
 {"name":"Большая Ижора","team":"Каманда 2","bib":"102","status":"OK","place":10,"time":1116,"splits":[209,282,385,457,682,778,821,903,998,1036,1070]},
-{"name":"Копорье","team":"Команда 10","bib":"110","status":"MP"},
-{"name":"Руско-Высоцкая","team":"Каманда 1","bib":"101","status":"MP"}
-]}
-]}
-],
-"res":[
-{"date":"2026-06-28","local":"orgeo.ru/53852/1_2026-06-28.json","date_from":"orgeo","sha256":"42d232dd8fe873df","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"1","results":[
-{"name":"Гостилицы","team":"Команда 12","bib":"112","status":"OK","place":1,"time":295},
-{"name":"Низино","team":"Команда 11","bib":"111","status":"OK","place":2,"time":348},
-{"name":"Пеники","team":"Команда 9","bib":"109","status":"OK","place":3,"time":365},
-{"name":"Лопухинка","team":"Команда 5","bib":"105","status":"OK","place":4,"time":367},
-{"name":"Вилози","team":"Команда 8","bib":"108","status":"OK","place":5,"time":397},
-{"name":"Кипень","team":"Команда 7","bib":"107","status":"OK","place":6,"time":407},
-{"name":"Лаголово","team":"Команда 3","bib":"103","status":"OK","place":7,"time":431},
-{"name":"Ропша","team":"Команда 6","bib":"106","status":"OK","place":8,"time":458},
-{"name":"Оржицы","team":"Команда 4","bib":"104","status":"OK","place":9,"time":526},
-{"name":"Большая Ижора","team":"Каманда 2","bib":"102","status":"OK","place":10,"time":1116},
 {"name":"Копорье","team":"Команда 10","bib":"110","status":"MP"},
 {"name":"Руско-Высоцкая","team":"Каманда 1","bib":"101","status":"MP"}
 ]}

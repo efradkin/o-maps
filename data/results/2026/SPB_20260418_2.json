@@ -5,7 +5,7 @@
 "date":"2026-04-18",
 "name":"Красногвардейский о-спринт",
 "split":[
-{"date":"2026-04-18","source":"https://o-site.spb.ru/_races/260418/260418_split.htm","local":"reskeep.ru/event/download/results-file_id-874.html","date_from":"запись","sha256":"3e3ef764087576c7","parser":"sfr","converter":3,"software":"SFR","title":"Красногвардейский о-спринт. Кросс - спринт (0830011811Я), 18.04.2026. Промежуточные времена",
+{"date":"2026-04-18","source":"https://o-site.spb.ru/_races/260418/260418_split.htm","local":"reskeep.ru/event/download/results-file_id-874.html","date_from":"запись","sha256":"3e3ef764087576c7","parser":"sfr","converter":4,"software":"SFR","title":"Красногвардейский о-спринт. Кросс - спринт (0830011811Я), 18.04.2026. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[42,36,34,35,33,32,46,47,44,38,100],"results":[
 {"name":"Повинская Анастасия","year":2016,"team":"Всеволожский р-н, лично","bib":"105","rank":"3ю","status":"OK","place":1,"time":863,"splits":[39,73,199,293,410,465,561,611,672,798,851]},

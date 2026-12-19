@@ -5,7 +5,7 @@
 "date":"2026-11-08",
 "name":"Маркир 110%",
 "split":[
-{"date":"2026-11-08","source":"https://o-site.spb.ru/_races/261108_110/260811_SPLITS2.html","local":"o-site.spb.ru/_races/261108_110/260811_SPLITS2.html","date_from":"запись","sha256":"761ea7b67e62acf0","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110 - Студенческий азимут - Маркир - 08.11.2026",
+{"date":"2026-11-08","source":"https://o-site.spb.ru/_races/261108_110/260811_SPLITS2.html","local":"o-site.spb.ru/_races/261108_110/260811_SPLITS2.html","date_from":"запись","sha256":"761ea7b67e62acf0","parser":"sfr","converter":4,"software":"SFR","title":"Маркир 110 - Студенческий азимут - Маркир - 08.11.2026",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Бевза Татьяна","year":1994,"team":"Nord West","bib":"143","status":"OK","place":1,"time":3655,"penalty":3,"punches":[[131,213],[32,356],[133,459],[134,582],[35,688],[136,984],[37,1094],[38,1239],[39,1385],[40,1781],[41,1964],[142,2049],[43,2303],[44,2517],[145,2632],[46,2779],[47,2880],[148,2995],[49,3199],[50,3399]]},
@@ -415,7 +415,7 @@
 ]}
 ],
 "res":[
-{"date":"2026-11-08","source":"https://o-site.spb.ru/_races/261108_110/260811_RESULTS.html","local":"o-site.spb.ru/_races/261108_110/260811_RESULTS.html","date_from":"запись","sha256":"cbde993eb54b62d9","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110 - Студенческий азимут - Маркир - 08.11.2026",
+{"date":"2026-11-08","source":"https://o-site.spb.ru/_races/261108_110/260811_RESULTS.html","local":"o-site.spb.ru/_races/261108_110/260811_RESULTS.html","date_from":"запись","sha256":"cbde993eb54b62d9","parser":"sfr","converter":4,"software":"SFR","title":"Маркир 110 - Студенческий азимут - Маркир - 08.11.2026",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Бевза Татьяна","year":1994,"team":"Nord West","bib":"143","status":"OK","place":1,"time":3655,"penalty":3},

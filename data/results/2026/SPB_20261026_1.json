@@ -6,7 +6,7 @@
 "endDate":"2026-10-30",
 "name":"Осенний сбор клуба Феникс",
 "split":[
-{"date":"2026-10-26","race":"день 1","local":"orgeo.ru/56394/1_2026-10-26.json","date_from":"orgeo","sha256":"5a4f456796ef9a05","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-26","race":"день 1","local":"orgeo.ru/56394/1_2026-10-26.json","date_from":"orgeo","sha256":"5a4f456796ef9a05","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[63,57,56,54,53,43,47,46,45,50,51,44,42,36,35,32,31,39,38,37,33,52,65,55,64],"results":[
 {"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":1,"time":4877,"splits":[112,319,411,558,642,1006,1400,1969,2078,2328,2441,2599,2760,2880,2933,3182,3433,3645,3777,3853,4111,4218,4416,4636,4787]},
@@ -31,7 +31,7 @@
 {"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"MP","punches":[[63,159],[56,611],[65,791]]}
 ]}
 ]},
-{"date":"2026-10-26","race":"день 2","local":"orgeo.ru/56394/2_2026-10-26.json","date_from":"orgeo","sha256":"ccfd6fc0b9de9b89","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-26","race":"день 2","local":"orgeo.ru/56394/2_2026-10-26.json","date_from":"orgeo","sha256":"ccfd6fc0b9de9b89","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Самовары","controls":[63,68],"results":[
 {"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":1,"time":4794,"splits":[92,186]},
@@ -50,7 +50,7 @@
 {"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"MP","punches":[[71,167],[70,675]]}
 ]}
 ]},
-{"date":"2026-10-27","race":"день 3","local":"orgeo.ru/56394/3_2026-10-27.json","date_from":"orgeo","sha256":"65fe99d719dfa70f","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-27","race":"день 3","local":"orgeo.ru/56394/3_2026-10-27.json","date_from":"orgeo","sha256":"65fe99d719dfa70f","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[64,63,56,54,52,34,32,31,37,38,41,42,43,65,50,51,35,33,53,55],"results":[
 {"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":3224,"splits":[115,169,341,510,677,821,921,1109,1555,1653,1750,1848,2025,2215,2333,2404,2577,2719,2956,3094]},
@@ -75,7 +75,7 @@
 {"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":3,"time":3386,"splits":[302,561,739,1239,1672,1834,2588,2913,3220]}
 ]}
 ]},
-{"date":"2026-10-27","race":"день 4","local":"orgeo.ru/56394/4_2026-10-27.json","date_from":"orgeo","sha256":"031e9b84083bc53a","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-27","race":"день 4","local":"orgeo.ru/56394/4_2026-10-27.json","date_from":"orgeo","sha256":"031e9b84083bc53a","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[71,63,68,78,77,69,79,61,70,81],"results":[
 {"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":1,"time":1335,"splits":[129,211,294,360,436,785,836,1035,1178,1253]},
@@ -99,7 +99,7 @@
 {"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"MP","punches":[[68,336],[63,489],[79,1838],[69,2346],[61,2671]]}
 ]}
 ]},
-{"date":"2026-10-28","race":"день 5","local":"orgeo.ru/56394/5_2026-10-28.json","date_from":"orgeo","sha256":"e7c9728fcb256583","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-28","race":"день 5","local":"orgeo.ru/56394/5_2026-10-28.json","date_from":"orgeo","sha256":"e7c9728fcb256583","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[55,54,65,56,42,39,38,47,48,49,31,59,60,61,62,63,64],"results":[
 {"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":2837,"splits":[138,202,327,402,478,556,758,935,1259,1368,1668,1910,2119,2435,2534,2679,2744]},
@@ -124,7 +124,7 @@
 {"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"MP","punches":[[64,218],[42,419],[65,639],[50,797],[46,1197],[49,1670]]}
 ]}
 ]},
-{"date":"2026-10-28","race":"день 6","local":"orgeo.ru/56394/6_2026-10-28.json","date_from":"orgeo","sha256":"b8457358cfeda1f1","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-28","race":"день 6","local":"orgeo.ru/56394/6_2026-10-28.json","date_from":"orgeo","sha256":"b8457358cfeda1f1","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[71,81,70,79,61,69,75,74,76,72,73,63,78,68,63],"results":[
 {"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":1,"time":2630,"splits":[34,141,211,291,380,502,585,1050,1487,1721,1845,2087,2299,2450,2574]},
@@ -149,7 +149,7 @@
 {"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":3,"time":2735,"splits":[89,267,415,991,1224,1556,2009,2305,2651]}
 ]}
 ]},
-{"date":"2026-10-29","race":"день 7","local":"orgeo.ru/56394/7_2026-10-29.json","date_from":"orgeo","sha256":"8c4ef7e90604c6a7","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-29","race":"день 7","local":"orgeo.ru/56394/7_2026-10-29.json","date_from":"orgeo","sha256":"8c4ef7e90604c6a7","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[39,31,37,59,53,33,55,51,35,36,32,61,62],"results":[
 {"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":3258,"splits":[170,260,390,551,762,1126,1487,1676,1912,2060,2834,3033,3123]},
@@ -174,7 +174,7 @@
 {"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":3,"time":4069,"splits":[320,525,861,985,1351,1942,2110,2413,2842,3272,3542,3740]}
 ]}
 ]},
-{"date":"2026-10-29","race":"день 8","local":"orgeo.ru/56394/8_2026-10-29.json","date_from":"orgeo","sha256":"62ef15fa6e178c19","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-29","race":"день 8","local":"orgeo.ru/56394/8_2026-10-29.json","date_from":"orgeo","sha256":"62ef15fa6e178c19","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[61,62,63,68,69,70,71,72,73,74,75,76,77,78,79,81],"results":[
 {"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":3328,"splits":[145,377,562,883,1120,1341,1476,1584,1917,2190,2348,2500,2622,2789,2929,3277]},
@@ -199,7 +199,7 @@
 {"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"MP","punches":[[74,286],[81,879],[79,1386],[61,1730],[73,2013]]}
 ]}
 ]},
-{"date":"2026-10-30","race":"день 10","local":"orgeo.ru/56394/10_2026-10-30.json","date_from":"orgeo","sha256":"5a40e39be57d0cf0","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-30","race":"день 10","local":"orgeo.ru/56394/10_2026-10-30.json","date_from":"orgeo","sha256":"5a40e39be57d0cf0","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[75,77,63,79,61,81,68,72,71,70,69,73,62,78,76,74],"results":[
 {"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":2814,"splits":[58,141,313,431,501,648,812,946,1094,1259,1497,1799,2133,2280,2390,2728]},
@@ -224,7 +224,7 @@
 {"name":"Иван Непобедимый","team":"ФСО Выборг","bib":"777","status":"OK","place":1,"time":4866,"splits":[160,335,636,920,1222,1446,1599,1852,2108,2773,3093,3270,3359,3410,3636,3698,3783,4359,4640]}
 ]}
 ]},
-{"date":"2026-10-30","race":"день 9","local":"orgeo.ru/56394/9_2026-10-30.json","date_from":"orgeo","sha256":"d864147b20a27e91","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-10-30","race":"день 9","local":"orgeo.ru/56394/9_2026-10-30.json","date_from":"orgeo","sha256":"d864147b20a27e91","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Кофейники","controls":[32,53,36,35,51,55,33,60,59,37,58,42,63,64],"results":[
 {"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":1,"time":3770,"splits":[438,717,1222,1418,1658,1843,2062,2425,2634,2782,3288,3462,3619,3671]},
@@ -247,251 +247,6 @@
 {"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":1,"time":3661,"splits":[134,309,509,819,1280,1585,1985,2171,2459,2603,2795,2936,3278]},
 {"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":2,"time":3911,"splits":[192,397,636,1109,1609,1916,2239,2434,2727,2894,3043,3202,3554]},
 {"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":3,"time":4178,"splits":[170,646,866,1349,1816,2178,2492,2687,2969,3151,3304,3438,3801]}
-]}
-]}
-],
-"res":[
-{"date":"2026-10-26","race":"день 1","local":"orgeo.ru/56394/1_2026-10-26.json","date_from":"orgeo","sha256":"5a4f456796ef9a05","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":1,"time":4877},
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":2,"time":4972},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"OK","place":3,"time":4989},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":4,"time":5233},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":5,"time":6602},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"OK","place":6,"time":6657},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"OK","place":7,"time":6905},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"MP"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":5315},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":2,"time":6095},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"MP"},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"MP"},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"MP"}
-]},
-{"name":"Чайники","results":[
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":1,"time":5816},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":2,"time":6151},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"MP"}
-]}
-]},
-{"date":"2026-10-26","race":"день 2","local":"orgeo.ru/56394/2_2026-10-26.json","date_from":"orgeo","sha256":"ccfd6fc0b9de9b89","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Самовары","results":[
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":1,"time":4794},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"MP"},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"MP"},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"MP"},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"MP"},
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"MP"},
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"MP"},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"MP"}
-]},
-{"name":"Кофейники","results":[
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"MP"},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"MP"},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"MP"},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"MP"}
-]}
-]},
-{"date":"2026-10-27","race":"день 3","local":"orgeo.ru/56394/3_2026-10-27.json","date_from":"orgeo","sha256":"65fe99d719dfa70f","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":3224},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":2,"time":3303},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"OK","place":3,"time":4452},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":4,"time":5702},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"OK","place":5,"time":5716},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"MP"}
-]},
-{"name":"Самовары","results":[
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":1,"time":3075},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":2,"time":3143},
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":3,"time":3152},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":4,"time":3262},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":5,"time":4067},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":6,"time":4565},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"MP"}
-]},
-{"name":"Чайники","results":[
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":1,"time":3146},
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":2,"time":3364},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":3,"time":3386}
-]}
-]},
-{"date":"2026-10-27","race":"день 4","local":"orgeo.ru/56394/4_2026-10-27.json","date_from":"orgeo","sha256":"031e9b84083bc53a","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":1,"time":1335},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":2,"time":1619},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"OK","place":3,"time":2260},
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"MP"},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"DNS"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":1914},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":2,"time":2390},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":3,"time":2541},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":4,"time":2605},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":5,"time":2700},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"MP"},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"DNS"}
-]},
-{"name":"Чайники","results":[
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":1,"time":2599},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":2,"time":3405},
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"MP"}
-]}
-]},
-{"date":"2026-10-28","race":"день 5","local":"orgeo.ru/56394/5_2026-10-28.json","date_from":"orgeo","sha256":"e7c9728fcb256583","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":2837},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":2,"time":3161},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"OK","place":3,"time":3289},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":4,"time":3433},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"OK","place":5,"time":5471},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"OK","place":6,"time":5715}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":3576},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":2,"time":3711},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":3,"time":4306},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":4,"time":4567},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"OK","place":5,"time":5135},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":6,"time":5489},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"MP"}
-]},
-{"name":"Чайники","results":[
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":1,"time":4738},
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"MP"},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"MP"}
-]}
-]},
-{"date":"2026-10-28","race":"день 6","local":"orgeo.ru/56394/6_2026-10-28.json","date_from":"orgeo","sha256":"b8457358cfeda1f1","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":1,"time":2630},
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":2,"time":2969},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"OK","place":3,"time":3177},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":4,"time":3466},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"DNS"},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"DNS"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":2921},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":2,"time":3734},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":3,"time":3979},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":4,"time":4995},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"DNS"},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"MP"},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"DNS"}
-]},
-{"name":"Чайники","results":[
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":1,"time":2581},
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":2,"time":2719},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":3,"time":2735}
-]}
-]},
-{"date":"2026-10-29","race":"день 7","local":"orgeo.ru/56394/7_2026-10-29.json","date_from":"orgeo","sha256":"8c4ef7e90604c6a7","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":3258},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":2,"time":3325},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":3,"time":3475},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"OK","place":4,"time":4167},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"OK","place":5,"time":4252},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"MP"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":3462},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":2,"time":3686},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":3,"time":3894},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":4,"time":4139},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":5,"time":4199},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"OK","place":6,"time":5545},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":7,"time":8422}
-]},
-{"name":"Чайники","results":[
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":1,"time":3906},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":2,"time":3951},
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":3,"time":4069}
-]}
-]},
-{"date":"2026-10-29","race":"день 8","local":"orgeo.ru/56394/8_2026-10-29.json","date_from":"orgeo","sha256":"62ef15fa6e178c19","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":3328},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":2,"time":3477},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":3,"time":7723},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"OK","place":4,"time":7851},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"DNS"},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"DNS"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":2554},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":2,"time":2830},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":3,"time":2925},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":4,"time":3269},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"OK","place":5,"time":3319},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":6,"time":3491},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":7,"time":3668}
-]},
-{"name":"Чайники","results":[
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":1,"time":2552},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"MP"},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"MP"}
-]}
-]},
-{"date":"2026-10-30","race":"день 10","local":"orgeo.ru/56394/10_2026-10-30.json","date_from":"orgeo","sha256":"5a40e39be57d0cf0","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":1,"time":2814},
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":2,"time":2986},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"MP"},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"MP"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":2603},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":2,"time":2803},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":3,"time":2979},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":4,"time":2983},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":5,"time":4970},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"MP"}
-]},
-{"name":"Чайники","results":[
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":1,"time":3195},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":2,"time":4005},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":3,"time":4136}
-]},
-{"name":"Юккола","results":[
-{"name":"Иван Непобедимый","team":"ФСО Выборг","bib":"777","status":"OK","place":1,"time":4866}
-]}
-]},
-{"date":"2026-10-30","race":"день 9","local":"orgeo.ru/56394/9_2026-10-30.json","date_from":"orgeo","sha256":"d864147b20a27e91","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Кофейники","results":[
-{"name":"Бородина Анна","team":"Феникс","bib":"137","status":"OK","place":1,"time":3770},
-{"name":"Василенко Евгений","team":"Феникс","bib":"106","status":"OK","place":2,"time":4030},
-{"name":"Лубин Александр","team":"Феникс","bib":"122","status":"OK","place":3,"time":6067},
-{"name":"Климова Дарья","team":"Феникс","bib":"136","status":"MP"},
-{"name":"Матвеев Андрей","team":"Феникс","bib":"104","status":"DNS"},
-{"name":"Скапенко Михаил","team":"Феникс","bib":"125","status":"DNS"}
-]},
-{"name":"Самовары","results":[
-{"name":"Соколов Алексей","team":"Феникс","bib":"103","status":"OK","place":1,"time":3124},
-{"name":"Румянцев Арсений","team":"Феникс","bib":"112","status":"OK","place":2,"time":3187},
-{"name":"Козловских Костя","team":"Феникс","bib":"101","status":"OK","place":3,"time":3885},
-{"name":"Шахидов Максим","team":"Феникс","bib":"119","status":"OK","place":4,"time":3974},
-{"name":"Зеленков Костя","team":"Феникс","bib":"110","status":"OK","place":5,"time":4479},
-{"name":"Гонт Татьяна","team":"Феникс","bib":"102","status":"OK","place":6,"time":6008},
-{"name":"Звонкин Федор","team":"Феникс","bib":"113","status":"DNS"}
-]},
-{"name":"Чайники","results":[
-{"name":"Кирьян Андрей","team":"Феникс","bib":"109","status":"OK","place":1,"time":3661},
-{"name":"Спекинская Анна","team":"Феникс","bib":"105","status":"OK","place":2,"time":3911},
-{"name":"Крылов Дмитрий","team":"Феникс","bib":"108","status":"OK","place":3,"time":4178}
 ]}
 ]}
 ]

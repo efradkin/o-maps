@@ -5,7 +5,7 @@
 "date":"2026-06-28",
 "name":"ММС #3, финал",
 "split":[
-{"date":"2026-06-28","source":"https://o-site.spb.ru/_races/mms2026/split3.html","local":"reskeep.ru/event/download/results-file_id-900.html","date_from":"запись","sha256":"6d098d0914f3b0e4","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина - Финал - 28.06.2026",
+{"date":"2026-06-28","source":"https://o-site.spb.ru/_races/mms2026/split3.html","local":"reskeep.ru/event/download/results-file_id-900.html","date_from":"запись","sha256":"6d098d0914f3b0e4","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина - Финал - 28.06.2026",
 "classes":[
 {"name":"Ж10","controls":[32,77,35,36,39,100],"results":[
 {"name":"Кукина Екатерина","bib":"1426","status":"OK","place":1,"time":1756,"splits":[746,969,1164,1345,1518,1725]},

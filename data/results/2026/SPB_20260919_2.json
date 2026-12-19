@@ -5,7 +5,7 @@
 "date":"2026-09-19",
 "name":"Горный кросс-116",
 "split":[
-{"date":"2026-09-19","source":"https://o-site.spb.ru/_races/260919R/260919R_split.htm","local":"o-site.spb.ru/_races/260919R/260919R_split.htm","date_from":"запись","sha256":"0e7d15272dd8c263","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс 116, рогейн, 19.09.2026, Мухино",
+{"date":"2026-09-19","source":"https://o-site.spb.ru/_races/260919R/260919R_split.htm","local":"o-site.spb.ru/_races/260919R/260919R_split.htm","date_from":"запись","sha256":"0e7d15272dd8c263","parser":"sfr","converter":4,"software":"SFR","title":"Горный кросс 116, рогейн, 19.09.2026, Мухино",
 "classes":[
 {"name":"5-Ru","results":[
 {"name":"Колосова Алина","team":"лично","bib":"196","status":"OK","place":1,"time":17468,"points":65,"punches":[[22,654],[32,1231],[41,1866],[39,2411],[37,2755],[38,3896],[28,4973],[36,5990],[26,6670],[45,7348],[60,7986],[50,9096],[35,10128],[24,10763],[34,11311],[33,12680],[43,13961],[42,14818],[21,15663],[44,16433]]},

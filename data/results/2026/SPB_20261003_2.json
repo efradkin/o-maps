@@ -5,7 +5,7 @@
 "date":"2026-10-03",
 "name":"Кубок Колпино",
 "split":[
-{"date":"2026-10-03","source":"https://o-site.spb.ru/_races/261003_kolpino/261003_split.html","local":"o-site.spb.ru/_races/261003_kolpino/261003_split.html","date_from":"запись","sha256":"4f16f511ca71f8ab","parser":"sfr","converter":3,"software":"SFR","title":"«Соревнования по спортивному ориентированию» - Кросс - спринт (0830011811Я) -",
+{"date":"2026-10-03","source":"https://o-site.spb.ru/_races/261003_kolpino/261003_split.html","local":"o-site.spb.ru/_races/261003_kolpino/261003_split.html","date_from":"запись","sha256":"4f16f511ca71f8ab","parser":"sfr","converter":4,"software":"SFR","title":"«Соревнования по спортивному ориентированию» - Кросс - спринт (0830011811Я) -",
 "classes":[
 {"name":"М10","controls":[31,32,35,45,36,43,38,70,100],"results":[
 {"name":"Брагин Фёдор","bib":"112","status":"OK","place":1,"time":392,"splits":[56,108,146,178,238,304,339,369,384]},

@@ -5,7 +5,7 @@
 "date":"2026-03-08",
 "name":"Ski Adventure",
 "split":[
-{"date":"2026-03-08","local":"orgeo.ru/50328/1_2026-03-08.json","date_from":"orgeo","sha256":"6f54759d773493c8","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-03-08","local":"orgeo.ru/50328/1_2026-03-08.json","date_from":"orgeo","sha256":"6f54759d773493c8","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"3Ж","results":[
 {"name":"Маслова Евгения","year":1992,"team":"KuzmolovoJP","bib":"3","status":"OK","place":1,"time":10973,"points":135,"penalty":3,"punches":[[85,445],[72,735],[75,1333],[48,1802],[66,2056],[73,2884],[56,3313],[45,3813],[74,4070],[44,4477],[71,4805],[63,5165],[46,5908],[92,6192],[51,6678],[83,7408],[64,7986],[52,8317],[82,8989],[43,9611],[61,9881],[55,10162],[33,10544],[32,10751]]},

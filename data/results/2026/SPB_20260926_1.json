@@ -5,7 +5,7 @@
 "date":"2026-09-26",
 "name":"Золотые кольца (Свадебные)",
 "split":[
-{"date":"2026-09-26","source":"https://o-site.spb.ru/_races/260926S/260926SV_split.htm","local":"o-site.spb.ru/_races/260926S/260926SV_split.htm","date_from":"запись","sha256":"8afaa50dc6cbd535","parser":"sfr","converter":3,"software":"SFR","title":"Золотые Кольца 2026. командный выбор, Лемболово, 26.09.2026, СПЛИТЫ.",
+{"date":"2026-09-26","source":"https://o-site.spb.ru/_races/260926S/260926SV_split.htm","local":"o-site.spb.ru/_races/260926S/260926SV_split.htm","date_from":"запись","sha256":"8afaa50dc6cbd535","parser":"sfr","converter":4,"software":"SFR","title":"Золотые Кольца 2026. командный выбор, Лемболово, 26.09.2026, СПЛИТЫ.",
 "classes":[
 {"name":"A60","results":[
 {"name":"Шахунов Александр","year":1996,"team":"Hard Adventure","bib":"101","status":"OK","place":1,"time":1356,"punches":[[34,293],[39,398],[42,479],[40,547],[41,673],[38,750],[37,926],[46,995],[43,1075]]},

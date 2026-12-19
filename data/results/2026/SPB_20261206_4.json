@@ -5,7 +5,7 @@
 "date":"2026-12-06",
 "name":"Тренировочный старт Выборг",
 "split":[
-{"date":"2026-12-06","source":"https://o-site.spb.ru/_races/261206/261206_splits.htm","local":"o-site.spb.ru/_races/261206/261206_splits.htm","date_from":"запись","sha256":"01eb8adb97144481","parser":"sfr","converter":3,"software":"SFR","title":"тренировка 06.12.226. Калинино кросс к4лассика, 17:03:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD DA DB DC DD MA",
+{"date":"2026-12-06","source":"https://o-site.spb.ru/_races/261206/261206_splits.htm","local":"o-site.spb.ru/_races/261206/261206_splits.htm","date_from":"запись","sha256":"01eb8adb97144481","parser":"sfr","converter":4,"software":"SFR","title":"тренировка 06.12.226. Калинино кросс к4лассика, 17:03:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD DA DB DC DD MA",
 "classes":[
 {"name":"MA","controls":[51,38,42,44,41,40,32,34,43,44,35,45,53,46,52,50,49,47,54,100],"results":[
 {"last":"ЛАВРОВ","first":"ИВАН","team":"Выборг Ориентир Гармония","bib":"29","status":"OK","place":1,"time":2261,"splits":[91,224,302,375,437,488,604,703,839,970,1096,1300,1400,1493,1634,1708,1817,1813,2124,2241],"invalid":"накопленные времена убывают"},
@@ -74,7 +74,7 @@
 ]}
 ],
 "res":[
-{"date":"2026-12-06","source":"https://o-site.spb.ru/_races/261206/261206_res.htm","local":"o-site.spb.ru/_races/261206/261206_res.htm","date_from":"запись","sha256":"90c751084882c207","parser":"sfr","converter":3,"software":"SFR","title":"тренировка 06.12.226. Калинино кросс к4лассика, 17:03:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD DA DB DC DD MA",
+{"date":"2026-12-06","source":"https://o-site.spb.ru/_races/261206/261206_res.htm","local":"o-site.spb.ru/_races/261206/261206_res.htm","date_from":"запись","sha256":"90c751084882c207","parser":"sfr","converter":4,"software":"SFR","title":"тренировка 06.12.226. Калинино кросс к4лассика, 17:03:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC MD DA DB DC DD MA",
 "classes":[
 {"name":"MA","results":[
 {"last":"ЛАВРОВ","first":"ИВАН","team":"Выборг Ориентир Гармония","bib":"29","status":"OK","place":1,"time":2261},

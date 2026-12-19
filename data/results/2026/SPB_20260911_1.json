@@ -6,7 +6,7 @@
 "endDate":"2026-09-13",
 "name":"Всероссийские соревнования «Невский спринт»",
 "split":[
-{"date":"2026-09-11","local":"orgeo.ru/53700/2_2026-09-11.json","date_from":"orgeo","sha256":"5a7ced1dd191d117","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-09-11","local":"orgeo.ru/53700/2_2026-09-11.json","date_from":"orgeo","sha256":"5a7ced1dd191d117","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"ДТР","controls":[82,32,44,45,48,47,49,50,67,70,54,43,72,100],"results":[
 {"name":"Козловская Мария","year":2016,"team":"СШОР им Ю.Г. Королева-Феникс, р-н Красно","bib":"1627","status":"OK","place":1,"time":99,"splits":[null,73,136,177,294,355,525,587,652,686,742,770,841,875],"invalid":"время на КП 875 с больше результата 99 с"},
@@ -891,7 +891,7 @@
 {"name":"Булат Сергей","year":1939,"team":"Экран, р-н Выборгский","bib":"1513","status":"DNS"}
 ]}
 ]},
-{"date":"2026-09-12","local":"orgeo.ru/53700/3_2026-09-12.json","date_from":"orgeo","sha256":"d23a92745f82abee","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-09-12","local":"orgeo.ru/53700/3_2026-09-12.json","date_from":"orgeo","sha256":"d23a92745f82abee","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"ДТР","controls":[46,65,60,31,32,45,37,38,100],"results":[
 {"name":"Заец Василий","team":"Лично","bib":"777","status":"OK","place":1,"time":1967,"splits":[201,390,668,990,1194,1313,1494,1739,1920]},

@@ -6,7 +6,7 @@
 "endDate":"2026-02-17",
 "name":"Зимние старты в Зеркальном",
 "split":[
-{"date":"2026-02-15","source":"https://o-site.spb.ru/_races/260217/260215_split.htm","local":"o-site.spb.ru/_races/260217/260215_split.htm","date_from":"имя файла","sha256":"7d3d074b84d06f9b","parser":"sfr","converter":3,"software":"SFR","title":"Зимние старты в Зеркальном. Лыжная гонка - классика (0830143811Я), 15.02.2026. Промежуточные времена",
+{"date":"2026-02-15","source":"https://o-site.spb.ru/_races/260217/260215_split.htm","local":"o-site.spb.ru/_races/260217/260215_split.htm","date_from":"имя файла","sha256":"7d3d074b84d06f9b","parser":"sfr","converter":4,"software":"SFR","title":"Зимние старты в Зеркальном. Лыжная гонка - классика (0830143811Я), 15.02.2026. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[73,67,37,77,75,76,100],"results":[
 {"name":"ЗАБОЙКИНА ДАРЬЯ","year":2017,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"119","status":"OK","place":1,"time":1155,"splits":[150,258,561,757,888,1017,1140]},
@@ -277,7 +277,7 @@
 {"name":"ДЬЯЧЕНКО МИХАИЛ","year":2014,"team":"ГБУ ДО ДЮЦ Красногвардеец","bib":"204","status":"MP","splits":[null,854,1138,1373,2935,3143,4038]}
 ]}
 ]},
-{"date":"2026-02-17","local":"orgeo.ru/50247/2_2026-02-17.json","date_from":"orgeo","sha256":"56a15eb79772d500","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-02-17","local":"orgeo.ru/50247/2_2026-02-17.json","date_from":"orgeo","sha256":"56a15eb79772d500","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"A","controls":[31,32,33,49,34,40,35,36,47,48,50,100],"results":[
 {"name":"Галов Владимир","team":"Лично","bib":"601","status":"OK","place":1,"time":839,"splits":[34,107,220,323,374,405,504,626,713,745,807,822]}

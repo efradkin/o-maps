@@ -32,34 +32,5 @@
 {"last":"Гаврилова","first":"Елена","year":1980,"team":"Калинка ИВС","status":"OK","place":3,"time":3977,"splits":[341,528,815,885,1461,1624,2588,2810,3056,3345,3499,3709,3863,3979],"invalid":"время на КП 3979 с больше результата 3977 с"}
 ]}
 ]}
-],
-"res":[
-{"date":"2026-10-13","source":"https://o-site.spb.ru/_races/261013_night-o/20261013_res.html","local":"o-site.spb.ru/_races/261013_night-o/20261013_res.html","date_from":"запись","sha256":"8678b19d0439eb43","parser":"sportorg","converter":2,"software":"SportOrg",
-"classes":[
-{"name":"A","results":[
-{"last":"Яхновский","first":"Кирилл","year":1988,"team":"РЕБЯТА С НАШЕГО ДВОРА","status":"OK","place":1,"time":3065},
-{"last":"Цветков","first":"Михаил","year":1994,"team":"Белые ночи","status":"OK","place":2,"time":3165},
-{"last":"Беляева","first":"Людмила","year":1989,"team":"Top Point","status":"OK","place":3,"time":3211},
-{"last":"Кожин","first":"Леонид","year":2006,"team":"Dлительный","status":"OK","place":4,"time":3279},
-{"last":"Пульнев","first":"Марат","status":"OK","place":5,"time":3458},
-{"last":"Савенкова","first":"Елена","year":1985,"team":"Nord West","status":"OK","place":6,"time":3826},
-{"last":"Жирина","first":"Екатерина","year":2007,"team":"СДЮСШОР 2 СЕВЕРНЫЙ ВЕТЕР","status":"OK","place":6,"time":3826},
-{"last":"Митенков","first":"Андрей","year":1962,"team":"Азимут","status":"OK","place":8,"time":4004},
-{"last":"Евдокимов","first":"Артем","status":"OK","place":9,"time":4245},
-{"last":"Баум","first":"Светлана","year":2006,"team":"р-н Красногвардейский, лично","status":"OK","place":10,"time":4534},
-{"last":"Альмухаметова","first":"Фарида","year":1991,"team":"No pain - no rogain","status":"OK","place":11,"time":4584},
-{"last":"Золотых","first":"Екатерина","year":1972,"team":"GoldTeam","status":"OK","place":12,"time":5723}
-]},
-{"name":"C","results":[
-{"last":"Шинкаренко","first":"Тарислава","status":"OK","place":1,"time":1860},
-{"last":"Гаврилова","first":"Владислава","year":2011,"team":"Калинка ИВС","status":"OK","place":2,"time":4298},
-{"last":"Гаврилов","first":"Иван","year":2016,"team":"Калинка ИВС","status":"MP"}
-]},
-{"name":"B","results":[
-{"last":"Раев","first":"Павел","year":1981,"team":"Nord-West","status":"OK","place":1,"time":2407},
-{"last":"Лесников","first":"Станислав","year":1951,"team":"р-н Колпинский, лично","status":"OK","place":2,"time":3482},
-{"last":"Гаврилова","first":"Елена","year":1980,"team":"Калинка ИВС","status":"OK","place":3,"time":3977}
-]}
-]}
 ]
 }

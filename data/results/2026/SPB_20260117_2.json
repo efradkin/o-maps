@@ -6,7 +6,7 @@
 "endDate":"2026-01-18",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2026-01-17","local":"orgeo.ru/49323/1_2026-01-17.json","date_from":"orgeo","sha256":"cc37c1992db3e622","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-01-17","local":"orgeo.ru/49323/1_2026-01-17.json","date_from":"orgeo","sha256":"cc37c1992db3e622","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"ЗАБОЙКИНА ДАРЬЯ","year":2017,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"718","status":"OK","place":1,"time":1064,"punches":[[41,193],[42,521],[145,874],[46,972]]},
@@ -505,7 +505,7 @@
 {"name":"ЦЕРУШ ТАТЬЯНА","year":1991,"team":"Дефспорт","bib":"1038","status":"DNS"}
 ]}
 ]},
-{"date":"2026-01-18","local":"orgeo.ru/49323/2_2026-01-18.json","date_from":"orgeo","sha256":"93acadbe0c3e2f6c","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-01-18","local":"orgeo.ru/49323/2_2026-01-18.json","date_from":"orgeo","sha256":"93acadbe0c3e2f6c","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[65,43,61,59,50,100],"results":[
 {"name":"ЯКОВЛЕВА МАРИЯ","year":2016,"team":"ДТ Пушкин","bib":"817","status":"OK","place":1,"time":1492,"splits":[156,756,1035,1176,1361,1468]},

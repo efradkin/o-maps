@@ -6,7 +6,7 @@
 "endDate":"2026-09-28",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2026-09-26","local":"orgeo.ru/55690/1_2026-09-26.json","date_from":"orgeo","sha256":"07218542488d3e85","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-09-26","local":"orgeo.ru/55690/1_2026-09-26.json","date_from":"orgeo","sha256":"07218542488d3e85","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"А","controls":[31,34,35,36,37,38,43,44,32,33,45,47,48,51,52,53,100],"results":[
 {"name":"ЕВГЕНОВ СЕРГЕЙ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"518","status":"OK","place":1,"time":2413,"splits":[156,318,475,533,666,893,1136,1266,1392,1481,1587,1844,1887,2022,2099,2288,2376]},

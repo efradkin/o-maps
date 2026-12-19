@@ -5,7 +5,7 @@
 "date":"2026-02-23",
 "name":"Снежная тропа",
 "split":[
-{"date":"2026-02-23","source":"https://o-site.spb.ru/_races/260223_ST/split.htm","local":"reskeep.ru/event/download/results-file_id-842.html","date_from":"запись","sha256":"9de69c2ce62d60d7","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Кросс - спринт (0830011811Я), 23.02.2026. Промежуточные времена",
+{"date":"2026-02-23","source":"https://o-site.spb.ru/_races/260223_ST/split.htm","local":"reskeep.ru/event/download/results-file_id-842.html","date_from":"запись","sha256":"9de69c2ce62d60d7","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа. Кросс - спринт (0830011811Я), 23.02.2026. Промежуточные времена",
 "classes":[
 {"name":"ДТР","controls":[33,67,42,39,48,37,34,60,62,35,73,100],"results":[
 {"name":"Воробьёва Софья","team":"ДТ Пушкин","bib":"9186","status":"OK","place":1,"time":1376,"splits":[198,265,470,575,705,789,985,1068,1179,1259,1312,1363]},

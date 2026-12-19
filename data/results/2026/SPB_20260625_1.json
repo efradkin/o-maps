@@ -6,7 +6,7 @@
 "endDate":"2026-06-26",
 "name":"Ингрия",
 "res":[
-{"date":"2026-06-25","source":"https://o-site.spb.ru/_races/260625/260625_res.html","local":"o-site.spb.ru/_races/260625/260625_res.html","date_from":"имя файла","sha256":"fbb382d34b039e53","parser":"sfr","converter":3,"software":"SFR","title":"- Кросс - эстафета - 2 человека (0830061811Я) - 25.06.2026",
+{"date":"2026-06-25","source":"https://o-site.spb.ru/_races/260625/260625_res.html","local":"o-site.spb.ru/_races/260625/260625_res.html","date_from":"имя файла","sha256":"fbb382d34b039e53","parser":"sfr","converter":4,"software":"SFR","title":"- Кросс - эстафета - 2 человека (0830061811Я) - 25.06.2026",
 "classes":[
 {"name":"Ж12","results":[
 {"name":"Романенко Нелли Павлова Екатерина Романенко Нелли Павлова Екатерина","team":"Лидер, Лидер, Лидер, Лидер","bib":"145","rank":"1ю, 3р, 1ю, 3р","status":"OK","place":1,"time":3518},

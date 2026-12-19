@@ -6,7 +6,7 @@
 "endDate":"2026-05-24",
 "name":"Майские старты",
 "split":[
-{"date":"2026-05-23","source":"https://o-site.spb.ru/_races/260524/SPLIT1.html","local":"reskeep.ru/event/download/results-file_id-891.html","date_from":"заголовок","sha256":"a2a32da0613220eb","parser":"sfr","converter":3,"software":"SFR","title":"Майские старты - Кросс - спринт (0830011811Я) - 23.05.2026",
+{"date":"2026-05-23","source":"https://o-site.spb.ru/_races/260524/SPLIT1.html","local":"reskeep.ru/event/download/results-file_id-891.html","date_from":"заголовок","sha256":"a2a32da0613220eb","parser":"sfr","converter":4,"software":"SFR","title":"Майские старты - Кросс - спринт (0830011811Я) - 23.05.2026",
 "classes":[
 {"name":"ДТР","controls":[44,38,53,39,50,41,42,100],"results":[
 {"name":"ДУМСКИЙ КИРИЛЛ","bib":"815","status":"OK","place":1,"time":1419,"splits":[213,377,483,614,847,1050,1224,1381]},
@@ -325,7 +325,7 @@
 {"name":"ЛЫТАСОВА КАТЕРИНА","bib":"532","status":"MP","splits":[211,1598,3463,3769,5362,5665,6345,6444,null,null,null,null,7170]}
 ]}
 ]},
-{"date":"2026-05-24","source":"https://o-site.spb.ru/_races/260524/260524_split.html","local":"reskeep.ru/event/download/results-file_id-890.html","date_from":"имя файла","sha256":"cb0f919791be04db","parser":"sfr","converter":3,"software":"SFR","title":"Майские старты - Кросс - классика (0830021811Я) - 24.05.2026",
+{"date":"2026-05-24","source":"https://o-site.spb.ru/_races/260524/260524_split.html","local":"reskeep.ru/event/download/results-file_id-890.html","date_from":"имя файла","sha256":"cb0f919791be04db","parser":"sfr","converter":4,"software":"SFR","title":"Майские старты - Кросс - классика (0830021811Я) - 24.05.2026",
 "classes":[
 {"name":"ДТР","controls":[51,31,60,37,61,43,100],"results":[
 {"name":"ОВСЯНИК РОМАН","bib":"464","status":"OK","place":1,"time":1257,"splits":[227,388,674,790,1000,1147,1220]},

@@ -5,7 +5,7 @@
 "date":"2026-01-04",
 "name":"Кубок Белых ночей №6",
 "split":[
-{"date":"2026-01-04","source":"https://reskeep.ru/event/download/results-file?id=838","local":"reskeep.ru/event/download/results-file_id-838.html","date_from":"запись","sha256":"ad88eb99c0e86d5b","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 6 этап. Кросс - спринт (0830011811Я), 04.01.2026. Промежуточные времена",
+{"date":"2026-01-04","source":"https://reskeep.ru/event/download/results-file?id=838","local":"reskeep.ru/event/download/results-file_id-838.html","date_from":"запись","sha256":"ad88eb99c0e86d5b","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 6 этап. Кросс - спринт (0830011811Я), 04.01.2026. Промежуточные времена",
 "classes":[
 {"name":"MD","controls":[49,31,32,46,44,47,34,33,43,35,42,36,50],"results":[
 {"name":"Куприянов Андрей","year":1952,"team":"р-н Адмиралтейский, лично","bib":"140","status":"OK","place":1,"time":2235,"splits":[53073,264,425,621,818,1046,1166,1265,1493,1671,1830,2000,2228],"invalid":"накопленные времена убывают"},

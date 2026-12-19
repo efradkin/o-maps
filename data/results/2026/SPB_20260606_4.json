@@ -5,7 +5,7 @@
 "date":"2026-06-06",
 "name":"Контрольный старт",
 "split":[
-{"date":"2026-06-06","local":"orgeo.ru/53504/1_2026-06-06.json","date_from":"orgeo","sha256":"d1886bd2af76e0c6","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-06-06","local":"orgeo.ru/53504/1_2026-06-06.json","date_from":"orgeo","sha256":"d1886bd2af76e0c6","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж","controls":[34,35,36,37,38,39,40,37,41,42,43,44,46,47],"results":[
 {"name":"Райкова Светлана","bib":"119","status":"OK","place":1,"time":0,"splits":[284,380,1201,1353,1999,2168,2406,2578,2698,2960,3176,3352,null,3515],"invalid":"результат 0 с — меньше минуты; время на КП 3515 с больше результата 0 с"},
@@ -33,38 +33,6 @@
 {"name":"Буймов Михаил","bib":"112","status":"OK","place":10,"time":3604,"splits":[396,525,613,913,1138,1250,1578,1651,1985,2047,2138,2483,2602,2673,2929,3322,3473,3574]},
 {"name":"Гусейнов Роман","bib":"106","status":"MP","punches":[[36,184],[35,397],[34,502]]},
 {"name":"Родионов Иван","bib":"114","status":"MP","punches":[[36,196],[35,380],[34,509]]}
-]}
-]}
-],
-"res":[
-{"date":"2026-06-06","local":"orgeo.ru/53504/1_2026-06-06.json","date_from":"orgeo","sha256":"d1886bd2af76e0c6","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Ж","results":[
-{"name":"Райкова Светлана","bib":"119","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Ботова Елизавета","bib":"117","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Ботова Анастасия","bib":"111","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Лебедева Наталья","bib":"107","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Ковалева Софья","bib":"105","status":"OK","place":5,"time":2751},
-{"name":"Маслова Евгения","bib":"109","status":"OK","place":6,"time":3164},
-{"name":"Сенина Надежда","bib":"124","status":"OK","place":7,"time":3341},
-{"name":"Бородулина Ольга","bib":"115","status":"OK","place":8,"time":3751},
-{"name":"Веденяпина Полина","bib":"103","status":"MP"},
-{"name":"Ковалева Ольга","bib":"113","status":"MP"},
-{"name":"Нещерет Наталья","bib":"102","status":"MP"}
-]},
-{"name":"М","results":[
-{"name":"Чегаровский Михаил","bib":"120","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Земляков Алексей","bib":"118","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Алябьев Константин","bib":"116","status":"OK","place":1,"time":0,"invalid":"результат 0 с — меньше минуты"},
-{"name":"Сомов НикитосПападос","bib":"122","status":"OK","place":4,"time":2540},
-{"name":"Лахманов Алексей","bib":"110","status":"OK","place":5,"time":2586},
-{"name":"Райков Александр","bib":"121","status":"OK","place":6,"time":2705},
-{"name":"Горохов Сергей","bib":"108","status":"OK","place":7,"time":2803},
-{"name":"Соколов Алексей","bib":"101","status":"OK","place":8,"time":2821},
-{"name":"Степанов Никита","bib":"104","status":"OK","place":9,"time":3004},
-{"name":"Буймов Михаил","bib":"112","status":"OK","place":10,"time":3604},
-{"name":"Гусейнов Роман","bib":"106","status":"MP"},
-{"name":"Родионов Иван","bib":"114","status":"MP"}
 ]}
 ]}
 ]

@@ -6,7 +6,7 @@
 "endDate":"2026-07-26",
 "name":"Кубок Белых ночей №17,18",
 "split":[
-{"date":"2026-07-25","local":"orgeo.ru/54186/1_2026-07-25.json","date_from":"orgeo","sha256":"cd49aa342020085c","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-07-25","local":"orgeo.ru/54186/1_2026-07-25.json","date_from":"orgeo","sha256":"cd49aa342020085c","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"ЖD","controls":[31,32,33,34,35,37,38,39,40,100],"results":[
 {"name":"Алифанова Ирина","team":"Калинка ИВС","bib":"15","status":"OK","place":1,"time":3658,"splits":[886,1996,2108,2181,2416,2697,2931,3206,3373,3559]},
@@ -106,7 +106,7 @@
 {"name":"Тищенко Даниил","team":"OrientPRO Club","bib":"65","status":"MP","punches":[[41,225],[32,1812]]}
 ]}
 ]},
-{"date":"2026-07-26","local":"orgeo.ru/54186/2_2026-07-26.json","date_from":"orgeo","sha256":"eceba74a5c4787ff","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-07-26","local":"orgeo.ru/54186/2_2026-07-26.json","date_from":"orgeo","sha256":"eceba74a5c4787ff","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"ЖD","controls":[50,47,49,51,43,34,33,46,48,100],"results":[
 {"name":"Карпельсон Ася","bib":"93","status":"OK","place":1,"time":2174,"splits":[70,293,558,889,1132,1246,1462,1700,1836,2102]},
@@ -175,181 +175,6 @@
 {"name":"Гордышевский Семен","bib":"91","status":"OK","place":4,"time":5827,"splits":[431,857,1684,2461,2629,2972,3159,3355,3695,4293,4691,5239,5404,5756]},
 {"name":"Зелин Алексей","team":"р-н Красносельский, лично","bib":"62","status":"OK","place":5,"time":7379,"splits":[306,1696,2617,3178,3461,3826,4034,4260,5440,5828,6683,6946,7063,7316]},
 {"name":"Тищенко Даниил","team":"OrientPRO Club","bib":"65","status":"OK","place":6,"time":8986,"splits":[407,1902,2518,4178,4536,5501,6049,6569,8956,8960,8968,8976,8984,null]},
-{"name":"Галль Арсений","bib":"107","status":"MP"},
-{"name":"Галль Артем","bib":"106","status":"MP"}
-]}
-]}
-],
-"res":[
-{"date":"2026-07-25","local":"orgeo.ru/54186/1_2026-07-25.json","date_from":"orgeo","sha256":"cd49aa342020085c","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"ЖD","results":[
-{"name":"Алифанова Ирина","team":"Калинка ИВС","bib":"15","status":"OK","place":1,"time":3658},
-{"name":"Беляева Диана","bib":"81","status":"OK","place":2,"time":5201},
-{"name":"Беляева Ульяна","bib":"82","status":"OK","place":3,"time":5233},
-{"name":"Лагутина Анастасия","team":"Санкт-Петербург, лично","bib":"2","status":"OK","place":4,"time":5799},
-{"name":"Соколова Арина","team":"Веста Приозерск","bib":"3","status":"MP"}
-]},
-{"name":"ЖА","results":[
-{"name":"Кононова Екатерина","bib":"72","status":"OK","place":1,"time":4064},
-{"name":"Беляева Людмила","bib":"74","status":"OK","place":2,"time":4218}
-]},
-{"name":"ЖВ","results":[
-{"name":"Зелина Елизавета","team":"р-н Красносельский, лично","bib":"8","status":"OK","place":1,"time":3522},
-{"name":"Сорокина Анфиса","team":"Звезда","bib":"11","status":"OK","place":2,"time":3951},
-{"name":"Золотых Екатерина","bib":"80","status":"OK","place":3,"time":5991},
-{"name":"Афанасьева Мария","team":"Санкт-Петербург, лично","bib":"6","status":"OK","place":4,"time":7001},
-{"name":"Черногаева Елена","team":"Бодрые морковки","bib":"13","status":"OK","place":5,"time":7410},
-{"name":"Лагутина Варвара","team":"Санкт-Петербург, лично","bib":"10","status":"OK","place":6,"time":7839},
-{"name":"Качевская Наталья","team":"р-н Выборгский, лично","bib":"19","status":"OK","place":7,"time":8094},
-{"name":"Катина Людмила","team":"Dикие","bib":"9","status":"MP"}
-]},
-{"name":"ЖС","results":[
-{"name":"Кононова Алена","bib":"68","status":"OK","place":1,"time":2519},
-{"name":"Кононова Варвара","bib":"67","status":"OK","place":2,"time":2557},
-{"name":"Шмидт Ангелина","bib":"66","status":"OK","place":3,"time":3697},
-{"name":"Белявцева Алиса","team":"Звезда","bib":"16","status":"OK","place":4,"time":4075},
-{"name":"Зайцева Ольга","team":"р-н Пушкинский, лично","bib":"17","status":"OK","place":5,"time":4989},
-{"name":"Кирова Анна","team":"PomOrTeam","bib":"20","status":"OK","place":6,"time":5194},
-{"name":"Колосова Елена","team":"Белые ночи","bib":"89","status":"OK","place":7,"time":5426},
-{"name":"Иванова Татьяна","team":"Карпельсоны","bib":"18","status":"OK","place":8,"time":5512},
-{"name":"Минеева Евгения","team":"ИЖОРА","bib":"23","status":"OK","place":9,"time":5657},
-{"name":"Бучатская Карина","bib":"87","status":"OK","place":10,"time":6078},
-{"name":"Беляева Лидия","bib":"84","status":"OK","place":11,"time":6447},
-{"name":"Алифанова Анастасия","team":"Калинка ИВС","bib":"14","status":"OK","place":12,"time":6474},
-{"name":"Ерохова Светлана","bib":"83","status":"OK","place":13,"time":6619},
-{"name":"Грязневич Елена","bib":"86","status":"OK","place":14,"time":7458},
-{"name":"Семенова Елена","bib":"85","status":"OK","place":15,"time":7490},
-{"name":"Шумович Елена","team":"Звезда","bib":"26","status":"OK","place":16,"time":7798},
-{"name":"Новосёлова Алеся","team":"р-н Красногвардейский, лично","bib":"24","status":"OK","place":17,"time":8433},
-{"name":"Малетина Анастасия","team":"Будущие чемпионы","bib":"22","status":"MP"},
-{"name":"Шумович Лидия","team":"Звезда","bib":"27","status":"MP"}
-]},
-{"name":"МD","results":[
-{"name":"Симаньков Захар","bib":"70","status":"OK","place":1,"time":3001},
-{"name":"Алифанов Дмитрий","team":"Калинка ИВС","bib":"28","status":"OK","place":2,"time":4187},
-{"name":"Соловьев Василий","bib":"90","status":"OK","place":3,"time":7312},
-{"name":"Соколов Иван","team":"Веста Приозерск","bib":"31","status":"OK","place":4,"time":7647},
-{"name":"Зелин Фёдор","team":"р-н Красносельский, лично","bib":"30","status":"MP"}
-]},
-{"name":"МА","results":[
-{"name":"Ерохов Тимофей","bib":"69","status":"OK","place":1,"time":3419},
-{"name":"Пешехонов Игорь","team":"PomOrTeam","bib":"39","status":"OK","place":2,"time":3689},
-{"name":"Мосейчук Павел","team":"КТТиБ","bib":"37","status":"OK","place":3,"time":3862},
-{"name":"Разкин Сергей","team":"КТТиБ","bib":"40","status":"OK","place":4,"time":3910},
-{"name":"Кононов Иван","bib":"73","status":"OK","place":5,"time":3940},
-{"name":"Пархоменко Александр","bib":"78","status":"OK","place":6,"time":4382},
-{"name":"Половнев Александр","bib":"75","status":"OK","place":7,"time":4748},
-{"name":"Фоминых Павел","team":"МБУ \"ЦФКиС \"Заневский\"","bib":"43","status":"OK","place":8,"time":5159},
-{"name":"Варфоломеев Сергей","team":"р-н Выборгский, лично","bib":"33","status":"OK","place":9,"time":5313},
-{"name":"Иванов Андрей","team":"Кузьмолово АИ","bib":"35","status":"OK","place":10,"time":5317},
-{"name":"Дешко Валерий","team":"Азимут","bib":"34","status":"OK","place":11,"time":5366},
-{"name":"Беляев Сергей","bib":"77","status":"OK","place":12,"time":5648},
-{"name":"Золотых Андрей","bib":"79","status":"OK","place":13,"time":5893},
-{"name":"Осипов Александр","team":"Азимут","bib":"38","status":"OK","place":14,"time":5958},
-{"name":"Тищенко Станислав","team":"OrientPRO Club","bib":"42","status":"OK","place":15,"time":6543},
-{"name":"Тищенко Александр","team":"OrientPRO Club","bib":"45","status":"OK","place":16,"time":7504}
-]},
-{"name":"МВ","results":[
-{"name":"Максимов Олег","team":"110","bib":"52","status":"OK","place":1,"time":3541},
-{"name":"Федоров Тарас","team":"ИЖОРА","bib":"58","status":"OK","place":2,"time":3844},
-{"name":"Карпельсон Александр","team":"Карпельсоны","bib":"48","status":"OK","place":3,"time":3948},
-{"name":"Малетин Глеб","team":"Будущие чемпионы","bib":"53","status":"OK","place":4,"time":3951},
-{"name":"Яхновский Кирилл","team":"РЕБЯТА С НАШЕГО ДВОРА","bib":"60","status":"OK","place":5,"time":4250},
-{"name":"Пасечник Владимир","team":"ИЖОРА","bib":"54","status":"OK","place":6,"time":4265},
-{"name":"Пасечник Серёга","team":"ИЖОРА","bib":"55","status":"OK","place":7,"time":4489},
-{"name":"Лагутин Дмитрий","team":"Санкт-Петербург, лично","bib":"50","status":"OK","place":8,"time":4982},
-{"name":"Кириченко Игорь","bib":"71","status":"OK","place":9,"time":5217},
-{"name":"Лесников Станислав","team":"р-н Колпинский, лично","bib":"51","status":"OK","place":10,"time":5407},
-{"name":"Кутузов Андрей","team":"ИЖОРА","bib":"49","status":"OK","place":11,"time":5581},
-{"name":"Разметов Андрей","team":"р-н Калининский, лично","bib":"56","status":"OK","place":12,"time":6022},
-{"name":"Шумович Лев","team":"Звезда","bib":"59","status":"OK","place":13,"time":6514},
-{"name":"Асханутдинов Максим","team":"Бодрые морковки","bib":"47","status":"OK","place":14,"time":7419},
-{"name":"Ушанов Вадим","team":"Азимут","bib":"57","status":"OK","place":15,"time":8336}
-]},
-{"name":"МС","results":[
-{"name":"Беляков Михаил","bib":"76","status":"OK","place":1,"time":1896},
-{"name":"Бучатский Андрей","bib":"88","status":"OK","place":2,"time":5134},
-{"name":"Зелин Алексей","team":"р-н Красносельский, лично","bib":"62","status":"OK","place":3,"time":5276},
-{"name":"Гордышевский Семен","bib":"91","status":"OK","place":4,"time":6548},
-{"name":"Фоминых Степан","team":"МБУ \"ЦФКиС \"Заневский\"","bib":"64","status":"OK","place":5,"time":10997}
-]},
-{"name":"МВ-рельеф","results":[
-{"name":"Лютов Игорь","team":"Звезда","bib":"61","status":"MP"}
-]},
-{"name":"МС-рельеф","results":[
-{"name":"Тищенко Даниил","team":"OrientPRO Club","bib":"65","status":"MP"}
-]}
-]},
-{"date":"2026-07-26","local":"orgeo.ru/54186/2_2026-07-26.json","date_from":"orgeo","sha256":"eceba74a5c4787ff","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"ЖD","results":[
-{"name":"Карпельсон Ася","bib":"93","status":"OK","place":1,"time":2174},
-{"name":"Лагутина Анастасия","team":"Санкт-Петербург, лично","bib":"2","status":"OK","place":2,"time":4764},
-{"name":"Пилосьян Оля","bib":"108","status":"OK","place":3,"time":8346},
-{"name":"Антонова Елена","bib":"102","status":"MP"}
-]},
-{"name":"ЖВ","results":[
-{"name":"Зелина Елизавета","team":"р-н Красносельский, лично","bib":"8","status":"OK","place":1,"time":3326},
-{"name":"Базиль Ева","bib":"101","status":"OK","place":2,"time":3727},
-{"name":"Лагутина Варвара","team":"Санкт-Петербург, лично","bib":"10","status":"OK","place":3,"time":5075},
-{"name":"Гаврилова Елена","team":"Калинка ИВС","bib":"7","status":"OK","place":4,"time":5111},
-{"name":"Пилосьян Ирина","bib":"104","status":"OK","place":5,"time":6179},
-{"name":"Афанасьева Мария","team":"Санкт-Петербург, лично","bib":"6","status":"OK","place":6,"time":6342},
-{"name":"Катина Людмила","team":"Dикие","bib":"9","status":"OK","place":7,"time":7357},
-{"name":"Титова Наталья","team":"Мамонты","bib":"12","status":"OK","place":8,"time":8966}
-]},
-{"name":"ЖС","results":[
-{"name":"Кононова Алена","bib":"68","status":"OK","place":1,"time":2318},
-{"name":"Кононова Варвара","bib":"67","status":"OK","place":2,"time":2419},
-{"name":"Кононова Екатерина","bib":"72","status":"OK","place":3,"time":2465},
-{"name":"Грязневич Елена","bib":"86","status":"OK","place":4,"time":4069},
-{"name":"Бучатская Карина","bib":"87","status":"OK","place":5,"time":5197},
-{"name":"Алифанова Ирина","team":"Калинка ИВС","bib":"15","status":"OK","place":6,"time":5809},
-{"name":"Кирова Анна","team":"PomOrTeam","bib":"20","status":"OK","place":7,"time":5945},
-{"name":"Колосова Елена","team":"Белые ночи","bib":"89","status":"OK","place":8,"time":5960},
-{"name":"Косорукова Татьяна","bib":"92","status":"MP"}
-]},
-{"name":"МD","results":[
-{"name":"Соловьев Василий","bib":"90","status":"OK","place":1,"time":5797}
-]},
-{"name":"МА","results":[
-{"name":"Колесников Егор","bib":"99","status":"OK","place":1,"time":3367},
-{"name":"Кононов Иван","bib":"73","status":"OK","place":2,"time":3785},
-{"name":"Пешехонов Игорь","team":"PomOrTeam","bib":"39","status":"OK","place":3,"time":4480},
-{"name":"Косоруков Антон","bib":"103","status":"OK","place":4,"time":5028},
-{"name":"Горев Кирилл","bib":"105","status":"OK","place":5,"time":5155},
-{"name":"Волков Петр","bib":"97","status":"OK","place":6,"time":5465},
-{"name":"Тищенко Станислав","team":"OrientPRO Club","bib":"42","status":"OK","place":7,"time":5472},
-{"name":"Титов Вячеслав","team":"Мамонты","bib":"41","status":"OK","place":8,"time":5748},
-{"name":"Дешко Валерий","team":"Азимут","bib":"34","status":"OK","place":9,"time":6036},
-{"name":"Осипов Александр","team":"Азимут","bib":"38","status":"OK","place":10,"time":6725},
-{"name":"Шамров Игорь","bib":"109","status":"OK","place":11,"time":8194},
-{"name":"Тищенко Александр","team":"OrientPRO Club","bib":"45","status":"OK","place":12,"time":9200}
-]},
-{"name":"МА-рельеф","results":[
-{"name":"Бураго Алексей","team":"КУЗЬМОЛОВО","bib":"32","status":"OK","place":1,"time":4332},
-{"name":"Гудилин Александр","team":"р-н Калининский, лично","bib":"44","status":"OK","place":2,"time":5527}
-]},
-{"name":"МВ","results":[
-{"name":"Колесников Игорь","bib":"100","status":"OK","place":1,"time":3243},
-{"name":"Лагутин Дмитрий","team":"Санкт-Петербург, лично","bib":"50","status":"OK","place":2,"time":3347},
-{"name":"Карпельсон Александр","team":"Карпельсоны","bib":"48","status":"OK","place":3,"time":3422},
-{"name":"Раев Евгений","bib":"94","status":"OK","place":4,"time":3511},
-{"name":"Раев Павел","bib":"95","status":"OK","place":5,"time":3632},
-{"name":"Разметов Андрей","team":"р-н Калининский, лично","bib":"56","status":"OK","place":6,"time":4962},
-{"name":"Лесников Станислав","team":"р-н Колпинский, лично","bib":"51","status":"OK","place":7,"time":5584},
-{"name":"Кириченко Игорь","bib":"71","status":"OK","place":8,"time":7091},
-{"name":"Шумович Лев","team":"Звезда","bib":"59","status":"OK","place":9,"time":7143},
-{"name":"Ушанов Вадим","team":"Азимут","bib":"57","status":"OK","place":10,"time":8204}
-]},
-{"name":"МС","results":[
-{"name":"Антонов Сергей","bib":"98","status":"OK","place":1,"time":3180},
-{"name":"Антонов Юрий","bib":"96","status":"OK","place":2,"time":3546},
-{"name":"Бучатский Андрей","bib":"88","status":"OK","place":3,"time":5440},
-{"name":"Гордышевский Семен","bib":"91","status":"OK","place":4,"time":5827},
-{"name":"Зелин Алексей","team":"р-н Красносельский, лично","bib":"62","status":"OK","place":5,"time":7379},
-{"name":"Тищенко Даниил","team":"OrientPRO Club","bib":"65","status":"OK","place":6,"time":8986},
 {"name":"Галль Арсений","bib":"107","status":"MP"},
 {"name":"Галль Артем","bib":"106","status":"MP"}
 ]}

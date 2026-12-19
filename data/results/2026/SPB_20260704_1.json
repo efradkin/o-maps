@@ -6,7 +6,7 @@
 "endDate":"2026-07-06",
 "name":"Белые ночи, Чемпионат СЗФО",
 "split":[
-{"date":"2026-07-03","source":"https://o-site.spb.ru/_races/260702_bn/split1.html","local":"reskeep.ru/event/download/results-file_id-902.html","date_from":"заголовок","sha256":"a1f08452b107da85","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2026 - спринт - 03.07.2026",
+{"date":"2026-07-03","source":"https://o-site.spb.ru/_races/260702_bn/split1.html","local":"reskeep.ru/event/download/results-file_id-902.html","date_from":"заголовок","sha256":"a1f08452b107da85","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2026 - спринт - 03.07.2026",
 "classes":[
 {"name":"Ж10","controls":[53,54,58,57,56,100],"results":[
 {"name":"Григорьева Нелли","bib":"1337","status":"OK","place":1,"time":769,"splits":[141,270,376,527,689,749]},
@@ -854,7 +854,7 @@
 {"name":"Балдина Карина","bib":"2054","status":"MP"}
 ]}
 ]},
-{"date":"2026-07-04","source":"https://o-site.spb.ru/_races/260702_bn/split2.html","local":"reskeep.ru/event/download/results-file_id-903.html","date_from":"заголовок","sha256":"07be815286dd86ee","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2026 - лонг - 04.07.2026",
+{"date":"2026-07-04","source":"https://o-site.spb.ru/_races/260702_bn/split2.html","local":"reskeep.ru/event/download/results-file_id-903.html","date_from":"заголовок","sha256":"07be815286dd86ee","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2026 - лонг - 04.07.2026",
 "classes":[
 {"name":"Ж10","controls":[71,72,73,74,75,76,77,100],"results":[
 {"name":"Тучина Мария","bib":"1853","status":"OK","place":1,"time":1774,"splits":[129,565,683,874,1248,1530,1671,1743]},
@@ -1810,7 +1810,7 @@
 {"name":"Качевская Наталья","bib":"1771","status":"MP","splits":[1626,2560,null,null,3402,null,null,null,5186]}
 ]}
 ]},
-{"date":"2026-07-05","source":"https://o-site.spb.ru/_races/260702_bn/split3.html","local":"reskeep.ru/event/download/results-file_id-904.html","date_from":"заголовок","sha256":"6573b75c35a1ca17","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2026 - классика - 05.07.2026",
+{"date":"2026-07-05","source":"https://o-site.spb.ru/_races/260702_bn/split3.html","local":"reskeep.ru/event/download/results-file_id-904.html","date_from":"заголовок","sha256":"6573b75c35a1ca17","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2026 - классика - 05.07.2026",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"name":"Тучина Мария","bib":"1853","status":"OK","place":1,"time":1007,"splits":[122,374,496,676,883,943,996]},

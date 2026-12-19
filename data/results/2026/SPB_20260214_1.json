@@ -5,7 +5,7 @@
 "date":"2026-02-14",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2026-02-14","local":"orgeo.ru/50222/1_2026-02-14.json","date_from":"orgeo","sha256":"fca5c32f7b03e148","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-02-14","local":"orgeo.ru/50222/1_2026-02-14.json","date_from":"orgeo","sha256":"fca5c32f7b03e148","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[72,70,71,74,61,55,48,78,100],"results":[
 {"name":"БОЛДИНА МАРИЯ","team":"ГБУ ДО СШ «Экран» дельта","bib":"140","status":"OK","place":1,"time":1753,"splits":[430,567,770,951,1191,1343,1577,1697,1732]},

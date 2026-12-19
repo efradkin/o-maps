@@ -5,7 +5,7 @@
 "date":"2026-01-11",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2026-01-11","local":"orgeo.ru/48166/2_2026-01-11.json","date_from":"orgeo","sha256":"acf04d296662b1f9","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-01-11","local":"orgeo.ru/48166/2_2026-01-11.json","date_from":"orgeo","sha256":"acf04d296662b1f9","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[56,34,47,57,48,53,100],"results":[
 {"name":"Болдина Мария","year":2016,"team":"78_Delta","bib":"3","status":"OK","place":1,"time":1081,"splits":[133,310,391,601,706,827,1020]},

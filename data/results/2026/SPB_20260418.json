@@ -5,7 +5,7 @@
 "date":"2026-04-18",
 "name":"Охта Парк классика",
 "split":[
-{"date":"2026-04-18","source":"https://o-site.spb.ru/_races/260418_bn/260418_res.htm","local":"reskeep.ru/event/download/results-file_id-875.html","date_from":"запись","sha256":"8db566e0d4cae668","parser":"sfr","converter":3,"software":"SFR","title":"Охта парк классика. , . Промежуточные времена",
+{"date":"2026-04-18","source":"https://o-site.spb.ru/_races/260418_bn/260418_res.htm","local":"reskeep.ru/event/download/results-file_id-875.html","date_from":"запись","sha256":"8db566e0d4cae668","parser":"sfr","converter":4,"software":"SFR","title":"Охта парк классика. , . Промежуточные времена",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,49,36,37,38,39,52,40,41,42,43,50,44,45,46,47,48],"results":[
 {"name":"Родионов Богдан","year":1996,"team":"Kuzmolovo JP","bib":"197","status":"OK","place":1,"time":2628,"splits":[114,198,342,395,506,645,738,942,1091,1194,1391,1488,1653,1846,1998,2045,2160,2308,2446,2545,2608]},

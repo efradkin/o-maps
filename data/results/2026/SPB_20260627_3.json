@@ -5,7 +5,7 @@
 "date":"2026-06-27",
 "name":"ММС #2, пролог",
 "split":[
-{"date":"2026-06-27","source":"https://o-site.spb.ru/_races/mms2026/split2a.html","local":"o-site.spb.ru/_races/mms2026/split2a.html","date_from":"запись","sha256":"84204c9841ae6e7a","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина - Пролог - 27.06.2026",
+{"date":"2026-06-27","source":"https://o-site.spb.ru/_races/mms2026/split2a.html","local":"o-site.spb.ru/_races/mms2026/split2a.html","date_from":"запись","sha256":"84204c9841ae6e7a","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина - Пролог - 27.06.2026",
 "classes":[
 {"name":"Ж10","controls":[31,37,38,36,33,44,100],"results":[
 {"name":"Сидорова Мария","bib":"1430","status":"OK","place":1,"time":1162,"splits":[110,233,420,595,773,1040,1135]},

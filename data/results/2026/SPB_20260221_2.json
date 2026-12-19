@@ -6,7 +6,7 @@
 "endDate":"2026-02-22",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2026-02-21","local":"orgeo.ru/49121/2_2026-02-21.json","date_from":"orgeo","sha256":"bedb78ae2a8448e3","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-02-21","local":"orgeo.ru/49121/2_2026-02-21.json","date_from":"orgeo","sha256":"bedb78ae2a8448e3","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[59,42,56,54,35,55,52,57,100],"results":[
 {"name":"Повинская Анастасия","year":2016,"team":"МБУ ЦФКиС Заневский","bib":"724","status":"OK","place":1,"time":1105,"splits":[92,254,331,395,550,766,825,945,1072]},
@@ -327,7 +327,7 @@
 {"name":"Коваленко Николай","year":1954,"team":"Коваленко","bib":"524","status":"DNS"}
 ]}
 ]},
-{"date":"2026-02-22","local":"orgeo.ru/49121/4_2026-02-22.json","date_from":"orgeo","sha256":"31b0489c296aefba","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-02-22","local":"orgeo.ru/49121/4_2026-02-22.json","date_from":"orgeo","sha256":"31b0489c296aefba","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"Кириллова Арина","year":2016,"team":"Кировский р-н","bib":"71","status":"OK","place":1,"time":1685,"punches":[[31,245],[32,612],[133,999],[34,1196],[145,1479],[46,1647]]},

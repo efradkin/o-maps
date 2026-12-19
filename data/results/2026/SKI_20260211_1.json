@@ -1,0 +1,20 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SKI_20260211_1",
+"date":"2026-02-11",
+"name":"Тренировка",
+"res":[
+{"date":"2026-02-11","local":"orgeo.ru/50145/1_2026-02-11.json","date_from":"orgeo","sha256":"bd524b60f7704c45","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Ж11-12","results":[
+{"name":"Кёся Виктория","year":2015,"team":"Киришский р-н, лично","bib":"2","status":"OK","place":1,"time":1290},
+{"name":"Кёся Александра","year":2015,"team":"Киришский р-н, лично","bib":"1","status":"OK","place":2,"time":1352}
+]},
+{"name":"М13-14","results":[
+{"name":"Кисель Радован","year":2012,"team":"Киришский р-н, лично","bib":"4","status":"OK","place":1,"time":1004},
+{"name":"Фролов Егор","year":2012,"team":"Киришский р-н, лично","bib":"3","status":"OK","place":2,"time":1154}
+]}
+]}
+]
+}

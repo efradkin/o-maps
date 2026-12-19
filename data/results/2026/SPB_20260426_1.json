@@ -5,7 +5,7 @@
 "date":"2026-04-26",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2026-04-26","source":"https://o-site.spb.ru/_races/260426/260426_split.html","local":"reskeep.ru/event/download/results-file_id-881.html","date_from":"запись","sha256":"9fdc7866bdeb1c97","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - спринт (0830011811Я) - 26.04.2026",
+{"date":"2026-04-26","source":"https://o-site.spb.ru/_races/260426/260426_split.html","local":"reskeep.ru/event/download/results-file_id-881.html","date_from":"запись","sha256":"9fdc7866bdeb1c97","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга - Кросс - спринт (0830011811Я) - 26.04.2026",
 "classes":[
 {"name":"ДТР","controls":[38,75,76,57,43,35,53,45,100],"results":[
 {"name":"Беляева Лидия","bib":"1539","status":"OK","place":1,"time":1150,"splits":[274,371,428,550,637,844,857,1057,1117]},

@@ -6,7 +6,7 @@
 "endDate":"2026-02-08",
 "name":"Февральская лыжня",
 "split":[
-{"date":"2026-02-07","local":"orgeo.ru/49976/1_2026-02-07.json","date_from":"orgeo","sha256":"c63460ad8adc01df","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-02-07","local":"orgeo.ru/49976/1_2026-02-07.json","date_from":"orgeo","sha256":"c63460ad8adc01df","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[63,60,43,44,45,54,62,100],"results":[
 {"name":"ПОВИНСКАЯ АНАСТАСИЯ","year":2016,"team":"МБУ ЦФКиС Заневский","bib":"334","status":"OK","place":1,"time":728,"splits":[126,210,313,357,475,596,660,717]},
@@ -155,7 +155,7 @@
 {"name":"ЛЕСНИКОВ СТАНИСЛАВ","year":1951,"team":"Азимут","bib":"125","status":"DNS"}
 ]}
 ]},
-{"date":"2026-02-08","local":"orgeo.ru/49976/2_2026-02-08.json","date_from":"orgeo","sha256":"4b63066268b58bfb","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2026-02-08","local":"orgeo.ru/49976/2_2026-02-08.json","date_from":"orgeo","sha256":"4b63066268b58bfb","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[55,62,63,38,53,100],"results":[
 {"name":"ЗАБОЙКИНА ДАРЬЯ","year":2017,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"227","status":"OK","place":1,"time":1012,"splits":[181,340,532,717,896,996]},

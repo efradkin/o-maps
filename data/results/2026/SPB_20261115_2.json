@@ -5,7 +5,7 @@
 "date":"2026-11-15",
 "name":"Кубок Белых ночей 3 этап",
 "split":[
-{"date":"2026-11-15","source":"https://reskeep.ru/event/download/results-file?id=954","local":"reskeep.ru/event/download/results-file_id-954.html","date_from":"запись","sha256":"f074c662b8e36b68","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых ночей 3 этап. Кросс - классика (0830021811Я), 15.11.2026. Промежуточные времена",
+{"date":"2026-11-15","source":"https://reskeep.ru/event/download/results-file?id=954","local":"reskeep.ru/event/download/results-file_id-954.html","date_from":"запись","sha256":"f074c662b8e36b68","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых ночей 3 этап. Кросс - классика (0830021811Я), 15.11.2026. Промежуточные времена",
 "classes":[
 {"name":"ЖА","controls":[39,42,41,40,43,32,44,33,45,34,35,48,49,50,36,51,47,46,37,38],"results":[
 {"name":"Кононова Екатерина","bib":"593","status":"OK","place":1,"time":3763,"splits":[204,514,664,760,1020,1104,1250,1394,1503,1633,1782,2044,2346,2460,2685,2853,3146,3316,3682,3731]},

@@ -5,7 +5,7 @@
 "date":"2026-05-23",
 "name":"Царскосельский азимут",
 "split":[
-{"date":"2026-05-23","source":"https://o-site.spb.ru/_races/260523/260523_split.html","local":"o-site.spb.ru/_races/260523/260523_split.html","date_from":"запись","sha256":"9a6ab5e9d3cb9377","parser":"sfr","converter":3,"software":"SFR","title":"Царскосельский Азимут 2026 - Кросс - классика (0830021811Я) - 23.05.2026",
+{"date":"2026-05-23","source":"https://o-site.spb.ru/_races/260523/260523_split.html","local":"o-site.spb.ru/_races/260523/260523_split.html","date_from":"запись","sha256":"9a6ab5e9d3cb9377","parser":"sfr","converter":4,"software":"SFR","title":"Царскосельский Азимут 2026 - Кросс - классика (0830021811Я) - 23.05.2026",
 "classes":[
 {"name":"ДТР","controls":[34,67,32,35,38,68,69,63,40,33],"results":[
 {"name":"Никоноров Андрей","bib":"826","status":"OK","place":1,"time":2002,"splits":[199,272,436,549,744,899,1101,1438,1576,1829]},

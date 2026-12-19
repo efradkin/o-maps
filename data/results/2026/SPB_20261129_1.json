@@ -5,7 +5,7 @@
 "date":"2026-11-29",
 "name":"Кавголовская классика",
 "split":[
-{"date":"2026-11-29","source":"https://o-site.spb.ru/_races/261129_bn/261129_res.html","local":"reskeep.ru/event/download/results-file_id-958.html","date_from":"запись","sha256":"039c3d0c7f06183e","parser":"sfr","converter":3,"software":"SFR","title":"- кавголовская классика - 29.11.2026",
+{"date":"2026-11-29","source":"https://o-site.spb.ru/_races/261129_bn/261129_res.html","local":"reskeep.ru/event/download/results-file_id-958.html","date_from":"запись","sha256":"039c3d0c7f06183e","parser":"sfr","converter":4,"software":"SFR","title":"- кавголовская классика - 29.11.2026",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,54,55,36,56,57,37,38,39,40,41,52,53,42,43,44,45,46,47,48,49,50,51],"results":[
 {"name":"Горбатенков Игорь","bib":"408","status":"OK","place":1,"time":2748,"splits":[108,172,406,470,540,671,818,938,1114,1230,1266,1326,1415,1491,1573,1675,1764,1818,1999,2213,2372,2488,2555,2608,2636,2673,2711]},

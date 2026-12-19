@@ -5,7 +5,7 @@
 "date":"2026-05-09",
 "name":"Памяти дня Победы",
 "split":[
-{"date":"2026-05-09","source":"https://o-site.spb.ru/_races/260509/Split_090526.htm","local":"reskeep.ru/event/download/results-file_id-886.html","date_from":"запись","sha256":"2ce97537503cee9f","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования, посвященные Дню Победы в Великой Отечественной войне. Кросс - классика (0830021811Я), 09.05.2026. Промежуточные времена",
+{"date":"2026-05-09","source":"https://o-site.spb.ru/_races/260509/Split_090526.htm","local":"reskeep.ru/event/download/results-file_id-886.html","date_from":"запись","sha256":"2ce97537503cee9f","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования, посвященные Дню Победы в Великой Отечественной войне. Кросс - классика (0830021811Я), 09.05.2026. Промежуточные времена",
 "classes":[
 {"name":"ДТР","controls":[88,37,42,44,35,100],"results":[
 {"name":"ОВСЯНИК РОМАН","bib":"701","status":"OK","place":1,"time":1036,"splits":[143,259,395,684,883,1010]},

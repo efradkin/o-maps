@@ -6,7 +6,7 @@
 "endDate":"2026-08-16",
 "name":"O-Weekend (Кубок D2RUN, 3 этап)",
 "split":[
-{"date":"2026-08-15","source":"https://o-site.spb.ru/_races/260815-16_Aristomed_o-weekend/260815_split.html","local":"reskeep.ru/event/download/results-file_id-909.html","date_from":"имя файла","sha256":"2fa5c4f34de0db50","parser":"sfr","converter":3,"software":"SFR","title":"Аристомед O-Weekend - Кросс - классика (0830021811Я) - 15.08.2026",
+{"date":"2026-08-15","source":"https://o-site.spb.ru/_races/260815-16_Aristomed_o-weekend/260815_split.html","local":"reskeep.ru/event/download/results-file_id-909.html","date_from":"имя файла","sha256":"2fa5c4f34de0db50","parser":"sfr","converter":4,"software":"SFR","title":"Аристомед O-Weekend - Кросс - классика (0830021811Я) - 15.08.2026",
 "classes":[
 {"name":"ДТР","controls":[47,45,33,76,43,74,78,75,67,50,64,65,31,100],"results":[
 {"name":"Плескач Алексей","bib":"236","status":"OK","place":1,"time":2603,"splits":[117,329,419,523,672,1634,1742,1853,2003,2143,2346,2450,2525,2591]},
@@ -236,7 +236,7 @@
 {"name":"Зинкевич Татьяна","bib":"277","status":"OK","place":11,"time":5478,"splits":[112,287,468,817,972,1163,1414,1528,1708,1880,2027,2397,2583,2815,3374,3421,4128,4352,4444,4620,5212,5318,5457]}
 ]}
 ]},
-{"date":"2026-08-16","source":"https://o-site.spb.ru/_races/260815-16_Aristomed_o-weekend/260816_split.html","local":"reskeep.ru/event/download/results-file_id-910.html","date_from":"имя файла","sha256":"b7befcdaabec229e","parser":"sfr","converter":3,"software":"SFR","title":"Аристомед O-Weekend - Кросс - многодневный (0830051811Я) - 16.08.2026",
+{"date":"2026-08-16","source":"https://o-site.spb.ru/_races/260815-16_Aristomed_o-weekend/260816_split.html","local":"reskeep.ru/event/download/results-file_id-910.html","date_from":"имя файла","sha256":"b7befcdaabec229e","parser":"sfr","converter":4,"software":"SFR","title":"Аристомед O-Weekend - Кросс - многодневный (0830051811Я) - 16.08.2026",
 "classes":[
 {"name":"ДТР","controls":[80,68,70,40,81,82,83,42,41,84,61,63,65,85,86,64,100],"results":[
 {"name":"Афоничев Софрон","bib":"239","status":"OK","place":1,"time":2538,"splits":[153,230,341,642,788,1047,1205,1341,1420,1590,1629,1809,1911,1986,2172,2457,2508]},

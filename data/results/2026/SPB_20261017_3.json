@@ -5,7 +5,7 @@
 "date":"2026-10-17",
 "name":"Легенда осени",
 "split":[
-{"date":"2026-10-17","source":"https://o-site.spb.ru/_races/261017/261017_split.html","local":"o-site.spb.ru/_races/261017/261017_split.html","date_from":"запись","sha256":"69b820b05bdf0e5a","parser":"sfr","converter":3,"software":"SFR","title":"Легенда Осени 2026 - Кросс - спринт (0830011811Я) - 17.10.2026",
+{"date":"2026-10-17","source":"https://o-site.spb.ru/_races/261017/261017_split.html","local":"o-site.spb.ru/_races/261017/261017_split.html","date_from":"запись","sha256":"69b820b05bdf0e5a","parser":"sfr","converter":4,"software":"SFR","title":"Легенда Осени 2026 - Кросс - спринт (0830011811Я) - 17.10.2026",
 "classes":[
 {"name":"Ж10","controls":[33,34,40,37,44,46,47,53,58,62,64,68,100],"results":[
 {"name":"Повинская Анастасия","bib":"417","status":"OK","place":1,"time":544,"splits":[37,82,127,160,195,227,277,358,405,432,475,522,539]},

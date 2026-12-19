@@ -5,7 +5,7 @@
 "date":"2026-08-27",
 "name":"Отборочный старт Центра «Академия талантов»",
 "split":[
-{"date":"2026-08-27","source":"https://o-site.spb.ru/_races/260827/260827_splits.html","local":"o-site.spb.ru/_races/260827/260827_splits.html","date_from":"запись","sha256":"6ef686c7ac2aa940","parser":"sfr","converter":3,"software":"SFR","title":"- Кросс - классика (0830021811Я) - 27.08.2026",
+{"date":"2026-08-27","source":"https://o-site.spb.ru/_races/260827/260827_splits.html","local":"o-site.spb.ru/_races/260827/260827_splits.html","date_from":"запись","sha256":"6ef686c7ac2aa940","parser":"sfr","converter":4,"software":"SFR","title":"- Кросс - классика (0830021811Я) - 27.08.2026",
 "classes":[
 {"name":"А","controls":[45,46,40,44,41,33,40,41,32,35,43,34,39,38,36,100],"results":[
 {"name":"ЦВЕТКОВ ДМИТРИЙ","bib":"535","status":"OK","place":1,"time":1648,"splits":[81,250,543,612,690,751,823,913,1058,1121,1191,1245,1389,1495,1542,1628]},
