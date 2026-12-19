@@ -614,8 +614,8 @@ let events2014 = [
         start: 'SPB_CHAMP',
         res: ['http://spbof.ru/ru/docs/finish/41-leto/253-rezultaty-sprint', 'https://o-site.spb.ru/_races/140517/140517_res_other.pdf'],
         split: ['https://o-site.spb.ru/_races/140517/140517_PSpb_split.htm', 'https://o-site.spb.ru/_races/140517/140517_ChSpb_split.htm'],
-        starters: {'2014-05-17 140517_ChSpb_split': 75, '2014-05-17 140517_PSpb_split': 501},
-        finishers: {'2014-05-17 140517_ChSpb_split': 61, '2014-05-17 140517_PSpb_split': 414},
+        starters: {'2014-05-17': 186, '2014-05-17 140517_ChSpb_split': 75, '2014-05-17 140517_PSpb_split': 501},
+        finishers: {'2014-05-17': 151, '2014-05-17 140517_ChSpb_split': 61, '2014-05-17 140517_PSpb_split': 414},
         fmt: 'городской спринт',
         o_site: '140517',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#187',
@@ -1504,6 +1504,8 @@ let events2014 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2014-2/BAL-2014_karta_2.png'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2014-2/split_BAL2014.htm',
+        starters: 157,
+        finishers: 157,
         bulletin: 'https://www.bikeadventure.ru/upload/files/arhiv-2014-2/BAL2014_polojenie.pdf',
     },
     {

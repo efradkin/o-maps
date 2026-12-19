@@ -315,7 +315,9 @@ let mskEvents2025 = [
         coord: [55.779716, 37.444496],
         orgeo: 5347,
         orgeo_live: true,
-        endReg: "2017-10-18 23:55"
+        endReg: "2017-10-18 23:55",
+        starters: 283,
+        finishers: 258
     },
     {
         id: 'MSK_20171125_1',
@@ -529,6 +531,8 @@ let mskEvents2025 = [
         place: "Химки",
         type: "ORIENT",
         fmt: "спринт",
+        starters: 527,
+        finishers: 498,
         orgeo: 6807,
         orgeo_live: true
     },
@@ -823,6 +827,8 @@ let mskEvents2025 = [
         place: "Лесничество",
         type: "SKI",
         coord: [55.578854, 38.230953],
+        starters: 73,
+        finishers: 65,
         orgeo: 8781,
         orgeo_live: true
     },
@@ -1176,7 +1182,9 @@ let mskEvents2025 = [
         coord: [55.58688, 37.576801],
         orgeo: 9318,
         orgeo_live: true,
-        endReg: "2019-04-26 23:55"
+        endReg: "2019-04-26 23:55",
+        starters: {"2019-05-01": 535, "2019-05-02": 466, "2019-05-03": 361},
+        finishers: {"2019-05-01": 501, "2019-05-02": 443, "2019-05-03": 330}
     },
     {
         id: 'MSK_20190504_1',
@@ -1682,6 +1690,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "маркированная трасса бегом",
         coord: [55.598343, 37.920422],
+        starters: {"2019-08-31 день 1": 142, "2019-08-31 день 3": 42},
+        finishers: {"2019-08-31 день 1": 101, "2019-08-31 день 3": 39},
         orgeo: 10455,
         orgeo_live: true
     },
@@ -1718,7 +1728,9 @@ let mskEvents2025 = [
         coord: [55.909054, 36.860073],
         orgeo: 10610,
         orgeo_live: true,
-        endReg: "2019-09-13 00:00"
+        endReg: "2019-09-13 00:00",
+        starters: 95,
+        finishers: 56
     },
     {
         id: 'MSK_20190914_2',
@@ -1741,7 +1753,9 @@ let mskEvents2025 = [
         coord: [55.905884, 36.852505],
         orgeo: 10473,
         orgeo_live: true,
-        endReg: "2019-09-16 16:00"
+        endReg: "2019-09-16 16:00",
+        starters: 12,
+        finishers: 12
     },
     {
         id: 'MSK_20190921_1',
@@ -1775,7 +1789,9 @@ let mskEvents2025 = [
         coord: [55.91217, 36.850803],
         orgeo: 10474,
         orgeo_live: true,
-        endReg: "2019-09-23 16:00"
+        endReg: "2019-09-23 16:00",
+        starters: 19,
+        finishers: 19
     },
     {
         id: 'MSK_20190927_1',
@@ -1823,7 +1839,9 @@ let mskEvents2025 = [
         coord: [55.905884, 36.852505],
         orgeo: 10475,
         orgeo_live: true,
-        endReg: "2019-09-30 16:00"
+        endReg: "2019-09-30 16:00",
+        starters: 17,
+        finishers: 13
     },
     {
         id: 'MSK_20190930_2',
@@ -1832,6 +1850,8 @@ let mskEvents2025 = [
         place: "ЮВАО",
         type: "ORIENT",
         fmt: "спринт",
+        starters: 123,
+        finishers: 123,
         orgeo: 10783,
         orgeo_live: true
     },
@@ -1908,7 +1928,9 @@ let mskEvents2025 = [
         coord: [55.913395, 36.850922],
         orgeo: 10476,
         orgeo_live: true,
-        endReg: "2019-10-14 16:00"
+        endReg: "2019-10-14 16:00",
+        starters: 7,
+        finishers: 5
     },
     {
         id: 'MSK_20191019_1',
@@ -1974,7 +1996,9 @@ let mskEvents2025 = [
         coord: [55.907631, 36.855789],
         orgeo: 10477,
         orgeo_live: true,
-        endReg: "2019-10-21 16:00"
+        endReg: "2019-10-21 16:00",
+        starters: 20,
+        finishers: 20
     },
     {
         id: 'MSK_20191026_1',
@@ -2152,6 +2176,8 @@ let mskEvents2025 = [
         endReg: "2019-11-21 02:00",
         o_gps: 6759,
         bulletin: "https://tkmgtu.ru/articles/2340-bolshoe-nochnoe-orientirovanie-2019-polozhenie-i-registratsiya",
+        starters: 391,
+        finishers: 348,
         map: '20210603_109',
         maps: [
             "https://tkmgtu.ru/library/images/thumb/3/3f/BNO2019D1D2.png/212px-BNO2019D1D2.png",
@@ -2378,7 +2404,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 11683,
         orgeo_live: true,
-        endReg: "2020-01-13 16:00"
+        endReg: "2020-01-13 16:00",
+        starters: 7,
+        finishers: 7
     },
     {
         id: 'MSK_20200118_1',
@@ -2442,7 +2470,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 11764,
         orgeo_live: true,
-        endReg: "2020-01-20 16:00"
+        endReg: "2020-01-20 16:00",
+        starters: 5,
+        finishers: 5
     },
     {
         id: 'MSK_20200125_1',
@@ -2486,7 +2516,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 11857,
         orgeo_live: true,
-        endReg: "2020-01-27 17:00"
+        endReg: "2020-01-27 17:00",
+        starters: 6,
+        finishers: 6
     },
     {
         id: 'MSK_20200201_1',
@@ -2519,7 +2551,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 11889,
         orgeo_live: true,
-        endReg: "2020-02-03 17:00"
+        endReg: "2020-02-03 17:00",
+        starters: 10,
+        finishers: 10
     },
     {
         id: 'MSK_20200208_1',
@@ -2541,7 +2575,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 11988,
         orgeo_live: true,
-        endReg: "2020-02-10 17:00"
+        endReg: "2020-02-10 17:00",
+        starters: 12,
+        finishers: 5
     },
     {
         id: 'MSK_20200215_1',
@@ -2574,7 +2610,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 12111,
         orgeo_live: true,
-        endReg: "2020-02-17 17:00"
+        endReg: "2020-02-17 17:00",
+        starters: 5,
+        finishers: 5
     },
     {
         id: 'MSK_20200222_1',
@@ -2598,7 +2636,9 @@ let mskEvents2025 = [
         coord: [56.012371, 36.626873],
         orgeo: 12223,
         orgeo_live: true,
-        endReg: "2020-02-22 18:00"
+        endReg: "2020-02-22 18:00",
+        starters: 79,
+        finishers: 79
     },
     {
         id: 'MSK_20200222_3',
@@ -2633,7 +2673,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 12202,
         orgeo_live: true,
-        endReg: "2020-02-24 17:00"
+        endReg: "2020-02-24 17:00",
+        starters: 7,
+        finishers: 7
     },
     {
         id: 'MSK_20200224_2',
@@ -2644,7 +2686,9 @@ let mskEvents2025 = [
         coord: [55.736843, 37.346714],
         orgeo: 12058,
         orgeo_live: true,
-        endReg: "2020-02-21 23:55"
+        endReg: "2020-02-21 23:55",
+        starters: 230,
+        finishers: 202
     },
     {
         id: 'MSK_20200224_3',
@@ -2725,7 +2769,9 @@ let mskEvents2025 = [
         coord: [55.91217, 36.850803],
         orgeo: 12274,
         orgeo_live: true,
-        endReg: "2020-03-09 18:00"
+        endReg: "2020-03-09 18:00",
+        starters: 39,
+        finishers: 39
     },
     {
         id: 'MSK_20200309_2',
@@ -2749,7 +2795,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 12321,
         orgeo_live: true,
-        endReg: "2020-03-12 17:00"
+        endReg: "2020-03-12 17:00",
+        starters: 20,
+        finishers: 20
     },
     {
         id: 'MSK_20200314_1',
@@ -2793,7 +2841,9 @@ let mskEvents2025 = [
         coord: [55.905884, 36.852505],
         orgeo: 12322,
         orgeo_live: true,
-        endReg: "2020-03-16 17:00"
+        endReg: "2020-03-16 17:00",
+        starters: 20,
+        finishers: 13
     },
     {
         id: 'MSK_20200319_1',
@@ -2804,7 +2854,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 12323,
         orgeo_live: true,
-        endReg: "2020-03-19 17:00"
+        endReg: "2020-03-19 17:00",
+        starters: 16,
+        finishers: 13
     },
     {
         id: 'MSK_20200321_1',
@@ -2847,7 +2899,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 12460,
         orgeo_live: true,
-        endReg: "2020-03-26 18:00"
+        endReg: "2020-03-26 18:00",
+        starters: 16,
+        finishers: 16
     },
     {
         id: 'MSK_20200328_1',
@@ -3789,7 +3843,9 @@ let mskEvents2025 = [
         coord: [55.924011, 36.872875],
         orgeo: 13527,
         orgeo_live: true,
-        endReg: "2020-09-12 00:00"
+        endReg: "2020-09-12 00:00",
+        starters: 123,
+        finishers: 115
     },
     {
         id: 'MSK_20200912_1',
@@ -3801,7 +3857,9 @@ let mskEvents2025 = [
         coord: [55.91217, 36.850803],
         orgeo: 13388,
         orgeo_live: true,
-        endReg: "2020-09-12 15:00"
+        endReg: "2020-09-12 15:00",
+        starters: 34,
+        finishers: 34
     },
     {
         id: 'MSK_20200912_2',
@@ -3824,7 +3882,9 @@ let mskEvents2025 = [
         coord: [55.90588, 36.852394],
         orgeo: 13441,
         orgeo_live: true,
-        endReg: "2020-09-17 16:00"
+        endReg: "2020-09-17 16:00",
+        starters: 13,
+        finishers: 13
     },
     {
         id: 'MSK_20200919_1',
@@ -3879,7 +3939,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 13484,
         orgeo_live: true,
-        endReg: "2020-09-21 16:00"
+        endReg: "2020-09-21 16:00",
+        starters: 18,
+        finishers: 18
     },
     {
         id: 'MSK_20200925_1',
@@ -3904,7 +3966,9 @@ let mskEvents2025 = [
         coord: [55.918251, 36.889278],
         orgeo: 13485,
         orgeo_live: true,
-        endReg: "2020-09-26 15:00"
+        endReg: "2020-09-26 15:00",
+        starters: 55,
+        finishers: 41
     },
     {
         id: 'MSK_20200926_2',
@@ -3939,7 +4003,9 @@ let mskEvents2025 = [
         coord: [55.913395, 36.850922],
         orgeo: 13601,
         orgeo_live: true,
-        endReg: "2020-10-01 16:00"
+        endReg: "2020-10-01 16:00",
+        starters: 11,
+        finishers: 7
     },
     {
         id: 'MSK_20201003_1',
@@ -4026,7 +4092,9 @@ let mskEvents2025 = [
         coord: [55.914619, 36.886726],
         orgeo: 13864,
         orgeo_live: true,
-        endReg: "2020-10-10 15:00"
+        endReg: "2020-10-10 15:00",
+        starters: 3,
+        finishers: 3
     },
     {
         id: 'MSK_20201010_3',
@@ -4061,7 +4129,9 @@ let mskEvents2025 = [
         coord: [55.905884, 36.852505],
         orgeo: 13840,
         orgeo_live: true,
-        endReg: "2020-10-15 16:00"
+        endReg: "2020-10-15 16:00",
+        starters: 8,
+        finishers: 4
     },
     {
         id: 'MSK_20201017_1',
@@ -4130,7 +4200,9 @@ let mskEvents2025 = [
         coord: [55.912708, 36.892788],
         orgeo: 14083,
         orgeo_live: true,
-        endReg: "2020-10-19 15:00"
+        endReg: "2020-10-19 15:00",
+        starters: 4,
+        finishers: 4
     },
     {
         id: 'MSK_20201024_1',
@@ -4154,7 +4226,9 @@ let mskEvents2025 = [
         coord: [55.918251, 36.889278],
         orgeo: 14084,
         orgeo_live: true,
-        endReg: "2020-10-24 14:00"
+        endReg: "2020-10-24 14:00",
+        starters: 17,
+        finishers: 17
     },
     {
         id: 'MSK_20201024_3',
@@ -4220,7 +4294,9 @@ let mskEvents2025 = [
         coord: [55.605457, 37.899368],
         orgeo: 14200,
         orgeo_live: true,
-        endReg: "2020-11-03 19:00"
+        endReg: "2020-11-03 19:00",
+        starters: 53,
+        finishers: 36
     },
     {
         id: 'MSK_20201104_2',
@@ -4290,6 +4366,8 @@ let mskEvents2025 = [
         endReg: "2020-11-13 21:00",
         o_gps: 8521,
         bulletin: "https://forestadventure.ru/2020/11/02/bno2020-maininfo.html",
+        starters: 573,
+        finishers: 509,
         map: 'krasnogorsk_2019',
         maps: [
             "https://tkmgtu.ru/library/images/thumb/b/bc/Bno2020v.png/212px-Bno2020v.png",
@@ -4661,7 +4739,9 @@ let mskEvents2025 = [
         coord: [55.599274, 37.585777],
         orgeo: 15047,
         orgeo_live: true,
-        endReg: "2021-01-27 22:00"
+        endReg: "2021-01-27 22:00",
+        starters: {"2021-01-30": 617, "2021-01-31": 630},
+        finishers: {"2021-01-30": 575, "2021-01-31": 581}
     },
     {
         id: 'MSK_20210206_1',
@@ -4829,6 +4909,8 @@ let mskEvents2025 = [
         orgeo: 15662,
         orgeo_live: true,
         endReg: "2021-03-06 11:00",
+        starters: 34,
+        finishers: 34,
         o_gps: 9089
     },
     {
@@ -4884,6 +4966,8 @@ let mskEvents2025 = [
         orgeo: 15739,
         orgeo_live: true,
         endReg: "2021-03-13 12:00",
+        starters: 30,
+        finishers: 25,
         o_gps: 9118
     },
     {
@@ -4940,6 +5024,8 @@ let mskEvents2025 = [
         orgeo: 15741,
         orgeo_live: true,
         endReg: "2021-03-20 11:00",
+        starters: 11,
+        finishers: 11,
         o_gps: 9151
     },
     {
@@ -4984,6 +5070,8 @@ let mskEvents2025 = [
         orgeo: 15836,
         orgeo_live: true,
         endReg: "2021-03-27 11:00",
+        starters: 33,
+        finishers: 30,
         o_gps: 9222
     },
     {
@@ -5094,6 +5182,8 @@ let mskEvents2025 = [
         orgeo: 15999,
         orgeo_live: true,
         endReg: "2021-04-10 11:00",
+        starters: 25,
+        finishers: 10,
         o_gps: 9324
     },
     {
@@ -5168,6 +5258,8 @@ let mskEvents2025 = [
         orgeo: 15970,
         orgeo_live: true,
         endReg: "2021-04-13 23:55",
+        starters: 267,
+        finishers: 210,
         o_gps: {
             '1': 9397,
             '2': 9398,
@@ -5245,7 +5337,9 @@ let mskEvents2025 = [
         coord: [55.63464, 37.591171],
         orgeo: 16604,
         orgeo_live: true,
-        endReg: "2021-04-28 22:30"
+        endReg: "2021-04-28 22:30",
+        starters: {"2021-05-01": 458, "2021-05-02": 436, "2021-05-03": 308},
+        finishers: {"2021-05-01": 429, "2021-05-02": 409, "2021-05-03": 275}
     },
     {
         id: 'MSK_20210502_1',
@@ -5330,7 +5424,9 @@ let mskEvents2025 = [
         coord: [55.81739, 37.47353],
         orgeo: 16943,
         orgeo_live: true,
-        endReg: "2021-05-14 22:00"
+        endReg: "2021-05-14 22:00",
+        starters: 180,
+        finishers: 147
     },
     {
         id: 'MSK_20210515_2',
@@ -5674,7 +5770,9 @@ let mskEvents2025 = [
         coord: [56.857269, 35.668869],
         orgeo: 17351,
         orgeo_live: true,
-        endReg: "2021-07-01 12:00"
+        endReg: "2021-07-01 12:00",
+        starters: 49,
+        finishers: 49
     },
     {
         id: 'MSK_20210704_1',
@@ -5973,6 +6071,8 @@ let mskEvents2025 = [
         place: "Школа Истра 3",
         type: "ORIENT",
         coord: [55.924011, 36.872875],
+        starters: 157,
+        finishers: 157,
         orgeo: 18195,
         orgeo_live: true
     },
@@ -6033,7 +6133,9 @@ let mskEvents2025 = [
         coord: [55.924011, 36.872875],
         orgeo: 18302,
         orgeo_live: true,
-        endReg: "2021-09-10 21:00"
+        endReg: "2021-09-10 21:00",
+        starters: 137,
+        finishers: 91
     },
     {
         id: 'MSK_20210911_1',
@@ -6045,7 +6147,9 @@ let mskEvents2025 = [
         coord: [55.913654, 36.872025],
         orgeo: 18121,
         orgeo_live: true,
-        endReg: "2021-09-11 13:00"
+        endReg: "2021-09-11 13:00",
+        starters: 60,
+        finishers: 59
     },
     {
         id: 'MSK_20210911_2',
@@ -6113,7 +6217,9 @@ let mskEvents2025 = [
         coord: [55.914619, 36.886726],
         orgeo: 18412,
         orgeo_live: true,
-        endReg: "2021-09-17 19:00"
+        endReg: "2021-09-17 19:00",
+        starters: 68,
+        finishers: 68
     },
     {
         id: 'MSK_20210918_2',
@@ -6177,7 +6283,9 @@ let mskEvents2025 = [
         coord: [55.926498, 36.617538],
         orgeo: 18485,
         orgeo_live: true,
-        endReg: "2021-09-24 13:00"
+        endReg: "2021-09-24 13:00",
+        starters: 26,
+        finishers: 21
     },
     {
         id: 'MSK_20210924_2',
@@ -6262,7 +6370,9 @@ let mskEvents2025 = [
         coord: [55.599274, 37.585777],
         orgeo: 18511,
         orgeo_live: true,
-        endReg: "2021-09-23 23:55"
+        endReg: "2021-09-23 23:55",
+        starters: 558,
+        finishers: 502
     },
     {
         id: 'MSK_20211002_1',
@@ -6476,7 +6586,9 @@ let mskEvents2025 = [
         coord: [55.908398, 36.862171],
         orgeo: 18171,
         orgeo_live: true,
-        endReg: "2021-10-24 20:00"
+        endReg: "2021-10-24 20:00",
+        starters: 50,
+        finishers: 35
     },
     {
         id: 'MSK_20211028_1',
@@ -6600,6 +6712,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2021-11-12 23:55",
         bulletin: "https://forestadventure.ru/bno2021-maininfo/",
+        starters: 570,
+        finishers: 544,
         map: 'odintsovo_2023',
         maps: [
             "https://tkmgtu.ru/library/images/thumb/3/34/Bno2021v.png/212px-Bno2021v.png",
@@ -6619,7 +6733,9 @@ let mskEvents2025 = [
         coord: [54.86594, 37.216572],
         orgeo: 19092,
         orgeo_live: true,
-        endReg: "2021-11-10 23:55"
+        endReg: "2021-11-10 23:55",
+        starters: 124,
+        finishers: 93
     },
     {
         id: 'MSK_20211113_4',
@@ -7403,7 +7519,9 @@ let mskEvents2025 = [
         coord: [54.87225, 37.244984],
         orgeo: 21105,
         orgeo_live: true,
-        endReg: "2022-04-12 23:55"
+        endReg: "2022-04-12 23:55",
+        starters: 345,
+        finishers: 266
     },
     {
         id: 'MSK_20220416_3',
@@ -7588,7 +7706,9 @@ let mskEvents2025 = [
         coord: [54.868126, 37.218811],
         orgeo: 21986,
         orgeo_live: true,
-        endReg: "2022-05-18 23:55"
+        endReg: "2022-05-18 23:55",
+        starters: 107,
+        finishers: 92
     },
     {
         id: 'MSK_20220521_2',
@@ -7621,7 +7741,9 @@ let mskEvents2025 = [
         coord: [55.834728, 37.383579],
         orgeo: 22156,
         orgeo_live: true,
-        endReg: "2022-05-19 23:55"
+        endReg: "2022-05-19 23:55",
+        starters: 854,
+        finishers: 713
     },
     {
         id: 'MSK_20220522_3',
@@ -7804,7 +7926,9 @@ let mskEvents2025 = [
         coord: [55.839241, 37.292336],
         orgeo: 22359,
         orgeo_live: true,
-        endReg: "2022-06-16 23:55"
+        endReg: "2022-06-16 23:55",
+        starters: 115,
+        finishers: 112
     },
     {
         id: 'MSK_20220621_1',
@@ -8298,6 +8422,8 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
+        starters: 114,
+        finishers: 112,
         orgeo: 24031,
         orgeo_live: true
     },
@@ -8386,7 +8512,9 @@ let mskEvents2025 = [
         coord: [55.599274, 37.585777],
         orgeo: 24249,
         orgeo_live: true,
-        endReg: "2022-09-22 23:55"
+        endReg: "2022-09-22 23:55",
+        starters: 492,
+        finishers: 402
     },
     {
         id: 'MSK_20221001_1',
@@ -8441,7 +8569,9 @@ let mskEvents2025 = [
         coord: [52.881531, 41.253326],
         orgeo: 24066,
         orgeo_live: true,
-        endReg: "2022-10-07 15:00"
+        endReg: "2022-10-07 15:00",
+        starters: 123,
+        finishers: 117
     },
     {
         id: 'MSK_20221009_1',
@@ -8452,7 +8582,9 @@ let mskEvents2025 = [
         coord: [52.881531, 41.253326],
         orgeo: 24067,
         orgeo_live: true,
-        endReg: "2022-10-08 15:00"
+        endReg: "2022-10-08 15:00",
+        starters: 131,
+        finishers: 115
     },
     {
         id: 'MSK_20221009_2',
@@ -8716,6 +8848,8 @@ let mskEvents2025 = [
         endReg: "2022-11-10 23:55",
         o_gps: 14604,
         bulletin: "https://forestadventure.ru/bno2022-info/",
+        starters: 579,
+        finishers: 558,
         map: 'tsjurupy_2021',
         maps: [
             "https://tkmgtu.ru/library/images/thumb/c/c2/Map_bno2022_v.jpg/212px-Map_bno2022_v.jpg",
@@ -9109,6 +9243,8 @@ let mskEvents2025 = [
         place: "платформа \"Ромашково\"",
         type: "SKI",
         coord: [55.738998, 37.346867],
+        starters: 444,
+        finishers: 330,
         orgeo: 26158,
         orgeo_live: true
     },
@@ -9124,7 +9260,9 @@ let mskEvents2025 = [
         coord: [55.598724, 37.57674],
         orgeo: 26106,
         orgeo_live: true,
-        endReg: "2023-01-18 00:40"
+        endReg: "2023-01-18 00:40",
+        starters: 685,
+        finishers: 578
     },
     {
         id: 'MSK_20230122_1',
@@ -9397,7 +9535,9 @@ let mskEvents2025 = [
         orgeo: 27156,
         orgeo_live: true,
         endReg: "2023-03-17 23:55",
-        bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 67,
+        finishers: 65
     },
     {
         id: 'MSK_20230318_2',
@@ -9495,7 +9635,9 @@ let mskEvents2025 = [
         orgeo: 26835,
         orgeo_live: true,
         endReg: "2023-03-30 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/26835_e9f193d928.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/26835_e9f193d928.pdf",
+        starters: 285,
+        finishers: 244
     },
     {
         id: 'MSK_20230402_2',
@@ -9524,6 +9666,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2023-04-02 14:55",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 32,
+        finishers: 25,
         o_gps: {
             '1': 15466,
             '2': 15467
@@ -9553,6 +9697,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2023-04-07 23:55",
         bulletin: "https://docs.google.com/document/d/1wnGNxYaOOwX0NAk8SKvTHBl7boH0NQaL/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 33,
+        finishers: 33,
         o_gps: 15504
     },
     {
@@ -9662,7 +9808,9 @@ let mskEvents2025 = [
         orgeo: 27659,
         orgeo_live: true,
         endReg: "2023-04-13 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/27659_5fa8618567.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/27659_5fa8618567.pdf",
+        starters: 595,
+        finishers: 531
     },
     {
         id: 'MSK_20230416_2',
@@ -9819,7 +9967,9 @@ let mskEvents2025 = [
         orgeo: 28632,
         orgeo_live: true,
         endReg: "2023-05-16 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/28632_0b4ac48fd0.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/28632_0b4ac48fd0.pdf",
+        starters: 158,
+        finishers: 139
     },
     {
         id: 'MSK_20230519_1',
@@ -9851,7 +10001,9 @@ let mskEvents2025 = [
         coord: [54.874157, 37.215912],
         orgeo: 28620,
         orgeo_live: true,
-        endReg: "2023-05-16"
+        endReg: "2023-05-16",
+        starters: 189,
+        finishers: 159
     },
     {
         id: 'MSK_20230528_1',
@@ -9899,6 +10051,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "- классика 30 минут, - классика 35 минут, - лонг 75/65 минут, - классика - общий старт 60 минут",
         coord: [53.430313, 35.267338],
+        starters: {"2023-06-10": 466, "2023-06-11": 463, "2023-06-12": 426},
+        finishers: {"2023-06-10": 447, "2023-06-11": 420, "2023-06-12": 365},
         orgeo: 29254,
         orgeo_live: true
     },
@@ -10306,7 +10460,9 @@ let mskEvents2025 = [
         coord: [55.630127, 40.664753],
         orgeo: 29402,
         orgeo_live: true,
-        endReg: "2023-08-06 23:55"
+        endReg: "2023-08-06 23:55",
+        starters: {"2023-08-11": 77, "2023-08-12": 180},
+        finishers: {"2023-08-11": 67, "2023-08-12": 171}
     },
     {
         id: 'MSK_20230813_1',
@@ -10452,7 +10608,9 @@ let mskEvents2025 = [
         coord: [55.605213, 37.558781],
         orgeo: 30190,
         orgeo_live: true,
-        endReg: "2023-09-06 23:55"
+        endReg: "2023-09-06 23:55",
+        starters: 742,
+        finishers: 604
     },
     {
         id: 'MSK_20230916_1',
@@ -10802,6 +10960,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2023-11-09 23:55",
         bulletin: "https://forestadventure.ru/bno2023-info/",
+        starters: 687,
+        finishers: 663,
         o_gps: 17762,
         map: '20210603_109',
         maps: [
@@ -11127,7 +11287,9 @@ let mskEvents2025 = [
         orgeo: 32542,
         orgeo_live: true,
         endReg: "2024-01-10 23:55",
-        bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing",
+        starters: {"2024-01-13": 471, "2024-01-14": 633},
+        finishers: {"2024-01-13": 416, "2024-01-14": 512}
     },
     {
         id: 'MSK_20240113_2',
@@ -11274,7 +11436,9 @@ let mskEvents2025 = [
         orgeo: 33260,
         orgeo_live: true,
         endReg: "2024-02-16 01:55",
-        bulletin: "https://docs.google.com/document/d/1SOaSRrCPiqSwUwYulYnvYfb4VbzLG7ONHQqARjMoisk/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1SOaSRrCPiqSwUwYulYnvYfb4VbzLG7ONHQqARjMoisk/edit?usp=sharing",
+        starters: 267,
+        finishers: 234
     },
     {
         id: 'MSK_20240218_2',
@@ -11358,7 +11522,9 @@ let mskEvents2025 = [
         coord: [56.75433, 37.196579],
         orgeo: 33757,
         orgeo_live: true,
-        endReg: "2024-03-01 20:00"
+        endReg: "2024-03-01 20:00",
+        starters: 131,
+        finishers: 79
     },
     {
         id: 'MSK_20240303_3',
@@ -11406,7 +11572,9 @@ let mskEvents2025 = [
         orgeo: 33773,
         orgeo_live: true,
         endReg: "2024-03-06 23:55",
-        bulletin: "https://docs.google.com/document/d/1mApCrn0HStskIcoP2bl1egOfXMLWSYF6hL5djn-VYp4/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1mApCrn0HStskIcoP2bl1egOfXMLWSYF6hL5djn-VYp4/edit?usp=sharing",
+        starters: 94,
+        finishers: 83
     },
     {
         id: 'MSK_20240309_2',
@@ -11519,7 +11687,9 @@ let mskEvents2025 = [
         orgeo: 34208,
         orgeo_live: true,
         endReg: "2024-04-04 23:55",
-        bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 37,
+        finishers: 34
     },
     {
         id: 'MSK_20240406_2',
@@ -11556,7 +11726,9 @@ let mskEvents2025 = [
         orgeo: 34397,
         orgeo_live: true,
         endReg: "2024-04-04 23:55",
-        bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing",
+        starters: 115,
+        finishers: 111
     },
     {
         id: 'MSK_20240408_1',
@@ -11569,7 +11741,9 @@ let mskEvents2025 = [
         orgeo: 34206,
         orgeo_live: true,
         endReg: "2024-04-06 23:55",
-        bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=drive_link&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1QQQvjnJj6pFcDrotNYj-WKvK2xoy4xKV/edit?usp=drive_link&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 40,
+        finishers: 40
     },
     {
         id: 'MSK_20240413_1',
@@ -11594,7 +11768,9 @@ let mskEvents2025 = [
         orgeo: 34141,
         orgeo_live: true,
         endReg: "2024-04-08 23:55",
-        bulletin: "https://oprotvino.ru/ps-b1"
+        bulletin: "https://oprotvino.ru/ps-b1",
+        starters: 413,
+        finishers: 362
     },
     {
         id: 'MSK_20240413_3',
@@ -11649,6 +11825,8 @@ let mskEvents2025 = [
         place: "Лужники",
         type: "ROGAINE",
         coord: [55.713936, 37.550739],
+        starters: 46,
+        finishers: 46,
         orgeo: 34986,
         orgeo_live: true
     },
@@ -11693,7 +11871,9 @@ let mskEvents2025 = [
         coord: [56.754951, 37.151287],
         orgeo: 35008,
         orgeo_live: true,
-        endReg: "2024-04-24 20:00"
+        endReg: "2024-04-24 20:00",
+        starters: 105,
+        finishers: 87
     },
     {
         id: 'MSK_20240428_1',
@@ -11718,7 +11898,9 @@ let mskEvents2025 = [
         coord: [55.569206, 37.559811],
         orgeo: 35036,
         orgeo_live: true,
-        endReg: "2024-04-25 23:55"
+        endReg: "2024-04-25 23:55",
+        starters: {"2024-04-29": 461, "2024-04-30": 440, "2024-05-01": 380},
+        finishers: {"2024-04-29": 414, "2024-04-30": 391, "2024-05-01": 348}
     },
     {
         id: 'MSK_20240504_1',
@@ -11887,7 +12069,9 @@ let mskEvents2025 = [
         coord: [56.738514, 37.176743],
         orgeo: 35502,
         orgeo_live: true,
-        endReg: "2024-05-16 20:00"
+        endReg: "2024-05-16 20:00",
+        starters: 140,
+        finishers: 98
     },
     {
         id: 'MSK_20240525_1',
@@ -11896,6 +12080,8 @@ let mskEvents2025 = [
         place: "Волен, Яхрома",
         type: "ROGAINE",
         coord: [56.276314, 37.480274],
+        starters: 136,
+        finishers: 129,
         orgeo: 35729,
         orgeo_live: true
     },
@@ -11942,6 +12128,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "- классика 30 минут, - классика 35 минут, - лонг 75/65 минут, - классика - общий старт 60 минут",
         coord: [53.430313, 35.267338],
+        starters: {"2024-06-07": 502, "2024-06-08": 528, "2024-06-09": 490},
+        finishers: {"2024-06-07": 471, "2024-06-08": 478, "2024-06-09": 438},
         orgeo: 36285,
         orgeo_live: true
     },
@@ -12007,6 +12195,8 @@ let mskEvents2025 = [
         endReg: "2024-06-13 23:55",
         start: "O_KUNTSEVO",
         bulletin: "https://docs.google.com/document/d/1eebAhW2yv7ZdjYQycE-xO6Kyu3GvUKMQCPEoMr_rnmg/edit?usp=sharing",
+        starters: 148,
+        finishers: 143,
         o_gps: 19770
     },
     {
@@ -12066,7 +12256,9 @@ let mskEvents2025 = [
         orgeo: 36507,
         orgeo_live: true,
         endReg: "2024-06-27 20:00",
-        bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit"
+        bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit",
+        starters: 98,
+        finishers: 77
     },
     {
         id: 'MSK_20240629_1',
@@ -12078,7 +12270,9 @@ let mskEvents2025 = [
         orgeo: 36511,
         orgeo_live: true,
         endReg: "2024-06-28 20:00",
-        bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit"
+        bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit",
+        starters: 138,
+        finishers: 135
     },
     {
         id: 'MSK_20240630_1',
@@ -12090,7 +12284,9 @@ let mskEvents2025 = [
         orgeo: 36512,
         orgeo_live: true,
         endReg: "2024-06-29 20:00",
-        bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit"
+        bulletin: "https://docs.google.com/document/d/1NbT9R0qg4LSzd23Oa_2O_IppXkhrwgq1FZWiTg_FRZw/edit",
+        starters: 168,
+        finishers: 161
     },
     {
         id: 'MSK_20240702_1',
@@ -12157,6 +12353,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2024-07-04 23:55",
         bulletin: "https://docs.google.com/document/d/1A_famVgclsHeOhzlDG65OOMCpgGgvnlNbuMB4ev_FOE/edit?usp=sharing",
+        starters: 44,
+        finishers: 43,
         o_gps: 19974
     },
     {
@@ -12193,7 +12391,9 @@ let mskEvents2025 = [
         coord: [55.49612, 38.680115],
         orgeo: 32296,
         orgeo_live: true,
-        endReg: "2024-07-10 22:55"
+        endReg: "2024-07-10 22:55",
+        starters: 112,
+        finishers: 110
     },
     {
         id: 'MSK_20240716_1',
@@ -12241,7 +12441,9 @@ let mskEvents2025 = [
         coord: [55.722618, 37.591976],
         orgeo: 36641,
         orgeo_live: true,
-        endReg: "2024-07-19 16:00"
+        endReg: "2024-07-19 16:00",
+        starters: {"2024-07-20 день 2": 323, "2024-07-20 день 3": 235},
+        finishers: {"2024-07-20 день 2": 321, "2024-07-20 день 3": 235}
     },
     {
         id: 'MSK_20240721_1',
@@ -12403,6 +12605,8 @@ let mskEvents2025 = [
         place: "Берег реки Нерской близ Анциферово",
         type: "ROGAINE",
         coord: [55.552437, 38.855824],
+        starters: 95,
+        finishers: 94,
         orgeo: 37117,
         orgeo_live: true
     },
@@ -12426,7 +12630,9 @@ let mskEvents2025 = [
         orgeo: 36860,
         orgeo_live: true,
         endReg: "2024-08-13 00:00",
-        bulletin: "https://orgeo.ru/files/event/file/36860_672f0bb7bb.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/36860_672f0bb7bb.pdf",
+        starters: 75,
+        finishers: 61
     },
     {
         id: 'MSK_20240815_1',
@@ -12514,6 +12720,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2024-08-28 23:55",
         bulletin: "https://forestadventure.ru/fa2024-info/",
+        starters: 313,
+        finishers: 298,
         o_gps: 20319
     },
     {
@@ -12598,7 +12806,9 @@ let mskEvents2025 = [
         coord: [56.294998, 38.04475],
         orgeo: 37697,
         orgeo_live: true,
-        endReg: "2024-09-08 00:00"
+        endReg: "2024-09-08 00:00",
+        starters: 137,
+        finishers: 103
     },
     {
         id: 'MSK_20240908_2',
@@ -12713,7 +12923,9 @@ let mskEvents2025 = [
         coord: [56.746414, 37.178703],
         orgeo: 37619,
         orgeo_live: true,
-        endReg: "2024-09-18 20:00"
+        endReg: "2024-09-18 20:00",
+        starters: 161,
+        finishers: 100
     },
     {
         id: 'MSK_20240921_4',
@@ -12735,7 +12947,9 @@ let mskEvents2025 = [
         coord: [55.909229, 37.857094],
         orgeo: 32283,
         orgeo_live: true,
-        endReg: "2024-09-18 23:55"
+        endReg: "2024-09-18 23:55",
+        starters: 185,
+        finishers: 184
     },
     {
         id: 'MSK_20240921_6',
@@ -13103,6 +13317,8 @@ let mskEvents2025 = [
         orgeo: 37976,
         orgeo_live: true,
         endReg: "2024-10-24 21:00",
+        starters: 130,
+        finishers: 130,
         o_gps: 20959
     },
     {
@@ -13221,6 +13437,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2024-11-07 23:55",
         bulletin: "https://forestadventure.ru/bno2024-info/",
+        starters: 639,
+        finishers: 591,
         o_gps: 21055,
         map: 'ostashovo_bno_2024',
         maps: [
@@ -13244,7 +13462,9 @@ let mskEvents2025 = [
         coord: [55.831882, 37.54422],
         orgeo: 38872,
         orgeo_live: true,
-        endReg: "2024-11-06 23:55"
+        endReg: "2024-11-06 23:55",
+        starters: 55,
+        finishers: 52
     },
     {
         id: 'MSK_20241109_3',
@@ -13267,7 +13487,9 @@ let mskEvents2025 = [
         coord: [56.735119, 37.160091],
         orgeo: 38882,
         orgeo_live: true,
-        endReg: "2024-11-07 20:00"
+        endReg: "2024-11-07 20:00",
+        starters: 142,
+        finishers: 81
     },
     {
         id: 'MSK_20241110_2',
@@ -13336,7 +13558,9 @@ let mskEvents2025 = [
         orgeo: 38354,
         orgeo_live: true,
         endReg: "2024-11-11 21:00",
-        bulletin: "https://orgeo.ru/files/event/file/38354_0c9d0e7d74.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/38354_0c9d0e7d74.pdf",
+        starters: 222,
+        finishers: 198
     },
     {
         id: 'MSK_20241117_2',
@@ -13496,6 +13720,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2024-11-28 23:55",
         bulletin: "https://orgeo.ru/files/event/file/39281_cb9309fdc7.pdf",
+        starters: 88,
+        finishers: 88,
         map: 'schapovo_rogaine_2024'
     },
     {
@@ -13530,7 +13756,9 @@ let mskEvents2025 = [
         coord: [55.061741, 38.76712],
         orgeo: 39569,
         orgeo_live: true,
-        endReg: "2024-12-06 23:00"
+        endReg: "2024-12-06 23:00",
+        starters: 49,
+        finishers: 39
     },
     {
         id: 'MSK_20241207_2',
@@ -13624,7 +13852,9 @@ let mskEvents2025 = [
         coord: [56.752693, 37.127213],
         orgeo: 39717,
         orgeo_live: true,
-        endReg: "2024-12-18 20:00"
+        endReg: "2024-12-18 20:00",
+        starters: 2,
+        finishers: 1
     },
     {
         id: 'MSK_20241221_2',
@@ -13669,7 +13899,9 @@ let mskEvents2025 = [
         coord: [55.647491, 37.56897],
         orgeo: 39971,
         orgeo_live: true,
-        endReg: "2024-12-25 12:00"
+        endReg: "2024-12-25 12:00",
+        starters: 28,
+        finishers: 19
     },
     {
         id: 'MSK_20241226_1',
@@ -13703,7 +13935,9 @@ let mskEvents2025 = [
         coord: [55.055878, 38.740265],
         orgeo: 40042,
         orgeo_live: true,
-        endReg: "2024-12-29 18:00"
+        endReg: "2024-12-29 18:00",
+        starters: 42,
+        finishers: 42
     },
     {
         id: 'MSK_20241231_1',
@@ -13729,6 +13963,8 @@ let mskEvents2025 = [
         orgeo: 40006,
         endReg: "2025-01-02 21:00",
         res: "http://o-mephi.net/cup/prot/novnoch2025_.htm",
+        starters: 43,
+        finishers: 43,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210529_464'
@@ -13747,6 +13983,8 @@ let mskEvents2025 = [
         endReg: "2025-01-09 23:55",
         res: "http://o-mephi.net/cup/prot/NT2024_10_.htm",
         split: "http://o-mephi.net/cup/prot/NT2024_10_spl.htm",
+        starters: 40,
+        finishers: 40,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13762,6 +14000,8 @@ let mskEvents2025 = [
         orgeo: 40464,
         res: "http://o-mephi.net/cup/prot/NT2024_11_.htm",
         split: "http://o-mephi.net/cup/prot/NT2024_11_spl.htm",
+        starters: 65,
+        finishers: 65,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13778,6 +14018,8 @@ let mskEvents2025 = [
         endReg: "2025-01-17 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_1_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_1_spl.htm",
+        starters: 179,
+        finishers: 179,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21424,
@@ -13807,6 +14049,8 @@ let mskEvents2025 = [
         endReg: "2025-01-23 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://o-mephi.net/cup/prot/NT2024_12_.htm",
+        starters: 59,
+        finishers: 59,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -13837,6 +14081,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_2_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_2_spl.htm",
+        starters: 207,
+        finishers: 207,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21487,
@@ -13880,7 +14126,9 @@ let mskEvents2025 = [
         coord: [55.649727, 37.586727],
         orgeo: 40990,
         orgeo_live: true,
-        endReg: "2025-01-31 02:00"
+        endReg: "2025-01-31 02:00",
+        starters: 26,
+        finishers: 18
     },
     {
         id: 'MSK_20250201_1',
@@ -13912,6 +14160,8 @@ let mskEvents2025 = [
         endReg: "2025-02-01 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_3_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_3_spl.htm",
+        starters: 127,
+        finishers: 127,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21564
@@ -13946,6 +14196,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_4_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_4_spl.htm",
+        starters: 113,
+        finishers: 113,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21601
@@ -13965,6 +14217,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_5_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_5_spl.htm",
+        starters: 175,
+        finishers: 175,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21611,
@@ -14007,6 +14261,8 @@ let mskEvents2025 = [
         endReg: "2025-02-14 22:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_6_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_6_spl.htm",
+        starters: 67,
+        finishers: 67,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21656
@@ -14038,6 +14294,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_7_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_7_spl.htm",
+        starters: 84,
+        finishers: 84,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21660,
@@ -14077,6 +14335,8 @@ let mskEvents2025 = [
         endReg: "2025-02-21 21:00",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_8_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_8_spl.htm",
+        starters: 145,
+        finishers: 145,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 21688,
@@ -14154,7 +14414,9 @@ let mskEvents2025 = [
         orgeo: 41429,
         orgeo_live: true,
         endReg: "2025-02-21 23:55",
-        bulletin: "https://docs.google.com/document/d/14uVuiidJqIbWrGPhTCXViYWog5DzJue3Hwu84zMgsL4/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/14uVuiidJqIbWrGPhTCXViYWog5DzJue3Hwu84zMgsL4/edit?usp=sharing",
+        starters: 604,
+        finishers: 518
     },
     {
         id: 'MSK_20250227_1',
@@ -14182,6 +14444,8 @@ let mskEvents2025 = [
         endReg: "2025-02-28 22:15",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_1_.htm",
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_1_spl.htm",
+        starters: 342,
+        finishers: 342,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -14198,6 +14462,8 @@ let mskEvents2025 = [
         endReg: "2025-03-01 21:50",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_2_.htm",
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_2_spl.htm",
+        starters: 342,
+        finishers: 342,
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -14225,6 +14491,8 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/organizer/24222",
         res: ["http://o-mephi.net/cup/prot/8marta2025_.htm", "http://o-mephi.net/cup/prot/8marta2025_.pdf"],
         split: "http://o-mephi.net/cup/prot/8marta2025_spl.htm",
+        starters: 661,
+        finishers: 593,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -14252,6 +14520,8 @@ let mskEvents2025 = [
         endReg: "2025-03-08 21:00",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_3_.htm",
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_3_spl.htm",
+        starters: 267,
+        finishers: 267,
         photo: "https://vk.com/albums-78257998",
         map: '20250403_647'
     },
@@ -14293,6 +14563,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_4_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_4_spl.htm",
+        starters: 343,
+        finishers: 324,
         photo: "https://vk.com/albums-78257998",
         map: 'matveevskoe_2023'
     },
@@ -14311,6 +14583,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_5_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_5_spl.htm",
+        starters: 415,
+        finishers: 392,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -14360,6 +14634,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_6_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_6_spl.htm",
+        starters: 291,
+        finishers: 255,
         photo: "https://vk.com/albums-78257998",
         map: '20250403_647'
     },
@@ -14374,7 +14650,9 @@ let mskEvents2025 = [
         orgeo: 42053,
         orgeo_live: true,
         endReg: "2025-03-20 23:55",
-        bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 59,
+        finishers: 59
     },
     {
         id: 'MSK_20250323_1',
@@ -14391,6 +14669,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_7_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_7_spl.htm",
+        starters: 401,
+        finishers: 373,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_202'
     },
@@ -14441,6 +14721,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_8_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_8_spl.htm",
+        starters: 317,
+        finishers: 285,
         photo: "https://vk.com/albums-78257998",
         map: 'medvedkovo_2024'
     },
@@ -14469,6 +14751,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_9_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_9_spl.htm",
+        starters: 286,
+        finishers: 259,
         photo: "https://vk.com/albums-78257998",
         map: '20210104_340'
     },
@@ -14529,6 +14813,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_10_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_10_spl.htm",
+        starters: 233,
+        finishers: 215,
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -14542,7 +14828,9 @@ let mskEvents2025 = [
         orgeo: 41788,
         orgeo_live: true,
         endReg: "2025-04-03 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/41788_01dc6792db.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/41788_01dc6792db.pdf",
+        starters: 161,
+        finishers: 157
     },
     {
         id: 'MSK_20250405_3',
@@ -14554,7 +14842,9 @@ let mskEvents2025 = [
         orgeo: 42062,
         orgeo_live: true,
         endReg: "2025-04-04 09:00",
-        bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1Padg1tfdEkd4joDdThWNbocqGJBlUszQ/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 26,
+        finishers: 23
     },
     {
         id: 'MSK_20250406_1',
@@ -14572,6 +14862,8 @@ let mskEvents2025 = [
             "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_2.htm"
         ],
         split: ["http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_spl.htm", "http://o-mephi.net/cup/prot/den_kosmonavtiki_2025_3.htm"],
+        starters: {"2025-04-06 den_kosmonavtiki_2025_3": 33, "2025-04-06 den_kosmonavtiki_2025_spl": 539},
+        finishers: {"2025-04-06 den_kosmonavtiki_2025_3": 31, "2025-04-06 den_kosmonavtiki_2025_spl": 473},
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -14633,7 +14925,9 @@ let mskEvents2025 = [
         coord: [55.823952, 37.539909],
         orgeo: 42732,
         orgeo_live: true,
-        endReg: "2025-04-09 23:55"
+        endReg: "2025-04-09 23:55",
+        starters: 59,
+        finishers: 50
     },
     {
         id: 'MSK_20250412_4',
@@ -14664,7 +14958,9 @@ let mskEvents2025 = [
         coord: [56.750454, 37.205425],
         orgeo: 42674,
         orgeo_live: true,
-        endReg: "2025-04-10 20:00"
+        endReg: "2025-04-10 20:00",
+        starters: 115,
+        finishers: 80
     },
     {
         id: 'MSK_20250413_3',
@@ -14698,7 +14994,9 @@ let mskEvents2025 = [
         orgeo: 42178,
         orgeo_live: true,
         endReg: "2025-04-10 23:55",
-        bulletin: "https://docs.google.com/document/d/1Ma0waohA7qol-80S3sBoKw9frfOBuyi1MyMOoyAr7JA/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1Ma0waohA7qol-80S3sBoKw9frfOBuyi1MyMOoyAr7JA/edit?usp=sharing",
+        starters: 150,
+        finishers: 145
     },
     {
         id: 'MSK_20250413_6',
@@ -14754,6 +15052,8 @@ let mskEvents2025 = [
         endReg: "2025-04-18 23:55",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MCR_2025_.htm",
+        starters: 145,
+        finishers: 145,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250424_643'
@@ -14778,7 +15078,9 @@ let mskEvents2025 = [
         orgeo: 41417,
         orgeo_live: true,
         endReg: "2025-04-18 16:00",
-        bulletin: "https://orgeo.ru/files/event/file/41417_3326b3b496.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/41417_3326b3b496.pdf",
+        starters: 436,
+        finishers: 381
     },
     {
         id: 'MSK_20250419_4',
@@ -14792,7 +15094,9 @@ let mskEvents2025 = [
         orgeo: 42631,
         orgeo_live: true,
         endReg: "2025-04-16 23:55",
-        bulletin: "https://docs.google.com/document/d/1f2m6mJBvqlnD3zdjEixluNmBJqoyBr4qSSG0rrPBOYk/edit?tab=t.0"
+        bulletin: "https://docs.google.com/document/d/1f2m6mJBvqlnD3zdjEixluNmBJqoyBr4qSSG0rrPBOYk/edit?tab=t.0",
+        starters: {"2025-04-19 день 1": 922, "2025-04-19 день 10": 83},
+        finishers: {"2025-04-19 день 1": 624, "2025-04-19 день 10": 69}
     },
     {
         id: 'MSK_20250420_1',
@@ -14806,7 +15110,9 @@ let mskEvents2025 = [
         orgeo: 42291,
         orgeo_live: true,
         endReg: "2025-04-17 23:55",
-        bulletin: "https://docs.google.com/document/d/1agq2-Umw0QSpWBuJUu6l5cgqfnGrxSI6mHm-Kos7T9M/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1agq2-Umw0QSpWBuJUu6l5cgqfnGrxSI6mHm-Kos7T9M/edit?usp=sharing",
+        starters: 622,
+        finishers: 505
     },
     {
         id: 'MSK_20250420_2',
@@ -14858,7 +15164,9 @@ let mskEvents2025 = [
         coord: [55.894257, 37.417496],
         orgeo: 43211,
         orgeo_live: true,
-        endReg: "2025-04-22 23:55"
+        endReg: "2025-04-22 23:55",
+        starters: 226,
+        finishers: 167
     },
     {
         id: 'MSK_20250426_1',
@@ -14869,7 +15177,9 @@ let mskEvents2025 = [
         coord: [55.917709, 37.81805],
         orgeo: 43288,
         orgeo_live: true,
-        endReg: "2025-04-25 18:00"
+        endReg: "2025-04-25 18:00",
+        starters: 30,
+        finishers: 28
     },
     {
         id: 'MSK_20250426_2',
@@ -14924,7 +15234,9 @@ let mskEvents2025 = [
         orgeo: 41885,
         orgeo_live: true,
         endReg: "2025-04-28 23:55",
-        bulletin: "https://docs.google.com/document/d/1g1XK48VYOqFCq7FaucUPWNvsatCj8Ihzmg6VZJRs8r0"
+        bulletin: "https://docs.google.com/document/d/1g1XK48VYOqFCq7FaucUPWNvsatCj8Ihzmg6VZJRs8r0",
+        starters: {"2025-05-01": 264, "2025-05-02": 242, "2025-05-03": 229},
+        finishers: {"2025-05-01": 244, "2025-05-02": 227, "2025-05-03": 218}
     },
     {
         id: 'MSK_20250504_1',
@@ -14986,6 +15298,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_11_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_11_spl.htm",
+        starters: 251,
+        finishers: 242,
         photo: "https://vk.com/albums-78257998",
         o_gps: 22519,
         map: '20230130_140'
@@ -15002,7 +15316,9 @@ let mskEvents2025 = [
         orgeo: 40682,
         orgeo_live: true,
         endReg: "2025-05-06 16:00",
-        bulletin: "https://docs.google.com/document/d/1EJZREz1DW3LVzZW4DF2qRG7ZCsiDZIgc/edit?usp=sharing&ouid=115084233779881590793&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1EJZREz1DW3LVzZW4DF2qRG7ZCsiDZIgc/edit?usp=sharing&ouid=115084233779881590793&rtpof=true&sd=true",
+        starters: {"2025-05-08 день 1": 155, "2025-05-08 день 2": 119, "2025-05-09": 86},
+        finishers: {"2025-05-08 день 1": 147, "2025-05-08 день 2": 108, "2025-05-09": 77}
     },
     {
         id: 'MSK_20250509_1',
@@ -15018,6 +15334,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Den_Pobedi_2025_.htm",
         split: "http://o-mephi.net/cup/prot/Den_Pobedi_2025_spl.htm",
+        starters: 557,
+        finishers: 557,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
@@ -15037,6 +15355,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_12_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_12_spl.htm",
+        starters: 153,
+        finishers: 145,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15078,7 +15398,9 @@ let mskEvents2025 = [
         orgeo: 43580,
         orgeo_live: true,
         endReg: "2025-05-09 15:00",
-        bulletin: "https://docs.google.com/document/d/1SYhD2rYRzQSiH1HXNYPnrgQ7AkjLiSWEM5Gn9RPb5b4/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1SYhD2rYRzQSiH1HXNYPnrgQ7AkjLiSWEM5Gn9RPb5b4/edit?usp=sharing",
+        starters: 138,
+        finishers: 127
     },
     {
         id: 'MSK_20250513_1',
@@ -15174,7 +15496,9 @@ let mskEvents2025 = [
         coord: [56.738514, 37.176743],
         orgeo: 43893,
         orgeo_live: true,
-        endReg: "2025-05-22 19:00"
+        endReg: "2025-05-22 19:00",
+        starters: 53,
+        finishers: 43
     },
     {
         id: 'MSK_20250525_2',
@@ -15221,6 +15545,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/MosVesna_2025_13_.htm", "http://o-mephi.net/cup/prot/MosVesna_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_13_spl.htm",
+        starters: 270,
+        finishers: 230,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15238,6 +15564,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosVesna_2025_14_.htm",
         split: "http://o-mephi.net/cup/prot/MosVesna_2025_14_spl.htm",
+        starters: 240,
+        finishers: 240,
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -15289,6 +15617,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "классика 30 минут, классика 35 минут, лонг 75/65 минут, классика - общий старт 60 минут",
         coord: [53.430313, 35.267338],
+        starters: {"2025-06-05": 102, "2025-06-06": 393, "2025-06-07": 416, "2025-06-08": 386},
+        finishers: {"2025-06-05": 88, "2025-06-06": 364, "2025-06-07": 377, "2025-06-08": 343},
         orgeo: 44425,
         orgeo_live: true
     },
@@ -15311,7 +15641,9 @@ let mskEvents2025 = [
         coord: [56.103466, 37.02422],
         orgeo: 39974,
         orgeo_live: true,
-        endReg: "2025-05-29 23:55"
+        endReg: "2025-05-29 23:55",
+        starters: 176,
+        finishers: 169
     },
     {
         id: 'MSK_20250607_1',
@@ -15385,7 +15717,9 @@ let mskEvents2025 = [
         orgeo: 44085,
         orgeo_live: true,
         endReg: "2025-06-08 23:00",
-        bulletin: "https://orgeo.ru/files/event/file/44085_fd3d31f805.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/44085_fd3d31f805.pdf",
+        starters: {"2025-06-12": 38, "2025-06-13": 47, "2025-06-15": 66},
+        finishers: {"2025-06-12": 35, "2025-06-13": 45, "2025-06-15": 59}
     },
     {
         id: 'MSK_20250615_1',
@@ -15425,6 +15759,8 @@ let mskEvents2025 = [
         endReg: "2025-06-17 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_1_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_1_spl.htm",
+        starters: 186,
+        finishers: 173,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -15442,6 +15778,8 @@ let mskEvents2025 = [
         endReg: "2025-06-19 23:00",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_2_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_2_spl.htm",
+        starters: 158,
+        finishers: 130,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_884'
     },
@@ -15455,7 +15793,9 @@ let mskEvents2025 = [
         coord: [55.593994, 39.232082],
         orgeo: 40039,
         orgeo_live: true,
-        endReg: "2025-06-19 23:55"
+        endReg: "2025-06-19 23:55",
+        starters: 113,
+        finishers: 109
     },
     {
         id: 'MSK_20250622_1',
@@ -15483,6 +15823,8 @@ let mskEvents2025 = [
         endReg: "2025-06-24 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_3_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_3_spl.htm",
+        starters: 259,
+        finishers: 223,
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -15500,6 +15842,8 @@ let mskEvents2025 = [
         endReg: "2025-06-26 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_4_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_4_spl.htm",
+        starters: 233,
+        finishers: 211,
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
     },
@@ -15530,6 +15874,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/nano_podkust_2025_9_.htm",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_9_spl.htm",
+        starters: 113,
+        finishers: 113,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -15547,6 +15893,8 @@ let mskEvents2025 = [
         endReg: "2025-07-01 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_5_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_5_spl.htm",
+        starters: 165,
+        finishers: 150,
         photo: "https://vk.com/albums-78257998",
         map: '20210529_930'
     },
@@ -15564,6 +15912,8 @@ let mskEvents2025 = [
         endReg: "2025-07-03 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_6_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_6_spl.htm",
+        starters: 248,
+        finishers: 222,
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -15600,6 +15950,8 @@ let mskEvents2025 = [
         endReg: "2025-07-08 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_7_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_7_spl.htm",
+        starters: 183,
+        finishers: 178,
         photo: "https://vk.com/albums-78257998",
         map: '20250403_463'
     },
@@ -15668,6 +16020,8 @@ let mskEvents2025 = [
         endReg: "2025-07-15 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_9_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_9_spl.htm",
+        starters: 158,
+        finishers: 132,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_474'
     },
@@ -15680,7 +16034,9 @@ let mskEvents2025 = [
         coord: [56.942814, 39.277351],
         orgeo: 44873,
         orgeo_live: true,
-        endReg: "2025-07-14 23:55"
+        endReg: "2025-07-14 23:55",
+        starters: 180,
+        finishers: 167
     },
     {
         id: 'MSK_20250717_1',
@@ -15697,6 +16053,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_10_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_10_spl.htm",
+        starters: 116,
+        finishers: 113,
         photo: "https://vk.com/albums-78257998",
         map: '20210531_842'
     },
@@ -15727,6 +16085,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_11_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_11_spl.htm",
+        starters: 183,
+        finishers: 155,
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -15744,6 +16104,8 @@ let mskEvents2025 = [
         endReg: "2025-07-24 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_12_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_12_spl.htm",
+        starters: 164,
+        finishers: 155,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -15756,7 +16118,9 @@ let mskEvents2025 = [
         orgeo: 44867,
         orgeo_live: true,
         endReg: "2025-07-24 13:00",
-        bulletin: "https://orgeo.ru/files/event/file/44867_45f53d1dbf.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/44867_45f53d1dbf.pdf",
+        starters: {"2025-07-26 день 2": 22, "2025-07-26 день 3": 21, "2025-07-26 день 4": 13},
+        finishers: {"2025-07-26 день 2": 21, "2025-07-26 день 3": 20, "2025-07-26 день 4": 12}
     },
     {
         id: 'MSK_20250726_2',
@@ -15801,6 +16165,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_13_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_13_spl.htm",
+        starters: 199,
+        finishers: 168,
         photo: "https://vk.com/albums-78257998",
         map: 'hodynskoe_pole_2024'
     },
@@ -15819,6 +16185,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_14_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_14_spl.htm",
+        starters: 177,
+        finishers: 165,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -15895,6 +16263,8 @@ let mskEvents2025 = [
         endReg: "2025-08-05 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_15_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_15_spl.htm",
+        starters: 220,
+        finishers: 213,
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
     },
@@ -15912,6 +16282,8 @@ let mskEvents2025 = [
         endReg: "2025-08-07 23:55",
         res: ["http://o-mephi.net/cup/prot/Mosleto2025_16_.htm", "http://o-mephi.net/cup/prot/Mosleto2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/Mosleto2025_16_spl.htm",
+        starters: 217,
+        finishers: 188,
         photo: "https://vk.com/albums-78257998",
         map: '20210529_930'
     },
@@ -15925,7 +16297,9 @@ let mskEvents2025 = [
         orgeo: 45171,
         orgeo_live: true,
         endReg: "2025-08-08 00:10",
-        bulletin: "https://docs.google.com/document/d/1mJt7W-a7j4MH3pukcxbjg_gGFZjW8ZOPnhZSF7ln4AQ/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1mJt7W-a7j4MH3pukcxbjg_gGFZjW8ZOPnhZSF7ln4AQ/edit?usp=sharing",
+        starters: 275,
+        finishers: 232
     },
     {
         id: 'MSK_20250812_1',
@@ -16034,6 +16408,8 @@ let mskEvents2025 = [
         link: "https://moscompass.ru/news/more.php?id=6101",
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_2_.htm",
+        starters: 183,
+        finishers: 183,
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -16071,6 +16447,8 @@ let mskEvents2025 = [
         endReg: "2025-08-29 21:00",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_3_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_3_spl.htm",
+        starters: 252,
+        finishers: 243,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -16085,6 +16463,8 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_3_.htm",
         split: "http://o-mephi.net/cup/prot/mososen_2025_3_spl.htm",
+        starters: 243,
+        finishers: 243,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -16124,6 +16504,8 @@ let mskEvents2025 = [
         endReg: "2025-08-30 21:00",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_4_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_4_spl.htm",
+        starters: 215,
+        finishers: 205,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -16138,6 +16520,8 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/organizer/24222",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_4_.htm", "http://o-mephi.net/cup/prot/dolgoletie_2025_sum.htm"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_4_spl.htm",
+        starters: 215,
+        finishers: 205,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998"
     },
@@ -16197,6 +16581,8 @@ let mskEvents2025 = [
         endReg: "2025-09-05 21:00",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_5_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_5_spl.htm",
+        starters: 380,
+        finishers: 357,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -16240,6 +16626,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_6_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_6_spl.htm",
+        starters: 391,
+        finishers: 380,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -16286,6 +16674,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/PokrGoriz_2025_.htm", "http://o-mephi.net/cup/prot/PokrGoriz_2025_2.htm"],
         split: ["http://o-mephi.net/cup/prot/PokrGoriz_2025_spl.htm", "http://o-mephi.net/cup/prot/PokrGoriz_2025_3.htm"],
+        starters: {"2025-09-13 PokrGoriz_2025_3": 117, "2025-09-13 PokrGoriz_2025_spl": 267},
+        finishers: {"2025-09-13 PokrGoriz_2025_3": 117, "2025-09-13 PokrGoriz_2025_spl": 267},
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
@@ -16332,7 +16722,9 @@ let mskEvents2025 = [
         coord: [55.909229, 37.857094],
         orgeo: 39972,
         orgeo_live: true,
-        endReg: "2025-09-10 23:55"
+        endReg: "2025-09-10 23:55",
+        starters: 227,
+        finishers: 225
     },
     {
         id: 'MSK_20250914_1',
@@ -16341,6 +16733,8 @@ let mskEvents2025 = [
         place: "Стадион МИЭТ",
         type: "ORIENT",
         coord: [55.985748, 37.209106],
+        starters: 221,
+        finishers: 201,
         orgeo: 46266,
         orgeo_live: true
     },
@@ -16373,7 +16767,9 @@ let mskEvents2025 = [
         coord: [55.764282, 37.773182],
         orgeo: 46119,
         orgeo_live: true,
-        endReg: "2025-09-16 23:55"
+        endReg: "2025-09-16 23:55",
+        starters: 696,
+        finishers: 576
     },
     {
         id: 'MSK_20250920_2',
@@ -16384,6 +16780,8 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: 'лонг',
         coord: [55.764282, 37.773182],
+        starters: 702,
+        finishers: 578,
         orgeo: 46520,
         orgeo_live: true
     },
@@ -16410,7 +16808,9 @@ let mskEvents2025 = [
         orgeo: 46225,
         orgeo_live: true,
         endReg: "2025-09-17 23:55",
-        bulletin: "https://docs.google.com/document/d/1KshFo0xJ6DT_oy-i7VPNUoIaKSL0mTczqMAdsNcNYmg/edit?tab=t.0"
+        bulletin: "https://docs.google.com/document/d/1KshFo0xJ6DT_oy-i7VPNUoIaKSL0mTczqMAdsNcNYmg/edit?tab=t.0",
+        starters: 582,
+        finishers: 514
     },
     {
         id: 'MSK_20250921_2',
@@ -16458,6 +16858,8 @@ let mskEvents2025 = [
         endReg: "2025-09-26 20:50",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MCR_2025_2_.htm",
+        starters: 179,
+        finishers: 179,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: 'patriki_yakimanka_2026'
@@ -16476,6 +16878,8 @@ let mskEvents2025 = [
         endReg: "2025-09-27 12:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_11_.htm",
+        starters: 74,
+        finishers: 74,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
@@ -16494,6 +16898,8 @@ let mskEvents2025 = [
         endReg: "2025-09-27 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         split: "http://o-mephi.net/cup/prot/nano_podkust_2025_12_.htm",
+        starters: 37,
+        finishers: 37,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         o_gps: 23535,
@@ -16526,7 +16932,9 @@ let mskEvents2025 = [
         orgeo: 46033,
         orgeo_live: true,
         endReg: "2025-09-26 22:00",
-        bulletin: "https://orgeo.ru/files/event/file/46033_76e7479c64.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/46033_76e7479c64.pdf",
+        starters: 119,
+        finishers: 81
     },
     {
         id: 'MSK_20250928_4',
@@ -16575,6 +16983,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Gorunov_2025_.htm",
         split: "http://o-mephi.net/cup/prot/Gorunov_2025_spl.htm",
+        starters: 550,
+        finishers: 550,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
@@ -16600,7 +17010,9 @@ let mskEvents2025 = [
         coord: [55.565109, 38.182732],
         orgeo: 46749,
         orgeo_live: true,
-        endReg: "2025-10-03 21:00"
+        endReg: "2025-10-03 21:00",
+        starters: 74,
+        finishers: 67
     },
     {
         id: 'MSK_20251004_4',
@@ -16683,6 +17095,8 @@ let mskEvents2025 = [
         endReg: "2025-10-10 21:00",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_2_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_2_spl.htm",
+        starters: 200,
+        finishers: 183,
         photo: "https://vk.com/albums-78257998",
         map: 'shmelevka_2026'
     },
@@ -16702,6 +17116,8 @@ let mskEvents2025 = [
         place: "Измайловский парк (у сквера Молодоженов)",
         type: "ORIENT",
         coord: [55.788242, 37.799885],
+        starters: 291,
+        finishers: 291,
         orgeo: 46696,
         orgeo_live: true
     },
@@ -16725,6 +17141,8 @@ let mskEvents2025 = [
         orgeo: 39978,
         orgeo_live: true,
         endReg: "2025-10-09 23:55",
+        starters: 130,
+        finishers: 130,
         o_gps: 23635
     },
     {
@@ -16769,7 +17187,9 @@ let mskEvents2025 = [
         coord: [55.766567, 37.818607],
         orgeo: 46914,
         orgeo_live: true,
-        endReg: "2025-10-15 23:55"
+        endReg: "2025-10-15 23:55",
+        starters: 89,
+        finishers: 80
     },
     {
         id: 'MSK_20251018_1',
@@ -16784,6 +17204,8 @@ let mskEvents2025 = [
         endReg: "2025-10-17 23:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/Dubki_2025_.htm",
+        starters: 348,
+        finishers: 348,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_803'
@@ -16802,6 +17224,8 @@ let mskEvents2025 = [
         endReg: "2025-10-17 23:00",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_7_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_7_spl.htm",
+        starters: 237,
+        finishers: 209,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_803'
     },
@@ -16843,6 +17267,8 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/Moscompasorienta_2025_.htm",
         split: "https://o-mephi.net/cup/prot/Moscompasorienta_2025_spl.htm",
+        starters: 538,
+        finishers: 538,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_463'
@@ -16878,7 +17304,9 @@ let mskEvents2025 = [
         coord: [55.913559, 36.895611],
         orgeo: 47286,
         orgeo_live: true,
-        endReg: "2025-10-22 08:00"
+        endReg: "2025-10-22 08:00",
+        starters: {"2025-10-23 день 1": 46, "2025-10-23 день 2": 33},
+        finishers: {"2025-10-23 день 1": 38, "2025-10-23 день 2": 33}
     },
     {
         id: 'MSK_20251023_2',
@@ -16913,6 +17341,8 @@ let mskEvents2025 = [
         reg: "https://orgeo.ru/event/organizer/24222",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8x_.htm",
         split: "http://o-mephi.net/cup/prot/mososen_2025_8x_spl.htm",
+        starters: 34,
+        finishers: 34,
         photo: "https://vk.com/albums-78257998",
         map: '20250404_702'
     },
@@ -16930,6 +17360,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/mososen_2025_8_.htm",
         split: "http://o-mephi.net/cup/prot/mososen_2025_8_spl.htm",
+        starters: 191,
+        finishers: 191,
         photo: "https://vk.com/albums-78257998",
         endReg: "2025-10-24 23:30",
         map: '20250404_702'
@@ -16959,6 +17391,8 @@ let mskEvents2025 = [
         endReg: "2025-10-24 18:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/ZolOsen_2025_.htm",
+        starters: 329,
+        finishers: 329,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20250403_280'
@@ -17020,6 +17454,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_9_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_9_spl.htm",
+        starters: 262,
+        finishers: 250,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_884'
     },
@@ -17049,6 +17485,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_10_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_10_spl.htm",
+        starters: 273,
+        finishers: 247,
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -17067,6 +17505,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_4_.htm",
         split: "https://o-mephi.net/cup/prot/MosNanorogaine_2025_4_spl.htm",
+        starters: 223,
+        finishers: 221,
         photo: "https://vk.com/albums-78257998",
         o_gps: 23820,
         map: 'lytkarino_bno_2016'
@@ -17086,6 +17526,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_11_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_11_spl.htm",
+        starters: 363,
+        finishers: 332,
         photo: "https://vk.com/albums-78257998",
         map: '20210104_258'
     },
@@ -17134,6 +17576,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_12_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_12_spl.htm",
+        starters: 422,
+        finishers: 399,
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
     },
@@ -17174,6 +17618,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_13_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_13_spl.htm",
+        starters: 116,
+        finishers: 96,
         photo: "https://vk.com/albums-78257998",
         map: 'rublevo_2005'
     },
@@ -17189,6 +17635,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2025-11-13 23:55",
         bulletin: "https://forestadventure.ru/bno2025-info/",
+        starters: 964,
+        finishers: 959,
         o_gps: 23862,
         map: '20250614_923',
         maps: [
@@ -17218,6 +17666,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_14_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_14_spl.htm",
+        starters: 293,
+        finishers: 272,
         photo: "https://vk.com/albums-78257998"
     },
     {
@@ -17232,7 +17682,9 @@ let mskEvents2025 = [
         orgeo: 39788,
         orgeo_live: true,
         endReg: "2025-11-13 23:55",
-        bulletin: "https://docs.google.com/document/d/1jfSGKDuDoIH3TVPq09jDhgQsbzRVxOBoPMJLX9TmevU/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1jfSGKDuDoIH3TVPq09jDhgQsbzRVxOBoPMJLX9TmevU/edit?usp=sharing",
+        starters: 115,
+        finishers: 99
     },
     {
         id: 'MSK_20251120_1',
@@ -17244,7 +17696,9 @@ let mskEvents2025 = [
         coord: [55.823952, 37.539909],
         orgeo: 47498,
         orgeo_live: true,
-        endReg: "2025-11-17 23:50"
+        endReg: "2025-11-17 23:50",
+        starters: 212,
+        finishers: 156
     },
     {
         id: 'MSK_20251120_2',
@@ -17283,6 +17737,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_15_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_15_spl.htm",
+        starters: 254,
+        finishers: 229,
         photo: "https://vk.com/albums-78257998",
         map: '20250404_702'
     },
@@ -17307,6 +17763,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2025-11-20 10:30",
         bulletin: "https://orgeo.ru/files/event/file/47419_5dd0e7131a.pdf",
+        starters: 212,
+        finishers: 211,
         o_gps: 23895
     },
     {
@@ -17345,6 +17803,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_16_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_16_spl.htm",
+        starters: 305,
+        finishers: 282,
         photo: "https://vk.com/albums-78257998",
         map: 'aleshkino_1992'
     },
@@ -17437,6 +17897,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/mososen_2025_17_.htm", "https://o-mephi.net/cup/prot/mososen_2025_official.rar"],
         split: "http://o-mephi.net/cup/prot/mososen_2025_17_spl.htm",
+        starters: 273,
+        finishers: 252,
         photo: "https://vk.com/albums-78257998",
         map: '20210103_183'
     },
@@ -17451,6 +17913,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2025-11-27 23:55",
         bulletin: "https://forestadventure.ru/tu-info/",
+        starters: 296,
+        finishers: 286,
         o_gps: 23916
     },
     {
@@ -17467,6 +17931,8 @@ let mskEvents2025 = [
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: ["http://o-mephi.net/cup/prot/pokr_2025_.htm", "https://o-mephi.net/cup/prot/pokr_2025_.pdf"],
         split: "https://o-mephi.net/cup/prot/pokr_2025_spl.htm",
+        starters: 1079,
+        finishers: 1079,
         owner: "CLEVER_MSK",
         photo: "https://vk.com/albums-78257998",
         map: '20230130_140'
@@ -17515,6 +17981,8 @@ let mskEvents2025 = [
         orgeo: 42188,
         endReg: "2025-12-05 21:00",
         res: "http://o-mephi.net/cup/prot/MosNanorogaine_2025_5_.htm",
+        starters: 34,
+        finishers: 34,
         photo: "https://vk.com/albums-78257998",
         map: 'patriki_yakimanka_2026'
     },
@@ -17557,6 +18025,8 @@ let mskEvents2025 = [
         endReg: "2025-12-12 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_1_.htm",
         split: "http://o-mephi.net/cup/prot/snej_2025_1_spl.htm",
+        starters: 248,
+        finishers: 248,
         photo: "https://vk.com/albums-78257998",
         map: '20220112_220'
     },
@@ -17574,6 +18044,8 @@ let mskEvents2025 = [
         endReg: "2025-12-13 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_2_.htm",
         split: "http://o-mephi.net/cup/prot/snej_2025_2_spl.htm",
+        starters: 237,
+        finishers: 237,
         photo: "https://vk.com/albums-78257998",
         map: 'big_bitsa_2024'
     },
@@ -17622,6 +18094,8 @@ let mskEvents2025 = [
         orgeo: 47843,
         endReg: "2025-12-19 21:00",
         res: "http://o-mephi.net/cup/prot/snej_2025_3_.htm",
+        starters: 173,
+        finishers: 173,
         photo: "https://vk.com/albums-78257998",
         map: '20250404_210'
     },
@@ -17635,7 +18109,9 @@ let mskEvents2025 = [
         coord: [55.694393, 37.768303],
         orgeo: 48514,
         orgeo_live: true,
-        endReg: "2025-12-18 23:55"
+        endReg: "2025-12-18 23:55",
+        starters: {"2025-12-20 день 2": 210, "2025-12-20 день 3": 375, "2025-12-20 день 4": 64},
+        finishers: {"2025-12-20 день 2": 205, "2025-12-20 день 3": 375, "2025-12-20 день 4": 64}
     },
     {
         id: 'MSK_20251221_1',
@@ -17651,6 +18127,8 @@ let mskEvents2025 = [
         endReg: "2025-12-20 21:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls",
         res: "http://o-mephi.net/cup/prot/snej_2025_4_.htm",
+        starters: 217,
+        finishers: 217,
         photo: "https://vk.com/albums-78257998",
         map: '20210616_394'
     },

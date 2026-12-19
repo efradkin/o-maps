@@ -9,7 +9,9 @@ let skiEvents = [
         track: 'kirishi_east_ski',
         orgeo: 110,
         orgeo_live: true,
-        endReg: '2012-02-25 12:00'
+        endReg: '2012-02-25 12:00',
+        starters: 94,
+        finishers: 77
     },
     {
         id: 'SKI_20120302_1',
@@ -4237,7 +4239,9 @@ let skiEvents = [
         coord: [59.912926, 30.516476],
         orgeo: 26452,
         orgeo_live: true,
-        endReg: '2023-02-10'
+        endReg: '2023-02-10',
+        starters: 74,
+        finishers: 74
     },
     {
         id: 'SKI_20230218_1',
@@ -4266,6 +4270,8 @@ let skiEvents = [
         type: 'SK_RACE',
         fmt: 'лыжная гонка',
         coord: [59.858749, 30.401691],
+        starters: 77,
+        finishers: 77,
         orgeo: 26899,
         orgeo_live: true
     },
@@ -5446,7 +5452,9 @@ let skiEvents = [
         coord: [59.91486, 30.520008],
         orgeo: 32979,
         orgeo_live: true,
-        endReg: '2024-02-08'
+        endReg: '2024-02-08',
+        starters: 103,
+        finishers: 103
     },
     {
         id: 'SKI_20240211_1',
@@ -5974,7 +5982,9 @@ let skiEvents = [
         coord: [59.450329, 32.007275],
         orgeo: 37748,
         orgeo_live: true,
-        endReg: '2024-09-13 08:00'
+        endReg: '2024-09-13 08:00',
+        starters: 29,
+        finishers: 29
     },
     {
         id: 'SKI_20240921_1',
@@ -6286,7 +6296,9 @@ let skiEvents = [
         track: 'kirishi_ski',
         orgeo: 39690,
         orgeo_live: true,
-        endReg: '2025-01-07 15:00'
+        endReg: '2025-01-07 15:00',
+        starters: 25,
+        finishers: 25
     },
     {
         id: 'SKI_20250109_1',
@@ -6319,7 +6331,9 @@ let skiEvents = [
         track: 'kirishi_ski',
         orgeo: 39162,
         orgeo_live: true,
-        endReg: '2025-01-10 12:00'
+        endReg: '2025-01-10 12:00',
+        starters: 71,
+        finishers: 70
     },
     {
         id: 'SKI_20250112_1',
@@ -6715,7 +6729,9 @@ let skiEvents = [
         track: 'rumbolovo_ski',
         orgeo: 41197,
         orgeo_live: true,
-        endReg: '2025-02-13 18:00'
+        endReg: '2025-02-13 18:00',
+        starters: 134,
+        finishers: 134
     },
     {
         id: 'SKI_20250219_1',
@@ -6786,7 +6802,9 @@ let skiEvents = [
         coord: [59.947243, 30.573027],
         orgeo: 41452,
         orgeo_live: true,
-        endReg: '2025-02-21 18:00'
+        endReg: '2025-02-21 18:00',
+        starters: 91,
+        finishers: 91
     },
     {
         id: 'SKI_20250223_1',
@@ -8064,7 +8082,9 @@ let skiEvents = [
         track: 'kirishi_ski',
         orgeo: 50145,
         orgeo_live: true,
-        endReg: '2026-02-11 18:25'
+        endReg: '2026-02-11 18:25',
+        starters: 4,
+        finishers: 4
     },
     {
         id: 'SKI_20260213_1',

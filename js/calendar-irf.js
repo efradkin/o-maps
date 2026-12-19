@@ -465,6 +465,8 @@ let irfEvents = [
             'https://rogaining.ru/news/rogaine-news/results-events'
         ],
         split: 'https://web.archive.org/web/20161104101001/http://retki.rogaining.fi:80/uploads/2009/splits24h.htm',
+        starters: 253,
+        finishers: 253,
         bulletin: [
             // 'https://web.archive.org/web/20150102003902/http://retki.rogaining.fi/index.php?page=erc-2009-information&hl=en'
             // 'https://web.archive.org/web/20160817194359/http://retki.rogaining.fi/index.php?page=erc-2009-bulleting-2&hl=en'
@@ -787,6 +789,8 @@ let irfEvents = [
             'https://rogaining.ru/news/rogaine-news/results-events'
         ],
         split: 'https://wrc2013.rogaining.ru/results/wrc2013_splits.htm',
+        starters: 314,
+        finishers: 314,
         bulletin: [
             // 'https://wrc2013.rogaining.ru/en/event-info/bulletin2.html'
             // 'https://wrc2013.rogaining.ru/ru/informatsiya/byulleten-2.html'
@@ -1473,6 +1477,8 @@ let irfEvents = [
         ],
         res: ['https://www.tume.fi/erc2023/results', 'https://www.tume.fi/erc2023/resultservice'],
         split: 'https://www.tume.fi/erc2023/splittimes',
+        starters: 225,
+        finishers: 225,
         bulletin: [
             // 'https://www.tume.fi/erc2023/ERC2023_Flyer_V2.pdf'
             // 'https://www.tume.fi/erc2023/ERC2023_Bulletin1_V2.pdf'

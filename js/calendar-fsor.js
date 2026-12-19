@@ -1555,6 +1555,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2006/20060209.htm',
+        starters: 480,
+        finishers: 480,
         start: 'SKI_RUS'
     },
     {
@@ -1566,6 +1568,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'средняя',
         res: 'https://moscompass.ru/news/2006/20060210.htm',
+        starters: 482,
+        finishers: 480,
         start: 'SKI_RUS'
     },
     {
@@ -1577,6 +1581,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'длинная',
         res: 'https://moscompass.ru/news/2006/20060211.htm',
+        starters: 494,
+        finishers: 473,
         start: 'SKI_RUS'
     },
     {
@@ -1588,6 +1594,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         res: 'https://moscompass.ru/news/2006/20060212.htm',
+        starters: 97,
+        finishers: 96,
         start: 'SKI_RUS'
     },
     {
@@ -1609,6 +1617,8 @@ let fsorEvents = [
             'https://moscompass.ru/news/2006/20060311spl.htm',
             'https://moscompass.ru/news/2006/20060312spl.htm'
         ],
+        starters: {'2006-03-09': 72, '2006-03-11 20060311mospl': 132, '2006-03-11 20060311spl': 77, '2006-03-12': 72},
+        finishers: {'2006-03-09': 49, '2006-03-11 20060311mospl': 119, '2006-03-11 20060311spl': 74, '2006-03-12': 71},
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел., марафон, комбинация, эстафета 3х',
         coord: [54.73333, 55.96667],
@@ -1627,6 +1637,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел.',
         res: 'https://moscompass.ru/news/2006/20060308.htm',
+        starters: 76,
+        finishers: 76,
         start: 'SKI_RUS'
     },
     {
@@ -1638,6 +1650,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         res: 'https://moscompass.ru/news/2006/20060309.htm',
+        starters: 72,
+        finishers: 49,
         start: 'SKI_RUS'
     },
     {
@@ -1649,6 +1663,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://moscompass.ru/news/2006/20060311.htm',
+        starters: 77,
+        finishers: 74,
         start: 'SKI_RUS'
     },
     {
@@ -1660,6 +1676,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2006/20060312.htm',
+        starters: 71,
+        finishers: 71,
         start: 'SKI_RUS'
     },
     {
@@ -1686,6 +1704,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Белгородская обл.) - 1, Евгений Фадеев (Свердловская обл.) - 2, Андрей Храмов (Краснодарский край) - 3; Ж: Юлия Новикова (Белгородская обл.) - 1, Галина Виноградова (Алтайский край) - 2, Ирина Михалко (Респ. Карелия) - 3.',
         fmt: 'one-man-relay',
         res: 'https://moscompass.ru/news/2006/20060407omr.htm',
+        starters: 72,
+        finishers: 68,
         start: 'RUS'
     },
     {
@@ -1696,6 +1716,8 @@ let fsorEvents = [
         info: 'М: Роман Ряполов (Белгородская обл.) - 1, Максим Давыдов (Самарская обл.) - 2, Алексей Бортник (Москва) - 3; Ж: Татьяна Рябкина (Москва) - 1, Лариса Станченко (Красноярский край) - 2, Ирина Михалко (Респ. Карелия) - 3.',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2006/20060408f.htm',
+        starters: 39,
+        finishers: 39,
         start: 'RUS'
     },
     {
@@ -1706,6 +1728,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Белгородская обл.) - 1, Леонид Новиков (Белгородская обл.) - 2, Андрей Храмов (Краснодарский край) - 3; Ж: Татьяна Рябкина (Москва) - 1, Юлия Новикова (Белгородская обл.) - 2, Галина Виноградова (Алтайский край) - 3.',
         fmt: 'средняя',
         res: 'https://moscompass.ru/news/2006/20060410.htm',
+        starters: 71,
+        finishers: 70,
         start: 'RUS'
     },
     {
@@ -1716,6 +1740,8 @@ let fsorEvents = [
         info: 'М: Максим Давыдов (Самарская обл.) - 1, Алексей Бортник (Москва) - 2, Андрей Храмов (Краснодарский край) - 3; Ж: Ирина Михалко (Респ. Карелия) - 1, Лариса Станченко (Красноярский край) - 2, Наталья Коржова (Белгородская обл.) - 3.',
         fmt: 'длинная',
         res: 'https://moscompass.ru/news/2006/20060411.htm',
+        starters: 66,
+        finishers: 56,
         start: 'RUS'
     },
     {
@@ -1801,6 +1827,8 @@ let fsorEvents = [
         fmt: 'спринт, классика, общий старт, эстафета 3х',
         res: 'https://moscompass.ru/news/2006/volzhsky.zip',
         split: 'https://moscompass.ru/news/2006/volzhsky.zip',
+        starters: {'2006-09-10': 199, '2006-09-11': 188, '2006-09-13': 180, '2006-09-14': 175},
+        finishers: {'2006-09-10': 197, '2006-09-11': 167, '2006-09-13': 163, '2006-09-14': 175},
         coord: [48.78333, 44.76667],
         start: 'RUS'
     },
@@ -1812,6 +1840,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Краснодарский край) - 1, Александр Щербаков (Воронежская обл.) - 2, Роман Ефимов (Москва) - 3; Ж: Татьяна Рябкина (Москва) - 1, Ольга Белозерова (Саратовская обл.) - 2, Юлия Новикова (Белгородская обл.) - 3.',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2006/20060910.htm',
+        starters: 199,
+        finishers: 197,
         o_stuff: [6174, 6175],
         start: 'RUS'
     },
@@ -1823,6 +1853,8 @@ let fsorEvents = [
         info: 'М: Алексей Бортник (Москва) - 1, Андрей Храмов (Краснодарский край) - 2, Валентин Новиков (Белгородская обл.) - 3; Ж: Татьяна Рябкина (Москва) - 1, Ольга Белозерова (Саратовская обл.) - 2, Наталья Коржова (Белгородская обл.) - 3.',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2006/20060911.htm',
+        starters: 188,
+        finishers: 167,
         o_stuff: [6176, 6177],
         start: 'RUS'
     },
@@ -1834,6 +1866,8 @@ let fsorEvents = [
         info: 'М: Сергей Детков (Санкт-Петербург) - 1, Дмитрий Цветков (Ленинградская обл.) - 2, Роман Ефимов (Москва) - 3; Ж: Татьяна Рябкина (Москва) - 1, Юлия Новикова (Белгородская обл.) - 2, Галина Виноградова (Алтайский край) - 3.',
         fmt: 'общий старт',
         res: 'https://moscompass.ru/news/2006/20060913.htm',
+        starters: 180,
+        finishers: 163,
         o_stuff: [6178, 6179, 6180],
         start: 'RUS'
     },
@@ -1845,6 +1879,8 @@ let fsorEvents = [
         info: 'М: Белгородская обл. (Роман Ряполов, Роман Ефимов, Валентин Новиков) - 1, Воронежская обл. (Максим Сычев, Александр Харченко, Александр Щербаков) - 2, Ленинградская обл. (Сергей Горохов, Дмитрий Цветков, Юрий Кирьянов) - 3; Ж: Москва (Ирина Петрова, Анастасия Трубкина, Татьяна Рябкина) - 1, Белгородская обл. (Евгения Острикова, Наталья Коржова, Юлия Новикова) - 2, Нижегородская обл. (Наталья Захарова, Анна Сыса, Светлана Миронова) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2006/20060914.htm',
+        starters: 175,
+        finishers: 175,
         o_stuff: 6134,
         start: 'RUS'
     },
@@ -1890,6 +1926,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         res: 'https://o-ural.ru/anews/2007/070315.htm',
+        starters: 102,
+        finishers: 102,
         start: 'SKI_RUS'
     },
     {
@@ -1923,6 +1961,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'спринт',
         res: 'https://o-ural.ru/anews/2007/070319.htm',
+        starters: 98,
+        finishers: 98,
         start: 'SKI_RUS'
     },
     {
@@ -2058,6 +2098,8 @@ let fsorEvents = [
             'http://moscompass.ru/news/2007/Komand-2007L.xls'
         ],
         split: ['https://moscompass.ru/news/2007/070923split.htm', 'https://moscompass.ru/news/2007/20070923vet-s.htm'],
+        starters: 232,
+        finishers: 210,
         coord: [61, 36.45],
         start: 'RUS'
     },
@@ -2082,6 +2124,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'общий старт',
         res: 'https://moscompass.ru/news/2008/20080125.htm',
+        starters: 75,
+        finishers: 74,
         start: 'SKI_RUS'
     },
     {
@@ -2093,6 +2137,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2008/20080126.htm',
+        starters: 80,
+        finishers: 80,
         start: 'SKI_RUS'
     },
     {
@@ -2104,6 +2150,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2008/20080127.htm',
+        starters: 82,
+        finishers: 73,
         start: 'SKI_RUS'
     },
     {
@@ -2134,6 +2182,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         res: 'https://o-ural.ru/anews/2008/080222.htm',
+        starters: 80,
+        finishers: 80,
         start: 'SKI_RUS'
     },
     {
@@ -2156,6 +2206,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         res: 'https://o-ural.ru/anews/2008/080224.htm',
+        starters: 78,
+        finishers: 71,
         start: 'SKI_RUS'
     },
     {
@@ -2167,6 +2219,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://o-ural.ru/anews/2008/080226.htm',
+        starters: 79,
+        finishers: 79,
         start: 'SKI_RUS'
     },
     {
@@ -2178,6 +2232,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'https://o-ural.ru/anews/2008/080227.htm',
+        starters: 78,
+        finishers: 78,
         start: 'SKI_RUS'
     },
     {
@@ -2303,6 +2359,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'классика',
         res: 'https://o-ural.ru/anews/2008/081009.htm',
+        starters: 92,
+        finishers: 90,
         start: 'MTBO_RUS'
     },
     {
@@ -2325,6 +2383,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'лонг',
         res: 'https://o-ural.ru/anews/2008/081011.htm',
+        starters: 83,
+        finishers: 76,
         start: 'MTBO_RUS'
     },
     {
@@ -2355,6 +2415,8 @@ let fsorEvents = [
             'https://moscompass.ru/news/2009/20090201salt-spl.htm',
             'https://moscompass.ru/news/2009/RezKirishi.ZIP'
         ],
+        starters: {'2009-01-29': 173, '2009-01-30': 180, '2009-01-31': 131, '2009-02-01 20090201mo_spl': 214, '2009-02-01 20090201salt-spl': 459, '2009-02-01 split010209': 140},
+        finishers: {'2009-01-29': 161, '2009-01-30': 173, '2009-01-31': 116, '2009-02-01 20090201mo_spl': 202, '2009-02-01 20090201salt-spl': 384, '2009-02-01 split010209': 139},
         type: 'SKI',
         fmt: 'спринт, классика, общий старт, эстафета 3х, эстафета, маркированная трасса 3 чел.',
         coord: [53.34861, 83.77639],
@@ -2448,6 +2510,8 @@ let fsorEvents = [
             'https://moscompass.ru/news/2009/20091004ves-spl.htm',
             'https://moscompass.ru/news/2009/20091004mo_spl.htm'
         ],
+        starters: {'2009-10-01': 124, '2009-10-02': 127, '2009-10-03': 107, '2009-10-04 20091004mo_spl': 214, '2009-10-04 20091004ves-spl': 502},
+        finishers: {'2009-10-01': 124, '2009-10-02': 113, '2009-10-03': 85, '2009-10-04 20091004mo_spl': 183, '2009-10-04 20091004ves-spl': 450},
         start: 'RUS'
     },
     {
@@ -2458,6 +2522,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Новгородская обл.) - 1, Валентин Новиков (Белгородская обл.) - 2, Сергей Детков (Новгородская обл.) - 3; Ж: Татьяна Рябкина (Москва) - 1, Ирина Нюберг (Москва) - 2, Екатерина Попович (Новгородская обл.) - 3.',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2009/20091001fin.htm',
+        starters: 108,
+        finishers: 108,
         start: 'RUS'
     },
     {
@@ -2468,6 +2534,8 @@ let fsorEvents = [
         info: 'М: Леонид Новиков (Белгородская обл.) - 1, Алексей Бортник (Москва) - 2, Валентин Новиков (Белгородская обл.) - 3; Ж: Юлия Новикова (Белгородская обл.) - 1, Татьяна Рябкина (Москва) - 2, Ирина Михалко (Респ. Карелия) - 3.',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2009/20091002.htm',
+        starters: 117,
+        finishers: 113,
         start: 'RUS'
     },
     {
@@ -2478,6 +2546,8 @@ let fsorEvents = [
         info: 'М: Алексей Бортник (Москва) - 1, Юрий Масный (Москва) - 2, Сергей Детков (Новгородская обл.) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Анастасия Тихонова (Ленинградская обл.) - 2, Юлия Новикова (Белгородская обл.) - 3.',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2009/20091003.htm',
+        starters: 93,
+        finishers: 85,
         start: 'RUS'
     },
     {
@@ -2488,6 +2558,8 @@ let fsorEvents = [
         info: 'М: Новгородская обл. (Иван Никитин, Сергей Детков, Андрей Храмов) - 1, Самарская обл. (Павел Гвоздев, Алексей Лысенков, Максим Давыдов) - 2, Москва 1 (Роман Ефимов, Роман Ряполов, Алексей Бортник) - 3; Ж: Белгородская обл. (Елена Бондарева, Евгения Ряполова, Юлия Новикова) - 1, Москва 1 (Наталья Виноградова, Ирина Нюберг, Татьяна Рябкина) - 2, Ленинградская обл. (Вероника Хисматуллина, Александра Лосева, Анастасия Тихонова) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2009/20091005.htm',
+        starters: 98,
+        finishers: 98,
         start: 'RUS'
     },
     {
@@ -2511,6 +2583,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         res: 'https://moscompass.ru/news/2010/20100227.htm',
+        starters: 254,
+        finishers: 251,
         start: 'SKI_RUS'
     },
     {
@@ -2522,6 +2596,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2010/20100228.htm',
+        starters: 254,
+        finishers: 250,
         start: 'SKI_RUS'
     },
     {
@@ -2533,6 +2609,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел.',
         res: 'https://moscompass.ru/news/2010/20100302.htm',
+        starters: 228,
+        finishers: 228,
         start: 'SKI_RUS'
     },
     {
@@ -2544,6 +2622,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2010/20100303.htm',
+        starters: 227,
+        finishers: 227,
         start: 'SKI_RUS'
     },
     {
@@ -2566,6 +2646,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Белгородская обл.) - 1, Алексей Бортник (Москва) - 2, Алексей Сидоров (Респ. Татарстан) - 3; Ж: Юлия Новикова (Новгородская обл.) - 1, Нина Темякова (Ростовская обл.) - 2, Наталья Виноградова (Москва) - 3.',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2010/20100415fin.htm',
+        starters: 109,
+        finishers: 104,
         start: 'RUS'
     },
     {
@@ -2576,6 +2658,8 @@ let fsorEvents = [
         info: 'М: Леонид Новиков (Белгородская обл.) - 1, Александр Щербаков (Воронежская обл.) - 2, Алексей Бортник (Москва) - 3; Ж: Галина Виноградова (Алтайский край) - 1, Наталья Виноградова (Москва) - 2, Нина Темякова (Ростовская обл.) - 3.',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2010/20100417.htm',
+        starters: 145,
+        finishers: 143,
         start: 'RUS'
     },
     {
@@ -2586,6 +2670,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Белгородская обл.) - 1, Леонид Новиков (Белгородская обл.) - 2, Денис Гришман (Респ. Карелия) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Татьяна Яксанова (Ивановская обл.) - 3.',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2010/20100418.htm',
+        starters: 138,
+        finishers: 128,
         start: 'RUS'
     },
     {
@@ -2627,6 +2713,8 @@ let fsorEvents = [
         info: 'М: Сергей Детков (Новгородская обл.) - 1, Алексей Сидоров (Респ. Татарстан) - 2, Алексей Бортник (Москва) - 3; Ж: Татьяна Яксанова (Ивановская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Наталья Виноградова (Москва) - 3.',
         fmt: 'общий старт',
         res: 'https://moscompass.ru/news/2010/20100909.htm',
+        starters: 146,
+        finishers: 129,
         start: 'RUS',
         maps: [
             'https://moscompass.ru/news/2010/20100909_ME.jpg',
@@ -2641,6 +2729,8 @@ let fsorEvents = [
         info: 'М: Алексей Бортник (Москва) - 1, Денис Гришман (Респ. Карелия) - 2, Юрий Кирьянов (Ленинградская обл.) - 3; Ж: Юлия Новикова (Новгородская обл.) - 1, Галина Виноградова (Алтайский край) - 2, Татьяна Яксанова (Ивановская обл.) - 3.',
         fmt: 'выбор',
         res: 'https://moscompass.ru/news/2010/20100910.htm',
+        starters: 145,
+        finishers: 137,
         start: 'RUS',
         maps: [
             'https://moscompass.ru/news/2010/20100910.jpg'
@@ -2654,6 +2744,8 @@ let fsorEvents = [
         info: 'МЖ: Новгородская обл. (Иван Никитин, Екатерина Попович, Сергей Детков, Юлия Новикова) - 1, Москва (Александр Минаков, Екатерина Терехова, Роман Ефимов, Наталья Коржова) - 2, Москва (Роман Ряполов, Анастасия Трубкина, Алексей Бортник, Наталья Виноградова) - 3.',
         fmt: 'эстафета 4х (2М+2Ж)',
         res: 'https://moscompass.ru/news/2010/20100912.htm',
+        starters: 100,
+        finishers: 100,
         start: 'RUS',
         maps: [
             'https://moscompass.ru/news/2010/20100912.jpg'
@@ -2667,6 +2759,8 @@ let fsorEvents = [
         info: 'М: Москва (Роман Ефимов, Роман Ряполов, Алексей Бортник) - 1, Воронежская обл. (Максим Сычев, Александр Харченко, Александр Щербаков) - 2, Краснодарский край (Максим Нарватов, Сергей Боровков, Роман Бондаренко) - 3; Ж: Новгородская обл. (Екатерина Попович, Алия Ситдикова, Юлия Новикова) - 1, Москва (Анастасия Трубкина, Наталья Виноградова, Наталья Коржова) - 2, Московская обл. (Татьяна Розова, Маргарита Молоткова, Татьяна Мендель) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2010/20100913.htm',
+        starters: 110,
+        finishers: 110,
         start: 'RUS',
         maps: [
             'https://moscompass.ru/news/2010/20100913_M.jpg',
@@ -2681,6 +2775,8 @@ let fsorEvents = [
         info: 'М: Александр Минаков (Москва) - 1, Роман Ряполов (Москва) - 2, Алексей Сидоров (Респ. Татарстан) - 3; Ж: Анастасия Трубкина (Москва) - 1, Юлия Новикова (Новгородская обл.) - 2, Татьяна Яксанова (Ивановская обл.) - 3.',
         fmt: 'марафон',
         res: 'https://moscompass.ru/news/2010/20100914.htm',
+        starters: 121,
+        finishers: 88,
         start: 'RUS',
         maps: [
             'https://moscompass.ru/news/2010/20100914_MA.jpg',
@@ -2733,6 +2829,8 @@ let fsorEvents = [
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2010/20101219.htm',
         split: ['http://o-mephi.net/cup/prot/20101219.htm', 'http://o-mephi.net/cup/prot/20101219spl.htm'],
+        starters: 145,
+        finishers: 140,
         coord: [57.15, 65.53333],
         video: 'https://www.youtube.com/watch?v=gBE2hJTmuHE',
         start: 'SKI_RUS',
@@ -2768,6 +2866,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://o-ural.ru/anews/2011/110225.htm',
+        starters: 81,
+        finishers: 81,
         start: 'SKI_RUS'
     },
     {
@@ -2779,6 +2879,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел.',
         res: 'https://o-ural.ru/anews/2011/110226.htm',
+        starters: 81,
+        finishers: 81,
         start: 'SKI_RUS'
     },
     {
@@ -2790,6 +2892,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг',
         res: 'https://o-ural.ru/anews/2011/110227.htm',
+        starters: 81,
+        finishers: 76,
         start: 'SKI_RUS'
     },
     {
@@ -2801,6 +2905,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://o-ural.ru/anews/2011/110228.htm',
+        starters: 81,
+        finishers: 81,
         start: 'SKI_RUS'
     },
     {
@@ -2825,6 +2931,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         res: 'http://www.kfso.ru/docs/protokoli/rus/030411.htm',
+        starters: 45,
+        finishers: 42,
         start: 'SKI_RUS'
     },
     {
@@ -2836,6 +2944,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'http://www.kfso.ru/docs/protokoli/rus/040411.htm',
+        starters: 43,
+        finishers: 39,
         start: 'SKI_RUS'
     },
     {
@@ -2847,6 +2957,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         res: 'http://www.kfso.ru/docs/protokoli/rus/050411.htm',
+        starters: 44,
+        finishers: 38,
         start: 'SKI_RUS'
     },
     {
@@ -2869,6 +2981,8 @@ let fsorEvents = [
             'https://moscompass.ru/news/2011/20110521vsk.htm'
         ],
         split: ['https://moscompass.ru/news/2011/20110521spl.htm', 'https://moscompass.ru/news/2011/20110521vsk-spl.htm'],
+        starters: 85,
+        finishers: 67,
         coord: [55.66864, 60.36021],
         video: 'https://www.youtube.com/watch?v=c_1y-z38saQ',
         start: 'RUS',
@@ -2893,6 +3007,8 @@ let fsorEvents = [
         info: 'М: Алексей Бортник (Москва) - 1, Андрей Храмов (Новгородская обл.) - 2, Валентин Новиков (Белгородская обл.) - 3; Ж: Наталья Виноградова (Москва) - 1, Татьяна Рябкина (Москва) - 2, Светлана Миронова (Нижегородская обл.) - 3.',
         fmt: 'лонг',
         res: 'https://o-ural.ru/anews/2011/110522_v.htm',
+        starters: 91,
+        finishers: 80,
         start: 'RUS',
         maps: [
             'https://o-ural.ru/2011_may_roc/maps/cross_map_lap1_m.jpg',
@@ -2911,6 +3027,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Новгородская обл.) - 1, Валентин Новиков (Белгородская обл.) - 2, Алексей Бортник (Москва) - 3; Ж: Татьяна Рябкина (Москва) - 1, Юлия Новикова (Новгородская обл.) - 2, Галина Виноградова (Алтайский край) - 3.',
         fmt: 'классика',
         res: 'https://o-ural.ru/anews/2011/110523_v.htm',
+        starters: 88,
+        finishers: 88,
         start: 'RUS',
         maps: [
             'https://o-ural.ru/2011_may_roc/maps/class_m.jpg',
@@ -3043,6 +3161,8 @@ let fsorEvents = [
             'http://o-mephi.net/cup/prot/20110903.htm'
         ],
         split: ['http://o-mephi.net/cup/prot/20110902spl.htm', 'http://o-mephi.net/cup/prot/20110903spl.htm'],
+        starters: {'2011-09-02': 23, '2011-09-03': 49},
+        finishers: {'2011-09-02': 23, '2011-09-03': 46},
         start: 'RUS'
     },
     {
@@ -3053,6 +3173,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Новгородская обл.) - 1, Алексей Бортник (Москва) - 2, Леонид Новиков (Белгородская обл.) - 3; Ж: Наталья Коржова (Москва) - 1, Юлия Новикова (Новгородская обл.) - 2, Светлана Миронова (Нижегородская обл.) - 3.',
         fmt: 'общий старт',
         res: 'https://o-ural.ru/anews/2011/110830.htm',
+        starters: 124,
+        finishers: 113,
         start: 'RUS',
         maps: [
             'https://o-ural.ru/imgs/2011/110830-w.jpg',
@@ -3080,6 +3202,8 @@ let fsorEvents = [
         info: 'МЖ: Новгородская обл. (Екатерина Попович, Юлия Новикова, Сергей Детков, Андрей Храмов) - 1, Москва (Наталья Виноградова, Наталья Коржова, Роман Ряполов, Алексей Бортник) - 2, Москва (Анастасия Трубкина, Ирина Нюберг, Александр Минаков, Роман Ефимов) - 3.',
         fmt: 'эстафета 4х (2М+2Ж)',
         res: 'https://o-ural.ru/anews/2011/110902.htm',
+        starters: 102,
+        finishers: 102,
         start: 'RUS',
         maps: [
             'https://o-ural.ru/imgs/2011/110902-w.jpg',
@@ -3094,6 +3218,8 @@ let fsorEvents = [
         info: 'М: Воронежская обл. (Павел Заревенко, Максим Сычев, Александр Щербаков) - 1, Новгородская обл. (Иван Никитин, Сергей Детков, Андрей Храмов) - 2; Ж: Москва (Анастасия Трубкина, Наталья Коржова, Наталья Виноградова) - 1, Новгородская обл. (Ольга Глебова, Екатерина Попович, Юлия Новикова) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://o-ural.ru/anews/2011/110903.htm',
+        starters: 119,
+        finishers: 119,
         start: 'RUS',
         maps: [
             'https://o-ural.ru/imgs/2011/110903_w.jpg',
@@ -3110,6 +3236,8 @@ let fsorEvents = [
         fmt: 'марафон',
         res: 'https://moscompass.ru/news/2011/20111015f.htm',
         split: 'https://moscompass.ru/news/2011/20111015spl.htm',
+        starters: 68,
+        finishers: 54,
         coord: [51.53333, 46],
         start: 'RUS'
     },
@@ -3257,6 +3385,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2012/20120523f.htm',
+        starters: 72,
+        finishers: 72,
         start: 'MTBO_RUS'
     },
     {
@@ -3282,6 +3412,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2012/20120524f.htm',
+        starters: 75,
+        finishers: 75,
         start: 'MTBO_RUS'
     },
     {
@@ -3293,6 +3425,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2012/20120525f.htm',
+        starters: 72,
+        finishers: 72,
         start: 'MTBO_RUS'
     },
     {
@@ -3304,6 +3438,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2012/20120526f.htm',
+        starters: 54,
+        finishers: 54,
         video: 'https://www.youtube.com/watch?v=jXQuM6K1oVM',
         start: 'MTBO_RUS'
     },
@@ -3332,6 +3468,8 @@ let fsorEvents = [
         info: 'М: Леонид Новиков (Белгородская обл.) - 1, Роман Ряполов (Белгородская обл.) - 2, Дмитрий Наконечный (Калининградская обл.) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Наталья Виноградова (Москва) - 2, Анастасия Трубкина (Москва) - 3.',
         fmt: 'многодневный',
         res: 'https://moscompass.ru/news/2012/20120530f.htm',
+        starters: 118,
+        finishers: 81,
         o_stuff: [53, 54],
         start: 'RUS'
     },
@@ -3401,6 +3539,8 @@ let fsorEvents = [
         info: 'М: Дмитрий Цветков (Ленинградская обл.) - 1, Андрей Козырев (Нижегородская обл.) - 2, Валентин Новиков (Новгородская обл.) - 3; Ж: Наталья Виноградова (Москва) - 1, Светлана Миронова (Нижегородская обл.) - 2, Татьяна Рябкина (Новгородская обл.) - 3.',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2012/20120914rez.pdf',
+        starters: 7,
+        finishers: 0,
         start: 'RUS'
     },
     {
@@ -3411,6 +3551,8 @@ let fsorEvents = [
         info: 'М: Дмитрий Цветков (Ленинградская обл.) - 1, Валентин Новиков (Новгородская обл.) - 2, Павел Гвоздев (Самарская обл.) - 3; Ж: Наталья Виноградова (Москва) - 1, Татьяна Рябкина (Новгородская обл.) - 2, Анастасия Тихонова (Ленинградская обл.) - 3.',
         fmt: 'лонг',
         split: 'https://moscompass.ru/news/2012/20120915spl_.htm',
+        starters: 124,
+        finishers: 114,
         start: 'RUS'
     },
     {
@@ -3421,6 +3563,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Новгородская обл.) - 1, Роман Ефимов (Московская обл.) - 2, Алексей Сидоров (Респ. Татарстан) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Татьяна Рябкина (Новгородская обл.) - 2, Анастасия Тихонова (Ленинградская обл.) - 3.',
         fmt: 'лонг, общий старт',
         split: 'https://moscompass.ru/news/2012/20120917spl.htm',
+        starters: 111,
+        finishers: 76,
         start: 'RUS'
     },
     {
@@ -3431,6 +3575,8 @@ let fsorEvents = [
         info: 'М: Новгородская обл. (Сергей Детков, Андрей Храмов, Валентин Новиков) - 1, Ленинградская/Калининградская обл. (Сергей Горохов, Дмитрий Наконечный, Дмитрий Цветков) - 2, Приморский край (Дмитрий Золотарёв, Денис Михайлов, Дмитрий Ткаченко) - 3; Ж: Москва (Анастасия Трубкина, Ирина Нюберг, Наталья Виноградова) - 1, Новгородская обл. (Ольга Глебова, Екатерина Никитина, Татьяна Рябкина) - 2, Сборная (Ивановская/Ленинградская/Нижегородская обл) (Татьяна Яксанова, Анастасия Тихонова, Светлана Миронова) - 3.',
         fmt: 'эстафета 3х',
         split: 'https://moscompass.ru/news/2012/20120918spl.htm',
+        starters: 99,
+        finishers: 99,
         start: 'RUS'
     },
     {
@@ -3453,6 +3599,8 @@ let fsorEvents = [
         info: 'М: Алексей Лысенков (Самарская обл.) - 1, Александр Минаков (Москва) - 2, Денис Гришман (Респ. Карелия) - 3; Ж: Татьяна Мендель (Московская обл.) - 1, Елизавета Давыдова (Московская обл.) - 2, Екатерина Минакова (Москва) - 3.',
         fmt: 'выбор',
         res: 'https://moscompass.ru/news/2012/20121005yar.htm',
+        starters: 46,
+        finishers: 45,
         start: 'RUS'
     },
     {
@@ -3463,6 +3611,8 @@ let fsorEvents = [
         info: 'М: Денис Гришман (Респ. Карелия) - 1, Александр Щербаков (Воронежская обл.) - 2, Антон Бордюков (Смоленская обл.) - 3; Ж: Татьяна Мендель (Московская обл.) - 1, Людмила Сапроненкова (Смоленская обл.) - 2, Елизавета Давыдова (Московская обл.) - 3.',
         fmt: 'марафон',
         res: 'https://moscompass.ru/news/2012/20121006yar.htm',
+        starters: 78,
+        finishers: 64,
         start: 'RUS'
     },
     {
@@ -3491,6 +3641,8 @@ let fsorEvents = [
             'http://moscompass.ru/news/2012/20121212_komi_spl.htm',
             'http://moscompass.ru/news/2012/20111211_komi_spl.htm'
         ],
+        starters: {'2012-12-10': 378, '2012-12-11': 374, '2012-12-12': 370},
+        finishers: {'2012-12-10': 321, '2012-12-11': 368, '2012-12-12': 365},
         coord: [61.66667, 50.81667],
         photo: 'https://orient.vkomi.ru/orientirovanie/russia-2012/photo/',
         start: 'SKI_RUS'
@@ -3504,6 +3656,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'общий старт',
         res: 'https://moscompass.ru/news/2012/20121210_komi_res.htm',
+        starters: 378,
+        finishers: 357,
         photo: 'https://vk.com/album-42017237_166604167',
         start: 'SKI_RUS'
     },
@@ -3516,6 +3670,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'многодневная',
         res: 'https://moscompass.ru/news/2012/20121212_komi_res.htm',
+        starters: 370,
+        finishers: 365,
         start: 'SKI_RUS'
     },
     {
@@ -3531,7 +3687,9 @@ let fsorEvents = [
         owner: 'FSOR',
         orgeo: 286,
         orgeo_live: true,
-        endReg: '2012-12-01 12:00'
+        endReg: '2012-12-01 12:00',
+        starters: {'2012-12-10': 374, '2012-12-11': 373, '2012-12-12': 372},
+        finishers: {'2012-12-10': 355, '2012-12-11': 367, '2012-12-12': 359}
     },
     {
         id: 'MAJOR_20121215_1',
@@ -3546,7 +3704,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 286,
         orgeo_live: true,
-        endReg: '2012-12-01 12:00'
+        endReg: '2012-12-01 12:00',
+        starters: 95,
+        finishers: 93
     },
     {
         id: 'MAJOR_20130107_2',
@@ -3592,7 +3752,9 @@ let fsorEvents = [
         owner: 'FSOR',
         orgeo: 363,
         orgeo_live: true,
-        endReg: '2013-02-23 00:00'
+        endReg: '2013-02-23 00:00',
+        starters: {'2013-02-25': 6, '2013-02-27': 221, '2013-02-28': 223, '2013-03-03': 214},
+        finishers: {'2013-02-25': 6, '2013-02-27': 215, '2013-02-28': 214, '2013-03-03': 206}
     },
     {
         id: 'MAJOR_20130313_1',
@@ -3661,7 +3823,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 445,
         orgeo_live: true,
-        endReg: '2013-05-03 00:00'
+        endReg: '2013-05-03 00:00',
+        starters: {'2013-05-06': 386, '2013-05-07': 388, '2013-05-08': 387},
+        finishers: {'2013-05-06': 370, '2013-05-07': 375, '2013-05-08': 365}
     },
     {
         id: 'MAJOR_20130510_1',
@@ -3703,6 +3867,8 @@ let fsorEvents = [
         fmt: 'спринт',
         res: ['https://www.orientpskov.ru/uploads/files/fresults.htm', 'https://www.orientpskov.ru/uploads/files/resProlog.pdf'],
         split: 'https://www.orientpskov.ru/uploads/files/fsplits.htm',
+        starters: 104,
+        finishers: 72,
         start: 'RUS',
         maps: [
             'https://ic.pics.livejournal.com/kuzmolovo110/27240989/101764/101764_original.jpg',
@@ -3718,6 +3884,8 @@ let fsorEvents = [
         fmt: 'спринт, общий старт',
         res: ['https://www.orientpskov.ru/uploads/files/res_FINAL.htm', 'https://www.orientpskov.ru/uploads/files/res_komprolog.htm'],
         split: 'https://www.orientpskov.ru/uploads/files/split_komprolog.htm',
+        starters: 111,
+        finishers: 104,
         start: 'RUS',
         maps: [
             'https://ic.pics.livejournal.com/kuzmolovo110/27240989/102911/102911_original.jpg',
@@ -3783,6 +3951,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2013/20130627_res.htm',
+        starters: 102,
+        finishers: 100,
         start: 'MTBO_RUS'
     },
     {
@@ -3794,6 +3964,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2013/20130628_res.htm',
+        starters: 91,
+        finishers: 87,
         start: 'MTBO_RUS'
     },
     {
@@ -3805,6 +3977,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2013/20130629_res.htm',
+        starters: 84,
+        finishers: 84,
         start: 'MTBO_RUS'
     },
     {
@@ -3816,6 +3990,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2013/20130630_res.htm',
+        starters: 89,
+        finishers: 89,
         start: 'MTBO_RUS'
     },
     {
@@ -3888,6 +4064,8 @@ let fsorEvents = [
         fmt: 'классика, общий старт',
         bulletin: 'http://tvoy-sport.ru/userfiles/sdoronin/2013101213bul3.pdf',
         res: 'https://moscompass.ru/news/2013/20131012cr.htm',
+        starters: 69,
+        finishers: 61,
         coord: [55.75056, 37.6175],
         o_stuff: [324, 334],
         start: 'RUS',
@@ -3905,6 +4083,8 @@ let fsorEvents = [
         info: 'М: Андрей Козырев (Нижегородская обл.) - 1, Эдуард Хренников (Хабаровский край) - 2, Андрей Шувалов (Тверская обл.) - 3; Ж: Наталья Виноградова (Москва) - 1, Анастасия Потапенко (Приморский край) - 2, Алия Ситдикова (Новгородская обл.) - 3.',
         fmt: 'классика, общий старт',
         res: 'https://moscompass.ru/news/2013/20131013cr.htm',
+        starters: 67,
+        finishers: 62,
         o_stuff: [335, 336],
         start: 'RUS'
     },
@@ -4040,6 +4220,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://moscompass.ru/news/2014/20140216chemp.pdf',
+        starters: 5,
+        finishers: 0,
         start: 'SKI_RUS'
     },
     {
@@ -4069,6 +4251,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://o-ural.ru/anews/2014/140226.htm',
+        starters: 72,
+        finishers: 72,
         start: 'SKI_RUS'
     },
     {
@@ -4080,6 +4264,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'https://o-ural.ru/anews/2014/140227.htm',
+        starters: 70,
+        finishers: 70,
         start: 'SKI_RUS'
     },
     {
@@ -4091,6 +4277,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'общий старт',
         res: 'https://o-ural.ru/anews/2014/140228.htm',
+        starters: 63,
+        finishers: 63,
         start: 'SKI_RUS'
     },
     {
@@ -4207,6 +4395,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Новгородская обл.) - 1, Андрей Козырев (Нижегородская обл.) - 2, Сергей Детков (Новгородская обл.) - 3; Ж: Галина Виноградова (Алтайский край) - 1, Наталья Виноградова (Владимирская обл.) - 2, Светлана Миронова (Нижегородская обл.) - 3.',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2014/20140514res2.htm',
+        starters: 60,
+        finishers: 55,
         o_stuff: 601,
         start: 'RUS'
     },
@@ -4218,6 +4408,8 @@ let fsorEvents = [
         info: 'М: Андрей Храмов (Новгородская обл.) - 1, Алексей Сидоров (Респ. Татарстан) - 2, Сергей Детков (Новгородская обл.) - 3; Ж: Галина Виноградова (Алтайский край) - 1, Светлана Миронова (Нижегородская обл.) - 2, Наталья Виноградова (Владимирская обл.) - 3.',
         fmt: 'спринт, общий старт',
         res: 'https://moscompass.ru/news/2014/20140515res2.htm',
+        starters: 99,
+        finishers: 93,
         o_stuff: [602, 603, 604, 618],
         video: 'https://www.youtube.com/watch?v=hxE2m92QM6E',
         start: 'RUS'
@@ -4266,6 +4458,8 @@ let fsorEvents = [
         info: 'М: Дмитрий Цветков (Санкт-Петербург) - 1, Андрей Козырев (Нижегородская обл.) - 2, Роман Ефимов (Московская обл.) - 3; Ж: Анастасия Тихонова (Новгородская обл.) - 1, Ирина Нюберг (Москва) - 2, Наталья Ефимова (Московская обл.) - 3.',
         fmt: 'лонг',
         res: 'http://o-saratov.narod.ru/rossiya_2014/28_05_mg.pdf',
+        starters: 13,
+        finishers: 0,
         o_stuff: 631,
         start: 'RUS'
     },
@@ -4277,6 +4471,8 @@ let fsorEvents = [
         info: 'М: Максим Давыдов (Самарская обл.) - 1, Александр Харченко (Воронежская обл.) - 2, Андрей Козырев (Нижегородская обл.) - 3; Ж: Анастасия Тихонова (Новгородская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Анастасия Неверова (Пермский край) - 3.',
         fmt: 'многодневный',
         res: 'http://o-saratov.narod.ru/rossiya_2014/29_05_mg.pdf',
+        starters: 48,
+        finishers: 34,
         o_stuff: 632,
         start: 'RUS'
     },
@@ -4316,6 +4512,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт',
         res: 'https://moscompass.ru/news/2014/20140702velo.htm',
+        starters: 125,
+        finishers: 125,
         start: 'MTBO_RUS',
         maps: [
             'https://img-fotki.yandex.ru/get/6810/565051.d/0_d1e1d_b568e059_orig'
@@ -4330,6 +4528,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2014/20140703velo.htm',
+        starters: 138,
+        finishers: 138,
         start: 'MTBO_RUS'
     },
     {
@@ -4341,6 +4541,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2014/20140704velo.htm',
+        starters: 133,
+        finishers: 133,
         start: 'MTBO_RUS'
     },
     {
@@ -4352,6 +4554,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'лонг',
         res: 'https://moscompass.ru/news/2014/20140705velo.htm',
+        starters: 138,
+        finishers: 138,
         start: 'MTBO_RUS'
     },
     {
@@ -4431,6 +4635,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Новгородская обл.) - 1, Андрей Храмов (Новгородская обл.) - 2, Андрей Козырев (Нижегородская обл.) - 3; Ж: Галина Виноградова (Алтайский край) - 1, Светлана Миронова (Нижегородская обл.) - 2, Татьяна Рябкина (Новгородская обл.) - 3.',
         fmt: 'лонг, общий старт',
         res: 'https://moscompass.ru/news/2014/20141105res1day.htm',
+        starters: 726,
+        finishers: 726,
         start: 'RUS',
         maps: [
             // 'https://rufso.ru/wp-content/uploads/2018/08/2015№1-ЧР2014-в-Железноводске.pdf', // Статья журнала «Соревнования»; на стр. 1 карта общего старта-кросса 05.11.2014
@@ -4444,6 +4650,8 @@ let fsorEvents = [
         info: 'М: Леонид Новиков (Белгородская обл.) - 1, Сергей Детков (Новгородская обл.) - 2, Иван Никитин (Новгородская обл.) - 3; Ж: Наталья Ефимова (Московская обл.) - 1, Юлия Рыжанкова (Белгородская обл.) - 2, Анастасия Трубкина (Москва) - 3.',
         fmt: 'выбор',
         res: 'https://moscompass.ru/news/2014/20141106res2day.htm',
+        starters: 764,
+        finishers: 764,
         start: 'RUS'
     },
     {
@@ -4454,6 +4662,8 @@ let fsorEvents = [
         info: 'М: Андрей Козырев (Нижегородская обл.) - 1, Роман Ефимов (Московская обл.) - 2, Николай Григоров (Алтайский край) - 3; Ж: Светлана Миронова (Нижегородская обл.) - 1, Галина Виноградова (Алтайский край) - 2, Наталья Виноградова (Владимирская обл.) - 3.',
         fmt: 'марафон',
         res: 'https://moscompass.ru/news/2014/20141107fin.htm',
+        starters: 803,
+        finishers: 727,
         start: 'RUS'
     },
     {
@@ -4464,6 +4674,8 @@ let fsorEvents = [
         info: 'М: Ленинградская обл. (Сергей Горохов, Игорь Попов, Юрий Кирьянов) - 1, Московская обл. (Андрей Барышников, Антон Бордюков, Роман Ефимов) - 2, Санкт-Петербург (Артём Попов, Дмитрий Поляков, Дмитрий Масловский) - 3; Ж: Новгородская обл. (Алия Ситдикова, Юлия Новикова, Татьяна Рябкина) - 1, Санкт-Петербург (Светлана Райкова, Екатерина Савкина, Ольга Елизарова) - 2, Московская обл. (Нина Темякова, Татьяна Розова, Наталья Ефимова) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2014/20141109est.htm',
+        starters: 534,
+        finishers: 534,
         start: 'RUS'
     },
     {
@@ -4474,6 +4686,8 @@ let fsorEvents = [
         info: 'МЖ: Воронежская обл. (Анна Королькова, Иван Потылицын, Александра Войтова, Александр Щербаков) - 1, Санкт-Петербург (Екатерина Савкина, Дмитрий Поляков, Ольга Елизарова, Дмитрий Масловский) - 2, Белгородская обл. (Елена Филатова, Иван Кучменко, Дарья Коробейник, Леонид Новиков) - 3.',
         fmt: 'эстафета 4х (2М+2Ж)',
         res: 'https://moscompass.ru/news/2014/20141111_4et_chemp.htm',
+        starters: 115,
+        finishers: 115,
         start: 'RUS'
     },
     {
@@ -4484,6 +4698,8 @@ let fsorEvents = [
         info: 'М: Новгородская обл. (Сергей Детков, Валентин Новиков) - 1, Новгородская обл. (Иван Никитин, Андрей Храмов) - 2, Московская обл. (Алексей Лысенков, Роман Ефимов) - 3; Ж: Новгородская обл. (Юлия Новикова, Татьяна Рябкина) - 1, Московская обл. (Нина Темякова, Наталья Ефимова) - 2, Санкт-Петербург (Екатерина Савкина, Ольга Елизарова) - 3.',
         fmt: 'эстафета 2х',
         res: 'https://moscompass.ru/news/2014/20141111_2et_chemp.htm',
+        starters: 140,
+        finishers: 140,
         start: 'RUS'
     },
     {
@@ -4552,6 +4768,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'многодневная',
         split: 'https://o-perm.ru/admin/wp-content/uploads/2015/12/20141213s.htm',
+        starters: 365,
+        finishers: 346,
         start: 'SKI_RUS'
     },
     {
@@ -4567,7 +4785,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 1264,
         orgeo_live: true,
-        endReg: '2014-12-07 00:00'
+        endReg: '2014-12-07 00:00',
+        starters: {'2014-12-16': 259, '2014-12-17': 257},
+        finishers: {'2014-12-16': 254, '2014-12-17': 253}
     },
     {
         id: 'MAJOR_20150103_1',
@@ -4679,6 +4899,8 @@ let fsorEvents = [
         bulletin: 'https://www.dropbox.com/s/uwb4k3e9ozcpp8f/Бюллетень%20№2%20%20ЧР%202015%20-Изумруд.doc?dl=0',
         res: 'https://legenda35.ru/media/archives/Протоколы.rar',
         split: 'https://legenda35.ru/media/archives/Протоколы.rar',
+        starters: {'2015-03-04': 119, '2015-03-05': 104, '2015-03-07': 36},
+        finishers: {'2015-03-04': 117, '2015-03-05': 100, '2015-03-07': 0},
         coord: [59.21667, 39.9],
         photo: [
             'https://vk.com/album-25859822_212553396',
@@ -4697,6 +4919,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'общий старт',
         res: 'https://moscompass.ru/news/2015/20150303f.htm',
+        starters: 121,
+        finishers: 112,
         o_stuff: [774, 775, 776],
         start: 'SKI_RUS',
         maps: [
@@ -4714,6 +4938,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'https://moscompass.ru/news/2015/20150304f.htm',
+        starters: 119,
+        finishers: 117,
         o_stuff: 773,
         start: 'SKI_RUS',
         maps: [
@@ -4729,6 +4955,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://moscompass.ru/news/2015/20150305f.htm',
+        starters: 100,
+        finishers: 100,
         start: 'SKI_RUS',
         maps: [
             'https://ic.pics.livejournal.com/leaorient/72805976/274480/274480_original.jpg'
@@ -4743,6 +4971,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         res: 'https://moscompass.ru/news/2015/20150307f.htm',
+        starters: 96,
+        finishers: 81,
         start: 'SKI_RUS',
         maps: [
             'https://ic.pics.livejournal.com/leaorient/72805976/274906/274906_original.jpg',
@@ -4795,7 +5025,9 @@ let fsorEvents = [
         orgeo: [2071, 1555],
         orgeo_live: 1555,
         endReg: '2015-05-01 00:00',
-        res: 'https://rufso.orgeo.ru/event/results/2071'
+        res: 'https://rufso.orgeo.ru/event/results/2071',
+        starters: {'2015-05-08': 452, '2015-05-09': 456, '2015-05-10': 442},
+        finishers: {'2015-05-08': 389, '2015-05-09': 439, '2015-05-10': 414}
     },
     {
         id: 'MAJOR_20150522_1',
@@ -5047,6 +5279,8 @@ let fsorEvents = [
             'https://web.archive.org/web/20151011035904/http://o-perm.com/%d0%bf%d1%80%d0%be%d1%82%d0%be%d0%ba%d0%be%d0%bb%d1%8b/'
         ],
         split: 'https://web.archive.org/web/20151011035904/http://o-perm.com/wp-content/uploads/2015/08/20150910s.htm',
+        starters: {'2015-09-10': 83, '2015-09-12': 91, '2015-09-13': 47},
+        finishers: {'2015-09-10': 76, '2015-09-12': 76, '2015-09-13': 38},
         coord: [58.01389, 56.24889],
         photo: 'https://disk.yandex.com/a/4a3KatXF3VQzm8',
         start: 'RUS',
@@ -5080,6 +5314,8 @@ let fsorEvents = [
         info: 'М: Москва (Александр Минаков, Алексей Бортник, Глеб Тихонов) - 1, Воронежская обл. (Павел Заревенко, Александр Малыгин, Иван Потылицын) - 2, Нижегородская обл. (Антон Творогов, Павел Шестаков, Андрей Козырев) - 3; Ж: Пермский край (Наталья Томилова, Анастасия Неверова, Мария Кечкина) - 1, Московская обл. (Нина Темякова, Людмила Сапроненкова, Александра Андронова) - 2, Москва (Галина Рыбедюк, Ирина Нюберг, Анастасия Трубкина) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://web.archive.org/web/20160207210245/http://o-perm.com/wp-content/uploads/2015/09/150911.htm',
+        starters: 71,
+        finishers: 71,
         video: 'https://www.youtube.com/watch?v=VAnlDX2DDAc',
         start: 'RUS'
     },
@@ -5156,6 +5392,8 @@ let fsorEvents = [
         ],
         fmt: 'классика, эстафета 2х, эстафета 4х (2М+2Ж), марафон',
         res: 'https://rufso.orgeo.ru/event/results/2315',
+        starters: {'2015-11-09': 534, '2015-11-12': 247},
+        finishers: {'2015-11-09': 509, '2015-11-12': 199},
         coord: [43.58528, 39.72028],
         start: 'RUS',
         o_gps: {
@@ -5195,6 +5433,8 @@ let fsorEvents = [
         info: 'МЖ: Новгородская обл. (Анастасия Рудная, Иван Никитин, Андрей Храмов, Татьяна Рябкина) - 1, Санкт-Петербург (Светлана Райкова, Дмитрий Поляков, Дмитрий Масловский, Татьяна Бевза) - 2, Московская обл. (Нина Темякова, Андрей Барышников, Роман Ефимов, Наталья Ефимова) - 3.',
         fmt: 'эстафета 4х (2М+2Ж)',
         res: 'https://orgeo.ru/live/#/2300/3',
+        starters: 193,
+        finishers: 160,
         orgeo_live: 2300,
         photo: 'https://vk.com/album-4549886_223632256',
         start: 'RUS'
@@ -5480,6 +5720,8 @@ let fsorEvents = [
         orgeo: [2763, 2392],
         orgeo_live: 2392,
         res: 'https://rufso.orgeo.ru/event/results/2763',
+        starters: {'2016-03-21': 487, '2016-03-22': 423},
+        finishers: {'2016-03-21': 382, '2016-03-22': 319},
         map: 'sochi_ahun_2001'
     },
     {
@@ -6127,6 +6369,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Лыжная-гонка-МТ.pdf',
+        starters: 13,
+        finishers: 0,
         start: 'SKI_RUS'
     },
     {
@@ -6151,6 +6395,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, общий старт',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Лыжная-гонка-классика-общий-старт.pdf',
+        starters: 5,
+        finishers: 0,
         video: 'https://www.youtube.com/watch?v=KPFukeIOfog',
         start: 'SKI_RUS'
     },
@@ -6164,6 +6410,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Лыжная-гонка-комбинация.pdf',
+        starters: 15,
+        finishers: 0,
         photo: 'https://disk.yandex.com/a/HQn1Y0ao3VMqsQ',
         video: 'https://www.youtube.com/watch?v=eKkxUpof7w4',
         start: 'SKI_RUS'
@@ -6460,6 +6708,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Велокросс-спринт.pdf',
+        starters: 45,
+        finishers: 42,
         o_stuff: 1963,
         start: 'MTBO_RUS'
     },
@@ -6473,6 +6723,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'лонг',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Велокросс-лонг.pdf',
+        starters: 39,
+        finishers: 38,
         o_stuff: 1970,
         start: 'MTBO_RUS'
     },
@@ -6648,6 +6900,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Новгородская обл.) - 1, Андрей Храмов (Новгородская обл.) - 2, Юрий Тамбасов (Воронежская обл.) - 3; Ж: Ксения Третьякова (Пермский край) - 1, Анастасия Боровкова (Краснодарский край) - 2, Анастасия Неверова (Пермский край) - 3.',
         fmt: 'классика',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Кросс-классика.pdf',
+        starters: 7,
+        finishers: 0,
         o_stuff: [2134, 2142],
         start: 'RUS'
     },
@@ -6684,6 +6938,8 @@ let fsorEvents = [
         info: 'М: Валентин Новиков (Новгородская обл.) - 1, Сергей Добрынин (Челябинская обл.) - 2, Владимир Медянцев (Приморский край) - 3; Ж: Анна Дворянская (Самарская обл.) - 1, Анастасия Боровкова (Краснодарский край) - 2, Алия Ситдикова (Московская обл.) - 3.',
         fmt: 'лонг, общий старт',
         res: 'https://rufso.ru/wp-content/uploads/2017/12/ЧР-Кросс-лонг-общий-старт.pdf',
+        starters: 24,
+        finishers: 0,
         o_stuff: 2141,
         start: 'RUS'
     },
@@ -6854,6 +7110,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/171109Sev/171110_split.htm',
             'https://o-site.spb.ru/_races/171109Sev/171113_split.htm'
         ],
+        starters: {'2017-11-09': 142, '2017-11-10': 160, '2017-11-11': 44, '2017-11-13': 84},
+        finishers: {'2017-11-09': 118, '2017-11-10': 125, '2017-11-11': 42, '2017-11-13': 70},
         o_site: '171109Sev',
         coord: [44.6, 33.53333]
     },
@@ -6921,7 +7179,9 @@ let fsorEvents = [
         res: [
             'https://rufso.orgeo.ru/event/results/5691',
             'https://rufso.orgeo.ru/event/results/5675'
-        ]
+        ],
+        starters: {'2017-12-08': 334, '2017-12-09': 331},
+        finishers: {'2017-12-08': 314, '2017-12-09': 311}
     },
     {
         id: 'MAJOR_20171207_1',
@@ -7304,6 +7564,8 @@ let fsorEvents = [
         name: 'Кубок России',
         place: 'Сочи',
         res: 'https://o-site.spb.ru/_races/180316Sochi/res1.htm',
+        starters: 535,
+        finishers: 478,
         o_site: '180316Sochi',
         start: 'RUS_CUP',
         map: 'sochi_ahun_2001'
@@ -7352,7 +7614,9 @@ let fsorEvents = [
         owner: 'FSOR',
         orgeo: 5871,
         orgeo_live: true,
-        endReg: '2018-05-01 20:10'
+        endReg: '2018-05-01 20:10',
+        starters: {'2018-05-03': 1052, '2018-05-04': 843, '2018-05-05': 317},
+        finishers: {'2018-05-03': 999, '2018-05-04': 821, '2018-05-05': 317}
     },
     {
         id: 'MAJOR_20180504_2',
@@ -7420,6 +7684,8 @@ let fsorEvents = [
         orgeo: 6337,
         orgeo_live: true,
         endReg: '2018-05-04 23:55',
+        starters: {'2018-05-10': 496, '2018-05-11': 486, '2018-05-12': 478},
+        finishers: {'2018-05-10': 473, '2018-05-11': 444, '2018-05-12': 456},
         o_gps: {
             '10-М18': 3771,
             '10-Ж18': 3775,
@@ -7780,7 +8046,9 @@ let fsorEvents = [
         orgeo: [7641, 7284],
         orgeo_live: 7284,
         endReg: '2018-09-21 00:00',
-        res: 'https://rufso.orgeo.ru/event/results/7641'
+        res: 'https://rufso.orgeo.ru/event/results/7641',
+        starters: {'2018-09-29': 55, '2018-09-30': 57},
+        finishers: {'2018-09-29': 49, '2018-09-30': 41}
     },
     {
         id: 'MAJOR_20180928_1',
@@ -7927,6 +8195,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/181110Gel/split4.htm',
             'https://o-site.spb.ru/_races/181110Gel/split3.htm'
         ],
+        starters: {'2018-11-08': 663, '2018-11-09': 681, '2018-11-10': 394, '2018-11-11': 670},
+        finishers: {'2018-11-08': 561, '2018-11-09': 581, '2018-11-10': 357, '2018-11-11': 575},
         o_site: '181110Gel',
         orgeo: 7979,
         reskeep: [87, 89, 90, 88],
@@ -7995,7 +8265,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 7853,
         orgeo_live: true,
-        endReg: '2018-11-30 00:00'
+        endReg: '2018-11-30 00:00',
+        starters: 86,
+        finishers: 77
     },
     {
         id: 'MAJOR_20181212_1',
@@ -8008,6 +8280,8 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная',
         coord: [54.461819, 53.536488],
         res: 'https://rufso.orgeo.ru/event/results/8013',
+        starters: {'2018-12-13': 460, '2018-12-15': 27, '2018-12-16': 442},
+        finishers: {'2018-12-13': 411, '2018-12-15': 24, '2018-12-16': 425},
         start: 'RUS_CUP',
         orgeo: [8014, 8013],
         orgeo_live: 8013,
@@ -8061,7 +8335,9 @@ let fsorEvents = [
             '21': 4810,
             '22': 4812
         },
-        endReg: '2018-12-03 16:00'
+        endReg: '2018-12-03 16:00',
+        starters: {'2018-12-18': 320, '2018-12-19': 314, '2018-12-21': 231},
+        finishers: {'2018-12-18': 311, '2018-12-19': 298, '2018-12-21': 230}
     },
     {
         id: 'MAJOR_20181218_2',
@@ -8410,7 +8686,9 @@ let fsorEvents = [
         orgeo: 8457,
         orgeo_live: true,
         endReg: '2019-04-02 23:55',
-        res: 'https://rufso.orgeo.ru/event/results/8457'
+        res: 'https://rufso.orgeo.ru/event/results/8457',
+        starters: {'2019-04-06': 288, '2019-04-07': 292},
+        finishers: {'2019-04-06': 252, '2019-04-07': 227}
     },
     {
         id: 'MAJOR_20190407_1',
@@ -8435,6 +8713,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2019-03-31 23:00',
         res: 'https://rufso.orgeo.ru/event/results/8624',
+        starters: {'2019-04-10': 252, '2019-04-11': 258},
+        finishers: {'2019-04-10': 243, '2019-04-11': 221},
         o_stuff: 2872
     },
     {
@@ -8768,7 +9048,9 @@ let fsorEvents = [
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
         coord: [52.098389, 107.138458],
         owner: 'FSOR',
-        endReg: '2019-07-23 19:00'
+        endReg: '2019-07-23 19:00',
+        starters: {'2019-07-27': 272, '2019-07-28': 354},
+        finishers: {'2019-07-27': 244, '2019-07-28': 333}
     },
     {
         id: 'MAJOR_20190815_1',
@@ -8829,7 +9111,9 @@ let fsorEvents = [
         owner: 'FSOR',
         orgeo: 10081,
         orgeo_live: true,
-        endReg: '2019-08-26 23:55'
+        endReg: '2019-08-26 23:55',
+        starters: {'2019-08-29': 203, '2019-08-31': 210},
+        finishers: {'2019-08-29': 186, '2019-08-31': 199}
     },
     {
         id: 'MAJOR_20190830_1',
@@ -8916,6 +9200,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/190905arkh/split2.htm',
             'https://o-site.spb.ru/_races/190905arkh/split4.htm'
         ],
+        starters: {'2019-09-05': 84, '2019-09-06': 83, '2019-09-08': 27},
+        finishers: {'2019-09-05': 75, '2019-09-06': 71, '2019-09-08': 24},
         o_site: '190905arkh',
         orgeo: 9267,
         orgeo_live: true,
@@ -9033,7 +9319,9 @@ let fsorEvents = [
         orgeo: 10451,
         orgeo_live: true,
         endReg: '2019-10-02 06:00',
-        res: 'https://rufso.orgeo.ru/event/results/10451'
+        res: 'https://rufso.orgeo.ru/event/results/10451',
+        starters: {'2019-10-05': 219, '2019-10-06': 296},
+        finishers: {'2019-10-05': 169, '2019-10-06': 266}
     },
     {
         id: 'MAJOR_20191004_2',
@@ -9244,6 +9532,8 @@ let fsorEvents = [
             'https://o-chel.ru/upload/information_system_16/1/8/0/item_1800/information_items_property_90417.htm',
             'https://o-chel.ru/upload/information_system_16/1/8/0/item_1800/information_items_property_90555.htm'
         ],
+        starters: {'2019-12-16': 275, '2019-12-17': 271, '2019-12-19': 268, '2019-12-20': 160},
+        finishers: {'2019-12-16': 272, '2019-12-17': 248, '2019-12-19': 259, '2019-12-20': 159},
         coord: [55.16667, 59.66667],
         start: 'SKI_RUS',
         o_gps: {
@@ -9287,6 +9577,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'многодневная',
         res: 'https://o-chel.ru/upload/information_system_16/1/8/0/item_1800/information_items_property_90416.htm',
+        starters: 0,
+        finishers: 0,
         start: 'SKI_RUS'
     },
     {
@@ -9317,7 +9609,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 10932,
         orgeo_live: true,
-        endReg: '2020-01-02 09:00'
+        endReg: '2020-01-02 09:00',
+        starters: {'2020-01-06': 337, '2020-01-08': 224},
+        finishers: {'2020-01-06': 330, '2020-01-08': 210}
     },
     {
         id: 'MAJOR_20200104_1',
@@ -9395,6 +9689,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2020-02-11 00:00',
         res: 'https://rufso.orgeo.ru/event/results/11382',
+        starters: {'2020-02-14': 483, '2020-02-15': 489, '2020-02-17': 453},
+        finishers: {'2020-02-14': 474, '2020-02-15': 446, '2020-02-17': 439},
         video: [
             'https://www.youtube.com/watch?v=5JBlvwWJZRE',
             'https://www.youtube.com/watch?v=m750GzbCBrc'
@@ -9512,7 +9808,9 @@ let fsorEvents = [
         fmt: 'маркированная трасса, эстафета, маркированная трасса 3 чел., комбинация, марафон',
         coord: [55.66864, 60.36021],
         start: 'SKI_RUS',
-        endReg: '2020-03-16 00:00'
+        endReg: '2020-03-16 00:00',
+        starters: {'2020-03-18': 62, '2020-03-20': 63, '2020-03-21': 58},
+        finishers: {'2020-03-18': 61, '2020-03-20': 60, '2020-03-21': 47}
     },
     {
         id: 'MAJOR_20200318_2',
@@ -9776,7 +10074,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 13171,
         orgeo_live: true,
-        endReg: '2020-09-18 23:55'
+        endReg: '2020-09-18 23:55',
+        starters: {'2020-09-24': 52, '2020-09-26': 48},
+        finishers: {'2020-09-24': 49, '2020-09-26': 40}
     },
     {
         id: 'MAJOR_20200924_1',
@@ -9970,7 +10270,9 @@ let fsorEvents = [
             '20-Ж': 8409
         },
         endReg: '2020-10-15 01:00',
-        res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/']
+        res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'],
+        starters: {'2020-10-17': 144, '2020-10-18': 83, '2020-10-19': 160},
+        finishers: {'2020-10-17': 131, '2020-10-18': 68, '2020-10-19': 147}
     },
     {
         id: 'MAJOR_20201017_2',
@@ -10033,6 +10335,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2020-10-29 23:00',
         res: 'https://rufso.orgeo.ru/event/results/14030',
+        starters: {'2020-11-02': 626, '2020-11-03': 638, '2020-11-05': 622},
+        finishers: {'2020-11-02': 553, '2020-11-03': 608, '2020-11-05': 524},
         o_gps: {
             '02-Ж': 8547,
             '05-1': 8494,
@@ -10435,6 +10739,8 @@ let fsorEvents = [
         orgeo: 14469,
         orgeo_live: true,
         endReg: '2021-01-02 10:00',
+        starters: {'2021-01-04': 40, '2021-01-08': 244},
+        finishers: {'2021-01-04': 39, '2021-01-08': 233},
         map: ['gornozavodsk_ski_2016_01_23','gornozavodsk_ski_2026_12_05']
     },
     {
@@ -10510,7 +10816,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 14997,
         orgeo_live: true,
-        res: 'https://rufso.orgeo.ru/event/results/14997'
+        res: 'https://rufso.orgeo.ru/event/results/14997',
+        starters: {'2021-01-15': 313, '2021-01-16': 303, '2021-01-17': 300},
+        finishers: {'2021-01-15': 297, '2021-01-16': 297, '2021-01-17': 283}
     },
     {
         id: 'MAJOR_20210115_1',
@@ -10556,7 +10864,9 @@ let fsorEvents = [
         orgeo: 14366,
         orgeo_live: true,
         endReg: '2021-02-08 17:00',
-        res: 'https://rufso.orgeo.ru/event/results/14366'
+        res: 'https://rufso.orgeo.ru/event/results/14366',
+        starters: 490,
+        finishers: 459
     },
     {
         id: 'MAJOR_20210211_1',
@@ -10639,7 +10949,9 @@ let fsorEvents = [
         orgeo: 14978,
         orgeo_live: true,
         endReg: '2021-03-03 00:00',
-        res: 'https://rufso.orgeo.ru/event/results/14978'
+        res: 'https://rufso.orgeo.ru/event/results/14978',
+        starters: {'2021-03-12': 381, '2021-03-13': 85, '2021-03-14': 374},
+        finishers: {'2021-03-12': 373, '2021-03-13': 81, '2021-03-14': 362}
     },
     {
         id: 'MAJOR_20210324_1',
@@ -10668,7 +10980,9 @@ let fsorEvents = [
             '27-М': 9190,
             '27-Ж': 9189
         },
-        endReg: '2021-03-23 22:00'
+        endReg: '2021-03-23 22:00',
+        starters: {'2021-03-24': 72, '2021-03-25': 53, '2021-03-27': 109},
+        finishers: {'2021-03-24': 69, '2021-03-25': 53, '2021-03-27': 95}
     },
     {
         id: 'MAJOR_20210324_2',
@@ -10733,6 +11047,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2021-03-27 09:00',
         res: 'https://rufso.orgeo.ru/event/results/ocup2021',
+        starters: {'2021-04-02': 191, '2021-04-03': 270, '2021-04-05': 261},
+        finishers: {'2021-04-02': 179, '2021-04-03': 245, '2021-04-05': 240},
         o_stuff: [4190, 4191],
         map: 'kalitvenskaya_2021_04_03'
     },
@@ -10760,6 +11076,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2021-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/kubok_rossii2021',
+        starters: {'2021-04-09': 534, '2021-04-10': 541},
+        finishers: {'2021-04-09': 493, '2021-04-10': 500},
         o_gps: {
             '09-М': 9331,
             '09-Ж': 9334,
@@ -11129,6 +11447,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2021-07-14 23:55',
         res: 'https://rufso.orgeo.ru/event/results/berdsk',
+        starters: {'2021-07-21': 570, '2021-07-22': 560},
+        finishers: {'2021-07-21': 445, '2021-07-22': 455},
         o_gps: {
             '21-М': 10566,
             '21-Ж': 10567,
@@ -11326,7 +11646,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 'prostory2021',
         orgeo_live: true,
-        endReg: '2021-09-05 23:55'
+        endReg: '2021-09-05 23:55',
+        starters: 84,
+        finishers: 79
     },
     {
         id: 'MAJOR_20210910_3',
@@ -11371,6 +11693,8 @@ let fsorEvents = [
         orgeo: 17832,
         orgeo_live: true,
         res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'],
+        starters: 95,
+        finishers: 73,
         fmt: 'лонг, классика, общий старт, эстафета 3х',
         coord: [57.18611, 53.16111],
         photo: 'https://vk.com/album-112435328_280885604',
@@ -11473,6 +11797,8 @@ let fsorEvents = [
         name: 'Первенство России',
         place: 'Белгород',
         res: 'https://o-site.spb.ru/_races/20211030_bel/res1.htm',
+        starters: 1083,
+        finishers: 1041,
         o_site: '20211030_bel'
     },
     {
@@ -11715,7 +12041,9 @@ let fsorEvents = [
         start: 'RUS_CUP',
         orgeo: 19398,
         orgeo_live: true,
-        endReg: '2021-12-31 23:55'
+        endReg: '2021-12-31 23:55',
+        starters: {'2022-01-04': 412, '2022-01-07': 320, '2022-01-09': 352},
+        finishers: {'2022-01-04': 397, '2022-01-07': 285, '2022-01-09': 324}
     },
     {
         id: 'MAJOR_20220104_1',
@@ -11792,6 +12120,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-01-23 10:00',
         res: 'https://rufso.orgeo.ru/event/results/19246',
+        starters: {'2022-01-29': 248, '2022-01-30': 250, '2022-01-31': 237},
+        finishers: {'2022-01-29': 243, '2022-01-30': 249, '2022-01-31': 219},
         video: 'https://t.me/lamporient/180'
     },
     {
@@ -11838,7 +12168,9 @@ let fsorEvents = [
         orgeo: 19383,
         orgeo_live: true,
         endReg: '2022-02-04 00:00',
-        res: 'https://rufso.orgeo.ru/event/results/19383'
+        res: 'https://rufso.orgeo.ru/event/results/19383',
+        starters: {'2022-02-11': 276, '2022-02-13': 271},
+        finishers: {'2022-02-11': 274, '2022-02-13': 244}
     },
     {
         id: 'MAJOR_20220211_1',
@@ -11903,7 +12235,9 @@ let fsorEvents = [
         orgeo: 19280,
         orgeo_live: true,
         endReg: '2022-02-15 23:55',
-        res: 'https://rufso.orgeo.ru/event/results/19280'
+        res: 'https://rufso.orgeo.ru/event/results/19280',
+        starters: {'2022-02-21': 511, '2022-02-24': 515, '2022-02-25': 503},
+        finishers: {'2022-02-21': 479, '2022-02-24': 503, '2022-02-25': 468}
     },
     {
         id: 'MAJOR_20220323_1',
@@ -11988,6 +12322,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-04-05 09:00',
         res: 'https://rufso.orgeo.ru/event/results/19546',
+        starters: {'2022-04-08': 568, '2022-04-09': 588, '2022-04-10': 594},
+        finishers: {'2022-04-08': 529, '2022-04-09': 548, '2022-04-10': 552},
         o_gps: {
             '09-1': 12495,
             '09-2': 12500,
@@ -12082,6 +12418,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-04-26 22:00',
         res: 'https://rufso.orgeo.ru/event/results/20269',
+        starters: {'2022-05-02': 999, '2022-05-04': 969, '2022-05-05': 968},
+        finishers: {'2022-05-02': 953, '2022-05-04': 942, '2022-05-05': 938},
         o_gps: {
             '02-Ж16': 12820,
             '02-М16': 12834,
@@ -12129,6 +12467,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-04-26 22:00',
         res: 'https://rufso.orgeo.ru/event/results/20269',
+        starters: 968,
+        finishers: 938,
         o_stuff: 4829
     },
     {
@@ -12155,7 +12495,9 @@ let fsorEvents = [
         orgeo: 22102,
         orgeo_live: true,
         endReg: '2022-05-29 23:55',
-        res: 'https://rufso.orgeo.ru/event/results/22102'
+        res: 'https://rufso.orgeo.ru/event/results/22102',
+        starters: {'2022-06-03': 102, '2022-06-04': 113, '2022-06-05': 166},
+        finishers: {'2022-06-03': 99, '2022-06-04': 105, '2022-06-05': 162}
     },
     {
         id: 'MAJOR_20220605_2',
@@ -12179,7 +12521,9 @@ let fsorEvents = [
         fmt: 'эстафета 2х, лонг, спринт',
         coord: [56.36056, 41.31972],
         start: 'MTBO_RUS',
-        endReg: '2022-05-29 23:55'
+        endReg: '2022-05-29 23:55',
+        starters: 221,
+        finishers: 212
     },
     {
         id: 'MAJOR_20220603_2',
@@ -12281,6 +12625,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-07-20 07:00',
         res: 'https://rufso.orgeo.ru/event/results/22382',
+        starters: {'2022-07-22': 428, '2022-07-23': 437, '2022-07-24': 430},
+        finishers: {'2022-07-22': 374, '2022-07-23': 389, '2022-07-24': 363},
         o_gps: {
             '23-М': 13696,
             '23-Ж': 13698,
@@ -12400,6 +12746,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/220912/split2.htm',
             'https://o-site.spb.ru/_races/220912/split3.htm'
         ],
+        starters: {'2022-09-09': 115, '2022-09-10': 113, '2022-09-11': 82},
+        finishers: {'2022-09-09': 105, '2022-09-10': 92, '2022-09-11': 76},
         o_site: '220912',
         orgeo: 23046,
         orgeo_live: true,
@@ -12524,7 +12872,9 @@ let fsorEvents = [
         orgeo: 'prostory2022',
         orgeo_live: true,
         endReg: '2022-09-16 23:55',
-        res: 'https://rufso.orgeo.ru/event/results/prostory2022'
+        res: 'https://rufso.orgeo.ru/event/results/prostory2022',
+        starters: {'2022-09-22': 111, '2022-09-24': 122},
+        finishers: {'2022-09-22': 85, '2022-09-24': 107}
     },
     {
         id: 'MAJOR_20220922_2',
@@ -12576,6 +12926,8 @@ let fsorEvents = [
         orgeo: 23496,
         orgeo_live: true,
         res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'],
+        starters: {'2022-09-23': 69, '2022-09-24 день 3': 72, '2022-09-24 день 4': 69},
+        finishers: {'2022-09-23': 60, '2022-09-24 день 3': 71, '2022-09-24 день 4': 67},
         fmt: 'выбор, спринт, общий старт, эстафета 4х (2М+2Ж)',
         coord: [53.2, 45],
         photo: 'https://vk.com/album-181722204_285409982',
@@ -12640,6 +12992,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-09-27 08:00',
         res: 'https://rufso.orgeo.ru/event/results/23472',
+        starters: {'2022-09-30': 294, '2022-10-01': 307, '2022-10-02': 351, '2022-10-04': 193},
+        finishers: {'2022-09-30': 270, '2022-10-01': 281, '2022-10-02': 331, '2022-10-04': 174},
         o_gps: {
             '01-М': 14236,
             '01-Ж': 14238,
@@ -12757,6 +13111,8 @@ let fsorEvents = [
         fmt: 'спринт, общий старт, эстафета 2х, эстафета 4х',
         coord: [43.391121, 39.99379],
         res: 'https://rufso.orgeo.ru/event/results/23187',
+        starters: 770,
+        finishers: 704,
         start: 'RUS_CUP',
         orgeo: 23187,
         orgeo_live: true,
@@ -12824,6 +13180,8 @@ let fsorEvents = [
         fmt: 'лонг, общий старт, классика, многодневная, эстафета 2х',
         coord: [61.319016, 63.275417],
         res: 'https://rufso.orgeo.ru/event/results/24366',
+        starters: 292,
+        finishers: 265,
         start: 'SKI_RUS',
         orgeo: 24366,
         orgeo_live: true,
@@ -12865,7 +13223,9 @@ let fsorEvents = [
         orgeo: 24366,
         orgeo_live: true,
         endReg: '2022-12-07 00:00',
-        res: 'https://rufso.orgeo.ru/event/results/24366'
+        res: 'https://rufso.orgeo.ru/event/results/24366',
+        starters: {'2022-12-14': 316, '2022-12-15': 311, '2022-12-17': 309},
+        finishers: {'2022-12-14': 271, '2022-12-15': 304, '2022-12-17': 288}
     },
     {
         id: 'MAJOR_20230103_1',
@@ -12882,6 +13242,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2022-12-26 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/22947_224e631dbe.pdf',
+        starters: 357,
+        finishers: 344,
         video: 'https://t.me/lamporient/1300'
     },
     {
@@ -13132,6 +13494,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/230314/split2.htm',
             'https://o-site.spb.ru/_races/230314/split3.htm'
         ],
+        starters: {'2023-03-15': 255, '2023-03-16': 193, '2023-03-17': 256},
+        finishers: {'2023-03-15': 241, '2023-03-16': 181, '2023-03-17': 245},
         o_site: '230314',
         start: 'SKI_RUS'
     },
@@ -13172,6 +13536,8 @@ let fsorEvents = [
         endReg: '2023-04-04 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/27236_1d1dc959a5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/27236',
+        starters: {'2023-04-06': 503, '2023-04-07': 501},
+        finishers: {'2023-04-06': 461, '2023-04-07': 456},
         o_gps: 15513
     },
     {
@@ -13249,6 +13615,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2023-04-28 11:40',
         res: 'https://rufso.orgeo.ru/event/results/25832',
+        starters: {'2023-05-03': 1370, '2023-05-04': 1077, '2023-05-05': 1085},
+        finishers: {'2023-05-03': 1269, '2023-05-04': 893, '2023-05-05': 1020},
         o_gps: 15925,
         o_stuff: [5605, 5606]
     },
@@ -13281,6 +13649,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2023-04-28 11:40',
         res: 'https://rufso.orgeo.ru/event/results/25872',
+        starters: {'2023-05-07': 1154, '2023-05-08': 1105, '2023-05-09': 1069},
+        finishers: {'2023-05-07': 1114, '2023-05-08': 1042, '2023-05-09': 1009},
         o_stuff: [5607, 5608, 5609]
     },
     {
@@ -13353,6 +13723,8 @@ let fsorEvents = [
             'https://t.me/annita_co/1551',
             'https://t.me/o_lesenka_gladilkina/622'
         ],
+        starters: {'2023-05-18': 105, '2023-05-20': 110, '2023-05-21': 109},
+        finishers: {'2023-05-18': 96, '2023-05-20': 108, '2023-05-21': 108},
         orgeo: 28422,
         orgeo_live: true,
         fmt: 'классика, многодневный, марафон',
@@ -13512,6 +13884,8 @@ let fsorEvents = [
         endReg: '2023-07-10 00:00',
         bulletin: 'https://orgeo.ru/files/event/file/27050_0655373f58.pdf',
         res: 'https://rufso.orgeo.ru/event/results/o_zab2023',
+        starters: {'2023-07-21': 557, '2023-07-22': 553},
+        finishers: {'2023-07-21': 514, '2023-07-22': 496},
         o_gps: {
             '21-1': 16830,
             '21-2': 16831,
@@ -13575,7 +13949,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2023-08-01 14:00',
         bulletin: 'https://orgeo.ru/files/event/file/27781_33f61ab2a5.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/27781'
+        res: 'https://rufso.orgeo.ru/event/results/27781',
+        starters: 533,
+        finishers: 481
     },
     {
         id: 'MAJOR_20230803_2',
@@ -13853,7 +14229,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2023-09-20 11:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2023/09/2023-sibirskie-prostory-bulletin-no2-v2.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/prostory2023'
+        res: 'https://rufso.orgeo.ru/event/results/prostory2023',
+        starters: 98,
+        finishers: 85
     },
     {
         id: 'MAJOR_20230922_3',
@@ -13899,6 +14277,8 @@ let fsorEvents = [
         orgeo: 29553,
         orgeo_live: true,
         res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'],
+        starters: {'2023-09-22': 148, '2023-09-23': 158},
+        finishers: {'2023-09-22': 141, '2023-09-23': 113},
         fmt: 'классика, общий старт, лонг, эстафета 3х',
         coord: [68.96667, 33.08333],
         video: 'https://www.youtube.com/watch?v=kHnExZbk_7E',
@@ -13976,6 +14356,8 @@ let fsorEvents = [
         orgeo: 29743,
         orgeo_live: true,
         res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'],
+        starters: {'2023-10-03': 79, '2023-10-04': 74},
+        finishers: {'2023-10-03': 77, '2023-10-04': 53},
         fmt: 'выбор, эстафета 2х, лонг, общий старт',
         coord: [43.13333, 133.13333],
         start: 'RUS',
@@ -14030,7 +14412,9 @@ let fsorEvents = [
         orgeo: 30145,
         orgeo_live: true,
         endReg: '2023-10-11 23:55',
-        res: 'https://rufso.orgeo.ru/event/results/30145'
+        res: 'https://rufso.orgeo.ru/event/results/30145',
+        starters: 160,
+        finishers: 149
     },
     {
         id: 'MAJOR_20231015_1',
@@ -14066,6 +14450,8 @@ let fsorEvents = [
         orgeo: 30659,
         orgeo_live: true,
         endReg: '2023-11-28 06:00',
+        starters: {'2023-12-01': 447, '2023-12-02': 459, '2023-12-03': 454},
+        finishers: {'2023-12-01': 407, '2023-12-02': 429, '2023-12-03': 427},
         map: 'gornozavodsk_ski_2016_01_23'
     },
     {
@@ -14129,6 +14515,8 @@ let fsorEvents = [
         fmt: 'спринт, лонг, многодневная, эстафета 2х',
         bulletin: 'https://orgeo.ru/files/event/file/31033_39eecb1261.pdf',
         res: 'http://azvs-krsk.ru/assets/img/downloadFile/%D0%A7%D0%A0_%D0%BB%D1%8B%D0%B6%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0_%D0%93%D0%BE%D1%80%D0%BD%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA_17.12.2023.pdf',
+        starters: 281,
+        finishers: 272,
         coord: [58.38333, 58.31667],
         start: 'SKI_RUS',
         region: 'PERM'
@@ -14195,7 +14583,9 @@ let fsorEvents = [
         res: [
             'https://orgeo.ru/files/event/file/29458_20c6519978.zip',
             'https://orgeo.ru/files/event/file/29458_2f06d8904f.zip'
-        ]
+        ],
+        starters: {'2024-01-04': 156, '2024-01-06': 157, '2024-01-08': 215},
+        finishers: {'2024-01-04': 133, '2024-01-06': 153, '2024-01-08': 199}
     },
     {
         id: 'MAJOR_20240104_1',
@@ -14276,6 +14666,8 @@ let fsorEvents = [
             'https://rufso.orgeo.ru/event/results/30437',
             'https://orgeo.ru/files/event/file/30437_f0a271c0a1.zip'
         ],
+        starters: {'2024-01-12': 49, '2024-01-13': 51, '2024-01-15': 48},
+        finishers: {'2024-01-12': 46, '2024-01-13': 51, '2024-01-15': 38},
         o_gps: {
             '13-1': 18154,
             '13-2': 18156
@@ -14391,7 +14783,9 @@ let fsorEvents = [
         res: [
             'https://rufso.orgeo.ru/event/results/32308',
             'https://orgeo.ru/files/event/file/32308_8af0329111.pdf'
-        ]
+        ],
+        starters: {'2024-02-09': 378, '2024-02-10': 363, '2024-02-11': 605},
+        finishers: {'2024-02-09': 376, '2024-02-10': 339, '2024-02-11': 585}
     },
     {
         id: 'MAJOR_20240220_1',
@@ -14411,6 +14805,8 @@ let fsorEvents = [
             'https://rufso.orgeo.ru/event/results/32346',
             'https://orgeo.ru/files/event/file/32346_63184d9962.pdf'
         ],
+        starters: {'2024-02-21': 441, '2024-02-22': 502, '2024-02-24': 503},
+        finishers: {'2024-02-21': 416, '2024-02-22': 466, '2024-02-24': 470},
         video: [
             'https://www.youtube.com/watch?v=IeLRf6K0VoU',
             'https://www.youtube.com/live/-1ubzzhrdjE?si=gG4CSlH1dDz7tFiW',
@@ -14447,6 +14843,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, лонг, эстафета 2х, эстафета 3х',
         res: 'https://orientdv.ru/wp-content/uploads/2024/03/ОФИЦИАЛЬНЫЕ-ПРОТОКОЛЫ.zip',
+        starters: 271,
+        finishers: 247,
         coord: [52.28333, 104.3],
         photo: 'https://vk.com/album-9752432_301877719',
         video: 'https://www.youtube.com/watch?v=0nQ_qCOzhLA',
@@ -14565,6 +14963,8 @@ let fsorEvents = [
             'http://altaicompass.com/files/rez/20240316_results.html?s_splits=1',
             'http://altaicompass.com/files/rez/20240317_results.html?s_splits=1'
         ],
+        starters: 88,
+        finishers: 76,
         coord: [51.0453, 85.6042],
         start: 'SKI_RUS',
         o_gps: {
@@ -14610,6 +15010,8 @@ let fsorEvents = [
         endReg: '2024-03-29 17:00',
         bulletin: 'https://www.fso-sk.ru/content/files/Кубок%20России_Чемп.%20и%20перв._РСО%20Алания_ИБ%202_24-1.pdf',
         res: 'https://rufso.orgeo.ru/event/results/rsoalania24',
+        starters: {'2024-04-02': 259, '2024-04-03': 256, '2024-04-04': 243},
+        finishers: {'2024-04-02': 246, '2024-04-03': 247, '2024-04-04': 223},
         video: 'https://t.me/lamporient/3788'
     },
     {
@@ -14680,7 +15082,9 @@ let fsorEvents = [
         orgeo: 34244,
         orgeo_live: true,
         endReg: '2024-05-01',
-        bulletin: 'https://orgeo.ru/files/event/file/34244_a700665469.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/34244_a700665469.pdf',
+        starters: {'2024-05-11': 96, '2024-05-12': 96, '2024-05-13': 99},
+        finishers: {'2024-05-11': 94, '2024-05-12': 80, '2024-05-13': 82}
     },
     {
         id: 'MAJOR_20240511_1',
@@ -14732,8 +15136,8 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
-        starters: {'2024-05-17': 157, '2024-05-19': 148},
-        finishers: {'2024-05-17': 153, '2024-05-19': 139},
+        starters: {'2024-05-17': 157, '2024-05-18': 4, '2024-05-19': 148},
+        finishers: {'2024-05-17': 153, '2024-05-18': 0, '2024-05-19': 139},
         photo: 'http://disk.yandex.ru/d/gauoPfUSaHxVlQ',
         info: '16-20 мая 2024 года в Санкт-Петербурге пройдёт Чемпионат России по спортивному ориентированию (спринтерские дисциплины). Проводящая организация: Федерация спортивного ориентирования Санкт-Петербурга. Программа: 16.05 (четверг) — день приезда. Работа комиссии по допуску участников с 13:00 до 17:00. Совещание представителей команд в 18:00. («Галерея 2/17» , 2-я линия Васильевского острова, д.17). 17.05 (пятница) — кросс-эстафета-4 человека (0830081811Я) 18.05 (суббота) — кросс-спринт (0830011811Я) 19.05 (воскресенье) — кросс-спринт-общий старт (0830091811Я) 20.05 (понедельник) — день отъезда',
         video: [
@@ -14923,6 +15327,8 @@ let fsorEvents = [
         endReg: '2024-07-02 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/34906_6985acad50.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34906',
+        starters: {'2024-07-11': 446, '2024-07-12': 597, '2024-07-13': 593},
+        finishers: {'2024-07-11': 420, '2024-07-12': 545, '2024-07-13': 476},
         o_gps: {
             '12-Ж14': 20030,
             '12-М16': 20031
@@ -14959,6 +15365,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-07-30 20:00',
         res: 'https://rufso.orgeo.ru/event/results/36366',
+        starters: {'2024-08-06': 746, '2024-08-07': 740},
+        finishers: {'2024-08-06': 698, '2024-08-07': 719},
         o_stuff: [6848, 6849, 6850, 6851]
     },
     {
@@ -14975,7 +15383,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-08-15 23:00',
         bulletin: 'https://smolfso.ru/wp-content/uploads/2024/07/bjulleten-2.-smolensk-kr-vs-19-26.08.2024.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/34240'
+        res: 'https://rufso.orgeo.ru/event/results/34240',
+        starters: {'2024-08-23': 639, '2024-08-24': 668, '2024-08-25': 638},
+        finishers: {'2024-08-23': 608, '2024-08-24': 635, '2024-08-25': 580}
     },
     {
         id: 'MAJOR_20240823_1',
@@ -15019,7 +15429,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-08-21 18:00',
         bulletin: 'https://orgeo.ru/files/event/file/36269_f6210a88d1.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/36269'
+        res: 'https://rufso.orgeo.ru/event/results/36269',
+        starters: {'2024-08-23': 147, '2024-08-25': 163},
+        finishers: {'2024-08-23': 125, '2024-08-25': 152}
     },
     {
         id: 'MAJOR_20240829_1',
@@ -15085,6 +15497,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         res: 'https://rufso.orgeo.ru/event/results/36999',
+        starters: {'2024-09-04': 140, '2024-09-05': 142, '2024-09-08': 167},
+        finishers: {'2024-09-04': 133, '2024-09-05': 140, '2024-09-08': 151},
         coord: [56.32694, 44.0075],
         photo: 'https://vk.com/album-365697_302976534',
         start: 'MTBO_RUS',
@@ -15188,6 +15602,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-08-31 23:00',
         res: 'https://rufso.orgeo.ru/event/results/36472',
+        starters: {'2024-09-06': 195, '2024-09-08': 255},
+        finishers: {'2024-09-06': 185, '2024-09-08': 220},
         o_gps: {
             '06-М23': 20365,
             '06-М20': 20368,
@@ -15332,7 +15748,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-09-13 23:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-bulletin-no2.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/prostory2024'
+        res: 'https://rufso.orgeo.ru/event/results/prostory2024',
+        starters: {'2024-09-21': 169, '2024-09-22': 163},
+        finishers: {'2024-09-21': 160, '2024-09-22': 152}
     },
     {
         id: 'MAJOR_20240919_2',
@@ -15389,7 +15807,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-09-13 23:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-bulletin-no2.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/prostory2024'
+        res: 'https://rufso.orgeo.ru/event/results/prostory2024',
+        starters: {'2024-09-21': 169, '2024-09-22': 163},
+        finishers: {'2024-09-21': 160, '2024-09-22': 152}
     },
     {
         id: 'MAJOR_20241002_1',
@@ -15494,6 +15914,8 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
+        starters: {'2024-11-02': 593, '2024-11-03': 0, '2024-11-04': 562},
+        finishers: {'2024-11-02': 560, '2024-11-03': 0, '2024-11-04': 474},
         coord: [44.611, 40.111],
         photo: 'https://disk.yandex.ru/d/UuL3B-SQLiG6jA',
         start: 'RUS',
@@ -15537,6 +15959,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-11-05 16:00',
         res: 'https://rufso.orgeo.ru/event/results/36312',
+        starters: {'2024-11-07': 1122, '2024-11-08': 1094, '2024-11-09': 728},
+        finishers: {'2024-11-07': 1009, '2024-11-08': 979, '2024-11-09': 683},
         o_gps: {
             '07-1': 21051,
             '07-2': 21052,
@@ -15562,6 +15986,8 @@ let fsorEvents = [
         orgeo: 37081,
         orgeo_live: true,
         endReg: '2024-12-04 08:00',
+        starters: {'2024-12-06': 400, '2024-12-07': 5, '2024-12-08': 402},
+        finishers: {'2024-12-06': 370, '2024-12-07': 5, '2024-12-08': 337},
         video: 'https://t.me/lamporient/5671',
         map: 'gornozavodsk_ski_2016_01_23'
     },
@@ -15620,6 +16046,8 @@ let fsorEvents = [
             'http://orient.tomsk.ru//data/Сибирский_Меридиан_14.12.25.pdf'
         ],
         split: 'http://orient.tomsk.ru/data/20241213_res.html?s_splits=1',
+        starters: {'2024-12-14': 253, '2024-12-15': 247},
+        finishers: {'2024-12-14': 231, '2024-12-15': 220},
         coord: [56.48861, 84.95222],
         photo: 'https://vk.com/album-131607891_305532291',
         start: 'SKI_RUS',
@@ -15699,6 +16127,8 @@ let fsorEvents = [
             'https://rufso.orgeo.ru/event/results/38521',
             'https://orgeo.ru/files/event/file/38521_19c95f4e64.zip'
         ],
+        starters: {'2024-12-20': 430, '2024-12-21 день 2': 444, '2024-12-21 день 3': 428},
+        finishers: {'2024-12-20': 397, '2024-12-21 день 2': 411, '2024-12-21 день 3': 393},
         o_gps: {
             '20-1': 21274,
             '20-М20': 21277,
@@ -15721,7 +16151,9 @@ let fsorEvents = [
         orgeo: 38101,
         orgeo_live: true,
         endReg: '2025-01-01 23:55',
-        bulletin: 'https://o-bash.ru/wp-content/uploads/2024/10/Kubok-Rossii-VS-Informatsionnyj-byulleten-1.pdf'
+        bulletin: 'https://o-bash.ru/wp-content/uploads/2024/10/Kubok-Rossii-VS-Informatsionnyj-byulleten-1.pdf',
+        starters: {'2025-01-04': 183, '2025-01-06': 186, '2025-01-09': 174, '2025-01-10': 163},
+        finishers: {'2025-01-04': 172, '2025-01-06': 172, '2025-01-09': 170, '2025-01-10': 151}
     },
     {
         id: 'MAJOR_20250112_1',
@@ -15739,6 +16171,8 @@ let fsorEvents = [
         endReg: '2025-01-10 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/39471_17b1760445.pdf',
         res: 'https://rufso.orgeo.ru/event/results/39471',
+        starters: {'2025-01-13': 280, '2025-01-14 день 3': 262, '2025-01-14 день 4': 271, '2025-01-15': 250},
+        finishers: {'2025-01-13': 274, '2025-01-14 день 3': 255, '2025-01-14 день 4': 246, '2025-01-15': 215},
         map: 'oktyabrsky_spartak_winter_2006'
     },
     {
@@ -15779,6 +16213,8 @@ let fsorEvents = [
             'https://vk.com/wall-38525488_4717',
             'https://rufso.orgeo.ru/event/results/39231'
         ],
+        starters: {'2025-02-19': 226, '2025-02-24': 216},
+        finishers: {'2025-02-19': 212, '2025-02-24': 202},
         coord: [54.18333, 45.18333],
         photo: [
             'https://vk.com/album-38525488_306370164',
@@ -15832,6 +16268,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://orgeo.ru/live/#/39231/5',
+        starters: {'2025-02-21 день 4': 226, '2025-02-21 день 5': 220},
+        finishers: {'2025-02-21 день 4': 212, '2025-02-21 день 5': 205},
         orgeo_live: 39231,
         start: 'SKI_RUS'
     },
@@ -15881,6 +16319,8 @@ let fsorEvents = [
         endReg: '2025-02-24 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/39460_3faeef1723.pdf',
         res: 'https://rufso.orgeo.ru/event/results/39460',
+        starters: {'2025-02-28': 316, '2025-03-01': 322, '2025-03-04': 316, '2025-03-05': 296},
+        finishers: {'2025-02-28': 287, '2025-03-01': 310, '2025-03-04': 307, '2025-03-05': 287},
         o_gps: {
             '28-М23/20': 21706,
             '28-Ж23/20': 21707,
@@ -15915,6 +16355,8 @@ let fsorEvents = [
             'https://orientdv.ru/wp-content/uploads/2025/04/Официальные-протоколы-Чемпионата-России-2025-Комсомольск-на-Амуре_.pdf',
             'https://rufso.orgeo.ru/event/results/39250'
         ],
+        starters: {'2025-03-09': 128, '2025-03-13': 81, '2025-03-14': 75},
+        finishers: {'2025-03-09': 127, '2025-03-13': 81, '2025-03-14': 73},
         coord: [50.55, 137],
         photo: 'https://disk.yandex.ru/d/OUbNZPm6I2ZZig',
         video: [
@@ -16036,6 +16478,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/40489',
+        starters: {'2025-04-03': 603, '2025-04-04': 620, '2025-04-05': 604},
+        finishers: {'2025-04-03': 553, '2025-04-04': 547, '2025-04-05': 570},
         o_gps: 22073
     },
     {
@@ -16053,6 +16497,8 @@ let fsorEvents = [
         endReg: '2025-04-24 23:30',
         bulletin: 'https://orgeo.ru/files/event/file/38801_e21406d2d3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz25',
+        starters: {'2025-05-01': 993, '2025-05-02': 971, '2025-05-03': 1000, '2025-05-04': 992},
+        finishers: {'2025-05-01': 960, '2025-05-02': 913, '2025-05-03': 953, '2025-05-04': 942},
         o_gps: 22454,
         o_stuff: [7246, 7247, 7251, 7252, 7260, 7261, 7262, 7263, 7264],
         map: 'dzerzhinsk_sverdlova_1991'
@@ -16135,6 +16581,8 @@ let fsorEvents = [
             'https://yarfso.ru/wp-content/uploads/2025/06/20250628res.pdf',
             'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ВС-26-30.06.2025.zip'
         ],
+        starters: {'2025-06-27': 22, '2025-06-28': 114},
+        finishers: {'2025-06-27': 0, '2025-06-28': 104},
         coord: [57.61667, 39.85],
         photo: 'https://vk.com/album-57555841_307817096',
         start: 'MTBO_RUS',
@@ -16179,7 +16627,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-06-23 23:00',
         bulletin: 'https://orgeo.ru/files/event/file/41230_27f88cae2f.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/41230'
+        res: 'https://rufso.orgeo.ru/event/results/41230',
+        starters: {'2025-07-03': 704, '2025-07-04': 659},
+        finishers: {'2025-07-03': 653, '2025-07-04': 490}
     },
     {
         id: 'MAJOR_20250731_1',
@@ -16195,6 +16645,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-07-28 23:55',
         res: 'https://rufso.orgeo.ru/event/results/43375',
+        starters: {'2025-08-01': 830, '2025-08-02': 830},
+        finishers: {'2025-08-01': 799, '2025-08-02': 804},
         o_stuff: [7459, 7461]
     },
     {
@@ -16213,6 +16665,8 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
+        starters: {'2025-08-09': 768, '2025-08-10': 736, '2025-08-12': 471},
+        finishers: {'2025-08-09': 698, '2025-08-10': 709, '2025-08-12': 432},
         coord: [55.79083, 49.11444],
         photo: 'https://vk.com/album-84294630_308140139',
         video: 'https://t.me/lamporient/7496',
@@ -16412,7 +16866,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-08-24 22:00',
         bulletin: 'https://orgeo.ru/files/event/file/44158_aa1387eaf7.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/44158'
+        res: 'https://rufso.orgeo.ru/event/results/44158',
+        starters: {'2025-08-26': 135, '2025-08-27': 133, '2025-08-30': 123},
+        finishers: {'2025-08-26': 106, '2025-08-27': 121, '2025-08-30': 98}
     },
     {
         id: 'MAJOR_20250904_1',
@@ -16428,7 +16884,9 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-08-31 19:00',
         bulletin: 'https://orgeo.ru/files/event/file/41119_6b4a783a92.pdf',
-        res: 'https://rufso.orgeo.ru/event/results/41119'
+        res: 'https://rufso.orgeo.ru/event/results/41119',
+        starters: {'2025-09-05': 255, '2025-09-06': 248},
+        finishers: {'2025-09-05': 241, '2025-09-06': 227}
     },
     {
         id: 'MAJOR_20250911_1',
@@ -16442,6 +16900,8 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 3х, многодневный',
         bulletin: 'https://orgeo.ru/files/event/file/43632_4ff7fe32ae.pdf',
         res: 'https://rufso.orgeo.ru/event/results/43632',
+        starters: {'2025-09-12': 210, '2025-09-16': 64, '2025-09-17': 64},
+        finishers: {'2025-09-12': 196, '2025-09-16': 56, '2025-09-17': 62},
         coord: [52.56667, 103.91667],
         photo: [
             'https://vk.com/album-9752432_308406898',
@@ -16495,6 +16955,8 @@ let fsorEvents = [
         info: 'М: Илья Малыгин (Воронежская обл.) - 1, Дмитрий Патрин (Респ. Бурятия) - 2, Дмитрий Наконечный (Калининградская обл.) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Юлия Новикова (Новгородская обл.) - 2, Мария Кустова (Воронежская обл.) - 3.',
         fmt: 'лонг',
         res: 'https://orgeo.ru/live/#/43632/5',
+        starters: 197,
+        finishers: 171,
         orgeo_live: 43632,
         o_stuff: [7563, 7564],
         video: [
@@ -16516,6 +16978,8 @@ let fsorEvents = [
         info: 'М: Ленинградская обл. (Дмитрий Цветков, Игорь Попов, Михаил Максименко) - 1, Воронежская обл. (Алексей Яншин, Михаил Кулешов, Илья Малыгин) - 2, Владимирская обл. (Михаил Горин, Павел Брызгалов, Марк Тутынин) - 3; Ж: Владимирская обл. (Олеся Гладилкина, Анастасия Рудная, Вероника Калинина) - 1, Воронежская обл. (Александра Войтова, Ирина Ремезова, Мария Кустова) - 2, Новгородская обл. (Екатерина Никитина, Юлия Новикова, Татьяна Рябкина) - 3.',
         fmt: 'эстафета 3х',
         res: 'https://orgeo.ru/live/#/43632/6',
+        starters: 193,
+        finishers: 182,
         o_stuff: 7565,
         video: 'https://t.me/lamporient/7853',
         start: 'RUS',
@@ -16558,6 +17022,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-09-12 23:00',
         res: 'https://rufso.orgeo.ru/event/results/45091',
+        starters: {'2025-09-17': 72, '2025-09-18': 74, '2025-09-20': 78},
+        finishers: {'2025-09-17': 67, '2025-09-18': 56, '2025-09-20': 64},
         o_gps: {
             '17-М': 23420,
             '17-Ж': 23421
@@ -16589,6 +17055,8 @@ let fsorEvents = [
         link: ['https://t.me/kuleshow1/310', 'https://t.me/o_lesenka_gladilkina/2886', 'https://t.me/netorienttg/1091'],
         fmt: 'выбор, классика, общий старт, лонг, общий старт, марафон',
         res: 'https://rufso.orgeo.ru/event/results/46123',
+        starters: {'2025-10-17 день 2': 317, '2025-10-17 день 3': 377, '2025-10-18': 353},
+        finishers: {'2025-10-17 день 2': 288, '2025-10-17 день 3': 353, '2025-10-18': 315},
         coord: [48.71167, 44.51389],
         photo: 'https://vk.com/album-212014066_310442306',
         video: 'https://t.me/lamporient/8249',
@@ -16689,6 +17157,8 @@ let fsorEvents = [
         orgeo: 45896,
         orgeo_live: true,
         endReg: '2025-12-03 08:00',
+        starters: {'2025-12-05': 339, '2025-12-06': 346, '2025-12-07': 295},
+        finishers: {'2025-12-05': 318, '2025-12-06': 325, '2025-12-07': 285},
         video: [
             'https://t.me/lamporient/8555',
             'https://vkvideo.ru/video-143199645_456239239'
@@ -16709,6 +17179,8 @@ let fsorEvents = [
         fmt: 'многодневная',
         coord: [61.25716, 73.160667],
         res: 'https://orgeo.ru/files/event/file/47194_f2fddb01eb.pdf',
+        starters: {'2025-12-16': 290, '2025-12-17': 89},
+        finishers: {'2025-12-16': 284, '2025-12-17': 82},
         video: 'https://t.me/lamporient/8671',
         start: 'SKI_RUS',
         endReg: '2025-12-15 10:00'
@@ -16763,6 +17235,8 @@ let fsorEvents = [
             'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya.html?sportorg=1&s_splits=1',
             'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html?sportorg=1&s_splits=1'
         ],
+        starters: {'2026-01-05': 59, '2026-01-08': 76},
+        finishers: {'2026-01-05': 58, '2026-01-08': 70},
         link: [
             'http://vs.o-perm.tilda.ws/',
             'https://t.me/KuzmolovoDragons/235'
@@ -16855,6 +17329,8 @@ let fsorEvents = [
         endReg: '2026-02-06 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/47865_4d06fb5e16.pdf',
         res: 'https://rufso.orgeo.ru/event/results/47865',
+        starters: {'2026-02-09': 533, '2026-02-11': 534, '2026-02-12': 547, '2026-02-13': 541},
+        finishers: {'2026-02-09': 526, '2026-02-11': 515, '2026-02-12': 499, '2026-02-13': 500},
         o_gps: {
             '10': 24214,
             '12-1': 24216,
@@ -16896,6 +17372,8 @@ let fsorEvents = [
         fmt: 'маркир, эстафета 3х, комбинация, лонг',
         coord: [56.11948, 93.444092],
         res: 'https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)',
+        starters: {'2026-02-20': 60, '2026-02-22 день 4': 51, '2026-02-22 день 5': 53, '2026-02-23': 46},
+        finishers: {'2026-02-20': 58, '2026-02-22 день 4': 47, '2026-02-22 день 5': 46, '2026-02-23': 41},
         start: 'SKI_RUS',
         o_gps: {
             '20-М': 24262,
@@ -16987,6 +17465,8 @@ let fsorEvents = [
         endReg: '2026-02-28 23:55',
         bulletin: 'https://o-bash.ru/wp-content/uploads/2026/02/Informatsionnyj-byulleten-02-09.03.2026.pdf',
         res: 'https://rufso.orgeo.ru/event/results/48927',
+        starters: {'2026-03-03': 350, '2026-03-04': 349, '2026-03-06': 347, '2026-03-07': 324, '2026-03-09': 347},
+        finishers: {'2026-03-03': 331, '2026-03-04': 338, '2026-03-06': 334, '2026-03-07': 275, '2026-03-09': 336},
         map: 'lekarevka_2026_winter'
     },
     {
@@ -17003,6 +17483,8 @@ let fsorEvents = [
         coord: [61.656281, 50.782066],
         link: ['https://progoroduhta.ru/novosti-regiona/88367'],
         res: 'https://orgeo.ru/live/#/chr2026sykt',
+        starters: {'2026-03-16': 70, '2026-03-18': 67, '2026-03-20': 61},
+        finishers: {'2026-03-16': 66, '2026-03-18': 66, '2026-03-20': 58},
         photo: [
             'https://vk.com/album-50849337_309262967',
             'https://vk.com/album-58194307_309258716'
@@ -17083,7 +17565,9 @@ let fsorEvents = [
             'https://vk.com/album-169497358_310906047'
         ],
         start: 'RUS_CUP',
-        endReg: '2026-04-20 20:00'
+        endReg: '2026-04-20 20:00',
+        starters: {'2026-04-23': 80, '2026-04-24': 80},
+        finishers: {'2026-04-23': 74, '2026-04-24': 78}
     },
     {
         id: 'MAJOR_20260430_1',
@@ -17099,6 +17583,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2026-04-29 16:00',
         res: 'https://rufso.orgeo.ru/event/results/pervenstvo2026',
+        starters: 794,
+        finishers: 751,
         o_gps: {
             '01': 24886,
             '02': 24899
@@ -17121,6 +17607,8 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
+        starters: 214,
+        finishers: 208,
         photo: [
             'https://vk.com/album-9752432_310905153',
             'https://vk.com/album-9752432_310880126'
@@ -17149,6 +17637,8 @@ let fsorEvents = [
         info: 'М: Алексей Асмолов (Респ. Крым) - 1, Дмитрий Тихонов (Москва) - 2, Артём Попов (Санкт-Петербург) - 2; Ж: Вероника Калинина (Владимирская обл.) - 1, Анастасия Григорьева (Владимирская обл.) - 2, Елизавета Макаренко (Смоленская обл.) - 3.',
         fmt: 'спринт',
         res: 'https://orgeo.ru/live/#/51213/4',
+        starters: 347,
+        finishers: 325,
         start: 'RUS',
         maps: [
             // 'https://t.me/thebestmapmaker/564', // Кросс-спринт 13.05.2026, М и Ж
@@ -17164,6 +17654,8 @@ let fsorEvents = [
         info: 'М: Павел Егоров (Нижегородская обл.) - 1, Артём Попов (Санкт-Петербург) - 2, Владислав Логинов (Санкт-Петербург) - 3; Ж: Елизавета Макаренко (Смоленская обл.) - 1, Вероника Калинина (Владимирская обл.) - 2, Анастасия Григорьева (Владимирская обл.) - 3.',
         fmt: 'спринт, общий старт',
         res: 'https://orgeo.ru/live/#/51213/6',
+        starters: 350,
+        finishers: 298,
         start: 'RUS',
         maps: [
             // 'https://t.me/thebestmapmaker/573', // Кросс-спринт-общий старт 14.05.2026, М и Ж
@@ -17215,6 +17707,8 @@ let fsorEvents = [
         endReg: '2026-05-12 19:40',
         bulletin: 'https://orgeo.ru/files/event/file/49483_669092a4a9.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prdz26',
+        starters: {'2026-05-15': 217, '2026-05-16': 229},
+        finishers: {'2026-05-15': 205, '2026-05-16': 206},
         map: 'dzerzhinsk_zhelnino_1993'
     },
     {
@@ -17267,6 +17761,8 @@ let fsorEvents = [
         coord: [56.329918, 44.009193],
         link: ['https://progorod33.ru/news/131062', 'https://radio1.ru/news/podmoskove/podmoskovnii-sportsmen-vzyal-medali-chempionata-rossii-po-sportivnomu-orientirovaniyu/', 'https://t.me/pahat_nelzya_otdyhat/417'],
         res: 'https://fsono.ru/sorevnovaniya/result-main-module/rezultaty-2026/ChR_N_Novgorod_25-29_06_2026_velo.rar',
+        starters: {'2026-06-25': 184, '2026-06-26': 192},
+        finishers: {'2026-06-25': 168, '2026-06-26': 176},
         photo: [
             'https://vk.com/album-365697_310219746',
             'https://vk.com/album-169497358_311411043'
@@ -17331,6 +17827,8 @@ let fsorEvents = [
         endReg: '2026-07-12 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51099_98eea239a7.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51099',
+        starters: {'2026-07-17': 726, '2026-07-19': 699},
+        finishers: {'2026-07-17': 662, '2026-07-19': 636},
         o_gps: 25626,
         publish: ['https://t.me/thebestmapmaker/629','https://t.me/thebestmapmaker/631','https://t.me/thebestmapmaker/633'],
         map: 'askat_2026'
@@ -17351,6 +17849,8 @@ let fsorEvents = [
         endReg: '2026-08-03 23:55',
         bulletin: 'https://docs.google.com/document/d/1zSwtjFENDBw5GUaidRwT57qX_hHj3vDJPs9Hf-z2Fns/edit?usp=sharing',
         res: 'https://rufso.orgeo.ru/event/results/53849',
+        starters: {'2026-08-07': 1017, '2026-08-08': 1038},
+        finishers: {'2026-08-07': 944, '2026-08-08': 901},
         o_gps: {
             '06': 25713,
             '07-1': 25716,
@@ -17428,6 +17928,8 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/20260903_long_res.pdf',
             'https://orgeo.ru/live/#/53679/2'
         ],
+        starters: 158,
+        finishers: 142,
         orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/hWY2UxL1Cu6XRn4PM_v3jugZ',
         video: [
@@ -17448,6 +17950,8 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/20260904_os_res.pdf',
             'https://orgeo.ru/live/#/53679/3'
         ],
+        starters: 167,
+        finishers: 155,
         orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/bivZAvgLIeVe-8GuM67lJB0c',
         video: [
@@ -17487,6 +17991,8 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/202609_sprint_res.pdf',
             'https://orgeo.ru/live/#/53679/5'
         ],
+        starters: 174,
+        finishers: 167,
         orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/OZaUWHNMkMACC0kDPX2m4rdL',
         video: [
@@ -17508,7 +18014,9 @@ let fsorEvents = [
         orgeo: 53967,
         orgeo_live: true,
         endReg: '2026-08-31 11:30',
-        res: 'https://rufso.orgeo.ru/event/results/53967'
+        res: 'https://rufso.orgeo.ru/event/results/53967',
+        starters: {'2026-09-04': 476, '2026-09-05': 503, '2026-09-06': 244},
+        finishers: {'2026-09-04': 464, '2026-09-05': 451, '2026-09-06': 231}
     },
     {
         id: 'MAJOR_20260909_1',
@@ -17545,7 +18053,9 @@ let fsorEvents = [
         coord: [54.846451, 83.095757],
         start: 'RUS_CUP',
         endReg: '2026-09-14 23:55',
-        bulletin: 'https://orgeo.ru/files/event/file/54315_86453e5dd3.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/54315_86453e5dd3.pdf',
+        starters: {'2026-09-18': 92, '2026-09-19': 90, '2026-09-20': 102},
+        finishers: {'2026-09-18': 86, '2026-09-19': 81, '2026-09-20': 88}
     },
     {
         id: 'MAJOR_20260922_1',
@@ -17671,6 +18181,8 @@ let fsorEvents = [
         endReg: '2026-09-28 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/51588_aa415431f5.pdf',
         res: 'https://rufso.orgeo.ru/event/results/51588',
+        starters: {'2026-10-03': 810, '2026-10-04': 817},
+        finishers: {'2026-10-03': 757, '2026-10-04': 752},
         o_stuff: [8022, 8024]
     },
     {
@@ -17698,7 +18210,9 @@ let fsorEvents = [
         map: ['victory_park_2026_11_05','tamansky_forest_2026','russky_forest_2026','besputskaya_polyana_2026'],
         start: ['RUS_2026','RUS'],
         endReg: '2026-10-26 20:00',
-        bulletin: 'https://www.fso-sk.ru/content/files/01_07112026_Info_Stav_26.pdf'
+        bulletin: 'https://www.fso-sk.ru/content/files/01_07112026_Info_Stav_26.pdf',
+        starters: {'2026-11-01 день 2': 561, '2026-11-01 день 3': 550, '2026-11-02': 533, '2026-11-03': 435},
+        finishers: {'2026-11-01 день 2': 530, '2026-11-01 день 3': 493, '2026-11-02': 506, '2026-11-03': 359}
     },
     {
         id: 'MAJOR_20261210_1',
@@ -17709,6 +18223,8 @@ let fsorEvents = [
         orgeo: 'seminsky2026',
         endReg: '2026-12-07 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        starters: {'2026-12-11': 91, '2026-12-12': 91},
+        finishers: {'2026-12-11': 83, '2026-12-12': 85},
         orgeo_live: true,
         type: 'SKI',
         fmt: 'эстафета 2х, классика, марафон',

@@ -6,6 +6,23 @@
 RewriteEngine On
 SetEnvIf X-Forwarded-Proto https HTTPS=on
 
+# -1) Служебные папки tools/ и prompts/ на сайт не выкладываются (exclude в
+#     .github/workflows/deploy.yml). Если на хостинге остались старые копии,
+#     отдаём 404.
+RewriteRule ^(tools|prompts)(/|$) - [R=404,L]
+
+# -2) Папка data/ (протоколы, профили трасс, POI) — только для страниц сайта.
+#     а) Качалки, скрипты и боты (в т.ч. ИИ-краулеры и SEO-боты), а также
+#        запросы без User-Agent получают 403.
+RewriteCond %{HTTP_USER_AGENT} ^-?$ [OR]
+RewriteCond %{HTTP_USER_AGENT} (wget|curl|libcurl|python|aiohttp|httpx|scrapy|go-http-client|java/|libwww-perl|httrack|webcopier|webzip|teleport|offline\ explorer|sitesucker|webreaper|node-fetch|axios|headlesschrome|phantomjs|bot|crawl|spider|slurp|archiver|gptbot|chatgpt|ccbot|claude|anthropic|bytespider|perplexity|diffbot|meta-external|semrush|ahrefs|petalbot|dataforseo) [NC]
+RewriteRule ^data/ - [F,L]
+#     б) Ссылки на файлы data/ с чужих сайтов (хотлинк) — 403.
+#        Запросы без Referer (открытие адреса вручную) пропускаются.
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^https?://(www\.)?o-maps\.spb\.ru(/|$) [NC]
+RewriteRule ^data/ - [F,L]
+
 # 0) Старая страница ККМ → универсальная страница серии
 RewriteRule ^kkm\.html$ https://o-maps.spb.ru/start-details.html?start=KKM [R=301,L]
 
@@ -52,3 +69,10 @@ RewriteRule ^history/spb\.html$ https://o-maps.spb.ru/history/spb-history.html [
 #    map-info-kkm.html -> map-kkm.html. Параметры адреса (?map=...) сохраняются.
 RewriteRule ^map-info\.html$ https://o-maps.spb.ru/map.html [R=301,L,NE]
 RewriteRule ^map-info-kkm\.html$ https://o-maps.spb.ru/map-kkm.html [R=301,L,NE]
+
+# 6) Файлы data/ не индексировать, даже если робот пришёл по внешней ссылке
+#    (дополняет Disallow: /data/ в robots.txt).
+<IfModule mod_headers.c>
+SetEnvIf Request_URI "^/data/" OMAPS_DATA
+Header set X-Robots-Tag "noindex, nofollow, noarchive" env=OMAPS_DATA
+</IfModule>
