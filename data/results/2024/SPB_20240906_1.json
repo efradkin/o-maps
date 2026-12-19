@@ -5,7 +5,7 @@
 "date":"2024-09-06",
 "name":"ГБОУ СОШ Морская школа",
 "split":[
-{"date":"2024-09-06","local":"orgeo.ru/37666/1_2024-09-06.json","date_from":"orgeo","sha256":"30f3bb56177596bf","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-09-06","local":"orgeo.ru/37666/1_2024-09-06.json","date_from":"orgeo","sha256":"30f3bb56177596bf","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"1","controls":[31,32,33,34,35,36,37,38,39,40,41],"results":[
 {"name":"Воронин Семен","team":"Школа","bib":"31","status":"OK","place":1,"time":618,"splits":[24,78,105,135,54049,86621,86667,86735,86823,86866,86942],"invalid":"время на КП 86942 с больше результата 618 с"},
@@ -50,55 +50,6 @@
 {"name":"Орличенко Дмитрий","team":"Школа","bib":"34","status":"OK","place":13,"time":1616,"splits":[136,194,54235,86830,87089,87252,87365,87649,87709,87910,87960],"invalid":"время на КП 87960 с больше результата 1616 с"},
 {"name":"Корчагин Артем","team":"Школа","bib":"38","status":"OK","place":14,"time":1643,"splits":[35,106,54167,86806,86947,87146,87263,87547,87767,87964,88011],"invalid":"время на КП 88011 с больше результата 1643 с"},
 {"name":"Дмитриев Ратмир","team":"Школа","bib":"37","status":"OK","place":15,"time":1685,"splits":[57,147,54209,86851,86988,87188,87305,87592,87812,88006,88052],"invalid":"время на КП 88052 с больше результата 1685 с"}
-]}
-]}
-],
-"res":[
-{"date":"2024-09-06","local":"orgeo.ru/37666/1_2024-09-06.json","date_from":"orgeo","sha256":"30f3bb56177596bf","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"1","results":[
-{"name":"Воронин Семен","team":"Школа","bib":"31","status":"OK","place":1,"time":618},
-{"name":"Воронин Степан","team":"Школа","bib":"30","status":"OK","place":2,"time":623},
-{"name":"Гарбаренко Федр","team":"Школа","bib":"15","status":"OK","place":3,"time":1349},
-{"name":"Дуеманов Иван","team":"Школа","bib":"23","status":"OK","place":4,"time":1861},
-{"name":"Дедяшин Мирон","team":"Школа","bib":"26","status":"OK","place":5,"time":2170},
-{"name":"Двитриев Ратмир","team":"Школа","bib":"16","status":"MP"},
-{"name":"Корчагин Артём","team":"Школа","bib":"18","status":"MP"},
-{"name":"Присявнюк Роман","team":"Школа","bib":"17","status":"MP"}
-]},
-{"name":"2","results":[
-{"name":"Шарифов Бехзод","team":"Школа","bib":"3","status":"OK","place":1,"time":731},
-{"name":"Воронин Семен","team":"Школа","bib":"4","status":"OK","place":2,"time":740},
-{"name":"Воронин Степан","team":"Школа","bib":"2","status":"OK","place":3,"time":745},
-{"name":"Козин Сергей","team":"Школа","bib":"21","status":"OK","place":4,"time":759},
-{"name":"Иванов Ростислав","team":"Школа","bib":"1","status":"OK","place":5,"time":764},
-{"name":"Анигеев Юрий","team":"Школа","bib":"8","status":"OK","place":6,"time":806},
-{"name":"Хлопотин Павел","team":"Школа","bib":"7","status":"OK","place":7,"time":867},
-{"name":"Орличенко Димитрий","team":"Школа","bib":"10","status":"OK","place":8,"time":947},
-{"name":"Патратий Милана","team":"Школа","bib":"13","status":"OK","place":9,"time":1389},
-{"name":"Латий Лев","team":"Школа","bib":"14","status":"OK","place":10,"time":1420},
-{"name":"Паламарчук Матвей","team":"Школа","bib":"12","status":"OK","place":11,"time":1427},
-{"name":"Байкова Ульяна","team":"Школа","bib":"9","status":"MP"},
-{"name":"Выборнов Тимофей","team":"Школа","bib":"11","status":"MP"},
-{"name":"Ковков Александр","team":"Школа","bib":"6","status":"MP"},
-{"name":"Мех Илья","team":"Школа","bib":"5","status":"MP"}
-]},
-{"name":"3","results":[
-{"name":"Воронин Семён","team":"Школа","bib":"19","status":"OK","place":1,"time":585},
-{"name":"Воронин Степан","team":"Школа","bib":"20","status":"OK","place":2,"time":653},
-{"name":"Козин Сергей","team":"Школа","bib":"29","status":"OK","place":3,"time":769},
-{"name":"Иванов Ростеслав","team":"Школа","bib":"22","status":"OK","place":4,"time":774},
-{"name":"Выборнов Тимофей","team":"Школа","bib":"25","status":"OK","place":5,"time":791},
-{"name":"Шарифов Бехзот","team":"Школа","bib":"24","status":"OK","place":6,"time":904},
-{"name":"Анигеев Юрий","team":"Школа","bib":"27","status":"OK","place":7,"time":945},
-{"name":"Гарбаренко Федор","team":"Школа","bib":"35","status":"OK","place":8,"time":1075},
-{"name":"Мех Илья","team":"Школа","bib":"28","status":"OK","place":9,"time":1255},
-{"name":"Присяжнюк Роман","team":"Школа","bib":"36","status":"OK","place":10,"time":1272},
-{"name":"Бойкова Ульяна","team":"Школа","bib":"32","status":"OK","place":11,"time":1489},
-{"name":"Хлопоцин Павел","team":"Школа","bib":"33","status":"OK","place":12,"time":1514},
-{"name":"Орличенко Дмитрий","team":"Школа","bib":"34","status":"OK","place":13,"time":1616},
-{"name":"Корчагин Артем","team":"Школа","bib":"38","status":"OK","place":14,"time":1643},
-{"name":"Дмитриев Ратмир","team":"Школа","bib":"37","status":"OK","place":15,"time":1685}
 ]}
 ]}
 ]

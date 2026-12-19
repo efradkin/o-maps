@@ -1,0 +1,63 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20241225_1",
+"date":"2024-12-25",
+"name":"Предновогодняя гонка",
+"split":[
+{"date":"2024-12-25","local":"orgeo.ru/39971/1_2024-12-25.json","date_from":"orgeo","sha256":"23814047104099d4","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Девочки 8-10","controls":[32,36,39],"results":[
+{"name":"Абраменко Александра","team":"ЮЗАО-TEAM","bib":"505","status":"OK","place":1,"time":2564,"splits":[175,1840,2177]},
+{"name":"Перепелкина Полина","team":"ЮЗАО-TEAM","bib":"520","status":"OK","place":2,"time":4178,"splits":[331,2882,3529]},
+{"name":"Агашкова Полина","team":"ЮЗАО-TEAM","bib":"506","status":"OK","place":3,"time":4359,"splits":[414,2967,3629]},
+{"name":"Комаревская Ирина","team":"ЮЗАО-TEAM","bib":"514","status":"OK","place":4,"time":65896,"splits":[63509,65163,65513]},
+{"name":"_Резерв","bib":"534","status":"DNS"},
+{"name":"Шамузова София","team":"ЮЗАО-TEAM","bib":"532","status":"MP","punches":[[32,778]]}
+]},
+{"name":"Девочки 10-12","controls":[32,36,37,38],"results":[
+{"name":"Титова Виктория","team":"ЮЗАО-TEAM","bib":"528","status":"OK","place":1,"time":2770,"splits":[167,1473,1885,2309]},
+{"name":"Манюхина Виктория","team":"ЮЗАО-TEAM","bib":"517","status":"OK","place":2,"time":2785,"splits":[167,1536,1888,2312]},
+{"name":"_Резерв","bib":"536","status":"DNS"}
+]},
+{"name":"Девочки 12+","controls":[32,34,35,36,37,38],"results":[
+{"name":"Хромова Валентина","team":"ЮЗАО-TEAM","bib":"531","status":"OK","place":1,"time":1996,"splits":[75,589,1100,1415,1569,1753]},
+{"name":"Билас Таисия","team":"ЮЗАО-TEAM","bib":"507","status":"OK","place":2,"time":3764,"splits":[118,864,2003,2549,2818,3156]},
+{"name":"Репенко Диана","bib":"522","status":"NC","time":1912,"splits":[71,578,1008,1367,1545,1707]},
+{"name":"_Резерв","bib":"538","status":"DNS"},
+{"name":"Вевер Александра","team":"ЮЗАО-TEAM","bib":"509","status":"MP","punches":[[32,160],[34,903]]}
+]},
+{"name":"Мальчики 8-10","controls":[32,36,39],"results":[
+{"name":"Воропаев Егор","team":"ЮЗАО-TEAM","bib":"510","status":"OK","place":1,"time":2547,"splits":[185,1785,2111]},
+{"name":"Рюмин Федор","team":"ЮЗАО-TEAM","bib":"524","status":"OK","place":2,"time":4236,"splits":[389,2946,3638]},
+{"name":"Хрипченко Матвей","team":"ЮЗАО-TEAM","bib":"530","status":"OK","place":3,"time":4325,"splits":[382,2936,3609]},
+{"name":"Ступак Тимофей","team":"ЮЗАО-TEAM","bib":"527","status":"OK","place":4,"time":4371,"splits":[277,2978,3646]},
+{"name":"_Резерв","bib":"535","status":"DNS"}
+]},
+{"name":"Мальчики 10-12","controls":[32,36,37,38],"results":[
+{"name":"Сизой Семен","team":"ЮЗАО-TEAM","bib":"526","status":"OK","place":1,"time":1724,"splits":[108,909,1180,1441]},
+{"name":"Сизой Савва","team":"ЮЗАО-TEAM","bib":"525","status":"OK","place":2,"time":2295,"splits":[143,1120,1456,1931]},
+{"name":"Горбонос Артем","team":"ЮЗАО-TEAM","bib":"511","status":"OK","place":3,"time":2706,"splits":[115,1102,1415,1935]},
+{"name":"_Резерв","bib":"537","status":"DNS"},
+{"name":"Капустин Николай","team":"ЮЗАО-TEAM","bib":"513","status":"MP","punches":[[32,105]]},
+{"name":"Лобачев Александр","team":"ЮЗАО-TEAM","bib":"515","status":"MP","punches":[[32,161],[36,1268]]},
+{"name":"Лукьяненко Даниил","team":"ЮЗАО-TEAM","bib":"516","status":"MP","punches":[[32,362]]},
+{"name":"Михайлин Никита","team":"ЮЗАО-TEAM","bib":"518","status":"MP","punches":[[32,188]]},
+{"name":"Нестеров Данила","team":"ЮЗАО-TEAM","bib":"519","status":"MP","punches":[[32,142],[36,1242]]},
+{"name":"Петухов Федор","team":"ЮЗАО-TEAM","bib":"521","status":"MP","punches":[[32,165],[36,1260]]},
+{"name":"Туницкий Ян","team":"ЮЗАО-TEAM","bib":"529","status":"MP","punches":[[32,367],[36,2104]]}
+]},
+{"name":"Мальчики 12+","controls":[32,34,35,36,37,38],"results":[
+{"name":"Ефетов Миша","team":"Lamp Team","bib":"512","status":"OK","place":1,"time":1981,"splits":[57,559,1089,1404,1557,1742]},
+{"name":"Рубени Мирон","team":"Lamp Team","bib":"523","status":"OK","place":2,"time":1983,"splits":[59,558,1089,1405,1558,1744]},
+{"name":"Боллоев Андрей","team":"ЮЗАО-TEAM","bib":"508","status":"OK","place":3,"time":3799,"splits":[152,890,2036,2587,2846,3175]},
+{"name":"_Резерв","bib":"539","status":"DNS"},
+{"name":"Пичугин Илья","year":2005,"team":"ЮЗАО-TEAM","bib":"540","status":"DNS"},
+{"name":"Рубени Мирон","year":2010,"team":"Lamp Team","bib":"541","status":"DNS"},
+{"name":"Трифонов Михаил","year":2005,"team":"ЮЗАО-TEAM","bib":"542","status":"DNS"},
+{"name":"Шведков Борис","team":"ЮЗАО-TEAM","bib":"533","status":"DNS"},
+{"name":"Шведков Борис","year":2012,"team":"ЮЗАО-TEAM","bib":"543","status":"DNS"}
+]}
+]}
+]
+}

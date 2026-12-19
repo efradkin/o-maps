@@ -5,7 +5,7 @@
 "date":"2024-11-23",
 "name":"Кубок турклуба \"Ассоль\". Перевенство Киришского муниципального района по спортивному ориентированию",
 "split":[
-{"date":"2024-11-23","local":"orgeo.ru/38950/2_2024-11-23.json","date_from":"orgeo","sha256":"b2280382d49e0c04","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-11-23","local":"orgeo.ru/38950/2_2024-11-23.json","date_from":"orgeo","sha256":"b2280382d49e0c04","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"OPEN","controls":[33,45,46,100],"results":[
 {"name":"Суница Артём","year":2018,"team":"Киришский р-н","bib":"52","status":"OK","place":1,"time":3610,"splits":[372,1420,3380,3598]}
@@ -107,118 +107,6 @@
 {"name":"Григорьев Андрей","year":1987,"team":"Киришский р-н","bib":"46","status":"OK","place":1,"time":1810,"splits":[296,841,867,1530,1549,1635,1805]},
 {"name":"Мурашев Степан","year":2006,"team":"Ассоль - О","bib":"15","status":"OK","place":2,"time":1957,"splits":[267,981,1006,1674,1693,1776,1952]},
 {"name":"Паршин Виктор","year":1987,"team":"Кинеф-Кириши","bib":"37","status":"OK","place":3,"time":2711,"splits":[411,1241,1273,2285,2314,2435,2703]},
-{"name":"Борин Андрей","year":1988,"team":"Киришский р-н","bib":"44","status":"DNS"},
-{"name":"Ефимов Даниил","year":2004,"team":"Ассоль - О","bib":"7","status":"DNS"},
-{"name":"Иванов Артём","year":2005,"team":"Ассоль - О","bib":"8","status":"DNS"}
-]},
-{"name":"Ж17","results":[
-{"name":"Щёлокова Варвара","year":2008,"team":"Мисоги","bib":"74","status":"DNS"}
-]}
-]}
-],
-"res":[
-{"date":"2024-11-23","local":"orgeo.ru/38950/2_2024-11-23.json","date_from":"orgeo","sha256":"b2280382d49e0c04","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"OPEN","results":[
-{"name":"Суница Артём","year":2018,"team":"Киришский р-н","bib":"52","status":"OK","place":1,"time":3610}
-]},
-{"name":"Ж10","results":[
-{"name":"Игнатьева София","year":2015,"team":"Киришский р-н","bib":"48","status":"OK","place":1,"time":1237},
-{"name":"Клюева Алиса","year":2014,"team":"ДДЮТ","bib":"30","status":"OK","place":2,"time":1265},
-{"name":"Чернышова Виктория","year":2017,"team":"Виктория","bib":"23","status":"OK","place":3,"time":1285},
-{"name":"Цветкова Валерия","year":2015,"team":"Мисоги","bib":"72","status":"OK","place":4,"time":2000},
-{"name":"Трифанова Софья","year":2017,"team":"Кинеф-Кириши","bib":"40","status":"OK","place":5,"time":2020},
-{"name":"Паршина Арина","year":2014,"team":"Кинеф-Кириши","bib":"39","status":"OK","place":6,"time":2325},
-{"name":"Демидова Мария","year":2015,"team":"Мисоги","bib":"59","status":"OK","place":7,"time":2910},
-{"name":"Суница Анастасия","year":2014,"team":"Киришский р-н","bib":"51","status":"OK","place":8,"time":3247},
-{"name":"Бурова Диана","year":2014,"team":"Ассоль - О","bib":"4","status":"MP"},
-{"name":"Иванова Елизавета","year":2014,"team":"Ассоль - О","bib":"9","status":"MP"},
-{"name":"Клюева Лидия","year":2017,"team":"ДДЮТ","bib":"29","status":"DNS"}
-]},
-{"name":"Ж12","results":[
-{"name":"Красовская Маргарита","year":2012,"team":"Киришский р-н","bib":"49","status":"OK","place":1,"time":1431},
-{"name":"Богачёва Дарья","year":2012,"team":"Киришский р-н","bib":"43","status":"OK","place":2,"time":1436},
-{"name":"Савина Милена","year":2012,"team":"Мисоги","bib":"69","status":"OK","place":3,"time":1544},
-{"name":"Андрейцева Диана","year":2013,"team":"Киришский р-н","bib":"42","status":"OK","place":4,"time":2922},
-{"name":"Шилова Елизавета","year":2013,"team":"Кинеф-Кириши","bib":"41","status":"DNS"}
-]},
-{"name":"Ж14","results":[
-{"name":"Завитаева Анастасия","year":2010,"team":"ДДЮТ","bib":"28","status":"OK","place":1,"time":1645},
-{"name":"Либерт Александра","year":2011,"team":"Мисоги","bib":"65","status":"OK","place":2,"time":1680},
-{"name":"Дряхлова Анастасия","year":2010,"team":"Мисоги","bib":"61","status":"OK","place":3,"time":1777},
-{"name":"Чернова Ксения","year":2011,"team":"Киришский р-н","bib":"112","status":"OK","place":4,"time":2666}
-]},
-{"name":"Ж40","results":[
-{"name":"Суница Юлия","year":1982,"team":"Киришский р-н","bib":"50","status":"OK","place":1,"time":3226}
-]},
-{"name":"Женщины","results":[
-{"name":"Дробот Вера","year":1997,"team":"Мисоги","bib":"60","status":"OK","place":1,"time":2101},
-{"name":"Чернова Галина","year":1986,"team":"Киришский р-н","bib":"54","status":"OK","place":2,"time":2158},
-{"name":"Караваева Анастасия","year":2006,"team":"Ассоль - Т (Г)","bib":"17","status":"OK","place":3,"time":2262},
-{"name":"Паршина Анастасия","year":2001,"team":"Кинеф-Кириши","bib":"38","status":"OK","place":4,"time":2344},
-{"name":"Чернышова Валерия","year":1986,"team":"Виктория","bib":"22","status":"DNS"}
-]},
-{"name":"М10","results":[
-{"name":"Красников Илья","year":2014,"team":"Ассоль - О","bib":"10","status":"OK","place":1,"time":1001},
-{"name":"Шишин Иван","year":2015,"team":"Киришский р-н","bib":"55","status":"OK","place":2,"time":1056},
-{"name":"Божинский Фёдор","year":2014,"team":"Ассоль - О","bib":"108","status":"OK","place":3,"time":1224},
-{"name":"Панин Артем","year":2015,"team":"ДДЮТ","bib":"33","status":"OK","place":4,"time":1246},
-{"name":"Васильев Илья","year":2016,"team":"Киришский р-н","bib":"45","status":"OK","place":5,"time":1291},
-{"name":"Гусев Мартин","year":2014,"team":"ДДЮТ","bib":"26","status":"OK","place":6,"time":1454},
-{"name":"Григорьев Арсений","year":2015,"team":"Киришский р-н","bib":"47","status":"OK","place":7,"time":1464},
-{"name":"Чернов Михаил","year":2015,"team":"Киришский р-н","bib":"53","status":"OK","place":8,"time":1543},
-{"name":"Кузьмий Андрей","year":2014,"team":"ДДЮТ","bib":"32","status":"OK","place":9,"time":1603},
-{"name":"Савин Александр","year":2014,"team":"Мисоги","bib":"68","status":"OK","place":10,"time":1666},
-{"name":"Иванов Константин","year":2014,"team":"Мисоги","bib":"63","status":"OK","place":11,"time":1816},
-{"name":"Савин Олег","year":2016,"team":"Мисоги","bib":"67","status":"OK","place":12,"time":1898},
-{"name":"Безбородов Семен","year":2015,"team":"ДДЮТ","bib":"24","status":"MP"},
-{"name":"Куренков Савелий","year":2014,"team":"Ассоль - О","bib":"118","status":"MP"},
-{"name":"Лесаков Дмитрий","year":2016,"team":"Ассоль - О","bib":"13","status":"MP"},
-{"name":"Петров Вадим","year":2017,"team":"Мисоги","bib":"66","status":"DNS"},
-{"name":"Усольцев Александр","year":2015,"team":"Ассоль - Т (Ш)","bib":"20","status":"MP"}
-]},
-{"name":"М12","results":[
-{"name":"Бакшеев Иван","year":2013,"team":"Ассоль - О","bib":"3","status":"OK","place":1,"time":1734},
-{"name":"Шапочкин Павел","year":2013,"team":"ДДЮТ","bib":"36","status":"OK","place":2,"time":2810},
-{"name":"Демидов Александр","year":2013,"team":"Мисоги","bib":"58","status":"OK","place":3,"time":3302},
-{"name":"Фролов Егор","year":2012,"team":"Мисоги","bib":"71","status":"MP"}
-]},
-{"name":"М14","results":[
-{"name":"Клюев Семён","year":2011,"team":"Ассоль - Т (Ш)","bib":"19","status":"OK","place":1,"time":1571},
-{"name":"Муравьёв Лев","year":2011,"team":"Ассоль - О","bib":"14","status":"OK","place":2,"time":1828},
-{"name":"Кудрявцев Даниил","year":2011,"team":"Ассоль - О","bib":"12","status":"OK","place":3,"time":1961},
-{"name":"Кисель Радован","year":2011,"team":"Мисоги","bib":"64","status":"OK","place":4,"time":1975},
-{"name":"Комиссаров Егор","year":2010,"team":"ДДЮТ","bib":"31","status":"OK","place":5,"time":2151},
-{"name":"Воробьёв Денис","year":2011,"team":"Ассоль - О","bib":"5","status":"OK","place":6,"time":2336},
-{"name":"Бодров Даниил","year":2011,"team":"ДДЮТ","bib":"25","status":"OK","place":7,"time":2897},
-{"name":"Таштимиров Станислав","year":2011,"team":"ДДЮТ","bib":"34","status":"OK","place":8,"time":3200},
-{"name":"Трушин Николай","year":2011,"team":"Мисоги","bib":"70","status":"OK","place":9,"time":3686},
-{"name":"Ежов Иван","year":2011,"team":"ДДЮТ","bib":"27","status":"OK","place":10,"time":3847},
-{"name":"Ильенко Никита","year":2010,"team":"Ассоль - Т (Ш)","bib":"105","status":"OK","place":11,"time":4324},
-{"name":"Зозуля Александр","year":2011,"team":"Мисоги","bib":"62","status":"DNS"},
-{"name":"Никаноров Никита","year":2011,"team":"Ассоль - О","bib":"16","status":"MP"},
-{"name":"Холов Тимофей","year":2011,"team":"ДДЮТ","bib":"35","status":"MP"}
-]},
-{"name":"М17","results":[
-{"name":"Дюжев Даниил","year":2007,"team":"Ассоль - О","bib":"6","status":"OK","place":1,"time":1626},
-{"name":"Красовский Матвей","year":2009,"team":"Ассоль - О","bib":"11","status":"OK","place":2,"time":1793},
-{"name":"Чернышов Степан","year":2007,"team":"Мисоги","bib":"73","status":"OK","place":3,"time":1837},
-{"name":"Бачин Никита","year":2007,"team":"Ассоль - Т (Ш)","bib":"18","status":"OK","place":4,"time":1984},
-{"name":"Юркин Фёдор","year":2008,"team":"Киришский р-н","bib":"57","status":"OK","place":5,"time":2632},
-{"name":"Бакшеев Сергей","year":2009,"team":"Ассоль - О","bib":"2","status":"DNS"}
-]},
-{"name":"М40","results":[
-{"name":"Юркин Андрей","year":1983,"team":"Киришский р-н","bib":"56","status":"OK","place":1,"time":2690},
-{"name":"Бородулин Максим","year":1983,"team":"TriKirishi","bib":"1","status":"DNS"},
-{"name":"Чернышов Андрей","year":1981,"team":"Виктория","bib":"21","status":"MP"}
-]},
-{"name":"М50","results":[
-{"name":"Андронов Игорь","year":1966,"team":"Киришский р-н","bib":"117","status":"OK","place":1,"time":2636}
-]},
-{"name":"Мужчины","results":[
-{"name":"Григорьев Андрей","year":1987,"team":"Киришский р-н","bib":"46","status":"OK","place":1,"time":1810},
-{"name":"Мурашев Степан","year":2006,"team":"Ассоль - О","bib":"15","status":"OK","place":2,"time":1957},
-{"name":"Паршин Виктор","year":1987,"team":"Кинеф-Кириши","bib":"37","status":"OK","place":3,"time":2711},
 {"name":"Борин Андрей","year":1988,"team":"Киришский р-н","bib":"44","status":"DNS"},
 {"name":"Ефимов Даниил","year":2004,"team":"Ассоль - О","bib":"7","status":"DNS"},
 {"name":"Иванов Артём","year":2005,"team":"Ассоль - О","bib":"8","status":"DNS"}

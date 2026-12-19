@@ -5,7 +5,7 @@
 "date":"2024-05-05",
 "name":"Тренировочный старт",
 "split":[
-{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240905/240505_SPLIT.htm","local":"o-site.spb.ru/_races/240905/240505_SPLIT.htm","date_from":"запись","sha256":"d85b93bae7871254","parser":"sfr","converter":3,"software":"SFR","title":"Тренировочный старт. Кросс - классика (0830021811Я), 05.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240905/240505_SPLIT.htm","local":"o-site.spb.ru/_races/240905/240505_SPLIT.htm","date_from":"запись","sha256":"d85b93bae7871254","parser":"sfr","converter":4,"software":"SFR","title":"Тренировочный старт. Кросс - классика (0830021811Я), 05.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,32,33,34,36,37,38,39,42,41,40,45,44,47,100],"results":[
 {"name":"ТИХОНОВ НИКОЛАЙ","year":1995,"team":"ВКА им. А.Ф.Можайского","bib":"111","rank":"мс","status":"OK","place":1,"time":1784,"splits":[104,175,307,364,489,580,661,874,1175,1282,1406,1550,1654,1724,1775]},
@@ -134,7 +134,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240905/240505_RES.htm","local":"o-site.spb.ru/_races/240905/240505_RES.htm","date_from":"запись","sha256":"55a3a6c94a485ef1","parser":"sfr","converter":3,"software":"SFR","title":"Тренировочный старт. Кросс - классика (0830021811Я), 05.05.2024. Протокол результатов.",
+{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240905/240505_RES.htm","local":"o-site.spb.ru/_races/240905/240505_RES.htm","date_from":"запись","sha256":"55a3a6c94a485ef1","parser":"sfr","converter":4,"software":"SFR","title":"Тренировочный старт. Кросс - классика (0830021811Я), 05.05.2024. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"ТИХОНОВ НИКОЛАЙ","year":1995,"team":"ВКА им. А.Ф.Можайского","bib":"111","rank":"мс","status":"OK","place":1,"time":1784},

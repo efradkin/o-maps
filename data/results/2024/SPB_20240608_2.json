@@ -6,7 +6,7 @@
 "endDate":"2024-06-09",
 "name":"Летний турслет ООО \"КИНЕФ\" - 2024",
 "split":[
-{"date":"2024-06-08","race":"день 1","local":"orgeo.ru/36210/1_2024-06-08.json","date_from":"orgeo","sha256":"f2eac93a0eaa6f14","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-06-08","race":"день 1","local":"orgeo.ru/36210/1_2024-06-08.json","date_from":"orgeo","sha256":"f2eac93a0eaa6f14","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"1_группа_ВС","controls":[87],"results":[
 {"name":"Цех 1+48","bib":"9","status":"OK","place":1,"time":118,"splits":[75]},
@@ -28,7 +28,7 @@
 {"name":"Цех 4+8","bib":"12","status":"OK","place":8,"time":171,"splits":[120]}
 ]}
 ]},
-{"date":"2024-06-08","race":"день 2","local":"orgeo.ru/36210/2_2024-06-08.json","date_from":"orgeo","sha256":"9ed6e335a2fc30da","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-06-08","race":"день 2","local":"orgeo.ru/36210/2_2024-06-08.json","date_from":"orgeo","sha256":"9ed6e335a2fc30da","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"1_Группа_ТТ","controls":[71,72,74,75,77,78,46,47,81,82,48,84,85,49,31,32,34,35,37,38],"results":[
 {"name":"Цех 33+58+59","bib":"101","status":"OK","place":1,"time":3777,"splits":[51,169,188,245,317,383,574,896,1952,2018,2126,2444,2486,2776,2962,3204,3343,3442,3500,3712]},
@@ -52,56 +52,6 @@
 {"name":"Женщины_СМ","controls":[71,72,71,34,35,43,44,37,38],"results":[
 {"name":"Чернова Галина","team":"Цех 33+58+59","bib":"201","status":"OK","place":1,"time":753,"splits":[52,91,128,292,327,433,486,590,662]},
 {"name":"Махина Диана","team":"ТК Ассоль","bib":"202","status":"OK","place":2,"time":773,"splits":[51,84,121,312,361,490,523,630,704]}
-]}
-]}
-],
-"res":[
-{"date":"2024-06-08","race":"день 1","local":"orgeo.ru/36210/1_2024-06-08.json","date_from":"orgeo","sha256":"f2eac93a0eaa6f14","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"1_группа_ВС","results":[
-{"name":"Цех 1+48","bib":"9","status":"OK","place":1,"time":118},
-{"name":"Цех 16+25","bib":"11","status":"OK","place":2,"time":121},
-{"name":"Цех 15+44","bib":"10","status":"OK","place":2,"time":121},
-{"name":"ПСС-11","bib":"3","status":"OK","place":4,"time":131},
-{"name":"Цех 33+58+59","bib":"4","status":"OK","place":5,"time":141},
-{"name":"Цех 12+27+45","bib":"5","status":"OK","place":6,"time":152},
-{"name":"Цех 3+46+47","bib":"2","status":"OK","place":7,"time":240}
-]},
-{"name":"2_группа_ВС","results":[
-{"name":"Цех 35","bib":"6","status":"OK","place":1,"time":106},
-{"name":"Цех 17+18","bib":"13","status":"OK","place":2,"time":111},
-{"name":"Цех 41-43+36","bib":"14","status":"OK","place":3,"time":121},
-{"name":"Цех 50+13","bib":"15","status":"OK","place":4,"time":132},
-{"name":"Цех 7","bib":"8","status":"OK","place":5,"time":135},
-{"name":"Цех 21+34","bib":"7","status":"OK","place":6,"time":151},
-{"name":"Цех 11+38","bib":"1","status":"OK","place":7,"time":165},
-{"name":"Цех 4+8","bib":"12","status":"OK","place":8,"time":171}
-]}
-]},
-{"date":"2024-06-08","race":"день 2","local":"orgeo.ru/36210/2_2024-06-08.json","date_from":"orgeo","sha256":"9ed6e335a2fc30da","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"1_Группа_ТТ","results":[
-{"name":"Цех 33+58+59","bib":"101","status":"OK","place":1,"time":3777},
-{"name":"Цех 15+44","bib":"103","status":"OK","place":2,"time":3806},
-{"name":"ПСС-11","bib":"107","status":"OK","place":3,"time":4217},
-{"name":"Цех 1+48","bib":"109","status":"OK","place":4,"time":4468},
-{"name":"Цех 3+46+47","bib":"105","status":"OK","place":5,"time":5125},
-{"name":"Цех 16+25","bib":"111","status":"OK","place":6,"time":6805},
-{"name":"Цех 12+27+45","bib":"113","status":"OK","place":7,"time":7641}
-]},
-{"name":"2_Группа_ТТ","results":[
-{"name":"Цех 41-43+36","bib":"106","status":"OK","place":1,"time":3376},
-{"name":"Цех 17+18","bib":"104","status":"OK","place":2,"time":3670},
-{"name":"Цех 35","bib":"102","status":"OK","place":3,"time":3699},
-{"name":"Цех 4+8","bib":"108","status":"OK","place":4,"time":4220},
-{"name":"Цех 21+34","bib":"114","status":"OK","place":5,"time":4715},
-{"name":"Цех 11+38","bib":"110","status":"OK","place":6,"time":5935},
-{"name":"Цех 7","bib":"112","status":"OK","place":7,"time":6270},
-{"name":"Цех 50+13","bib":"115","status":"OK","place":8,"time":6395}
-]},
-{"name":"Женщины_СМ","results":[
-{"name":"Чернова Галина","team":"Цех 33+58+59","bib":"201","status":"OK","place":1,"time":753},
-{"name":"Махина Диана","team":"ТК Ассоль","bib":"202","status":"OK","place":2,"time":773}
 ]}
 ]}
 ]

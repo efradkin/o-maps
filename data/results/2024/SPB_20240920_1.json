@@ -5,7 +5,7 @@
 "date":"2024-09-20",
 "name":"Золотая осень",
 "split":[
-{"date":"2024-09-20","source":"https://o-site.spb.ru/_races/240920_zo/240920_split.htm","local":"o-site.spb.ru/_races/240920_zo/240920_split.htm","date_from":"запись","sha256":"04141217219ce05c","parser":"sfr","converter":3,"software":"SFR","title":"240920 Золотая осень. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М-10 Ж-10 М-12 Ж-12 М-14 Ж-14 М-16 Ж-16 М-18 Ж-18 Open М-10",
+{"date":"2024-09-20","source":"https://o-site.spb.ru/_races/240920_zo/240920_split.htm","local":"o-site.spb.ru/_races/240920_zo/240920_split.htm","date_from":"запись","sha256":"04141217219ce05c","parser":"sfr","converter":4,"software":"SFR","title":"240920 Золотая осень. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М-10 Ж-10 М-12 Ж-12 М-14 Ж-14 М-16 Ж-16 М-18 Ж-18 Open М-10",
 "classes":[
 {"name":"М-10","controls":[71,76,78,83,84,85,100],"results":[
 {"name":"Малышев Гордей","year":2014,"team":"Ижора ДТДиМ","bib":"219","status":"OK","place":1,"time":500,"splits":[96,195,247,333,412,448,494]},

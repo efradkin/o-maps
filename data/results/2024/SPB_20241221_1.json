@@ -5,7 +5,7 @@
 "date":"2024-12-21",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2024-12-21","source":"https://o-site.spb.ru/_races/moroz_2024/241221_res.htm","local":"o-site.spb.ru/_races/moroz_2024/241221_res.htm","date_from":"запись","sha256":"612b18d4dd3020de","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж40 Ж50 Ж60 Ж70 М10 М12 М14 М16 М18 М21 М40 М50 М60 М70 Фитнес ДТР",
+{"date":"2024-12-21","source":"https://o-site.spb.ru/_races/moroz_2024/241221_res.htm","local":"o-site.spb.ru/_races/moroz_2024/241221_res.htm","date_from":"запись","sha256":"612b18d4dd3020de","parser":"sfr","converter":4,"software":"SFR","title":"Приз Деда Мороза. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж40 Ж50 Ж60 Ж70 М10 М12 М14 М16 М18 М21 М40 М50 М60 М70 Фитнес ДТР",
 "classes":[
 {"name":"ДТР","controls":[31,37,45,33,34,35,59,36,100],"results":[
 {"name":"Ранфиусов Макар","year":2015,"team":"Полярная Звезда ЦС Приморско","bib":"285","rank":"3ю","status":"OK","place":1,"time":1724,"splits":[175,258,418,560,772,840,1014,1236,1700]},

@@ -5,7 +5,7 @@
 "date":"2024-07-28",
 "name":"Перспектива",
 "split":[
-{"date":"2024-07-28","source":"https://o-site.spb.ru/_races/240728_p/240728_split.htm","local":"o-site.spb.ru/_races/240728_p/240728_split.htm","date_from":"запись","sha256":"0f70bcb62456874d","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 15:02:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2024-07-28","source":"https://o-site.spb.ru/_races/240728_p/240728_split.htm","local":"o-site.spb.ru/_races/240728_p/240728_split.htm","date_from":"запись","sha256":"0f70bcb62456874d","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. , 15:02:25 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[44,32,37,36,40,34,35,42,43,47,46,39,41,49,48],"results":[
 {"name":"Марков Алексей","year":1987,"team":"Метрополитен","bib":"121","status":"OK","place":1,"time":3561,"splits":[292,474,875,986,1152,1211,1330,1595,1833,2447,2884,2989,3166,3450,3546]},

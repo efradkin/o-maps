@@ -5,7 +5,7 @@
 "date":"2024-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2024-11-04","source":"https://o-site.spb.ru/_races/241104_OM/Split1_OM_241104.htm","local":"o-site.spb.ru/_races/241104_OM/Split1_OM_241104.htm","date_from":"запись","sha256":"9e194156bcfb5f66","parser":"sfr","converter":3,"software":"SFR","title":"Осенний марафон. Кросс - лонг (0830031811Я), 04.11.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-11-04","source":"https://o-site.spb.ru/_races/241104_OM/Split1_OM_241104.htm","local":"o-site.spb.ru/_races/241104_OM/Split1_OM_241104.htm","date_from":"запись","sha256":"9e194156bcfb5f66","parser":"sfr","converter":4,"software":"SFR","title":"Осенний марафон. Кросс - лонг (0830031811Я), 04.11.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[44,72,79,80,78,76,75,100],"results":[
 {"name":"ШИНКАРЕНКО ТАРИСЛАВА","year":2014,"team":"НОРДВЕСТ_Шинкаренко","bib":"422","status":"OK","place":1,"time":1086,"splits":[151,252,380,443,601,765,917,1100],"invalid":"время на КП 1100 с больше результата 1086 с"},

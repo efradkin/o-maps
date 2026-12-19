@@ -5,7 +5,7 @@
 "date":"2024-05-05",
 "name":"Кубок белых ночей, 9 этап",
 "split":[
-{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240505_wn/240505_split_WN_corr.htm","local":"o-site.spb.ru/_races/240505_wn/240505_split_WN_corr.htm","date_from":"запись","sha256":"cec0a67e1a9344ae","parser":"sfr","converter":3,"software":"SFR","title":"этап 9 кубка Белых ночей. кросс-классика, 05.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240505_wn/240505_split_WN_corr.htm","local":"o-site.spb.ru/_races/240505_wn/240505_split_WN_corr.htm","date_from":"запись","sha256":"cec0a67e1a9344ae","parser":"sfr","converter":4,"software":"SFR","title":"этап 9 кубка Белых ночей. кросс-классика, 05.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,36,33,35,37,38,39,40,41,42,43,44,45,46,47,48,34,49,50,100],"results":[
 {"name":"Цветков Дмитрий","team":"Белые Ночи","bib":"228","status":"OK","place":1,"time":2551,"splits":[83,124,255,378,658,767,932,1064,1147,1231,1395,1486,1618,1712,1861,1967,2169,2369,2459,2524]},
@@ -144,7 +144,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240505_wn/240505_res_WN_corr.htm","local":"o-site.spb.ru/_races/240505_wn/240505_res_WN_corr.htm","date_from":"запись","sha256":"753b9ed823102902","parser":"sfr","converter":3,"software":"SFR","title":"этап 9 кубка Белых ночей. кросс-классика, 05.05.2024. Протокол результатов.",
+{"date":"2024-05-05","source":"https://o-site.spb.ru/_races/240505_wn/240505_res_WN_corr.htm","local":"o-site.spb.ru/_races/240505_wn/240505_res_WN_corr.htm","date_from":"запись","sha256":"753b9ed823102902","parser":"sfr","converter":4,"software":"SFR","title":"этап 9 кубка Белых ночей. кросс-классика, 05.05.2024. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"Цветков Дмитрий","team":"Белые Ночи","bib":"228","status":"OK","place":1,"time":2551},

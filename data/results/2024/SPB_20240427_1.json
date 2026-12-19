@@ -5,7 +5,7 @@
 "date":"2024-04-27",
 "name":"Перспектива - Кавголово",
 "split":[
-{"date":"2024-04-27","source":"https://o-site.spb.ru/_races/240427_d/240427_split.htm","local":"o-site.spb.ru/_races/240427_d/240427_split.htm","date_from":"запись","sha256":"d3467a113486d4d5","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. кросс-классика, 13:21:15 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2024-04-27","source":"https://o-site.spb.ru/_races/240427_d/240427_split.htm","local":"o-site.spb.ru/_races/240427_d/240427_split.htm","date_from":"запись","sha256":"d3467a113486d4d5","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. кросс-классика, 13:21:15 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[37,36,47,41,44,43,34,37,38,35,46,39,40,41,48,42,32,31,33],"results":[
 {"name":"Коркунов Антон","bib":"156","status":"OK","place":1,"time":2807,"splits":[186,246,606,672,774,861,1179,1381,1494,1633,1864,2034,2052,2256,2297,2430,2502,2560,2670]},
@@ -86,7 +86,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-04-27","source":"https://o-site.spb.ru/_races/240427_d/240427_res.htm","local":"o-site.spb.ru/_races/240427_d/240427_res.htm","date_from":"запись","sha256":"8b252515df374901","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. кросс-классика, 13:21:15 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2024-04-27","source":"https://o-site.spb.ru/_races/240427_d/240427_res.htm","local":"o-site.spb.ru/_races/240427_d/240427_res.htm","date_from":"запись","sha256":"8b252515df374901","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. кросс-классика, 13:21:15 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","results":[
 {"name":"Коркунов Антон","bib":"156","status":"OK","place":1,"time":2807},

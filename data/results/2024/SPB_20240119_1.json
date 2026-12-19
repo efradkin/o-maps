@@ -6,7 +6,7 @@
 "endDate":"2024-01-21",
 "name":"Чемпионат и первенство ЛО, Будогощь",
 "split":[
-{"date":"2024-01-21","local":"orgeo.ru/32362/6_2024-01-21.json","date_from":"orgeo","sha256":"f8853b16508b044f","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-01-21","local":"orgeo.ru/32362/6_2024-01-21.json","date_from":"orgeo","sha256":"f8853b16508b044f","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж40","controls":[31,32,73,74,78,39,40,81,82],"results":[
 {"name":"Иванова Анна","team":"Санкт-Петербург","bib":"112","status":"OK","place":1,"time":1462,"splits":[76,155,471,682,917,1024,1149,1294,1379]},

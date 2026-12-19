@@ -5,7 +5,7 @@
 "date":"2024-04-14",
 "name":"Весенний кубок",
 "split":[
-{"date":"2024-04-14","local":"orgeo.ru/34514/2_2024-04-14.json","date_from":"orgeo","sha256":"2baadddb2d27758f","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-04-14","local":"orgeo.ru/34514/2_2024-04-14.json","date_from":"orgeo","sha256":"2baadddb2d27758f","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"OPEN","controls":[36,38,43,44,45,46,42,40,34,50,71,77,74,100],"results":[
 {"name":"Бессингер Анатолий","team":"Цех №48","bib":"70","status":"OK","place":1,"time":2730,"splits":[79,269,726,915,1009,1141,1334,1521,1948,2164,2251,2414,2598,2719]},
@@ -119,124 +119,6 @@
 {"name":"Ж40","results":[
 {"name":"Макарова Ольга","team":"Мисоги","bib":"107","status":"MP","punches":[[37,278],[39,1946],[40,2061],[46,2235],[47,2409],[45,3131],[43,3220],[44,3834],[41,4737],[33,4906],[34,5132],[72,5484],[75,5620],[78,5702]]},
 {"name":"Суница Юлия","team":"Киришский р-н","bib":"49","status":"MP","punches":[[37,175],[39,472],[40,555],[44,685],[43,1215],[46,1901],[47,2010],[45,2067],[41,2260]]}
-]}
-]}
-],
-"res":[
-{"date":"2024-04-14","local":"orgeo.ru/34514/2_2024-04-14.json","date_from":"orgeo","sha256":"2baadddb2d27758f","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"OPEN","results":[
-{"name":"Бессингер Анатолий","team":"Цех №48","bib":"70","status":"OK","place":1,"time":2730},
-{"name":"Голубев Иван","team":"Киришский р-н","bib":"41","status":"OK","place":2,"time":2951},
-{"name":"_Резерв","bib":"104","status":"DNS"}
-]},
-{"name":"Ж10","results":[
-{"name":"Клюева Алиса","team":"Киришский р-н","bib":"46","status":"OK","place":1,"time":1331},
-{"name":"Трифанова Софья","team":"O-Kirishi","bib":"2","status":"OK","place":2,"time":1338},
-{"name":"_Резерв","bib":"101","status":"DNS"}
-]},
-{"name":"Ж12","results":[
-{"name":"Красовская Маргарита","team":"Ассоль - О","bib":"14","status":"OK","place":1,"time":1288},
-{"name":"Богачёва Дарья","team":"Ассоль - О","bib":"9","status":"OK","place":2,"time":3584},
-{"name":"Савина Милена","team":"Мисоги","bib":"65","status":"OK","place":3,"time":3646},
-{"name":"_Резерв","bib":"110","status":"DNS"}
-]},
-{"name":"Ж14","results":[
-{"name":"Ярохмедова Элина","team":"Мисоги","bib":"69","status":"OK","place":1,"time":2444},
-{"name":"Анашкина Анастасия","team":"Мисоги","bib":"56","status":"OK","place":2,"time":3012},
-{"name":"Дряхлова Анастасия","team":"Мисоги","bib":"58","status":"OK","place":3,"time":3369},
-{"name":"Либерт Александра","team":"Мисоги","bib":"61","status":"OK","place":4,"time":3673},
-{"name":"_Резерв","bib":"113","status":"DNS"},
-{"name":"Иванова Софья","team":"Ассоль - Т (Г)","bib":"26","status":"MP"},
-{"name":"Чернова Ксения","team":"Киришский р-н","bib":"52","status":"MP"}
-]},
-{"name":"Ж17","results":[
-{"name":"Щёлокова Варвара","team":"Мисоги","bib":"68","status":"OK","place":1,"time":2402},
-{"name":"Усольцева Диана","team":"Ассоль - О","bib":"20","status":"OK","place":2,"time":2595},
-{"name":"Никонова Екатерина","team":"Мисоги","bib":"62","status":"OK","place":3,"time":3299},
-{"name":"_Резерв","bib":"109","status":"DNS"}
-]},
-{"name":"Женщины","results":[
-{"name":"Дробот Вера","team":"Мисоги","bib":"57","status":"OK","place":1,"time":1951},
-{"name":"Петрова Наталья","team":"КИНЕФ","bib":"36","status":"OK","place":2,"time":3203},
-{"name":"Усатова Наталья","team":"КИНЕФ","bib":"38","status":"OK","place":3,"time":3355},
-{"name":"Караваева Анастасия","team":"Ассоль - Т (Г)","bib":"29","status":"OK","place":4,"time":5376},
-{"name":"_Резерв","bib":"105","status":"DNS"},
-{"name":"Ефремова Татьяна","team":"Киришский р-н","bib":"43","status":"MP"},
-{"name":"Паршина Анастасия","team":"O-Kirishi","bib":"1","status":"MP"},
-{"name":"Чернова Галина","team":"Киришский р-н","bib":"51","status":"MP"}
-]},
-{"name":"М10","results":[
-{"name":"Иванов Константин","team":"Мисоги","bib":"59","status":"OK","place":1,"time":1087},
-{"name":"Савин Олег","team":"Мисоги","bib":"63","status":"OK","place":2,"time":1091},
-{"name":"Красников Илья","team":"Ассоль - О","bib":"13","status":"OK","place":3,"time":1232},
-{"name":"Савин Александр","team":"Мисоги","bib":"64","status":"OK","place":4,"time":1310},
-{"name":"Игнатов Никита","team":"Ассоль - Т (Г)","bib":"28","status":"OK","place":5,"time":1574},
-{"name":"Чернов Михаил","team":"Киришский р-н","bib":"50","status":"OK","place":6,"time":1739},
-{"name":"Чабаров Артем","team":"Ассоль - Т (Г)","bib":"34","status":"OK","place":7,"time":2277},
-{"name":"_Резерв","bib":"106","status":"DNS"},
-{"name":"Кузьмин Андрей","team":"Ассоль - Т (Г)","bib":"30","status":"MP"}
-]},
-{"name":"М12","results":[
-{"name":"Васильев Георгий","team":"Ассоль - Т (Г)","bib":"22","status":"OK","place":1,"time":2771},
-{"name":"Фролов Егор","team":"Мисоги","bib":"66","status":"OK","place":2,"time":3329},
-{"name":"Бакшеев Иван","team":"Ассоль - О","bib":"8","status":"OK","place":3,"time":3503},
-{"name":"Агафонов Никита","team":"Мисоги","bib":"55","status":"OK","place":4,"time":4074},
-{"name":"_Резерв","bib":"103","status":"DNS"},
-{"name":"Лебединский Даниил","team":"Ассоль - Т (Г)","bib":"31","status":"MP"}
-]},
-{"name":"М14","results":[
-{"name":"Кудрявцев Даниил","team":"Ассоль - О","bib":"16","status":"OK","place":1,"time":2083},
-{"name":"Марков Максим","team":"Ассоль - Т (Г)","bib":"32","status":"OK","place":2,"time":3976},
-{"name":"Голле Максим","team":"Ассоль - Т (Г)","bib":"23","status":"OK","place":3,"time":4095},
-{"name":"Никаноров Никита","team":"Ассоль - О","bib":"19","status":"OK","place":4,"time":4926},
-{"name":"Усатов Иван","team":"КИНЕФ","bib":"37","status":"OK","place":5,"time":5095},
-{"name":"Воробьёв Денис","team":"Ассоль - О","bib":"10","status":"MP"},
-{"name":"Долгов Семен","team":"Ассоль - Т (Г)","bib":"24","status":"DNS"},
-{"name":"Иванов Марк","team":"Ассоль - Т (Г)","bib":"25","status":"DNS"},
-{"name":"Игнатов Артем","team":"Ассоль - Т (Г)","bib":"27","status":"MP"},
-{"name":"Кисель Радован","team":"Мисоги","bib":"60","status":"MP"},
-{"name":"Муравьёв Лев","team":"Ассоль - О","bib":"17","status":"MP"},
-{"name":"Трушин Николай","team":"Мисоги","bib":"112","status":"MP"},
-{"name":"Широнин Егор","team":"Ассоль - Т (Г)","bib":"35","status":"DNS"}
-]},
-{"name":"М17","results":[
-{"name":"Дюжев Даниил","team":"Ассоль - О","bib":"11","status":"OK","place":1,"time":1873},
-{"name":"Красовский Матвей","team":"Ассоль - О","bib":"15","status":"OK","place":2,"time":1967},
-{"name":"Бакшеев Сергей","team":"Ассоль - О","bib":"7","status":"OK","place":3,"time":1995},
-{"name":"Агафонов Олег","team":"Мисоги","bib":"54","status":"OK","place":4,"time":2042},
-{"name":"_Резерв","bib":"102","status":"DNS"},
-{"name":"Бачин Никита","team":"Ассоль - Т (Г)","bib":"21","status":"DNS"},
-{"name":"Сериков Матвей","team":"Ассоль - Т (Г)","bib":"33","status":"DNS"},
-{"name":"Чернышов Степан","team":"Мисоги","bib":"67","status":"MP"}
-]},
-{"name":"М40","results":[
-{"name":"Клюев Иван","team":"Киришский р-н","bib":"45","status":"OK","place":1,"time":1879},
-{"name":"Гашков Анатолий","team":"Киришский р-н","bib":"40","status":"OK","place":2,"time":2096},
-{"name":"Хомутов Роман","team":"КИНЕФ","bib":"114","status":"OK","place":3,"time":2458},
-{"name":"Грабко Евгений","team":"Цех №48","bib":"71","status":"OK","place":4,"time":2965},
-{"name":"Юркин Андрей","team":"Киришский р-н","bib":"53","status":"OK","place":5,"time":3147},
-{"name":"Бородулин Максим","team":"TriKirishi","bib":"4","status":"MP"}
-]},
-{"name":"М50","results":[
-{"name":"Волков Михаил","team":"kinef2","bib":"6","status":"OK","place":1,"time":2102},
-{"name":"_Резерв","bib":"108","status":"DNS"}
-]},
-{"name":"Мужчины","results":[
-{"name":"Андронов Антон","team":"Trail is the way","bib":"3","status":"OK","place":1,"time":1512},
-{"name":"Мурашев Степан","team":"Ассоль - О","bib":"18","status":"OK","place":2,"time":1762},
-{"name":"Зернов Сергей","team":"Киришский р-н","bib":"44","status":"OK","place":3,"time":1784},
-{"name":"Панкратов Дмитрий","team":"Киришский р-н","bib":"48","status":"OK","place":4,"time":2180},
-{"name":"Иванов Артём","team":"Ассоль - О","bib":"12","status":"OK","place":5,"time":2777},
-{"name":"Яковлев Виталий","team":"TriKirishi","bib":"5","status":"OK","place":6,"time":2865},
-{"name":"Власов Алексей","team":"Киришский р-н","bib":"39","status":"OK","place":7,"time":4062},
-{"name":"Малов Алексей","team":"Киришский р-н","bib":"47","status":"NC","time":1864},
-{"name":"Борин Андрей","team":"КИНЕФ","bib":"111","status":"MP"},
-{"name":"Григорьев Андрей","team":"Киришский р-н","bib":"42","status":"DNS"}
-]},
-{"name":"Ж40","results":[
-{"name":"Макарова Ольга","team":"Мисоги","bib":"107","status":"MP"},
-{"name":"Суница Юлия","team":"Киришский р-н","bib":"49","status":"MP"}
 ]}
 ]}
 ]

@@ -5,7 +5,7 @@
 "date":"2024-02-24",
 "name":"Горный кросс-99",
 "split":[
-{"date":"2024-02-24","source":"https://o-site.spb.ru/_races/240224R/240224R_split.htm","local":"o-site.spb.ru/_races/240224R/240224R_split.htm","date_from":"запись","sha256":"4d8e625c77b18f70","parser":"sfr","converter":3,"software":"SFR","title":"рогейн \"Горный Кросс - 99\", 24.02.2024, Лемболово, СПЛИТЫ.",
+{"date":"2024-02-24","source":"https://o-site.spb.ru/_races/240224R/240224R_split.htm","local":"o-site.spb.ru/_races/240224R/240224R_split.htm","date_from":"запись","sha256":"4d8e625c77b18f70","parser":"sfr","converter":4,"software":"SFR","title":"рогейн \"Горный Кросс - 99\", 24.02.2024, Лемболово, СПЛИТЫ.",
 "classes":[
 {"name":"5-Ru","results":[
 {"name":"Дешко Валерий","team":"лично","bib":"129","status":"OK","place":1,"time":17674,"punches":[[20,291],[21,719],[25,1574],[24,2579],[22,3620],[29,4218],[23,5130],[32,5913],[30,6746],[31,7254],[40,8500],[41,9503],[42,10420],[36,10857],[35,11513],[43,13175],[33,14438],[27,16742],[28,17319]]},

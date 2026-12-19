@@ -5,7 +5,7 @@
 "date":"2024-04-14",
 "name":"Открытие сезона",
 "split":[
-{"date":"2024-04-14","source":"https://o-site.spb.ru/_races/340414_os/240414_split.htm","local":"reskeep.ru/event/download/results-file_id-642.html","date_from":"запись","sha256":"e2b50dac49bc6a97","parser":"sfr","converter":3,"software":"SFR","title":"Открытие сезона. Кросс - классика (0830021811Я), 14.04.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-04-14","source":"https://o-site.spb.ru/_races/340414_os/240414_split.htm","local":"reskeep.ru/event/download/results-file_id-642.html","date_from":"запись","sha256":"e2b50dac49bc6a97","parser":"sfr","converter":4,"software":"SFR","title":"Открытие сезона. Кросс - классика (0830021811Я), 14.04.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[51,53,49,100],"results":[
 {"name":"МАЛЫШЕВ ГОРДЕЙ","team":"Ижора ДТДиМ Колпино","bib":"1314","status":"OK","place":1,"time":454,"splits":[87,173,309,434]},

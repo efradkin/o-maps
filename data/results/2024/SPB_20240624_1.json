@@ -6,7 +6,7 @@
 "endDate":"2024-06-27",
 "name":"Спортивный фестиваль «Яркий Мир»",
 "split":[
-{"date":"2024-06-24","local":"orgeo.ru/35402/1_2024-06-24.json","date_from":"orgeo","sha256":"aeaf73f050dce72c","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-06-24","local":"orgeo.ru/35402/1_2024-06-24.json","date_from":"orgeo","sha256":"aeaf73f050dce72c","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"ДТР","results":[
 {"name":"Яковлева Мария","team":"ForestTeam СПб","bib":"199","status":"OK","place":1,"time":2102,"punches":[[48,275],[38,515],[56,883],[40,1046],[43,1320],[50,1437],[54,1647],[59,1789],[53,1900],[100,2081]]},
@@ -627,7 +627,7 @@
 {"name":"REZ","results":[
 ]}
 ]},
-{"date":"2024-06-25","source":"https://o-site.spb.ru/_races/24062427/240625_split.htm","local":"o-site.spb.ru/_races/24062427/240625_split.htm","date_from":"имя файла","sha256":"21ed0662377feb3b","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Яркий Мир\". спринт, 25.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-25","source":"https://o-site.spb.ru/_races/24062427/240625_split.htm","local":"o-site.spb.ru/_races/24062427/240625_split.htm","date_from":"имя файла","sha256":"21ed0662377feb3b","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Яркий Мир\". спринт, 25.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,35,36,100],"results":[
 {"name":"Белоконь Дарья","year":2014,"team":"С_Б_Ювента_Добычка","bib":"394","rank":"3ю","status":"OK","place":1,"time":1183,"splits":[90,367,492,726,935,1161]},
@@ -1167,7 +1167,7 @@
 {"name":"Казакова Юлиана","year":1986,"team":"СПБ-лично","bib":"615","status":"MP","splits":[235,328,982,1459,1830,2348,2659,null,null,null,null,null,3029,3189,3302,3492]}
 ]}
 ]},
-{"date":"2024-06-26","source":"https://o-site.spb.ru/_races/24062427/240626_split.htm","local":"o-site.spb.ru/_races/24062427/240626_split.htm","date_from":"имя файла","sha256":"c5dbd73b2a747cdc","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Яркий Мир\". классика, 26.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-26","source":"https://o-site.spb.ru/_races/24062427/240626_split.htm","local":"o-site.spb.ru/_races/24062427/240626_split.htm","date_from":"имя файла","sha256":"c5dbd73b2a747cdc","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Яркий Мир\". классика, 26.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,39,67,36,37,100],"results":[
 {"name":"Куприенко Юлия","year":2015,"team":"Delta","bib":"572","rank":"3ю","status":"OK","place":1,"time":1555,"splits":[202,345,710,794,1011,1251,1476,1534]},
@@ -1708,7 +1708,7 @@
 {"name":"Емельянов Евгений","year":1949,"team":"СПБ-лично","bib":"117","status":"OK","place":6,"time":8148,"splits":[814,1037,1629,2099,3286,3562,3636,4130,4259,4466,4857,5101,5316,5760,6126,6211,6888,7405,7690,8011,8105]}
 ]}
 ]},
-{"date":"2024-06-27","source":"https://o-site.spb.ru/_races/24062427/240627_split.htm","local":"o-site.spb.ru/_races/24062427/240627_split.htm","date_from":"имя файла","sha256":"39863d6a4018b0bb","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Яркий Мир\". выбор, 27.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-27","source":"https://o-site.spb.ru/_races/24062427/240627_split.htm","local":"o-site.spb.ru/_races/24062427/240627_split.htm","date_from":"имя файла","sha256":"39863d6a4018b0bb","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Яркий Мир\". выбор, 27.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"Куприенко Юлия","year":2015,"team":"Delta","bib":"572","rank":"3ю","status":"OK","place":1,"time":2141,"punches":[[48,222],[38,554],[56,802],[43,989],[50,1504],[54,1718],[59,1866],[53,1987],[100,2122]]},

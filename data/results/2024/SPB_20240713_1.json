@@ -6,7 +6,7 @@
 "endDate":"2024-07-14",
 "name":"Кубок Белых Ночей 14 и 15 этапы",
 "split":[
-{"date":"2024-07-13","source":"https://o-site.spb.ru/_races/240713_bn/240713_res.htm","local":"o-site.spb.ru/_races/240713_bn/240713_res.htm","date_from":"имя файла","sha256":"ae80a03c085c2f3b","parser":"sfr","converter":3,"software":"SFR","title":"КБН 14-15. , 11:55:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2024-07-13","source":"https://o-site.spb.ru/_races/240713_bn/240713_res.htm","local":"o-site.spb.ru/_races/240713_bn/240713_res.htm","date_from":"имя файла","sha256":"ae80a03c085c2f3b","parser":"sfr","converter":4,"software":"SFR","title":"КБН 14-15. , 11:55:02 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[37,32,38,39,40,41,42,43,44,45,46,34,33,47,48,49,50,35,36,100],"results":[
 {"name":"Яганов Алексей","bib":"500","status":"OK","place":1,"time":2519,"splits":[107,216,352,428,544,673,795,968,1139,1279,1511,1695,1758,1913,2108,2197,2261,2385,2435,2495]},
@@ -128,7 +128,7 @@
 {"name":"Марков Алексей","bib":"604","status":"OK","place":1,"time":2961,"splits":[935,1089,1568,1673,1772,2058,2367,2494,2588,2778,2851,2928]}
 ]}
 ]},
-{"date":"2024-07-14","source":"https://o-site.spb.ru/_races/240713_bn/240714_res.htm","local":"reskeep.ru/event/download/results-file_id-650.html","date_from":"имя файла","sha256":"ac4664c4a1015dec","parser":"sfr","converter":3,"software":"SFR","title":"КБН 14-15. , 11:20:27 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф ЖВ-рельеф МА",
+{"date":"2024-07-14","source":"https://o-site.spb.ru/_races/240713_bn/240714_res.htm","local":"reskeep.ru/event/download/results-file_id-650.html","date_from":"имя файла","sha256":"ac4664c4a1015dec","parser":"sfr","converter":4,"software":"SFR","title":"КБН 14-15. , 11:20:27 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[37,38,33,34,39,40,41,43,42,44,46,45,47,48,44,43,49,50,51,52,32,31,53,54,36,100],"results":[
 {"name":"Орлов Матвей","bib":"601","status":"OK","place":1,"time":2063,"splits":[139,238,310,378,413,547,608,672,740,813,891,941,1012,1083,1132,1184,1288,1358,1466,1531,1684,1751,1971,1925,1979,2044],"invalid":"накопленные времена убывают"},

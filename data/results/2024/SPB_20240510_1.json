@@ -5,7 +5,7 @@
 "date":"2024-05-10",
 "name":"Всеволожский ориентир, Кубок Белых ночей, 10 этап",
 "split":[
-{"date":"2024-05-10","source":"https://o-site.spb.ru/_races/240510/240510_split.htm","local":"o-site.spb.ru/_races/240510/240510_split.htm","date_from":"запись","sha256":"96e451a36abea149","parser":"sfr","converter":3,"software":"SFR","title":"«Всеволожский ориентир». Кросс - классика (0830021811Я), 10.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-10","source":"https://o-site.spb.ru/_races/240510/240510_split.htm","local":"o-site.spb.ru/_races/240510/240510_split.htm","date_from":"запись","sha256":"96e451a36abea149","parser":"sfr","converter":4,"software":"SFR","title":"«Всеволожский ориентир». Кросс - классика (0830021811Я), 10.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж9","controls":[31,32,38,34,100],"results":[
 {"name":"Повинская Анастасия","year":2016,"team":"МБУ ЦФКиС Заневский","bib":"103","status":"OK","place":1,"time":803,"splits":[106,216,458,671,765]},

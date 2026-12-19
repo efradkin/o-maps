@@ -5,7 +5,7 @@
 "date":"2024-05-25",
 "name":"Российский Азимут",
 "split":[
-{"date":"2024-05-25","source":"https://o-site.spb.ru/_races/240525_RA/240525_split.htm","local":"o-site.spb.ru/_races/240525_RA/240525_split.htm","date_from":"запись","sha256":"77e6dc2e3f14b68b","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут. Спринт, 25.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-25","source":"https://o-site.spb.ru/_races/240525_RA/240525_split.htm","local":"o-site.spb.ru/_races/240525_RA/240525_split.htm","date_from":"запись","sha256":"77e6dc2e3f14b68b","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут. Спринт, 25.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[35,36,40,46,37,38,42,100],"results":[
 {"name":"ЛАХМАНОВА Екатерина","year":2015,"team":"Ижора ДТДиМ Колпино","bib":"1027","status":"OK","place":1,"time":535,"splits":[117,178,205,280,324,413,437,518]},

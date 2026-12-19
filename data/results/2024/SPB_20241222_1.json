@@ -5,7 +5,7 @@
 "date":"2024-12-22",
 "name":"Чемпионат и первенство ЛО",
 "split":[
-{"date":"2024-12-22","local":"orgeo.ru/39458/2_2024-12-22.json","date_from":"orgeo","sha256":"8042456ef4591b29","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-12-22","local":"orgeo.ru/39458/2_2024-12-22.json","date_from":"orgeo","sha256":"8042456ef4591b29","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[32,34,35,42,43,40,100],"results":[
 {"name":"Куприенко Юлия","year":2015,"team":"Delta","bib":"933","status":"OK","place":1,"time":961,"splits":[104,225,332,454,674,806,946]},

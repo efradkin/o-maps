@@ -5,7 +5,7 @@
 "date":"2024-05-09",
 "name":"Соревнования, посвященные Дню Победы",
 "split":[
-{"date":"2024-05-09","source":"https://o-site.spb.ru/_races/240509/Split_240509.htm","local":"o-site.spb.ru/_races/240509/Split_240509.htm","date_from":"запись","sha256":"04e0e505df1ae9ae","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования посвященные Дню Победы. кросс-классика 40, 09.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-09","source":"https://o-site.spb.ru/_races/240509/Split_240509.htm","local":"o-site.spb.ru/_races/240509/Split_240509.htm","date_from":"запись","sha256":"04e0e505df1ae9ae","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования посвященные Дню Победы. кросс-классика 40, 09.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,41,36,100],"results":[
 {"name":"ТРУБИНСКИЙ МАКСИМ","year":2014,"team":"Северный ветер СШОР2","bib":"655","status":"OK","place":1,"time":769,"splits":[115,208,267,412,505,691,696,750]},

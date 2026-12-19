@@ -5,7 +5,7 @@
 "date":"2024-10-19",
 "name":"Тренировка Горный кросс",
 "split":[
-{"date":"2024-10-19","race":"241019_gktren_split","source":"https://o-site.spb.ru/_races/241019GK/241019_gktren_split.htm","local":"o-site.spb.ru/_races/241019GK/241019_gktren_split.htm","date_from":"запись","sha256":"e433f647bc64dded","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - тренировка. рогейн 1 час, 19.10.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-10-19","race":"241019_gktren_split","source":"https://o-site.spb.ru/_races/241019GK/241019_gktren_split.htm","local":"o-site.spb.ru/_races/241019GK/241019_gktren_split.htm","date_from":"запись","sha256":"e433f647bc64dded","parser":"sfr","converter":4,"software":"SFR","title":"Горный кросс - тренировка. рогейн 1 час, 19.10.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"1-Ru","results":[
 {"name":"Шахунов-Александр","team":"Hard Adventure","bib":"220","status":"OK","place":1,"time":2097,"points":17,"punches":[[25,57],[29,151],[30,256],[33,331],[35,459],[36,560],[34,698],[31,898],[32,983],[28,1101],[27,1189],[26,1318],[24,1540],[23,1636],[22,1731],[20,1872],[21,2050]]},
@@ -51,7 +51,7 @@
 {"name":"Петросян-Артур","team":"Санкт-Петербург","bib":"214","status":"OK","place":40,"time":4568,"punches":[[20,420],[21,710],[22,1001],[23,1532],[24,2306],[25,2855],[26,3261],[27,3557]]}
 ]}
 ]},
-{"date":"2024-10-19","race":"241019_mvaa_split","source":"https://o-site.spb.ru/_races/241019GK/241019_mvaa_split.htm","local":"o-site.spb.ru/_races/241019GK/241019_mvaa_split.htm","date_from":"запись","sha256":"1dcac21540e07177","parser":"sfr","converter":3,"software":"SFR","title":"Первенство МВАА. рогейн 1 час, 19.10.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-10-19","race":"241019_mvaa_split","source":"https://o-site.spb.ru/_races/241019GK/241019_mvaa_split.htm","local":"o-site.spb.ru/_races/241019GK/241019_mvaa_split.htm","date_from":"запись","sha256":"1dcac21540e07177","parser":"sfr","converter":4,"software":"SFR","title":"Первенство МВАА. рогейн 1 час, 19.10.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"prv-mvaa","results":[
 {"name":"Авдулов Вадим","year":2003,"team":"МВАА-6Ф","bib":"149","status":"OK","place":1,"time":1874,"punches":[[25,45],[29,113],[30,199],[33,267],[35,396],[36,487],[34,584],[32,746],[31,835],[26,946],[27,1067],[28,1151],[24,1358],[23,1444],[22,1528],[20,1649],[21,1825]]},

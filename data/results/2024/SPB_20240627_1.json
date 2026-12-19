@@ -6,7 +6,7 @@
 "endDate":"2024-06-30",
 "name":"Многодневка Белые Ночи, ЧиП СЗФО",
 "split":[
-{"date":"2024-06-28","source":"https://o-site.spb.ru/_races/bn_2024/split1.htm","local":"o-site.spb.ru/_races/bn_2024/split1.htm","date_from":"заголовок","sha256":"4dc541324c799a77","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2024. спринт, 28.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-28","source":"https://o-site.spb.ru/_races/bn_2024/split1.htm","local":"o-site.spb.ru/_races/bn_2024/split1.htm","date_from":"заголовок","sha256":"4dc541324c799a77","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2024. спринт, 28.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"name":"МУСАТОВА Анастасия","bib":"855","status":"OK","place":1,"time":866,"splits":[239,311,444,648,755,855]},
@@ -772,7 +772,7 @@
 {"name":"ПАВЛОВА Эмилия","bib":"662","status":"MP","splits":[1102,1330,1767,2157,3010,3365,null]}
 ]}
 ]},
-{"date":"2024-06-29","source":"https://o-site.spb.ru/_races/bn_2024/split2.htm","local":"o-site.spb.ru/_races/bn_2024/split2.htm","date_from":"заголовок","sha256":"ff56f0ca74cc08ef","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2024. лонг, 29.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-29","source":"https://o-site.spb.ru/_races/bn_2024/split2.htm","local":"o-site.spb.ru/_races/bn_2024/split2.htm","date_from":"заголовок","sha256":"ff56f0ca74cc08ef","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2024. лонг, 29.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"name":"ЛАХМАНОВА Екатерина","bib":"557","status":"OK","place":1,"time":1468,"splits":[76,229,370,686,893,1124]},
@@ -1656,7 +1656,7 @@
 {"name":"ПЕРВЫХ Михаил","bib":"1028","status":"MP","splits":[830,951,1252,null,null,null,4777]}
 ]}
 ]},
-{"date":"2024-06-30","source":"https://o-site.spb.ru/_races/bn_2024/split3.htm","local":"o-site.spb.ru/_races/bn_2024/split3.htm","date_from":"заголовок","sha256":"f6b848ae810e9ba6","parser":"sfr","converter":3,"software":"SFR","title":"Белые Ночи - 2024. классика, 30.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-30","source":"https://o-site.spb.ru/_races/bn_2024/split3.htm","local":"o-site.spb.ru/_races/bn_2024/split3.htm","date_from":"заголовок","sha256":"f6b848ae810e9ba6","parser":"sfr","converter":4,"software":"SFR","title":"Белые Ночи - 2024. классика, 30.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"name":"Найдионова Ронья","bib":"590","status":"OK","place":1,"time":1240,"splits":[161,381,478,632,879,1111,1208]},

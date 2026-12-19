@@ -5,7 +5,7 @@
 "date":"2024-05-01",
 "name":"Кубок Белых Ночей, 7 этап",
 "split":[
-{"date":"2024-05-01","source":"https://o-site.spb.ru/_races/240501_WN/240501_splits.htm","local":"reskeep.ru/event/download/results-file_id-646.html","date_from":"запись","sha256":"2eca30b401150ec0","parser":"sfr","converter":3,"software":"SFR","title":"этап 7 кубка Белых ночей. кросс-классика, 01.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-01","source":"https://o-site.spb.ru/_races/240501_WN/240501_splits.htm","local":"reskeep.ru/event/download/results-file_id-646.html","date_from":"запись","sha256":"2eca30b401150ec0","parser":"sfr","converter":4,"software":"SFR","title":"этап 7 кубка Белых ночей. кросс-классика, 01.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[37,38,39,40,32,31,33,41,34,42,43,44,45,46,50,35,36,47,48,49,100],"results":[
 {"name":"Иванов Павел","bib":"277","status":"OK","place":1,"time":2449,"splits":[137,473,575,804,931,993,1108,1264,1473,1602,1725,1774,1875,1906,1938,2055,2150,2236,2298,2355,2426]},
@@ -202,7 +202,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-05-01","source":"https://o-site.spb.ru/_races/240501_WN/240501_res.htm","local":"o-site.spb.ru/_races/240501_WN/240501_res.htm","date_from":"запись","sha256":"af000a66b5a43f1a","parser":"sfr","converter":3,"software":"SFR","title":"этап 7 кубка Белых ночей. кросс-классика, 01.05.2024. Протокол результатов.",
+{"date":"2024-05-01","source":"https://o-site.spb.ru/_races/240501_WN/240501_res.htm","local":"o-site.spb.ru/_races/240501_WN/240501_res.htm","date_from":"запись","sha256":"af000a66b5a43f1a","parser":"sfr","converter":4,"software":"SFR","title":"этап 7 кубка Белых ночей. кросс-классика, 01.05.2024. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"Иванов Павел","bib":"277","status":"OK","place":1,"time":2449},

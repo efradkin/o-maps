@@ -5,7 +5,7 @@
 "date":"2024-06-29",
 "name":"Мега гонка \"Путь единства\"",
 "split":[
-{"date":"2024-06-29","local":"orgeo.ru/36599/1_2024-06-29.json","date_from":"orgeo","sha256":"7769f14832880748","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-06-29","local":"orgeo.ru/36599/1_2024-06-29.json","date_from":"orgeo","sha256":"7769f14832880748","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"all","controls":[110,10,20,120,30,40,130,140,50,60,70,80,90,150,11,160],"results":[
 {"name":"Малахит","team":"СМС","bib":"13","status":"OK","place":1,"time":2807,"splits":[217,279,342,514,578,608,757,1060,1099,1160,1190,1258,1331,1414,1484,2800]},

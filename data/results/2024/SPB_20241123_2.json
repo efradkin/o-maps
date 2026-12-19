@@ -5,7 +5,7 @@
 "date":"2024-11-23",
 "name":"Соревнования посвященные Дню матери",
 "split":[
-{"date":"2024-11-23","local":"orgeo.ru/39139/1_2024-11-23.json","date_from":"orgeo","sha256":"3c5c55c00511865d","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2024-11-23","local":"orgeo.ru/39139/1_2024-11-23.json","date_from":"orgeo","sha256":"3c5c55c00511865d","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[71,80,87,73,83,76,77,78,84,100],"results":[
 {"name":"Лахманова Екатерина","team":"Delta","bib":"109","status":"OK","place":1,"time":573,"splits":[43,65,97,194,290,329,375,427,541,560]},

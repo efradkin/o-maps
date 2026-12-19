@@ -5,7 +5,7 @@
 "date":"2024-05-11",
 "name":"Кубок Белых ночей, 11 этап",
 "split":[
-{"date":"2024-05-11","source":"https://o-site.spb.ru/_races/240511_wn/240511_split_WN.htm","local":"o-site.spb.ru/_races/240511_wn/240511_split_WN.htm","date_from":"запись","sha256":"f2e1ab502177f271","parser":"sfr","converter":3,"software":"SFR","title":"Этап 11 кубка Белых ночей. кросс-классика, 11.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-11","source":"https://o-site.spb.ru/_races/240511_wn/240511_split_WN.htm","local":"o-site.spb.ru/_races/240511_wn/240511_split_WN.htm","date_from":"запись","sha256":"f2e1ab502177f271","parser":"sfr","converter":4,"software":"SFR","title":"Этап 11 кубка Белых ночей. кросс-классика, 11.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[37,33,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,34,35,36,100],"results":[
 {"name":"ЦВЕТКОВ ДМИТРИЙ","year":1983,"team":"Белые Ночи","bib":"192","rank":"змс","status":"OK","place":1,"time":3024,"splits":[71,364,471,562,904,1006,1115,1237,1302,1409,1605,1692,1810,2031,2080,2123,2311,2489,2721,2868,2931,3006]},
@@ -151,7 +151,7 @@
 ]}
 ],
 "res":[
-{"date":"2024-05-11","source":"https://o-site.spb.ru/_races/240511_wn/240511_res_WN.htm","local":"o-site.spb.ru/_races/240511_wn/240511_res_WN.htm","date_from":"запись","sha256":"a75c5ea7c1246617","parser":"sfr","converter":3,"software":"SFR","title":"Этап 11 кубка Белых ночей. кросс-классика, 11.05.2024. Протокол результатов.",
+{"date":"2024-05-11","source":"https://o-site.spb.ru/_races/240511_wn/240511_res_WN.htm","local":"o-site.spb.ru/_races/240511_wn/240511_res_WN.htm","date_from":"запись","sha256":"a75c5ea7c1246617","parser":"sfr","converter":4,"software":"SFR","title":"Этап 11 кубка Белых ночей. кросс-классика, 11.05.2024. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"ЦВЕТКОВ ДМИТРИЙ","year":1983,"team":"Белые Ночи","bib":"192","rank":"змс","status":"OK","place":1,"time":3024},

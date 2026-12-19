@@ -6,7 +6,7 @@
 "endDate":"2024-06-23",
 "name":"Мемориал Михаила Святкина",
 "split":[
-{"date":"2024-06-21","source":"https://o-site.spb.ru/_races/mms2024/split1.htm","local":"o-site.spb.ru/_races/mms2024/split1.htm","date_from":"заголовок","sha256":"842c1245e27320b4","parser":"sfr","converter":3,"software":"SFR","title":"XXX Мемориал Михаила Святкина. Спринт, 21.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-21","source":"https://o-site.spb.ru/_races/mms2024/split1.htm","local":"o-site.spb.ru/_races/mms2024/split1.htm","date_from":"заголовок","sha256":"842c1245e27320b4","parser":"sfr","converter":4,"software":"SFR","title":"XXX Мемориал Михаила Святкина. Спринт, 21.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"name":"НОСКОВ Матвей","year":2015,"team":"10_Лидер","bib":"1425","rank":"3ю","status":"OK","place":1,"time":807,"splits":[178,242,493,628,751,783]},
@@ -815,7 +815,7 @@
 {"name":"Ж85","controls":[36,49,50,32,39,51,58,59,41,53,35,100],"results":[
 ]}
 ]},
-{"date":"2024-06-22","source":"https://o-site.spb.ru/_races/mms2024/split2.htm","local":"o-site.spb.ru/_races/mms2024/split2.htm","date_from":"заголовок","sha256":"13041472e4918fd8","parser":"sfr","converter":3,"software":"SFR","title":"XXX Мемориал Михаила Святкина. Пролог, 22.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-22","source":"https://o-site.spb.ru/_races/mms2024/split2.htm","local":"o-site.spb.ru/_races/mms2024/split2.htm","date_from":"заголовок","sha256":"13041472e4918fd8","parser":"sfr","converter":4,"software":"SFR","title":"XXX Мемориал Михаила Святкина. Пролог, 22.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[72,64,65,66,74,67,71,70,100],"results":[
 {"name":"ТРУБИНСКИЙ Максим","year":2014,"team":"78_СДЮСШОР 2 СЕВЕРНЫЙ ВЕТЕР","bib":"1475","rank":"1ю","status":"OK","place":1,"time":903,"splits":[107,300,335,455,482,541,724,763,884]},
@@ -2189,7 +2189,7 @@
 {"name":"АРСЕНЬЕВА Анна","year":1992,"bib":"3151","status":"MP","splits":[2286,2730,3201,null,null,null,null,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2024-06-23","source":"https://o-site.spb.ru/_races/mms2024/split3.htm","local":"o-site.spb.ru/_races/mms2024/split3.htm","date_from":"заголовок","sha256":"94da1c75bc278636","parser":"sfr","converter":3,"software":"SFR","title":"XXX Мемориал Михаила Святкина. Финал, 23.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-23","source":"https://o-site.spb.ru/_races/mms2024/split3.htm","local":"o-site.spb.ru/_races/mms2024/split3.htm","date_from":"заголовок","sha256":"94da1c75bc278636","parser":"sfr","converter":4,"software":"SFR","title":"XXX Мемориал Михаила Святкина. Финал, 23.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[60,69,73,72,61,63,100],"results":[
 {"name":"ЗДЕБЛОВСКИЙ Семен","year":2014,"team":"78_СШОР-2 НордВест","bib":"1436","rank":"3ю","status":"OK","place":1,"time":1182,"splits":[464,577,697,804,974,1106,1156]},

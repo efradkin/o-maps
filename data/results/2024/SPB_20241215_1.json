@@ -5,7 +5,7 @@
 "date":"2024-12-15",
 "name":"Снежная тропа",
 "split":[
-{"date":"2024-12-15","source":"https://o-site.spb.ru/_races/241215/split.htm","local":"reskeep.ru/event/download/results-file_id-680.html","date_from":"запись","sha256":"59abe4b1f2215bef","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Кросс - классика (0830021811Я), 15.12.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-12-15","source":"https://o-site.spb.ru/_races/241215/split.htm","local":"reskeep.ru/event/download/results-file_id-680.html","date_from":"запись","sha256":"59abe4b1f2215bef","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа. Кросс - классика (0830021811Я), 15.12.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж09","controls":[79,76,64,46,81,100],"results":[
 {"name":"ЛАХМАНОВА Екатерина","team":"DELTA","bib":"1058","status":"OK","place":1,"time":521,"splits":[89,145,240,329,454,497]},

@@ -6,7 +6,7 @@
 "endDate":"2024-06-02",
 "name":"Чемпионат ВУЗов",
 "split":[
-{"date":"2024-06-01","source":"https://o-site.spb.ru/_races/240602_univer/240601_split_vuz.htm","local":"o-site.spb.ru/_races/240602_univer/240601_split_vuz.htm","date_from":"имя файла","sha256":"219bb0eeb775bb64","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат ВУЗов. Кросс - спринт (0830011811Я), 01.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-01","source":"https://o-site.spb.ru/_races/240602_univer/240601_split_vuz.htm","local":"o-site.spb.ru/_races/240602_univer/240601_split_vuz.htm","date_from":"имя файла","sha256":"219bb0eeb775bb64","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат ВУЗов. Кросс - спринт (0830011811Я), 01.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М_Студ","controls":[33,35,37,41,42,43,47,46,48,49,39,62,100],"results":[
 {"name":"КУДРЯВЦЕВ НИКОЛАЙ","team":"_ГУАП","bib":"277","status":"OK","place":1,"time":1258,"splits":[88,186,258,378,517,605,691,761,839,916,1078,1209,1244]},
@@ -114,7 +114,7 @@
 {"name":"АНИСЕНКОВА МАРИЯ","team":"_СПбГУПТД","bib":"108","status":"MP","splits":[191,643,3705,4041,4493,4774,4992,5186,5812,6438,null,null,6809,6889]}
 ]}
 ]},
-{"date":"2024-06-02","source":"https://o-site.spb.ru/_races/240602_univer/240602_split_vuz.htm","local":"o-site.spb.ru/_races/240602_univer/240602_split_vuz.htm","date_from":"имя файла","sha256":"19df7176c62cfdf8","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат ВУЗов. Кросс - классика (0830021811Я), 02.06.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-06-02","source":"https://o-site.spb.ru/_races/240602_univer/240602_split_vuz.htm","local":"o-site.spb.ru/_races/240602_univer/240602_split_vuz.htm","date_from":"имя файла","sha256":"19df7176c62cfdf8","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат ВУЗов. Кросс - классика (0830021811Я), 02.06.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М_Студ","controls":[31,32,44,33,71,42,36,45,62,57,54,39,70,47,52,59,51,100],"results":[
 {"name":"ИВАНОВ ПАВЕЛ","team":"_СПбПУ","bib":"274","status":"OK","place":1,"time":1779,"splits":[100,163,268,340,584,668,721,840,896,967,1076,1149,1329,1490,1571,1648,1702,1766]},

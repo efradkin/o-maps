@@ -5,7 +5,7 @@
 "date":"2024-09-01",
 "name":"Зеленый Змей 2024",
 "split":[
-{"date":"2024-09-01","source":"https://o-site.spb.ru/_races/240901ZZ/240901zz_split.htm","local":"o-site.spb.ru/_races/240901ZZ/240901zz_split.htm","date_from":"запись","sha256":"0ef55ffbeaed4cbb","parser":"sfr","converter":3,"software":"SFR","title":"Зеленый Змей 2024,Ягодное, 01.09.2024, Протокол результатов (промежуточные времена).",
+{"date":"2024-09-01","source":"https://o-site.spb.ru/_races/240901ZZ/240901zz_split.htm","local":"o-site.spb.ru/_races/240901ZZ/240901zz_split.htm","date_from":"запись","sha256":"0ef55ffbeaed4cbb","parser":"sfr","converter":4,"software":"SFR","title":"Зеленый Змей 2024,Ягодное, 01.09.2024, Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61],"results":[
 {"name":"Иванов Павел","year":2003,"team":"ROCKET","bib":"281","status":"OK","place":1,"time":3080,"splits":[69,204,300,467,509,661,772,880,1056,1204,1493,1537,1564,1664,1802,1857,1941,1992,2065,2160,2181,2279,2306,2346,2495,2621,2690,2808,2878,2905,3040]},

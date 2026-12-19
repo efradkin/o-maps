@@ -1,0 +1,19 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20240724_1",
+"date":"2024-07-24",
+"name":"Тренировочное мероприятие для самых маленьких",
+"split":[
+{"date":"2024-07-24","local":"orgeo.ru/36570/1_2024-07-24.json","date_from":"orgeo","sha256":"2dd306a1d4b182bb","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"К","controls":[31,32,33,34,35,36],"results":[
+{"name":"юдин Илья","team":"Контур","bib":"5","status":"OK","place":1,"time":86,"splits":[7,23,36,52,69,83]},
+{"name":"чикрин ваня","team":"Контур","bib":"8","status":"OK","place":2,"time":93,"splits":[8,25,34,52,76,90]},
+{"name":"озерной лёня","team":"Контур","bib":"4","status":"OK","place":3,"time":110,"splits":[9,31,46,67,91,106]},
+{"name":"назарова алиса","team":"Контур","bib":"6","status":"OK","place":4,"time":132,"splits":[8,33,51,76,107,128]},
+{"name":"Годяев","bib":"999","status":"OK","place":5,"time":64656,"punches":[[63,63076]]}
+]}
+]}
+]
+}

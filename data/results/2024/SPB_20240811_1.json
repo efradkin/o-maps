@@ -5,7 +5,7 @@
 "date":"2024-08-11",
 "name":"Кубок Белых Ночей #21",
 "split":[
-{"date":"2024-08-11","source":"https://reskeep.ru/event/download/results-file?id=664","local":"reskeep.ru/event/download/results-file_id-664.html","date_from":"запись","sha256":"437153918ac6d85f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых ночей 21 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD ЖА-рельеф МВ-рельеф MC-рельеф МА",
+{"date":"2024-08-11","source":"https://reskeep.ru/event/download/results-file?id=664","local":"reskeep.ru/event/download/results-file_id-664.html","date_from":"запись","sha256":"437153918ac6d85f","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых ночей 21 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD ЖА-рельеф МВ-рельеф MC-рельеф МА",
 "classes":[
 {"name":"МА","controls":[41,42,43,44,32,38,50,40,45,51,46,39,37,47,48,49,36,52,100],"results":[
 {"name":"Кулешов Михаил","team":"Rocket","bib":"500","status":"OK","place":1,"time":3953,"splits":[108,297,425,567,678,870,1003,1178,1437,1603,1770,2019,2274,2643,3000,3136,3595,3756,3921]},

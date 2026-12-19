@@ -6,7 +6,7 @@
 "endDate":"2024-08-04",
 "name":"Кубок Белых Ночей #18",
 "split":[
-{"source":"https://reskeep.ru/event/download/results-file?id=651","local":"reskeep.ru/event/download/results-file_id-651.html","sha256":"293f14ec606450a2","parser":"sfr","converter":3,"software":"SFR","title":"Кубок белых ночей 18 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"source":"https://reskeep.ru/event/download/results-file?id=651","local":"reskeep.ru/event/download/results-file_id-651.html","sha256":"293f14ec606450a2","parser":"sfr","converter":4,"software":"SFR","title":"Кубок белых ночей 18 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[38,39,40,41,42,43,44,45,46,47,48,49,33,50,34,35,36,51,37,100],"results":[
 {"name":"Фархутдинов Равиль","year":1981,"team":"О-Питер","bib":"169","status":"OK","place":1,"time":2903,"splits":[95,380,701,853,971,1179,1437,1505,1612,1779,2043,2227,2283,2402,2503,2570,2684,2773,2825,2884]},

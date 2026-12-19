@@ -6,7 +6,7 @@
 "endDate":"2024-10-20",
 "name":"Золотая осень",
 "split":[
-{"date":"2024-10-19","source":"https://o-site.spb.ru/_races/24101920/split1.htm","local":"o-site.spb.ru/_races/24101920/split1.htm","date_from":"заголовок","sha256":"890111e31bc83da9","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - спринт. Кросс - спринт (0830011811Я), 19.10.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-10-19","source":"https://o-site.spb.ru/_races/24101920/split1.htm","local":"o-site.spb.ru/_races/24101920/split1.htm","date_from":"заголовок","sha256":"890111e31bc83da9","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - спринт. Кросс - спринт (0830011811Я), 19.10.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,42,37,38,44,100],"results":[
 {"name":"ЛАХМАНОВА Екатерина","year":2014,"team":"ВЫБОРГ ОРИЕНТИР ГАРМОНИЯ","bib":"146","rank":"3ю","status":"OK","place":1,"time":584,"splits":[41,91,165,202,343,385,440,504,537,575]},
@@ -385,7 +385,7 @@
 {"name":"АРТЁМОВ Тимофей","year":2019,"team":"Выборг","bib":"767","status":"MP","splits":[159,202,357,565,675,756,883,1006,1111,null,null,null,null,null,1335]}
 ]}
 ]},
-{"date":"2024-10-20","source":"https://o-site.spb.ru/_races/24101920/split2.htm","local":"o-site.spb.ru/_races/24101920/split2.htm","date_from":"заголовок","sha256":"4c415ab70a4de54f","parser":"sfr","converter":3,"software":"SFR","title":"Золотая осень - классика. Кросс - классика (0830021811Я), 20.10.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-10-20","source":"https://o-site.spb.ru/_races/24101920/split2.htm","local":"o-site.spb.ru/_races/24101920/split2.htm","date_from":"заголовок","sha256":"4c415ab70a4de54f","parser":"sfr","converter":4,"software":"SFR","title":"Золотая осень - классика. Кросс - классика (0830021811Я), 20.10.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,38,33,34,35,100],"results":[
 {"name":"РАЕВА Елена","year":2015,"team":"НОРД ВЕСТ СШОР № 2","bib":"106","rank":"2ю","status":"OK","place":1,"time":1454,"splits":[176,459,603,800,928,1331,1431]},

@@ -5,7 +5,7 @@
 "date":"2024-05-11",
 "name":"Царскосельский Азимут-2024",
 "split":[
-{"date":"2024-05-11","source":"https://o-site.spb.ru/_races/241105/240511_split.htm","local":"o-site.spb.ru/_races/241105/240511_split.htm","date_from":"запись","sha256":"e4e9ea3a5b439a15","parser":"sfr","converter":3,"software":"SFR","title":"Царскосельский азимут 2024. Кросс - выбор (0830121811Я), 11.05.2024. Протокол результатов (промежуточные времена).",
+{"date":"2024-05-11","source":"https://o-site.spb.ru/_races/241105/240511_split.htm","local":"o-site.spb.ru/_races/241105/240511_split.htm","date_from":"запись","sha256":"e4e9ea3a5b439a15","parser":"sfr","converter":4,"software":"SFR","title":"Царскосельский азимут 2024. Кросс - выбор (0830121811Я), 11.05.2024. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"name":"Никонов Тимофей","year":2014,"team":"FOREST TEAM Санкт-Петербург","bib":"147","rank":"3ю","status":"OK","place":1,"time":903,"punches":[[38,125],[39,158],[47,267],[46,309],[50,396],[49,437],[36,544],[41,614],[52,753],[31,839],[100,889]]},
