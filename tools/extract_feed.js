@@ -319,7 +319,7 @@ function typeLabel(evt) {
     if (!raw) return 'Ориент';
     if (has(evt, 'CLUB')) return 'Клуб';
     if (has(evt, 'WATER')) return 'Водный рогейн';
-    if (has(evt, 'SKI')) return isRogaine(evt) ? 'Лыжный рогейн' : 'Ориент лыж';
+    if (has(evt, 'SKI')) return isRogaine(evt) ? 'Лыжный рогейн' : 'Ski-O';
     if (has(evt, 'VELO')) return 'Рогейн';
     if (has(evt, 'SPECIAL')) return 'Другой';
     if (has(evt, 'INDOOR')) return 'В помещении';
