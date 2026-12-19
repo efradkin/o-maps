@@ -6,6 +6,9 @@
    календаря; его ставит tools/convert_results.py). Части столбца —
    пять организаторов (owners) с наибольшим числом участников за все
    годы, «другие» и «не указан». Всё считается при открытии страницы.
+   Организаторы старта — owner записи (он переопределяет остальное), без
+   него — owner её стартов (js/starts.js), без них — от общей записи (у
+   записи дня); если организаторов несколько, участники делятся поровну.
 
    Местные записи — как галочка «местные» calendar.html: записи файлов
    calendar-YYYY.js, calendar-early.js, calendar-other-2026.js, записи
@@ -103,8 +106,11 @@ const initAttendanceChart = (() => {
             return p && p !== r.evt.id ? byId.get(p) : undefined;
         };
         const isLocal = (r, depth = 0) => r.local || (depth < 5 && !!parentOf(r) && isLocal(parentOf(r), depth + 1));
+        // owner записи переопределяет всё остальное (не складывается со стартами);
+        // без него - owner её стартов, без них - организаторы общей записи.
         const ownersOf = (r, depth = 0) => {
-            const list = [...listOf(r.evt.owner)];
+            if (listOf(r.evt.owner).length) return listOf(r.evt.owner);
+            const list = [];
             for (const s of listOf(r.evt.start)) {
                 if (startsData[s]) list.push(...listOf(startsData[s].owner));
             }
@@ -152,7 +158,7 @@ const initAttendanceChart = (() => {
                 if (covered && (!date || row.key === '?' || covered.has(date))) continue;
                 const n = row.starters ?? row.finishers;
                 if (!/^\d{4}-/.test(date) || !n) continue;
-                points.push({year: +date.substring(0, 4), n: n, owner: ownersOf(r)[0] || null});
+                points.push({year: +date.substring(0, 4), n: n, owners: [...new Set(ownersOf(r))]});
             }
         }
         return points;
@@ -167,28 +173,43 @@ const initAttendanceChart = (() => {
         return names[0] || code;
     }
 
+    // Участники старта с несколькими организаторами делятся между ними поровну
+    // (доли дробные, округляются только при выводе); стартовый день
+    // засчитывается каждой части, куда попала доля.
+    function shares(p) {
+        if (!p.owners.length) return [[null, p.n]];
+        return p.owners.map(o => [o, p.n / p.owners.length]);
+    }
+
     function buildData(points) {
         const totals = new Map();
-        for (const p of points) if (p.owner) totals.set(p.owner, (totals.get(p.owner) || 0) + p.n);
+        for (const p of points) {
+            for (const [o, n] of shares(p)) if (o) totals.set(o, (totals.get(o) || 0) + n);
+        }
         const top = [...totals.entries()].sort((a, b) => b[1] - a[1]).slice(0, ATT_TOP).map(x => x[0]);
         const cats = top.map((code, i) => ({
             key: code, label: ownerLabel(code), slot: i
         }));
         cats.push({key: 'OTHER', label: 'Другие организаторы', slot: 5});
         cats.push({key: 'NONE', label: 'Организатор не указан', slot: 6});
-        const catOf = p => top.includes(p.owner) ? p.owner : (p.owner ? 'OTHER' : 'NONE');
+        const catOf = o => top.includes(o) ? o : (o ? 'OTHER' : 'NONE');
 
         const years = new Map();
         for (const p of points) {
-            if (!years.has(p.year)) years.set(p.year, {year: p.year, total: 0, days: 0, parts: {}, others: new Set()});
+            if (!years.has(p.year)) years.set(p.year, {year: p.year, total: 0, days: 0, parts: {}});
             const y = years.get(p.year);
-            const c = catOf(p);
             y.total += p.n;
             y.days++;
-            const part = y.parts[c] || (y.parts[c] = {n: 0, days: 0});
-            part.n += p.n;
-            part.days++;
-            if (c === 'OTHER') y.others.add(p.owner);
+            const dayCats = new Set();
+            for (const [o, n] of shares(p)) {
+                const c = catOf(o);
+                const part = y.parts[c] || (y.parts[c] = {n: 0, days: 0});
+                part.n += n;
+                if (!dayCats.has(c)) {
+                    dayCats.add(c);
+                    part.days++;
+                }
+            }
         }
         const list = [...years.values()].sort((a, b) => a.year - b.year);
         const catTotals = {};
@@ -234,7 +255,7 @@ const initAttendanceChart = (() => {
                 chart.data.datasets.forEach((ds, j) => {
                     if (chart.isDatasetVisible(j)) sum += ds.data[i] || 0;
                 });
-                if (sum) ctx.fillText(nf.format(sum), meta.data[i].x, yScale.getPixelForValue(sum) - 4);
+                if (sum) ctx.fillText(nf.format(Math.round(sum)), meta.data[i].x, yScale.getPixelForValue(sum) - 4);
             });
             ctx.restore();
         }
@@ -323,7 +344,7 @@ const initAttendanceChart = (() => {
                             label: item => {
                                 const yr = d.years[item.dataIndex];
                                 const part = yr.parts[d.cats[item.datasetIndex].key];
-                                return ` ${item.dataset.label}: ${nf.format(item.raw)} (${part.days} ` +
+                                return ` ${item.dataset.label}: ${nf.format(Math.round(item.raw))} (${part.days} ` +
                                     `${plural(part.days, 'день', 'дня', 'дней')})`;
                             },
                             footer: items => {
