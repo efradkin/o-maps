@@ -17,7 +17,8 @@ let events2026 = [
         o_gps: 24008,
         strava: 16932346660,
         me: 'МА',
-        map: 'sestroretsk_tamozhennaya_doroga_2021'
+        map: 'sestroretsk_tamozhennaya_doroga_2021',
+        foto: 7
     },
     {
         id: 'SPB_20260106_1',
@@ -36,7 +37,8 @@ let events2026 = [
         owner: 'DLITELNY',
         logo: 'across.gif',
         strava: 16953908867,
-        me: 'М'
+        me: 'М',
+        foto: 13
     },
     {
         id: 'SPB_20260107_1',
@@ -53,7 +55,8 @@ let events2026 = [
         o_gps: 24051,
         map: 'orovo_2019',
         strava: 16966535224,
-        me: 'МА'
+        me: 'МА',
+        foto: 6
     },
     {
         id: 'SPB_20260110_1',
@@ -74,7 +77,8 @@ let events2026 = [
         map: 'gimnazia_74_2024',
         publish: 'https://t.me/dlitelnyy/439',
         strava: 16998268240,
-        me: 'Pro'
+        me: 'Pro',
+        foto: 12
     },
     {
         id: 'SPB_20260110_2',
@@ -155,7 +159,8 @@ let events2026 = [
         publish: 'https://t.me/dlitelnyy/449',
         map: 'school_150_2016',
         strava: 17078824256,
-        me: 'Pro'
+        me: 'Pro',
+        foto: 5
     },
     {
         id: 'SPB_20260117_2',
