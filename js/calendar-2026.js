@@ -283,8 +283,8 @@ let events2026 = [
             'https://o-site.spb.ru/_races/260201_ChiP/Results%20-%20SportOrg%2001.02.2026.pdf'
         ],
         split: 'https://o-site.spb.ru/_races/260201_ChiP/Results%20-%20split.pdf',
-        starters: 386,
-        finishers: 327,
+        starters: {'2026-01-31': 386, '2026-02-01': 434},
+        finishers: {'2026-01-31': 327, '2026-02-01': 389},
         orgeo: 49649,
         orgeo_live: true,
         o_reg: [1712, 1713],
@@ -2406,7 +2406,7 @@ let events2026 = [
         place: 'Пруды',
         link: 'https://o-nw.ru/kkp',
         reg: 'https://sportident.online/entry/?id=6854',
-        res: 'https://sportident.online/ol_new/?id=2829',
+        split: 'https://sportident.online/ol_new/?id=2829',
         starters: 24,
         finishers: 23,
         o_gps: {
@@ -2602,6 +2602,8 @@ let events2026 = [
         name: 'Open Band Indoor Orient SPB',
         o_site: '20260705',
         bulletin: 'http://docs.google.com/document/d/1elnB8x4GV85tNIsFssjTGDuOOTrskgafxS-RK4qxZms/edit?tab=t.0',
+        starters: 155,
+        finishers: 129,
         orgeo: 53666,
         orgeo_live: true,
         endReg: '2026-07-02 23:55',

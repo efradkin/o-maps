@@ -1462,6 +1462,7 @@ let mskEvents2026 = [
         fmt: "кросс - эст. 3 этапа",
         coord: [55.638416, 37.493855],
         orgeo: 52569,
+        orgeo_live: true,
         endReg: "2026-05-14 23:55",
         bulletin: "https://docs.google.com/document/d/1dHoFBDxttjcQkJuM58g7m4hyu5OQ3xhpeKf-UrE3xT4/edit?usp=sharing",
         map: '20210103_264'
@@ -3338,6 +3339,7 @@ let mskEvents2026 = [
         type: "ORIENT",
         coord: [55.419613, 37.256351],
         orgeo: 55044,
+        orgeo_live: true,
         endReg: "2026-09-24 23:55",
         bulletin: "https://docs.google.com/document/d/1woGhbVK5x7-n28dtsMYGF9ZmELJz7lABFbRjrn1CacI/edit?usp=sharing"
     },
@@ -3515,6 +3517,7 @@ let mskEvents2026 = [
         fmt: "чип г. москвы по спортивному ориентированию в дисциплине велокросс - эстафета, 2 чел.",
         coord: [55.735954, 37.783257],
         orgeo: 55550,
+        orgeo_live: true,
         endReg: "2026-10-01"
     },
     {

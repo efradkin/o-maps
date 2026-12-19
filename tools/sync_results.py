@@ -623,22 +623,38 @@ SI_TABLE_RE = re.compile(r"""<table[^>]*class=['"]tb_print['"].*?</table>""", re
 SI_VERSION = 1          # смена — события sportident.online скачиваются заново
 
 
+SI_WORKERS = 4         # групп одного события параллельно (пауза на сайт в Net всё равно соблюдается)
+_SI_DONE = {}           # событие -> Resp за этот запуск: ссылки на разные группы одного события качаются один раз
+_SI_LOCK = threading.Lock()
+
+
 def si_event(net, url):
     """Все группы события sportident.online одним HTML -> Resp (как net.get). Не скачалась хоть
     одна группа — ошибка (неполный протокол не сохраняется, в другой раз — заново)."""
     m = SI_OL_RE.match(url)
     base = '%s://sportident.online/%s/?id=%s' % (m.group(1).lower(), m.group(2).lower(), m.group(3))
+    key = '%s/%s' % (m.group(2).lower(), m.group(3))     # http и https — одно событие
+    with _SI_LOCK:
+        lock = _SI_DONE.setdefault(key, threading.Lock())
+    with lock:                              # вторая ссылка того же события ждёт первую и берёт её результат
+        got = _SI_DONE.get(key + '#resp')
+        if got is None:
+            got = _SI_DONE[key + '#resp'] = _si_fetch(net, base, m.group(3))
+    return Resp(url, status=got.status, data=got.data, final=got.final, charset=got.charset, error=got.error)
+
+
+def _si_fetch(net, base, eid):
     r0 = net.get(base)
     if not r0.ok:
-        return Resp(url, status=r0.status, error=r0.error)
+        return Resp(base, status=r0.status, error=r0.error)
     text = decode(r0.data, r0.charset)
-    groups = list(dict.fromkeys(re.findall(
-        r"""href=['"]\?id=%s&(?:amp;)?g=(\d+)['"]""" % m.group(3), text)))
+    groups = list(dict.fromkeys(re.findall(r"""href=['"]\?id=%s&(?:amp;)?g=(\d+)['"]""" % eid, text)))
+    with cf.ThreadPoolExecutor(SI_WORKERS) as pool:
+        res = list(pool.map(lambda g: net.get('%s&g=%s' % (base, g)), groups))
     tables = []
-    for g in groups:
-        r = net.get('%s&g=%s' % (base, g))
+    for g, r in zip(groups, res):
         if not r.ok:
-            return Resp(url, status=r.status, error='группа g=%s: %s' % (g, r.error or 'HTTP %s' % r.status))
+            return Resp(base, status=r.status, error='группа g=%s: %s' % (g, r.error or 'HTTP %s' % r.status))
         tables += SI_TABLE_RE.findall(decode(r.data, r.charset))
     if not groups:                          # страница без списка групп — какая есть
         tables = SI_TABLE_RE.findall(text)
@@ -647,7 +663,7 @@ def si_event(net, url):
             '<meta name="generator" content="sportident.online">\n<title>%s</title></head><body>\n'
             '<!-- %s, групп %d -->\n%s\n</body></html>\n') % (
         tm.group(1).strip() if tm else 'sportident.online', base, len(groups), '\n'.join(tables))
-    return Resp(url, status=200, data=page.encode('utf-8'), final=base, charset='utf-8')
+    return Resp(base, status=200, data=page.encode('utf-8'), final=base, charset='utf-8')
 
 
 def si_kind(url, data, v):
@@ -3069,7 +3085,10 @@ class Job:
                     e['assigned'], e['day_date'] = ids, date.isoformat() if date else None
                     e['how'] = how
                     self.store.dirty += 1
-            if x and x.get('kind') in ('res', 'split') and j.get('kind') in ('res', 'mixed'):
+            # CSV-выгрузка (excel_finish) — запасная копия: сплиты в ней одной строкой в колонке «Сплиты»,
+            # по счёту времён она всегда «результаты»; вид дня решает JSON — сверять не с чем
+            csv = x is not None and str(x.get('path') or '').lower().endswith('.csv')
+            if x and not csv and x.get('kind') in ('res', 'split') and j.get('kind') in ('res', 'mixed'):
                 if (x['kind'] == 'split') != (j['kind'] == 'mixed'):
                     Report.add(self.rep.manual, 'orgeo %d, день %d: в JSON %s, а Excel распознан как «%s»' % (
                         n, s, 'сплиты есть' if j['kind'] == 'mixed' else 'сплитов нет', KIND_RU[x['kind']]))

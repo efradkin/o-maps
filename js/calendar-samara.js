@@ -7601,6 +7601,7 @@ let samaraEvents2026 = [
         fmt: 'эстафета 2х',
         coord: [53.438683, 50.121212],
         orgeo: 54568,
+        orgeo_live: true,
         endReg: '2026-08-20 23:55'
     },
     {

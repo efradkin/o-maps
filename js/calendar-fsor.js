@@ -17787,6 +17787,7 @@ let fsorEvents = [
             'https://fsono.ru/sorevnovaniya/result-main-module/rezultaty-2026/ChR_N_Novgorod_25-29_06_2026_velo.rar',
             'https://orgeo.ru/live/#/51805/2'
         ],
+        orgeo_live: 51805,
         photo: [
             'https://vk.com/album-365697_310269384',
             'https://vk.com/album-169497358_311416577'
