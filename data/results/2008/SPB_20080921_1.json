@@ -5,7 +5,7 @@
 "date":"2008-09-21",
 "name":"Кубок Дворца",
 "split":[
-{"date":"2008-09-21","source":"https://o-site.spb.ru/_races/080921/080921_res.htm","local":"o-site.spb.ru/_races/080921/080921_res.htm","date_from":"запись","sha256":"b419d04403088832","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-09-21","source":"https://o-site.spb.ru/_races/080921/080921_res.htm","local":"o-site.spb.ru/_races/080921/080921_res.htm","date_from":"запись","sha256":"b419d04403088832","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"М10","results":[
 {"last":"ИВАНОВ","first":"НИКИТА","year":1999,"team":"ПОЛЯРНАЯ ЗВЕЗДА","bib":"15","rank":"1ю","status":"OK","time":1008,"points":6,"punches":[[42,283],[40,456],[37,580],[34,852],[36,916],[100,979]]},

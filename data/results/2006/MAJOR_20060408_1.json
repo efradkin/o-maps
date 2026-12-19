@@ -1,0 +1,56 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MAJOR_20060408_1",
+"date":"2006-04-08",
+"name":"Чемпионат России, спринт",
+"res":[
+{"date":"2006-04-08","source":"https://moscompass.ru/news/2006/20060408f.htm","local":"moscompass.ru/news/2006/20060408f.htm","date_from":"запись","sha256":"aa1b36c3dfaedf27","parser":"winorient","converter":2,"software":"WinOrient","title":"Чемпионат России по спортивному ориентированию г. Светлогорск Калининградской области спринт, финал 8 апреля 2006 г.,",
+"classes":[
+{"name":"ЖЭ","results":[
+{"name":"Рябкина Татьяна","year":1980,"team":"Москва","bib":"120","rank":"МСМК","status":"OK","place":1,"time":1056},
+{"name":"Станченко Лариса","year":1983,"team":"Красноярский край","bib":"111","rank":"МС","status":"OK","place":2,"time":1141},
+{"name":"Михалко Ирина","year":1967,"team":"Респ. Карелия","bib":"115","rank":"МСМК","status":"OK","place":3,"time":1175},
+{"name":"Коржова Наталья","year":1983,"team":"Белгородская обл.","bib":"119","rank":"МСМК","status":"OK","place":4,"time":1177},
+{"name":"Новикова Юлия","year":1980,"team":"Белгородская обл.","bib":"117","rank":"МСМК","status":"OK","place":5,"time":1200},
+{"name":"Виноградова Галина","year":1979,"team":"Алтайский край","bib":"112","rank":"МС","status":"OK","place":6,"time":1222},
+{"name":"Лозинская Светлана","year":1975,"team":"Респ. Карелия","bib":"113","rank":"МС","status":"OK","place":7,"time":1230},
+{"name":"Яксанова Татьяна","year":1967,"team":"Ивановская обл.","bib":"118","rank":"МСМК","status":"OK","place":8,"time":1247},
+{"name":"Ляпсина Надежда","year":1989,"team":"Респ. Карелия","bib":"101","rank":"КМС","status":"OK","place":9,"time":1280},
+{"name":"Ежкова Галина","year":1988,"team":"Респ. Карелия","bib":"104","rank":"КМС","status":"OK","place":9,"time":1280},
+{"name":"Родионова Екатерина","year":1984,"team":"Воронежская обл.","bib":"114","rank":"МС","status":"OK","place":11,"time":1297},
+{"name":"Фадеева Анна","year":1969,"team":"Респ. Башкортостан","bib":"116","rank":"МСМК","status":"OK","place":12,"time":1305},
+{"name":"Бибикова Елена","year":1986,"team":"Белгородская обл.","bib":"109","rank":"МС","status":"OK","place":13,"time":1319},
+{"name":"Новикова Ольга","year":1985,"team":"Пермский  край","bib":"108","rank":"МСМК","status":"OK","place":14,"time":1342},
+{"name":"Савченко Анна","year":1985,"team":"Москва","bib":"105","rank":"КМС","status":"OK","place":15,"time":1380},
+{"name":"Дермер Алёна","year":1981,"team":"Красноярский край","bib":"106","rank":"МС","status":"OK","place":16,"time":1423},
+{"name":"Филатова Елена","year":1982,"team":"Белгородская обл.","bib":"107","rank":"I","status":"OK","place":17,"time":1557},
+{"name":"Гуревич Лариса","year":1974,"team":"Челябинская обл.","bib":"103","rank":"МС","status":"OK","place":18,"time":1561},
+{"name":"Ежкова Тамара","year":1990,"team":"Респ. Карелия","bib":"102","rank":"КМС","status":"OK","place":19,"time":2230},
+{"name":"Тархова Ирина","year":1981,"team":"Свердловская обл.","bib":"110","rank":"МС","status":"NR"}
+]},
+{"name":"МЭ","results":[
+{"name":"Ряполов Роман","year":1982,"team":"Белгородская обл.","bib":"20","rank":"МС","status":"OK","place":1,"time":1018},
+{"name":"Давыдов Максим","year":1976,"team":"Самарская обл.","bib":"17","rank":"МСМК","status":"OK","place":2,"time":1027},
+{"name":"Бортник Алексей","year":1983,"team":"Москва","bib":"8","rank":"МСМК","status":"OK","place":3,"time":1043},
+{"name":"Новиков Валентин","year":1974,"team":"Белгородская обл.","bib":"12","rank":"МСМК","status":"OK","place":4,"time":1056},
+{"name":"Щербаков Александр","year":1977,"team":"Воронежская обл.","bib":"7","rank":"МС","status":"OK","place":5,"time":1073},
+{"name":"Меренцов Сергей","year":1979,"team":"Красноярский край","bib":"19","rank":"МС","status":"OK","place":6,"time":1079},
+{"name":"Цветков Дмитрий","year":1983,"team":"Ленинградская обл.","bib":"11","rank":"МСМК","status":"OK","place":7,"time":1084},
+{"name":"Костылев Егор","year":1982,"team":"Москва","bib":"18","rank":"МС","status":"OK","place":8,"time":1096},
+{"name":"Новиков Леонид","year":1984,"team":"Белгородская обл.","bib":"15","rank":"МС","status":"OK","place":9,"time":1100},
+{"name":"Соколов Данила","year":1972,"team":"Московская обл.","bib":"6","rank":"МС","status":"OK","place":10,"time":1115},
+{"name":"Гришман Денис","year":1981,"team":"Респ. Карелия","bib":"9","rank":"МС","status":"OK","place":11,"time":1134},
+{"name":"Гаврилов Евгений","year":1977,"team":"Москва","bib":"14","rank":"МС","status":"OK","place":12,"time":1137},
+{"name":"Сидоров Алексей","year":1985,"team":"Респ. Татарстан","bib":"16","rank":"МС","status":"OK","place":13,"time":1155},
+{"name":"Ефимов Роман","year":1976,"team":"Москва","bib":"3","rank":"МСМК","status":"OK","place":14,"time":1158},
+{"name":"Климов Игорь","year":1976,"team":"Московская обл.","bib":"4","rank":"МС","status":"OK","place":15,"time":1190},
+{"name":"Задорожный Александр","year":1987,"team":"Краснодарский край","bib":"2","rank":"КМС","status":"OK","place":16,"time":1212},
+{"name":"Павилайнен Алексей","year":1971,"team":"Респ. Карелия","bib":"5","rank":"МС","status":"OK","place":17,"time":1303},
+{"name":"Кот Владимир","year":1985,"team":"Красноярский край","bib":"10","rank":"МС","status":"OK","place":18,"time":1305},
+{"name":"Харченко Александр","year":1984,"team":"Воронежская обл.","bib":"1","rank":"МС","status":"OK","place":19,"time":1336},
+{"name":"Сычёв Максим","year":1985,"team":"Воронежская обл.","bib":"13","rank":"МС","status":"OK","place":20,"time":1337}
+]}
+]}
+]
+}

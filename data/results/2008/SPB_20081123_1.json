@@ -5,7 +5,7 @@
 "date":"2008-11-23",
 "name":"Снежная Тропа, 1 этап",
 "split":[
-{"date":"2008-11-23","source":"https://o-site.spb.ru/_races/081123/081123_splits.htm","local":"o-site.spb.ru/_races/081123/081123_splits.htm","date_from":"запись","sha256":"6c9beff6217eb004","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru","duplicates":[{"source":"https://o-site.spb.ru/_races/081123/081123_res.zip","local":"o-site.spb.ru/_races/081123/081123_res.zip.unpacked/081123_splits.htm","sha256":"6c9beff6217eb004"}],
+{"date":"2008-11-23","source":"https://o-site.spb.ru/_races/081123/081123_splits.htm","local":"o-site.spb.ru/_races/081123/081123_splits.htm","date_from":"запись","sha256":"6c9beff6217eb004","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru","duplicates":[{"source":"https://o-site.spb.ru/_races/081123/081123_res.zip","local":"o-site.spb.ru/_races/081123/081123_res.zip.unpacked/081123_splits.htm","sha256":"6c9beff6217eb004"}],
 "classes":[
 {"name":"М10","results":[
 {"last":"ГУРЛЕВ","first":"КИРИЛЛ","team":"70 СЕСТРОРЕЦК - ВШ","bib":"851","status":"OK","time":789,"points":5,"punches":[[31,153],[39,291],[40,353],[44,475],[100,739]]},

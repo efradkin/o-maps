@@ -5,7 +5,7 @@
 "date":"2008-11-29",
 "name":"Горный кросс-14",
 "split":[
-{"date":"2008-11-29","source":"https://o-site.spb.ru/_races/081129/081129_split.htm","local":"o-site.spb.ru/_races/081129/081129_split.htm","date_from":"запись","sha256":"3b53a4ca49a1b879","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru","duplicates":[{"source":"https://o-site.spb.ru/_races/081129/081129_split.zip","local":"o-site.spb.ru/_races/081129/081129_split.zip.unpacked/081129_split.htm","sha256":"3b53a4ca49a1b879"}],
+{"date":"2008-11-29","source":"https://o-site.spb.ru/_races/081129/081129_split.htm","local":"o-site.spb.ru/_races/081129/081129_split.htm","date_from":"запись","sha256":"3b53a4ca49a1b879","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru","duplicates":[{"source":"https://o-site.spb.ru/_races/081129/081129_split.zip","local":"o-site.spb.ru/_races/081129/081129_split.zip.unpacked/081129_split.htm","sha256":"3b53a4ca49a1b879"}],
 "classes":[
 {"name":"24H","results":[
 {"last":"РОМАНЕНКОВ","first":"СЕРГЕЙ","team":"МАИ - Светлый путь","bib":"171","status":"OK","time":72692,"points":224,"punches":[[23,361],[28,1533],[29,2121],[30,3222],[31,3836],[40,4796],[44,5755],[32,7105],[36,7827],[45,8418],[39,9560],[34,10599],[33,11287],[35,12657],[41,14616],[24,16590],[37,18002],[38,19143],[48,20434],[55,21588],[47,22754],[46,23631],[56,25238],[72,27874],[71,30148],[60,32587],[57,33731],[58,34700],[65,36283],[68,38242],[70,39950],[69,40916],[67,42735],[66,43544],[64,45016],[63,48603],[62,49798],[54,50880],[42,52205],[53,53749],[59,55708],[61,57316],[73,59901],[51,62365],[50,63236],[52,64785],[49,66159],[43,67592],[22,69169],[25,70167],[26,70958],[27,71655]]},
@@ -160,7 +160,7 @@
 ]}
 ],
 "res":[
-{"date":"2008-11-29","source":"https://o-site.spb.ru/_races/081129/081129_res.htm","local":"o-site.spb.ru/_races/081129/081129_res.htm","date_from":"запись","sha256":"098902bfa87aa0cc","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-11-29","source":"https://o-site.spb.ru/_races/081129/081129_res.htm","local":"o-site.spb.ru/_races/081129/081129_res.htm","date_from":"запись","sha256":"098902bfa87aa0cc","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"24H","results":[
 {"last":"РОМАНЕНКОВ","first":"СЕРГЕЙ","year":1984,"team":"МАИ - Светлый путь","bib":"171","status":"OK","time":72692,"points":224},

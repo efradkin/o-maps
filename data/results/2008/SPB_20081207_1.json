@@ -5,7 +5,7 @@
 "date":"2008-12-07",
 "name":"Снежная Тропа, 2 этап",
 "split":[
-{"date":"2008-12-07","source":"https://o-site.spb.ru/_races/081207/081207_split.zip","local":"o-site.spb.ru/_races/081207/081207_split.zip.unpacked/081207_split.htm","date_from":"запись","sha256":"716dacc51e2d837f","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-12-07","source":"https://o-site.spb.ru/_races/081207/081207_split.zip","local":"o-site.spb.ru/_races/081207/081207_split.zip.unpacked/081207_split.htm","date_from":"запись","sha256":"716dacc51e2d837f","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"М10","controls":[51,55,53,100],"results":[
 {"last":"ЛУКАШЕВИЧ","first":"АНТОН","team":"10 ВЕСТА ПРИОЗЕРСК","bib":"610","status":"OK","place":1,"time":759,"splits":[152,366,526,746]},

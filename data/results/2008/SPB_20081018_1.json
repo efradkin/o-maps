@@ -6,7 +6,7 @@
 "endDate":"2008-10-19",
 "name":"Золотая Осень",
 "split":[
-{"date":"2008-10-18","source":"https://o-site.spb.ru/_races/08101819/08101819_split.zip","local":"o-site.spb.ru/_races/08101819/08101819_split.zip.unpacked/081018_split.htm","date_from":"имя файла","sha256":"6032fb2f8927956c","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-10-18","source":"https://o-site.spb.ru/_races/08101819/08101819_split.zip","local":"o-site.spb.ru/_races/08101819/08101819_split.zip.unpacked/081018_split.htm","date_from":"имя файла","sha256":"6032fb2f8927956c","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"H12","controls":[53,51,33,52,100],"results":[
 {"last":"ШАЙКИН","first":"НИКОЛАЙ","team":"Г.ВСЕВОЛОЖСК","bib":"119","status":"OK","place":1,"time":779,"splits":[114,341,462,631,708]},
@@ -316,7 +316,7 @@
 {"last":"ВАСИЛЬЕВА","first":"ВАЛЕНТИНА","team":"КСО АЗИМУТ","bib":"94","status":"MP","splits":[872,1821,2231,2658,3636,3974,null,6354,null,null]}
 ]}
 ]},
-{"date":"2008-10-19","source":"https://o-site.spb.ru/_races/08101819/08101819_split.zip","local":"o-site.spb.ru/_races/08101819/08101819_split.zip.unpacked/081019_split.htm","date_from":"имя файла","sha256":"d951f179693882e9","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-10-19","source":"https://o-site.spb.ru/_races/08101819/08101819_split.zip","local":"o-site.spb.ru/_races/08101819/08101819_split.zip.unpacked/081019_split.htm","date_from":"имя файла","sha256":"d951f179693882e9","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"H12","results":[
 {"last":"КУРГУЗКИН","first":"ВИКТОР","team":"Г.ВСЕВОЛОЖСК","bib":"147.1","status":"OK","place":1,"time":490,"punches":[[49,44],[50,188],[52,284],[53,369],[55,425],[100,479]]},
@@ -587,7 +587,7 @@
 ]}
 ],
 "res":[
-{"date":"2008-10-18","source":"https://o-site.spb.ru/_races/08101819/081018_res.htm","local":"o-site.spb.ru/_races/08101819/081018_res.htm","date_from":"имя файла","sha256":"7c9e06bb3c27f7ef","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-10-18","source":"https://o-site.spb.ru/_races/08101819/081018_res.htm","local":"o-site.spb.ru/_races/08101819/081018_res.htm","date_from":"имя файла","sha256":"7c9e06bb3c27f7ef","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"H12","results":[
 {"last":"ШАЙКИН","first":"НИКОЛАЙ","team":"Г.ВСЕВОЛОЖСК","bib":"119","status":"OK","place":1,"time":779},
@@ -897,7 +897,7 @@
 {"last":"ВАСИЛЬЕВА","first":"ВАЛЕНТИНА","team":"КСО АЗИМУТ","bib":"94","status":"MP"}
 ]}
 ]},
-{"date":"2008-10-19","source":"https://o-site.spb.ru/_races/08101819/081019_res.htm","local":"o-site.spb.ru/_races/08101819/081019_res.htm","date_from":"имя файла","sha256":"209924ee9a462722","parser":"sfr","converter":3,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
+{"date":"2008-10-19","source":"https://o-site.spb.ru/_races/08101819/081019_res.htm","local":"o-site.spb.ru/_races/08101819/081019_res.htm","date_from":"имя файла","sha256":"209924ee9a462722","parser":"sfr","converter":4,"software":"SFR","title":"SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru",
 "classes":[
 {"name":"H12","results":[
 {"last":"БОГМАЦЕР ШЕИН","first":"ЛЕОНИД ЕГОР","team":"Г.СОСНОВЫЙ БОР., Г.СОСНОВЫЙ БОР.","bib":"135","status":"OK","place":1,"time":1049},
