@@ -5,7 +5,7 @@
 "date":"2021-11-28",
 "name":"Снежная тропа, Буферный парк",
 "split":[
-{"date":"2021-11-28","source":"https://o-site.spb.ru/_races/211128_ST/split1.htm","local":"o-site.spb.ru/_races/211128_ST/split1.htm","date_from":"запись","sha256":"9e91e025a7bafa6d","parser":"sfr","converter":3,"software":"SFR","title":"Снежная тропа. Пушкин, Буферный парк, 28.11.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-11-28","source":"https://o-site.spb.ru/_races/211128_ST/split1.htm","local":"o-site.spb.ru/_races/211128_ST/split1.htm","date_from":"запись","sha256":"9e91e025a7bafa6d","parser":"sfr","converter":4,"software":"SFR","title":"Снежная тропа. Пушкин, Буферный парк, 28.11.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М09","results":[
 {"name":"ТИХОМИРОВ НИКОЛАЙ","year":2012,"team":"Ижора ДТДиМ Колпино","bib":"1632","rank":"2ю","status":"OK","place":1,"time":499,"punches":[[48,50],[31,130],[33,159],[32,248],[35,317],[53,374],[100,475]]},

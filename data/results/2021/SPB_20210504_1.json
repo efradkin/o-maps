@@ -5,7 +5,7 @@
 "date":"2021-05-04",
 "name":"Кубок Белых ночей, 14 этап",
 "split":[
-{"date":"2021-05-04","source":"http://o-site.spb.ru/_races/2021BN/210504_split.htm","local":"o-site.spb.ru/_races/2021BN/210504_split.htm","date_from":"запись","sha256":"8e8cc326067380b6","parser":"sfr","converter":3,"software":"SFR","title":"КБН 14 этап. 14 этап, 04.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-04","source":"http://o-site.spb.ru/_races/2021BN/210504_split.htm","local":"o-site.spb.ru/_races/2021BN/210504_split.htm","date_from":"запись","sha256":"8e8cc326067380b6","parser":"sfr","converter":4,"software":"SFR","title":"КБН 14 этап. 14 этап, 04.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[34,33,32,31,41,43,47,46,45,44,42,36,48,49,50,51,52,53,35,37,100],"results":[
 {"last":"ДОЛИНИН","first":"ВЛАДИМИР","bib":"141","status":"OK","place":1,"time":3380,"splits":[149,238,338,480,null,937,1137,1335,1451,1583,1861,2043,2105,2276,2675,2841,3021,3192,3267,3291,3451],"invalid":"время на КП 3451 с больше результата 3380 с"},

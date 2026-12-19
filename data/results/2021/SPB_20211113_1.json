@@ -5,7 +5,7 @@
 "date":"2021-11-13",
 "name":"«Техника и Тактика» индивидуальная тренировка",
 "split":[
-{"date":"2021-11-13","source":"https://o-site.spb.ru/_races/2021TT/211113_split.htm","local":"o-site.spb.ru/_races/2021TT/211113_split.htm","date_from":"запись","sha256":"8e9630bba5b67b82","parser":"sfr","converter":3,"software":"SFR","title":"Техника и Тактика - 12. тренировка, 13.11.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-11-13","source":"https://o-site.spb.ru/_races/2021TT/211113_split.htm","local":"o-site.spb.ru/_races/2021TT/211113_split.htm","date_from":"запись","sha256":"8e9630bba5b67b82","parser":"sfr","converter":4,"software":"SFR","title":"Техника и Тактика - 12. тренировка, 13.11.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЖ10-12","controls":[31,32,33,34,35,36,37,54],"results":[
 {"name":"Кисиль Фома","year":2009,"team":"Белые Ночи","bib":"206","status":"OK","place":1,"time":1003,"splits":[36,289,350,424,546,572,802,988]},

@@ -5,7 +5,7 @@
 "date":"2021-05-09",
 "name":"Весенний Марш-бросок",
 "split":[
-{"date":"2021-05-09","source":"https://kandid.ru/vmb21s.htm","local":"kandid.ru/vmb21s.htm","date_from":"запись","sha256":"682c6f10d4cf06aa","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 2021, 09-10.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-09","source":"https://kandid.ru/vmb21s.htm","local":"kandid.ru/vmb21s.htm","date_from":"запись","sha256":"682c6f10d4cf06aa","parser":"sfr","converter":4,"software":"SFR","title":"Весенний Марш-Бросок 2021, 09-10.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М","results":[
 {"last":"Балыков","first":"Константин","team":"Здравствуй дерево","bib":"151","status":"OK","place":1,"time":42362,"punches":[[31,1515],[32,2245],[33,4944],[34,8186],[35,11333],[36,14072],[37,16307],[38,19175],[250,80701],[40,81629],[41,82459],[42,84339],[43,86128],[44,87706],[45,89929],[46,92597],[47,96933],[48,99074],[49,101795]],"invalid":"время на КП 101795 с больше результата 42362 с"},
@@ -266,7 +266,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-05-09","source":"https://kandid.ru/vmb21r.htm","local":"kandid.ru/vmb21r.htm","date_from":"запись","sha256":"b50841010d42a681","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 2021, 09-10.05.2021. Протокол результатов.",
+{"date":"2021-05-09","source":"https://kandid.ru/vmb21r.htm","local":"kandid.ru/vmb21r.htm","date_from":"запись","sha256":"b50841010d42a681","parser":"sfr","converter":4,"software":"SFR","title":"Весенний Марш-Бросок 2021, 09-10.05.2021. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"Балыков","first":"Константин","team":"Здравствуй дерево","bib":"151","status":"OK","place":1,"time":42362},

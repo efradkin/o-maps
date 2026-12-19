@@ -5,7 +5,7 @@
 "date":"2021-01-16",
 "name":"Индивидуальная тренировка Weekly Orient Ollila",
 "split":[
-{"date":"2021-01-16","source":"https://o-site.spb.ru/_races/2021_WO/210116_split.htm","local":"o-site.spb.ru/_races/2021_WO/210116_split.htm","date_from":"запись","sha256":"714172f506efca3a","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient Ollila. классика, 16.01.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-01-16","source":"https://o-site.spb.ru/_races/2021_WO/210116_split.htm","local":"o-site.spb.ru/_races/2021_WO/210116_split.htm","date_from":"запись","sha256":"714172f506efca3a","parser":"sfr","converter":4,"software":"SFR","title":"Weekly Orient Ollila. классика, 16.01.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,33,34,35,53,36,37,38,39,40,51,50,49,48,56,57,47,46,44,52,41,42,54,43,55,32,100],"results":[
 {"last":"ФЕДОСИН","first":"АНТОН","team":"Zenmoney.ru","bib":"105","status":"OK","place":1,"time":2147,"splits":[67,146,207,null,378,null,0,569,null,992,1048,1129,1192,1274,1320,1393,1449,1490,1576,1626,1725,1795,1835,2028,2040,2086,2132],"invalid":"накопленные времена убывают"},
@@ -71,7 +71,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-01-16","source":"https://o-site.spb.ru/_races/2021_WO/210116_res.htm","local":"o-site.spb.ru/_races/2021_WO/210116_res.htm","date_from":"запись","sha256":"9f5f690c4fe3fc61","parser":"sfr","converter":3,"software":"SFR","title":"Weekly Orient Ollila. классика, 16.01.2021. Протокол результатов.",
+{"date":"2021-01-16","source":"https://o-site.spb.ru/_races/2021_WO/210116_res.htm","local":"o-site.spb.ru/_races/2021_WO/210116_res.htm","date_from":"запись","sha256":"9f5f690c4fe3fc61","parser":"sfr","converter":4,"software":"SFR","title":"Weekly Orient Ollila. классика, 16.01.2021. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ФЕДОСИН","first":"АНТОН","team":"Zenmoney.ru","bib":"105","status":"OK","place":1,"time":2147},

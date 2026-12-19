@@ -5,7 +5,7 @@
 "date":"2021-11-13",
 "name":"индивидуальная тренировка «Горный кросс-86»",
 "split":[
-{"date":"2021-11-13","source":"https://o-site.spb.ru/_races/2021GK/211113R_split.htm","local":"o-site.spb.ru/_races/2021GK/211113R_split.htm","date_from":"запись","sha256":"cbb10abeba999580","parser":"sfr","converter":3,"software":"SFR","title":"Горный Кросс - 86. рогейн, 13.11.2021, Орехово. СПЛИТЫ.",
+{"date":"2021-11-13","source":"https://o-site.spb.ru/_races/2021GK/211113R_split.htm","local":"o-site.spb.ru/_races/2021GK/211113R_split.htm","date_from":"запись","sha256":"cbb10abeba999580","parser":"sfr","converter":4,"software":"SFR","title":"Горный Кросс - 86. рогейн, 13.11.2021, Орехово. СПЛИТЫ.",
 "classes":[
 {"name":"2-Ru","results":[
 {"name":"Фрадкин-Евгений -","team":"лично","bib":"124","status":"OK","place":1,"time":7089,"points":25,"punches":[[22,546],[23,1149],[40,1983],[32,2339],[31,2862],[39,4027],[38,4825],[30,6007],[21,6833]]},

@@ -5,7 +5,7 @@
 "date":"2021-09-12",
 "name":"Чемпионат и Первенство Ленинградской области",
 "split":[
-{"date":"2021-09-12","source":"https://o-site.spb.ru/_races/210911_lo/split.htm","local":"o-site.spb.ru/_races/210911_lo/split.htm","date_from":"запись","sha256":"449aa065bafc4120","parser":"sfr","converter":3,"software":"SFR","title":"ЧиП ЛО. Петяярви, 12.09.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-09-12","source":"https://o-site.spb.ru/_races/210911_lo/split.htm","local":"o-site.spb.ru/_races/210911_lo/split.htm","date_from":"запись","sha256":"449aa065bafc4120","parser":"sfr","converter":4,"software":"SFR","title":"ЧиП ЛО. Петяярви, 12.09.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"name":"СОРОКИНА Меланья","year":2011,"team":"Ювента,Сосновый Бор.ШАА","bib":"222","rank":"3ю","status":"OK","place":1,"time":1247,"splits":[549,695,808,1046,1155,1220]},

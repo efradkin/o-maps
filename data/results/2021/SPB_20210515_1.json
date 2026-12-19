@@ -5,7 +5,7 @@
 "date":"2021-05-15",
 "name":"Чемпионат и Первенство Ленинградской области",
 "split":[
-{"date":"2021-05-15","source":"https://o-site.spb.ru/_races/210515lo/210515_split_LO.htm","local":"o-site.spb.ru/_races/210515lo/210515_split_LO.htm","date_from":"запись","sha256":"2cf5d178287c67bf","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-спринт, 15.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-15","source":"https://o-site.spb.ru/_races/210515lo/210515_split_LO.htm","local":"o-site.spb.ru/_races/210515lo/210515_split_LO.htm","date_from":"запись","sha256":"2cf5d178287c67bf","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-спринт, 15.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12 ло","controls":[37,44,38,35,45,47,49,50,51,31,100],"results":[
 {"name":"ТОЛСТОВА СОФИЯ","team":"БЕЛЫЕ НОЧИ Всеволожский ЦФКС","bib":"2001","status":"OK","place":1,"time":551,"splits":[127,149,174,239,304,337,356,396,450,517,538]},

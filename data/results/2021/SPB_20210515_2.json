@@ -5,7 +5,7 @@
 "date":"2021-05-15",
 "name":"Чемпионат и Первенство Санкт-Петербурга, спринт",
 "split":[
-{"date":"2021-05-15","source":"https://o-site.spb.ru/_races/210515/210515_split.htm","local":"o-site.spb.ru/_races/210515/210515_split.htm","date_from":"запись","sha256":"77e9f94f75e8ca1c","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-спринт, 15.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-15","source":"https://o-site.spb.ru/_races/210515/210515_split.htm","local":"o-site.spb.ru/_races/210515/210515_split.htm","date_from":"запись","sha256":"77e9f94f75e8ca1c","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс-спринт, 15.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,44,33,47,49,70,72,54,57,100],"results":[
 {"name":"ЗДЕБЛОВСКИЙ КОНСТАНТИН","team":"NORD WEST СДЮШОР №2","bib":"357","status":"OK","place":1,"time":531,"splits":[63,106,153,263,292,345,414,448,503,519]},

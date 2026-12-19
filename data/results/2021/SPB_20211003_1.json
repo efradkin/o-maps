@@ -5,7 +5,7 @@
 "date":"2021-10-03",
 "name":"Чемпионат и Первенство Санкт-Петербурга, классика",
 "split":[
-{"date":"2021-10-03","local":"orgeo.ru/18468/3_2021-10-03.json","date_from":"orgeo","sha256":"d97ca56f2a29f386","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2021-10-03","local":"orgeo.ru/18468/3_2021-10-03.json","date_from":"orgeo","sha256":"d97ca56f2a29f386","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[32,33,37,38,100],"results":[
 {"name":"КОНОНОВА ВАРВАРА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"108","status":"OK","place":1,"time":676,"splits":[112,268,367,548,658]},

@@ -5,7 +5,7 @@
 "date":"2021-06-14",
 "name":"Яркий Кубок #4",
 "split":[
-{"date":"2021-06-14","source":"https://o-site.spb.ru/_races/2021YC/210614_split.htm","local":"o-site.spb.ru/_races/2021YC/210614_split.htm","date_from":"запись","sha256":"9dbc6631ae4e9ab7","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 19/21. 4 этап, 14.06.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-06-14","source":"https://o-site.spb.ru/_races/2021YC/210614_split.htm","local":"o-site.spb.ru/_races/2021YC/210614_split.htm","date_from":"запись","sha256":"9dbc6631ae4e9ab7","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок - 19/21. 4 этап, 14.06.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[41,31,32,33,42,34,62,43,100],"results":[
 {"name":"Майер Егор","year":2009,"team":"Калинка СПб","bib":"686","status":"OK","place":1,"time":3183,"splits":[150,299,520,672,949,1265,1872,3020,3167]},

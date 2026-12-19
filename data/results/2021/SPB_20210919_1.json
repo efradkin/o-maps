@@ -5,7 +5,7 @@
 "date":"2021-09-19",
 "name":"Чемпионат и Первенство СПб — спорт глухих, спринт",
 "split":[
-{"date":"2021-09-19","source":"https://o-site.spb.ru/_races/210919_deaf/210919_deaf_splits.htm","local":"o-site.spb.ru/_races/210919_deaf/210919_deaf_splits.htm","date_from":"запись","sha256":"783b58154db450be","parser":"sfr","converter":3,"software":"SFR","title":"ЧиП СПб по СО - спорт глухих. кросс-спринт 1142091711Я, 19.09.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-09-19","source":"https://o-site.spb.ru/_races/210919_deaf/210919_deaf_splits.htm","local":"o-site.spb.ru/_races/210919_deaf/210919_deaf_splits.htm","date_from":"запись","sha256":"783b58154db450be","parser":"sfr","converter":4,"software":"SFR","title":"ЧиП СПб по СО - спорт глухих. кросс-спринт 1142091711Я, 19.09.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МУЖЧИНЫ","controls":[31,42,45,32,36,48,41,39,40,34,50,44,33,46,47,37,49,38,35,52,100],"results":[
 {"last":"БИБИЧ","first":"ПАВЕЛ","team":"\"31КП\"-СЕСТРОРЕЦК","bib":"123","status":"OK","place":1,"time":875,"splits":[27,47,107,154,231,259,322,359,403,460,485,522,579,612,632,658,709,729,776,820,856]},

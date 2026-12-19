@@ -5,7 +5,7 @@
 "date":"2021-01-03",
 "name":"Индивидуальная тренировка",
 "split":[
-{"date":"2021-01-03","source":"https://o-site.spb.ru/_races/210103_kur/210103_split.htm","local":"o-site.spb.ru/_races/210103_kur/210103_split.htm","date_from":"запись","sha256":"09a15fd57316315b","parser":"sfr","converter":3,"software":"SFR","title":"New year's day of orienteering. , 02:47:01 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖВ МВ ЖА ЖС МС ЖД МД МА",
+{"date":"2021-01-03","source":"https://o-site.spb.ru/_races/210103_kur/210103_split.htm","local":"o-site.spb.ru/_races/210103_kur/210103_split.htm","date_from":"запись","sha256":"09a15fd57316315b","parser":"sfr","converter":4,"software":"SFR","title":"New year's day of orienteering. , 02:47:01 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖВ МВ ЖА ЖС МС ЖД МД МА",
 "classes":[
 {"name":"МА","controls":[44,43,42,45,31,40,38,35,36,32,33,37,34,39,41,31,44,0],"results":[
 {"last":"Наконечный","first":"Дмитрий","team":"Белые ночи","bib":"127","status":"OK","place":1,"time":2351,"splits":[178,266,359,481,576,724,823,953,1061,1237,1573,1759,1816,1953,2052,2216,2311,0],"invalid":"накопленные времена убывают"},
@@ -115,7 +115,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-01-03","source":"https://o-site.spb.ru/_races/210103_kur/210103_res.htm","local":"o-site.spb.ru/_races/210103_kur/210103_res.htm","date_from":"запись","sha256":"496874094d93ed4a","parser":"sfr","converter":3,"software":"SFR","title":"New year's day of orienteering. , 02:47:01 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖВ МВ ЖА ЖС МС ЖД МД МА",
+{"date":"2021-01-03","source":"https://o-site.spb.ru/_races/210103_kur/210103_res.htm","local":"o-site.spb.ru/_races/210103_kur/210103_res.htm","date_from":"запись","sha256":"496874094d93ed4a","parser":"sfr","converter":4,"software":"SFR","title":"New year's day of orienteering. , 02:47:01 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖВ МВ ЖА ЖС МС ЖД МД МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"Наконечный","first":"Дмитрий","team":"Белые ночи","bib":"127","status":"OK","place":1,"time":2351},

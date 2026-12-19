@@ -5,7 +5,7 @@
 "date":"2021-05-07",
 "name":"Кубок Белых ночей, 17 этап",
 "split":[
-{"date":"2021-05-07","source":"http://o-site.spb.ru/_races/2021BN/210508_split.htm","local":"o-site.spb.ru/_races/2021BN/210508_split.htm","date_from":"запись","sha256":"9d47bc86255d55e9","parser":"sfr","converter":3,"software":"SFR","title":"КБН 17 этап. 17 этап, 17:45:44 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА ЖА-рельеф МВ ЖВ МС МС-рельеф ЖС ЖС-рельеф MD ЖD МА",
+{"date":"2021-05-07","source":"http://o-site.spb.ru/_races/2021BN/210508_split.htm","local":"o-site.spb.ru/_races/2021BN/210508_split.htm","date_from":"запись","sha256":"9d47bc86255d55e9","parser":"sfr","converter":4,"software":"SFR","title":"КБН 17 этап. 17 этап, 17:45:44 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА ЖА-рельеф МВ ЖВ МС МС-рельеф ЖС ЖС-рельеф MD ЖD МА",
 "classes":[
 {"name":"МА","controls":[31,33,37,38,45,39,40,41,45,42,43,44,45,46,47,48,49,50,51,52,54,55,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"155","status":"OK","place":1,"time":2617,"splits":[87,268,501,646,775,916,1036,1129,1277,1407,1513,1596,1679,1768,1845,1895,2036,2090,2160,2259,2414,2529,2603]},

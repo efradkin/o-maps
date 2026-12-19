@@ -5,7 +5,7 @@
 "date":"2021-10-17",
 "name":"Старты в Зеркальном",
 "split":[
-{"date":"2021-10-17","source":"https://o-site.spb.ru/_races/211017_CZ/211017_split.htm","local":"o-site.spb.ru/_races/211017_CZ/211017_split.htm","date_from":"запись","sha256":"d85cf7970211b2d9","parser":"sfr","converter":3,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика, 17.10.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-10-17","source":"https://o-site.spb.ru/_races/211017_CZ/211017_split.htm","local":"o-site.spb.ru/_races/211017_CZ/211017_split.htm","date_from":"запись","sha256":"d85cf7970211b2d9","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика, 17.10.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,47,52,100],"results":[
 {"name":"АЗАДАНОВ АРТЕМ","team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"150","status":"OK","place":1,"time":779,"splits":[96,233,677,747]},
@@ -177,6 +177,194 @@
 {"name":"Ж18","controls":[34,33,38,40,41,42,39,44,45,46,43,48,50,51,100],"results":[
 {"name":"СОКОЛОВА МАРИЯ","team":"СпортТурСПб","bib":"154","status":"MP","splits":[1584,1660,2014,2364,2604,3032,3361,4086,4844,5283,5582,null,null,null,null]},
 {"name":"ОСИПОВА АНАСТАСИЯ","team":"СпортТурСПб","bib":"155","status":"MP","splits":[1405,1491,1837,2200,2423,2864,3184,3926,4674,5117,5422,null,null,null,null]}
+]}
+]}
+],
+"res":[
+{"date":"2021-10-17","source":"https://o-site.spb.ru/_races/211017_CZ/211017_res.htm","local":"o-site.spb.ru/_races/211017_CZ/211017_res.htm","date_from":"запись","sha256":"394df483aa77c5b7","parser":"sfr","converter":4,"software":"SFR","title":"Старты в Зеркальном. Кросс-классика, 17.10.2021. Протокол результатов.",
+"classes":[
+{"name":"М10","results":[
+{"name":"АЗАДАНОВ АРТЕМ","year":2011,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"150","rank":"3ю","status":"OK","place":1,"time":779},
+{"name":"ЛУКНИЦКИЙ Андрей","year":2012,"team":"ЛИЧНО","bib":"202","status":"OK","place":2,"time":809},
+{"name":"ВИНОГРАДОВ АЛЕКСАНДР","year":2011,"team":"Гольфстрим","bib":"116","status":"OK","place":3,"time":829},
+{"name":"НИКОЛАЕВ АРСЕНИЙ","year":2011,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"149","status":"OK","place":4,"time":909},
+{"name":"КАБАКОВ АРТЕМ","year":2012,"team":"КАЛИНКА ИВС","bib":"134","status":"OK","place":5,"time":918},
+{"name":"ВТОРУШИН Владимир","year":2012,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"201","status":"OK","place":6,"time":941},
+{"name":"СЕМЁНОВ ВСЕВЛОД","year":2011,"team":"Гольфстрим","bib":"117","status":"OK","place":7,"time":1132},
+{"name":"МИТИН МИХАИЛ","year":2013,"team":"Гольфстрим МИТИН","bib":"124","status":"OK","place":8,"time":1232},
+{"name":"РЕЗВУХИН АЛЕКСАНДР","year":2011,"team":"КАЛИНКА ИВС","bib":"133","status":"OK","place":9,"time":1323},
+{"name":"ИВАНОВ ИЛЬЯ","year":2011,"team":"NORDWEST","bib":"101","status":"OK","place":10,"time":1341},
+{"name":"ИНОЗЕМЦЕВ МИХАИЛ","year":2011,"team":"Гольфстрим","bib":"115","status":"MP"}
+]},
+{"name":"Ж10","results":[
+{"name":"КОЗЛОВА Мария","year":2013,"team":"ЛИЧНО","bib":"203","status":"OK","place":1,"time":911},
+{"name":"МАКСИМЕНКО СОФЬЯ","year":2011,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"146","status":"OK","place":2,"time":1183},
+{"name":"БАЗИЛЬ ЕВА","year":2013,"team":"КАЛИНКА ИВС","bib":"132","status":"OK","place":3,"time":1346}
+]},
+{"name":"М12","results":[
+{"name":"КУЗНЕЦОВ МАТВЕЙ","year":2010,"team":"КАЛИНКА ИВС","bib":"137","rank":"3ю","status":"OK","place":1,"time":1645},
+{"name":"БАБИЙ РОМАН","year":2010,"team":"КАЛИНКА ИВС","bib":"135","rank":"2ю","status":"OK","place":2,"time":1900},
+{"name":"БЫКОВ ФЁДОР","year":2010,"team":"Гольфстрим","bib":"119","rank":"3ю","status":"OK","place":3,"time":1932},
+{"name":"НАДИН ПАВЕЛ","year":2009,"team":"Гольфстрим","bib":"118","status":"OK","place":4,"time":2025},
+{"name":"ФИЛАТОВ АРСЕНИЙ","year":2009,"team":"КАЛИНКА ИВС","bib":"138","status":"OK","place":5,"time":2038},
+{"name":"ШАНБАХЕР ВЛАДИМ","year":2009,"team":"СпортТурСПб","bib":"157","status":"OK","place":6,"time":2089},
+{"name":"ЧЕРНЫХ АРСЕНИЙ","year":2009,"team":"Навигатор","bib":"142","rank":"1ю","status":"OK","place":7,"time":2252},
+{"name":"МАКСИМЕНКО АРТЕМ","year":2010,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"151","status":"OK","place":8,"time":2940},
+{"name":"АРАСЛАНОВ КИРИЛЛ","year":2010,"team":"КАЛИНКА ИВС","bib":"136","status":"OK","place":9,"time":3924}
+]},
+{"name":"Ж12","results":[
+{"name":"НАДИНА УЛЬЯНА","year":2009,"team":"Гольфстрим","bib":"113","status":"OK","place":1,"time":2141},
+{"name":"КОБЫЗЕВА МАРИЯ","year":2009,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"148","rank":"3ю","status":"OK","place":2,"time":2311},
+{"name":"БРОДСКАЯ ДИАНА","year":2010,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"147","status":"OK","place":3,"time":3039},
+{"name":"КАЛИНИНА МАРИЯ","year":2010,"team":"Гольфстрим","bib":"114","rank":"3р","status":"OK","place":4,"time":3408},
+{"name":"ТОЛСТИКОВА ВАРВАРА","year":2010,"team":"БалтийскийБерег - ОЕ","bib":"102","rank":"3ю","status":"OK","place":5,"time":4311},
+{"name":"ДРУЖИНИНА Ксения","year":2010,"team":"Навигатор","bib":"207","status":"MP"}
+]},
+{"name":"М14","results":[
+{"name":"МАЕРОВ АРСЕНИЙ","year":2008,"team":"ПЕТРОДВОРЦОВЫЙ ДДТ","bib":"145","rank":"1ю","status":"OK","place":1,"time":1469},
+{"name":"СЕВЕРИН ВЛАДИМИР","year":2008,"team":"Гольфстрим","bib":"121","rank":"3р","status":"OK","place":2,"time":1625},
+{"name":"ЦЫГАНОВ ЕГОР","year":2008,"team":"Гольфстрим","bib":"120","rank":"1ю","status":"OK","place":3,"time":1740},
+{"name":"КУРИЦЫН ОЛЕГ","year":2008,"team":"КАЛИНКА ИВС","bib":"139","rank":"1ю","status":"OK","place":4,"time":2010},
+{"name":"УФИМЦЕВ КОНСТАНТИН","year":2007,"team":"БалтийскийБерег - ОЕ","bib":"104","rank":"1р","status":"OK","place":5,"time":2064},
+{"name":"ЮГИН КОНСТАНТИН","year":2007,"team":"СпортТурСПб","bib":"158","status":"OK","place":6,"time":2488},
+{"name":"СТОЯНОВ ВАЛЕНТИН","year":2007,"team":"Гольфстрим","bib":"122","rank":"2ю","status":"OK","place":7,"time":3605}
+]},
+{"name":"Ж14","results":[
+{"name":"КОМОРИНА ЕКАТЕРИНА","year":2008,"team":"СпортТурСПб","bib":"152","status":"OK","place":1,"time":4474},
+{"name":"ШОШИНА Полина","year":2008,"team":"СпортТурСПб","bib":"211","status":"OK","place":2,"time":4523},
+{"name":"РЕЗАНКО Яна","year":2007,"team":"Навигатор","bib":"212","status":"MP"}
+]},
+{"name":"М16","results":[
+{"name":"ВАРАНКИН АРСЕНИЙ","year":2005,"team":"Гольфстрим","bib":"123","rank":"1р","status":"OK","place":1,"time":3021},
+{"name":"ЯКОВЛЕВ Иван","year":2006,"team":"СпортТурСПб","bib":"214","status":"OK","place":2,"time":3084},
+{"name":"КИРЕЕВ АНДРЕЙ","year":2006,"team":"СпортТурСПб","bib":"159","status":"OK","place":3,"time":3139},
+{"name":"РАЗУМОВ Захар","year":2005,"team":"СпортТурСПб","bib":"213","status":"OK","place":4,"time":3182},
+{"name":"МИРОШНИЧЕНКО СТАНИСЛАВ","year":2006,"team":"Навигатор","bib":"143","rank":"3ю","status":"OK","place":5,"time":5208}
+]},
+{"name":"Ж16","results":[
+{"name":"БОЙКОВА ОЛЬГА","year":2006,"team":"БалтийскийБерег - ОЕ","bib":"103","rank":"1р","status":"OK","place":1,"time":2942},
+{"name":"КУШИГИНА АНАСТАСИЯ","year":2005,"team":"СпортТурСПб","bib":"153","status":"DNS"}
+]},
+{"name":"М20","results":[
+{"name":"БАЦ КОНСТАНТИН","year":2000,"team":"ИТМО","bib":"131","rank":"кмс","status":"OK","place":1,"time":2496},
+{"name":"ПАРАЩУК МИХАИЛ","year":2002,"team":"ВКА","bib":"109","status":"OK","place":2,"time":2556},
+{"name":"ПЕСНЯКОВ ВЛАДИСЛАВ","year":2001,"team":"ИТМО","bib":"130","rank":"2р","status":"OK","place":3,"time":3208},
+{"name":"ЛЕНИНГ ЕГОР","year":2001,"team":"ВМА","bib":"112","rank":"1р","status":"OK","place":4,"time":3551},
+{"name":"ЯРУШ ИЛЬЯ","year":2002,"team":"ВКА","bib":"111","status":"OK","place":5,"time":3800},
+{"name":"СМИРНОВ Дмитрий","year":2001,"team":"МВАА","bib":"221","rank":"кмс","status":"OK","place":6,"time":4679},
+{"name":"КРЫЛОВ ИЛЬЯ","year":2001,"team":"ВКА","bib":"110","status":"OK","place":7,"time":5325},
+{"name":"САЖНЕВ МИХАИЛ","year":2002,"team":"ИТМО","bib":"128","status":"OK","place":8,"time":7223},
+{"name":"БОНДАРЕНКО АЛЕКСАНДР","year":2001,"team":"ВКА","bib":"107","rank":"кмс","status":"DNS"},
+{"name":"ВИНОГРАДОВ ГЕОРГИЙ","year":2002,"team":"ВКА","bib":"108","status":"DNS"},
+{"name":"САЖНЁВ Михаил","year":2002,"team":"ИТМО","bib":"222","rank":"3р","status":"DNS"},
+{"name":"ЖИСТИН ФЕДОР","year":2001,"team":"ИТМО","bib":"129","rank":"кмс","status":"DNS"}
+]},
+{"name":"Ж20","results":[
+{"name":"ЛЕБЕДЕВА НАТАЛЬЯ","year":2001,"team":"ЛИЧНО","bib":"141","status":"OK","place":1,"time":3835},
+{"name":"КАМЕНЕВА ЯНА","year":2001,"team":"ИТМО","bib":"126","status":"OK","place":2,"time":4075}
+]},
+{"name":"ДТР","results":[
+{"name":"НИКОЛАЕВА АНАСТАСИЯ","year":2013,"team":"СДЮШОР № 2 НОРД ВЕСТ","bib":"330","status":"OK","place":1,"time":2105},
+{"name":"КУПРИЕНКО ЮЛЯ","year":2015,"team":"ЛИЧНО","bib":"227","status":"OK","place":2,"time":2132},
+{"name":"ОРЛОВА Дарья","year":2011,"team":"СпортТурСПб","bib":"228","status":"OK","place":3,"time":2474},
+{"name":"ФЕДОТОВА АЛЕКСАНДРА","year":2015,"team":"СпортТурСПб","bib":"333","status":"OK","place":4,"time":2477},
+{"name":"КРУГЛОВА ПОЛИНА","year":2012,"team":"Навигатор","bib":"328","status":"OK","place":5,"time":2839},
+{"name":"ДЯТЛОВ МАКСИМ","year":2012,"team":"Навигатор","bib":"225","status":"OK","place":6,"time":2840},
+{"name":"КРУГЛОВ ИВАН","year":2012,"team":"Навигатор","bib":"329","status":"OK","place":7,"time":3037},
+{"name":"ГЮЛЬАХМЕДОВ ТИМУР","year":2012,"team":"Навигатор","bib":"327","status":"OK","place":8,"time":3053},
+{"name":"ПЕТРЯШЕВ ГЕОРГИЙ","year":2011,"team":"КАЛИНКА ИВС","bib":"315","status":"OK","place":9,"time":4168},
+{"name":"КУПИН РОМАН","year":2012,"team":"КАЛИНКА ИВС","bib":"321","status":"OK","place":10,"time":4171},
+{"name":"СЛОВОХОТОВ ДМИТРИЙ","year":2008,"team":"КАЛИНКА ИВС","bib":"308","status":"OK","place":11,"time":4172},
+{"name":"АСЕЕВ ЯРОСЛАВ","year":2012,"team":"КАЛИНКА ИВС","bib":"316","status":"OK","place":12,"time":4179},
+{"name":"ФЕДОТОВА ЕЛИЗАВЕТА","year":2007,"team":"КАЛИНКА ИВС","bib":"309","status":"OK","place":13,"time":4182},
+{"name":"ФЕДОРОВ АЛЕКСАНДР","year":2011,"team":"КАЛИНКА ИВС","bib":"319","status":"OK","place":13,"time":4182},
+{"name":"ОТИНОВ ВИТАЛИЙ","year":2011,"team":"КАЛИНКА ИВС","bib":"323","status":"OK","place":15,"time":4193},
+{"name":"КОРОТКОВ СЕРГЕЙ","year":2011,"team":"Гольфстрим","bib":"303","status":"OK","place":16,"time":4627},
+{"name":"КОЛЕСНИКОВ АЛЕКСАНДР","year":2012,"team":"Гольфстрим","bib":"305","status":"OK","place":17,"time":4638},
+{"name":"НИЛОВ АЛЕКСЕЙ","year":2012,"team":"Гольфстрим","bib":"306","status":"OK","place":18,"time":4650},
+{"name":"ТЕТЕНЬКИН ДАНИИЛ","year":2013,"team":"КАЛИНКА ИВС","bib":"311","status":"OK","place":19,"time":4767},
+{"name":"ВЕЛИКОТНЫЙ ПЕТР","year":2015,"team":"КАЛИНКА ИВС","bib":"318","status":"OK","place":20,"time":4778},
+{"name":"БЕРТОВ АРТЕМ","year":2012,"team":"КАЛИНКА ИВС","bib":"313","status":"OK","place":21,"time":4790},
+{"name":"РУБЕЦ КИРА","year":2014,"team":"КАЛИНКА Л","bib":"326","status":"OK","place":22,"time":4814},
+{"name":"КОМАРОВА ВАСИЛИСА","year":2015,"team":"КАЛИНКА ИВС","bib":"312","status":"OK","place":23,"time":4843},
+{"name":"ИВАНКИН АРСЕНИЙ","year":2011,"team":"КАЛИНКА ИВС","bib":"310","status":"OK","place":24,"time":4927},
+{"name":"БЕЗНОСОВА СОФИЯ","year":2013,"team":"КАЛИНКА ИВС","bib":"325","status":"OK","place":25,"time":4937},
+{"name":"ТЕТЕНЬКИНА КСЕНИЯ","year":2015,"team":"КАЛИНКА ИВС","bib":"307","status":"OK","place":26,"time":4956},
+{"name":"ГРЕХОВА КИРА","year":2014,"team":"КАЛИНКА ИВС","bib":"314","status":"OK","place":27,"time":5015},
+{"name":"КУРИЦЫН СЕРГЕЙ","year":2013,"team":"Бессонова лично","bib":"226","status":"MP"},
+{"name":"ПРОНИН СТЕПАН","year":2008,"team":"Гольфстрим","bib":"302","status":"MP"},
+{"name":"КОЧЕВАТОВ ИВАН","year":2008,"team":"Гольфстрим","bib":"304","status":"MP"},
+{"name":"ИСАЕВ АЛЕКСАНДР","year":2010,"team":"Гольфстрим","bib":"331","status":"MP"},
+{"name":"КУЗНЕЦОВА ВЕРОНИКА","year":2015,"team":"CUSTOMS","bib":"301","status":"DNS"},
+{"name":"ТРАВИН ВЕНИАМИН","year":2014,"team":"КАЛИНКА ИВС","bib":"317","status":"DNS"},
+{"name":"РУБЕЦ КИРА","year":2014,"team":"КАЛИНКА ИВС","bib":"320","status":"DNS"},
+{"name":"АНДРЕЕВ КИРИЛЛ","year":2007,"team":"КАЛИНКА ИВС","bib":"322","status":"DNS"},
+{"name":"ЧЕЧИН РОМАН","year":2013,"team":"КАЛИНКА ИВС","bib":"324","status":"DNS"}
+]},
+{"name":"Фитн дл","results":[
+{"name":"КАЗЫМОВ ВЛАДИСЛАВ","year":1973,"team":"raivola","bib":"352","rank":"3р","status":"OK","place":1,"time":1604},
+{"name":"МИТИН ФЁДОР","year":1990,"team":"Гольфстрим МИТИН","bib":"362","rank":"1р","status":"OK","place":2,"time":1782},
+{"name":"МАРКОВ АЛЕКСЕЙ","year":1987,"team":"ЭПС (Метрополитен)","bib":"375","status":"OK","place":3,"time":1871},
+{"name":"ПОЛОСКОВ Никита","year":2006,"team":"Навигатор","bib":"241","rank":"1р","status":"OK","place":4,"time":1917},
+{"name":"ФЕДОТОВА ЕВГЕНИЯ","year":1989,"team":"СпортТурСПб","bib":"371","rank":"1р","status":"OK","place":5,"time":1932},
+{"name":"ОРЛОВА ЮЛИЯ","year":1982,"team":"ЭПС (Метрополитен)","bib":"374","status":"OK","place":6,"time":1945},
+{"name":"БЕССОНОВА ЮЛИЯ","year":1980,"team":"Бессонова лично","bib":"356","rank":"1р","status":"OK","place":7,"time":1982},
+{"name":"СВЕТЛАНОВ КОНСТАНТИН","year":1984,"team":"Навигатор","bib":"369","rank":"1р","status":"OK","place":8,"time":1986},
+{"name":"ИВАНОВ АЛЕКСЕЙ","year":1973,"team":"NORDWEST","bib":"351","rank":"1р","status":"OK","place":9,"time":2040},
+{"name":"ХЛЫЗОВ ДМИТРИЙ","year":1992,"team":"ВШЭ","bib":"360","status":"OK","place":10,"time":2092},
+{"name":"ШУМСКИЙ Александр","year":1961,"team":"ЛИЧНО","bib":"243","status":"OK","place":11,"time":2325},
+{"name":"ВИЛЬКС ИЛЬЯ","year":1988,"team":"ЛИЧНО","bib":"366","status":"OK","place":12,"time":2364},
+{"name":"КОНДРАШКИН ИГОРЬ","year":1960,"team":"Азимут","bib":"353","rank":"мс","status":"OK","place":13,"time":2473},
+{"name":"ФАЛАЛЕЕВА ЕКАТЕРИНА","year":1993,"team":"ЛИЧНО","bib":"368","rank":"1р","status":"OK","place":14,"time":2528},
+{"name":"ВОРОБЬЁВ ДМИТРИЙ","year":1968,"team":"Юго-Запад","bib":"377","status":"OK","place":15,"time":2556},
+{"name":"ОЛЬШИН ВАСИЛИЙ","year":1960,"team":"ЛИЧНО","bib":"365","rank":"1р","status":"OK","place":16,"time":2577},
+{"name":"НИКОНОРОВ ВИТАЛИЙ","year":1983,"team":"Gatchina","bib":"350","status":"OK","place":17,"time":2741},
+{"name":"РАБИНОВИЧ АЛЕКСАНДР","year":1949,"team":"Барсуки","bib":"355","status":"OK","place":18,"time":2758},
+{"name":"АЛЕКСАНДРОВ ЕВГЕНИЙ","year":2000,"team":"ВМА","bib":"359","rank":"3р","status":"OK","place":19,"time":2780},
+{"name":"ШМИДТ ПАВЕЛ","year":2000,"team":"ВМА","bib":"357","rank":"3р","status":"OK","place":20,"time":2782},
+{"name":"ТАРАБРИН ДЕНИС","year":2000,"team":"ВМА","bib":"358","rank":"3р","status":"OK","place":21,"time":2910},
+{"name":"БАРМЕНКОВ ДМИТРИЙ","year":1964,"team":"Гольфстрим","bib":"361","status":"OK","place":22,"time":2952},
+{"name":"ТУМАРКИН ЯКОВ","year":1955,"team":"Спектр","bib":"370","rank":"3р","status":"OK","place":23,"time":3073},
+{"name":"КОНДРАШКИНА ЛИДИЯ","year":1962,"team":"Азимут","bib":"354","rank":"кмс","status":"OK","place":24,"time":3605},
+{"name":"ТКАЧЕНКО Геннадий","year":1950,"team":"ЛИЧНО","bib":"240","status":"OK","place":25,"time":4156},
+{"name":"БУГРЕЕВА АИДА","year":2000,"team":"ИТМО","bib":"363","status":"OK","place":26,"time":4662},
+{"name":"ФЕДОРОВА ДАРЬЯ","year":1990,"team":"ЭПС (Метрополитен)","bib":"376","status":"OK","place":27,"time":4728},
+{"name":"УМНИЦЫНА ЕЛЕНА","year":1979,"team":"Умницы","bib":"372","status":"OK","place":28,"time":4837},
+{"name":"УМНИЦЫН МИХАИЛ","year":1977,"team":"Умницы","bib":"373","status":"OK","place":29,"time":4838},
+{"name":"ДОРОШЕНКО Виталий","year":1948,"team":"ЛИЧНО","bib":"239","status":"OK","place":30,"time":4965},
+{"name":"ЗОЛКИНА Оксана","year":1969,"team":"Гольфстрим","bib":"238","status":"OK","place":31,"time":5368},
+{"name":"ЗОЛКОКИН Антон","year":1969,"team":"Гольфстрим","bib":"237","status":"OK","place":32,"time":5393},
+{"name":"ЛОМОВА Ирина","year":2000,"team":"ИТМО","bib":"236","status":"MP"}
+]},
+{"name":"Фитн дл_20","results":[
+{"name":"СУРАТОВ Тимофей","year":1973,"team":"ЛИЧНО","bib":"242","status":"OK","place":1,"time":2687},
+{"name":"СВИРИДОВ МАКСИМ","year":1973,"team":"ЛЕГИОН","bib":"364","status":"OK","place":2,"time":2940},
+{"name":"АВЕРИЧЕВ ДМИТРИЙ","year":1972,"team":"ЛИЧНО","bib":"367","status":"OK","place":3,"time":4859}
+]},
+{"name":"Фитн кор","results":[
+{"name":"ВИНОГРАДОВ ДЕНИС","year":1977,"team":"Гольфстрим","bib":"404","status":"OK","place":1,"time":1850},
+{"name":"ЦЫГАНОВ ОЛЕГ","year":1961,"team":"Гольфстрим","bib":"403","status":"OK","place":2,"time":2128},
+{"name":"ИВАНОВ Николай","year":2006,"team":"СпортТурСПб","bib":"248","status":"OK","place":3,"time":2619},
+{"name":"ТЕТЕНЬКИН Константин","year":1987,"team":"ЛИЧНО","bib":"249","status":"OK","place":4,"time":3663},
+{"name":"КАЗАНКОВА ТАТЬЯНА","year":1973,"team":"Гольфстрим","bib":"405","status":"OK","place":5,"time":3716},
+{"name":"ФУРТИКОВА ЕЛЕНА","year":1976,"team":"Гольфстрим","bib":"402","status":"OK","place":6,"time":3989},
+{"name":"БАРМЕНКОВ ДМИТРИЙ","year":2010,"team":"Гольфстрим","bib":"401","rank":"3ю","status":"OK","place":7,"time":4254},
+{"name":"АРАСЛАНОВА ЮЛИЯ","year":1984,"team":"КАЛИНКА ИВС","bib":"406","status":"OK","place":8,"time":5761},
+{"name":"КУЗНЕЦОВ ЕВГЕНИЙ","year":1990,"team":"CUSTOMS","bib":"400","status":"DNS"}
+]},
+{"name":"М18","results":[
+{"name":"ЧЕКАНОВ ВАСИЛИЙ","year":2004,"team":"КАЛИНКА ИВС","bib":"140","rank":"1р","status":"OK","place":1,"time":2632},
+{"name":"ВОЛКОВ Данил","year":2003,"team":"МВАА","bib":"218","status":"OK","place":2,"time":3966},
+{"name":"ТРУШЕЛЬ ЯН","year":2004,"team":"Навигатор","bib":"144","rank":"1р","status":"OK","place":3,"time":4023},
+{"name":"АРЕФКИН Никита","year":2003,"team":"МВАА","bib":"217","status":"OK","place":4,"time":4186},
+{"name":"КИСЕЛЬМАН АЛЕКСАНДР","year":2003,"team":"ИТМО","bib":"127","status":"OK","place":5,"time":5307},
+{"name":"КАРТУШЕВ ЕГОР","year":2004,"team":"СпортТурСПб","bib":"160","status":"OK","place":6,"time":5347},
+{"name":"СОБОЛЕВ ИЛЬЯ","year":2003,"team":"ВКА","bib":"106","status":"MP"}
+]},
+{"name":"Ж18","results":[
+{"name":"СОКОЛОВА МАРИЯ","year":2004,"team":"СпортТурСПб","bib":"154","status":"MP"},
+{"name":"ОСИПОВА АНАСТАСИЯ","year":2004,"team":"СпортТурСПб","bib":"155","status":"MP"},
+{"name":"ГОРБУНОВА ЛИЛИЯ","year":2003,"team":"СпортТурСПб","bib":"156","status":"DNS"}
 ]}
 ]}
 ]

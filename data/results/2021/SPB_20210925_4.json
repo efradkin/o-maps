@@ -5,7 +5,7 @@
 "date":"2021-09-25",
 "name":"Чемпионат и Первенство МО Сертолово \"Осенняя тропа 2021\"",
 "split":[
-{"date":"2021-09-25","local":"orgeo.ru/18473/1_2021-09-25.json","date_from":"orgeo","sha256":"61f9aa23be1379f3","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2021-09-25","local":"orgeo.ru/18473/1_2021-09-25.json","date_from":"orgeo","sha256":"61f9aa23be1379f3","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"OPEN","controls":[44,47,35,43,31,40,32,33,34,41,45,46,36,100],"results":[
 {"name":"Медведев Виктор","team":"Медведи","bib":"706","status":"OK","place":1,"time":2252,"splits":[99,169,270,394,610,692,1067,1409,1550,1717,1854,2041,2166,2229]},
@@ -101,106 +101,6 @@
 {"name":"Бескровный АРТЕМ","team":"Сестрорецк КТС","bib":"30","status":"OK","place":8,"time":3160,"splits":[95,734,805,1050,1352,1552,1622,2130,2206,2272,2375,2449,2661,2792,2912,3014,3096,3131]},
 {"name":"Серко Елисей","team":"Sertolovo","bib":"226","status":"OK","place":9,"time":3670,"splits":[120,633,694,1011,1274,1483,1532,1692,1778,1902,1974,2180,2463,2774,3185,3479,3590,3637]},
 {"name":"Тынкасов Александр","team":"Sertolovo","bib":"27","status":"OK","place":10,"time":4050,"splits":[89,676,760,1015,1341,1585,1693,1894,1981,2094,2183,2366,2999,3254,3419,3847,3958,4008]}
-]}
-]}
-],
-"res":[
-{"date":"2021-09-25","local":"orgeo.ru/18473/1_2021-09-25.json","date_from":"orgeo","sha256":"61f9aa23be1379f3","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"OPEN","results":[
-{"name":"Медведев Виктор","team":"Медведи","bib":"706","status":"OK","place":1,"time":2252},
-{"name":"Громов Андрей","team":"Sertolovo","bib":"703","status":"OK","place":2,"time":3944},
-{"name":"Костоварова Елена","team":"Sertolovo","bib":"705","status":"OK","place":2,"time":3944},
-{"name":"Веретельникова Ирина","team":"Sertolovo","bib":"701","status":"MP"},
-{"name":"Герасимчук Игорь","team":"Sertolovo","bib":"702","status":"MP"},
-{"name":"Еременко Татьяна","team":"Sertolovo","bib":"704","status":"DNS"},
-{"name":"Поречная Надежда","team":"Sertolovo","bib":"707","status":"DNS"}
-]},
-{"name":"ДТР","results":[
-{"name":"Павлов Матвей","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"608","status":"OK","place":1,"time":2358},
-{"name":"Круглов Иван","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"605","status":"OK","place":2,"time":2416},
-{"name":"Круглова Полина","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"606","status":"OK","place":3,"time":2418},
-{"name":"Резанко Яна","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"609","status":"OK","place":4,"time":2420},
-{"name":"Дружинина Ксения","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"602","status":"OK","place":5,"time":2438},
-{"name":"Кириченко Алексей","team":"КТТиБ","bib":"604","status":"OK","place":6,"time":2511},
-{"name":"Воднев Фёдор","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"601","status":"MP"},
-{"name":"Калимулина Лидия","team":"Sertolovo","bib":"603","status":"DNS"},
-{"name":"Мирошниченко Никита","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"607","status":"DNS"},
-{"name":"Тынкасов Тимофей","team":"Sertolovo","bib":"610","status":"DNS"},
-{"name":"Шатуланова Александра","team":"Sertolovo","bib":"611","status":"DNS"}
-]},
-{"name":"ЖD","results":[
-{"name":"Батова Мария","team":"Sertolovo","bib":"512","status":"OK","place":1,"time":1478},
-{"name":"Чебыкина Ксения","team":"Sertolovo","bib":"514","status":"OK","place":2,"time":2890},
-{"name":"Ледовская Карина","team":"Сестрорецк КТС","bib":"515","status":"DNS"},
-{"name":"Попова Ангелина","team":"Сестрорецк КТС","bib":"513","status":"DNS"}
-]},
-{"name":"ЖА","results":[
-{"name":"Гулек Александра","team":"Sertolovo","bib":"116","status":"OK","place":1,"time":3427}
-]},
-{"name":"ЖС","results":[
-{"name":"Сидун Вера","team":"Sertolovo","bib":"407","status":"OK","place":1,"time":2166},
-{"name":"Рыжкова Антонина","team":"Сестрорецк КТС","bib":"408","status":"OK","place":2,"time":5268},
-{"name":"Иванова Анастасия","team":"Сестрорецк КТС","bib":"406","status":"DNS"},
-{"name":"Калашникова Вероника","team":"Сестрорецк КТС","bib":"409","status":"DNS"},
-{"name":"Самотоенко Софья","team":"Сестрорецк КТС","bib":"405","status":"DNS"}
-]},
-{"name":"ЖЭ","results":[
-{"name":"Журавлева Оксана","team":"О-СЕСТРОРЕЦК","bib":"18","status":"OK","place":1,"time":2835},
-{"name":"Щиплецова Юлия","team":"Sertolovo","bib":"117","status":"OK","place":2,"time":3533},
-{"name":"Шевченко Татьяна","team":"Татьяна Шевченко","bib":"16","status":"OK","place":3,"time":5102}
-]},
-{"name":"МD","results":[
-{"name":"Евдокимов Виктор","team":"Сестрорецк КТС","bib":"509","status":"OK","place":1,"time":1497},
-{"name":"Пикос Павел","team":"Sertolovo","bib":"511","status":"OK","place":2,"time":1721},
-{"name":"Кудряшов Даниил","team":"Sertolovo","bib":"505","status":"OK","place":3,"time":2114},
-{"name":"Корнилов Тимофей","team":"Сестрорецк КТС","bib":"507","status":"OK","place":4,"time":3830},
-{"name":"Волков Арсений","team":"Sertolovo","bib":"510","status":"DNS"},
-{"name":"Солозобов Виктор","team":"Sertolovo","bib":"508","status":"DNS"},
-{"name":"Солозобов Максим","team":"Sertolovo","bib":"506","status":"DNS"}
-]},
-{"name":"МА","results":[
-{"name":"Наговицын Семён","team":"Sertolovo","bib":"115","status":"OK","place":1,"time":2156},
-{"name":"Белковец Иван","team":"Сестрорецк КТС","bib":"113","status":"DNS"},
-{"name":"Кузьмин Андрей","team":"Sertolovo","bib":"114","status":"DNS"},
-{"name":"Медведев Михаил","team":"Sertolovo","bib":"112","status":"DNS"},
-{"name":"Терентьев Глеб","team":"Sertolovo","bib":"111","status":"DNS"}
-]},
-{"name":"МВ","results":[
-{"name":"Бардин Максим","team":"Сестрорецк КТС","bib":"220","status":"OK","place":1,"time":1801},
-{"name":"Брованов Андрей","team":"Сестрорецк КТС","bib":"225","status":"OK","place":2,"time":2533},
-{"name":"Яшев Дмитрий","team":"Сестрорецк КТС","bib":"223","status":"OK","place":3,"time":2769},
-{"name":"Цимко Артём","team":"Sertolovo","bib":"221","status":"OK","place":4,"time":2890},
-{"name":"Гончаров Егор","team":"Сестрорецк КТС","bib":"222","status":"OK","place":5,"time":5705},
-{"name":"Чебыкин Егор","team":"Sertolovo","bib":"219","status":"OK","place":6,"time":5882},
-{"name":"Епихин Семён","team":"Sertolovo","bib":"224","status":"DNS"}
-]},
-{"name":"МС","results":[
-{"name":"Черных Арсений","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"416","status":"OK","place":1,"time":1194},
-{"name":"Никитин Иван","team":"Sertolovo","bib":"414","status":"OK","place":2,"time":1310},
-{"name":"Кириченко Евгений","team":"КТТиБ","bib":"411","status":"OK","place":3,"time":1493},
-{"name":"Каримов Руслан","team":"Sertolovo","bib":"417","status":"OK","place":4,"time":1655},
-{"name":"Чирков Андрей","team":"Навигатор-ЦДЮТТ Кировский р-он","bib":"410","status":"OK","place":5,"time":1876},
-{"name":"Судаков Денис","team":"Sertolovo","bib":"415","status":"OK","place":6,"time":2220},
-{"name":"Костоваров Ярослав","team":"Sertolovo","bib":"420","status":"OK","place":7,"time":4287},
-{"name":"Севастьянов Илья","team":"Сестрорецк КТС","bib":"419","status":"OK","place":8,"time":4391},
-{"name":"Аткишкин Иван","team":"Sertolovo","bib":"412","status":"MP"},
-{"name":"Белослудцев Егор","team":"Sertolovo","bib":"418","status":"DNS"},
-{"name":"Волков Степан","team":"Sertolovo","bib":"421","status":"DNS"},
-{"name":"Никулин Дмитрий","team":"Сестрорецк КТС","bib":"422","status":"DNS"},
-{"name":"Филимонов Владимир","team":"Sertolovo","bib":"413","status":"DNS"}
-]},
-{"name":"МЭ","results":[
-{"name":"Ахметжанов Ренат","team":"Sertolovo","bib":"32","status":"OK","place":1,"time":1917},
-{"name":"Разкин Сергей","team":"КТТиБ","bib":"28","status":"OK","place":2,"time":2201},
-{"name":"Шмаров Иван","team":"Sertolovo","bib":"20","status":"OK","place":3,"time":2207},
-{"name":"Батов ЕГОР","team":"Sertolovo","bib":"1001","status":"OK","place":4,"time":2273},
-{"name":"Кириченко Антон","team":"КТТиБ","bib":"31","status":"OK","place":5,"time":2327},
-{"name":"Свиридов МАКСИМ","team":"легион","bib":"33","status":"OK","place":6,"time":3114},
-{"name":"Кондратьев АЛЕКСЕЙ","team":"О-СЕСТРОРЕЦК","bib":"1002","status":"OK","place":7,"time":3132},
-{"name":"Бескровный АРТЕМ","team":"Сестрорецк КТС","bib":"30","status":"OK","place":8,"time":3160},
-{"name":"Серко Елисей","team":"Sertolovo","bib":"226","status":"OK","place":9,"time":3670},
-{"name":"Тынкасов Александр","team":"Sertolovo","bib":"27","status":"OK","place":10,"time":4050}
 ]}
 ]}
 ]

@@ -5,7 +5,7 @@
 "date":"2021-07-01",
 "name":"Индивидуальные тренировки по ориентированию",
 "split":[
-{"date":"2021-07-01","source":"https://o-site.spb.ru/_races/210701_open/01072021.htm","local":"o-site.spb.ru/_races/210701_open/01072021.htm","date_from":"запись","sha256":"5e4b9833c0437371","parser":"sfr","converter":3,"software":"SFR","title":"ZScsCcscc. , 18:45:53 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA WA MB WB MC WC MA",
+{"date":"2021-07-01","source":"https://o-site.spb.ru/_races/210701_open/01072021.htm","local":"o-site.spb.ru/_races/210701_open/01072021.htm","date_from":"запись","sha256":"5e4b9833c0437371","parser":"sfr","converter":4,"software":"SFR","title":"ZScsCcscc. , 18:45:53 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA WA MB WB MC WC MA",
 "classes":[
 {"name":"MA","controls":[61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79],"results":[
 {"name":"Масловский Дмитрий","bib":"116","status":"OK","place":1,"time":3450,"splits":[88,239,489,733,1066,1311,1477,1613,1734,1897,2049,2439,2460,2637,2928,3073,3246,3288,3438]},
@@ -57,7 +57,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-07-01","source":"https://o-site.spb.ru/_races/210701_open/01072021F.htm","local":"o-site.spb.ru/_races/210701_open/01072021F.htm","date_from":"запись","sha256":"00cfc7f6ae1b8221","parser":"sfr","converter":3,"software":"SFR","title":"ZScsCcscc. , 18:45:53 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA WA MB WB MC WC MA",
+{"date":"2021-07-01","source":"https://o-site.spb.ru/_races/210701_open/01072021F.htm","local":"o-site.spb.ru/_races/210701_open/01072021F.htm","date_from":"запись","sha256":"00cfc7f6ae1b8221","parser":"sfr","converter":4,"software":"SFR","title":"ZScsCcscc. , 18:45:53 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA WA MB WB MC WC MA",
 "classes":[
 {"name":"MA","results":[
 {"name":"Масловский Дмитрий","bib":"116","status":"OK","place":1,"time":3450},

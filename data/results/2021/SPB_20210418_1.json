@@ -5,7 +5,7 @@
 "date":"2021-04-18",
 "name":"Открытая тренировка МТБО",
 "split":[
-{"date":"2021-04-18","source":"https://o-site.spb.ru/_races/210418/splits_2021_04_18_mtbo.htm","local":"o-site.spb.ru/_races/210418/splits_2021_04_18_mtbo.htm","date_from":"запись","sha256":"9eff3b2f078245fc","parser":"sfr","converter":3,"software":"SFR","title":"открытая тренировка МТВО . , 18.04.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-04-18","source":"https://o-site.spb.ru/_races/210418/splits_2021_04_18_mtbo.htm","local":"o-site.spb.ru/_races/210418/splits_2021_04_18_mtbo.htm","date_from":"запись","sha256":"9eff3b2f078245fc","parser":"sfr","converter":4,"software":"SFR","title":"открытая тренировка МТВО . , 18.04.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","results":[
 {"last":"Мавчун","first":"Георгий","bib":"190","status":"OK","place":1,"time":1639,"punches":[[34,86],[31,167],[37,279],[46,452],[38,567],[35,688],[43,770],[44,820],[32,930],[40,1055],[39,1161],[36,1241],[47,1353],[41,1509],[44,1598]]},

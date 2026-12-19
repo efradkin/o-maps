@@ -5,7 +5,7 @@
 "date":"2021-02-07",
 "name":"Веселый ветер",
 "res":[
-{"date":"2021-02-07","source":"https://o-site.spb.ru/_races/210207_vs/210207_rez4.htm","local":"o-site.spb.ru/_races/210207_vs/210207_rez4.htm","date_from":"запись","sha256":"93fffe222624c9e6","parser":"sfr","converter":3,"software":"SFR","title":"Веселый ветер 2021. Кросс-классика, 07.02.2021. Протокол результатов.",
+{"date":"2021-02-07","source":"https://o-site.spb.ru/_races/210207_vs/210207_rez4.htm","local":"o-site.spb.ru/_races/210207_vs/210207_rez4.htm","date_from":"запись","sha256":"93fffe222624c9e6","parser":"sfr","converter":4,"software":"SFR","title":"Веселый ветер 2021. Кросс-классика, 07.02.2021. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"Лопаев","first":"Кирилл","year":2013,"team":"FOREST TEAM","bib":"192","status":"OK","place":1,"time":1140},

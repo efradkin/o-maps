@@ -5,7 +5,7 @@
 "date":"2021-12-26",
 "name":"Новогодний Маркир бегом",
 "res":[
-{"date":"2021-12-26","source":"https://o-site.spb.ru/_races/211226B/211226_res.htm","local":"o-site.spb.ru/_races/211226B/211226_res.htm","date_from":"запись","sha256":"aa509bd476ccd545","parser":"sfr","converter":3,"software":"SFR","title":"Новогодний Маркир - 2022. Маркир, 26.12.2021. Протокол результатов.",
+{"date":"2021-12-26","source":"https://o-site.spb.ru/_races/211226B/211226_res.htm","local":"o-site.spb.ru/_races/211226B/211226_res.htm","date_from":"запись","sha256":"aa509bd476ccd545","parser":"sfr","converter":4,"software":"SFR","title":"Новогодний Маркир - 2022. Маркир, 26.12.2021. Протокол результатов.",
 "classes":[
 {"name":"MA","results":[
 {"name":"ГУСЕВ ИЛЬЯ","team":"КУЗЬМОЛОВО","bib":"162","status":"OK","place":1,"time":2390,"penalty":0},

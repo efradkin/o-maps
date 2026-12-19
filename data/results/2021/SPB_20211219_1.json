@@ -5,7 +5,7 @@
 "date":"2021-12-19",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2021-12-19","source":"https://o-site.spb.ru/_races/211219_bn/211219_split.htm","local":"o-site.spb.ru/_races/211219_bn/211219_split.htm","date_from":"запись","sha256":"db9298341048f61b","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. классика, 19.12.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-12-19","source":"https://o-site.spb.ru/_races/211219_bn/211219_split.htm","local":"o-site.spb.ru/_races/211219_bn/211219_split.htm","date_from":"запись","sha256":"db9298341048f61b","parser":"sfr","converter":4,"software":"SFR","title":"Приз Деда Мороза. классика, 19.12.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"ТИХОМИРОВ","first":"НИКОЛАЙ","year":2012,"team":"Ижора ДТДиМ Колпино","bib":"263","rank":"2ю","status":"OK","place":1,"time":1178,"splits":[116,322,545,777,886,968,1168]},
@@ -371,7 +371,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-12-19","source":"https://o-site.spb.ru/_races/211219_bn/211219_res.htm","local":"o-site.spb.ru/_races/211219_bn/211219_res.htm","date_from":"запись","sha256":"33d1dcd7e176d7d8","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. классика, 19.12.2021. Протокол результатов.",
+{"date":"2021-12-19","source":"https://o-site.spb.ru/_races/211219_bn/211219_res.htm","local":"o-site.spb.ru/_races/211219_bn/211219_res.htm","date_from":"запись","sha256":"33d1dcd7e176d7d8","parser":"sfr","converter":4,"software":"SFR","title":"Приз Деда Мороза. классика, 19.12.2021. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ТИХОМИРОВ","first":"НИКОЛАЙ","year":2012,"team":"Ижора ДТДиМ Колпино","bib":"263","rank":"2ю","status":"OK","place":1,"time":1178},

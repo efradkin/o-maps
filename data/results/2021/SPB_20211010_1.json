@@ -5,7 +5,7 @@
 "date":"2021-10-10",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2021-10-10","local":"orgeo.ru/18468/4_2021-10-10.json","date_from":"orgeo","sha256":"9b4cb5457b6cad28","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2021-10-10","local":"orgeo.ru/18468/4_2021-10-10.json","date_from":"orgeo","sha256":"9b4cb5457b6cad28","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"EMPTY","controls":[83,92,93,111,87,94,73,100],"results":[
 {"bib":"685","status":"OK","place":1,"time":1211,"punches":[[92,131],[111,633],[85,738],[87,866],[90,1052],[110,1128],[100,1185]]},

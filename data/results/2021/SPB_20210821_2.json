@@ -6,7 +6,7 @@
 "endDate":"2021-08-22",
 "name":"Выходные на Смоляном",
 "split":[
-{"date":"2021-08-21","source":"https://o-site.spb.ru/_races/210821_bn/210821_split.htm","local":"o-site.spb.ru/_races/210821_bn/210821_split.htm","date_from":"имя файла","sha256":"5378e95eeaf5a6db","parser":"sfr","converter":3,"software":"SFR","title":"Выходные на Смоляном. классика, 21.08.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-08-21","source":"https://o-site.spb.ru/_races/210821_bn/210821_split.htm","local":"o-site.spb.ru/_races/210821_bn/210821_split.htm","date_from":"имя файла","sha256":"5378e95eeaf5a6db","parser":"sfr","converter":4,"software":"SFR","title":"Выходные на Смоляном. классика, 21.08.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[37,41,48,40,47,39,38,53,45,54,56,46,32,35,42,44,52,51,50,49,55,43,36,100],"results":[
 {"name":"ПОПОВ Игорь","bib":"184","status":"OK","place":1,"time":2634,"splits":[133,203,363,494,574,657,852,914,968,1041,1169,1283,1444,1629,1817,1870,1964,2047,2114,2298,2458,2514,2563,2617]},
@@ -99,7 +99,7 @@
 {"name":"КАРПЕНКОВА ЕЛЕНА","team":"CUSTOMS","bib":"102","status":"OK","place":7,"time":4664,"splits":[570,1238,1707,2448,3417,4301,4597]}
 ]}
 ]},
-{"date":"2021-08-22","source":"https://o-site.spb.ru/_races/210821_bn/210822_split.htm","local":"o-site.spb.ru/_races/210821_bn/210822_split.htm","date_from":"имя файла","sha256":"06ab467615ddea3d","parser":"sfr","converter":3,"software":"SFR","title":"Выходные на Смоляном. классика, 22.08.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-08-22","source":"https://o-site.spb.ru/_races/210821_bn/210822_split.htm","local":"o-site.spb.ru/_races/210821_bn/210822_split.htm","date_from":"имя файла","sha256":"06ab467615ddea3d","parser":"sfr","converter":4,"software":"SFR","title":"Выходные на Смоляном. классика, 22.08.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,32,33,39,40,41,42,43,44,45,46,47,48,49,50,34,51,52,53,37,100],"results":[
 {"name":"ИНИЯТУЛЛИН РАВИЛЬ","team":"Ориента-Заря","bib":"183","status":"OK","place":1,"time":2282,"splits":[121,276,360,533,673,718,900,958,1039,1231,1356,1460,1523,1612,1745,1813,1860,2028,2129,2209,2267]},
@@ -234,7 +234,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-08-21","source":"https://o-site.spb.ru/_races/210821_bn/210821_res.htm","local":"o-site.spb.ru/_races/210821_bn/210821_res.htm","date_from":"имя файла","sha256":"9ed4094f2dd4a8d5","parser":"sfr","converter":3,"software":"SFR","title":"Выходные на Смоляном. классика, 21.08.2021. Протокол результатов.",
+{"date":"2021-08-21","source":"https://o-site.spb.ru/_races/210821_bn/210821_res.htm","local":"o-site.spb.ru/_races/210821_bn/210821_res.htm","date_from":"имя файла","sha256":"9ed4094f2dd4a8d5","parser":"sfr","converter":4,"software":"SFR","title":"Выходные на Смоляном. классика, 21.08.2021. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"ПОПОВ Игорь","bib":"184","status":"OK","place":1,"time":2634},
@@ -329,7 +329,7 @@
 {"name":"КАРПЕНКОВА ЕЛЕНА","team":"CUSTOMS","bib":"102","status":"OK","place":7,"time":4664}
 ]}
 ]},
-{"date":"2021-08-22","source":"https://o-site.spb.ru/_races/210821_bn/210822_res.htm","local":"o-site.spb.ru/_races/210821_bn/210822_res.htm","date_from":"имя файла","sha256":"1490ec903eca69d8","parser":"sfr","converter":3,"software":"SFR","title":"Выходные на Смоляном. классика, 22.08.2021. Протокол результатов.",
+{"date":"2021-08-22","source":"https://o-site.spb.ru/_races/210821_bn/210822_res.htm","local":"o-site.spb.ru/_races/210821_bn/210822_res.htm","date_from":"имя файла","sha256":"1490ec903eca69d8","parser":"sfr","converter":4,"software":"SFR","title":"Выходные на Смоляном. классика, 22.08.2021. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"name":"ИНИЯТУЛЛИН РАВИЛЬ","team":"Ориента-Заря","bib":"183","status":"OK","place":1,"time":2282},

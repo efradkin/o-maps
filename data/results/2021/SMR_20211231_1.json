@@ -1,0 +1,85 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20211231_1",
+"date":"2021-12-31",
+"name":"Кубок \"Сокола\"",
+"res":[
+{"date":"2021-12-31","local":"orgeo.ru/19785/1_2021-12-31.json","date_from":"orgeo","sha256":"cec91b4003959fc5","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"OPEN","results":[
+{"name":"Проскурина Алла","team":"САКСОР-\"Контур\"","bib":"33","status":"OK","place":1,"time":3281}
+]},
+{"name":"Ж 12","results":[
+{"name":"Камышникова Юлия","team":"Saksor-ski","bib":"3","status":"OK","place":1,"time":763},
+{"name":"Деваева Лера","team":"PRIZMA TEAM 63.RU","bib":"49","status":"OK","place":2,"time":2691},
+{"name":"Коновалова Вика","team":"PRIZMA TEAM 63.RU","bib":"21","status":"DNS"}
+]},
+{"name":"Ж 14","results":[
+{"name":"Калачева Елизавета","team":"PRIZMA TEAM 63.RU","bib":"19","status":"OK","place":1,"time":1772},
+{"name":"Быкова Анастасия","team":"САКСОР-Энергетик","bib":"27","status":"OK","place":2,"time":2309},
+{"name":"Житлова Полина","team":"PRIZMA TEAM 63.RU","bib":"17","status":"OK","place":3,"time":2354},
+{"name":"Бабушкина Екатерина","team":"САКСОР-Энергетик","bib":"26","status":"OK","place":4,"time":3690},
+{"name":"Проскурина Маргарита","team":"САКСОР-\"Контур\"","bib":"34","status":"OK","place":5,"time":6045}
+]},
+{"name":"Ж 21","results":[
+{"name":"Сайсанова Екатерина","team":"САКСОР-\"Контур\"","bib":"35","status":"OK","place":1,"time":5213},
+{"name":"Гончарова Екатерина","team":"\"Сокол\"","bib":"36","status":"MP"},
+{"name":"Зиганшина Алсу","team":"Самара, лично","bib":"44","status":"DNS"},
+{"name":"Лукъянчикова Вероника","team":"\"Сокол\"","bib":"39","status":"DNS"},
+{"name":"Сорокоумова Лилия","team":"Пух и Ко","bib":"47","status":"DNS"}
+]},
+{"name":"Ж 40","results":[
+{"name":"Пронина Марина","team":"САКСОР-Энергетик","bib":"29","status":"OK","place":1,"time":1578}
+]},
+{"name":"Ж17","results":[
+{"name":"Садомская Ксения","team":"САКСОР-Энергетик","bib":"30","status":"OK","place":1,"time":1714},
+{"name":"Гопоненко Дарья","team":"САКСОР-Энергетик","bib":"28","status":"OK","place":2,"time":3446},
+{"name":"Андреева Полина","team":"PRIZMA TEAM 63.RU","bib":"10","status":"DNS"}
+]},
+{"name":"М 10","results":[
+{"name":"Андреев Саша","team":"PRIZMA TEAM 63.RU","bib":"9","status":"OK","place":1,"time":1070},
+{"name":"Мироненко Андрей","team":"PRIZMA TEAM 63.RU","bib":"23","status":"OK","place":2,"time":1564},
+{"name":"Бочков Кирилл","team":"PRIZMA TEAM 63.RU","bib":"11","status":"MP"},
+{"name":"Будков Миша","team":"PRIZMA TEAM 63.RU","bib":"12","status":"DNS"},
+{"name":"Ивашкин Влад","team":"PRIZMA TEAM 63.RU","bib":"18","status":"MP"}
+]},
+{"name":"М 12","results":[
+{"name":"Сахарнов Алексей","team":"САКСОР-Энергетик","bib":"31","status":"OK","place":1,"time":562},
+{"name":"Дубынин Дмитрий","team":"Saksor-ski","bib":"2","status":"OK","place":2,"time":580},
+{"name":"Луженков Виктор","team":"Saksor-ski","bib":"5","status":"OK","place":3,"time":827},
+{"name":"Юдин Саша","team":"PRIZMA TEAM 63.RU","bib":"25","status":"OK","place":4,"time":992},
+{"name":"Сулейманов Вадим","team":"САКСОР-Энергетик","bib":"32","status":"OK","place":5,"time":1140},
+{"name":"Абдрахманов Алмаз","team":"PRIZMA TEAM 63.RU","bib":"8","status":"DNS"},
+{"name":"Добрянский Артем","team":"PRIZMA TEAM 63.RU","bib":"15","status":"DNS"},
+{"name":"Хлопушин Николай","team":"Saksor-ski","bib":"6","status":"DNS"}
+]},
+{"name":"М 14","results":[
+{"name":"Волков Егор","team":"PRIZMA TEAM 63.RU","bib":"13","status":"OK","place":1,"time":1405},
+{"name":"Софьин Захар","team":"\"Сокол\"","bib":"43","status":"OK","place":2,"time":1894},
+{"name":"Матвеев Денис","team":"PRIZMA TEAM 63.RU","bib":"22","status":"OK","place":3,"time":2173},
+{"name":"Дорогавцев Дима","team":"PRIZMA TEAM 63.RU","bib":"16","status":"OK","place":4,"time":2376},
+{"name":"Горлатов Павел","team":"PRIZMA TEAM 63.RU","bib":"14","status":"OK","place":5,"time":2502},
+{"name":"Лысиков Ярослав","team":"\"Сокол\"","bib":"42","status":"DNS"},
+{"name":"Посконин Матвей","team":"PRIZMA TEAM 63.RU","bib":"24","status":"MP"}
+]},
+{"name":"М 21","results":[
+{"name":"Маринин Павел","team":"Саксор-Олимпик","bib":"48","status":"OK","place":1,"time":2838},
+{"name":"Лысиков Дмитрий","team":"\"Сокол\"","bib":"40","status":"OK","place":2,"time":3179},
+{"name":"Солодухин Валерий","team":"Самара, лично","bib":"45","status":"DNS"},
+{"name":"Сорокоумов Павел","team":"Пух и Ко","bib":"46","status":"DNS"}
+]},
+{"name":"М 40","results":[
+{"name":"Каськов Александр","team":"PRIZMA TEAM 63.RU","bib":"20","status":"OK","place":1,"time":1404},
+{"name":"Дубынин Григорий","team":"Saksor-ski","bib":"1","status":"OK","place":2,"time":3071}
+]},
+{"name":"М17","results":[
+{"name":"Шкилев Алексей","team":"Saksor-ski","bib":"7","status":"OK","place":1,"time":1550},
+{"name":"Губанов Максим","team":"\"Сокол\"","bib":"37","status":"OK","place":2,"time":2107},
+{"name":"Лебедев Владимир","team":"\"Сокол\"","bib":"38","status":"OK","place":3,"time":3310},
+{"name":"Козырев Григорий","team":"Saksor-ski","bib":"4","status":"OK","place":4,"time":4510},
+{"name":"Лысиков Юрий","team":"\"Сокол\"","bib":"41","status":"DNS"}
+]}
+]}
+]
+}

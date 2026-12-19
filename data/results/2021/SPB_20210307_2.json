@@ -6,7 +6,7 @@
 "endDate":"2021-03-07",
 "name":"Санкт-Петербургские студенческие соревнования по спортивному ориентированию",
 "split":[
-{"date":"2021-03-06","source":"https://o-site.spb.ru/_races/210307_vuzy/210306_split_s.htm","local":"o-site.spb.ru/_races/210307_vuzy/210306_split_s.htm","date_from":"имя файла","sha256":"9195e71cee0e646f","parser":"sfr","converter":3,"software":"SFR","title":"Закрытие сезона. Лыжная гонка-спринт, 06.03.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-03-06","source":"https://o-site.spb.ru/_races/210307_vuzy/210306_split_s.htm","local":"o-site.spb.ru/_races/210307_vuzy/210306_split_s.htm","date_from":"имя файла","sha256":"9195e71cee0e646f","parser":"sfr","converter":4,"software":"SFR","title":"Закрытие сезона. Лыжная гонка-спринт, 06.03.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мужчины Студ","controls":[38,31,39,32,51,34,46,35,41,37,44,45,100],"results":[
 {"last":"КОМАРОВ","first":"КИРИ","team":"РГПУ им. А.И. Герцена","bib":"256","status":"OK","place":1,"time":1490,"splits":[70,234,288,401,483,610,707,836,939,1097,1307,1417,1472]},
@@ -113,7 +113,7 @@
 {"last":"САЛЯМОВА","first":"МАРИЯ","team":"СПбГЛТУ","bib":"127","status":"MP","splits":[302,566,1130,1646,2721,3405,3748,3978,4540,null,4877]}
 ]}
 ]},
-{"date":"2021-03-07","source":"https://o-site.spb.ru/_races/210307_vuzy/210307_split_s.htm","local":"o-site.spb.ru/_races/210307_vuzy/210307_split_s.htm","date_from":"имя файла","sha256":"ef6bb2f32a6101ef","parser":"sfr","converter":3,"software":"SFR","title":"Закрытие сезона. Лыжная гонка-классика, 07.03.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-03-07","source":"https://o-site.spb.ru/_races/210307_vuzy/210307_split_s.htm","local":"o-site.spb.ru/_races/210307_vuzy/210307_split_s.htm","date_from":"имя файла","sha256":"ef6bb2f32a6101ef","parser":"sfr","converter":4,"software":"SFR","title":"Закрытие сезона. Лыжная гонка-классика, 07.03.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мужчины Студ","controls":[53,45,32,49,33,34,35,40,43,38,41,52,100],"results":[
 {"last":"БЕЛЯКОВ","first":"МИХАИЛ","team":"НГУ им.Лесгафта","bib":"265","status":"OK","place":1,"time":1596,"splits":[110,196,281,365,497,551,701,926,1024,1217,1338,1479,1557]},

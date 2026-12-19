@@ -5,7 +5,7 @@
 "date":"2021-09-26",
 "name":"Марафон на холмах Яппиля",
 "split":[
-{"date":"2021-09-26","source":"https://o-site.spb.ru/_races/210926/210926_split.htm","local":"o-site.spb.ru/_races/210926/210926_split.htm","date_from":"запись","sha256":"813d15d265365ea3","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля. Кросс-марафон, 26.09.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-09-26","source":"https://o-site.spb.ru/_races/210926/210926_split.htm","local":"o-site.spb.ru/_races/210926/210926_split.htm","date_from":"запись","sha256":"813d15d265365ea3","parser":"sfr","converter":4,"software":"SFR","title":"Марафон на холмах Яппиля. Кросс-марафон, 26.09.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[69,102,94,96,91,100],"results":[
 {"name":"ЛЯШКОВ ВЛАДИМИР","team":"СШОР Экран- Б","bib":"857","status":"OK","place":1,"time":1007,"splits":[118,223,434,704,905,975]},

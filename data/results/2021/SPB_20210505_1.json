@@ -5,7 +5,7 @@
 "date":"2021-05-05",
 "name":"Кубок Белых ночей, 15 этап",
 "split":[
-{"date":"2021-05-05","source":"http://o-site.spb.ru/_races/2021BN/210505_split.htm","local":"o-site.spb.ru/_races/2021BN/210505_split.htm","date_from":"запись","sha256":"8fc115bc51629640","parser":"sfr","converter":3,"software":"SFR","title":"КБН 15 этап. 15 этап, 05.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-05","source":"http://o-site.spb.ru/_races/2021BN/210505_split.htm","local":"o-site.spb.ru/_races/2021BN/210505_split.htm","date_from":"запись","sha256":"8fc115bc51629640","parser":"sfr","converter":4,"software":"SFR","title":"КБН 15 этап. 15 этап, 05.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,40,41,42,34,43,35,53,44,45,46,47,48,49,50,51,52,36,42,37,38,39,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"172","status":"OK","place":1,"time":2282,"splits":[109,202,null,380,445,495,572,698,750,932,1011,1107,1350,1440,1549,1787,1855,1956,2027,2104,2181,2219,2262]},

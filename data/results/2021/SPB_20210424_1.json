@@ -6,7 +6,7 @@
 "endDate":"2021-04-25",
 "name":"Сосновоборские Дюны",
 "split":[
-{"date":"2021-04-24","source":"https://o-site.spb.ru/_races/210424-25/210424_split.htm","local":"o-site.spb.ru/_races/210424-25/210424_split.htm","date_from":"имя файла","sha256":"7442707139a25972","parser":"sfr","converter":3,"software":"SFR","title":"СОСНОВОБОРСКИЕ ДЮНЫ. Кросс-классика (0830021811Я), 24.04.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-04-24","source":"https://o-site.spb.ru/_races/210424-25/210424_split.htm","local":"o-site.spb.ru/_races/210424-25/210424_split.htm","date_from":"имя файла","sha256":"7442707139a25972","parser":"sfr","converter":4,"software":"SFR","title":"СОСНОВОБОРСКИЕ ДЮНЫ. Кросс-классика (0830021811Я), 24.04.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,35,37,36,34,60,63,100],"results":[
 {"name":"КОНОНОВА ВАРВАРА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"105","status":"OK","place":1,"time":838,"splits":[79,162,257,290,391,516,713,822]},
@@ -664,7 +664,7 @@
 {"name":"НЕБЫЛИЦЫН СЕРГЕЙ","team":"Ювента_Сосновый Бор_ДНИ","bib":"1051","status":"MP","splits":[null,429,490,685,1098,1272,1457]}
 ]}
 ]},
-{"date":"2021-04-25","source":"https://o-site.spb.ru/_races/210424-25/210425_split.htm","local":"o-site.spb.ru/_races/210424-25/210425_split.htm","date_from":"имя файла","sha256":"1df9d60ff5572a94","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны. Кросс-лонг (0830031811Я), 25.04.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-04-25","source":"https://o-site.spb.ru/_races/210424-25/210425_split.htm","local":"o-site.spb.ru/_races/210424-25/210425_split.htm","date_from":"имя файла","sha256":"1df9d60ff5572a94","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские Дюны. Кросс-лонг (0830031811Я), 25.04.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[69,34,83,87,70,89,91,100],"results":[
 {"name":"КОНОНОВА ВАРВАРА","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"103","status":"OK","place":1,"time":580,"splits":[41,102,156,221,288,377,504,557]},

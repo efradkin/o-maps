@@ -5,7 +5,7 @@
 "date":"2021-04-18",
 "name":"Тренировка от Авроры",
 "split":[
-{"date":"2021-04-18","race":"210417_split","source":"https://o-site.spb.ru/_races/210418_A/210417_split.htm","local":"o-site.spb.ru/_races/210418_A/210417_split.htm","date_from":"запись","sha256":"eebe61f7fb382273","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СШ 17 и 18. Кросс-спринт 0830011811Я, 17.04.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-04-18","race":"210417_split","source":"https://o-site.spb.ru/_races/210418_A/210417_split.htm","local":"o-site.spb.ru/_races/210418_A/210417_split.htm","date_from":"запись","sha256":"eebe61f7fb382273","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СШ 17 и 18. Кросс-спринт 0830011811Я, 17.04.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[60,61,57,58,56,54,55,51,53,54,59,62,63,64,65,71,73,100],"results":[
 {"last":"ПОЛОСКОВ","first":"НИКИТА","team":"Навигатор - ЦДЮТТ Кировского рай","bib":"248","status":"OK","place":1,"time":933,"splits":[79,123,161,203,239,301,325,407,483,515,569,653,709,745,817,856,884,909]},
@@ -95,7 +95,7 @@
 {"last":"ИВАНОВ","first":"ГРИГОРИЙ","bib":"227","status":"MP","splits":[null,null,null,null,null,250,null,650,null,724,770]}
 ]}
 ]},
-{"date":"2021-04-18","race":"210418_split","source":"https://o-site.spb.ru/_races/210418_A/210418_split.htm","local":"o-site.spb.ru/_races/210418_A/210418_split.htm","date_from":"запись","sha256":"12ba6628b563ad4e","parser":"sfr","converter":3,"software":"SFR","title":"210418 ПСШ. Кросс-классика, 18.04.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-04-18","race":"210418_split","source":"https://o-site.spb.ru/_races/210418_A/210418_split.htm","local":"o-site.spb.ru/_races/210418_A/210418_split.htm","date_from":"запись","sha256":"12ba6628b563ad4e","parser":"sfr","converter":4,"software":"SFR","title":"210418 ПСШ. Кросс-классика, 18.04.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[55,64,76,75,74,73,72,71,65,64,63,61,62,58,59,60,57,56,51,52,53,54],"results":[
 {"last":"Генералов","first":"ЕВГЕНИЙ","bib":"253","status":"OK","place":1,"time":2852,"splits":[66,386,471,713,811,945,1096,1186,1266,1349,1501,1602,1655,1821,2059,2186,2349,2508,2600,2655,2736,2804]},

@@ -5,7 +5,7 @@
 "date":"2021-05-16",
 "name":"Царскосельский Азимут",
 "split":[
-{"date":"2021-05-16","source":"https://o-site.spb.ru/_races/210516za/210516_splits.htm","local":"o-site.spb.ru/_races/210516za/210516_splits.htm","date_from":"запись","sha256":"aef61ce77f8964a4","parser":"sfr","converter":3,"software":"SFR","title":"Царскосельский азимут 2021. Кросс-выбор, 16.05.2021. Протокол результатов (промежуточные времена).",
+{"date":"2021-05-16","source":"https://o-site.spb.ru/_races/210516za/210516_splits.htm","local":"o-site.spb.ru/_races/210516za/210516_splits.htm","date_from":"запись","sha256":"aef61ce77f8964a4","parser":"sfr","converter":4,"software":"SFR","title":"Царскосельский азимут 2021. Кросс-выбор, 16.05.2021. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"name":"ЗДЕБЛОВСКИЙ КОНСТАНТИН","year":2011,"team":"07_NORD WEST СДЮШОР №2","bib":"121","status":"OK","place":1,"time":793,"punches":[[47,154],[48,207],[43,330],[44,402],[45,510],[46,590],[49,651],[100,768]]},

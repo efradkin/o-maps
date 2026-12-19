@@ -5,7 +5,7 @@
 "date":"2021-06-12",
 "name":"Тренировка по вело-О BondCup",
 "split":[
-{"date":"2021-06-12","source":"https://o-site.spb.ru/_races/210612v/210612V_split.htm","local":"o-site.spb.ru/_races/210612v/210612V_split.htm","date_from":"запись","sha256":"21950a492704ee9b","parser":"sfr","converter":3,"software":"SFR","title":"BondCup. Велокросс-классика, ????????? SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж12 Ж14 Ж17 Ж45 ЖЭ М12 М14 М17 М45 МЭ М65 Ж12",
+{"date":"2021-06-12","source":"https://o-site.spb.ru/_races/210612v/210612V_split.htm","local":"o-site.spb.ru/_races/210612v/210612V_split.htm","date_from":"запись","sha256":"21950a492704ee9b","parser":"sfr","converter":4,"software":"SFR","title":"BondCup. Велокросс-классика, ????????? SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж12 Ж14 Ж17 Ж45 ЖЭ М12 М14 М17 М45 МЭ М65 Ж12",
 "classes":[
 {"name":"Ж12","controls":[41,43,32,45,44],"results":[
 {"name":"Макарова Маргарита","year":2009,"team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"426","rank":"2р","status":"OK","place":1,"time":1251,"splits":[222,333,564,761,952]},
@@ -89,7 +89,7 @@
 ]}
 ],
 "res":[
-{"date":"2021-06-12","source":"https://o-site.spb.ru/_races/210612v/210612V_rez.htm","local":"o-site.spb.ru/_races/210612v/210612V_rez.htm","date_from":"запись","sha256":"7c1bc27a3797b431","parser":"sfr","converter":3,"software":"SFR","title":"BondCup. Велокросс-классика, ????????? SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж12 Ж14 Ж17 Ж45 ЖЭ М12 М14 М17 М45 МЭ М65 Ж12",
+{"date":"2021-06-12","source":"https://o-site.spb.ru/_races/210612v/210612V_rez.htm","local":"o-site.spb.ru/_races/210612v/210612V_rez.htm","date_from":"запись","sha256":"7c1bc27a3797b431","parser":"sfr","converter":4,"software":"SFR","title":"BondCup. Велокросс-классика, ????????? SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж12 Ж14 Ж17 Ж45 ЖЭ М12 М14 М17 М45 МЭ М65 Ж12",
 "classes":[
 {"name":"Ж12","results":[
 {"name":"Макарова Маргарита","team":"СДЮСШОР2 ГДТЮ (ГЕН)","bib":"426","status":"OK","place":1,"time":1251},
