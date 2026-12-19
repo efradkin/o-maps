@@ -659,7 +659,7 @@ class Net:
         if self.offline:
             return Resp(url, error='нет сети (--offline)')
         host = host_of(url)
-        target, last = fetch_form(url), ''
+        target, last, code = fetch_form(url), '', 0
         tries = self.retries + 1
         attempt = 0
         while attempt < tries:
@@ -677,7 +677,7 @@ class Net:
             except urllib.error.HTTPError as ex:
                 if ex.code in (400, 401, 403, 404, 410):
                     return Resp(url, status=ex.code, error='HTTP %d' % ex.code)
-                last = 'HTTP %d' % ex.code
+                last, code = 'HTTP %d' % ex.code, ex.code
             except Exception as ex:                    # сеть, таймаут, сертификат
                 last = '%s: %s' % (type(ex).__name__, ex)
                 ok_conn = False
@@ -697,7 +697,7 @@ class Net:
             attempt += 1
             if attempt < tries:
                 time.sleep(1.5 * attempt)
-        return Resp(url, error=last or 'ошибка загрузки')
+        return Resp(url, status=code, error=last or 'ошибка загрузки')   # status — код последней HTTP-ошибки (5xx)
 
     def slow_hosts(self, top=8):
         """Сайты, на которые ушло больше всего времени: [(сайт, запросов, секунд, сбоев, пропущено)]."""
@@ -1468,9 +1468,15 @@ ORGEO_EXCEL = 'https://orgeo.ru/event/export?event_id=%d&sub_id=%d&format=excel_
 # а все участники со сплитами приходят по запросу групп списком (как во вкладке Live при входе в группу):
 # d=<группа>&dist_names=["Г1","Г2",…] -> "finish": [все участники этих групп], "dist": "<группа из d>".
 ORGEO_FULL = 'https://orgeo.ru/online/finish/%d?s=%d&d=%s&dist_names=%s&api=json'
+# одна группа, как её запрашивает страница Live: так отдаются и эстафеты, у которых top_mans и
+# запрос нескольких групп отвечают ошибкой 500 (событие 20753, день 1); группы — из CSV-выгрузки дня
+ORGEO_GROUP = 'https://orgeo.ru/online/finish/%d?s=%d&d=%s&dist_names=%%5B%%5D&api=json'
 ORGEO_XLS_VERSION = 2           # выгрузки, отброшенные прежде как «не Excel» (CSV), перекачиваются один раз
 ORGEO_FULL_QUERY = 3000         # длина закодированного списка групп в одном запросе; больше — несколько запросов
 ORGEO_MAX_DAYS = 10             # без программы события — дни подряд до первого пустого, не больше
+ORGEO_LEAD_EMPTY = 2            # сколько пустых дней в начале пробовать: без программы — дни 1 и 2; если все дни
+                                # программы пустые — ещё один сверх неё (у 33534 день 1 пустой, протокол — в дне 2,
+                                # хотя на странице события второго дня не видно)
 ORGEO_DAY = re.compile(r'(\d{2})\.(\d{2})\.(\d{4})\s*\(\s*[А-Яа-яЁё]{2}\s*\)\s*(?:\d{1,2}:\d{2})?\s*[-–—]\s*(.+)')
 
 
@@ -1551,6 +1557,20 @@ def orgeo_csv(data):
     text = decode(data[:20000])
     rows = [x for x in text.splitlines()[:40] if x.count(';') >= 5]
     return len(rows) >= 2 and any(re.search(r'Групп', x) and re.search(r'Результат', x) for x in rows)
+
+
+def orgeo_csv_groups(data):
+    """Группы из CSV-выгрузки orgeo (колонка «Группа») по порядку."""
+    lines = decode(data).splitlines()
+    out, col = [], None
+    for ln in lines:
+        cells = [c.strip() for c in ln.split(';')]
+        if col is None:
+            col = next((i for i, c in enumerate(cells) if c.lower() == 'группа'), None)
+            continue
+        if col < len(cells) and cells[col] and cells[col] not in out:
+            out.append(cells[col])
+    return out
 
 
 def url_years(url):
@@ -2537,7 +2557,8 @@ class Job:
                 self.covered[ukey(url)] = (k, forced)
                 continue
             for path, kind, fmt in self.local_files(e):
-                want = forced or (kind if kind in ('res', 'split') else None)
+                # со сплитами — это сплиты (решение Triton 19.12.2026: из сплитов результаты не делаются)
+                want = forced or (kind if kind in ('res', 'split') else 'split' if kind == 'mixed' else None)
                 if want is None:
                     want = 'split' if re.search(r'split|сплит', path, re.I) else 'res'
                     Report.add(self.rep.manual, '%s — %s; считаю это «%s» по имени файла (положите '
@@ -2614,9 +2635,11 @@ class Job:
                 item[src].append(row)
                 continue
             for path, fk, fmt in files:
-                if fk == 'mixed' and fmt == 'sportorg-html':   # одна страница — и результаты, и сплиты
-                    for f in (F_RES, F_SPLIT):
-                        item[f].append(dict(url=self.variant(u, f), local=path, source=src, format=fmt))
+                # файл с отсечками на КП (и страница SportOrg, где данные забега со сплитами) — только
+                # сплиты: результаты из сплитов не делаются (решение Triton 19.12.2026, по содержимому)
+                if fk == 'mixed':
+                    item[F_SPLIT].append(dict(url=self.variant(u, F_SPLIT) if fmt == 'sportorg-html' else u,
+                                              local=path, source=src, format=fmt))
                     continue
                 field = fk if fk in (F_RES, F_SPLIT) else (src if src in (F_RES, F_SPLIT) else F_RES)
                 row = dict(url=u, local=path, source=src, format=fmt)
@@ -2764,7 +2787,7 @@ class Job:
             ev[0] += [r for r in recs if r not in ev[0]]
             if page.get('program') and not ev[1]:
                 ev[1] = page['program']
-        # дни: по программе события, без программы — подряд до первого пустого
+        # дни: по программе события, без программы — подряд до первого пустого (пустой день 1 — пробуется и день 2; все дни программы пустые — ещё один день)
         plan = [(n, recs, prog_days) for n, (recs, prog_days) in sorted(events.items())]
         label = self.step('orgeo: дни событий', len(plan) if not self.net.offline else 0, 'проверить событий')
         prog = OG.Progress(max(1, len(plan)))
@@ -2772,9 +2795,14 @@ class Job:
         def event(item):
             n, recs, prog_days = item
             out = []
-            limit = len(prog_days) or ORGEO_MAX_DAYS
-            for s in range(1, limit + 1):
-                day = dt.date.fromisoformat(prog_days[s - 1]['date']) if s <= len(prog_days) else last(recs)
+            seen = False                            # уже был день с участниками
+            for s in range(1, ORGEO_MAX_DAYS + 1):
+                in_prog = s <= len(prog_days)
+                # по программе — все её дни; если все пустые, ещё ORGEO_LEAD_EMPTY - 1 день сверх программы
+                # (у 33534 в программе один день, а протокол — в дне 2)
+                if prog_days and not in_prog and (seen or s > len(prog_days) + ORGEO_LEAD_EMPTY - 1):
+                    break
+                day = dt.date.fromisoformat(prog_days[s - 1]['date']) if in_prog else last(recs)
                 jurl, xurl = ORGEO_ONLINE % (n, s), ORGEO_EXCEL % (n, s)
                 je = self.store.files.get(ukey(jurl))
                 if self.orgeo_due(ukey(jurl), day):
@@ -2785,14 +2813,15 @@ class Job:
                         nonempty = bool(info and info['entries'])
                     else:
                         nonempty = bool(je and je.get('path'))
-                        if not nonempty and not prog_days:
+                        if not nonempty and not in_prog:
                             break                   # сбой — остальные дни в следующий раз
                 else:
                     nonempty = bool(je and je.get('path'))
                 if not nonempty:
-                    if not prog_days:
+                    if not in_prog and (seen or s >= len(prog_days) + ORGEO_LEAD_EMPTY):
                         break                       # дней больше нет
                     continue
+                seen = True
                 if self.orgeo_due(ukey(xurl), day):
                     out.append((n, -s, self.net.get(xurl)))
             return out
@@ -2818,6 +2847,8 @@ class Job:
         jurl = ORGEO_ONLINE % (n, s)
         top = self.net.get(jurl)
         if not top.ok:
+            if top.status and top.status >= 500:
+                return self.orgeo_by_groups(n, s, top)
             return top
         dists = orgeo_dists(top.data)
         if not dists:
@@ -2844,6 +2875,32 @@ class Job:
         if not full or (short and full['entries'] < short['entries']):
             return Resp(jurl, error='полный протокол: участников меньше, чем в top_mans')
         return Resp(jurl, status=200, data=data)
+
+    def orgeo_by_groups(self, n, s, top):
+        """top_mans отвечает ошибкой сервера (так у эстафет): список групп — из CSV-выгрузки дня,
+        каждая группа — отдельным запросом (ORGEO_GROUP), «finish» склеиваются. Не вышло — ошибка top."""
+        x = self.net.get(ORGEO_EXCEL % (n, s))
+        groups = orgeo_csv_groups(x.data) if x.ok and orgeo_csv(x.data) else []
+        if not groups:
+            return top
+        q = urllib.parse.quote
+        head, people = None, []
+        for g in groups:
+            r = self.net.get(ORGEO_GROUP % (n, s, q(g)))
+            if not r.ok:
+                return Resp(top.url, status=r.status, error='группа %s: %s' % (g, r.error or 'HTTP %s' % r.status))
+            try:
+                obj = json.loads(decode(r.data))
+            except ValueError:
+                obj = None
+            if not isinstance(obj, dict) or not isinstance(obj.get('finish'), list):
+                return Resp(top.url, error='группа %s: ответ orgeo не похож на JSON группы' % g)
+            if head is None:
+                head = obj
+            people += obj['finish']
+        head['finish'] = people
+        head['dist'] = groups[0]
+        return Resp(top.url, status=200, data=json.dumps(head, ensure_ascii=False).encode('utf-8'))
 
     def orgeo_keep(self, n, s, r):
         """Ответ orgeo -> файл в хранилище и запись описи. s < 0 — Excel-выгрузка дня -s."""
@@ -3044,9 +3101,8 @@ class Job:
                 row['relay'] = True
             for rid in e['assigned']:
                 item = out.setdefault(rid, {F_RES: [], F_SPLIT: []})
-                item[F_RES].append(dict(row))
-                if splits:
-                    item[F_SPLIT].append(dict(row))
+                # день со сплитами — только сплиты; без сплитов (только финиш) — результаты
+                item[F_SPLIT if splits else F_RES].append(dict(row))
         return out
 
     def write_records(self, dry):

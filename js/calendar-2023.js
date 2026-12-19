@@ -248,6 +248,8 @@ let events2023 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/230205/230205_res.htm', 'https://o-site.spb.ru/_races/230205/230205_res-of.pdf'],
         split: 'https://o-site.spb.ru/_races/230205/230205_split.htm',
+        starters: 295,
+        finishers: 284,
         strava: 8508408303,
         o_site: '230205',
         bulletin: 'https://o-site.spb.ru/_races/230205/230205_INFO.pdf',
@@ -669,7 +671,7 @@ let events2023 = [
         orgeo_live: true,
         endReg: '2023-04-07 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/27799_1f8426e1ca.pdf',
-        starters: 111,
+        starters: 113,
         finishers: 106
     },
     {
@@ -1231,7 +1233,7 @@ let events2023 = [
         place: 'Раздельный парк',
         fmt: 'спринт',
         coord: [59.711834, 30.420385],
-        starters: 83,
+        starters: 85,
         finishers: 78,
         orgeo: 28880,
         orgeo_live: true
@@ -1277,8 +1279,8 @@ let events2023 = [
         bulletin: ['https://o-site.spb.ru/_races/230520_kolpino/Info1.pdf','http://o-site.spb.ru/_races/230520_kolpino/Tehinfo.pdf'],
         res: 'https://o-site.spb.ru/_races/230520_kolpino/230520_rez.htm',
         split: 'https://o-site.spb.ru/_races/230520_kolpino/230520_split.htm',
-        starters: 169,
-        finishers: 146,
+        starters: 182,
+        finishers: 182,
         map: 'kolpino_chuhonka_2020'
     },
     {
@@ -1384,6 +1386,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230528/230528_res.htm'
         ],
         split: ['https://o-site.spb.ru/_races/230528/230527_split.htm', 'https://orgeo.ru/live/#/29049/2'],
+        starters: 837,
+        finishers: 742,
         o_site: '230528',
         orgeo: 29049,
         orgeo_live: true,
@@ -1507,6 +1511,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230612/Split_11.06.23.htm',
             'https://o-site.spb.ru/_races/230612/Split_12.06.23.htm'
         ],
+        starters: {'2023-06-10': 333, '2023-06-11': 364, '2023-06-12': 341},
+        finishers: {'2023-06-10': 308, '2023-06-11': 315, '2023-06-12': 300},
         info: 'Многодневные соревнования по спортивному ориентированию «НЕВСКИЙ АЗИМУТ»',
         start: 'NA',
         o_site: '230612',
@@ -2108,7 +2114,7 @@ let events2023 = [
         o_site: '230827_bn',
         bulletin: 'https://o-site.spb.ru/_races/230827_bn/230827_info.pdf',
         split: 'https://o-site.spb.ru/_races/230827_bn/230827_res.htm',
-        starters: 96,
+        starters: 101,
         finishers: 84,
         map: 'pervomayskoe_2021',
         o_gps: 17088
@@ -2368,7 +2374,7 @@ let events2023 = [
         date: '2023-09-16',
         endDate: '2023-09-17',
         name: 'Чемпионат и Первенство СПб — спорт глухих',
-        start: 'SPB_CHAMP',
+        // start: 'SPB_CHAMP',
         place: 'Пушкин',
         o_reg: [1559, 1560],
         res: [
@@ -2676,7 +2682,7 @@ let events2023 = [
         orgeo_live: true,
         endReg: '2023-10-04 21:00',
         bulletin: 'http://o-site.spb.ru/_races/231009_NS/231009_info2.pdf',
-        starters: {'2023-10-06': 755, '2023-10-07': 431, '2023-10-08 день 4': 516, '2023-10-08 день 5': 568},
+        starters: {'2023-10-06': 756, '2023-10-07': 431, '2023-10-08 день 4': 516, '2023-10-08 день 5': 569},
         finishers: {'2023-10-06': 721, '2023-10-07': 394, '2023-10-08 день 4': 464, '2023-10-08 день 5': 531}
     },
     {
@@ -2850,6 +2856,8 @@ let events2023 = [
         orgeo_live: true,
         o_reg: 1564,
         res: ['https://o-site.spb.ru/_races/231015/231015_rez_velo.pdf', 'https://o-site.spb.ru/_races/231015/231015_ofres.pdf'],
+        starters: 195,
+        finishers: 179,
         o_site: '231015',
         bulletin: 'https://o-site.spb.ru/_races/231015/231015_info.pdf',
         map: 'pukhtolova_gora_velo_2025'
@@ -2884,8 +2892,8 @@ let events2023 = [
         orgeo_live: true,
         endReg: '2023-10-19 23:55',
         res: 'https://o-site.spb.ru/_races/231020/231020Results - SportOrg.pdf',
-        starters: 144,
-        finishers: 129,
+        starters: 145,
+        finishers: 130,
         o_site: '231020',
         o_gps: {
             'A': 17615,
@@ -3099,7 +3107,7 @@ let events2023 = [
         date: '2023-10-28',
         name: 'КУБОК СПАСКАа по ориентированию 2023',
         place: 'Адмиралтейский',
-        starters: 220,
+        starters: 232,
         finishers: 171,
         orgeo: 31468,
         orgeo_live: true
@@ -3222,7 +3230,7 @@ let events2023 = [
         o_site: '231107_bn',
         bulletin: 'https://o-site.spb.ru/_races/231107_bn/231106_info.pdf',
         split: 'https://o-site.spb.ru/_races/231107_bn/231106_split.htm',
-        starters: 71,
+        starters: 72,
         finishers: 65,
         o_gps: 17756,
         map: 'stekljanny_2021'
@@ -3328,7 +3336,7 @@ let events2023 = [
         place: 'Колпино, Чухонка', // !
         fmt: 'спринт',
         coord: [59.735348, 30.594612],
-        starters: 87,
+        starters: 88,
         finishers: 75,
         orgeo: 31664,
         orgeo_live: true,
@@ -3340,8 +3348,8 @@ let events2023 = [
         name: 'Тренировочный старт по спортивному ориентированию в закрытых помещениях',
         place: 'ГБОУ СОШ №14',
         coord: [59.896053, 30.482716],
-        starters: {'2023-11-15': 41, '2023-11-15 день 1': 41},
-        finishers: {'2023-11-15': 35, '2023-11-15 день 1': 35},
+        starters: 41,
+        finishers: 35,
         orgeo: 31738,
         orgeo_live: true,
         type: 'INDOOR'
@@ -3367,7 +3375,7 @@ let events2023 = [
         name: 'Районные соревнования по спортивному ориентированию в закрытых помещениях среди ОУ Невского р-на',
         place: 'ГБОУ СОШ №339',
         coord: [59.903667, 30.462872],
-        starters: 187,
+        starters: 200,
         finishers: 158,
         orgeo: 31767,
         orgeo_live: true,
@@ -3656,7 +3664,7 @@ let events2023 = [
         o_site: '2023_bn_moroz',
         bulletin: 'https://o-site.spb.ru/_races/2023_bn_moroz/231224_info.pdf',
         split: 'https://o-site.spb.ru/_races/2023_bn_moroz/231224_res.htm',
-        starters: {'2023-12-23': 168, '2023-12-24': 144},
+        starters: {'2023-12-23': 169, '2023-12-24': 144},
         finishers: {'2023-12-23': 129, '2023-12-24': 130},
         map: 'kavgolovo_old_ski_track_2023'
     },

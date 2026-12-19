@@ -811,8 +811,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170430_rez_MT.pdf',
         split: 'http://o-site.spb.ru/_races/170416/170430_split_MT.htm',
-        starters: 183,
-        finishers: 174,
+        starters: 102,
+        finishers: 93,
         o_site: '170416'
     },
     {
@@ -1298,8 +1298,8 @@ let events2017 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/ba2017-2.png'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm',
-        starters: 120,
-        finishers: 120,
+        starters: 119,
+        finishers: 119,
         bulletin: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017_polojenie.pdf',
     },
     {
@@ -1860,8 +1860,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170909_res.pdf',
         split: 'http://o-site.spb.ru/_races/170416/170909_split.htm',
-        starters: 119,
-        finishers: 103,
+        starters: 16,
+        finishers: 0,
         o_site: '170416'
     },
     {
@@ -2303,7 +2303,7 @@ let events2017 = [
         date: '2017-10-07',
         place: 'Зеленогорск',
         name: 'Чемпионат и п-во СПб - спорт глухих',
-        start: 'SPB_CHAMP',
+        // start: 'SPB_CHAMP',
         o_reg: 801,
         res: 'https://o-site.spb.ru/_races/171007_D/171007_res_gl.htm',
         split: 'https://o-site.spb.ru/_races/171007_D/171007_split_gl.htm',

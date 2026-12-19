@@ -618,8 +618,8 @@ let events2019 = [
         o_reg: 1009,
         res: ['https://orgeo.ru/live/#/9491', 'https://o-site.spb.ru/_races/190427/190427_rez2.htm'],
         split: 'https://o-site.spb.ru/_races/190427/190427_spl.htm',
-        starters: 389,
-        finishers: 260,
+        starters: 422,
+        finishers: 294,
         info: 'Организаторы: СПБ ГБУ ЦФКСЗ "Царское Село".',
         o_site: '190427',
         bulletin: 'https://o-site.spb.ru/_races/190427/190427_IB33.pdf',
@@ -1074,11 +1074,8 @@ let events2019 = [
         start: 'SPB_CHAMP',
         type: 'VELO',
         o_reg: 1042,
-        res: [
-            'https://o-site.spb.ru/_races/190526_relay/190526_rezults.htm',
-            'https://o-site.spb.ru/_races/190526_relay/190526_REL2RES.pdf',
-            'https://o-site.spb.ru/_races/190526_relay/190526_splits.htm'
-        ],
+        res: ['https://o-site.spb.ru/_races/190526_relay/190526_rezults.htm', 'https://o-site.spb.ru/_races/190526_relay/190526_REL2RES.pdf'], // !
+        split: 'https://o-site.spb.ru/_races/190526_relay/190526_splits.htm', // !
         o_site: '190526_relay',
         bulletin: 'https://o-site.spb.ru/_races/190526_relay/20190526_relay_info1.pdf',
         reskeep: 142,
@@ -1305,6 +1302,8 @@ let events2019 = [
             'https://o-site.spb.ru/_races/190624-26/190625_rez22.htm',
             'https://o-site.spb.ru/_races/190624-26/190726_rez3.htm'
         ],
+        starters: {'2019-06-24': 132, '2019-06-25': 67, '2019-06-26': 18},
+        finishers: {'2019-06-24': 95, '2019-06-25': 56, '2019-06-26': 12},
         photo: 'http://vk.com/album-9087078_264070934',
         o_site: '190624-26',
         bulletin: 'https://o-site.spb.ru/_races/190624-26/190624_IB_1.pdf',
@@ -1818,7 +1817,7 @@ let events2019 = [
         id: 'SPB_20190921_2',
         date: '2019-09-21',
         name: 'ЧиП СПб (спорт глухих)',
-        start: 'SPB_CHAMP',
+        // start: 'SPB_CHAMP',
         place: 'Пухтолова гора',
         res: [
             'http://o-site.spb.ru/_races/190928_21/190921_res.htm',

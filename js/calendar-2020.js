@@ -826,7 +826,7 @@ let events2020 = [
         place: 'Раздельный парк',
         fmt: 'эстафета 3х',
         coord: [59.711834, 30.420385],
-        starters: 126,
+        starters: 130,
         finishers: 116,
         orgeo: 12813,
         orgeo_live: true

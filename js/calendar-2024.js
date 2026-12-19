@@ -103,8 +103,8 @@ let events2024 = [
         fmt: 'маркир, масстарт',
         res: ['https://o-site.spb.ru/_races/240114/240113_res_of.pdf', 'https://o-site.spb.ru/_races/240114/240114-res-of.pdf'],
         split: ['https://o-site.spb.ru/_races/240114/split1.htm', 'https://o-site.spb.ru/_races/240114/split2.htm'],
-        starters: 346,
-        finishers: 260,
+        starters: {'2024-01-13': 321, '2024-01-14': 346},
+        finishers: {'2024-01-13': 310, '2024-01-14': 260},
         info: 'Проходит при поддержке: ДОЛ "Зарница", ГУП "Горэлектротранс"',
         o_site: '240114',
         bulletin: 'https://o-site.spb.ru/_races/240114/240114info.pdf',
@@ -265,8 +265,8 @@ let events2024 = [
         bulletin: 'https://o-site.spb.ru/_races/240204_fl/240204_info2.pdf',
         res: ['https://o-site.spb.ru/_races/240204_fl/240203fevL_rezylt%20(2).pdf', 'https://o-site.spb.ru/_races/240204_fl/240204fevL_rezylt.pdf'],
         split: ['https://o-site.spb.ru/_races/240204_fl/240203split_FevL.htm', 'https://o-site.spb.ru/_races/240204_fl/240204split_fevL.htm'],
-        starters: {'2024-02-03': 145, '2024-02-04': 218},
-        finishers: {'2024-02-03': 139, '2024-02-04': 211},
+        starters: {'2024-02-03': 6, '2024-02-04': 7},
+        finishers: {'2024-02-03': 0, '2024-02-04': 0},
         map: 'toksovo_vifk_winter_2023',
         o_gps: 18333,
         maps: [
@@ -305,6 +305,8 @@ let events2024 = [
         orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/240211/240211-info2.pdf',
         res: ['https://o-site.spb.ru/_races/240211/240211_resof.pdf', 'https://o-site.spb.ru/_races/240211/240211_Results%20-%20SportOrg.pdf'],
+        starters: 391,
+        finishers: 356,
         map: 'zerkalny_tarasovskoe_winter_2023',
         o_gps: 18382,
         maps: [
@@ -590,8 +592,8 @@ let events2024 = [
         o_site: '240324',
         bulletin: 'https://o-site.spb.ru/_races/240324/240324_info.pdf',
         split: 'https://o-site.spb.ru/_races/240324/Results_split - SportOrg.pdf',
-        starters: 178,
-        finishers: 146,
+        starters: 180,
+        finishers: 147,
         strava: 11026409836,
         map: 'osinovaja_roscha_2018',
         o_gps: 18667
@@ -1387,6 +1389,8 @@ let events2024 = [
         name: 'Тренировочный старт от Kuzmolovo YP 1 этап',
         place: 'Кузьмолово',
         res: 'https://o-site.spb.ru/_races/240519_KYP/YP_1_r.pdf',
+        starters: 76,
+        finishers: 52,
         o_site: '240519_KYP',
         coord: [60.13821, 30.570808],
         orgeo: 35678,
@@ -2335,7 +2339,7 @@ let events2024 = [
         orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/240907VV/240907_info.pdf',
         split: 'https://o-site.spb.ru/_races/240907VV/240907_split-experimental.htm',
-        starters: 234,
+        starters: 238,
         finishers: 204,
         strava: 12348470229,
         reskeep: 663,
@@ -2449,6 +2453,8 @@ let events2024 = [
         o_site: '240915_velo_sprint',
         bulletin: 'https://o-site.spb.ru/_races/240915_velo_sprint/240915_info.pdf',
         res: 'https://o-site.spb.ru/_races/240915_velo_sprint/240915_ofrez.pdf',
+        starters: 122,
+        finishers: 110,
         map: 'sestroretsk_tamozhennaya_doroga_velo_2021'
     },
     {
@@ -2939,8 +2945,8 @@ let events2024 = [
         o_site: '241019',
         bulletin: 'https://o-site.spb.ru/_races/241019/241019_info2.pdf',
         split: 'https://o-site.spb.ru/_races/241019/241019_split-1.htm',
-        starters: 281,
-        finishers: 252,
+        starters: 284,
+        finishers: 256,
         map: 'rzhevsky_2024',
         o_gps: {
             'М50': 20877,
@@ -3097,7 +3103,7 @@ let events2024 = [
         orgeo_live: true,
         endReg: '2024-10-24 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/38545_7f54df141b.pdf',
-        starters: 158,
+        starters: 159,
         finishers: 147
     },
     {
@@ -3407,7 +3413,7 @@ let events2024 = [
         orgeo: 39416,
         orgeo_live: true,
         endReg: '2024-11-28 23:00',
-        starters: 120,
+        starters: 123,
         finishers: 109
     },
     {

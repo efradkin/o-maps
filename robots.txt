@@ -2,11 +2,13 @@ User-agent: *
 Disallow: /theme-preview.html
 Disallow: /prompts/
 Disallow: /tools/
+Disallow: /data/
 
 User-agent: Yandex
 Disallow: /theme-preview.html
 Disallow: /prompts/
 Disallow: /tools/
+Disallow: /data/
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&fbclid
 Clean-param: x&y&zoom&background&mobile&no-buttons&embedded&prtnr
 Clean-param: onlytrack&onlymap

@@ -131,7 +131,9 @@ let mskEvents2026 = [
         orgeo: 49268,
         orgeo_live: true,
         endReg: "2026-01-21 23:55",
-        bulletin: "https://docs.google.com/document/d/18PaRIMNF6Dpol907a0-RoBziWxNWuX5ZPYj80CkjMw0/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/18PaRIMNF6Dpol907a0-RoBziWxNWuX5ZPYj80CkjMw0/edit?usp=sharing",
+        starters: {"2026-01-24": 518, "2026-01-25": 496},
+        finishers: {"2026-01-24": 478, "2026-01-25": 457}
     },
     {
         id: 'MSK_20260125_1',
@@ -223,6 +225,8 @@ let mskEvents2026 = [
         bulletin: 'https://docs.google.com/document/d/10OWbg7xx1FUuGQDFfalxuh3h-AVnAWPHhOpZodKzRPQ/edit?usp=sharing',
         res: ['https://rogaine.ru/results/mw2026/'],
         split: "https://rogaine.ru/results/mw2026/?s_splits=1",
+        starters: 143,
+        finishers: 143,
         maps: ['https://rogaine.ru/results/mw2026/mw2026_map.jpg'],
         fmt: 'Лыжный трейл 10–100 км; контрольное время 12 часов',
         owner: 'KMPT',
@@ -255,6 +259,8 @@ let mskEvents2026 = [
         orgeo_live: true,
         endReg: '2026-02-05 23:55',
         bulletin: 'https://docs.google.com/document/d/1ReqFJA8otxejMYvulrm0R8c9HzVSKDu5dHiiIXsJrAY/edit?tab=t.0',
+        starters: 261,
+        finishers: 238,
         map: '20210531_872'
     },
     {
@@ -435,6 +441,8 @@ let mskEvents2026 = [
         coord: [55.738855, 37.394],
         endReg: "2026-02-25 23:55",
         bulletin: "https://docs.google.com/document/d/1uzn5hASaOA5JRrz83zROM7wtFJUw-STah2M1JGLsMOE/edit?usp=sharing",
+        starters: 163,
+        finishers: 155,
         map: '20210531_872'
     },
     {
@@ -450,6 +458,8 @@ let mskEvents2026 = [
         coord: [55.738855, 37.394],
         endReg: "2026-02-26 23:55",
         bulletin: "https://docs.google.com/document/d/1uzn5hASaOA5JRrz83zROM7wtFJUw-STah2M1JGLsMOE/edit?usp=sharing",
+        starters: 208,
+        finishers: 189,
         map: '20210531_872'
     },
     {
@@ -473,7 +483,9 @@ let mskEvents2026 = [
         coord: [55.738716, 37.393753],
         orgeo: 49862,
         orgeo_live: true,
-        endReg: "2026-02-26 23:55"
+        endReg: "2026-02-26 23:55",
+        starters: 49,
+        finishers: 49
     },
     {
         id: 'MSK_20260305_1',
@@ -870,7 +882,9 @@ let mskEvents2026 = [
         orgeo: 51672,
         orgeo_live: true,
         endReg: "2026-04-09 23:55",
-        bulletin: "https://docs.google.com/document/d/1P46PuvgpEUD9uhOLCFQV-nUistPO8DRdJLE6uax8Ync/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1P46PuvgpEUD9uhOLCFQV-nUistPO8DRdJLE6uax8Ync/edit?usp=sharing",
+        starters: {"2026-04-12 день 1": 753, "2026-04-12 день 2": 74},
+        finishers: {"2026-04-12 день 1": 668, "2026-04-12 день 2": 64}
     },
     {
         id: 'MSK_20260412_4',
@@ -945,7 +959,9 @@ let mskEvents2026 = [
         orgeo: 51875,
         orgeo_live: true,
         endReg: "2026-04-16 23:55",
-        bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing",
+        starters: 738,
+        finishers: 591
     },
     {
         id: 'MSK_20260418_3',
@@ -956,7 +972,9 @@ let mskEvents2026 = [
         coord: [56.234386, 37.96685],
         orgeo: 51506,
         orgeo_live: true,
-        endReg: "2026-04-16 23:55"
+        endReg: "2026-04-16 23:55",
+        starters: 87,
+        finishers: 72
     },
     {
         id: 'MSK_20260418_4',
@@ -1011,7 +1029,9 @@ let mskEvents2026 = [
         orgeo: 51876,
         orgeo_live: true,
         endReg: "2026-04-16 23:55",
-        bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1pFpIkrQg7EIOBRFT-P1AQ3gBWPX-I6L8sR5maQhr2vw/edit?usp=sharing",
+        starters: 169,
+        finishers: 148
     },
     {
         id: 'MSK_20260419_5',
@@ -1140,6 +1160,8 @@ let mskEvents2026 = [
         orgeo: 51924,
         orgeo_live: true,
         endReg: "2026-04-28 23:55",
+        starters: 275,
+        finishers: 255,
         owner: "FSO_MSK"
     },
     {
@@ -1164,6 +1186,8 @@ let mskEvents2026 = [
         orgeo: 51924,
         orgeo_live: true,
         endReg: "2026-04-28 23:55",
+        starters: 251,
+        finishers: 234,
         owner: "FSO_MSK"
     },
     {
@@ -1198,6 +1222,8 @@ let mskEvents2026 = [
         orgeo: 51924,
         orgeo_live: true,
         endReg: "2026-04-28 23:55",
+        starters: 248,
+        finishers: 220,
         owner: "FSO_MSK"
     },
     {
@@ -1259,7 +1285,9 @@ let mskEvents2026 = [
         orgeo: 47810,
         orgeo_live: true,
         endReg: "2026-05-06 23:55",
-        bulletin: "https://disk.yandex.ru/i/-CHvHAB7IX1fXA"
+        bulletin: "https://disk.yandex.ru/i/-CHvHAB7IX1fXA",
+        starters: 213,
+        finishers: 182
     },
     {
         id: 'MSK_20260510_1',
@@ -1372,6 +1400,8 @@ let mskEvents2026 = [
         orgeo: 52793,
         orgeo_live: true,
         endReg: "2026-05-14 00:00",
+        starters: 40,
+        finishers: 13,
         o_gps: 25046
     },
     {
@@ -1393,7 +1423,9 @@ let mskEvents2026 = [
         coord: [55.890736, 36.743176],
         orgeo: 52792,
         orgeo_live: true,
-        endReg: "2026-05-15 00:00"
+        endReg: "2026-05-15 00:00",
+        starters: 45,
+        finishers: 26
     },
     {
         id: 'MSK_20260516_3',
@@ -1405,7 +1437,9 @@ let mskEvents2026 = [
         orgeo: 52485,
         orgeo_live: true,
         endReg: "2026-05-12 23:55",
-        bulletin: "https://docs.google.com/document/d/1YrGQqAOTQQtee29QlYtePPIxdWl626a_puW_EZNBchc/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1YrGQqAOTQQtee29QlYtePPIxdWl626a_puW_EZNBchc/edit?usp=sharing",
+        starters: 1352,
+        finishers: 1352
     },
     {
         id: 'MSK_20260516_4',
@@ -1480,6 +1514,8 @@ let mskEvents2026 = [
         orgeo_live: true,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
+        starters: {"2026-05-22 день 1": 677, "2026-05-22 день 2": 894},
+        finishers: {"2026-05-22 день 1": 633, "2026-05-22 день 2": 839},
         owner: "FSO_MSK",
         o_gps: 25171,
         map: 'big_bitsa_2024'
@@ -1496,6 +1532,8 @@ let mskEvents2026 = [
         orgeo_live: true,
         endReg: "2026-05-18 12:15",
         bulletin: "https://orgeo.ru/files/event/file/51922_90c3c2e314.pdf",
+        starters: 848,
+        finishers: 778,
         owner: "FSO_MSK",
         o_gps: 25172,
         map: 'big_bitsa_2024'
@@ -1533,7 +1571,9 @@ let mskEvents2026 = [
         coord: [55.929863, 37.524033],
         orgeo: 47738,
         orgeo_live: true,
-        endReg: "2026-05-21 23:55"
+        endReg: "2026-05-21 23:55",
+        starters: 232,
+        finishers: 229
     },
     {
         id: 'MSK_20260526_1',
@@ -1672,7 +1712,9 @@ let mskEvents2026 = [
         coord: [55.914005, 36.896114],
         orgeo: 53438,
         orgeo_live: true,
-        endReg: "2026-06-03 09:00"
+        endReg: "2026-06-03 09:00",
+        starters: 97,
+        finishers: 94
     },
     {
         id: 'MSK_20260606_1',
@@ -1697,7 +1739,9 @@ let mskEvents2026 = [
         orgeo: 53153,
         orgeo_live: true,
         endReg: "2026-06-05 17:20",
-        bulletin: "https://orgeo.ru/files/event/file/53153_37e353334a.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/53153_37e353334a.pdf",
+        starters: 30,
+        finishers: 27
     },
     {
         id: 'MSK_20260606_3',
@@ -1708,7 +1752,9 @@ let mskEvents2026 = [
         coord: [55.622974, 37.686581],
         orgeo: 53290,
         orgeo_live: true,
-        endReg: "2026-06-04 23:55"
+        endReg: "2026-06-04 23:55",
+        starters: 147,
+        finishers: 147
     },
     {
         id: 'MSK_20260607_1',
@@ -1732,7 +1778,9 @@ let mskEvents2026 = [
         coord: [55.830826, 37.63636],
         orgeo: 52514,
         orgeo_live: true,
-        endReg: "2026-06-04 23:55"
+        endReg: "2026-06-04 23:55",
+        starters: 256,
+        finishers: 256
     },
     {
         id: 'MSK_20260609_1',
@@ -1756,7 +1804,9 @@ let mskEvents2026 = [
         coord: [55.924011, 36.872875],
         orgeo: 53572,
         orgeo_live: true,
-        endReg: "2026-06-10 00:00"
+        endReg: "2026-06-10 00:00",
+        starters: 64,
+        finishers: 55
     },
     {
         id: 'MSK_20260611_1',
@@ -1808,6 +1858,8 @@ let mskEvents2026 = [
         place: "Медик (у турников)",
         type: "ROGAINE",
         coord: [55.741791, 37.391487],
+        starters: 619,
+        finishers: 600,
         orgeo: 53623,
         orgeo_live: true
     },
@@ -1822,7 +1874,9 @@ let mskEvents2026 = [
         orgeo: 53154,
         orgeo_live: true,
         endReg: "2026-06-12 13:55",
-        bulletin: "https://orgeo.ru/files/event/file/53154_4a5f25aaf3.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/53154_4a5f25aaf3.pdf",
+        starters: 81,
+        finishers: 72
     },
     {
         id: 'MSK_20260614_1',
@@ -1835,7 +1889,9 @@ let mskEvents2026 = [
         orgeo: 53155,
         orgeo_live: true,
         endReg: "2026-06-12 18:55",
-        bulletin: "https://orgeo.ru/files/event/file/53155_b8723d9f3c.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/53155_b8723d9f3c.pdf",
+        starters: 66,
+        finishers: 60
     },
     {
         id: 'MSK_20260616_1',
@@ -1863,6 +1919,8 @@ let mskEvents2026 = [
         coord: [55.741791, 37.391487],
         endReg: "2026-06-13 23:55",
         bulletin: "https://docs.google.com/document/d/1laYyreN63kj4AvwJc7y4EKhS56kdIqGICvIZ4cOT6cU/edit?tab=t.0",
+        starters: 104,
+        finishers: 94,
         map: '20210531_872'
     },
     {
@@ -1888,6 +1946,8 @@ let mskEvents2026 = [
         coord: [55.849688, 37.408756],
         bulletin: "https://docs.google.com/document/d/1TyQAsATd6S9Idqo_nqwJFl7wMalM6HnB19IdJg0RtHA/edit?usp=sharing",
         split: "https://orgeo.ru/files/event/file/53529_cc119d4d42.xlsx",
+        starters: 63,
+        finishers: 49,
         orgeo: 53529,
         reg: "https://buyrun.ru/event/132",
         owner: "MLKHT",
@@ -1904,7 +1964,9 @@ let mskEvents2026 = [
         orgeo: 53156,
         orgeo_live: true,
         endReg: "2026-06-19 14:55",
-        bulletin: "https://orgeo.ru/files/event/file/53156_3431c80a74.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/53156_3431c80a74.pdf",
+        starters: 65,
+        finishers: 61
     },
     {
         id: 'MSK_20260620_3',
@@ -1915,7 +1977,9 @@ let mskEvents2026 = [
         coord: [55.763153, 38.087746],
         orgeo: 47741,
         orgeo_live: true,
-        endReg: "2026-06-18 23:55"
+        endReg: "2026-06-18 23:55",
+        starters: 169,
+        finishers: 165
     },
     {
         id: 'MSK_20260621_1',
@@ -1979,6 +2043,8 @@ let mskEvents2026 = [
         reg: "https://buyrun.ru/event/135",
         bulletin: "https://docs.google.com/document/d/1hL33gH9ac8hRpkf3dKGuTc-_7BskLMlWW57kcx9YFLs/edit?tab=t.0",
         split: "https://orgeo.ru/files/event/file/53737_6ecbb72e32.xlsx",
+        starters: 57,
+        finishers: 48,
         owner: "MLKHT",
         map: "rogova_2026"
     },
@@ -1993,7 +2059,9 @@ let mskEvents2026 = [
         orgeo: 53157,
         orgeo_live: true,
         endReg: "2026-06-26 13:55",
-        bulletin: "https://orgeo.ru/files/event/file/53157_e752e0f987.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/53157_e752e0f987.pdf",
+        starters: 60,
+        finishers: 50
     },
     {
         id: 'MSK_20260628_1',
@@ -2048,6 +2116,8 @@ let mskEvents2026 = [
         coord: [55.848409, 37.400586],
         bulletin: "https://docs.google.com/document/d/1zlaWM_m1naIsxxYRL2SaCN2dDMYtmXoeMF3UmM1VnzQ/edit?usp=sharing",
         split: "https://orgeo.ru/files/event/file/53880_3773e2f36a.xlsx",
+        starters: 51,
+        finishers: 38,
         orgeo: 53880,
         reg: "https://buyrun.ru/event/138",
         owner: "MLKHT",
@@ -2063,7 +2133,9 @@ let mskEvents2026 = [
         orgeo: 53823,
         orgeo_live: true,
         endReg: "2026-07-03 22:00",
-        bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4"
+        bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4",
+        starters: 34,
+        finishers: 33
     },
     {
         id: 'MSK_20260704_3',
@@ -2075,7 +2147,9 @@ let mskEvents2026 = [
         orgeo: 53824,
         orgeo_live: true,
         endReg: "2026-07-03 22:00",
-        bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4"
+        bulletin: "https://docs.google.com/document/d/1ve7MUIDRARfN8k0HohDXhSp49rZ5JzhdgYs3RiEUPm4",
+        starters: 20,
+        finishers: 11
     },
     {
         id: 'MSK_20260705_1',
@@ -2084,6 +2158,8 @@ let mskEvents2026 = [
         place: "Теплый стан: сцена",
         type: "ROGAINE",
         coord: [55.638351, 37.493855],
+        starters: 104,
+        finishers: 103,
         orgeo: 53493,
         orgeo_live: true,
         o_gps: 25552
@@ -2138,6 +2214,8 @@ let mskEvents2026 = [
         coord: [55.802366, 37.449027],
         bulletin: "https://docs.google.com/document/d/17HFFtaHYmDdoVw6WYe1LOB7SeNM9qT5w4iMdXK_ZJGQ/edit?usp=sharing",
         split: "https://orgeo.ru/files/event/file/53970_b8d55d2265.xlsx",
+        starters: 68,
+        finishers: 64,
         orgeo: 53970,
         reg: "https://buyrun.ru/event/141",
         owner: "MLKHT",
@@ -2190,6 +2268,8 @@ let mskEvents2026 = [
         coord: [55.799366, 37.41195],
         bulletin: "https://docs.google.com/document/d/1GHIu7NujSWUQ4MBNHkLqs8wfahQRGCQAgBebzx00RI0/edit?usp=sharing",
         split: "https://orgeo.ru/files/event/file/53971_d56b6ba998.xlsx",
+        starters: 65,
+        finishers: 60,
         orgeo: 53971,
         reg: "https://buyrun.ru/event/142",
         owner: "MLKHT",
@@ -2246,6 +2326,8 @@ let mskEvents2026 = [
         coord: [55.842426, 37.520948],
         bulletin: "https://docs.google.com/document/d/1bCG9WFrAky-Pj3eFeMuTSeajI94zfAC4vac9KEuGSOk/edit?usp=sharing",
         split: "https://orgeo.ru/files/event/file/54074_3b8068d5f9.xlsx",
+        starters: 85,
+        finishers: 74,
         orgeo: 54074,
         reg: "https://buyrun.ru/event/145",
         owner: "MLKHT",
@@ -2261,7 +2343,9 @@ let mskEvents2026 = [
         orgeo: 53867,
         orgeo_live: true,
         endReg: "2026-07-18 11:55",
-        bulletin: "https://orgeo.ru/files/event/file/53867_609b11c967.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/53867_609b11c967.pdf",
+        starters: 19,
+        finishers: 19
     },
     {
         id: 'MSK_20260721_1',
@@ -2298,6 +2382,8 @@ let mskEvents2026 = [
         coord: [55.825578, 37.531646],
         bulletin: "https://docs.google.com/document/d/1n48RcIsfIjyqbGCeBCN7tJ7tPwugQQDKAhqWpG5qmwo/edit?usp=sharing",
         split: "https://orgeo.ru/files/event/file/54109_4b8674bc63.xlsx",
+        starters: 87,
+        finishers: 84,
         orgeo: 54109,
         reg: "https://buyrun.ru/event/143",
         owner: "MLKHT",
@@ -2324,7 +2410,9 @@ let mskEvents2026 = [
         type: "ROGAINE",
         fmt: "рогейн",
         coord: [55.569202, 37.346882],
-        endReg: "2026-07-23 23:55"
+        endReg: "2026-07-23 23:55",
+        starters: 136,
+        finishers: 130
     },
     {
         id: 'MSK_20260726_2',
@@ -2451,7 +2539,9 @@ let mskEvents2026 = [
         coord: [55.919197, 36.857101],
         orgeo: 54366,
         orgeo_live: true,
-        endReg: "2026-08-02 00:00"
+        endReg: "2026-08-02 00:00",
+        starters: 65,
+        finishers: 55
     },
     {
         id: 'MSK_20260807_1',
@@ -2527,7 +2617,9 @@ let mskEvents2026 = [
         orgeo_live: true,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
-        bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing",
+        starters: 151,
+        finishers: 135
     },
     {
         id: 'MSK_20260815_3',
@@ -2540,7 +2632,9 @@ let mskEvents2026 = [
         orgeo_live: true,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
-        bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing",
+        starters: 97,
+        finishers: 84
     },
     {
         id: 'MSK_20260816_1',
@@ -2559,7 +2653,9 @@ let mskEvents2026 = [
         orgeo_live: true,
         owner: "OPEN_BAND",
         endReg: "2026-08-12 23:55",
-        bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1RrpDjo0lDtEXwFQfZclgb7sdQL2vb3Aic4l8snfNc5A/edit?usp=sharing",
+        starters: {"2026-08-16 день 2": 44, "2026-08-16 день 3": 48, "2026-08-16 день 4": 14},
+        finishers: {"2026-08-16 день 2": 40, "2026-08-16 день 3": 47, "2026-08-16 день 4": 13}
     },
     {
         id: 'MSK_20260818_1',
@@ -2673,7 +2769,9 @@ let mskEvents2026 = [
         coord: [55.759167, 37.822655],
         orgeo: 54476,
         orgeo_live: true,
-        endReg: "2026-08-27 23:55"
+        endReg: "2026-08-27 23:55",
+        starters: 52,
+        finishers: 43
     },
     {
         id: 'MSK_20260829_4',
@@ -2687,7 +2785,9 @@ let mskEvents2026 = [
         orgeo: 54690,
         orgeo_live: true,
         endReg: "2026-08-28 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/54690_e28b9b1940.docx"
+        bulletin: "https://orgeo.ru/files/event/file/54690_e28b9b1940.docx",
+        starters: {"2026-08-29": 30, "2026-08-30": 30},
+        finishers: {"2026-08-29": 29, "2026-08-30": 26}
     },
     {
         id: 'MSK_20260830_1',
@@ -2721,7 +2821,9 @@ let mskEvents2026 = [
         coord: [55.766567, 37.818607],
         orgeo: 54477,
         orgeo_live: true,
-        endReg: "2026-08-27 23:55"
+        endReg: "2026-08-27 23:55",
+        starters: 57,
+        finishers: 57
     },
     {
         id: 'MSK_20260830_4',
@@ -2766,7 +2868,9 @@ let mskEvents2026 = [
         orgeo: 51577,
         orgeo_live: true,
         endReg: "2026-05-02 20:00",
-        bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1gg2pFr-N-kFcwOx7Q0Tf9A1UEB7SbpKr/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 37,
+        finishers: 30
     },
     {
         id: 'MSK_20260903_1',
@@ -2789,6 +2893,8 @@ let mskEvents2026 = [
         place: "Шаховская, Дятлово/Красное Село, р. Руза",
         type: "ORIENT",
         coord: [55.93565, 35.509792],
+        starters: 138,
+        finishers: 92,
         orgeo: 54989,
         orgeo_live: true
     },
@@ -2841,7 +2947,9 @@ let mskEvents2026 = [
         orgeo: 54900,
         orgeo_live: true,
         endReg: "2026-09-05 20:00",
-        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 22,
+        finishers: 21
     },
     {
         id: 'MSK_20260908_1',
@@ -2901,7 +3009,9 @@ let mskEvents2026 = [
         coord: [55.604774, 37.965733],
         orgeo: 54805,
         orgeo_live: true,
-        endReg: "2026-09-09 23:55"
+        endReg: "2026-09-09 23:55",
+        starters: 277,
+        finishers: 277
     },
     {
         id: 'MSK_20260912_4',
@@ -2922,7 +3032,9 @@ let mskEvents2026 = [
         coord: [55.927757, 37.82423],
         orgeo: 47739,
         orgeo_live: true,
-        endReg: "2026-09-10 23:55"
+        endReg: "2026-09-10 23:55",
+        starters: 198,
+        finishers: 194
     },
     {
         id: 'MSK_20260913_1',
@@ -2966,7 +3078,9 @@ let mskEvents2026 = [
         orgeo: 54904,
         orgeo_live: true,
         endReg: "2026-09-13 23:55",
-        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 22,
+        finishers: 20
     },
     {
         id: 'MSK_20260915_1',
@@ -3003,7 +3117,9 @@ let mskEvents2026 = [
         coord: [55.924011, 36.872875],
         orgeo: 55455,
         orgeo_live: true,
-        endReg: "2026-09-17 22:50"
+        endReg: "2026-09-17 22:50",
+        starters: 117,
+        finishers: 117
     },
     {
         id: 'MSK_20260919_1',
@@ -3053,7 +3169,9 @@ let mskEvents2026 = [
         orgeo: 55011,
         orgeo_live: true,
         endReg: "2026-09-16 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/55011_a095f97892.pdf"
+        bulletin: "https://orgeo.ru/files/event/file/55011_a095f97892.pdf",
+        starters: 348,
+        finishers: 334
     },
     {
         id: 'MSK_20260920_1',
@@ -3090,7 +3208,9 @@ let mskEvents2026 = [
         orgeo: 54905,
         orgeo_live: true,
         endReg: "2026-09-20 23:55",
-        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 25,
+        finishers: 19
     },
     {
         id: 'MSK_20260922_1',
@@ -3231,7 +3351,9 @@ let mskEvents2026 = [
         orgeo: 54906,
         orgeo_live: true,
         endReg: "2026-09-27 23:55",
-        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true"
+        bulletin: "https://docs.google.com/document/d/1GmgA5rFm4GlqTW1iSG9JqdKlm5KoMSjO/edit?usp=sharing&ouid=101816014487550846737&rtpof=true&sd=true",
+        starters: 15,
+        finishers: 15
     },
     {
         id: 'MSK_20260929_1',
@@ -3255,7 +3377,9 @@ let mskEvents2026 = [
         coord: [55.70129, 37.537113],
         orgeo: 55639,
         orgeo_live: true,
-        endReg: "2026-09-29 23:55"
+        endReg: "2026-09-29 23:55",
+        starters: 40,
+        finishers: 35
     },
     {
         id: 'MSK_20261001_1',
@@ -3279,7 +3403,9 @@ let mskEvents2026 = [
         coord: [55.765892, 37.803577],
         orgeo: 55423,
         orgeo_live: true,
-        endReg: "2026-09-30 23:55"
+        endReg: "2026-09-30 23:55",
+        starters: 61,
+        finishers: 49
     },
     {
         id: 'MSK_20261003_1',
@@ -3328,7 +3454,9 @@ let mskEvents2026 = [
         coord: [55.773151, 37.81432],
         orgeo: 55424,
         orgeo_live: true,
-        endReg: "2026-09-30 23:55"
+        endReg: "2026-09-30 23:55",
+        starters: 63,
+        finishers: 53
     },
     {
         id: 'MSK_20261004_1',
@@ -3373,7 +3501,9 @@ let mskEvents2026 = [
         coord: [55.914005, 36.896114],
         orgeo: 55710,
         orgeo_live: true,
-        endReg: "2026-10-03 16:00"
+        endReg: "2026-10-03 16:00",
+        starters: 61,
+        finishers: 61
     },
     {
         id: 'MSK_20261004_5',
@@ -3448,6 +3578,8 @@ let mskEvents2026 = [
         coord: [55.762188, 37.403176],
         endReg: "2026-10-07 23:55",
         bulletin: "https://docs.google.com/document/d/1TuJB5i0r748oRKIRpes1M8vLjbm2k9PCODAh_CfExAQ/edit?usp=sharing",
+        starters: 173,
+        finishers: 134,
         map: 'krylatskoe_1990'
     },
     {
@@ -3498,7 +3630,9 @@ let mskEvents2026 = [
         coord: [55.788242, 37.799885],
         orgeo: 55751,
         orgeo_live: true,
-        endReg: "2026-10-08 20:55"
+        endReg: "2026-10-08 20:55",
+        starters: 205,
+        finishers: 200
     },
     {
         id: 'MSK_20261011_1',
@@ -3556,7 +3690,9 @@ let mskEvents2026 = [
         orgeo: 56082,
         orgeo_live: true,
         endReg: "2026-10-14 16:00",
-        bulletin: "https://orgeo.ru/files/event/file/56082_039dc43c46.docx"
+        bulletin: "https://orgeo.ru/files/event/file/56082_039dc43c46.docx",
+        starters: 14,
+        finishers: 10
     },
     {
         id: 'MSK_20261015_1',
@@ -3606,7 +3742,9 @@ let mskEvents2026 = [
         coord: [55.913288, 36.415527],
         orgeo: 54202,
         orgeo_live: true,
-        endReg: "2026-10-15 18:00"
+        endReg: "2026-10-15 18:00",
+        starters: 104,
+        finishers: 101
     },
     {
         id: 'MSK_20261018_1',
@@ -3632,7 +3770,9 @@ let mskEvents2026 = [
         orgeo: 56083,
         orgeo_live: true,
         endReg: "2026-10-19 16:00",
-        bulletin: "https://orgeo.ru/files/event/file/56083_895813186e.docx"
+        bulletin: "https://orgeo.ru/files/event/file/56083_895813186e.docx",
+        starters: 13,
+        finishers: 9
     },
     {
         id: 'MSK_20261020_1',
@@ -3669,7 +3809,9 @@ let mskEvents2026 = [
         orgeo: 56084,
         orgeo_live: true,
         endReg: "2026-10-22 16:00",
-        bulletin: "https://orgeo.ru/files/event/file/56084_f994dc7eb5.docx"
+        bulletin: "https://orgeo.ru/files/event/file/56084_f994dc7eb5.docx",
+        starters: 14,
+        finishers: 12
     },
     {
         id: 'MSK_20261024_1',
@@ -3693,7 +3835,9 @@ let mskEvents2026 = [
         coord: [55.766628, 37.666378],
         orgeo: 55908,
         orgeo_live: true,
-        endReg: "2026-10-23 19:55"
+        endReg: "2026-10-23 19:55",
+        starters: 45,
+        finishers: 41
     },
     {
         id: 'MSK_20261024_3',
@@ -3741,7 +3885,9 @@ let mskEvents2026 = [
         orgeo: 56131,
         orgeo_live: true,
         endReg: "2026-10-24 20:00",
-        bulletin: "https://telegra.ph/ZOV-TIGRA-2026---oficialnaya-stranica-meropriyatiya-10-11"
+        bulletin: "https://telegra.ph/ZOV-TIGRA-2026---oficialnaya-stranica-meropriyatiya-10-11",
+        starters: 116,
+        finishers: 96
     },
     {
         id: 'MSK_20261025_4',
@@ -3753,6 +3899,8 @@ let mskEvents2026 = [
         orgeo: 47733,
         orgeo_live: true,
         endReg: "2026-10-23 23:55",
+        starters: 218,
+        finishers: 213,
         o_gps: 26197
     },
     {
@@ -3886,7 +4034,9 @@ let mskEvents2026 = [
         coord: [56.250767, 37.987385],
         orgeo: 56340,
         orgeo_live: true,
-        endReg: "2026-11-03 20:55"
+        endReg: "2026-11-03 20:55",
+        starters: 67,
+        finishers: 67
     },
     {
         id: 'MSK_20261106_1',
@@ -3935,7 +4085,9 @@ let mskEvents2026 = [
         coord: [55.422443, 37.749142],
         orgeo: 56588,
         orgeo_live: true,
-        endReg: "2026-11-06 11:00"
+        endReg: "2026-11-06 11:00",
+        starters: 50,
+        finishers: 42
     },
     {
         id: 'MSK_20261108_1',
@@ -4024,6 +4176,8 @@ let mskEvents2026 = [
         orgeo_live: true,
         endReg: "2026-11-13 00:10",
         bulletin: "https://forestadventure.ru/bno2026-info/",
+        starters: 1000,
+        finishers: 996,
         o_gps: 26310,
         start: 'BNO',
         map: 'luzhki_bno_2026'
@@ -4088,7 +4242,9 @@ let mskEvents2026 = [
         coord: [55.41869, 37.778851],
         orgeo: 56754,
         orgeo_live: true,
-        endReg: "2026-11-20 11:00"
+        endReg: "2026-11-20 11:00",
+        starters: 38,
+        finishers: 38
     },
     {
         id: 'MSK_20261122_1',
@@ -4131,6 +4287,8 @@ let mskEvents2026 = [
         orgeo_live: true,
         endReg: "2026-11-20 10:00",
         bulletin: "https://docs.google.com/document/d/1uo_8UK4yxC6zVL9q-9yElFIA5apTRIOXdJTDGIgJaUA/edit?tab=t.0",
+        starters: 168,
+        finishers: 158,
         o_gps: 26364
     },
     {
@@ -4249,7 +4407,9 @@ let mskEvents2026 = [
         orgeo: 56458,
         orgeo_live: true,
         endReg: "2026-12-03 23:55",
-        bulletin: "https://docs.google.com/document/d/1elnB8x4GV85tNIsFssjTGDuOOTrskgafxS-RK4qxZms/edit?usp=sharing"
+        bulletin: "https://docs.google.com/document/d/1elnB8x4GV85tNIsFssjTGDuOOTrskgafxS-RK4qxZms/edit?usp=sharing",
+        starters: 348,
+        finishers: 266
     },
     {
         id: 'MSK_20261206_3',
@@ -4261,7 +4421,9 @@ let mskEvents2026 = [
         orgeo: 57104,
         orgeo_live: true,
         endReg: "2026-12-03 23:55",
-        bulletin: "https://docs.google.com/document/d/1OEPijQkBM1RXN-PBCAem81omW-A7Xn7XKbX0ksBY-rc/edit?tab=t.0"
+        bulletin: "https://docs.google.com/document/d/1OEPijQkBM1RXN-PBCAem81omW-A7Xn7XKbX0ksBY-rc/edit?tab=t.0",
+        starters: 474,
+        finishers: 472
     },
     {
         id: 'MSK_20261206_4',
@@ -4346,7 +4508,9 @@ let mskEvents2026 = [
         coord: [55.566906, 37.363575],
         orgeo: 56917,
         orgeo_live: true,
-        endReg: "2026-12-11 23:55"
+        endReg: "2026-12-11 23:55",
+        starters: 110,
+        finishers: 101
     },
     {
         id: 'MSK_20261217_1',

@@ -685,8 +685,8 @@ let events2012 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2012-1/ba2012s.html',
             'https://www.bikeadventure.ru/upload/files/arhiv-2012-1/ba2012i.html'
         ],
-        starters: 158,
-        finishers: 158,
+        starters: 179,
+        finishers: 179,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=3',
     },
     {
@@ -1423,8 +1423,8 @@ let events2012 = [
         start: 'LO_CHAMP',
         res: ['https://o-site.spb.ru/_races/12092829/120929_res.pdf', 'https://o-site.spb.ru/_races/12092829/120930_res.pdf'],
         split: ['https://o-site.spb.ru/_races/12092829/120929_split1.htm', 'https://o-site.spb.ru/_races/12092829/120930_split.htm'],
-        starters: {'2012-09-29': 170, '2012-09-30': 245},
-        finishers: {'2012-09-29': 166, '2012-09-30': 212},
+        starters: {'2012-09-29': 170, '2012-09-30': 215},
+        finishers: {'2012-09-29': 166, '2012-09-30': 179},
         o_site: '12092829',
         bulletin: 'https://o-site.spb.ru/_races/12092829/12092930_info.pdf',
         map: 'orekhovo_rakitinskoe_2004'

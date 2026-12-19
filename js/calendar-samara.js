@@ -319,7 +319,9 @@ let samaraEvents2026 = [
         coord: [53.511448, 50.092777],
         orgeo: 1697,
         orgeo_live: true,
-        endReg: '2015-05-07 23:00'
+        endReg: '2015-05-07 23:00',
+        starters: 195,
+        finishers: 159
     },
     {
         id: 'SMR_20150516_1',
@@ -1766,7 +1768,9 @@ let samaraEvents2026 = [
         coord: [53.471668, 49.953583],
         orgeo: 7123,
         orgeo_live: true,
-        endReg: '2018-08-14 20:00'
+        endReg: '2018-08-14 20:00',
+        starters: {'2018-08-17': 90, '2018-08-18': 118, '2018-08-19': 130},
+        finishers: {'2018-08-17': 84, '2018-08-18': 107, '2018-08-19': 114}
     },
     {
         id: 'SMR_20180823_1',
@@ -1777,7 +1781,9 @@ let samaraEvents2026 = [
         coord: [53.392376, 49.300568],
         orgeo: 7323,
         orgeo_live: true,
-        endReg: '2018-08-22 21:00'
+        endReg: '2018-08-22 21:00',
+        starters: 175,
+        finishers: 112
     },
     {
         id: 'SMR_20180823_2',
@@ -1823,7 +1829,9 @@ let samaraEvents2026 = [
         coord: [53.475964, 49.913628],
         orgeo: 7310,
         orgeo_live: true,
-        endReg: '2018-08-30 00:00'
+        endReg: '2018-08-30 00:00',
+        starters: 249,
+        finishers: 203
     },
     {
         id: 'SMR_20180906_1',
@@ -1844,7 +1852,9 @@ let samaraEvents2026 = [
         coord: [53.36496, 50.214722],
         orgeo: 7311,
         orgeo_live: true,
-        endReg: '2018-09-06 23:55'
+        endReg: '2018-09-06 23:55',
+        starters: {'2018-09-08': 224, '2018-09-09': 316},
+        finishers: {'2018-09-08': 212, '2018-09-09': 300}
     },
     {
         id: 'SMR_20180913_1',
@@ -1872,7 +1882,9 @@ let samaraEvents2026 = [
         coord: [53.203163, 50.218735],
         orgeo: 7541,
         orgeo_live: true,
-        endReg: '2018-09-19 19:00'
+        endReg: '2018-09-19 19:00',
+        starters: 96,
+        finishers: 84
     },
     {
         id: 'SMR_20180923_1',
@@ -1882,7 +1894,9 @@ let samaraEvents2026 = [
         coord: [53.447487, 50.115768],
         orgeo: 7543,
         orgeo_live: true,
-        endReg: '2018-09-20 23:55'
+        endReg: '2018-09-20 23:55',
+        starters: 236,
+        finishers: 212
     },
     {
         id: 'SMR_20180930_1',
@@ -1892,7 +1906,9 @@ let samaraEvents2026 = [
         coord: [53.477535, 49.628994],
         orgeo: 7607,
         orgeo_live: true,
-        endReg: '2018-09-29 10:00'
+        endReg: '2018-09-29 10:00',
+        starters: 40,
+        finishers: 18
     },
     {
         id: 'SMR_20181007_1',
@@ -2112,7 +2128,9 @@ let samaraEvents2026 = [
         coord: [53.303711, 50.271408],
         orgeo: 8474,
         orgeo_live: true,
-        endReg: '2019-01-18 16:00'
+        endReg: '2019-01-18 16:00',
+        starters: 150,
+        finishers: 129
     },
     {
         id: 'SMR_20190203_1',
@@ -2141,7 +2159,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: 8749,
         orgeo_live: true,
-        endReg: '2019-02-15 21:00'
+        endReg: '2019-02-15 21:00',
+        starters: 7,
+        finishers: 0
     },
     {
         id: 'SMR_20190221_1',
@@ -2149,6 +2169,8 @@ let samaraEvents2026 = [
         name: 'Учебно-тренировочные соревнования в рамках профильной смены кадетских корпусов',
         place: 'ДОЦ "Березки"',
         coord: [53.035686, 49.927017],
+        starters: 212,
+        finishers: 192,
         orgeo: 8833,
         orgeo_live: true
     },
@@ -2180,7 +2202,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: 8864,
         orgeo_live: true,
-        endReg: '2019-03-01 17:00'
+        endReg: '2019-03-01 17:00',
+        starters: 127,
+        finishers: 112
     },
     {
         id: 'SMR_20190310_1',
@@ -2217,7 +2241,9 @@ let samaraEvents2026 = [
         coord: [53.448982, 50.098087],
         orgeo: 9224,
         orgeo_live: true,
-        endReg: '2019-04-11 23:00'
+        endReg: '2019-04-11 23:00',
+        starters: 120,
+        finishers: 104
     },
     {
         id: 'SMR_20190421_1',
@@ -2238,6 +2264,8 @@ let samaraEvents2026 = [
         orgeo: [9294, 9398],
         orgeo_live: 9398,
         endReg: '2019-04-24 19:00',
+        starters: 65,
+        finishers: 53,
         o_gps: 6348
     },
     {
@@ -2270,7 +2298,9 @@ let samaraEvents2026 = [
         coord: [53.447487, 50.115768],
         orgeo: 9505,
         orgeo_live: true,
-        endReg: '2019-05-06 22:55'
+        endReg: '2019-05-06 22:55',
+        starters: 272,
+        finishers: 237
     },
     {
         id: 'SMR_20190509_2',
@@ -2288,7 +2318,9 @@ let samaraEvents2026 = [
         coord: [53.511448, 50.092777],
         orgeo: 9494,
         orgeo_live: true,
-        endReg: '2019-05-06 22:55'
+        endReg: '2019-05-06 22:55',
+        starters: 93,
+        finishers: 76
     },
     {
         id: 'SMR_20190512_1',
@@ -2307,7 +2339,9 @@ let samaraEvents2026 = [
         coord: [53.26239, 50.248066],
         orgeo: 9647,
         orgeo_live: true,
-        endReg: '2019-05-15 20:00'
+        endReg: '2019-05-15 20:00',
+        starters: 33,
+        finishers: 29
     },
     {
         id: 'SMR_20190519_1',
@@ -2335,7 +2369,9 @@ let samaraEvents2026 = [
         coord: [53.368809, 50.203121],
         orgeo: 9742,
         orgeo_live: true,
-        endReg: '2019-05-22 20:00'
+        endReg: '2019-05-22 20:00',
+        starters: 55,
+        finishers: 48
     },
     {
         id: 'SMR_20190526_1',
@@ -2355,7 +2391,9 @@ let samaraEvents2026 = [
         coord: [53.277824, 50.218563],
         orgeo: 9836,
         orgeo_live: true,
-        endReg: '2019-05-29 19:00'
+        endReg: '2019-05-29 19:00',
+        starters: 64,
+        finishers: 58
     },
     {
         id: 'SMR_20190601_1',
@@ -2384,7 +2422,9 @@ let samaraEvents2026 = [
         coord: [53.422588, 50.11874],
         orgeo: 9900,
         orgeo_live: true,
-        endReg: '2019-06-05 19:00'
+        endReg: '2019-06-05 19:00',
+        starters: 78,
+        finishers: 70
     },
     {
         id: 'SMR_20190615_1',
@@ -2404,7 +2444,9 @@ let samaraEvents2026 = [
         coord: [53.470657, 49.810093],
         orgeo: 9915,
         orgeo_live: true,
-        endReg: '2019-06-16 22:55'
+        endReg: '2019-06-16 22:55',
+        starters: 137,
+        finishers: 128
     },
     {
         id: 'SMR_20190622_1',
@@ -2424,7 +2466,9 @@ let samaraEvents2026 = [
         coord: [53.438683, 50.121212],
         orgeo: 10047,
         orgeo_live: true,
-        endReg: '2019-07-03 19:00'
+        endReg: '2019-07-03 19:00',
+        starters: 40,
+        finishers: 31
     },
     {
         id: 'SMR_20190707_1',
@@ -2443,7 +2487,9 @@ let samaraEvents2026 = [
         coord: [53.335793, 50.228535],
         orgeo: 10091,
         orgeo_live: true,
-        endReg: '2019-07-10 20:00'
+        endReg: '2019-07-10 20:00',
+        starters: 52,
+        finishers: 41
     },
     {
         id: 'SMR_20190727_1',
@@ -2462,7 +2508,9 @@ let samaraEvents2026 = [
         coord: [53.278091, 50.222908],
         orgeo: 10194,
         orgeo_live: true,
-        endReg: '2019-07-31 19:00'
+        endReg: '2019-07-31 19:00',
+        starters: 27,
+        finishers: 24
     },
     {
         id: 'SMR_20190815_1',
@@ -2474,7 +2522,9 @@ let samaraEvents2026 = [
         coord: [53.476288, 49.792648],
         orgeo: 8622,
         orgeo_live: true,
-        endReg: '2019-08-14 23:55'
+        endReg: '2019-08-14 23:55',
+        starters: {'2019-08-16': 116, '2019-08-17': 197, '2019-08-18': 180},
+        finishers: {'2019-08-16': 105, '2019-08-17': 179, '2019-08-18': 175}
     },
     {
         id: 'SMR_20190825_1',
@@ -2523,7 +2573,9 @@ let samaraEvents2026 = [
         coord: [53.449059, 50.086792],
         orgeo: 10126,
         orgeo_live: true,
-        endReg: '2019-09-05 23:55'
+        endReg: '2019-09-05 23:55',
+        starters: 382,
+        finishers: 347
     },
     {
         id: 'SMR_20190912_1',
@@ -2533,7 +2585,9 @@ let samaraEvents2026 = [
         coord: [53.203163, 50.218735],
         orgeo: 10580,
         orgeo_live: true,
-        endReg: '2019-09-11 23:00'
+        endReg: '2019-09-11 23:00',
+        starters: 66,
+        finishers: 54
     },
     {
         id: 'SMR_20190915_1',
@@ -2562,7 +2616,9 @@ let samaraEvents2026 = [
         coord: [53.438683, 50.121212],
         orgeo: 10644,
         orgeo_live: true,
-        endReg: '2019-09-19 23:55'
+        endReg: '2019-09-19 23:55',
+        starters: 239,
+        finishers: 222
     },
     {
         id: 'SMR_20190926_1',
@@ -2572,7 +2628,9 @@ let samaraEvents2026 = [
         coord: [53.193295, 50.20219],
         orgeo: 10669,
         orgeo_live: true,
-        endReg: '2019-09-25 23:00'
+        endReg: '2019-09-25 23:00',
+        starters: 41,
+        finishers: 33
     },
     {
         id: 'SMR_20190929_1',
@@ -2591,7 +2649,9 @@ let samaraEvents2026 = [
         coord: [53.381779, 50.174019],
         orgeo: [10830, 10831],
         orgeo_live: true,
-        endReg: '2019-10-02 23:00'
+        endReg: '2019-10-02 23:00',
+        starters: {'2019-10-03 день 1': 52, '2019-10-03 день 3': 36},
+        finishers: {'2019-10-03 день 1': 42, '2019-10-03 день 3': 34}
     },
     {
         id: 'SMR_20191006_1',
@@ -2601,7 +2661,9 @@ let samaraEvents2026 = [
         coord: [53.461906, 50.079151],
         orgeo: 10822,
         orgeo_live: true,
-        endReg: '2019-10-03 23:55'
+        endReg: '2019-10-03 23:55',
+        starters: 275,
+        finishers: 247
     },
     {
         id: 'SMR_20191013_1',
@@ -2621,7 +2683,9 @@ let samaraEvents2026 = [
         coord: [53.303711, 50.271408],
         orgeo: 10964,
         orgeo_live: true,
-        endReg: '2019-10-17 23:55'
+        endReg: '2019-10-17 23:55',
+        starters: 2,
+        finishers: 2
     },
     {
         id: 'SMR_20191020_1',
@@ -2640,7 +2704,9 @@ let samaraEvents2026 = [
         coord: [53.20216, 50.159618],
         orgeo: 10859,
         orgeo_live: true,
-        endReg: '2019-10-24 23:55'
+        endReg: '2019-10-24 23:55',
+        starters: 398,
+        finishers: 378
     },
     {
         id: 'SMR_20191102_1',
@@ -2673,7 +2739,9 @@ let samaraEvents2026 = [
         coord: [53.20216, 50.159618],
         orgeo: 11054,
         orgeo_live: true,
-        endReg: '2019-10-31 23:55'
+        endReg: '2019-10-31 23:55',
+        starters: 384,
+        finishers: 369
     },
     {
         id: 'SMR_20191110_1',
@@ -2683,7 +2751,9 @@ let samaraEvents2026 = [
         coord: [53.20216, 50.159618],
         orgeo: 11107,
         orgeo_live: true,
-        endReg: '2019-11-07 22:50'
+        endReg: '2019-11-07 22:50',
+        starters: 381,
+        finishers: 365
     },
     {
         id: 'SMR_20191116_1',
@@ -2812,7 +2882,9 @@ let samaraEvents2026 = [
         coord: [53.303711, 50.271408],
         orgeo: 12178,
         orgeo_live: true,
-        endReg: '2020-02-21 23:55'
+        endReg: '2020-02-21 23:55',
+        starters: 149,
+        finishers: 127
     },
     {
         id: 'SMR_20200229_1',
@@ -2859,7 +2931,9 @@ let samaraEvents2026 = [
         coord: [53.476089, 49.91354],
         orgeo: 12688,
         orgeo_live: true,
-        endReg: '2020-05-29 15:00'
+        endReg: '2020-05-29 15:00',
+        starters: 189,
+        finishers: 176
     },
     {
         id: 'SMR_20200606_1',
@@ -2871,7 +2945,9 @@ let samaraEvents2026 = [
         coord: [53.438683, 50.121212],
         orgeo: 12712,
         orgeo_live: true,
-        endReg: '2020-06-05 11:00'
+        endReg: '2020-06-05 11:00',
+        starters: {'2020-06-06': 136, '2020-06-07': 183},
+        finishers: {'2020-06-06': 119, '2020-06-07': 157}
     },
     {
         id: 'SMR_20200613_1',
@@ -2883,7 +2959,9 @@ let samaraEvents2026 = [
         coord: [53.451504, 50.159313],
         orgeo: 12735,
         orgeo_live: true,
-        endReg: '2020-06-12 11:45'
+        endReg: '2020-06-12 11:45',
+        starters: {'2020-06-13': 227, '2020-06-14': 255},
+        finishers: {'2020-06-13': 175, '2020-06-14': 220}
     },
     {
         id: 'SMR_20200626_1',
@@ -2895,7 +2973,9 @@ let samaraEvents2026 = [
         coord: [53.439392, 50.158867],
         orgeo: 12812,
         orgeo_live: true,
-        endReg: '2020-06-24 15:00'
+        endReg: '2020-06-24 15:00',
+        starters: {'2020-06-26': 214, '2020-06-27': 272, '2020-06-28': 286},
+        finishers: {'2020-06-26': 175, '2020-06-27': 238, '2020-06-28': 258}
     },
     {
         id: 'SMR_20200705_1',
@@ -2907,6 +2987,8 @@ let samaraEvents2026 = [
         orgeo: 12895,
         orgeo_live: true,
         endReg: '2020-07-03 17:00',
+        starters: 185,
+        finishers: 170,
         o_gps: {
             'Длинная': 7850,
             'Средняя': 7851
@@ -2922,6 +3004,8 @@ let samaraEvents2026 = [
         orgeo: 12920,
         orgeo_live: true,
         endReg: '2020-07-10 17:00',
+        starters: 127,
+        finishers: 123,
         o_gps: 7886
     },
     {
@@ -2952,6 +3036,8 @@ let samaraEvents2026 = [
         orgeo: 13017,
         orgeo_live: true,
         endReg: '2020-07-24 17:00',
+        starters: 154,
+        finishers: 137,
         o_gps: 7943
     },
     {
@@ -3266,7 +3352,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: [14572, 14602],
         orgeo_live: 14602,
-        endReg: '2020-12-11 18:00'
+        endReg: '2020-12-11 18:00',
+        starters: 103,
+        finishers: 94
     },
     {
         id: 'SMR_20201227_1',
@@ -3277,7 +3365,9 @@ let samaraEvents2026 = [
         coord: [53.306637, 50.274864],
         orgeo: 14734,
         orgeo_live: true,
-        endReg: '2020-12-25 17:00'
+        endReg: '2020-12-25 17:00',
+        starters: 142,
+        finishers: 128
     },
     {
         id: 'SMR_20201230_1',
@@ -3298,7 +3388,9 @@ let samaraEvents2026 = [
         coord: [53.347836, 50.231838],
         orgeo: [14862, 14865],
         orgeo_live: 14865,
-        endReg: '2021-01-07 17:00'
+        endReg: '2021-01-07 17:00',
+        starters: 110,
+        finishers: 102
     },
     {
         id: 'SMR_20210124_1',
@@ -3309,7 +3401,9 @@ let samaraEvents2026 = [
         coord: [53.306637, 50.274864],
         orgeo: 15045,
         orgeo_live: true,
-        endReg: '2021-01-22 18:00'
+        endReg: '2021-01-22 18:00',
+        starters: 135,
+        finishers: 116
     },
     {
         id: 'SMR_20210207_1',
@@ -3352,7 +3446,9 @@ let samaraEvents2026 = [
         coord: [53.43861, 50.133953],
         orgeo: 15591,
         orgeo_live: true,
-        endReg: '2021-02-26 23:55'
+        endReg: '2021-02-26 23:55',
+        starters: 109,
+        finishers: 106
     },
     {
         id: 'SMR_20210306_1',
@@ -3373,7 +3469,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: 15745,
         orgeo_live: true,
-        endReg: '2021-03-04 23:55'
+        endReg: '2021-03-04 23:55',
+        starters: 128,
+        finishers: 105
     },
     {
         id: 'SMR_20210308_1',
@@ -3385,7 +3483,9 @@ let samaraEvents2026 = [
         coord: [53.306637, 50.274864],
         orgeo: 15743,
         orgeo_live: true,
-        endReg: '2021-03-05 23:55'
+        endReg: '2021-03-05 23:55',
+        starters: 93,
+        finishers: 89
     },
     {
         id: 'SMR_20210416_1',
@@ -3406,6 +3506,8 @@ let samaraEvents2026 = [
         orgeo: 16279,
         orgeo_live: true,
         endReg: '2021-04-16 07:00',
+        starters: 157,
+        finishers: 146,
         o_gps: 9475
     },
     {
@@ -3428,7 +3530,9 @@ let samaraEvents2026 = [
         coord: [53.480713, 49.465187],
         orgeo: 16535,
         orgeo_live: true,
-        endReg: '2021-04-23 16:00'
+        endReg: '2021-04-23 16:00',
+        starters: 140,
+        finishers: 123
     },
     {
         id: 'SMR_20210501_1',
@@ -3521,7 +3625,9 @@ let samaraEvents2026 = [
         coord: [53.477032, 49.776421],
         orgeo: 17094,
         orgeo_live: true,
-        endReg: '2021-06-04 22:00'
+        endReg: '2021-06-04 22:00',
+        starters: 130,
+        finishers: 111
     },
     {
         id: 'SMR_20210612_1',
@@ -3533,7 +3639,9 @@ let samaraEvents2026 = [
         coord: [53.631519, 49.799393],
         orgeo: 17286,
         orgeo_live: true,
-        endReg: '2021-06-10 23:00'
+        endReg: '2021-06-10 23:00',
+        starters: {'2021-06-12': 197, '2021-06-13': 213},
+        finishers: {'2021-06-12': 177, '2021-06-13': 178}
     },
     {
         id: 'SMR_20210617_1',
@@ -3563,7 +3671,9 @@ let samaraEvents2026 = [
         coord: [53.203163, 50.218735],
         orgeo: 17579,
         orgeo_live: true,
-        endReg: '2021-06-30 23:55'
+        endReg: '2021-06-30 23:55',
+        starters: 70,
+        finishers: 66
     },
     {
         id: 'SMR_20210714_1',
@@ -3585,6 +3695,8 @@ let samaraEvents2026 = [
         orgeo: 17701,
         orgeo_live: true,
         endReg: '2021-07-22 20:00',
+        starters: 121,
+        finishers: 109,
         o_gps: {
             '24-Длинная': 10484,
             '25-Длинная': 10509,
@@ -3639,7 +3751,9 @@ let samaraEvents2026 = [
         coord: [53.508118, 49.626419],
         orgeo: 17937,
         orgeo_live: true,
-        endReg: '2021-09-17 10:00'
+        endReg: '2021-09-17 10:00',
+        starters: {'2021-09-18': 100, '2021-09-19': 190},
+        finishers: {'2021-09-18': 87, '2021-09-19': 177}
     },
     {
         id: 'SMR_20210925_1',
@@ -3678,7 +3792,9 @@ let samaraEvents2026 = [
         coord: [53.486095, 49.878757],
         orgeo: 18371,
         orgeo_live: true,
-        endReg: '2021-10-01 17:00'
+        endReg: '2021-10-01 17:00',
+        starters: 263,
+        finishers: 225
     },
     {
         id: 'SMR_20211009_1',
@@ -3697,7 +3813,9 @@ let samaraEvents2026 = [
         coord: [53.498039, 49.57428],
         orgeo: 18738,
         orgeo_live: true,
-        endReg: '2021-10-08 22:50'
+        endReg: '2021-10-08 22:50',
+        starters: 190,
+        finishers: 158
     },
     {
         id: 'SMR_20211016_1',
@@ -3781,7 +3899,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: 19662,
         orgeo_live: true,
-        endReg: '2021-12-24 17:00'
+        endReg: '2021-12-24 17:00',
+        starters: 84,
+        finishers: 81
     },
     {
         id: 'SMR_20211230_1',
@@ -3803,6 +3923,8 @@ let samaraEvents2026 = [
         orgeo: [19728, 19785],
         orgeo_live: 19785,
         endReg: '2021-12-29 21:00',
+        starters: 36,
+        finishers: 32,
         o_gps: {
             'М14': 11769,
             'Ж14': 11770,
@@ -3817,7 +3939,9 @@ let samaraEvents2026 = [
         coord: [53.306557, 50.274712],
         orgeo: [19953, 20026],
         orgeo_live: 20026,
-        endReg: '2022-01-14 23:00'
+        endReg: '2022-01-14 23:00',
+        starters: 105,
+        finishers: 100
     },
     {
         id: 'SMR_20220130_1',
@@ -3827,7 +3951,9 @@ let samaraEvents2026 = [
         coord: [53.306557, 50.274712],
         orgeo: 20056,
         orgeo_live: true,
-        endReg: '2022-01-28 17:00'
+        endReg: '2022-01-28 17:00',
+        starters: 117,
+        finishers: 105
     },
     {
         id: 'SMR_20220227_1',
@@ -3840,6 +3966,8 @@ let samaraEvents2026 = [
         orgeo: 20548,
         orgeo_live: true,
         endReg: '2022-02-25 18:00',
+        starters: 126,
+        finishers: 112,
         o_gps: {
             'М21': 12109,
             'Ж17/40': 12110,
@@ -3872,7 +4000,9 @@ let samaraEvents2026 = [
         coord: [53.494316, 49.514061],
         orgeo: 21368,
         orgeo_live: true,
-        endReg: '2022-04-08 22:55'
+        endReg: '2022-04-08 22:55',
+        starters: 288,
+        finishers: 253
     },
     {
         id: 'SMR_20220416_1',
@@ -3891,7 +4021,9 @@ let samaraEvents2026 = [
         coord: [53.461906, 50.079151],
         orgeo: 21532,
         orgeo_live: true,
-        endReg: '2022-04-15 17:00'
+        endReg: '2022-04-15 17:00',
+        starters: 335,
+        finishers: 312
     },
     {
         id: 'SMR_20220422_1',
@@ -3919,7 +4051,9 @@ let samaraEvents2026 = [
         coord: [53.572388, 49.039059],
         orgeo: 21679,
         orgeo_live: true,
-        endReg: '2022-04-28 21:00'
+        endReg: '2022-04-28 21:00',
+        starters: 202,
+        finishers: 173
     },
     {
         id: 'SMR_20220501_1',
@@ -3929,7 +4063,9 @@ let samaraEvents2026 = [
         coord: [53.470657, 49.810093],
         orgeo: 20511,
         orgeo_live: true,
-        endReg: '2022-02-11 22:00'
+        endReg: '2022-02-11 22:00',
+        starters: 5,
+        finishers: 5
     },
     {
         id: 'SMR_20220501_2',
@@ -3950,7 +4086,9 @@ let samaraEvents2026 = [
         coord: [53.562931, 49.961643],
         orgeo: 21562,
         orgeo_live: true,
-        endReg: '2022-05-07 23:00'
+        endReg: '2022-05-07 23:00',
+        starters: 225,
+        finishers: 177
     },
     {
         id: 'SMR_20220509_2',
@@ -3970,6 +4108,8 @@ let samaraEvents2026 = [
         orgeo: [21915, 25211],
         orgeo_live: 21915,
         endReg: '2022-05-11 23:00',
+        starters: 194,
+        finishers: 179,
         o_gps: 13026
     },
     {
@@ -3980,7 +4120,9 @@ let samaraEvents2026 = [
         coord: [53.226692, 50.198147],
         orgeo: 21764,
         orgeo_live: true,
-        endReg: '2022-05-20 13:00'
+        endReg: '2022-05-20 13:00',
+        starters: 236,
+        finishers: 183
     },
     {
         id: 'SMR_20220522_1',
@@ -3991,6 +4133,8 @@ let samaraEvents2026 = [
         orgeo: 22152,
         orgeo_live: true,
         endReg: '2022-05-19 19:00',
+        starters: 280,
+        finishers: 234,
         o_gps: {
             'М21': 13088,
             'М55/М16/Ж40': 13090,
@@ -4021,7 +4165,9 @@ let samaraEvents2026 = [
         coord: [53.24276, 50.192291],
         orgeo: 22603,
         orgeo_live: true,
-        endReg: '2022-05-30 08:25'
+        endReg: '2022-05-30 08:25',
+        starters: 40,
+        finishers: 40
     },
     {
         id: 'SMR_20220601_1',
@@ -4032,7 +4178,9 @@ let samaraEvents2026 = [
         coord: [53.242485, 50.224575],
         orgeo: 22656,
         orgeo_live: true,
-        endReg: '2022-05-31 22:00'
+        endReg: '2022-05-31 22:00',
+        starters: 179,
+        finishers: 179
     },
     {
         id: 'SMR_20220604_1',
@@ -4064,7 +4212,9 @@ let samaraEvents2026 = [
         coord: [53.497116, 49.506184],
         orgeo: 22595,
         orgeo_live: true,
-        endReg: '2022-06-04 18:00'
+        endReg: '2022-06-04 18:00',
+        starters: 141,
+        finishers: 128
     },
     {
         id: 'SMR_20220609_1',
@@ -4085,7 +4235,9 @@ let samaraEvents2026 = [
         coord: [53.631454, 49.7995],
         orgeo: 22693,
         orgeo_live: true,
-        endReg: '2022-06-09 23:55'
+        endReg: '2022-06-09 23:55',
+        starters: {'2022-06-11': 197, '2022-06-12': 233},
+        finishers: {'2022-06-11': 163, '2022-06-12': 213}
     },
     {
         id: 'SMR_20220617_1',
@@ -4096,7 +4248,9 @@ let samaraEvents2026 = [
         coord: [53.4715, 49.916462],
         orgeo: 22759,
         orgeo_live: true,
-        endReg: '2022-06-15 12:00'
+        endReg: '2022-06-15 12:00',
+        starters: 116,
+        finishers: 104
     },
     {
         id: 'SMR_20220618_1',
@@ -4136,7 +4290,9 @@ let samaraEvents2026 = [
         coord: [53.422588, 50.11874],
         orgeo: 23140,
         orgeo_live: true,
-        endReg: '2022-07-28 19:00'
+        endReg: '2022-07-28 19:00',
+        starters: 94,
+        finishers: 81
     },
     {
         id: 'SMR_20220811_1',
@@ -4158,6 +4314,8 @@ let samaraEvents2026 = [
         orgeo: 21708,
         orgeo_live: true,
         endReg: '2022-08-10 23:00',
+        starters: {'2022-08-20': 232, '2022-08-21': 278},
+        finishers: {'2022-08-20': 173, '2022-08-21': 255},
         o_gps: {
             '19-М21': 13852,
             '19-Ж14': 13853,
@@ -4233,7 +4391,9 @@ let samaraEvents2026 = [
         coord: [53.533649, 50.313282],
         orgeo: 23833,
         orgeo_live: true,
-        endReg: '2022-09-01 21:00'
+        endReg: '2022-09-01 21:00',
+        starters: 7,
+        finishers: 7
     },
     {
         id: 'SMR_20220908_1',
@@ -4255,6 +4415,8 @@ let samaraEvents2026 = [
         orgeo: 23245,
         orgeo_live: true,
         endReg: '2022-09-09 13:00',
+        starters: {'2022-09-10': 351, '2022-09-11': 379},
+        finishers: {'2022-09-10': 292, '2022-09-11': 352},
         o_gps: 14054
     },
     {
@@ -4265,7 +4427,9 @@ let samaraEvents2026 = [
         coord: [53.468227, 49.808411],
         orgeo: 24171,
         orgeo_live: true,
-        endReg: '2022-09-16 01:00'
+        endReg: '2022-09-16 01:00',
+        starters: 100,
+        finishers: 99
     },
     {
         id: 'SMR_20220917_1',
@@ -4275,7 +4439,9 @@ let samaraEvents2026 = [
         coord: [53.505329, 49.589127],
         orgeo: 23949,
         orgeo_live: true,
-        endReg: '2022-09-15 22:55'
+        endReg: '2022-09-15 22:55',
+        starters: 203,
+        finishers: 186
     },
     {
         id: 'SMR_20220918_1',
@@ -4285,7 +4451,9 @@ let samaraEvents2026 = [
         coord: [53.616817, 49.632908],
         orgeo: 23970,
         orgeo_live: true,
-        endReg: '2022-09-17 18:55'
+        endReg: '2022-09-17 18:55',
+        starters: 183,
+        finishers: 161
     },
     {
         id: 'SMR_20220925_1',
@@ -4335,7 +4503,9 @@ let samaraEvents2026 = [
         coord: [53.472309, 49.828175],
         orgeo: 24364,
         orgeo_live: true,
-        endReg: '2022-09-30 17:00'
+        endReg: '2022-09-30 17:00',
+        starters: 215,
+        finishers: 204
     },
     {
         id: 'SMR_20221008_1',
@@ -4381,7 +4551,9 @@ let samaraEvents2026 = [
         coord: [53.253975, 50.258152],
         orgeo: 24450,
         orgeo_live: true,
-        endReg: '2022-10-13 23:55'
+        endReg: '2022-10-13 23:55',
+        starters: 295,
+        finishers: 240
     },
     {
         id: 'SMR_20221022_1',
@@ -4400,7 +4572,9 @@ let samaraEvents2026 = [
         coord: [53.193295, 50.20219],
         orgeo: 24702,
         orgeo_live: true,
-        endReg: '2022-10-20 23:55'
+        endReg: '2022-10-20 23:55',
+        starters: 378,
+        finishers: 326
     },
     {
         id: 'SMR_20221029_1',
@@ -4419,7 +4593,9 @@ let samaraEvents2026 = [
         coord: [53.233997, 50.268452],
         orgeo: 24864,
         orgeo_live: true,
-        endReg: '2022-10-28 10:00'
+        endReg: '2022-10-28 10:00',
+        starters: 313,
+        finishers: 230
     },
     {
         id: 'SMR_20221104_1',
@@ -4439,7 +4615,9 @@ let samaraEvents2026 = [
         coord: [53.203102, 50.218712],
         orgeo: 24979,
         orgeo_live: true,
-        endReg: '2022-11-04 19:40'
+        endReg: '2022-11-04 19:40',
+        starters: 276,
+        finishers: 254
     },
     {
         id: 'SMR_20221112_1',
@@ -4460,7 +4638,9 @@ let samaraEvents2026 = [
         coord: [53.226692, 50.198147],
         orgeo: 25103,
         orgeo_live: true,
-        endReg: '2022-11-12 15:00'
+        endReg: '2022-11-12 15:00',
+        starters: 143,
+        finishers: 52
     },
     {
         id: 'SMR_20221127_1',
@@ -4479,7 +4659,9 @@ let samaraEvents2026 = [
         coord: [53.439285, 50.128613],
         orgeo: 25638,
         orgeo_live: true,
-        endReg: '2022-12-16 23:00'
+        endReg: '2022-12-16 23:00',
+        starters: 107,
+        finishers: 91
     },
     {
         id: 'SMR_20221225_1',
@@ -4518,7 +4700,9 @@ let samaraEvents2026 = [
         coord: [53.346123, 50.239986],
         orgeo: 26081,
         orgeo_live: true,
-        endReg: '2023-01-13 20:00'
+        endReg: '2023-01-13 20:00',
+        starters: 122,
+        finishers: 121
     },
     {
         id: 'SMR_20230122_1',
@@ -4530,7 +4714,9 @@ let samaraEvents2026 = [
         coord: [53.306637, 50.274864],
         orgeo: 26222,
         orgeo_live: true,
-        endReg: '2023-01-20 23:55'
+        endReg: '2023-01-20 23:55',
+        starters: 138,
+        finishers: 113
     },
     {
         id: 'SMR_20230205_1',
@@ -4540,7 +4726,9 @@ let samaraEvents2026 = [
         coord: [53.30851, 50.270992],
         orgeo: 26536,
         orgeo_live: true,
-        endReg: '2023-02-03 23:55'
+        endReg: '2023-02-03 23:55',
+        starters: 118,
+        finishers: 96
     },
     {
         id: 'SMR_20230211_1',
@@ -4552,7 +4740,9 @@ let samaraEvents2026 = [
         coord: [53.347836, 50.231838],
         orgeo: 26917,
         orgeo_live: true,
-        endReg: '2023-02-16 00:00'
+        endReg: '2023-02-16 00:00',
+        starters: 5,
+        finishers: 5
     },
     {
         id: 'SMR_20230218_1',
@@ -4571,6 +4761,8 @@ let samaraEvents2026 = [
         orgeo: 26692,
         orgeo_live: true,
         endReg: '2023-02-17 23:55',
+        starters: 119,
+        finishers: 105,
         o_gps: {
             '1': 15073,
             'М14': 15074,
@@ -4611,7 +4803,9 @@ let samaraEvents2026 = [
         coord: [53.346123, 50.239986],
         orgeo: 27163,
         orgeo_live: true,
-        endReg: '2023-03-03 23:55'
+        endReg: '2023-03-03 23:55',
+        starters: 146,
+        finishers: 141
     },
     {
         id: 'SMR_20230409_1',
@@ -4621,7 +4815,9 @@ let samaraEvents2026 = [
         coord: [53.49564, 49.507717],
         orgeo: 27746,
         orgeo_live: true,
-        endReg: '2023-04-07 23:55'
+        endReg: '2023-04-07 23:55',
+        starters: 254,
+        finishers: 233
     },
     {
         id: 'SMR_20230415_1',
@@ -4650,7 +4846,9 @@ let samaraEvents2026 = [
         coord: [53.448746, 50.097927],
         orgeo: 27931,
         orgeo_live: true,
-        endReg: '2023-04-14 23:55'
+        endReg: '2023-04-14 23:55',
+        starters: 328,
+        finishers: 290
     },
     {
         id: 'SMR_20230426_1',
@@ -4661,7 +4859,9 @@ let samaraEvents2026 = [
         coord: [53.306461, 50.274578],
         orgeo: 28296,
         orgeo_live: true,
-        endReg: '2023-04-26 09:00'
+        endReg: '2023-04-26 09:00',
+        starters: 58,
+        finishers: 58
     },
     {
         id: 'SMR_20230428_1',
@@ -4672,7 +4872,9 @@ let samaraEvents2026 = [
         coord: [53.489002, 49.850689],
         orgeo: 28297,
         orgeo_live: true,
-        endReg: '2023-04-28 08:00'
+        endReg: '2023-04-28 08:00',
+        starters: 45,
+        finishers: 44
     },
     {
         id: 'SMR_20230429_1',
@@ -4691,7 +4893,9 @@ let samaraEvents2026 = [
         coord: [53.572224, 49.04253],
         orgeo: 28274,
         orgeo_live: true,
-        endReg: '2023-04-28 23:55'
+        endReg: '2023-04-28 23:55',
+        starters: 176,
+        finishers: 163
     },
     {
         id: 'SMR_20230507_1',
@@ -4703,7 +4907,9 @@ let samaraEvents2026 = [
         coord: [53.483486, 49.949963],
         orgeo: 28306,
         orgeo_live: true,
-        endReg: '2023-05-05 23:00'
+        endReg: '2023-05-05 23:00',
+        starters: 276,
+        finishers: 255
     },
     {
         id: 'SMR_20230509_1',
@@ -4722,7 +4928,9 @@ let samaraEvents2026 = [
         coord: [53.45211, 50.083786],
         orgeo: 28317,
         orgeo_live: true,
-        endReg: '2023-05-11 22:00'
+        endReg: '2023-05-11 22:00',
+        starters: 211,
+        finishers: 178
     },
     {
         id: 'SMR_20230515_1',
@@ -4744,6 +4952,8 @@ let samaraEvents2026 = [
         orgeo: 28720,
         orgeo_live: true,
         endReg: '2023-05-18 23:00',
+        starters: 412,
+        finishers: 371,
         o_gps: {
             'М16': 16182,
             'Ж14': 16183,
@@ -4770,7 +4980,9 @@ let samaraEvents2026 = [
         coord: [53.562862, 49.961025],
         orgeo: 28934,
         orgeo_live: true,
-        endReg: '2023-05-26 09:00'
+        endReg: '2023-05-26 09:00',
+        starters: 27,
+        finishers: 24
     },
     {
         id: 'SMR_20230527_2',
@@ -4809,7 +5021,9 @@ let samaraEvents2026 = [
         coord: [53.242485, 50.224575],
         orgeo: 29206,
         orgeo_live: true,
-        endReg: '2023-06-07 20:00'
+        endReg: '2023-06-07 20:00',
+        starters: 2,
+        finishers: 2
     },
     {
         id: 'SMR_20230610_1',
@@ -4820,7 +5034,9 @@ let samaraEvents2026 = [
         coord: [53.630741, 49.792343],
         orgeo: 29118,
         orgeo_live: true,
-        endReg: '2023-06-09 11:00'
+        endReg: '2023-06-09 11:00',
+        starters: {'2023-06-10': 186, '2023-06-11': 189},
+        finishers: {'2023-06-10': 166, '2023-06-11': 177}
     },
     {
         id: 'SMR_20230615_1',
@@ -4830,7 +5046,9 @@ let samaraEvents2026 = [
         coord: [53.478985, 49.826393],
         orgeo: 29215,
         orgeo_live: true,
-        endReg: '2023-06-14 13:00'
+        endReg: '2023-06-14 13:00',
+        starters: 138,
+        finishers: 122
     },
     {
         id: 'SMR_20230617_1',
@@ -4842,7 +5060,9 @@ let samaraEvents2026 = [
         coord: [53.466492, 49.808025],
         orgeo: 29262,
         orgeo_live: true,
-        endReg: '2023-06-16 12:00'
+        endReg: '2023-06-16 12:00',
+        starters: {'2023-06-17': 240, '2023-06-18': 236},
+        finishers: {'2023-06-17': 223, '2023-06-18': 226}
     },
     {
         id: 'SMR_20230624_1',
@@ -4854,7 +5074,9 @@ let samaraEvents2026 = [
         coord: [53.486111, 49.794552],
         orgeo: 29338,
         orgeo_live: true,
-        endReg: '2023-06-22 19:00'
+        endReg: '2023-06-22 19:00',
+        starters: {'2023-06-24': 204, '2023-06-25': 193},
+        finishers: {'2023-06-24': 181, '2023-06-25': 181}
     },
     {
         id: 'SMR_20230705_1',
@@ -4865,7 +5087,9 @@ let samaraEvents2026 = [
         coord: [53.542313, 50.304283],
         orgeo: 29496,
         orgeo_live: true,
-        endReg: '2023-07-03 18:00'
+        endReg: '2023-07-03 18:00',
+        starters: 15,
+        finishers: 14
     },
     {
         id: 'SMR_20230713_1',
@@ -4875,7 +5099,9 @@ let samaraEvents2026 = [
         coord: [53.278198, 50.216583],
         orgeo: 29567,
         orgeo_live: true,
-        endReg: '2023-07-12 20:00'
+        endReg: '2023-07-12 20:00',
+        starters: 27,
+        finishers: 15
     },
     {
         id: 'SMR_20230713_2',
@@ -4920,7 +5146,9 @@ let samaraEvents2026 = [
         orgeo: 27961,
         orgeo_live: true,
         endReg: '2023-08-14 11:00',
-        bulletin: 'https://orgeo.ru/files/event/file/27961_d38ee14068.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/27961_d38ee14068.pdf',
+        starters: {'2023-08-19': 240, '2023-08-20': 276},
+        finishers: {'2023-08-19': 182, '2023-08-20': 252}
     },
     {
         id: 'SMR_20230826_1',
@@ -4951,7 +5179,9 @@ let samaraEvents2026 = [
         coord: [53.469711, 49.767296],
         orgeo: 30117,
         orgeo_live: true,
-        endReg: '2023-08-31 23:55'
+        endReg: '2023-08-31 23:55',
+        starters: 258,
+        finishers: 244
     },
     {
         id: 'SMR_20230907_1',
@@ -4961,7 +5191,9 @@ let samaraEvents2026 = [
         coord: [53.203163, 50.218735],
         orgeo: 30158,
         orgeo_live: true,
-        endReg: '2023-09-07 10:00'
+        endReg: '2023-09-07 10:00',
+        starters: 3,
+        finishers: 3
     },
     {
         id: 'SMR_20230908_1',
@@ -4971,7 +5203,9 @@ let samaraEvents2026 = [
         coord: [53.46595, 49.808811],
         orgeo: 30360,
         orgeo_live: true,
-        endReg: '2023-09-07 00:00'
+        endReg: '2023-09-07 00:00',
+        starters: 64,
+        finishers: 62
     },
     {
         id: 'SMR_20230909_1',
@@ -4985,6 +5219,8 @@ let samaraEvents2026 = [
         orgeo_live: 29395,
         endReg: '2023-09-06 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/29395_54a9dbd909.pdf',
+        starters: 311,
+        finishers: 232,
         o_gps: {
             '09': 17176,
             '10': 17190
@@ -5000,6 +5236,8 @@ let samaraEvents2026 = [
         orgeo: 28999,
         orgeo_live: true,
         endReg: '2023-09-15 11:55',
+        starters: 137,
+        finishers: 133,
         o_gps: 17254
     },
     {
@@ -5022,7 +5260,9 @@ let samaraEvents2026 = [
         coord: [53.489487, 49.852734],
         orgeo: 30772,
         orgeo_live: true,
-        endReg: '2023-09-29 16:00'
+        endReg: '2023-09-29 16:00',
+        starters: 316,
+        finishers: 262
     },
     {
         id: 'SMR_20231014_1',
@@ -5052,7 +5292,9 @@ let samaraEvents2026 = [
         coord: [53.233997, 50.268452],
         orgeo: 31162,
         orgeo_live: true,
-        endReg: '2023-10-12 23:55'
+        endReg: '2023-10-12 23:55',
+        starters: 332,
+        finishers: 290
     },
     {
         id: 'SMR_20231015_2',
@@ -5062,7 +5304,9 @@ let samaraEvents2026 = [
         coord: [53.631454, 49.7995],
         orgeo: 31010,
         orgeo_live: true,
-        endReg: '2023-10-14 12:30'
+        endReg: '2023-10-14 12:30',
+        starters: 127,
+        finishers: 112
     },
     {
         id: 'SMR_20231020_1',
@@ -5071,6 +5315,8 @@ let samaraEvents2026 = [
         place: 'л/база Динамо',
         fmt: 'выбор',
         coord: [53.36496, 50.214722],
+        starters: 100,
+        finishers: 80,
         orgeo: 31351,
         orgeo_live: true
     },
@@ -5091,7 +5337,9 @@ let samaraEvents2026 = [
         coord: [53.203102, 50.218712],
         orgeo: 31309,
         orgeo_live: true,
-        endReg: '2023-10-19 23:55'
+        endReg: '2023-10-19 23:55',
+        starters: 378,
+        finishers: 318
     },
     {
         id: 'SMR_20231022_2',
@@ -5134,7 +5382,9 @@ let samaraEvents2026 = [
         coord: [53.226692, 50.198147],
         orgeo: 31404,
         orgeo_live: true,
-        endReg: '2023-10-26 23:55'
+        endReg: '2023-10-26 23:55',
+        starters: 320,
+        finishers: 274
     },
     {
         id: 'SMR_20231104_1',
@@ -5145,7 +5395,9 @@ let samaraEvents2026 = [
         coord: [53.253563, 50.258324],
         orgeo: 31352,
         orgeo_live: true,
-        endReg: '2023-11-01 23:55'
+        endReg: '2023-11-01 23:55',
+        starters: {'2023-11-04': 51, '2023-11-06': 46},
+        finishers: {'2023-11-04': 42, '2023-11-06': 37}
     },
     {
         id: 'SMR_20231105_1',
@@ -5155,7 +5407,9 @@ let samaraEvents2026 = [
         coord: [53.242485, 50.224575],
         orgeo: 31495,
         orgeo_live: true,
-        endReg: '2023-11-03 13:55'
+        endReg: '2023-11-03 13:55',
+        starters: 280,
+        finishers: 253
     },
     {
         id: 'SMR_20231105_2',
@@ -5189,6 +5443,8 @@ let samaraEvents2026 = [
         orgeo: 31628,
         orgeo_live: true,
         endReg: '2023-11-10 23:55',
+        starters: 292,
+        finishers: 191,
         o_gps: 17777
     },
     {
@@ -5229,6 +5485,8 @@ let samaraEvents2026 = [
         orgeo: 32341,
         orgeo_live: true,
         endReg: '2023-12-21 23:55',
+        starters: 125,
+        finishers: 75,
         o_gps: 17969
     },
     {
@@ -5250,6 +5508,8 @@ let samaraEvents2026 = [
         orgeo: 32620,
         orgeo_live: true,
         endReg: '2024-01-05 10:55',
+        starters: 56,
+        finishers: 52,
         o_gps: {
             '07-1': 18114,
             '07-2': 18140,
@@ -5266,7 +5526,9 @@ let samaraEvents2026 = [
         coord: [53.306808, 50.26656],
         orgeo: 32879,
         orgeo_live: true,
-        endReg: '2024-01-19 23:00'
+        endReg: '2024-01-19 23:00',
+        starters: 117,
+        finishers: 100
     },
     {
         id: 'SMR_20240204_1',
@@ -5276,7 +5538,9 @@ let samaraEvents2026 = [
         coord: [53.306557, 50.274712],
         orgeo: 33190,
         orgeo_live: true,
-        endReg: '2024-02-01 23:55'
+        endReg: '2024-02-01 23:55',
+        starters: 111,
+        finishers: 86
     },
     {
         id: 'SMR_20240211_1',
@@ -5286,7 +5550,9 @@ let samaraEvents2026 = [
         coord: [53.332958, 50.256145],
         orgeo: 33400,
         orgeo_live: true,
-        endReg: '2024-02-09 15:00'
+        endReg: '2024-02-09 15:00',
+        starters: 113,
+        finishers: 102
     },
     {
         id: 'SMR_20240222_1',
@@ -5296,7 +5562,9 @@ let samaraEvents2026 = [
         coord: [53.485821, 49.85239],
         orgeo: 33769,
         orgeo_live: true,
-        endReg: '2024-02-19 18:00'
+        endReg: '2024-02-19 18:00',
+        starters: 10,
+        finishers: 10
     },
     {
         id: 'SMR_20240224_1',
@@ -5330,6 +5598,8 @@ let samaraEvents2026 = [
         orgeo: 33915,
         orgeo_live: true,
         endReg: '2024-03-01 17:00',
+        starters: 126,
+        finishers: 106,
         o_gps: 18506
     },
     {
@@ -5358,7 +5628,9 @@ let samaraEvents2026 = [
         coord: [53.494316, 49.513897],
         orgeo: 34742,
         orgeo_live: true,
-        endReg: '2024-04-12 23:55'
+        endReg: '2024-04-12 23:55',
+        starters: 254,
+        finishers: 246
     },
     {
         id: 'SMR_20240419_1',
@@ -5378,7 +5650,9 @@ let samaraEvents2026 = [
         coord: [53.473118, 50.065834],
         orgeo: 35004,
         orgeo_live: true,
-        endReg: '2024-04-19 17:00'
+        endReg: '2024-04-19 17:00',
+        starters: 397,
+        finishers: 356
     },
     {
         id: 'SMR_20240427_1',
@@ -5389,7 +5663,9 @@ let samaraEvents2026 = [
         coord: [53.255219, 50.215042],
         orgeo: 35325,
         orgeo_live: true,
-        endReg: '2024-04-26 00:00'
+        endReg: '2024-04-26 00:00',
+        starters: 87,
+        finishers: 87
     },
     {
         id: 'SMR_20240501_1',
@@ -5420,7 +5696,9 @@ let samaraEvents2026 = [
         coord: [53.48811, 49.84919],
         orgeo: 35457,
         orgeo_live: true,
-        endReg: '2024-05-03 15:00'
+        endReg: '2024-05-03 15:00',
+        starters: 99,
+        finishers: 87
     },
     {
         id: 'SMR_20240507_1',
@@ -5444,7 +5722,9 @@ let samaraEvents2026 = [
         orgeo: 35364,
         orgeo_live: true,
         endReg: '2024-05-07 17:00',
-        bulletin: 'https://orgeo.ru/files/event/file/35364_32b30e9db2.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/35364_32b30e9db2.pdf',
+        starters: {'2024-05-09': 194, '2024-05-10': 195},
+        finishers: {'2024-05-09': 152, '2024-05-10': 178}
     },
     {
         id: 'SMR_20240509_2',
@@ -5464,7 +5744,9 @@ let samaraEvents2026 = [
         coord: [53.303711, 50.271408],
         orgeo: 35694,
         orgeo_live: true,
-        endReg: '2024-05-13 18:00'
+        endReg: '2024-05-13 18:00',
+        starters: 83,
+        finishers: 54
     },
     {
         id: 'SMR_20240516_1',
@@ -5475,7 +5757,9 @@ let samaraEvents2026 = [
         coord: [53.24276, 50.192291],
         orgeo: 35770,
         orgeo_live: true,
-        endReg: '2024-05-15 19:00'
+        endReg: '2024-05-15 19:00',
+        starters: 22,
+        finishers: 13
     },
     {
         id: 'SMR_20240518_1',
@@ -5487,7 +5771,9 @@ let samaraEvents2026 = [
         coord: [53.448906, 50.086605],
         orgeo: 35556,
         orgeo_live: true,
-        endReg: '2024-05-16 19:00'
+        endReg: '2024-05-16 19:00',
+        starters: {'2024-05-18': 236, '2024-05-19': 406},
+        finishers: {'2024-05-18': 224, '2024-05-19': 363}
     },
     {
         id: 'SMR_20240523_1',
@@ -5497,7 +5783,9 @@ let samaraEvents2026 = [
         coord: [53.488922, 49.856907],
         orgeo: 35923,
         orgeo_live: true,
-        endReg: '2024-05-22 23:00'
+        endReg: '2024-05-22 23:00',
+        starters: 8,
+        finishers: 8
     },
     {
         id: 'SMR_20240525_1',
@@ -5529,7 +5817,9 @@ let samaraEvents2026 = [
         coord: [53.482483, 49.737709],
         orgeo: 35775,
         orgeo_live: true,
-        endReg: '2024-05-24 23:55'
+        endReg: '2024-05-24 23:55',
+        starters: 265,
+        finishers: 217
     },
     {
         id: 'SMR_20240601_1',
@@ -5541,6 +5831,8 @@ let samaraEvents2026 = [
         orgeo: 35914,
         orgeo_live: true,
         endReg: '2024-05-30 17:00',
+        starters: 81,
+        finishers: 55,
         o_gps: {
             'Средняя': 19621,
             'Короткая': 19622
@@ -5564,6 +5856,8 @@ let samaraEvents2026 = [
         orgeo: 35969,
         orgeo_live: true,
         endReg: '2024-05-30 23:00',
+        starters: 157,
+        finishers: 138,
         o_gps: {
             'Средняя': 19639,
             '1': 19668
@@ -5578,7 +5872,9 @@ let samaraEvents2026 = [
         coord: [53.640984, 49.77486],
         orgeo: 36048,
         orgeo_live: true,
-        endReg: '2024-06-07 10:30'
+        endReg: '2024-06-07 10:30',
+        starters: {'2024-06-08': 147, '2024-06-09': 135},
+        finishers: {'2024-06-08': 130, '2024-06-09': 124}
     },
     {
         id: 'SMR_20240613_1',
@@ -5597,7 +5893,9 @@ let samaraEvents2026 = [
         coord: [53.43861, 50.133953],
         orgeo: 36338,
         orgeo_live: true,
-        endReg: '2024-06-14 11:00'
+        endReg: '2024-06-14 11:00',
+        starters: 48,
+        finishers: 33
     },
     {
         id: 'SMR_20240616_1',
@@ -5620,7 +5918,9 @@ let samaraEvents2026 = [
         coord: [53.468227, 49.808411],
         orgeo: 36403,
         orgeo_live: true,
-        endReg: '2024-06-20 18:00'
+        endReg: '2024-06-20 18:00',
+        starters: {'2024-06-22': 261, '2024-06-23': 252},
+        finishers: {'2024-06-22': 253, '2024-06-23': 219}
     },
     {
         id: 'SMR_20240713_1',
@@ -5631,7 +5931,9 @@ let samaraEvents2026 = [
         coord: [53.504578, 50.069454],
         orgeo: 36733,
         orgeo_live: true,
-        endReg: '2024-07-12 14:00'
+        endReg: '2024-07-12 14:00',
+        starters: 13,
+        finishers: 13
     },
     {
         id: 'SMR_20240714_1',
@@ -5654,7 +5956,9 @@ let samaraEvents2026 = [
         coord: [53.235954, 50.269825],
         orgeo: 36570,
         orgeo_live: true,
-        endReg: '2024-06-27 15:00'
+        endReg: '2024-06-27 15:00',
+        starters: 5,
+        finishers: 5
     },
     {
         id: 'SMR_20240727_1',
@@ -5664,7 +5968,9 @@ let samaraEvents2026 = [
         coord: [53.253262, 50.258114],
         orgeo: 36871,
         orgeo_live: true,
-        endReg: '2024-07-26 12:00'
+        endReg: '2024-07-26 12:00',
+        starters: 34,
+        finishers: 29
     },
     {
         id: 'SMR_20240803_1',
@@ -5674,7 +5980,9 @@ let samaraEvents2026 = [
         coord: [53.435982, 50.146358],
         orgeo: 36978,
         orgeo_live: true,
-        endReg: '2024-08-02 12:00'
+        endReg: '2024-08-02 12:00',
+        starters: 70,
+        finishers: 63
     },
     {
         id: 'SMR_20240810_1',
@@ -5684,7 +5992,9 @@ let samaraEvents2026 = [
         coord: [53.422588, 50.11874],
         orgeo: 37074,
         orgeo_live: true,
-        endReg: '2024-08-09 12:00'
+        endReg: '2024-08-09 12:00',
+        starters: 41,
+        finishers: 35
     },
     {
         id: 'SMR_20240818_1',
@@ -5707,7 +6017,9 @@ let samaraEvents2026 = [
         orgeo: 36291,
         orgeo_live: true,
         endReg: '2024-08-19 11:00',
-        bulletin: 'https://orgeo.ru/files/event/file/36291_f6cbe4bcb6.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/36291_f6cbe4bcb6.pdf',
+        starters: {'2024-08-21': 39, '2024-08-22': 62},
+        finishers: {'2024-08-21': 28, '2024-08-22': 58}
     },
     {
         id: 'SMR_20240822_1',
@@ -5720,7 +6032,9 @@ let samaraEvents2026 = [
         orgeo: 36184,
         orgeo_live: true,
         endReg: '2024-08-20 17:15',
-        bulletin: 'https://orgeo.ru/files/event/file/36184_76b7d281fd.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/36184_76b7d281fd.pdf',
+        starters: {'2024-08-23': 397, '2024-08-24': 433, '2024-08-25': 418},
+        finishers: {'2024-08-23': 368, '2024-08-24': 392, '2024-08-25': 388}
     },
     {
         id: 'SMR_20240823_1',
@@ -5732,7 +6046,9 @@ let samaraEvents2026 = [
         orgeo: 36289,
         orgeo_live: true,
         endReg: '2024-08-21 14:30',
-        bulletin: 'https://orgeo.ru/files/event/file/36289_e765af582e.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/36289_e765af582e.pdf',
+        starters: 132,
+        finishers: 90
     },
     {
         id: 'SMR_20240824_1',
@@ -5752,7 +6068,9 @@ let samaraEvents2026 = [
         coord: [53.277824, 50.218563],
         orgeo: 37417,
         orgeo_live: true,
-        endReg: '2024-08-30 12:00'
+        endReg: '2024-08-30 12:00',
+        starters: 55,
+        finishers: 51
     },
     {
         id: 'SMR_20240901_1',
@@ -5763,7 +6081,9 @@ let samaraEvents2026 = [
         coord: [53.480099, 49.883087],
         orgeo: 37208,
         orgeo_live: true,
-        endReg: '2024-08-30 17:00'
+        endReg: '2024-08-30 17:00',
+        starters: 260,
+        finishers: 238
     },
     {
         id: 'SMR_20240906_1',
@@ -5786,7 +6106,9 @@ let samaraEvents2026 = [
         orgeo: 36845,
         orgeo_live: true,
         endReg: '2024-09-04 23:55',
-        bulletin: 'https://orgeo.ru/files/event/file/36845_911fa31761.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/36845_911fa31761.pdf',
+        starters: 431,
+        finishers: 399
     },
     {
         id: 'SMR_20240914_1',
@@ -5796,7 +6118,9 @@ let samaraEvents2026 = [
         coord: [53.306637, 50.274864],
         orgeo: 37759,
         orgeo_live: true,
-        endReg: '2024-09-13 12:00'
+        endReg: '2024-09-13 12:00',
+        starters: 58,
+        finishers: 52
     },
     {
         id: 'SMR_20240915_1',
@@ -5806,7 +6130,9 @@ let samaraEvents2026 = [
         coord: [53.504608, 49.588985],
         orgeo: 37716,
         orgeo_live: true,
-        endReg: '2024-09-13 22:55'
+        endReg: '2024-09-13 22:55',
+        starters: 3,
+        finishers: 3
     },
     {
         id: 'SMR_20240921_1',
@@ -5826,6 +6152,8 @@ let samaraEvents2026 = [
         orgeo: 37934,
         orgeo_live: true,
         endReg: '2024-09-20 22:55',
+        starters: 214,
+        finishers: 185,
         o_gps: {
             '1': 20583,
             'М21': 20586,
@@ -5841,7 +6169,9 @@ let samaraEvents2026 = [
         coord: [53.43996, 50.164333],
         orgeo: 38129,
         orgeo_live: true,
-        endReg: '2024-09-27 12:00'
+        endReg: '2024-09-27 12:00',
+        starters: 5,
+        finishers: 4
     },
     {
         id: 'SMR_20240928_2',
@@ -5861,7 +6191,9 @@ let samaraEvents2026 = [
         coord: [53.449207, 50.117298],
         orgeo: 38097,
         orgeo_live: true,
-        endReg: '2024-09-27 17:00'
+        endReg: '2024-09-27 17:00',
+        starters: 268,
+        finishers: 229
     },
     {
         id: 'SMR_20241005_1',
@@ -5871,7 +6203,9 @@ let samaraEvents2026 = [
         coord: [53.283482, 50.205334],
         orgeo: 38283,
         orgeo_live: true,
-        endReg: '2024-10-04 12:00'
+        endReg: '2024-10-04 12:00',
+        starters: 11,
+        finishers: 10
     },
     {
         id: 'SMR_20241005_2',
@@ -5893,7 +6227,9 @@ let samaraEvents2026 = [
         orgeo: 37093,
         orgeo_live: true,
         endReg: '2024-10-03 23:55',
-        bulletin: 'https://orgeo.ru/files/event/file/37093_cfa20f8b2c.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/37093_cfa20f8b2c.pdf',
+        starters: 52,
+        finishers: 52
     },
     {
         id: 'SMR_20241006_1',
@@ -5913,7 +6249,9 @@ let samaraEvents2026 = [
         coord: [53.253262, 50.258114],
         orgeo: 38487,
         orgeo_live: true,
-        endReg: '2024-10-11 12:00'
+        endReg: '2024-10-11 12:00',
+        starters: 13,
+        finishers: 9
     },
     {
         id: 'SMR_20241012_2',
@@ -5972,7 +6310,9 @@ let samaraEvents2026 = [
         orgeo: 38466,
         orgeo_live: true,
         endReg: '2024-10-17 23:55',
-        bulletin: 'http://parkcup.ru/news/54-kubok-parkov-2024.html'
+        bulletin: 'http://parkcup.ru/news/54-kubok-parkov-2024.html',
+        starters: 472,
+        finishers: 422
     },
     {
         id: 'SMR_20241026_1',
@@ -5983,7 +6323,9 @@ let samaraEvents2026 = [
         fmt: 'спринт - общий старт',
         orgeo: [38729, 38730],
         orgeo_live: 38729,
-        endReg: '2024-10-25 22:00'
+        endReg: '2024-10-25 22:00',
+        starters: 110,
+        finishers: 110
     },
     {
         id: 'SMR_20241026_2',
@@ -6002,7 +6344,9 @@ let samaraEvents2026 = [
         coord: [53.203102, 50.218712],
         orgeo: 38781,
         orgeo_live: true,
-        endReg: '2024-10-24 23:00'
+        endReg: '2024-10-24 23:00',
+        starters: 460,
+        finishers: 360
     },
     {
         id: 'SMR_20241103_1',
@@ -6012,7 +6356,9 @@ let samaraEvents2026 = [
         coord: [53.242485, 50.224575],
         orgeo: 38864,
         orgeo_live: true,
-        endReg: '2024-10-31 23:55'
+        endReg: '2024-10-31 23:55',
+        starters: 427,
+        finishers: 347
     },
     {
         id: 'SMR_20241104_1',
@@ -6023,7 +6369,9 @@ let samaraEvents2026 = [
         coord: [53.262867, 50.248039],
         orgeo: 38814,
         orgeo_live: true,
-        endReg: '2024-11-02 19:00'
+        endReg: '2024-11-02 19:00',
+        starters: 37,
+        finishers: 28
     },
     {
         id: 'SMR_20241109_1',
@@ -6044,7 +6392,9 @@ let samaraEvents2026 = [
         coord: [53.226692, 50.198147],
         orgeo: 38979,
         orgeo_live: true,
-        endReg: '2024-11-07 23:55'
+        endReg: '2024-11-07 23:55',
+        starters: 425,
+        finishers: 365
     },
     {
         id: 'SMR_20241117_1',
@@ -6054,7 +6404,9 @@ let samaraEvents2026 = [
         coord: [53.254078, 50.253689],
         orgeo: 39150,
         orgeo_live: true,
-        endReg: '2024-11-14 23:55'
+        endReg: '2024-11-14 23:55',
+        starters: 274,
+        finishers: 214
     },
     {
         id: 'SMR_20241117_2',
@@ -6065,6 +6417,8 @@ let samaraEvents2026 = [
         orgeo: 39167,
         orgeo_live: true,
         endReg: '2024-11-16 09:00',
+        starters: 84,
+        finishers: 79,
         owner: 'AZIMUT'
     },
     {
@@ -6075,7 +6429,9 @@ let samaraEvents2026 = [
         coord: [53.499386, 49.30077],
         orgeo: 39301,
         orgeo_live: true,
-        endReg: '2024-11-23 10:00'
+        endReg: '2024-11-23 10:00',
+        starters: 98,
+        finishers: 77
     },
     {
         id: 'SMR_20241222_1',
@@ -6087,7 +6443,9 @@ let samaraEvents2026 = [
         coord: [53.306557, 50.274712],
         orgeo: 39888,
         orgeo_live: true,
-        endReg: '2024-12-20 17:00'
+        endReg: '2024-12-20 17:00',
+        starters: 132,
+        finishers: 120
     },
     {
         id: 'SMR_20241230_1',
@@ -6127,7 +6485,9 @@ let samaraEvents2026 = [
         coord: [53.306557, 50.274712],
         orgeo: 40486,
         orgeo_live: true,
-        endReg: '2025-01-17 23:00'
+        endReg: '2025-01-17 23:00',
+        starters: 157,
+        finishers: 145
     },
     {
         id: 'SMR_20250202_1',
@@ -6137,7 +6497,9 @@ let samaraEvents2026 = [
         coord: [53.345451, 50.244289],
         orgeo: 40874,
         orgeo_live: true,
-        endReg: '2025-01-31 23:55'
+        endReg: '2025-01-31 23:55',
+        starters: 114,
+        finishers: 100
     },
     {
         id: 'SMR_20250209_1',
@@ -6147,7 +6509,9 @@ let samaraEvents2026 = [
         coord: [53.306637, 50.274864],
         orgeo: 41068,
         orgeo_live: true,
-        endReg: '2025-02-07 23:55'
+        endReg: '2025-02-07 23:55',
+        starters: 128,
+        finishers: 128
     },
     {
         id: 'SMR_20250223_1',
@@ -6169,7 +6533,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: 41674,
         orgeo_live: true,
-        endReg: '2025-03-06 23:55'
+        endReg: '2025-03-06 23:55',
+        starters: 149,
+        finishers: 108
     },
     {
         id: 'SMR_20250412_1',
@@ -6188,7 +6554,9 @@ let samaraEvents2026 = [
         coord: [53.490936, 49.511944],
         orgeo: 42437,
         orgeo_live: true,
-        endReg: '2025-04-11 21:55'
+        endReg: '2025-04-11 21:55',
+        starters: 294,
+        finishers: 275
     },
     {
         id: 'SMR_20250418_1',
@@ -6208,7 +6576,9 @@ let samaraEvents2026 = [
         coord: [53.490971, 49.852032],
         orgeo: 43022,
         orgeo_live: true,
-        endReg: '2025-04-17 23:55'
+        endReg: '2025-04-17 23:55',
+        starters: 395,
+        finishers: 340
     },
     {
         id: 'SMR_20250504_1',
@@ -6219,6 +6589,8 @@ let samaraEvents2026 = [
         orgeo: 43252,
         orgeo_live: true,
         endReg: '2025-05-02 21:00',
+        starters: 276,
+        finishers: 251,
         o_gps: 22459
     },
     {
@@ -6240,7 +6612,9 @@ let samaraEvents2026 = [
         coord: [53.475964, 49.913628],
         orgeo: 43383,
         orgeo_live: true,
-        endReg: '2025-05-08 23:00'
+        endReg: '2025-05-08 23:00',
+        starters: 306,
+        finishers: 286
     },
     {
         id: 'SMR_20250518_1',
@@ -6250,7 +6624,9 @@ let samaraEvents2026 = [
         coord: [53.509682, 49.663368],
         orgeo: 43684,
         orgeo_live: true,
-        endReg: '2025-05-17 11:55'
+        endReg: '2025-05-17 11:55',
+        starters: 235,
+        finishers: 202
     },
     {
         id: 'SMR_20250524_1',
@@ -6263,7 +6639,9 @@ let samaraEvents2026 = [
         orgeo: 43895,
         orgeo_live: true,
         endReg: '2025-05-21 22:00',
-        bulletin: 'https://orgeo.ru/files/event/file/43895_9c030efebb.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/43895_9c030efebb.pdf',
+        starters: {'2025-05-24': 307, '2025-05-25': 376},
+        finishers: {'2025-05-24': 286, '2025-05-25': 344}
     },
     {
         id: 'SMR_20250531_1',
@@ -6283,6 +6661,8 @@ let samaraEvents2026 = [
         orgeo: 43471,
         orgeo_live: true,
         endReg: '2025-06-06 23:55',
+        starters: 299,
+        finishers: 251,
         o_gps: 22812
     },
     {
@@ -6294,7 +6674,9 @@ let samaraEvents2026 = [
         coord: [53.514717, 49.692638],
         orgeo: 44268,
         orgeo_live: true,
-        endReg: '2025-06-11 22:55'
+        endReg: '2025-06-11 22:55',
+        starters: {'2025-06-13': 205, '2025-06-14': 232},
+        finishers: {'2025-06-13': 171, '2025-06-14': 201}
     },
     {
         id: 'SMR_20250621_1',
@@ -6306,7 +6688,9 @@ let samaraEvents2026 = [
         coord: [53.4715, 49.916462],
         orgeo: 44545,
         orgeo_live: true,
-        endReg: '2025-06-18 23:55'
+        endReg: '2025-06-18 23:55',
+        starters: 255,
+        finishers: 238
     },
     {
         id: 'SMR_20250723_1',
@@ -6317,7 +6701,9 @@ let samaraEvents2026 = [
         coord: [53.254078, 50.253689],
         orgeo: 45160,
         orgeo_live: true,
-        endReg: '2025-07-22 10:00'
+        endReg: '2025-07-22 10:00',
+        starters: {'2025-07-23': 77, '2025-07-26': 31, '2025-07-27': 64},
+        finishers: {'2025-07-23': 58, '2025-07-26': 23, '2025-07-27': 60}
     },
     {
         id: 'SMR_20250809_1',
@@ -6330,7 +6716,9 @@ let samaraEvents2026 = [
         orgeo: 45380,
         orgeo_live: true,
         endReg: '2025-08-07 23:00',
-        bulletin: 'https://orgeo.ru/files/event/file/45380_41d9c1c6e8.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/45380_41d9c1c6e8.pdf',
+        starters: {'2025-08-09': 64, '2025-08-10': 73},
+        finishers: {'2025-08-09': 59, '2025-08-10': 69}
     },
     {
         id: 'SMR_20250816_1',
@@ -6342,7 +6730,9 @@ let samaraEvents2026 = [
         orgeo: 45503,
         orgeo_live: true,
         endReg: '2025-08-14 23:00',
-        bulletin: 'https://orgeo.ru/files/event/file/45503_c4ccf62be4.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/45503_c4ccf62be4.pdf',
+        starters: 58,
+        finishers: 51
     },
     {
         id: 'SMR_20250817_1',
@@ -6352,7 +6742,9 @@ let samaraEvents2026 = [
         coord: [53.631454, 49.7995],
         orgeo: 45357,
         orgeo_live: true,
-        endReg: '2025-08-16 20:00'
+        endReg: '2025-08-16 20:00',
+        starters: 148,
+        finishers: 134
     },
     {
         id: 'SMR_20250821_1',
@@ -6368,6 +6760,8 @@ let samaraEvents2026 = [
         endReg: '2025-08-20 09:00',
         bulletin: 'https://orgeo.ru/files/event/file/45100_3fff59afc1.pdf',
         res: 'https://o-63.ru/rezultaty/',
+        starters: {'2025-08-23': 233, '2025-08-24': 307},
+        finishers: {'2025-08-23': 211, '2025-08-24': 278},
         map: ['grushina_2001', 'pribrezhny_2010'],
         owner: [
             'FSO_SAMARA',
@@ -6388,7 +6782,9 @@ let samaraEvents2026 = [
         coord: [53.471191, 49.914623],
         orgeo: 45481,
         orgeo_live: true,
-        endReg: '2025-08-19 21:25'
+        endReg: '2025-08-19 21:25',
+        starters: 75,
+        finishers: 50
     },
     {
         id: 'SMR_20250831_1',
@@ -6431,7 +6827,9 @@ let samaraEvents2026 = [
         orgeo: [44759, 46247],
         orgeo_live: 46247,
         endReg: '2025-09-11 20:00',
-        bulletin: ['https://orgeo.ru/files/event/file/44759_afdaae085c.pdf','https://orgeo.ru/files/event/file/46247_880196a5c6.jpg']
+        bulletin: ['https://orgeo.ru/files/event/file/44759_afdaae085c.pdf','https://orgeo.ru/files/event/file/46247_880196a5c6.jpg'],
+        starters: 238,
+        finishers: 193
     },
     {
         id: 'SMR_20250920_1',
@@ -6451,7 +6849,9 @@ let samaraEvents2026 = [
         coord: [53.501007, 49.579086],
         orgeo: 46153,
         orgeo_live: true,
-        endReg: '2025-09-19 22:55'
+        endReg: '2025-09-19 22:55',
+        starters: 292,
+        finishers: 265
     },
     {
         id: 'SMR_20250927_1',
@@ -6470,7 +6870,9 @@ let samaraEvents2026 = [
         coord: [53.480099, 49.883087],
         orgeo: 46523,
         orgeo_live: true,
-        endReg: '2025-09-26 17:00'
+        endReg: '2025-09-26 17:00',
+        starters: 269,
+        finishers: 247
     },
     {
         id: 'SMR_20251004_1',
@@ -6489,6 +6891,8 @@ let samaraEvents2026 = [
         link: 'https://o-63.ru/data/2025/samarskij-marafon-12/',
         res: ['https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-05.10.25.html', 'https://o-63.ru/rezultaty/'],
         split: 'https://o-63.ru/wp-content/uploads/РЕЗУЛЬТАТЫ-05.10.25.html?s_splits=1',
+        starters: 281,
+        finishers: 239,
         map: 'kurumoch_2018',
         owner: [
             'SAKSOR',
@@ -6504,7 +6908,9 @@ let samaraEvents2026 = [
         coord: [53.45026, 50.115234],
         orgeo: 46688,
         orgeo_live: true,
-        endReg: '2025-10-03 19:15'
+        endReg: '2025-10-03 19:15',
+        starters: 277,
+        finishers: 235
     },
     {
         id: 'SMR_20251011_1',
@@ -6515,7 +6921,9 @@ let samaraEvents2026 = [
         orgeo: 46912,
         orgeo_live: true,
         endReg: '2025-10-10 12:00',
-        bulletin: 'https://orgeo.ru/files/event/file/46912_739ca4205f.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/46912_739ca4205f.pdf',
+        starters: 71,
+        finishers: 65
     },
     {
         id: 'SMR_20251011_2',
@@ -6535,7 +6943,9 @@ let samaraEvents2026 = [
         coord: [53.603622, 49.613991],
         orgeo: 46639,
         orgeo_live: true,
-        endReg: '2025-10-10 22:55'
+        endReg: '2025-10-10 22:55',
+        starters: 244,
+        finishers: 229
     },
     {
         id: 'SMR_20251018_1',
@@ -6555,7 +6965,9 @@ let samaraEvents2026 = [
         coord: [53.233997, 50.268452],
         orgeo: 47059,
         orgeo_live: true,
-        endReg: '2025-10-16 23:55'
+        endReg: '2025-10-16 23:55',
+        starters: 367,
+        finishers: 327
     },
     {
         id: 'SMR_20251020_1',
@@ -6584,7 +6996,9 @@ let samaraEvents2026 = [
         coord: [53.242485, 50.224575],
         orgeo: 47314,
         orgeo_live: true,
-        endReg: '2025-10-23 23:55'
+        endReg: '2025-10-23 23:55',
+        starters: 452,
+        finishers: 396
     },
     {
         id: 'SMR_20251026_2',
@@ -6595,6 +7009,8 @@ let samaraEvents2026 = [
         orgeo: 47258,
         orgeo_live: true,
         endReg: '2025-10-24 22:55',
+        starters: 107,
+        finishers: 89,
         owner: 'AZIMUT'
     },
     {
@@ -6605,7 +7021,9 @@ let samaraEvents2026 = [
         coord: [53.193295, 50.20219],
         orgeo: 47445,
         orgeo_live: true,
-        endReg: '2025-10-30 23:55'
+        endReg: '2025-10-30 23:55',
+        starters: 404,
+        finishers: 381
     },
     {
         id: 'SMR_20251104_1',
@@ -6616,7 +7034,9 @@ let samaraEvents2026 = [
         coord: [53.285645, 50.224873],
         orgeo: 47372,
         orgeo_live: true,
-        endReg: '2025-11-02 23:50'
+        endReg: '2025-11-02 23:50',
+        starters: 98,
+        finishers: 79
     },
     {
         id: 'SMR_20251108_1',
@@ -6628,7 +7048,9 @@ let samaraEvents2026 = [
         coord: [53.476105, 49.913956],
         orgeo: 47209,
         orgeo_live: true,
-        endReg: '2025-11-05 22:00'
+        endReg: '2025-11-05 22:00',
+        starters: 78,
+        finishers: 76
     },
     {
         id: 'SMR_20251109_1',
@@ -6638,7 +7060,9 @@ let samaraEvents2026 = [
         coord: [53.203102, 50.218712],
         orgeo: 47638,
         orgeo_live: true,
-        endReg: '2025-11-06 23:55'
+        endReg: '2025-11-06 23:55',
+        starters: 375,
+        finishers: 346
     },
     {
         id: 'SMR_20251116_1',
@@ -6648,7 +7072,9 @@ let samaraEvents2026 = [
         coord: [53.254078, 50.253689],
         orgeo: 47789,
         orgeo_live: true,
-        endReg: '2025-11-14 23:55'
+        endReg: '2025-11-14 23:55',
+        starters: 292,
+        finishers: 200
     },
     {
         id: 'SMR_20251130_1',
@@ -6659,6 +7085,8 @@ let samaraEvents2026 = [
         orgeo: 47945,
         orgeo_live: true,
         endReg: '2025-11-28 22:55',
+        starters: 101,
+        finishers: 93,
         o_gps: 23925
     },
     {
@@ -6683,7 +7111,9 @@ let samaraEvents2026 = [
         coord: [53.306572, 50.27475],
         orgeo: 48780,
         orgeo_live: true,
-        endReg: '2025-12-26 23:55'
+        endReg: '2025-12-26 23:55',
+        starters: 115,
+        finishers: 105
     },
     {
         id: 'SMR_20251230_1',
@@ -6702,7 +7132,9 @@ let samaraEvents2026 = [
         coord: [53.34586, 50.234463],
         orgeo: 48836,
         orgeo_live: true,
-        endReg: '2026-01-01 23:55'
+        endReg: '2026-01-01 23:55',
+        starters: 67,
+        finishers: 56
     },
     {
         id: 'SMR_20260104_1',
@@ -6714,6 +7146,8 @@ let samaraEvents2026 = [
         orgeo: 48837,
         orgeo_live: true,
         endReg: '2026-01-01 23:55',
+        starters: 80,
+        finishers: 73,
         o_gps: 24018
     },
     {
@@ -6724,7 +7158,9 @@ let samaraEvents2026 = [
         coord: [53.306572, 50.27475],
         orgeo: 49146,
         orgeo_live: true,
-        endReg: '2026-01-16 23:55'
+        endReg: '2026-01-16 23:55',
+        starters: 151,
+        finishers: 135
     },
     {
         id: 'SMR_20260118_2',
@@ -6759,6 +7195,8 @@ let samaraEvents2026 = [
         name: 'Снежные парки',
         link: 'https://o-63.ru/data/2026/snezhnye-parki/',
         res: ['https://t.me/TrainingoClub', 'https://o-63.ru/rezultaty/'],
+        starters: 70,
+        finishers: 61,
         o_gps: {
             'Короткая': 24210,
             'Средняя': 24211,
@@ -6833,7 +7271,9 @@ let samaraEvents2026 = [
         coord: [53.346123, 50.239986],
         orgeo: 50471,
         orgeo_live: true,
-        endReg: '2026-02-28 10:00'
+        endReg: '2026-02-28 10:00',
+        starters: 138,
+        finishers: 131
     },
     {
         id: 'SMR_20260308_1',
@@ -6868,7 +7308,9 @@ let samaraEvents2026 = [
         coord: [53.572411, 49.038864],
         orgeo: 51499,
         orgeo_live: true,
-        endReg: '2026-04-10 22:55'
+        endReg: '2026-04-10 22:55',
+        starters: 248,
+        finishers: 218
     },
     {
         id: 'SMR_20260418_1',
@@ -6878,7 +7320,9 @@ let samaraEvents2026 = [
         coord: [53.507938, 49.274986],
         orgeo: 51830,
         orgeo_live: true,
-        endReg: '2026-04-15 22:00'
+        endReg: '2026-04-15 22:00',
+        starters: 149,
+        finishers: 128
     },
     {
         id: 'SMR_20260419_1',
@@ -6889,7 +7333,9 @@ let samaraEvents2026 = [
         coord: [53.461861, 50.080116],
         orgeo: 51755,
         orgeo_live: true,
-        endReg: '2026-04-16 23:55'
+        endReg: '2026-04-16 23:55',
+        starters: 364,
+        finishers: 336
     },
     {
         id: 'SMR_20260423_1',
@@ -6909,6 +7355,8 @@ let samaraEvents2026 = [
         orgeo: 52505,
         orgeo_live: true,
         endReg: '2026-05-07 22:00',
+        starters: 189,
+        finishers: 165,
         o_gps: {
             'Длинная': 24915,
             'Средняя': 24916,
@@ -6925,7 +7373,9 @@ let samaraEvents2026 = [
         coord: [53.483486, 49.949963],
         orgeo: 52507,
         orgeo_live: true,
-        endReg: '2026-05-08 23:55'
+        endReg: '2026-05-08 23:55',
+        starters: {'2026-05-10': 1, '2026-05-11': 308},
+        finishers: {'2026-05-10': 1, '2026-05-11': 280}
     },
     {
         id: 'SMR_20260513_1',
@@ -6936,7 +7386,9 @@ let samaraEvents2026 = [
         coord: [53.522884, 49.291542],
         orgeo: 52819,
         orgeo_live: true,
-        endReg: '2026-05-12 23:00'
+        endReg: '2026-05-12 23:00',
+        starters: {'2026-05-13': 84, '2026-05-14': 85, '2026-05-15': 74},
+        finishers: {'2026-05-13': 84, '2026-05-14': 85, '2026-05-15': 74}
     },
     {
         id: 'SMR_20260517_1',
@@ -6946,7 +7398,9 @@ let samaraEvents2026 = [
         coord: [53.504608, 49.588985],
         orgeo: 52608,
         orgeo_live: true,
-        endReg: '2026-05-15 22:55'
+        endReg: '2026-05-15 22:55',
+        starters: 208,
+        finishers: 180
     },
     {
         id: 'SMR_20260523_1',
@@ -7006,7 +7460,9 @@ let samaraEvents2026 = [
         coord: [53.473446, 49.794735],
         orgeo: 52740,
         orgeo_live: true,
-        endReg: '2026-05-25 07:00'
+        endReg: '2026-05-25 07:00',
+        starters: 110,
+        finishers: 95
     },
     {
         id: 'SMR_20260530_1',
@@ -7017,7 +7473,9 @@ let samaraEvents2026 = [
         coord: [53.504681, 49.589077],
         orgeo: 53345,
         orgeo_live: true,
-        endReg: '2026-05-29 18:00'
+        endReg: '2026-05-29 18:00',
+        starters: {'2026-05-30': 29, '2026-05-31': 26},
+        finishers: {'2026-05-30': 29, '2026-05-31': 17}
     },
     {
         id: 'SMR_20260605_1',
@@ -7037,7 +7495,9 @@ let samaraEvents2026 = [
         coord: [53.467968, 49.540718],
         orgeo: 53233,
         orgeo_live: true,
-        endReg: '2026-06-04 22:00'
+        endReg: '2026-06-04 22:00',
+        starters: 140,
+        finishers: 105
     },
     {
         id: 'SMR_20260607_1',
@@ -7047,7 +7507,9 @@ let samaraEvents2026 = [
         coord: [53.503101, 49.508339],
         orgeo: 53297,
         orgeo_live: true,
-        endReg: '2026-06-06 12:55'
+        endReg: '2026-06-06 12:55',
+        starters: 225,
+        finishers: 216
     },
     {
         id: 'SMR_20260613_1',
@@ -7058,7 +7520,9 @@ let samaraEvents2026 = [
         coord: [53.631454, 49.7995],
         orgeo: 53427,
         orgeo_live: true,
-        endReg: '2026-06-11 22:55'
+        endReg: '2026-06-11 22:55',
+        starters: {'2026-06-13': 240, '2026-06-14': 228},
+        finishers: {'2026-06-13': 215, '2026-06-14': 205}
     },
     {
         id: 'SMR_20260621_1',
@@ -7088,7 +7552,9 @@ let samaraEvents2026 = [
         coord: [53.485744, 49.796169],
         orgeo: 53702,
         orgeo_live: true,
-        endReg: '2026-06-25 19:00'
+        endReg: '2026-06-25 19:00',
+        starters: 192,
+        finishers: 173
     },
     {
         id: 'SMR_20260718_1',
@@ -7098,7 +7564,9 @@ let samaraEvents2026 = [
         coord: [53.517994, 49.687702],
         orgeo: 54144,
         orgeo_live: true,
-        endReg: '2026-07-17 08:00'
+        endReg: '2026-07-17 08:00',
+        starters: {'2026-07-18 день 1': 94, '2026-07-18 день 2': 94},
+        finishers: {'2026-07-18 день 1': 94, '2026-07-18 день 2': 94}
     },
     {
         id: 'SMR_20260820_1',
@@ -7109,7 +7577,9 @@ let samaraEvents2026 = [
         coord: [53.502945, 49.513428],
         orgeo: 54673,
         orgeo_live: true,
-        endReg: '2026-08-20 01:00'
+        endReg: '2026-08-20 01:00',
+        starters: 17,
+        finishers: 12
     },
     {
         id: 'SMR_20260822_1',
@@ -7119,7 +7589,9 @@ let samaraEvents2026 = [
         coord: [53.512646, 49.715641],
         orgeo: 54531,
         orgeo_live: true,
-        endReg: '2026-08-20 22:55'
+        endReg: '2026-08-20 22:55',
+        starters: 138,
+        finishers: 133
     },
     {
         id: 'SMR_20260823_1',
@@ -7140,7 +7612,9 @@ let samaraEvents2026 = [
         coord: [53.510731, 49.418667],
         orgeo: 55072,
         orgeo_live: true,
-        endReg: '2026-09-05 10:00'
+        endReg: '2026-09-05 10:00',
+        starters: 26,
+        finishers: 21
     },
     {
         id: 'SMR_20260906_1',
@@ -7151,7 +7625,9 @@ let samaraEvents2026 = [
         coord: [53.469711, 49.767296],
         orgeo: 54943,
         orgeo_live: true,
-        endReg: '2026-09-04 23:55'
+        endReg: '2026-09-04 23:55',
+        starters: 282,
+        finishers: 255
     },
     {
         id: 'SMR_20260912_1',
@@ -7178,7 +7654,9 @@ let samaraEvents2026 = [
         coord: [53.480892, 49.464111],
         orgeo: 55188,
         orgeo_live: true,
-        endReg: '2026-09-18 17:00'
+        endReg: '2026-09-18 17:00',
+        starters: 139,
+        finishers: 109
     },
     {
         id: 'SMR_20260920_1',
@@ -7189,6 +7667,8 @@ let samaraEvents2026 = [
         orgeo: 55247,
         orgeo_live: true,
         endReg: '2026-09-19 16:00',
+        starters: 223,
+        finishers: 197,
         o_gps: {
             '1': 25998,
             '2': 25999,
@@ -7203,7 +7683,9 @@ let samaraEvents2026 = [
         coord: [53.513378, 49.27652],
         orgeo: 55525,
         orgeo_live: true,
-        endReg: '2026-09-25 18:00'
+        endReg: '2026-09-25 18:00',
+        starters: 134,
+        finishers: 113
     },
     {
         id: 'SMR_20260927_1',
@@ -7214,7 +7696,9 @@ let samaraEvents2026 = [
         coord: [53.476105, 49.913956],
         orgeo: 55544,
         orgeo_live: true,
-        endReg: '2026-09-25 23:55'
+        endReg: '2026-09-25 23:55',
+        starters: 377,
+        finishers: 346
     },
     {
         id: 'SMR_20261003_1',
@@ -7224,7 +7708,9 @@ let samaraEvents2026 = [
         coord: [53.521847, 49.276001],
         orgeo: 55709,
         orgeo_live: true,
-        endReg: '2026-10-02 18:00'
+        endReg: '2026-10-02 18:00',
+        starters: 108,
+        finishers: 86
     },
     {
         id: 'SMR_20261004_1',
@@ -7235,6 +7721,8 @@ let samaraEvents2026 = [
         orgeo: 55683,
         orgeo_live: true,
         endReg: '2026-10-03 08:00',
+        starters: 95,
+        finishers: 85,
         owner: 'AZIMUT'
     },
     {
@@ -7245,7 +7733,9 @@ let samaraEvents2026 = [
         coord: [53.511036, 49.418346],
         orgeo: 55905,
         orgeo_live: true,
-        endReg: '2026-10-09 18:00'
+        endReg: '2026-10-09 18:00',
+        starters: 109,
+        finishers: 94
     },
     {
         id: 'SMR_20261011_1',
@@ -7256,7 +7746,9 @@ let samaraEvents2026 = [
         coord: [53.315647, 50.212765],
         orgeo: 55955,
         orgeo_live: true,
-        endReg: '2026-10-09 17:00'
+        endReg: '2026-10-09 17:00',
+        starters: 199,
+        finishers: 170
     },
     {
         id: 'SMR_20261017_1',
@@ -7266,7 +7758,9 @@ let samaraEvents2026 = [
         coord: [53.516205, 49.268471],
         orgeo: 56097,
         orgeo_live: true,
-        endReg: '2026-10-16 17:00'
+        endReg: '2026-10-16 17:00',
+        starters: 133,
+        finishers: 119
     },
     {
         id: 'SMR_20261018_1',
@@ -7277,7 +7771,9 @@ let samaraEvents2026 = [
         orgeo: 56080,
         orgeo_live: true,
         endReg: '2026-10-15 23:55',
-        bulletin: 'https://parkcup.ru/etapinfo/41-kubok-parkov-samary-2026-1-i-etap.html'
+        bulletin: 'https://parkcup.ru/etapinfo/41-kubok-parkov-samary-2026-1-i-etap.html',
+        starters: 465,
+        finishers: 396
     },
     {
         id: 'SMR_20261024_1',
@@ -7288,7 +7784,9 @@ let samaraEvents2026 = [
         orgeo: 56263,
         orgeo_live: true,
         endReg: '2026-10-21 23:55',
-        bulletin: 'https://orgeo.ru/files/event/file/56263_0a0cc38c39.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/56263_0a0cc38c39.pdf',
+        starters: 2,
+        finishers: 1
     },
     {
         id: 'SMR_20261024_2',
@@ -7298,7 +7796,9 @@ let samaraEvents2026 = [
         coord: [53.500023, 49.301273],
         orgeo: 56261,
         orgeo_live: true,
-        endReg: '2026-10-23 17:00'
+        endReg: '2026-10-23 17:00',
+        starters: 140,
+        finishers: 119
     },
     {
         id: 'SMR_20261025_1',
@@ -7309,7 +7809,9 @@ let samaraEvents2026 = [
         orgeo: 56293,
         orgeo_live: true,
         endReg: '2026-10-22 23:55',
-        bulletin: 'https://parkcup.ru/news/58-kubok-parkov-samary-2026.html'
+        bulletin: 'https://parkcup.ru/news/58-kubok-parkov-samary-2026.html',
+        starters: 502,
+        finishers: 433
     },
     {
         id: 'SMR_20261101_1',
@@ -7320,7 +7822,9 @@ let samaraEvents2026 = [
         orgeo: 56420,
         orgeo_live: true,
         endReg: '2026-10-29 23:55',
-        bulletin: 'https://parkcup.ru/news/58-kubok-parkov-samary-2026.html'
+        bulletin: 'https://parkcup.ru/news/58-kubok-parkov-samary-2026.html',
+        starters: 477,
+        finishers: 448
     },
     {
         id: 'SMR_20261104_1',
@@ -7342,7 +7846,9 @@ let samaraEvents2026 = [
         coord: [53.483692, 49.847881],
         orgeo: 56252,
         orgeo_live: true,
-        endReg: '2026-11-04 21:00'
+        endReg: '2026-11-04 21:00',
+        starters: 86,
+        finishers: 58
     },
     {
         id: 'SMR_20261108_1',
@@ -7352,7 +7858,9 @@ let samaraEvents2026 = [
         coord: [53.226692, 50.198147],
         orgeo: 56619,
         orgeo_live: true,
-        endReg: '2026-11-05 23:55'
+        endReg: '2026-11-05 23:55',
+        starters: 470,
+        finishers: 418
     },
     {
         id: 'SMR_20261115_1',
@@ -7362,7 +7870,9 @@ let samaraEvents2026 = [
         coord: [53.264217, 50.246651],
         orgeo: 56810,
         orgeo_live: true,
-        endReg: '2026-11-13 23:55'
+        endReg: '2026-11-13 23:55',
+        starters: 323,
+        finishers: 222
     },
     {
         id: 'SMR_20261129_1',
@@ -7372,7 +7882,9 @@ let samaraEvents2026 = [
         coord: [53.499386, 49.30077],
         orgeo: 56990,
         orgeo_live: true,
-        endReg: '2026-11-28 08:00'
+        endReg: '2026-11-28 08:00',
+        starters: 93,
+        finishers: 71
     },
     {
         id: 'SMR_20261213_1',
@@ -7383,6 +7895,8 @@ let samaraEvents2026 = [
         orgeo: 57310,
         orgeo_live: true,
         endReg: '2026-12-11 23:55',
+        starters: 80,
+        finishers: 73,
         start: '?',
         o_gps: {
             '1': 26416,
