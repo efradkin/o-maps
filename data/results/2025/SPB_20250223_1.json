@@ -5,7 +5,7 @@
 "date":"2025-02-23",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2025-02-23","local":"orgeo.ru/41145/2_2025-02-23.json","date_from":"orgeo","sha256":"5670e567dc43e34c","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-02-23","local":"orgeo.ru/41145/2_2025-02-23.json","date_from":"orgeo","sha256":"5670e567dc43e34c","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"OPEN","controls":[57,56,54,57,45,41,60,57,51,100],"results":[
 {"name":"Хрущев Михаил","year":1981,"bib":"1001","status":"OK","place":1,"time":2496,"splits":[235,447,1317,1533,1652,1806,1885,2168,2363,2455]},

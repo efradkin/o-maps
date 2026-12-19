@@ -5,7 +5,7 @@
 "date":"2025-04-27",
 "name":"Открытие сезона",
 "split":[
-{"date":"2025-04-27","source":"https://o-site.spb.ru/_races/250427_OS/250427_split.htm","local":"reskeep.ru/event/download/results-file_id-694.html","date_from":"запись","sha256":"586a9f6a474ddc37","parser":"sfr","converter":3,"software":"SFR","title":"Открытие сезона. Кросс - классика (0830021811Я), 27.04.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-04-27","source":"https://o-site.spb.ru/_races/250427_OS/250427_split.htm","local":"reskeep.ru/event/download/results-file_id-694.html","date_from":"запись","sha256":"586a9f6a474ddc37","parser":"sfr","converter":4,"software":"SFR","title":"Открытие сезона. Кросс - классика (0830021811Я), 27.04.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[49,57,58,71,75,81,110,100],"results":[
 {"name":"АФАНАСЬЕВА Мария","team":"ГБУ ДО СШОР им. В. Коренькова","bib":"2140","status":"OK","place":1,"time":1342,"splits":[281,498,582,820,912,1114,1236,1324]},

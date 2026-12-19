@@ -6,7 +6,7 @@
 "endDate":"2025-06-22",
 "name":"Мемориал Михаила Святкина XXXI",
 "split":[
-{"date":"2025-06-20","local":"orgeo.ru/43134/1_2025-06-20.json","date_from":"orgeo","sha256":"d9b1b2f2afb4cac3","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-06-20","local":"orgeo.ru/43134/1_2025-06-20.json","date_from":"orgeo","sha256":"d9b1b2f2afb4cac3","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"ГАРФИЛД","controls":[48,49,50,40,52,54,37,42,33,57,43,59,100],"results":[
 {"name":"СВИРИДОВ Максим","team":"СУББОТА","bib":"3215","status":"OK","place":1,"time":1878,"splits":[229,486,529,580,884,1121,1178,1298,1511,1681,1715,1798,1837]},
@@ -1515,7 +1515,7 @@
 {"name":"Лабутина Людмила","team":"77_билдер","bib":"2831","status":"DNS"}
 ]}
 ]},
-{"date":"2025-06-21","source":"https://o-site.spb.ru/_races/mms2025/250621_split.htm","local":"reskeep.ru/event/download/results-file_id-708.html","date_from":"имя файла","sha256":"8994c8a7b7762308","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина - 2025. суббота, 21.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-21","source":"https://o-site.spb.ru/_races/mms2025/250621_split.htm","local":"reskeep.ru/event/download/results-file_id-708.html","date_from":"имя файла","sha256":"8994c8a7b7762308","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина - 2025. суббота, 21.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,77,34,37,100],"results":[
 {"name":"Куприенко Юлия","team":"78_Delta","bib":"1131","status":"OK","place":1,"time":1056,"splits":[102,453,595,696,941,1024]},
@@ -3030,7 +3030,7 @@
 {"name":"АЛИФАНОВА Ирина","team":"СУББОТА","bib":"3233","status":"MP","splits":[332,626,1281,1915,2141,2784,null,null,null,null,null,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2025-06-22","source":"https://o-site.spb.ru/_races/mms2025/250622_split.htm","local":"reskeep.ru/event/download/results-file_id-709.html","date_from":"имя файла","sha256":"d543cdc9b850d760","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина - 2025. воскресенье, 22.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-22","source":"https://o-site.spb.ru/_races/mms2025/250622_split.htm","local":"reskeep.ru/event/download/results-file_id-709.html","date_from":"имя файла","sha256":"d543cdc9b850d760","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина - 2025. воскресенье, 22.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[58,59,60,61,62,63,100],"results":[
 {"name":"Лахманова Екатерина","team":"78_Ижора ДТДиМ","bib":"1153","status":"OK","place":1,"time":1305,"splits":[181,328,786,867,1051,1186,1274]},

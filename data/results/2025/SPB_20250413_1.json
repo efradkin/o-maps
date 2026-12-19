@@ -5,7 +5,7 @@
 "date":"2025-04-13",
 "name":"Dлительная серия №3",
 "split":[
-{"date":"2025-04-13","source":"https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_split.htm","local":"o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_split.htm","date_from":"запись","sha256":"a36d3fd2430a5302","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия - этап 3. , 13.04.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-04-13","source":"https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_split.htm","local":"o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_split.htm","date_from":"запись","sha256":"a36d3fd2430a5302","parser":"sfr","converter":4,"software":"SFR","title":"Dлительная серия - этап 3. , 13.04.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[31,33,35,36,37,38,39,40,34,41,32,44,42,100],"results":[
 {"name":"Александров Степан","year":2003,"team":"Nord West","bib":"102","status":"OK","place":1,"time":3247,"splits":[322,790,1108,1324,1383,1557,1650,1919,2262,2616,2756,2914,3020,3241]},
@@ -198,7 +198,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-04-13","source":"https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_result.htm","local":"o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_result.htm","date_from":"запись","sha256":"98ea2451015cf7ff","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия - этап 3. , 13.04.2025. Протокол результатов.",
+{"date":"2025-04-13","source":"https://o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_result.htm","local":"o-site.spb.ru/_races/250413_Dlit_3/250413_Dlit3_result.htm","date_from":"запись","sha256":"98ea2451015cf7ff","parser":"sfr","converter":4,"software":"SFR","title":"Dлительная серия - этап 3. , 13.04.2025. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"Александров Степан","year":2003,"team":"Nord West","bib":"102","status":"OK","place":1,"time":3247},

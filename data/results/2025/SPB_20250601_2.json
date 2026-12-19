@@ -5,7 +5,7 @@
 "date":"2025-06-01",
 "name":"Кубок Белых Ночей №15",
 "split":[
-{"date":"2025-06-01","race":"250531_res","source":"http://o-site.spb.ru/_races/250601_bn/250531_res.htm","local":"o-site.spb.ru/_races/250601_bn/250531_res.htm","date_from":"запись","sha256":"66b1d39bc2d1e15f","parser":"sfr","converter":3,"software":"SFR","title":"кбн. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
+{"date":"2025-06-01","race":"250531_res","source":"http://o-site.spb.ru/_races/250601_bn/250531_res.htm","local":"o-site.spb.ru/_races/250601_bn/250531_res.htm","date_from":"запись","sha256":"66b1d39bc2d1e15f","parser":"sfr","converter":4,"software":"SFR","title":"кбн. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,37,33,38,39,40,41,42,43,44,45,46,47,48,49,50,51,34,35,52,100],"results":[
 {"name":"Евсюков Сергей","year":1983,"team":"Быстрее лося","bib":"109","rank":"1р","status":"OK","place":1,"time":3440,"splits":[131,237,320,533,749,911,951,1378,1509,1674,1907,2022,2247,2497,2571,2672,2890,2999,3130,3365,3411]},
@@ -74,7 +74,7 @@
 {"name":"Пульнев Марат","bib":"145","status":"OK","place":1,"time":5111,"splits":[96,240,346,612,905,1132,1185,1805,1956,2163,2710,3137,3425,3710,3797,3907,4226,4343,4472,5007,5074]}
 ]}
 ]},
-{"date":"2025-06-01","race":"250601_res","source":"https://o-site.spb.ru/_races/250601_bn/250601_res.htm","local":"o-site.spb.ru/_races/250601_bn/250601_res.htm","date_from":"запись","sha256":"ffc07e111040eb6b","parser":"sfr","converter":3,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖВ ЖС ЖD МВ-рельеф МА",
+{"date":"2025-06-01","race":"250601_res","source":"https://o-site.spb.ru/_races/250601_bn/250601_res.htm","local":"o-site.spb.ru/_races/250601_bn/250601_res.htm","date_from":"запись","sha256":"ffc07e111040eb6b","parser":"sfr","converter":4,"software":"SFR","title":". , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖВ ЖС ЖD МВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,38,39,34,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,36,37,100],"results":[
 {"name":"Пашков Михаил","year":2005,"team":"Белые Ночи","bib":"125","rank":"мс","status":"OK","place":1,"time":3813,"splits":[71,240,393,473,611,782,1030,1110,1468,1680,1890,1968,2392,2628,2796,2889,3004,3139,3213,3523,3649,3765]},

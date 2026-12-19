@@ -5,7 +5,7 @@
 "date":"2025-04-17",
 "name":"Dлительная серия №4",
 "split":[
-{"date":"2025-04-17","source":"https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_split.htm","local":"o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_split.htm","date_from":"запись","sha256":"3e1d03ce0ec1db48","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия - этап 4. , 17.04.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-04-17","source":"https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_split.htm","local":"o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_split.htm","date_from":"запись","sha256":"3e1d03ce0ec1db48","parser":"sfr","converter":4,"software":"SFR","title":"Dлительная серия - этап 4. , 17.04.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A","controls":[41,32,34,33,37,38,39,40,42,31,36,35,44,100],"results":[
 {"name":"Родионов Богдан","year":1996,"team":"КУЗЬМОЛОВО","bib":"146","status":"OK","place":1,"time":1676,"splits":[235,472,530,615,748,926,971,1022,1248,1324,1421,1531,1619,1672]},
@@ -135,7 +135,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-04-17","source":"https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_result.htm","local":"o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_result.htm","date_from":"запись","sha256":"f290128e7a89a4de","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия - этап 4. , 17.04.2025. Протокол результатов.",
+{"date":"2025-04-17","source":"https://o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_result.htm","local":"o-site.spb.ru/_races/250417_Dlit_4/250417_Dlit4_result.htm","date_from":"запись","sha256":"f290128e7a89a4de","parser":"sfr","converter":4,"software":"SFR","title":"Dлительная серия - этап 4. , 17.04.2025. Протокол результатов.",
 "classes":[
 {"name":"A","results":[
 {"name":"Родионов Богдан","year":1996,"team":"КУЗЬМОЛОВО","bib":"146","status":"OK","place":1,"time":1676},

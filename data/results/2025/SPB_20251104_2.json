@@ -5,7 +5,7 @@
 "date":"2025-11-04",
 "name":"XI Традиционные соревнования памяти Ю.А. Березюка",
 "split":[
-{"date":"2025-11-04","local":"orgeo.ru/46529/2_2025-11-04.json","date_from":"orgeo","sha256":"ca8da6ce57275927","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-11-04","local":"orgeo.ru/46529/2_2025-11-04.json","date_from":"orgeo","sha256":"ca8da6ce57275927","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"OPEN","controls":[43,31,51,33,34,42,43,55,49,44,47,45,48,37,100],"results":[
 {"name":"Панкратова Марина","year":2001,"team":"Киришский р-н","bib":"53","status":"OK","place":1,"time":2462,"splits":[70,173,403,502,611,820,996,1221,1318,1522,1665,1863,2005,2306,2429]},
@@ -103,110 +103,6 @@
 ]},
 {"name":"МЭ","controls":[31,32,33,34,32,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,37,100],"results":[
 {"name":"Петров Александр","year":1970,"team":"Киришский р-н","bib":"54","status":"OK","place":1,"time":2370,"splits":[92,206,283,346,405,588,666,885,1066,1114,1147,1294,1363,1470,1705,1814,1937,1985,2097,2160,2270,2302,2351]},
-{"name":"Дюжев Даниил","year":2007,"team":"Ассоль - О","bib":"2","status":"MP"},
-{"name":"Чернышов Степан","year":2007,"team":"Молодые","bib":"58","status":"DNS"}
-]}
-]}
-],
-"res":[
-{"date":"2025-11-04","local":"orgeo.ru/46529/2_2025-11-04.json","date_from":"orgeo","sha256":"ca8da6ce57275927","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"OPEN","results":[
-{"name":"Панкратова Марина","year":2001,"team":"Киришский р-н","bib":"53","status":"OK","place":1,"time":2462},
-{"name":"Факиров Серафим","year":2015,"team":"Мисоги","bib":"35","status":"OK","place":2,"time":3059},
-{"name":"Демидов Александр","year":2013,"team":"Мисоги","bib":"15","status":"OK","place":3,"time":3073},
-{"name":"Дьяченко Алексей","year":2013,"team":"Мисоги","bib":"18","status":"OK","place":4,"time":3119},
-{"name":"Иванова Евгения","year":1996,"team":"Мисоги","bib":"20","status":"OK","place":5,"time":3120},
-{"name":"Бессингер Анатолий","year":1981,"team":"Цех №48","bib":"45","status":"OK","place":6,"time":4332},
-{"name":"Гончарова Ксения","year":1991,"team":"р-н Колпинский","bib":"60","status":"DNS"},
-{"name":"Клещев Роман","year":2012,"team":"Цех №48","bib":"48","status":"MP"},
-{"name":"Комарова Екатерина","year":2005,"team":"Киришский р-н","bib":"51","status":"DNS"},
-{"name":"Ларионов Егор","year":2016,"team":"Мисоги","bib":"23","status":"MP"},
-{"name":"Махнов Вячеслав","year":2012,"team":"Мисоги","bib":"25","status":"MP"},
-{"name":"Морозов Михаил","year":2017,"team":"Мисоги","bib":"27","status":"MP"},
-{"name":"Налётова Виктория","year":2013,"team":"Мисоги","bib":"29","status":"MP"},
-{"name":"Шилова Елизавета","year":2013,"team":"Мисоги","bib":"37","status":"MP"},
-{"name":"Шишин Павел","year":1983,"team":"Кинеф-Кириши","bib":"12","status":"DNS"}
-]},
-{"name":"Ж10","results":[
-{"name":"Медведева Карина","year":2018,"team":"Мисоги","bib":"26","status":"OK","place":1,"time":1601},
-{"name":"Землянская Александра","year":2016,"team":"ДДЮТ","bib":"10","status":"OK","place":2,"time":2457},
-{"name":"Трифанова Софья","year":2017,"team":"Цех 3+46+47","bib":"44","status":"OK","place":3,"time":2892},
-{"name":"Гончарова Мария","year":2016,"team":"р-н Колпинский","bib":"61","status":"DNS"},
-{"name":"Демидова Мария","year":2015,"team":"Мисоги","bib":"16","status":"MP"}
-]},
-{"name":"Ж12","results":[
-{"name":"Чернова Ксения","year":2012,"team":"Киришский р-н","bib":"57","status":"OK","place":1,"time":2367},
-{"name":"Паршина Арина","year":2014,"team":"Цех 3+46+47","bib":"43","status":"OK","place":2,"time":4569}
-]},
-{"name":"Ж14","results":[
-{"name":"Савина Милена","year":2012,"team":"Мисоги","bib":"33","status":"OK","place":1,"time":3968},
-{"name":"Мышкина Мария","year":2011,"team":"Мисоги","bib":"28","status":"OK","place":2,"time":4033},
-{"name":"Либерт Александра","year":2011,"team":"Мисоги","bib":"24","status":"OK","place":3,"time":5299},
-{"name":"Коренькова Лилиана","year":2012,"team":"Мисоги","bib":"22","status":"MP"},
-{"name":"Ярахмедова Элина","year":2011,"team":"Мисоги","bib":"38","status":"MP"}
-]},
-{"name":"Ж17","results":[
-{"name":"Махина Диана","year":2009,"team":"Ассоль - Т (Ш)","bib":"7","status":"OK","place":1,"time":4097}
-]},
-{"name":"Ж35","results":[
-{"name":"Комарова Людмила","year":1967,"team":"Киришский р-н","bib":"52","status":"OK","place":1,"time":3029},
-{"name":"Чернова Галина","year":1986,"team":"Киришский р-н","bib":"56","status":"OK","place":2,"time":3713},
-{"name":"Бессингер Анна","year":1984,"team":"Цех №48","bib":"46","status":"OK","place":3,"time":3881},
-{"name":"Антропова Юлия","year":1980,"team":"МБУ \"ЦФКиС \"Заневский","bib":"13","status":"OK","place":4,"time":5166},
-{"name":"Сапожникова Наталья","year":1985,"team":"Сосиска и сарделька","bib":"39","status":"DNS"},
-{"name":"Шагарова Александра","year":1987,"team":"Сосиска и сарделька","bib":"40","status":"DNS"}
-]},
-{"name":"Ж50","results":[
-{"name":"Феофанова Алла","year":1963,"team":"р-н Красногвардейский","bib":"62","status":"OK","place":1,"time":6826},
-{"name":"Зарецкая Татьяна","year":1968,"team":"ЦФиЗ Красногвардейский","bib":"63","status":"DNS"}
-]},
-{"name":"ЖЭ","results":[
-{"name":"Дробот Вера","year":1997,"team":"Мисоги","bib":"17","status":"OK","place":1,"time":2094},
-{"name":"Паршина Анастасия","year":2001,"team":"Цех 3+46+47","bib":"42","status":"OK","place":2,"time":2845},
-{"name":"Ефремова Татьяна","year":1986,"team":"ДДЮТ","bib":"9","status":"OK","place":3,"time":2905},
-{"name":"Волкова Элина","year":1999,"team":"Персики","bib":"111","status":"OK","place":4,"time":2906}
-]},
-{"name":"М10","results":[
-{"name":"Вахитов Артур","year":2015,"team":"МБУ \"ЦФКиС \"Заневский","bib":"14","status":"OK","place":1,"time":927},
-{"name":"Бессингер Михаил","year":2016,"team":"Цех №48","bib":"47","status":"OK","place":2,"time":1034},
-{"name":"Герасимов Кирилл","year":2015,"team":"Ассоль - О","bib":"112","status":"OK","place":3,"time":1521},
-{"name":"Савин Олег","year":2017,"team":"Мисоги","bib":"32","status":"OK","place":4,"time":1806},
-{"name":"Чернов Михаил","year":2015,"team":"Киришский р-н","bib":"55","status":"OK","place":5,"time":1915},
-{"name":"Петров Вадим","year":2017,"team":"Мисоги","bib":"30","status":"OK","place":6,"time":2019},
-{"name":"Шишин Иван","year":2015,"team":"Кинеф-Кириши","bib":"11","status":"DNS"}
-]},
-{"name":"М12","results":[
-{"name":"Себурев Георгий","year":2014,"team":"Ассоль - О","bib":"114","status":"OK","place":1,"time":2453},
-{"name":"Иванов Константин","year":2014,"team":"Мисоги","bib":"19","status":"OK","place":2,"time":2508},
-{"name":"Красников Илья","year":2014,"team":"Ассоль - О","bib":"3","status":"OK","place":3,"time":2566},
-{"name":"Божинский Федор","year":2014,"team":"Ассоль - О","bib":"115","status":"OK","place":4,"time":2635},
-{"name":"Савин Александр","year":2014,"team":"Мисоги","bib":"31","status":"OK","place":5,"time":4486}
-]},
-{"name":"М14","results":[
-{"name":"Кисель Радован","year":2011,"team":"Мисоги","bib":"21","status":"OK","place":1,"time":2088},
-{"name":"Кудрявцев Даниил","year":2011,"team":"Ассоль - О","bib":"5","status":"OK","place":2,"time":2187},
-{"name":"Никоноров Никита","year":2011,"team":"Ассоль - О","bib":"6","status":"OK","place":3,"time":3212},
-{"name":"Трушин Николай","year":2011,"team":"Мисоги","bib":"34","status":"OK","place":4,"time":5118},
-{"name":"Фролов Егор","year":2012,"team":"Мисоги","bib":"36","status":"OK","place":5,"time":5237},
-{"name":"Воробьёв Денис","year":2011,"team":"Ассоль - О","bib":"1","status":"MP"}
-]},
-{"name":"М17","results":[
-{"name":"Родионов Валентин","year":2009,"team":"Ассоль - Т (Ш)","bib":"8","status":"OK","place":1,"time":2909},
-{"name":"Красовский Матвей","year":2009,"team":"Ассоль - О","bib":"4","status":"MP"}
-]},
-{"name":"М35","results":[
-{"name":"Рюмин Дмитрий","year":1985,"team":"KirishiRun","bib":"49","status":"OK","place":1,"time":2374},
-{"name":"Калинин Ярослав","year":1989,"team":"Новосибирская обл","bib":"59","status":"OK","place":2,"time":3145},
-{"name":"Бородулин Максим","year":1983,"team":"Киришский р-н","bib":"118","status":"OK","place":3,"time":3202},
-{"name":"Паршин Виктор","year":1987,"team":"Цех 3+46+47","bib":"41","status":"OK","place":4,"time":4737},
-{"name":"Голубев Иван","year":1989,"team":"Киришский р-н","bib":"50","status":"DNS"}
-]},
-{"name":"М50","results":[
-{"name":"Андронов Игорь","year":1966,"team":"Киришский р-н","bib":"64","status":"OK","place":1,"time":3214}
-]},
-{"name":"МЭ","results":[
-{"name":"Петров Александр","year":1970,"team":"Киришский р-н","bib":"54","status":"OK","place":1,"time":2370},
 {"name":"Дюжев Даниил","year":2007,"team":"Ассоль - О","bib":"2","status":"MP"},
 {"name":"Чернышов Степан","year":2007,"team":"Молодые","bib":"58","status":"DNS"}
 ]}

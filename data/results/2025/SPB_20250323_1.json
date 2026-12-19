@@ -5,7 +5,7 @@
 "date":"2025-03-23",
 "name":"Перспектива",
 "split":[
-{"date":"2025-03-23","source":"https://o-site.spb.ru/_races/250323_p/250323_SPLIT.htm","local":"reskeep.ru/event/download/results-file_id-685.html","date_from":"запись","sha256":"9461983451770d37","parser":"sfr","converter":3,"software":"SFR","title":"ПЕРСПЕКТИВА. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2025-03-23","source":"https://o-site.spb.ru/_races/250323_p/250323_SPLIT.htm","local":"reskeep.ru/event/download/results-file_id-685.html","date_from":"запись","sha256":"9461983451770d37","parser":"sfr","converter":4,"software":"SFR","title":"ПЕРСПЕКТИВА. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[50,51,55,45,47,48,46,54,39,38,34,49,38,42,41,40,38,35,36,33,32,43,44,31,53,52,37,100],"results":[
 {"name":"Сомов Никита","year":1992,"team":"КУЗЬМОЛОВО","bib":"200","status":"OK","place":1,"time":2349,"splits":[177,219,250,349,478,520,551,724,935,1024,1100,1192,1251,1392,1440,1515,1578,1669,1753,1810,1929,1967,1997,2088,2165,2220,2257,2342]},

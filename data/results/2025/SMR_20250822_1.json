@@ -1,0 +1,103 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20250822_1",
+"date":"2025-08-22",
+"name":"ЛУКА - 2025 Ночное ориентирование",
+"res":[
+{"date":"2025-08-22","local":"orgeo.ru/45481/1_2025-08-22.json","date_from":"orgeo","sha256":"cf5a114ef0d1e5df","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"ЖA","results":[
+{"name":"Кормилицына Дарья","team":"ЦДТ №6 г.Ульяновск","bib":"332","status":"OK","place":1,"time":1960},
+{"name":"Дорошина Валерия","team":"CRAFT-ОРИЕНТА","bib":"328","status":"OK","place":2,"time":2070},
+{"name":"Свистунова Софья","team":"Тольятти, лично","bib":"331","status":"OK","place":3,"time":3472},
+{"name":"Кудрявцева Анастасия","team":"Абрис","bib":"327","status":"OK","place":4,"time":4786},
+{"name":"Сухова Мария","team":"SAKSOR-SIGMA","bib":"329","status":"OK","place":5,"time":4851},
+{"name":"Корнетова Виктория","team":"САКСОР-Энергетик","bib":"330","status":"MP"}
+]},
+{"name":"ЖB","results":[
+{"name":"Быкова Анастасия","team":"САКСОР-Энергетик","bib":"343","status":"OK","place":1,"time":1996},
+{"name":"Лукъянчикова Вероника","team":"\"Сокол\"","bib":"339","status":"OK","place":2,"time":2485},
+{"name":"Никуленкова Юлия","team":"Великий Новгород","bib":"345","status":"OK","place":3,"time":2768},
+{"name":"Камышникова Юлия","team":"SAKSOR-SIGMA","bib":"340","status":"OK","place":4,"time":2814},
+{"name":"Грецова Евгения","team":"САКСОР-HUNTER","bib":"342","status":"MP"},
+{"name":"Ненашева Юлия","team":"Самара, лично","bib":"344","status":"MP"},
+{"name":"Прокофьева Елизавета","team":"Великий Новгород","bib":"346","status":"MP"},
+{"name":"Тымчук Виктория","team":"SAKSOR-SIGMA","bib":"341","status":"MP"}
+]},
+{"name":"ЖC","results":[
+{"name":"Пащенко Анна","team":"САКСОР-Энергетик","bib":"355","status":"OK","place":1,"time":1411},
+{"name":"Разживина Софья","team":"САКСОР_ЭнергетИк","bib":"359","status":"OK","place":2,"time":1470},
+{"name":"Петрова Анастасия","team":"САКСОР_ЭнергетИк","bib":"358","status":"OK","place":3,"time":1585},
+{"name":"Ибрагимова Лейсан","team":"САКСОР-HUNTER","bib":"354","status":"MP"},
+{"name":"Луженкова Мария","team":"SAKSOR-SIGMA","bib":"353","status":"MP"},
+{"name":"Пискунова Александра","team":"СШОР№14 \"Жигули\"","bib":"360","status":"MP"},
+{"name":"Походова Полина","team":"САКСОР-Энергетик","bib":"356","status":"MP"},
+{"name":"Сорокина Ольга","team":"САКСОР-Энергетик","bib":"357","status":"MP"}
+]},
+{"name":"ЖD","results":[
+{"name":"Абдурашитова Алиса","team":"\"Сокол\"","bib":"377","status":"OK","place":1,"time":1210},
+{"name":"Сухова Татьяна","team":"SAKSOR-SIGMA","bib":"380","status":"OK","place":2,"time":1245},
+{"name":"Лунина Василиса","team":"\"Сокол\"","bib":"378","status":"OK","place":3,"time":1250},
+{"name":"Ромашкина Екатерина","team":"САКСОР-Энергетик","bib":"383","status":"OK","place":4,"time":1332},
+{"name":"Кудрявцева Екатерина","team":"СШОР№14 \"Жигули\"","bib":"384","status":"OK","place":5,"time":1684},
+{"name":"Буркова Полина","team":"САКСОР-Энергетик","bib":"381","status":"OK","place":6,"time":1781},
+{"name":"Ляховецкая Мария","team":"САКСОР-Энергетик","bib":"382","status":"OK","place":7,"time":1872}
+]},
+{"name":"МA","results":[
+{"name":"Соколов Григорий","team":"CRAFT-ОРИЕНТА","bib":"260","status":"OK","place":1,"time":1626},
+{"name":"Герасимов Андрей","team":"Людиново","bib":"263","status":"OK","place":2,"time":1909},
+{"name":"Шакарян Дмитрий","team":"САКСОР_ЭнергетИк","bib":"268","status":"OK","place":3,"time":1910},
+{"name":"Гвоздев Павел","team":"TrailSamara","bib":"261","status":"OK","place":4,"time":2057},
+{"name":"Желябин Антон","team":"САКСОР-Энергетик","bib":"265","status":"OK","place":5,"time":2127},
+{"name":"Горячев Максим","team":"Любительская лига","bib":"253","status":"OK","place":6,"time":2568},
+{"name":"Илларионов Михаил","team":"САКСОР - \"Динамика\"","bib":"269","status":"OK","place":7,"time":2861},
+{"name":"Куликов Дмитрий","team":"Контур","bib":"262","status":"OK","place":8,"time":4447},
+{"name":"Киреев Дмитрий","team":"САКСОР-Энергетик","bib":"266","status":"MP"},
+{"name":"Лукъянчиков Михаил","team":"\"Сокол\"","bib":"257","status":"MP"},
+{"name":"Лысиков Юрий","team":"\"Сокол\"","bib":"258","status":"MP"},
+{"name":"Нуйкин Алексей","team":"САКСОР - \"Динамика\"","bib":"264","status":"MP"},
+{"name":"Савельев Григорий","team":"Калуга-Orient","bib":"251","status":"MP"},
+{"name":"Тихонов Юрий","team":"САКСОР_ЭнергетИк","bib":"267","status":"MP"}
+]},
+{"name":"МB","results":[
+{"name":"Магдиев Степан","team":"СШОР№14 \"Жигули\"","bib":"286","status":"OK","place":1,"time":1900},
+{"name":"Власов Георгий","team":"ЦДТ №6 г.Ульяновск","bib":"289","status":"OK","place":2,"time":2276},
+{"name":"Сурков Степан","team":"Любительская лига","bib":"281","status":"OK","place":3,"time":2279},
+{"name":"Баландин Вадим","team":"ЗОЖ Зарипов","bib":"291","status":"OK","place":4,"time":2429},
+{"name":"Недыхалов Кирилл","team":"\"Сокол\"","bib":"290","status":"OK","place":5,"time":2458},
+{"name":"Дерябин Ярослав","team":"СШОР№14 \"Жигули\"","bib":"285","status":"OK","place":6,"time":2460},
+{"name":"Казанцев Алексей","team":"Сайвер","bib":"287","status":"OK","place":7,"time":2677},
+{"name":"Сорокин Николай","team":"САКСОР-Энергетик","bib":"292","status":"OK","place":8,"time":2685},
+{"name":"Кудрявцев Владимир","team":"Абрис","bib":"280","status":"OK","place":9,"time":2887},
+{"name":"Дудкин Алексей","team":"САКСОР-HUNTER","bib":"283","status":"OK","place":10,"time":3591},
+{"name":"Щербаков Михаил","team":"SAKSOR-SIGMA","bib":"279","status":"OK","place":11,"time":3738},
+{"name":"Золотарев Илья","team":"Любительская лига","bib":"293","status":"OK","place":12,"time":4810},
+{"name":"Дубынин Дмитрий","team":"SAKSOR-SIGMA","bib":"277","status":"OK","place":13,"time":4815},
+{"name":"Мазилкин Евгений","team":"TrailSamara","bib":"294","status":"OK","place":14,"time":6629},
+{"name":"Гущин Антон","team":"63_Самара, лично","bib":"276","status":"MP"},
+{"name":"Лавров Алексей","team":"САКСОР-Энергетик","bib":"284","status":"MP"},
+{"name":"Хлопушин Николай","team":"SAKSOR-SIGMA","bib":"278","status":"MP"}
+]},
+{"name":"МC","results":[
+{"name":"Кормилицын Ярослав","team":"ЦДТ №6 г.Ульяновск","bib":"303","status":"OK","place":1,"time":1854},
+{"name":"Кудрявцев Кирилл","team":"СШОР№14 \"Жигули\"","bib":"301","status":"OK","place":2,"time":1971},
+{"name":"Щербаков Максим","team":"SAKSOR-SIGMA","bib":"300","status":"OK","place":3,"time":3793},
+{"name":"Домнин Тимофей","team":"Afanasevteam","bib":"305","status":"MP"},
+{"name":"Лысенков Дмитрий","team":"СШОР№14 \"Жигули\"","bib":"302","status":"MP"}
+]},
+{"name":"МD","results":[
+{"name":"Гетманенко Даниил","team":"САКСОР-Энергетик","bib":"315","status":"OK","place":1,"time":1105},
+{"name":"Ларионов Всеволод","team":"САКСОР-HUNTER","bib":"322","status":"OK","place":2,"time":1368},
+{"name":"Клепов Максим","team":"САКСОР-Энергетик","bib":"317","status":"OK","place":3,"time":1595},
+{"name":"Сухов Михаил","team":"SAKSOR-SIGMA","bib":"314","status":"OK","place":4,"time":2094},
+{"name":"Костин Тимофей","team":"САКСОР-Энергетик","bib":"318","status":"OK","place":5,"time":2515},
+{"name":"Галимов Асхат","team":"SAKSOR-SIGMA","bib":"313","status":"OK","place":6,"time":2632},
+{"name":"Голубев Константин","team":"САКСОР-HUNTER","bib":"321","status":"MP"},
+{"name":"Киреев Максим","team":"САКСОР-Энергетик","bib":"316","status":"MP"},
+{"name":"Лавров Роман","team":"САКСОР-Энергетик","bib":"319","status":"MP"},
+{"name":"Лосев Степан","team":"САКСОР-Энергетик","bib":"320","status":"MP"}
+]}
+]}
+]
+}

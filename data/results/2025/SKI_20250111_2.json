@@ -1,0 +1,127 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SKI_20250111_2",
+"date":"2025-01-11",
+"name":"Чемпионат и Первенство Киришского муниципального района.Муниципальная лыжная гонка \"Открытие сезона\"",
+"res":[
+{"date":"2025-01-11","local":"orgeo.ru/39162/1_2025-01-11.json","date_from":"orgeo","sha256":"be0aedf6e6da169f","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Ж10","results":[
+{"name":"Клюева Лидия","team":"ДДЮТ","bib":"1","status":"OK","place":1,"time":1026},
+{"name":"Шиканова Вероника","team":"ДДЮТ","bib":"2","status":"OK","place":2,"time":1356}
+]},
+{"name":"Ж11-12","results":[
+{"name":"Клюева Алиса","team":"Полиатлон","bib":"4","status":"OK","place":1,"time":445},
+{"name":"Андрейцева Диана","team":"ДДЮТ","bib":"3","status":"OK","place":2,"time":1559}
+]},
+{"name":"Ж13-14","results":[
+{"name":"Красовская Маргарита","team":"Полиатлон","bib":"6","status":"OK","place":1,"time":624},
+{"name":"Богачева Дарья","team":"Полиатлон","bib":"5","status":"OK","place":2,"time":687},
+{"name":"Либерт Александра","team":"Мисоги","bib":"7","status":"OK","place":3,"time":1006}
+]},
+{"name":"Ж15-17","results":[
+{"name":"Шиканова Дарина","team":"Полиатлон","bib":"13","status":"OK","place":1,"time":578},
+{"name":"Анашкина Анастасия","team":"Полиатлон","bib":"8","status":"OK","place":2,"time":638},
+{"name":"Ханина Юлианна","team":"Полиатлон","bib":"12","status":"OK","place":3,"time":676},
+{"name":"Щёлокова Варвара","team":"Мисоги","bib":"14","status":"OK","place":4,"time":770},
+{"name":"Завитаева Анастасия","team":"Полиатлон","bib":"10","status":"OK","place":5,"time":789},
+{"name":"Махина Диана","team":"Киришский р-н, лично","bib":"11","status":"OK","place":6,"time":880},
+{"name":"Дряхлова Анастасия","team":"Мисоги","bib":"9","status":"OK","place":7,"time":938}
+]},
+{"name":"Ж18-39","results":[
+{"name":"Ефремова Татьяна","team":"ООО КИНЕФ","bib":"15","status":"OK","place":1,"time":906},
+{"name":"Кузнецова Анастасия","team":"Киришский р-н, лично","bib":"16","status":"OK","place":2,"time":959},
+{"name":"Усатова Наталья","team":"Киришский р-н, лично","bib":"17","status":"OK","place":3,"time":1054},
+{"name":"Чернова Галина","team":"ООО КИНЕФ","bib":"19","status":"OK","place":4,"time":47625},
+{"name":"Усольцева Диана","team":"Ассоль - О","bib":"18","status":"DNS"}
+]},
+{"name":"Ж40-49","results":[
+{"name":"Петрова Наталья","team":"ООО КИНЕФ","bib":"20","status":"OK","place":1,"time":782}
+]},
+{"name":"Ж50+","results":[
+{"name":"Малова Светлана","team":"ООО КИНЕФ","bib":"22","status":"OK","place":1,"time":1083},
+{"name":"Васильева Елена","team":"Киришский р-н, лично","bib":"21","status":"OK","place":2,"time":1183},
+{"name":"Осипова Елена","team":"Осиповы +","bib":"23","status":"DNS"}
+]},
+{"name":"М10","results":[
+{"name":"Ванжин Кирилл","team":"Волховский р-н, лично","bib":"25","status":"OK","place":1,"time":529},
+{"name":"Чернов Михаил","team":"Полиатлон","bib":"28","status":"OK","place":2,"time":556},
+{"name":"Усольцев Александр","team":"Полиатлон","bib":"27","status":"OK","place":3,"time":1006},
+{"name":"Васильев Илья","team":"ДДЮТ","bib":"26","status":"OK","place":4,"time":1592},
+{"name":"Безбородов Семён","team":"ДДЮТ","bib":"24","status":"DNS"}
+]},
+{"name":"М11-12","results":[
+{"name":"Рассказов Степан","team":"Полиатлон","bib":"34","status":"OK","place":1,"time":556},
+{"name":"Сорочан Даниэль","team":"Полиатлон","bib":"35","status":"OK","place":2,"time":697},
+{"name":"Красников Илья","team":"Ассоль - О","bib":"30","status":"OK","place":3,"time":709},
+{"name":"Бакшеев Иван","team":"Ассоль - О","bib":"29","status":"OK","place":4,"time":769},
+{"name":"Олуферов Данил","team":"СКА СШ(ОРК)","bib":"31","status":"DNS"},
+{"name":"Олуферов Никита","team":"СКА СШ(ОРК)","bib":"32","status":"DNS"},
+{"name":"Пучков Александр","team":"Всеволожский р-н, лично","bib":"33","status":"DNS"}
+]},
+{"name":"М13-14","results":[
+{"name":"Клюев Семен","team":"Полиатлон","bib":"41","status":"OK","place":1,"time":623},
+{"name":"Волков Александр","team":"Полиатлон","bib":"36","status":"OK","place":2,"time":673},
+{"name":"Захаров Федор","team":"Полиатлон","bib":"38","status":"OK","place":3,"time":680},
+{"name":"Муравьев Лев","team":"Ассоль - О","bib":"43","status":"OK","place":4,"time":718},
+{"name":"Никоноров Никита","team":"Ассоль - О","bib":"44","status":"OK","place":5,"time":763},
+{"name":"Кудрявцев Даниил","team":"Ассоль - О","bib":"42","status":"OK","place":6,"time":801},
+{"name":"Воробьев Денис","team":"Ассоль - О","bib":"37","status":"OK","place":7,"time":1101},
+{"name":"Фролов Егор","team":"Мисоги","bib":"47","status":"OK","place":8,"time":1605},
+{"name":"Зиновкин Андрей","team":"Полиатлон","bib":"39","status":"OK","place":9,"time":40539},
+{"name":"Зозуля Александр","team":"Мисоги","bib":"40","status":"DNS"},
+{"name":"Табак Михаил","team":"Всеволожский р-н, лично","bib":"45","status":"DNS"},
+{"name":"Трушин Николай","team":"Мисоги","bib":"46","status":"DNS"}
+]},
+{"name":"М15-17","results":[
+{"name":"Тяпков Роман","team":"Полиатлон","bib":"53","status":"OK","place":1,"time":1044},
+{"name":"Комиссаров Егор","team":"ДДЮТ","bib":"50","status":"OK","place":2,"time":1240},
+{"name":"Зиновкин Егор","team":"Полиатлон","bib":"49","status":"OK","place":3,"time":1260},
+{"name":"Гаврилов Георгий","team":"СК Нефтяник л/а","bib":"48","status":"OK","place":4,"time":2281},
+{"name":"Красовский Матвей","team":"Ассоль - О","bib":"51","status":"DNS"},
+{"name":"Тимофеев Максим","team":"Полиатлон","bib":"52","status":"DNS"}
+]},
+{"name":"М18-39","results":[
+{"name":"Матреничев Алексей","team":"Тихвинский р-н, лично","bib":"60","status":"OK","place":1,"time":733},
+{"name":"Осипов Егор","team":"Осиповы +","bib":"61","status":"OK","place":2,"time":764},
+{"name":"Игнатьев Александр","team":"Киришский р-н, лично","bib":"59","status":"OK","place":3,"time":795},
+{"name":"Ванжин Дмитрий","team":"Волховский р-н, лично","bib":"54","status":"OK","place":4,"time":802},
+{"name":"Воронов Игорь","team":"Киришский р-н, лично","bib":"55","status":"OK","place":5,"time":817},
+{"name":"Голубев Иван","team":"Киришский р-н, лично","bib":"56","status":"OK","place":6,"time":905},
+{"name":"Жуков Роман","team":"Волховский р-н, лично","bib":"57","status":"OK","place":7,"time":956},
+{"name":"Заозеров Иван","team":"Волховский р-н, лично","bib":"58","status":"DNS"}
+]},
+{"name":"М40-49","results":[
+{"name":"Клюев Иван","team":"КИРИШСКИЙ РАЙОН","bib":"64","status":"OK","place":1,"time":783},
+{"name":"Чернышов Андрей","team":"ООО КИНЕФ","bib":"68","status":"OK","place":2,"time":800},
+{"name":"Шиканов Дмитрий","team":"Киришский р-н, лично","bib":"69","status":"OK","place":3,"time":848},
+{"name":"Фумелев Петр","team":"Полиатлон","bib":"66","status":"OK","place":4,"time":888},
+{"name":"Рюмин Дмитрий","team":"KirishiRun","bib":"65","status":"OK","place":5,"time":890},
+{"name":"Бородулин Максим","team":"TriKirishi","bib":"62","status":"OK","place":6,"time":907},
+{"name":"Хомутов Роман","team":"ООО КИНЕФ","bib":"67","status":"OK","place":7,"time":919},
+{"name":"Головин Денис","team":"Киришский р-н, лично","bib":"63","status":"OK","place":8,"time":975},
+{"name":"Юркин Андрей","team":"Киришский р-н, лично","bib":"70","status":"OK","place":9,"time":1040}
+]},
+{"name":"М50-59","results":[
+{"name":"Новоселов Алексей","team":"Киришский р-н, лично","bib":"74","status":"OK","place":1,"time":965},
+{"name":"Осипов Алексей","team":"Осиповы +","bib":"75","status":"OK","place":2,"time":970},
+{"name":"Скороходов Дмитрий","team":"ООО КИНЕФ","bib":"77","status":"OK","place":3,"time":1008},
+{"name":"Козлов Сергей","team":"Полиатлон","bib":"71","status":"OK","place":4,"time":1019},
+{"name":"Курочкин Эдуард","team":"Полиатлон","bib":"72","status":"OK","place":5,"time":1042},
+{"name":"Малов Сергей","team":"Кинеф","bib":"73","status":"DNS"},
+{"name":"Салаткин Евгений","team":"Киришский р-н, лично","bib":"76","status":"MP"}
+]},
+{"name":"М60+","results":[
+{"name":"Малов Андрей","team":"ВИФК","bib":"81","status":"OK","place":1,"time":730},
+{"name":"Савостьянов Александр","team":"ООО КИНЕФ","bib":"84","status":"OK","place":2,"time":752},
+{"name":"Басов Анатолий","team":"Киришский р-н, лично","bib":"78","status":"OK","place":3,"time":780},
+{"name":"Мухин Сергей","team":"Киришский р-н, лично","bib":"83","status":"OK","place":4,"time":833},
+{"name":"Михайлов Вячеслав","team":"Тосненский р-н, лично","bib":"82","status":"OK","place":5,"time":834},
+{"name":"Семёнов Геннадий","team":"Киришский р-н, лично","bib":"85","status":"OK","place":6,"time":1138},
+{"name":"Иноятов Игорь","team":"Киришский р-н, лично","bib":"79","status":"OK","place":7,"time":1140},
+{"name":"Краснов Валерий","team":"Киришский р-н, лично","bib":"80","status":"DNS"}
+]}
+]}
+]
+}

@@ -1,0 +1,257 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20251220_1",
+"date":"2025-12-20",
+"name":"Снежная Тропа",
+"res":[
+{"date":"2025-12-20","source":"http://o-mephi.net/cup/prot/snej_2025_3_.htm","local":"o-mephi.net/cup/prot/snej_2025_3_.htm","date_from":"запись","sha256":"cd81e2bcee28c901","parser":"winorient","converter":2,"software":"WinOrient","title":"Федерация Спортивного Ориентирования г. Москвы ССО МИФИ Снежная Тропа 2025 3 этап 20 декабря 2025, парк Дружбы ПРОТОКОЛ РЕЗУЛЬТАТОВ",
+"classes":[
+{"name":"Ж10","results":[
+{"name":"Малинина Алиса","year":2015,"team":"СШ им. А.П.Горелова","bib":"6098","rank":"Iю","status":"OK","place":1,"time":631},
+{"name":"Найденкова Надежда","year":2015,"team":"СШ им. А.П.Горелова","bib":"6111","rank":"Iю","status":"OK","place":2,"time":646},
+{"name":"Роженок Василиса","year":2015,"team":"ТСК Вершина ГБОУ 204","bib":"6136","status":"OK","place":3,"time":989},
+{"name":"Казанкина Анна","year":2016,"team":"О-Казанкины!","bib":"6063","status":"OK","place":4,"time":1088},
+{"name":"Шмелева Даная","year":2017,"team":"Звезда Химки","bib":"6186","status":"OK","place":5,"time":1463},
+{"name":"Золина Александра","year":2018,"team":"Восток - Лидер","bib":"6055","status":"OK","place":6,"time":1696},
+{"name":"Титова Екатерина","year":2018,"team":"МФТИ","bib":"9007","status":"OK","place":7,"time":1832},
+{"name":"Харитонова Анна","year":2018,"team":"Восток - Лидер","bib":"6175","status":"OK","place":8,"time":2204}
+]},
+{"name":"Ж12","results":[
+{"name":"Камина Ксения","year":2013,"team":"Восток - Лидер","bib":"6069","rank":"Iю","status":"OK","place":1,"time":838},
+{"name":"Максимова Василиса","year":2013,"team":"РУБИКОН 'Запад'","bib":"6096","status":"OK","place":2,"time":839},
+{"name":"Якушева Екатерина","year":2014,"team":"Ориента-star","bib":"6195","rank":"IIIю","status":"OK","place":3,"time":909},
+{"name":"Якушева Анастасия","year":2014,"team":"Ориента-star","bib":"6194","rank":"IIIю","status":"OK","place":4,"time":911},
+{"name":"Попова Екатерина","year":2013,"team":"Восток - Лидер","bib":"6131","rank":"III","status":"OK","place":5,"time":945},
+{"name":"Каменева Дарья","year":2014,"team":"Люберцы Вятич","bib":"6067","rank":"Iю","status":"OK","place":6,"time":982},
+{"name":"Корнюхина Анна","year":2014,"team":"Ориента-star","bib":"6079","status":"OK","place":7,"time":1756},
+{"name":"Антонова Майя","year":2014,"team":"Восток - Лидер","bib":"6006","rank":"III","status":"OK","place":8,"time":1760}
+]},
+{"name":"Ж14","results":[
+{"name":"Архипова Дарья","year":2011,"team":"Ориента-star","bib":"6008","rank":"I","status":"OK","place":1,"time":897},
+{"name":"Найденкова Вера","year":2012,"team":"СШ им. А.П.Горелова","bib":"6109","rank":"I","status":"OK","place":2,"time":967},
+{"name":"Усачева Анастасия","year":2012,"team":"СШ им. А.П.Горелова","bib":"6168","rank":"I","status":"OK","place":3,"time":1023},
+{"name":"Овчинникова Алина","year":2011,"team":"Ориента-Голд","bib":"6119","rank":"I","status":"OK","place":4,"time":1235}
+]},
+{"name":"Ж16","results":[
+{"name":"Полубояринова Виктория","year":2010,"team":"Ориента-star","bib":"6128","rank":"II","status":"OK","place":1,"time":1908},
+{"name":"Аверьянова Динара","year":2010,"team":"А чё нам, кабанам","bib":"6004","rank":"II","status":"OK","place":2,"time":1958},
+{"name":"Шубина Елизавета","year":2010,"team":"Ориента-star","bib":"6187","rank":"III","status":"OK","place":3,"time":2015}
+]},
+{"name":"Ж18","results":[
+{"name":"Далибова Валерия","year":2006,"team":"ССО МИФИ","bib":"9012","status":"OK","place":1,"time":1734}
+]},
+{"name":"Ж20","results":[
+{"name":"Усачева Виктория","year":2006,"team":"СШ им. А.П.Горелова","bib":"6169","rank":"II","status":"OK","place":1,"time":2377}
+]},
+{"name":"Ж21","results":[
+{"name":"Руднева Анастасия","year":1986,"team":"Искатель","bib":"6140","status":"OK","place":1,"time":1300},
+{"name":"Артес Наталья","year":1994,"team":"ССО МИФИ","bib":"9014","status":"OK","place":2,"time":1445},
+{"name":"Дубровская Оксана","year":1968,"team":"Москва ЮЗАО, лично","bib":"6039","status":"OK","place":3,"time":1602},
+{"name":"Гордеева Юлия","year":1987,"team":"Москва СВАО, лично","bib":"6031","status":"OK","place":4,"time":1627},
+{"name":"Каминарская Юлия","year":1990,"team":"ТК МАИ","bib":"9004","status":"OK","place":5,"time":1809},
+{"name":"Егорова Анна","year":1991,"team":"НЦВ 'Миль и Камов'","bib":"6042","status":"OK","place":6,"time":2078},
+{"name":"Баштанникова Анна","year":1991,"team":"Королев, лично","bib":"6016","status":"OK","place":7,"time":3170},
+{"name":"Сю Чуньсюэ","year":1990,"team":"Москва ВАО, лично","bib":"6158","status":"OK","place":8,"time":4563}
+]},
+{"name":"Ж21К","results":[
+{"name":"Максимова Юлия","year":1981,"team":"РУБИКОН 'Запад'","bib":"6097","rank":"III","status":"OK","place":1,"time":1545},
+{"name":"Сураева Анастасия","year":2002,"team":"CCO МИФИ","bib":"6157","status":"OK","place":2,"time":1557},
+{"name":"Найденкова Марина","year":1987,"team":"СШ им. А.П.Горелова","bib":"6110","rank":"I","status":"OK","place":3,"time":2488},
+{"name":"Федотова Маргарита","year":1984,"team":"Звезда Химки","bib":"6172","status":"OK","place":4,"time":2498}
+]},
+{"name":"Ж35","results":[
+{"name":"Лизунова Анна","year":1987,"team":"МФТИ","bib":"9005","status":"OK","place":1,"time":1401},
+{"name":"Кантемирова Елена","year":1989,"team":"Звезда Химки","bib":"6071","rank":"II","status":"OK","place":2,"time":1458},
+{"name":"Каменева Людмила","year":1986,"team":"Люберцы Вятич","bib":"6068","status":"OK","place":3,"time":1618},
+{"name":"Юмашева Екатерина","year":1989,"team":"СТК Альтаир","bib":"6190","status":"OK","place":4,"time":1710},
+{"name":"Косилова Екатерина","year":1987,"team":"ТК Связист МТУСИ","bib":"6081","status":"OK","place":5,"time":1781},
+{"name":"Мошорина Людмила","year":1987,"team":"ПланПобега","bib":"6107","status":"OK","place":6,"time":1904},
+{"name":"Степиньш Ольга","year":1987,"team":"СТК Альтаир","bib":"6156","status":"OK","place":7,"time":2158},
+{"name":"Пономарёва Анастасия","year":1989,"team":"Химки, лично","bib":"6129","status":"OK","place":8,"time":2568},
+{"name":"Тришкина Юлия","year":1987,"team":"Москва САО, лично","bib":"6164","status":"OK","place":9,"time":2653}
+]},
+{"name":"Ж40","results":[
+{"name":"Соломеннова Анастасия","year":1984,"team":"Сарепта","bib":"6152","status":"OK","place":1,"time":1320},
+{"name":"Николаева Анна","year":1976,"team":"Долгопрудный, лично","bib":"6117","status":"OK","place":2,"time":1460},
+{"name":"Буянова Юлия","year":1983,"team":"Москва САО, лично","bib":"6023","status":"OK","place":3,"time":2654}
+]},
+{"name":"Ж50","results":[
+{"name":"Скоробогатова Ольга","year":1974,"team":"СК Фотон","bib":"6147","rank":"I","status":"OK","place":1,"time":2838},
+{"name":"Узорова Ирина","year":1975,"team":"Бутово-Team","bib":"6166","status":"OK","place":2,"time":4114}
+]},
+{"name":"Ж55","results":[
+{"name":"Дурнова Татьяна","year":1967,"team":"СК Фотон","bib":"6041","rank":"I","status":"OK","place":1,"time":1138},
+{"name":"Раздрогина Елена","year":1969,"team":"Люберцы Вятич","bib":"6134","rank":"II","status":"OK","place":2,"time":1142},
+{"name":"Романова Дина","year":1966,"team":"Реутов","bib":"6138","status":"OK","place":3,"time":1561},
+{"name":"Кузьмина Ирина","year":1966,"team":"МАМБА","bib":"6088","status":"OK","place":4,"time":1570},
+{"name":"Казанкина Галина","year":1969,"team":"О-Казанкины!","bib":"6064","status":"OK","place":5,"time":1850},
+{"name":"Глазкова Дина","year":1968,"team":"Москва СЗАО, лично","bib":"6028","status":"OK","place":6,"time":2281}
+]},
+{"name":"Ж60","results":[
+{"name":"Захарова Ольга","year":1963,"team":"Виват","bib":"6052","status":"OK","place":1,"time":1111}
+]},
+{"name":"Ж65","results":[
+{"name":"Колузаева Светлана","year":1959,"team":"НИКА","bib":"6078","status":"OK","place":1,"time":1133},
+{"name":"Ярославцева Татьяна","year":1958,"team":"Жуковский, лично","bib":"6196","status":"OK","place":2,"time":1260}
+]},
+{"name":"Ж70","results":[
+{"name":"Некрасова Галина","year":1950,"team":"Ориента-Весна","bib":"6115","status":"OK","place":1,"time":1538},
+{"name":"Рязанская Татьяна","year":1946,"team":"Кунцево-ОРСА","bib":"6143","rank":"III","status":"OK","place":2,"time":2061}
+]},
+{"name":"Ж80","results":[
+{"name":"Шелоумова Татьяна","year":1938,"team":"кфк110","bib":"6182","status":"OK","place":1,"time":1956}
+]},
+{"name":"ЖЗН","results":[
+{"name":"Костылева Анна","year":1981,"team":"СК Фотон","bib":"6083","rank":"КМС","status":"OK","place":1,"time":2810},
+{"name":"Александрова Анна","year":1988,"team":"Прогульщики","bib":"9010","status":"OK","place":2,"time":2907}
+]},
+{"name":"М10","results":[
+{"name":"Наумов Даниил","year":2015,"team":"Восток - Лидер","bib":"6113","rank":"Iю","status":"OK","place":1,"time":595},
+{"name":"Венчаков Максим","year":2016,"team":"Ориента-Голд","bib":"6024","status":"OK","place":2,"time":697},
+{"name":"Байков Тимофей","year":2015,"team":"Ориента-Голд","bib":"6010","rank":"IIю","status":"OK","place":3,"time":803},
+{"name":"Клочков Владимир","year":2015,"team":"Ориента-Голд","bib":"6075","status":"OK","place":4,"time":834},
+{"name":"Кардаш Михаил","year":2016,"team":"Ориента-Голд","bib":"6072","status":"OK","place":5,"time":862},
+{"name":"Ершов Андрей","year":2016,"team":"Ориента-Голд","bib":"6046","rank":"IIIю","status":"OK","place":6,"time":883},
+{"name":"Тезин Владимир","year":2015,"team":"Ориента Голд","bib":"6159","rank":"IIIю","status":"OK","place":7,"time":920},
+{"name":"Кантемиров Александр","year":2016,"team":"Звезда Химки","bib":"6070","rank":"IIIю","status":"OK","place":8,"time":1067},
+{"name":"Барышников Леонид","year":2017,"team":"Ориента-Голд","bib":"6014","status":"OK","place":9,"time":1068},
+{"name":"Рассадин Святослав","year":2015,"team":"Ориента-Голд","bib":"6135","rank":"IIIю","status":"OK","place":10,"time":1156},
+{"name":"Роженок Михаил","year":2017,"team":"ТСК Вершина ГБОУ 204","bib":"6137","status":"OK","place":11,"time":1276},
+{"name":"Харитонов Алексей","year":2016,"team":"Восток - Лидер","bib":"6174","rank":"IIIю","status":"OK","place":12,"time":1277},
+{"name":"Наумов Максим","year":2017,"team":"Восток - Лидер","bib":"6114","rank":"IIIю","status":"OK","place":13,"time":1311},
+{"name":"Шкрабкин Лев","year":2015,"team":"Восток - Лидер","bib":"6185","rank":"IIю","status":"OK","place":14,"time":1321},
+{"name":"Широков Игнат","year":2017,"team":"Ориента-star","bib":"6184","status":"OK","place":15,"time":1701},
+{"name":"Мосаленков Максим","year":2015,"team":"Ориента-star","bib":"6104","status":"OK","place":16,"time":1787},
+{"name":"Михалицын Владислав","year":2017,"team":"Звезда Химки","bib":"9001","status":"OK","place":17,"time":2536},
+{"name":"Каорпов Данила","year":2016,"team":"Звезда Химки","bib":"9011","status":"OK","place":18,"time":2800},
+{"name":"Баранов Матвей","year":2015,"team":"СТК Альтаир","bib":"6012","status":"OK","place":19,"time":2857},
+{"name":"Филатов Дмитрий","year":2016,"team":"ТСК Вершина ГБОУ 204","bib":"6173","status":"OK","place":20,"time":2878},
+{"name":"Пузаков Максим","year":2015,"team":"СТК Альтаир","bib":"6133","status":"OK","place":21,"time":3200}
+]},
+{"name":"М12","results":[
+{"name":"Иванов Иван","year":2014,"team":"СК Фотон","bib":"6057","rank":"II","status":"OK","place":1,"time":745},
+{"name":"Николаев Макар","year":2013,"team":"Хорошево 'Запад'","bib":"6116","rank":"IIю","status":"OK","place":2,"time":835},
+{"name":"Костылев Михаил","year":2014,"team":"СК Фотон","bib":"6082","rank":"I","status":"OK","place":3,"time":933},
+{"name":"Солодухин Петр","year":2014,"team":"ТСК Вершина ГБОУ 204","bib":"6151","status":"OK","place":4,"time":988},
+{"name":"Якушев Максим","year":2014,"team":"Ориента Голд","bib":"9003","status":"OK","place":5,"time":995},
+{"name":"Попов Михаил","year":2014,"team":"Восток - Лидер","bib":"6130","rank":"Iю","status":"OK","place":6,"time":1028},
+{"name":"Бочаров Федор","year":2013,"team":"Восток - Лидер","bib":"6020","rank":"Iю","status":"OK","place":7,"time":1058},
+{"name":"Вербицкий Ярослав","year":2014,"team":"Восток - Лидер","bib":"6025","rank":"Iю","status":"OK","place":8,"time":1149},
+{"name":"Мошорин Павел","year":2013,"team":"Звезда Химки","bib":"6106","rank":"II","status":"OK","place":9,"time":1566},
+{"name":"Летченя Игорь","year":2014,"team":"Ориента-star","bib":"6091","status":"OK","place":10,"time":2110}
+]},
+{"name":"М14","results":[
+{"name":"Трифонов Арсений","year":2012,"team":"Звезда Химки","bib":"6163","rank":"III","status":"OK","place":1,"time":1458},
+{"name":"Узоров Леонид","year":2012,"team":"Бутово-Team","bib":"6165","rank":"Iю","status":"OK","place":2,"time":1690},
+{"name":"Иваницкий Дмитрий","year":2012,"team":"СШ им. А.П.Горелова","bib":"6056","rank":"IIю","status":"OK","place":3,"time":1717}
+]},
+{"name":"М16","results":[
+{"name":"Скурыдин Евгений","year":2010,"team":"СШ им. А.П.Горелова","bib":"6148","rank":"I","status":"OK","place":1,"time":961},
+{"name":"Мамаев Ярослав","year":2010,"team":"Ориента-Голд","bib":"6102","rank":"I","status":"OK","place":2,"time":1243},
+{"name":"Абрамов Александр","year":2009,"team":"СК Фотон","bib":"6001","rank":"I","status":"OK","place":3,"time":1261},
+{"name":"Мамаев Кирилл","year":2010,"team":"Ориента-Голд","bib":"6101","rank":"I","status":"OK","place":4,"time":1378},
+{"name":"Беляйкин Мирон","year":2010,"team":"Москва ЗАО, лично","bib":"6018","status":"OK","place":5,"time":1480},
+{"name":"Калугин Николай","year":2009,"team":"Команда Тренера","bib":"6065","rank":"IIIю","status":"OK","place":6,"time":2177}
+]},
+{"name":"М18","results":[
+{"name":"Дорогинин Дмитрий","year":2008,"team":"СШ 'Юность' - Павлов","bib":"6038","rank":"I","status":"OK","place":1,"time":1087},
+{"name":"Панов Роман","year":2008,"team":"СШ 'Юность' - Павлов","bib":"6125","rank":"КМС","status":"OK","place":2,"time":1117}
+]},
+{"name":"М20","results":[
+{"name":"Чесаков Александр","year":2006,"team":"МАИ","bib":"6181","status":"OK","place":1,"time":1561},
+{"name":"Довгалев Иван","year":2006,"team":"CCO МИФИ","bib":"6037","status":"OK","place":2,"time":2522},
+{"name":"Горчаков Иван","year":2006,"team":"Москва ЮАО, лично","bib":"6032","status":"OK","place":3,"time":2883}
+]},
+{"name":"М21","results":[
+{"name":"Федин Михаил","year":1985,"team":"ССО МИФИ","bib":"9013","status":"OK","place":1,"time":1136},
+{"name":"Ольшанский Сергей","year":1986,"team":"Steep Hill","bib":"6122","status":"OK","place":2,"time":1153},
+{"name":"Федоров Вадим","year":1996,"team":"Ногинский р-н, лично","bib":"6171","status":"OK","place":3,"time":1172},
+{"name":"Волков Михаил","year":1988,"team":"ГС МФТИ","bib":"6027","status":"OK","place":4,"time":1175},
+{"name":"Веселов Андрей","year":1993,"team":"CRAFT-ОРИЕНТА","bib":"6026","rank":"I","status":"OK","place":5,"time":1254},
+{"name":"Кобец Дмитрий","year":1989,"team":"Москва ЦАО, лично","bib":"6076","status":"OK","place":6,"time":1301},
+{"name":"Попов Даниил","year":1979,"team":"лично","bib":"9008","status":"OK","place":7,"time":1358},
+{"name":"Титов Алексей","year":1988,"team":"МФТИ","bib":"9006","status":"OK","place":8,"time":1394},
+{"name":"Лыжков Дмитрий","year":1988,"team":"Москва ЗАО, лично","bib":"6094","status":"OK","place":9,"time":1468},
+{"name":"Усачев Владимир","year":1983,"team":"СШ им. А.П.Горелова","bib":"6167","rank":"II","status":"OK","place":10,"time":1674},
+{"name":"Зеленцов Дмитрий","year":1967,"team":"Москва ВАО, лично","bib":"6054","rank":"II","status":"OK","place":11,"time":1785},
+{"name":"Баштанников Алексей","year":1991,"team":"Королев, лично","bib":"6015","status":"OK","place":12,"time":2222},
+{"name":"Слышкин Анатолий","year":1996,"team":"Атмосфера","bib":"6149","status":"OK","place":13,"time":2514}
+]},
+{"name":"М21К","results":[
+{"name":"Найденков Александр","year":1987,"team":"СШ им. А.П.Горелова","bib":"6108","rank":"II","status":"OK","place":1,"time":1315},
+{"name":"Захаренков Алексей","year":1984,"team":"Ориента-СКРУМ","bib":"6050","status":"OK","place":2,"time":1440},
+{"name":"Щербинин Максим","year":1999,"team":"лично","bib":"9002","status":"OK","place":3,"time":1666}
+]},
+{"name":"М35","results":[
+{"name":"Ермаченков Алексей","year":1986,"team":"CCO МИФИ","bib":"6044","rank":"I","status":"OK","place":1,"time":1280},
+{"name":"Баранов Александр","year":1986,"team":"СТК Альтаир","bib":"6011","rank":"III","status":"OK","place":2,"time":1796}
+]},
+{"name":"М40","results":[
+{"name":"Дудников Владимир","year":1985,"team":"ССО МИФИ","bib":"6040","rank":"I","status":"OK","place":1,"time":1214},
+{"name":"Иванов Сергей","year":1983,"team":"Долгопрудный, лично","bib":"6058","status":"OK","place":2,"time":1509},
+{"name":"Абрамов Андрей","year":1976,"team":"СК Фотон","bib":"6002","rank":"I","status":"OK","place":3,"time":1556},
+{"name":"Зайцев Владимир","year":1981,"team":"СТК Альтаир","bib":"6048","status":"OK","place":4,"time":1656},
+{"name":"Калугин Павел","year":1984,"team":"Команда Тренера","bib":"6066","rank":"IIIю","status":"OK","place":5,"time":1696},
+{"name":"Колбов Дмитрий","year":1985,"team":"Москва ЮЗАО, лично","bib":"6077","status":"OK","place":6,"time":1722}
+]},
+{"name":"М45","results":[
+{"name":"Новиков Владимир","year":1979,"team":"khimkirunbar","bib":"6118","status":"OK","place":1,"time":1255},
+{"name":"Щербинин Александр","year":1977,"team":"Москва САО, лично","bib":"6188","status":"OK","place":2,"time":1598},
+{"name":"Тихомиров Максим","year":1976,"team":"Тропа","bib":"6162","rank":"II","status":"OK","place":3,"time":1856},
+{"name":"Мошорин Григорий","year":1980,"team":"ПланПобега","bib":"6105","status":"OK","place":4,"time":1897}
+]},
+{"name":"М55","results":[
+{"name":"Архипов Владимир","year":1970,"team":"Ориента-star","bib":"6007","rank":"I","status":"OK","place":1,"time":1145},
+{"name":"Ушаков Алексей","year":1966,"team":"Москва СЗАО, лично","bib":"6170","status":"OK","place":2,"time":1323},
+{"name":"Казанкин Борислав","year":1968,"team":"О-Казанкины!","bib":"6062","rank":"II","status":"OK","place":3,"time":1406}
+]},
+{"name":"М60","results":[
+{"name":"Скоробогатов Сергей","year":1962,"team":"СК Фотон","bib":"6146","rank":"I","status":"OK","place":1,"time":1282},
+{"name":"Лапа Геннадий","year":1965,"team":"СТАРЫЙ ЛУНОХОД","bib":"6089","status":"OK","place":2,"time":1332},
+{"name":"Романовский Евгений","year":1962,"team":"Королев, лично","bib":"6139","status":"OK","place":3,"time":1547},
+{"name":"Губанов Фёдор","year":1963,"team":"Химки, лично","bib":"6034","status":"OK","place":4,"time":2039}
+]},
+{"name":"М65","results":[
+{"name":"Захаров Игорь","year":1957,"team":"Виват","bib":"6051","status":"OK","place":1,"time":1057},
+{"name":"Ходырев Николай","year":1958,"team":"Люберцы Вятич","bib":"6177","status":"OK","place":2,"time":1237},
+{"name":"Котов Николай","year":1956,"team":"Малахит","bib":"6084","rank":"III","status":"OK","place":3,"time":1316}
+]},
+{"name":"М70","results":[
+{"name":"Якимушкин Александр","year":1951,"team":"Москва ЮАО, лично","bib":"6193","rank":"II","status":"OK","place":1,"time":1341},
+{"name":"Гундоров Сергей","year":1955,"team":"Красногорск, лично","bib":"6035","status":"OK","place":2,"time":2016}
+]},
+{"name":"М75","results":[
+{"name":"Каслов Петр","year":1948,"team":"Кунцево-ОРСА","bib":"6073","status":"OK","place":1,"time":1211},
+{"name":"Белозеров Сергей","year":1949,"team":"Москва СЗАО, лично","bib":"6017","status":"OK","place":2,"time":2079}
+]},
+{"name":"М80","results":[
+{"name":"Лысенко Сергей","year":1944,"team":"Малахит Супер","bib":"6095","status":"OK","place":1,"time":1180}
+]},
+{"name":"МЗН","results":[
+{"name":"Ольшанский Сергей","year":1986,"team":"Steep Hill","bib":"6123","status":"OK","place":1,"time":2039},
+{"name":"Якимов Семён","year":1991,"team":"ForestAdventure.ru","bib":"6192","status":"OK","place":2,"time":2133},
+{"name":"Звягинцев-Литкенс Владим","year":1987,"team":"Ивановский посад","bib":"6053","status":"OK","place":3,"time":2228},
+{"name":"Заозерский Дмитрий","year":1995,"team":"Ориента-star","bib":"6049","rank":"МС","status":"OK","place":4,"time":2430},
+{"name":"Давыдов Дмитрий","year":1967,"team":"ОК 'Цемент'","bib":"6036","rank":"I","status":"OK","place":5,"time":2443},
+{"name":"Ястребков Константин","year":1984,"team":"Москва Новомосковски","bib":"6197","status":"OK","place":6,"time":2586},
+{"name":"Мартынов Александр","year":1981,"team":"Россия, лично","bib":"6103","status":"OK","place":7,"time":2855},
+{"name":"Проценко Алексей","year":1975,"team":"СК Фотон","bib":"6132","rank":"II","status":"OK","place":8,"time":2896},
+{"name":"Баринов Сергей","year":1955,"team":"Красногорск","bib":"6013","status":"OK","place":9,"time":3737},
+{"name":"Левченко Дмитрий","year":1968,"team":"на месте","bib":"9009","status":"OK","place":10,"time":4052}
+]},
+{"name":"Новички","results":[
+{"name":"Мальцев Александр","year":1980,"team":"Москва САО, лично","bib":"6099","status":"OK","place":1,"time":1297},
+{"name":"Мальцев Савва","year":2012,"team":"Москва САО, лично","bib":"6100","status":"OK","place":2,"time":1299},
+{"name":"Косилова Евгения","year":2020,"team":"ТК Связист МТУСИ","bib":"6080","status":"OK","place":3,"time":1710},
+{"name":"Юмашев Павел","year":1989,"team":"Москва САО, лично","bib":"6189","status":"OK","place":4,"time":1915},
+{"name":"Тимофеева Ольга","year":1961,"team":"Москва ЗАО, лично","bib":"6161","status":"OK","place":5,"time":2541},
+{"name":"Бухарова Анна","year":1997,"team":"Москва ВАО, лично","bib":"6022","status":"OK","place":6,"time":3327},
+{"name":"Бухаров Олег","year":1991,"team":"Москва ВАО, лично","bib":"6021","status":"OK","place":7,"time":3330},
+{"name":"Панова Валерия","year":2016,"team":"Москва СВАО, лично","bib":"6126","status":"OK","place":8,"time":3552},
+{"name":"Емельянова Ольга","year":1970,"team":"Москва САО","bib":"6043","status":"OK","place":9,"time":3879},
+{"name":"Симочкина София","year":2009,"team":"альтаир","bib":"6145","status":"OK","place":10,"time":4178}
+]}
+]}
+]
+}

@@ -5,7 +5,7 @@
 "date":"2025-09-06",
 "name":"Кубок Белых Ночей №1",
 "split":[
-{"date":"2025-09-06","source":"https://o-site.spb.ru/_races/250906_bn/250906_res.htm","local":"o-site.spb.ru/_races/250906_bn/250906_res.htm","date_from":"запись","sha256":"d492d1182a09b2b9","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 1 этап. , . Промежуточные времена",
+{"date":"2025-09-06","source":"https://o-site.spb.ru/_races/250906_bn/250906_res.htm","local":"o-site.spb.ru/_races/250906_bn/250906_res.htm","date_from":"запись","sha256":"d492d1182a09b2b9","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 1 этап. , . Промежуточные времена",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,46,44,45,47,48,100],"results":[
 {"name":"Кондратов Андрей","year":1996,"team":"ROCKET","bib":"165","rank":"мс","status":"OK","place":1,"time":3004,"splits":[109,238,487,582,830,1077,1236,1328,1394,1587,1650,1794,1879,1969,2053,2588,2712,2901,2984]},

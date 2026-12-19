@@ -6,7 +6,7 @@
 "endDate":"2025-01-19",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2025-01-18","source":"https://o-site.spb.ru/_races/250119_chemp/250118_split.htm","local":"o-site.spb.ru/_races/250119_chemp/250118_split.htm","date_from":"имя файла","sha256":"683240f5a9232b7f","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Лыжная гонка - классика (0830143811Я), 18.01.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-01-18","source":"https://o-site.spb.ru/_races/250119_chemp/250118_split.htm","local":"o-site.spb.ru/_races/250119_chemp/250118_split.htm","date_from":"имя файла","sha256":"683240f5a9232b7f","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Лыжная гонка - классика (0830143811Я), 18.01.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[69,67,48,71,61,51,100],"results":[
 {"name":"КОМАРОВА ВАСИЛИСА","team":"КАЛИНКА ИВС","bib":"176","status":"OK","place":1,"time":2356,"splits":[252,855,1158,1429,1716,2117,2306]},
@@ -445,7 +445,7 @@
 {"name":"ЧЕРНОИЗЮМСКАЯ ТАТЬЯНА","team":"Азимут","bib":"846","status":"MP","splits":[185,1000,1752,2566,3241,3602,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2025-01-19","source":"https://o-site.spb.ru/_races/250119_chemp/250119_split1.htm","local":"o-site.spb.ru/_races/250119_chemp/250119_split1.htm","date_from":"имя файла","sha256":"038222179edf6622","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - классика - общий старт (0830101811Я), 19.01.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-01-19","source":"https://o-site.spb.ru/_races/250119_chemp/250119_split1.htm","local":"o-site.spb.ru/_races/250119_chemp/250119_split1.htm","date_from":"имя файла","sha256":"038222179edf6622","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - классика - общий старт (0830101811Я), 19.01.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"name":"КУПРИЕНКО ЮЛИЯ","year":2015,"team":"DELTA","bib":"934","rank":"3ю","status":"OK","place":1,"time":1049,"punches":[[76,138],[40,300],[59,390],[100,498],[75,695],[40,925],[67,958],[100,1028]]},

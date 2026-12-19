@@ -5,7 +5,7 @@
 "date":"2025-11-30",
 "name":"НатАлка",
 "split":[
-{"date":"2025-11-30","source":"https://o-site.spb.ru/_races/2025_Orientir/Split_301125.htm","local":"o-site.spb.ru/_races/2025_Orientir/Split_301125.htm","date_from":"запись","sha256":"b6aa81b0c72ffc9d","parser":"sfr","converter":3,"software":"SFR","title":"Наталка. Кросс - спринт (0830011811Я), 30.11.2025. Промежуточные времена",
+{"date":"2025-11-30","source":"https://o-site.spb.ru/_races/2025_Orientir/Split_301125.htm","local":"o-site.spb.ru/_races/2025_Orientir/Split_301125.htm","date_from":"запись","sha256":"b6aa81b0c72ffc9d","parser":"sfr","converter":4,"software":"SFR","title":"Наталка. Кросс - спринт (0830011811Я), 30.11.2025. Промежуточные времена",
 "classes":[
 {"name":"MA","controls":[35,41,50,51,33,39,52,53,47,45,62,54,55,56,57,58],"results":[
 {"name":"ЛАХМАНОВ АЛЕКСЕЙ","year":1984,"team":"КУЗЬМОЛОВО","bib":"322","status":"OK","place":1,"time":1739,"splits":[76,226,316,396,493,628,685,811,900,1004,1103,1245,1435,1540,1670,1716]},
@@ -439,7 +439,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-11-30","source":"https://o-site.spb.ru/_races/2025_Orientir/Res_301125.htm","local":"o-site.spb.ru/_races/2025_Orientir/Res_301125.htm","date_from":"запись","sha256":"2b1e42bc4bbf09ad","parser":"sfr","converter":3,"software":"SFR","title":"Наталка. Кросс - спринт (0830011811Я), 30.11.2025. Протокол результатов.",
+{"date":"2025-11-30","source":"https://o-site.spb.ru/_races/2025_Orientir/Res_301125.htm","local":"o-site.spb.ru/_races/2025_Orientir/Res_301125.htm","date_from":"запись","sha256":"2b1e42bc4bbf09ad","parser":"sfr","converter":4,"software":"SFR","title":"Наталка. Кросс - спринт (0830011811Я), 30.11.2025. Протокол результатов.",
 "classes":[
 {"name":"MA","results":[
 {"name":"ЛАХМАНОВ АЛЕКСЕЙ","year":1984,"team":"КУЗЬМОЛОВО","bib":"322","status":"OK","place":1,"time":1739},

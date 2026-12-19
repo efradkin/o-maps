@@ -5,7 +5,7 @@
 "date":"2025-09-28",
 "name":"Марафон на холмах Яппиля",
 "split":[
-{"date":"2025-09-28","source":"https://o-site.spb.ru/_races/250928_MY/250928_split.htm","local":"reskeep.ru/event/download/results-file_id-800.html","date_from":"запись","sha256":"18f14a96c8cd1dec","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля. Кросс - марафон (0830041811Л), 28.09.2025. Промежуточные времена",
+{"date":"2025-09-28","source":"https://o-site.spb.ru/_races/250928_MY/250928_split.htm","local":"reskeep.ru/event/download/results-file_id-800.html","date_from":"запись","sha256":"18f14a96c8cd1dec","parser":"sfr","converter":4,"software":"SFR","title":"Марафон на холмах Яппиля. Кросс - марафон (0830041811Л), 28.09.2025. Промежуточные времена",
 "classes":[
 {"name":"ДТР","controls":[103,90,91,70,102,67,100],"results":[
 {"name":"ОВСЯНИК РОМАН","team":"БЕЛЫЕ НОЧИ Всеволожский ЦФКС","bib":"851","status":"OK","place":1,"time":1404,"splits":[263,561,810,951,1064,1228,1374]},

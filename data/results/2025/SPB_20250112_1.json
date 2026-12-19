@@ -5,7 +5,7 @@
 "date":"2025-01-12",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2025-01-12","local":"orgeo.ru/39459/2_2025-01-12.json","date_from":"orgeo","sha256":"80337d92e7770e5b","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-01-12","local":"orgeo.ru/39459/2_2025-01-12.json","date_from":"orgeo","sha256":"80337d92e7770e5b","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[55,49,44,48,45,61,100],"results":[
 {"name":"Куприенко Юлия","year":2015,"team":"Delta","bib":"255","status":"OK","place":1,"time":924,"splits":[100,187,315,410,539,615,872]},

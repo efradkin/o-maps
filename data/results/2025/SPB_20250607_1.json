@@ -6,7 +6,7 @@
 "endDate":"2025-06-08",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2025-06-07","source":"https://o-site.spb.ru/_races/250608_Ch_P/250607_split.htm","local":"reskeep.ru/event/download/results-file_id-705.html","date_from":"имя файла","sha256":"305488463890754f","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СПб. Кросс - классика (0830021811Я), 07.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-07","source":"https://o-site.spb.ru/_races/250608_Ch_P/250607_split.htm","local":"reskeep.ru/event/download/results-file_id-705.html","date_from":"имя файла","sha256":"305488463890754f","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство СПб. Кросс - классика (0830021811Я), 07.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[86,95,87,84,37,81,75,70,71,73,72,100],"results":[
 {"name":"ШМЕДЫК НИКОЛАЙ","year":2016,"team":"Лично","bib":"2003","status":"OK","place":1,"time":1428,"splits":[254,517,644,698,797,855,904,944,1042,1144,1298,1408]},
@@ -807,7 +807,7 @@
 {"name":"ТУЕВ ГЛЕБ","year":2006,"team":"ЛеСПБ","bib":"2101","status":"MP","splits":[227,500,832,1075,1275,1540,1708,1831,1881,2191,3025,3310,null,3794,3948,4107,4219,4494,4542,4654,4757]}
 ]}
 ]},
-{"date":"2025-06-08","source":"https://o-site.spb.ru/_races/250608_Ch_P/250608_split.htm","local":"reskeep.ru/event/download/results-file_id-707.html","date_from":"имя файла","sha256":"8ccb849089890253","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - эстафета - 3 человека (0830071811Я), 08.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-08","source":"https://o-site.spb.ru/_races/250608_Ch_P/250608_split.htm","local":"reskeep.ru/event/download/results-file_id-707.html","date_from":"имя файла","sha256":"8ccb849089890253","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Кросс - эстафета - 3 человека (0830071811Я), 08.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[54,95,93,94,62,90,46,88,100],"results":[
 {"name":"НАЙДИОНОВА ТРИНА","team":"Nord West","bib":"2011.1","status":"OK","place":1,"time":1686,"splits":[228,345,478,571,789,1070,1375,1517,1602]},

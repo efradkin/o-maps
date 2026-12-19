@@ -6,7 +6,7 @@
 "endDate":"2025-06-30",
 "name":"Белые Ночи, П-во СЗФО",
 "split":[
-{"date":"2025-06-27","source":"https://o-site.spb.ru/_races/2025_bn/split1.htm","local":"reskeep.ru/event/download/results-file_id-710.html","date_from":"заголовок","sha256":"af1bac77696bd499","parser":"sfr","converter":3,"software":"SFR","title":"Белые ночи - 2025. пятница, 27.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-27","source":"https://o-site.spb.ru/_races/2025_bn/split1.htm","local":"reskeep.ru/event/download/results-file_id-710.html","date_from":"заголовок","sha256":"af1bac77696bd499","parser":"sfr","converter":4,"software":"SFR","title":"Белые ночи - 2025. пятница, 27.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[37,61,38,45,50,100],"results":[
 {"name":"Лахманова Екатерина","team":"78_Delta","bib":"1522","status":"OK","place":1,"time":500,"splits":[71,103,221,323,384,471]},
@@ -904,7 +904,7 @@
 {"name":"Сафронова Александра","team":"78_Сафронова","bib":"1867","status":"OK","place":33,"time":9449,"splits":[1068,1296,2023,2377,2736,3037,3306,3547,5161,5615,5700,7017,7832,8011,8627,8829,9327,9405]}
 ]}
 ]},
-{"date":"2025-06-28","source":"https://o-site.spb.ru/_races/2025_bn/split2.htm","local":"reskeep.ru/event/download/results-file_id-711.html","date_from":"заголовок","sha256":"869685f4d89537ae","parser":"sfr","converter":3,"software":"SFR","title":"Белые ночи - 2025. суббота, 28.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-28","source":"https://o-site.spb.ru/_races/2025_bn/split2.htm","local":"reskeep.ru/event/download/results-file_id-711.html","date_from":"заголовок","sha256":"869685f4d89537ae","parser":"sfr","converter":4,"software":"SFR","title":"Белые ночи - 2025. суббота, 28.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[41,33,43,36,72,38,37,100],"results":[
 {"name":"Куприенко Юлия","team":"78_Delta","bib":"1521","status":"OK","place":1,"time":1083,"splits":[56,352,554,691,783,925,996,1049]},
@@ -1973,7 +1973,7 @@
 {"name":"Титов Кронстантин","team":"лично","bib":"3324","status":"MP","splits":[380,675,836,2184,null,null,null,null,null,null,null,3044]}
 ]}
 ]},
-{"date":"2025-06-29","source":"https://o-site.spb.ru/_races/2025_bn/split3.htm","local":"reskeep.ru/event/download/results-file_id-712.html","date_from":"заголовок","sha256":"472251b80914f83e","parser":"sfr","converter":3,"software":"SFR","title":"Белые ночи - 2025. воскресенье, 29.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-29","source":"https://o-site.spb.ru/_races/2025_bn/split3.htm","local":"reskeep.ru/event/download/results-file_id-712.html","date_from":"заголовок","sha256":"472251b80914f83e","parser":"sfr","converter":4,"software":"SFR","title":"Белые ночи - 2025. воскресенье, 29.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"name":"Лахманова Екатерина","year":2015,"team":"78_Delta","bib":"1522","rank":"1ю","status":"OK","place":1,"time":633,"splits":[72,131,236,324,443,516,608]},

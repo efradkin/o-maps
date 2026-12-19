@@ -6,7 +6,7 @@
 "endDate":"2025-06-14",
 "name":"Невский Азимут",
 "split":[
-{"date":"2025-06-12","source":"https://o-site.spb.ru/_races/250614/Split120625.htm","local":"o-site.spb.ru/_races/250614/Split120625.htm","date_from":"имя файла","sha256":"0e3aa5d3f4e3b7e1","parser":"sfr","converter":3,"software":"SFR","title":"НЕВСКИЙ АЗИМУТ. кросс - спринт 20, 12.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-12","source":"https://o-site.spb.ru/_races/250614/Split120625.htm","local":"o-site.spb.ru/_races/250614/Split120625.htm","date_from":"имя файла","sha256":"0e3aa5d3f4e3b7e1","parser":"sfr","converter":4,"software":"SFR","title":"НЕВСКИЙ АЗИМУТ. кросс - спринт 20, 12.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[74,62,63,76,67,64,65,100],"results":[
 {"name":"ДЕРКАЧ СТЕПАН","year":2015,"bib":"271","status":"OK","place":1,"time":915,"splits":[77,196,233,428,609,725,801,867]},
@@ -430,7 +430,7 @@
 {"name":"УЧЕВАТКИНА ГАЛИНА","year":1970,"bib":"457","status":"OK","place":30,"time":6767,"splits":[849,2065,2846,3285,4028,4456,5024,5461,5716,6077,6480,6675]}
 ]}
 ]},
-{"date":"2025-06-13","source":"https://o-site.spb.ru/_races/250614/Split130625.htm","local":"o-site.spb.ru/_races/250614/Split130625.htm","date_from":"имя файла","sha256":"f884383e35842246","parser":"sfr","converter":3,"software":"SFR","title":"НЕВСКИЙ АЗИМУТ. кросс-классика 50, 13.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-13","source":"https://o-site.spb.ru/_races/250614/Split130625.htm","local":"o-site.spb.ru/_races/250614/Split130625.htm","date_from":"имя файла","sha256":"f884383e35842246","parser":"sfr","converter":4,"software":"SFR","title":"НЕВСКИЙ АЗИМУТ. кросс-классика 50, 13.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"name":"САФИН НОРБЕРТ","year":2015,"bib":"147","status":"OK","place":1,"time":1368,"splits":[225,568,759,868,1067,1350]},
@@ -872,7 +872,7 @@
 {"name":"АФОНИЧЕВА АНАСТАСИЯ","year":1981,"bib":"419","status":"MP","splits":[null,null,null,null,null,null,null,null,null,null,46067]}
 ]}
 ]},
-{"date":"2025-06-14","source":"https://o-site.spb.ru/_races/250614/Split140625.htm","local":"o-site.spb.ru/_races/250614/Split140625.htm","date_from":"имя файла","sha256":"f99343ed60f652bf","parser":"sfr","converter":3,"software":"SFR","title":"НЕВСКИЙ АЗИМУТ. кросс - классика 40, 14.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-14","source":"https://o-site.spb.ru/_races/250614/Split140625.htm","local":"o-site.spb.ru/_races/250614/Split140625.htm","date_from":"имя файла","sha256":"f99343ed60f652bf","parser":"sfr","converter":4,"software":"SFR","title":"НЕВСКИЙ АЗИМУТ. кросс - классика 40, 14.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[76,61,63,64,50,67,72,100],"results":[
 {"name":"МАКАРОВ БОРИС","year":2016,"bib":"268","status":"OK","place":1,"time":1048,"splits":[140,301,408,528,599,725,820,933]},

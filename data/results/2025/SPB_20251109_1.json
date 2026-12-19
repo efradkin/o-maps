@@ -5,7 +5,7 @@
 "date":"2025-11-09",
 "name":"Маркир 110%",
 "split":[
-{"date":"2025-11-09","source":"https://o-site.spb.ru/_races/251109/251109_split.htm","local":"o-site.spb.ru/_races/251109/251109_split.htm","date_from":"запись","sha256":"385eb589c9cb233c","parser":"sfr","converter":3,"software":"SFR","title":"Маркир 110. Кросс - маркир, 09.11.2025. Промежуточные времена",
+{"date":"2025-11-09","source":"https://o-site.spb.ru/_races/251109/251109_split.htm","local":"o-site.spb.ru/_races/251109/251109_split.htm","date_from":"запись","sha256":"385eb589c9cb233c","parser":"sfr","converter":4,"software":"SFR","title":"Маркир 110. Кросс - маркир, 09.11.2025. Промежуточные времена",
 "classes":[
 {"name":"ЖA","results":[
 {"name":"Беляева Людмила","year":1989,"team":"РЕЗЕРВ","bib":"803","status":"OK","place":1,"time":4716,"penalty":3,"punches":[[131,39],[32,137],[133,220],[34,358],[35,679],[136,942],[37,1133],[138,1486],[39,1902],[40,2194],[41,2392],[142,2741],[43,3082],[144,3269],[45,3373],[146,3589],[47,3871],[148,4256],[149,4299]]},

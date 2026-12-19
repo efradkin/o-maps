@@ -6,7 +6,7 @@
 "endDate":"2025-01-19",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2025-01-17","local":"orgeo.ru/39326/1_2025-01-17.json","date_from":"orgeo","sha256":"772a063f16266201","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-01-17","local":"orgeo.ru/39326/1_2025-01-17.json","date_from":"orgeo","sha256":"772a063f16266201","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[131,143,144,45],"results":[
 {"name":"Лисиченкова Лариса","year":2016,"team":"Кировский р-н","bib":"81","status":"OK","place":1,"time":1819,"splits":[234,637,814,1253]},
@@ -133,7 +133,7 @@
 {"name":"Мамин Владимир","year":1954,"team":"Москва","bib":"94","status":"OK","place":2,"time":2695,"punches":[[31,177],[32,524],[133,724],[34,1135],[43,1606],[44,1738],[45,2179]]}
 ]}
 ]},
-{"date":"2025-01-18","local":"orgeo.ru/39326/2_2025-01-18.json","date_from":"orgeo","sha256":"c82310939cbdd2c7","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-01-18","local":"orgeo.ru/39326/2_2025-01-18.json","date_from":"orgeo","sha256":"c82310939cbdd2c7","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[43,47,44,100],"results":[
 {"name":"Кириллова Арина","year":2016,"team":"Кировский р-н","bib":"73","status":"OK","place":1,"time":3387,"splits":[152,497,3103,3325]},
@@ -311,7 +311,7 @@
 {"name":"_Резерв","bib":"224","status":"DNS"}
 ]}
 ]},
-{"date":"2025-01-19","local":"orgeo.ru/39326/3_2025-01-19.json","date_from":"orgeo","sha256":"e84bc50175360cdf","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-01-19","local":"orgeo.ru/39326/3_2025-01-19.json","date_from":"orgeo","sha256":"e84bc50175360cdf","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж10","controls":[31,32,100],"results":[
 {"name":"Иванова Элина","year":2015,"team":"Приозерский р-н","bib":"95","status":"OK","place":1,"time":2395,"punches":[[31,577],[31,593],[32,1188],[100,2344]]},

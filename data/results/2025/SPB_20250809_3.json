@@ -6,7 +6,7 @@
 "endDate":"2025-08-10",
 "name":"Яркий Кубок, Техника и Тактика",
 "split":[
-{"date":"2025-08-09","source":"https://o-site.spb.ru/_races/25080910/250809_split.htm","local":"o-site.spb.ru/_races/25080910/250809_split.htm","date_from":"имя файла","sha256":"e89a49f6e1adf844","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 193. Кросс - классика (0830021811Я), 09.08.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-08-09","source":"https://o-site.spb.ru/_races/25080910/250809_split.htm","local":"o-site.spb.ru/_races/25080910/250809_split.htm","date_from":"имя файла","sha256":"e89a49f6e1adf844","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок - 193. Кросс - классика (0830021811Я), 09.08.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12","controls":[31,32,33,34,35,36],"results":[
 {"name":"Шейко Полина","year":2015,"team":"Балтийский берег - Витязь","bib":"736","rank":"3ю","status":"OK","place":1,"time":1986,"splits":[95,284,1280,1462,1676,1818]},
@@ -158,7 +158,7 @@
 {"name":"Астафьева Нина","year":1978,"team":"лично","bib":"638","status":"MP","splits":[592,674,727,1294,1491,1592,1763,2594,4656,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2025-08-10","source":"https://o-site.spb.ru/_races/25080910/250810_split.htm","local":"o-site.spb.ru/_races/25080910/250810_split.htm","date_from":"имя файла","sha256":"415ec75c18e722e6","parser":"sfr","converter":3,"software":"SFR","title":"Техника и Тактика. , 10.08.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-08-10","source":"https://o-site.spb.ru/_races/25080910/250810_split.htm","local":"o-site.spb.ru/_races/25080910/250810_split.htm","date_from":"имя файла","sha256":"415ec75c18e722e6","parser":"sfr","converter":4,"software":"SFR","title":"Техника и Тактика. , 10.08.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"D","controls":[50,31,32,34,35,36],"results":[
 {"name":"Линев Константин","year":1989,"team":"лично","bib":"102","rank":"кмс","status":"OK","place":1,"time":781,"splits":[136,265,374,469,602,690]},

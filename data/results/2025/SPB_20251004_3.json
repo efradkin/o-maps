@@ -6,7 +6,7 @@
 "endDate":"2025-10-06",
 "name":"Невский спринт",
 "split":[
-{"date":"2025-10-04","source":"https://o-site.spb.ru/_races/251007_NS/251004_split.htm","local":"reskeep.ru/event/download/results-file_id-801.html","date_from":"имя файла","sha256":"18b03bcabafb43fd","parser":"sfr","converter":3,"software":"SFR","title":"Невский спринт. Спринт, 04.10.2025. Промежуточные времена",
+{"date":"2025-10-04","source":"https://o-site.spb.ru/_races/251007_NS/251004_split.htm","local":"reskeep.ru/event/download/results-file_id-801.html","date_from":"имя файла","sha256":"18b03bcabafb43fd","parser":"sfr","converter":4,"software":"SFR","title":"Невский спринт. Спринт, 04.10.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж14М","controls":[33,71,75,82,83,92,70,67,81,57,63,80,62,45,73,94,38,100],"results":[
 {"name":"Сорокина Меланья","bib":"261","status":"OK","place":1,"time":687,"splits":[81,106,147,164,191,238,293,312,365,403,440,477,543,562,590,614,650,670]},
@@ -1524,7 +1524,7 @@
 {"name":"Маширова Альмира","team":"Московская область","bib":"1224","status":"MP","splits":[165,285,436,523,711,885,952,1156,1384,1432,null,1926,2496,null,null,null,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2025-10-05","source":"https://o-site.spb.ru/_races/251007_NS/251005_split.htm","local":"reskeep.ru/event/download/results-file_id-802.html","date_from":"имя файла","sha256":"a9486bede9f9b8c9","parser":"sfr","converter":3,"software":"SFR","title":"Невский спринт. Гандикап, 05.10.2025. Промежуточные времена",
+{"date":"2025-10-05","source":"https://o-site.spb.ru/_races/251007_NS/251005_split.htm","local":"reskeep.ru/event/download/results-file_id-802.html","date_from":"имя файла","sha256":"a9486bede9f9b8c9","parser":"sfr","converter":4,"software":"SFR","title":"Невский спринт. Гандикап, 05.10.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж14М","results":[
 {"name":"Сорокина Меланья","team":"00_Россия-2","bib":"261","status":"OK","place":1,"time":1268,"punches":[[45,133],[40,193],[47,293],[45,393],[38,434],[47,497],[51,646],[50,686],[52,779],[51,846],[53,888],[52,932],[41,1055],[42,1126],[43,1197],[100,1230]]},

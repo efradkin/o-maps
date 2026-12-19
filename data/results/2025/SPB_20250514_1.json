@@ -5,7 +5,7 @@
 "date":"2025-05-14",
 "name":"ЦФК АБС",
 "split":[
-{"date":"2025-05-14","local":"orgeo.ru/43879/1_2025-05-14.json","date_from":"orgeo","sha256":"cb38ae17d8476ca7","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-05-14","local":"orgeo.ru/43879/1_2025-05-14.json","date_from":"orgeo","sha256":"cb38ae17d8476ca7","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж12","controls":[36,37,39,40,47,41,49,47,43,44,47,45,32,31,33,100],"results":[
 {"name":"ТИХОМИРОВА ЕЛИЗАВЕТА","team":"ЦФКиЗ","bib":"156","status":"OK","place":1,"time":817,"splits":[67,144,199,227,316,397,444,477,529,556,581,634,682,752,781,809]},
@@ -109,126 +109,6 @@
 ]},
 {"name":"М20","controls":[46,48,39,40,48,41,42,48,38,36,50,37,38,50,34,33,31,32,43,44,45,32,100],"results":[
 {"name":"КУЗНЕЦОВ МИХАИЛ","team":"ЦФКиЗ","bib":"103","status":"OK","place":1,"time":742,"splits":[34,87,139,163,202,223,244,260,310,347,377,416,440,494,523,542,560,613,642,660,678,711,735]},
-{"name":"БЕРДОНОСОВ ЕГОР","team":"ЦФКиЗ","bib":"102","status":"DNS"},
-{"name":"МАЛЬШИНОВ ЯРОСЛАВ","team":"ЦФКиЗ","bib":"104","status":"DNS"}
-]},
-{"name":"Ж10","results":[
-{"name":"КОРОБКОВА КСЕНИЯ","team":"ЦФКиЗ","bib":"184","status":"DNS"},
-{"name":"ОМЕЛЬЧЕНКО ВИКТОРИЯ","team":"ЦФКиЗ","bib":"172","status":"DNS"}
-]},
-{"name":"Ж18","results":[
-{"name":"СМИРНОВА ВИКТОРИЯ","team":"ЦФКиЗ","bib":"107","status":"DNS"}
-]},
-{"name":"Ж20","results":[
-{"name":"АЛЕКСЕЕВА ОЛЬГА","team":"ЦФКиЗ","bib":"101","status":"DNS"}
-]}
-]}
-],
-"res":[
-{"date":"2025-05-14","local":"orgeo.ru/43879/1_2025-05-14.json","date_from":"orgeo","sha256":"cb38ae17d8476ca7","parser":"orgeo","converter":2,"software":"Orgeo",
-"classes":[
-{"name":"Ж12","results":[
-{"name":"ТИХОМИРОВА ЕЛИЗАВЕТА","team":"ЦФКиЗ","bib":"156","status":"OK","place":1,"time":817},
-{"name":"ЕГОРОВА ЛАДА","team":"ЦФКиЗ","bib":"160","status":"OK","place":2,"time":1095},
-{"name":"СНЯТКОВА МАРИЯ","team":"ЦФКиЗ","bib":"155","status":"OK","place":3,"time":1130},
-{"name":"КУЗНЕЦОВА КСЕНИЯ","team":"ЦФКиЗ","bib":"149","status":"OK","place":4,"time":1242},
-{"name":"БАКАТОВИЧ АЛИСА","team":"ЦФКиЗ","bib":"143","status":"OK","place":5,"time":1357}
-]},
-{"name":"Ж14","results":[
-{"name":"РЕВЗИНА ТАТЬЯНА","team":"ЦФКиЗ","bib":"140","status":"OK","place":1,"time":1043},
-{"name":"ТУРЫБРИНА МАРИЯ","team":"ЦФКиЗ","bib":"125","status":"OK","place":2,"time":1116},
-{"name":"БРЕДИХИНА АЛЕКСАНДРА","team":"ЦФКиЗ","bib":"119","status":"OK","place":3,"time":1152},
-{"name":"СНЯТКОВА АЛЕКСАНДРА","team":"ЦФКиЗ","bib":"123","status":"OK","place":4,"time":1220},
-{"name":"КИПРУШИНА ЕКАТЕРИНА","team":"ЦФКиЗ","bib":"133","status":"DNS"},
-{"name":"МАКСИМКИНА ДИАНА","team":"ЦФКиЗ","bib":"136","status":"DNS"},
-{"name":"МИХАЙЛОВА ИРЕНА","team":"ЦФКиЗ","bib":"137","status":"DNS"},
-{"name":"РЯПОСОВА ДАРЬЯ","team":"ЦФКиЗ","bib":"141","status":"DNS"},
-{"name":"ТУРНЯК ВАРВАРА","team":"ЦФКиЗ","bib":"124","status":"DNS"}
-]},
-{"name":"Ж16","results":[
-{"name":"ЛАТЫШЕВА ВАРВАРА","team":"ЦФКиЗ","bib":"116","status":"OK","place":1,"time":987},
-{"name":"КРАЧНАКОВА ПОЛИНА","team":"ЦФКиЗ","bib":"115","status":"DNS"}
-]},
-{"name":"М10","results":[
-{"name":"ЛОСЕВ ГЕОРГИЙ","team":"ЦФКиЗ","bib":"171","status":"OK","place":1,"time":456},
-{"name":"ПОКЛОНСКИЙ МАТВЕЙ","team":"ЦФКиЗ","bib":"173","status":"OK","place":2,"time":475},
-{"name":"ТЕРЕШИН ЯРОСЛАВ","team":"ЦФКиЗ","bib":"178","status":"OK","place":2,"time":475},
-{"name":"КОРОБКОВ МАРАТ","team":"ЦФКиЗ","bib":"169","status":"OK","place":4,"time":483},
-{"name":"ЛЕВИЧЕВ ВЛАДИМИР","team":"ЦФКиЗ","bib":"181","status":"OK","place":5,"time":578},
-{"name":"ТИХОМИРОВ ГЕОРГИЙ","team":"ЦФКиЗ","bib":"179","status":"OK","place":6,"time":594},
-{"name":"САЗЫКИН ЭДВАРД","team":"ЦФКиЗ","bib":"176","status":"OK","place":7,"time":624},
-{"name":"СТРЕЛКОВ АЛЕКСАНДР","team":"ЦФКиЗ","bib":"177","status":"OK","place":8,"time":648},
-{"name":"САЗЫКИН САВЕЛИЙ","team":"ЦФКиЗ","bib":"175","status":"OK","place":9,"time":690},
-{"name":"Попов Леонид","team":"ЦФКиЗ","bib":"186","status":"OK","place":10,"time":816},
-{"name":"ПЕРЕПЁЛКИН НИКОЛАЙ","team":"ЦФКиЗ","bib":"182","status":"OK","place":11,"time":853},
-{"name":"ПУШКАРЕВ ИВАН","team":"ЦФКиЗ","bib":"174","status":"OK","place":12,"time":884},
-{"name":"ГЛУШКОВСКИЙ БУЛАТ","team":"ЦФКиЗ","bib":"168","status":"OK","place":13,"time":1091},
-{"name":"АЛЦЫБЕЕВ МАКСИМ","team":"ЦФКиЗ","bib":"180","status":"DNS"},
-{"name":"КРАСНОПЕЕВ СТЕПАН","team":"ЦФКиЗ","bib":"170","status":"DNS"},
-{"name":"ШАВЛОВСКИЙ ЯРОСЛАВ","team":"ЦФКиЗ","bib":"183","status":"DNS"}
-]},
-{"name":"М12","results":[
-{"name":"НЕМТИНОВ ВЛАДИМИР","team":"ЦФКиЗ","bib":"153","status":"OK","place":1,"time":888},
-{"name":"АНТОНОВ ЮРИЙ","team":"ЦФКиЗ","bib":"158","status":"OK","place":2,"time":961},
-{"name":"ЛИТВИНОВ АЛЕКСАНДР","team":"ЦФКиЗ","bib":"163","status":"OK","place":3,"time":1092},
-{"name":"КРАСНОПЕЕВ КИРИЛЛ","team":"ЦФКиЗ","bib":"148","status":"OK","place":4,"time":1131},
-{"name":"МАЛЕЕВ ЗАХАР","team":"ЦФКиЗ","bib":"164","status":"OK","place":5,"time":1151},
-{"name":"МИТИН МИХАИЛ","team":"ЦФКиЗ","bib":"152","status":"OK","place":6,"time":1244},
-{"name":"ЛИПИН СЕМЕН","team":"ЦФКиЗ","bib":"150","status":"OK","place":7,"time":1275},
-{"name":"Израелев Лев","team":"ЦФКиЗ","bib":"187","status":"OK","place":8,"time":1282},
-{"name":"ВЕСЕЛКОВ РОМАН","team":"ЦФКиЗ","bib":"145","status":"OK","place":9,"time":1338},
-{"name":"Алексеев Лев","team":"ЦФКиЗ","bib":"185","status":"OK","place":10,"time":1340},
-{"name":"ТУРЫБРИН МАКСИМ","team":"ЦФКиЗ","bib":"166","status":"OK","place":11,"time":1646},
-{"name":"ЧЕБОТАРЕВ ФЕЛИКС","team":"ЦФКиЗ","bib":"167","status":"OK","place":12,"time":1750},
-{"name":"АЛИФИРЕНКО ВЛАДИМИР","team":"ЦФКиЗ","bib":"157","status":"OK","place":13,"time":1823},
-{"name":"ЕФИМЕНКО МАКАР","team":"ЦФКиЗ","bib":"161","status":"OK","place":14,"time":2054},
-{"name":"ЛИДЖИГОРЯЕВ АЛЕКСАНДР","team":"ЦФКиЗ","bib":"162","status":"OK","place":15,"time":2119},
-{"name":"СМИРНОВ ЛЕОНИД","team":"ЦФКиЗ","bib":"154","status":"OK","place":16,"time":2205},
-{"name":"БОЛЬШАКОВ АЛЕКСАНДР","team":"ЦФКиЗ","bib":"144","status":"MP"},
-{"name":"ДРЕНИН ЛЕВ","team":"ЦФКиЗ","bib":"146","status":"DNS"},
-{"name":"ДУБЕНСКИЙ МИХАИЛ","team":"ЦФКиЗ","bib":"159","status":"DNS"},
-{"name":"КАЛИНКИН НИКОЛАЙ","team":"ЦФКиЗ","bib":"147","status":"DNS"},
-{"name":"МАСЛОВ МИХАИЛ","team":"ЦФКиЗ","bib":"151","status":"DNS"},
-{"name":"Маслов Михаил","team":"ЦФКиЗ","bib":"191","status":"MP"},
-{"name":"ПРИВАЛОВ ВЛАДИМИР","team":"ЦФКиЗ","bib":"165","status":"DNS"}
-]},
-{"name":"М14","results":[
-{"name":"ЕГОРОВ ЯРОСЛАВ","team":"ЦФКиЗ","bib":"120","status":"OK","place":1,"time":830},
-{"name":"КОРОТКИЙ ЯРОСЛАВ","team":"ЦФКиЗ","bib":"134","status":"OK","place":2,"time":985},
-{"name":"КУСКОВ ДМИТРИЙ","team":"ЦФКиЗ","bib":"121","status":"OK","place":3,"time":1240},
-{"name":"АЛЕКСЕЕВ ЮРИЙ","team":"ЦФКиЗ","bib":"127","status":"OK","place":4,"time":1241},
-{"name":"Крачноков Николай","team":"ЦФКиЗ","bib":"190","status":"OK","place":5,"time":1312},
-{"name":"ГОЛОСОВ ФЕДОР","team":"ЦФКиЗ","bib":"132","status":"OK","place":6,"time":1428},
-{"name":"ОЛЕЙНИКОВ ТИМОФЕЙ","team":"ЦФКиЗ","bib":"139","status":"OK","place":7,"time":1733},
-{"name":"БАННИКОВ АРТЕМ","team":"ЦФКиЗ","bib":"128","status":"DNS"},
-{"name":"ВАРЛАШКИН АЛЕКСАНДР","team":"ЦФКиЗ","bib":"129","status":"DNS"},
-{"name":"ВЭЙСМАН ЯРОСЛАВ","team":"ЦФКиЗ","bib":"130","status":"MP"},
-{"name":"ГЛАДЫШЕВ МИРОН","team":"ЦФКиЗ","bib":"131","status":"DNS"},
-{"name":"КРАЧНАКОВ НИКОЛАЙ","team":"ЦФКиЗ","bib":"135","status":"MP"},
-{"name":"МАЛЕЕВ САВЕЛИЙ","team":"ЦФКиЗ","bib":"122","status":"DNS"},
-{"name":"НАРЫШКИН ВЛАДИСЛАВ","team":"ЦФКиЗ","bib":"138","status":"MP"},
-{"name":"ЧЕКМАРЕВ АНДРЕЙ","team":"ЦФКиЗ","bib":"126","status":"DNS"},
-{"name":"ШЕХТЕЛЬ АРТУР","team":"ЦФКиЗ","bib":"142","status":"DNS"}
-]},
-{"name":"М16","results":[
-{"name":"АЛЕКСЕЕВ РОМАН","team":"ЦФКиЗ","bib":"113","status":"OK","place":1,"time":799},
-{"name":"ЧЕРВОТКИН ИЛЬЯ","team":"ЦФКиЗ","bib":"118","status":"OK","place":2,"time":815},
-{"name":"СОКОЛОВ АНДРЕЙ","team":"ЦФКиЗ","bib":"111","status":"OK","place":3,"time":875},
-{"name":"ЦИБИЗОВ ЮРИЙ","team":"ЦФКиЗ","bib":"117","status":"OK","place":4,"time":972},
-{"name":"ПАРШАКОВ РОСТИСЛАВ","team":"ЦФКиЗ","bib":"110","status":"OK","place":5,"time":1084},
-{"name":"БАКАТОВИЧ АЛЕКСАНДР","team":"ЦФКиЗ","bib":"109","status":"OK","place":6,"time":1090},
-{"name":"ГЕТЬМАН ДМИТРИЙ","team":"ЦФКиЗ","bib":"114","status":"OK","place":7,"time":1192},
-{"name":"СОРОКИН НИКИТА","team":"ЦФКиЗ","bib":"112","status":"DNS"}
-]},
-{"name":"М18","results":[
-{"name":"Егоров Ярослав","team":"ЦФКиЗ","bib":"189","status":"OK","place":1,"time":882},
-{"name":"ТУРКИН ЕВГЕНИЙ","team":"ЦФКиЗ","bib":"108","status":"OK","place":2,"time":894},
-{"name":"АРЕФЬЕВ АРСЕНИЙ","team":"ЦФКиЗ","bib":"105","status":"DNS"},
-{"name":"Вейсман Ярослав","team":"ЦФКиЗ","bib":"188","status":"MP"},
-{"name":"ГРУДИНКИН АЛЕКСАНДР","team":"ЦФКиЗ","bib":"106","status":"DNS"}
-]},
-{"name":"М20","results":[
-{"name":"КУЗНЕЦОВ МИХАИЛ","team":"ЦФКиЗ","bib":"103","status":"OK","place":1,"time":742},
 {"name":"БЕРДОНОСОВ ЕГОР","team":"ЦФКиЗ","bib":"102","status":"DNS"},
 {"name":"МАЛЬШИНОВ ЯРОСЛАВ","team":"ЦФКиЗ","bib":"104","status":"DNS"}
 ]},

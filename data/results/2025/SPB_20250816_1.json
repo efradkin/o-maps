@@ -5,7 +5,7 @@
 "date":"2025-08-16",
 "name":"HARD ROGAINE | SWAMP",
 "split":[
-{"date":"2025-08-16","source":"https://hardrogaine.ru/2025/HR_Swamp_splits.htm","local":"hardrogaine.ru/2025/HR_Swamp_splits.htm","date_from":"запись","sha256":"470b66eecff2845d","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE | SWAMP. , . Протокол результатов (промежуточные времена).",
+{"date":"2025-08-16","source":"https://hardrogaine.ru/2025/HR_Swamp_splits.htm","local":"hardrogaine.ru/2025/HR_Swamp_splits.htm","date_from":"запись","sha256":"470b66eecff2845d","parser":"sfr","converter":4,"software":"SFR","title":"HARD ROGAINE | SWAMP. , . Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"2Ж бег","results":[
 {"name":"Шумкина Мария","year":1992,"team":"Dикие","bib":"69","status":"OK","place":1,"time":7462,"points":149,"penalty":5,"punches":[[22,97],[24,326],[58,610],[50,955],[78,1321],[41,1548],[48,1798],[88,2065],[68,2280],[47,2450],[49,2660],[46,2898],[82,3123],[86,3313],[71,3571],[63,3784],[35,3997],[23,4174],[36,4370],[64,4582],[55,4739],[84,4943],[54,5147],[65,5397],[75,5581],[76,5818],[32,6089],[62,6359],[53,6550],[45,6790]]},
@@ -141,7 +141,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-08-16","source":"https://hardrogaine.ru/2025/HR_Swamp_results.htm","local":"hardrogaine.ru/2025/HR_Swamp_results.htm","date_from":"запись","sha256":"db63a5123775e968","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE | SWAMP. , . Протокол результатов.",
+{"date":"2025-08-16","source":"https://hardrogaine.ru/2025/HR_Swamp_results.htm","local":"hardrogaine.ru/2025/HR_Swamp_results.htm","date_from":"запись","sha256":"db63a5123775e968","parser":"sfr","converter":4,"software":"SFR","title":"HARD ROGAINE | SWAMP. , . Протокол результатов.",
 "classes":[
 {"name":"2Ж бег","results":[
 {"name":"Шумкина Мария","year":1992,"team":"Dикие","bib":"69","status":"OK","place":1,"time":7462,"points":149,"penalty":5},

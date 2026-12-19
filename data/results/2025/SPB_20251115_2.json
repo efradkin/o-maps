@@ -5,7 +5,7 @@
 "date":"2025-11-15",
 "name":"Длительная серия, осень №3",
 "split":[
-{"date":"2025-11-15","source":"https://reskeep.ru/event/download/results-file?id=818","local":"reskeep.ru/event/download/results-file_id-818.html","date_from":"запись","sha256":"cd480fd271523b4a","parser":"sfr","converter":3,"software":"SFR","title":"Dлительная серия осень - этап 3. Кросс - классика (0830021811Я), 15.11.2025. Промежуточные времена",
+{"date":"2025-11-15","source":"https://reskeep.ru/event/download/results-file?id=818","local":"reskeep.ru/event/download/results-file_id-818.html","date_from":"запись","sha256":"cd480fd271523b4a","parser":"sfr","converter":4,"software":"SFR","title":"Dлительная серия осень - этап 3. Кросс - классика (0830021811Я), 15.11.2025. Промежуточные времена",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,100],"results":[
 {"name":"Новиков Никита","team":"0","bib":"413","status":"OK","place":1,"time":1914,"splits":[134,240,476,596,683,872,1083,1132,1201,1476,1606,1843,1897]},

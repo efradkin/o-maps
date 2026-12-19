@@ -6,7 +6,7 @@
 "endDate":"2025-04-20",
 "name":"Сосновоборские дюны",
 "split":[
-{"date":"2025-04-19","source":"https://o-site.spb.ru/_races/250420_SD/250419_split.htm","local":"reskeep.ru/event/download/results-file_id-686.html","date_from":"имя файла","sha256":"987b7ecd4041c201","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны. Кросс - классика (0830021811Я), 19.04.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-04-19","source":"https://o-site.spb.ru/_races/250420_SD/250419_split.htm","local":"reskeep.ru/event/download/results-file_id-686.html","date_from":"имя файла","sha256":"987b7ecd4041c201","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские Дюны. Кросс - классика (0830021811Я), 19.04.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[40,65,52,75,80,57,100],"results":[
 {"name":"ВЕРНИЧЕСКО Егор","bib":"2230","status":"OK","place":1,"time":686,"splits":[185,252,343,427,508,617,676]},
@@ -919,7 +919,7 @@
 {"name":"ХМЫРОВА Екатерина","bib":"2437","status":"MP","splits":[272,596,1013,1307,1775,2052,null,2461,2890,3124,3311,3578,4069,4420,4746,5311,6140,6429,6597,6790]}
 ]}
 ]},
-{"date":"2025-04-20","source":"https://o-site.spb.ru/_races/250420_SD/250420_split.htm","local":"reskeep.ru/event/download/results-file_id-683.html","date_from":"имя файла","sha256":"27172692f5e4920a","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские Дюны. Кросс - спринт (0830011811Я), 20.04.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-04-20","source":"https://o-site.spb.ru/_races/250420_SD/250420_split.htm","local":"reskeep.ru/event/download/results-file_id-683.html","date_from":"имя файла","sha256":"27172692f5e4920a","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские Дюны. Кросс - спринт (0830011811Я), 20.04.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[74,62,54,41,72,44,57,64,100],"results":[
 {"name":"ЯКОВЛЕВА Софья","team":"Сосновый Бор Малахит","bib":"2132","status":"OK","place":1,"time":937,"splits":[52,144,250,403,513,660,865,906,924]},

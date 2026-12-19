@@ -5,7 +5,7 @@
 "date":"2025-11-29",
 "name":"Токсовская классика",
 "split":[
-{"date":"2025-11-29","source":"https://o-site.spb.ru/_races/251129_bn/251129_res.htm","local":"reskeep.ru/event/download/results-file_id-824.html","date_from":"запись","sha256":"5950bbfb5accfca0","parser":"sfr","converter":3,"software":"SFR","title":". , . Промежуточные времена",
+{"date":"2025-11-29","source":"https://o-site.spb.ru/_races/251129_bn/251129_res.htm","local":"reskeep.ru/event/download/results-file_id-824.html","date_from":"запись","sha256":"5950bbfb5accfca0","parser":"sfr","converter":4,"software":"SFR","title":". , . Промежуточные времена",
 "classes":[
 {"name":"МА","controls":[46,34,49,48,32,35,36,37,41,39,38,40,32,50,43,33,42,31,45],"results":[
 {"name":"Егоров Владислав","year":2008,"team":"Санкт-Петербург лично, р-н Пушкинский","bib":"120","rank":"кмс","status":"OK","place":1,"time":2512,"splits":[107,182,328,439,487,603,983,1091,1350,1476,1536,1685,1814,1918,2020,2107,2184,2344,2438]},

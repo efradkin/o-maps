@@ -6,7 +6,7 @@
 "endDate":"2025-07-06",
 "name":"Мичуринский рогейн + ориентирование",
 "split":[
-{"date":"2025-07-05","source":"https://o-site.spb.ru/_races/250705_bn/250705_res.htm","local":"o-site.spb.ru/_races/250705_bn/250705_res.htm","date_from":"имя файла","sha256":"065e102c9b2cd607","parser":"sfr","converter":3,"software":"SFR","title":"Мичуринская средняя. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2025-07-05","source":"https://o-site.spb.ru/_races/250705_bn/250705_res.htm","local":"o-site.spb.ru/_races/250705_bn/250705_res.htm","date_from":"имя файла","sha256":"065e102c9b2cd607","parser":"sfr","converter":4,"software":"SFR","title":"Мичуринская средняя. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[31,15,21,12,23,14,36,53,48,62,47,61,35,25,54,20,16,11],"results":[
 {"name":"Евсюков Сергей","year":1983,"team":"Академия PRO","bib":"144","rank":"1р","status":"OK","place":1,"time":3313,"splits":[61,190,331,462,638,867,1008,1085,1270,1360,1493,1721,1900,2440,2668,2953,3076,3180]},
@@ -191,7 +191,7 @@
 {"name":"Шлома Анастасия","year":2014,"team":"NORD WEST-СДЮШ ОР№2","bib":"248","rank":"1ю","status":"MP","splits":[138,550,815,null,null]}
 ]}
 ]},
-{"date":"2025-07-06","source":"https://o-site.spb.ru/_races/250705_bn/250706_res.htm","local":"o-site.spb.ru/_races/250705_bn/250706_res.htm","date_from":"имя файла","sha256":"35c8502711b9414b","parser":"sfr","converter":3,"software":"SFR","title":"Мичуринская средняя. , 06.07.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-07-06","source":"https://o-site.spb.ru/_races/250705_bn/250706_res.htm","local":"o-site.spb.ru/_races/250705_bn/250706_res.htm","date_from":"имя файла","sha256":"35c8502711b9414b","parser":"sfr","converter":4,"software":"SFR","title":"Мичуринская средняя. , 06.07.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ориент, ЖD","controls":[14,21,15,16,17],"results":[
 {"name":"Найдионова Ронья","year":2014,"team":"NORD WEST","bib":"204","rank":"1р","status":"OK","place":1,"time":1758,"splits":[236,446,758,876,1147]},

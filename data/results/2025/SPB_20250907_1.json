@@ -5,7 +5,7 @@
 "date":"2025-09-07",
 "name":"ЧиП ЛО",
 "split":[
-{"date":"2025-09-07","source":"https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_split.htm","local":"o-site.spb.ru/_races/lo_kirovsk_2025/250907_split.htm","date_from":"запись","sha256":"087289e864eebfed","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство ЛО. Кросс - спринт - общий старт (0830091811Я), 07.09.2025. Промежуточные времена",
+{"date":"2025-09-07","source":"https://o-site.spb.ru/_races/lo_kirovsk_2025/250907_split.htm","local":"o-site.spb.ru/_races/lo_kirovsk_2025/250907_split.htm","date_from":"запись","sha256":"087289e864eebfed","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство ЛО. Кросс - спринт - общий старт (0830091811Я), 07.09.2025. Промежуточные времена",
 "classes":[
 {"name":"МЭ","results":[
 {"name":"Емельянов Александр","year":2006,"team":"ЛеСПБ","bib":"110","status":"OK","place":1,"time":959,"punches":[[39,85],[33,158],[40,188],[41,209],[42,245],[43,285],[44,370],[45,399],[46,445],[100,482],[31,555],[32,640],[33,698],[34,743],[35,792],[36,831],[37,870],[38,924],[100,950]]},

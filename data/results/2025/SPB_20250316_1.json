@@ -5,7 +5,7 @@
 "date":"2025-03-16",
 "name":"Колтушская средняя",
 "split":[
-{"date":"2025-03-16","source":"https://o-site.spb.ru/_races/250316/250316_res.htm","local":"reskeep.ru/event/download/results-file_id-684.html","date_from":"запись","sha256":"9c76dee15b54b9de","parser":"sfr","converter":3,"software":"SFR","title":"Колтушская классика. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2025-03-16","source":"https://o-site.spb.ru/_races/250316/250316_res.htm","local":"reskeep.ru/event/download/results-file_id-684.html","date_from":"запись","sha256":"9c76dee15b54b9de","parser":"sfr","converter":4,"software":"SFR","title":"Колтушская классика. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,42,41,43,45,44,46,47,48,52,53,49,50,51],"results":[
 {"name":"Попов Игорь","year":1992,"team":"ROCKET","bib":"257","rank":"мс","status":"OK","place":1,"time":2500,"splits":[58,132,226,319,422,516,648,758,849,931,1132,1236,1285,1338,1427,1655,1798,1900,2065,2199,2260,2354,2468]},

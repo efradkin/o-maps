@@ -5,7 +5,7 @@
 "date":"2025-04-06",
 "name":"Физкультурное мероприятие по спортивному ориентированию",
 "split":[
-{"date":"2025-04-06","local":"orgeo.ru/42435/1_2025-04-06.json","date_from":"orgeo","sha256":"ba8f3a59b25a4fd6","parser":"orgeo","converter":2,"software":"Orgeo",
+{"date":"2025-04-06","local":"orgeo.ru/42435/1_2025-04-06.json","date_from":"orgeo","sha256":"ba8f3a59b25a4fd6","parser":"orgeo","converter":3,"software":"Orgeo",
 "classes":[
 {"name":"Ж14","controls":[34,50,44,39,33,40,31,32,46,45,53,35,100],"results":[
 {"name":"Кононова Варвара","team":"СШОР БАЛТИЙСКИЙ БЕРЕГ","bib":"103","status":"OK","place":1,"time":609,"splits":[54,114,169,205,262,286,315,370,404,450,536,564,596]},

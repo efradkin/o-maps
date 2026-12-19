@@ -5,7 +5,7 @@
 "date":"2025-10-26",
 "name":"Чемпионат СПб среди ВУЗов",
 "split":[
-{"date":"2025-10-26","source":"https://o-site.spb.ru/_races/251026_St/251026_split_student.htm","local":"reskeep.ru/event/download/results-file_id-814.html","date_from":"запись","sha256":"f0ab22dcbcd4b5a1","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат СПб среди ВУЗов . Кросс - классика (0830021811Я), 26.10.2025. Промежуточные времена",
+{"date":"2025-10-26","source":"https://o-site.spb.ru/_races/251026_St/251026_split_student.htm","local":"reskeep.ru/event/download/results-file_id-814.html","date_from":"запись","sha256":"f0ab22dcbcd4b5a1","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат СПб среди ВУЗов . Кросс - классика (0830021811Я), 26.10.2025. Промежуточные времена",
 "classes":[
 {"name":"ЖЕНЩИНЫ","controls":[41,47,51,52,53,60,61,54,77,55,56,58,73,78,100],"results":[
 {"name":"БАРАЕВА ЕЛИЗАВЕТА","team":"СПБГЭТУ (ЛЭТИ)","bib":"1065","status":"OK","place":1,"time":2252,"splits":[102,301,425,729,848,938,1124,1378,1474,1634,1722,1866,2021,2113,2213]},

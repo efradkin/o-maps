@@ -5,7 +5,7 @@
 "date":"2025-09-14",
 "name":"ЧиП СПб",
 "split":[
-{"date":"2025-09-14","source":"https://o-site.spb.ru/_races/250914_ch/250914_split.htm","local":"reskeep.ru/event/download/results-file_id-796.html","date_from":"запись","sha256":"9962abdd908775b1","parser":"sfr","converter":3,"software":"SFR","title":"ЧиП СПб. Кросс - лонг (0830031811Я), 14.09.2025. Промежуточные времена",
+{"date":"2025-09-14","source":"https://o-site.spb.ru/_races/250914_ch/250914_split.htm","local":"reskeep.ru/event/download/results-file_id-796.html","date_from":"запись","sha256":"9962abdd908775b1","parser":"sfr","converter":4,"software":"SFR","title":"ЧиП СПб. Кросс - лонг (0830031811Я), 14.09.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[75,81,79,80,77,100],"results":[
 {"name":"КУПРИЕНКО Юлия","team":"DELTA","bib":"1010","status":"OK","place":1,"time":868,"splits":[156,274,428,519,712,837]},

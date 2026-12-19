@@ -5,7 +5,7 @@
 "date":"2025-06-28",
 "name":"HARD ROGAINE | Ladoga",
 "split":[
-{"date":"2025-06-28","source":"https://o-site.spb.ru/_races/250628r/HR_Ladoga_2025_splits.htm","local":"o-site.spb.ru/_races/250628r/HR_Ladoga_2025_splits.htm","date_from":"запись","sha256":"4d48a1436e80184b","parser":"sfr","converter":3,"software":"SFR","title":"HARD ROGAINE | LADOGA 2025. 28.06.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-06-28","source":"https://o-site.spb.ru/_races/250628r/HR_Ladoga_2025_splits.htm","local":"o-site.spb.ru/_races/250628r/HR_Ladoga_2025_splits.htm","date_from":"запись","sha256":"4d48a1436e80184b","parser":"sfr","converter":4,"software":"SFR","title":"HARD ROGAINE | LADOGA 2025. 28.06.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"4М-SUP","results":[
 {"name":"Бречко Андрей","team":"лично","bib":"113","status":"OK","place":1,"time":12757,"points":31,"punches":[[35,2757],[51,3580],[41,4599],[49,5470],[55,6550],[33,9482],[31,10495],[21,11663],[20,12175]]},

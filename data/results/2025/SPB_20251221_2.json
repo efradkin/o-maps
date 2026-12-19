@@ -5,7 +5,7 @@
 "date":"2025-12-21",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2025-12-21","source":"https://o-site.spb.ru/_races/2512321/SPLIT.htm","local":"reskeep.ru/event/download/results-file_id-834.html","date_from":"запись","sha256":"1dadd5959e833517","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. Кросс - классика (0830021811Я), 21.12.2025. Промежуточные времена",
+{"date":"2025-12-21","source":"https://o-site.spb.ru/_races/2512321/SPLIT.htm","local":"reskeep.ru/event/download/results-file_id-834.html","date_from":"запись","sha256":"1dadd5959e833517","parser":"sfr","converter":4,"software":"SFR","title":"Приз Деда Мороза. Кросс - классика (0830021811Я), 21.12.2025. Промежуточные времена",
 "classes":[
 {"name":"ДТР","controls":[31,32,33,71,42,43,36,100],"results":[
 {"name":"Сопелкин Иннокентий","bib":"485","status":"OK","place":1,"time":885,"splits":[189,285,379,487,588,692,770,863]},

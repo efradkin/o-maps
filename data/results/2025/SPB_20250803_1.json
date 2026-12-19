@@ -5,7 +5,7 @@
 "date":"2025-08-03",
 "name":"Кубок Белых Ночей №17",
 "split":[
-{"date":"2025-08-03","source":"https://reskeep.ru/event/download/results-file?id=715","local":"reskeep.ru/event/download/results-file_id-715.html","date_from":"запись","sha256":"f9b9707b11db16f9","parser":"sfr","converter":3,"software":"SFR","title":"Кубок белых ночей 17 этап. , . Протокол результатов (промежуточные времена).",
+{"date":"2025-08-03","source":"https://reskeep.ru/event/download/results-file?id=715","local":"reskeep.ru/event/download/results-file_id-715.html","date_from":"запись","sha256":"f9b9707b11db16f9","parser":"sfr","converter":4,"software":"SFR","title":"Кубок белых ночей 17 этап. , . Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"MD","controls":[31,32,33,34,35,36,100],"results":[
 {"name":"Булатников Владимир","bib":"207","status":"OK","place":1,"time":2242,"splits":[123,593,928,1244,1630,2080,2216]},

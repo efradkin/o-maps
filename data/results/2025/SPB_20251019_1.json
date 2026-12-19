@@ -5,7 +5,7 @@
 "date":"2025-10-19",
 "name":"Памяти Зои Пятаковой",
 "split":[
-{"date":"2025-10-19","source":"https://o-site.spb.ru/_races/251019_PZVP/251019_split.htm","local":"reskeep.ru/event/download/results-file_id-808.html","date_from":"запись","sha256":"405875e6c19949b9","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования памяти Зои Викторовны Пятаковой 2025. Кросс - классика (0830021811Я), 19.10.2025. Промежуточные времена",
+{"date":"2025-10-19","source":"https://o-site.spb.ru/_races/251019_PZVP/251019_split.htm","local":"reskeep.ru/event/download/results-file_id-808.html","date_from":"запись","sha256":"405875e6c19949b9","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования памяти Зои Викторовны Пятаковой 2025. Кросс - классика (0830021811Я), 19.10.2025. Промежуточные времена",
 "classes":[
 {"name":"ДТР","controls":[55,35,34,40,52,44,51,100],"results":[
 {"name":"Кулаков Александр","year":2014,"team":"ГБУ ДЮЦ Мос.р-н Спб ЦФКС и З","bib":"1009","status":"OK","place":1,"time":1479,"splits":[287,476,590,890,1146,1307,1381,1444]},

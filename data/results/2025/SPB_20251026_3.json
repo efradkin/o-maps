@@ -5,7 +5,7 @@
 "date":"2025-10-26",
 "name":"Петербургская осень",
 "split":[
-{"date":"2025-10-26","source":"https://o-site.spb.ru/_races/251026/251026_split_osen.htm","local":"reskeep.ru/event/download/results-file_id-813.html","date_from":"запись","sha256":"a1c5f4e1169749d7","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат СПб среди ВУЗов . Кросс - классика (0830021811Я), 26.10.2025. Промежуточные времена",
+{"date":"2025-10-26","source":"https://o-site.spb.ru/_races/251026/251026_split_osen.htm","local":"reskeep.ru/event/download/results-file_id-813.html","date_from":"запись","sha256":"a1c5f4e1169749d7","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат СПб среди ВУЗов . Кросс - классика (0830021811Я), 26.10.2025. Промежуточные времена",
 "classes":[
 {"name":"Ж10","controls":[87,69,50,49,67,88,90,100],"results":[
 {"name":"БУЧАТСКАЯ КАРИНА","team":"БЕЛЫЕ НОЧИ Всеволожский Центр Ф","bib":"226","status":"OK","place":1,"time":1582,"splits":[113,180,333,450,530,929,1102,1535]},

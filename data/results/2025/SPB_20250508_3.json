@@ -5,7 +5,7 @@
 "date":"2025-05-08",
 "name":"Кубок D2RUN №1",
 "split":[
-{"date":"2025-05-08","source":"https://o-site.spb.ru/_races/250508_D2RUN_1/250508_split_D2Run.htm","local":"o-site.spb.ru/_races/250508_D2RUN_1/250508_split_D2Run.htm","date_from":"запись","sha256":"04a75ac878ab5194","parser":"sfr","converter":3,"software":"SFR","title":"Кубок D2RUN - этап 1. Эстафета 2х2, 08.05.2025. Протокол результатов (промежуточные времена).",
+{"date":"2025-05-08","source":"https://o-site.spb.ru/_races/250508_D2RUN_1/250508_split_D2Run.htm","local":"o-site.spb.ru/_races/250508_D2RUN_1/250508_split_D2Run.htm","date_from":"запись","sha256":"04a75ac878ab5194","parser":"sfr","converter":4,"software":"SFR","title":"Кубок D2RUN - этап 1. Эстафета 2х2, 08.05.2025. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","results":[
 {"name":"Авчинников Сергей","year":2004,"team":"ЛеСПБ","bib":"102.3","status":"OK","time":0,"punches":[[31,83242],[32,83427],[33,83793],[34,84591],[50,84848],[36,85301],[46,85415],[57,85499],[58,85831],[41,86058],[54,86145],[55,86326],[100,86375]],"invalid":"результат 0 с — меньше минуты; время на КП 86375 с больше результата 0 с"},
@@ -291,7 +291,7 @@
 ]}
 ],
 "res":[
-{"date":"2025-05-08","source":"https://o-site.spb.ru/_races/250508_D2RUN_1/250508_result_D2Run.htm","local":"o-site.spb.ru/_races/250508_D2RUN_1/250508_result_D2Run.htm","date_from":"запись","sha256":"cbcbcb3b73abbb1c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок D2RUN - этап 1. Эстафета 2х2, 08.05.2025. Протокол результатов.",
+{"date":"2025-05-08","source":"https://o-site.spb.ru/_races/250508_D2RUN_1/250508_result_D2Run.htm","local":"o-site.spb.ru/_races/250508_D2RUN_1/250508_result_D2Run.htm","date_from":"запись","sha256":"cbcbcb3b73abbb1c","parser":"sfr","converter":4,"software":"SFR","title":"Кубок D2RUN - этап 1. Эстафета 2х2, 08.05.2025. Протокол результатов.",
 "classes":[
 {"name":"МЭ","results":[
 {"name":"Житухин Дмитрий, Кудрявцев Николай, Житухин Дмитрий, Кудрявцев Николай","team":"NORD WEST, NORD WEST, NORD WEST, NORD WEST","bib":"101","status":"OK","place":1,"time":5669},
