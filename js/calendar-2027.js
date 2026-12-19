@@ -23,6 +23,16 @@ let events2027 = [
         endReg: '2027-01-07 23:55'
     },
     {
+        id: 'SPB_20270110_2',
+        date: '2027-01-10',
+        place: 'Орехово',
+        name: 'Зимний рогейн',
+        link: 'https://www.multsport.ru/starts/winter-rogaine-27/',
+        type: 'ROGAINE',
+        fmt: '4',
+        owner: 'MULTSPORT'
+    },
+    {
         id: 'SPB_20270116_1',
         date: '2027-01-16',
         place: 'Стеклянный',

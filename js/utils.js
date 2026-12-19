@@ -3929,7 +3929,7 @@ function buildEventType(evt, withFmt) {
                 if (isRogaine(evt)) {
                     result = 'Лыжный рогейн';
                 } else {
-                    result = 'Ориент лыж';
+                    result = 'Ski-O';
                 }
             } else if (type.includes('VELO')) {
                 result = 'Рогейн';
