@@ -6,7 +6,7 @@
 "endDate":"2015-06-14",
 "name":"Невский Азимут",
 "split":[
-{"date":"2015-06-12","source":"https://o-site.spb.ru/_races/15061215_NA/150612_split.htm","local":"o-site.spb.ru/_races/15061215_NA/150612_split.htm","date_from":"имя файла","sha256":"cfa96d37b4d48cf3","parser":"sfr","converter":3,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Спринт25, 12.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-12","source":"https://o-site.spb.ru/_races/15061215_NA/150612_split.htm","local":"o-site.spb.ru/_races/15061215_NA/150612_split.htm","date_from":"имя файла","sha256":"cfa96d37b4d48cf3","parser":"sfr","converter":4,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Спринт25, 12.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[67,65,61,41,40,63,64,38,33,34,51,49,36,35,47,42,32,100],"results":[
 {"last":"МАЛЫШЕВ","first":"ВЛАДИСЛАВ","team":"ЛИЧНО","bib":"111","status":"OK","place":1,"time":1538,"splits":[123,187,226,414,515,613,669,792,919,984,null,1081,1154,1268,1350,1379,1459,1528]},
@@ -842,7 +842,7 @@
 {"last":"НИКИТЕНКОВ","first":"АНДРЕЙ","team":"Школа № 641 (Олимпионик)","bib":"1092","status":"MP","splits":[253,null,1458,1681,null,2269,2409]}
 ]}
 ]},
-{"date":"2015-06-13","source":"https://o-site.spb.ru/_races/15061215_NA/150613_split.htm","local":"o-site.spb.ru/_races/15061215_NA/150613_split.htm","date_from":"имя файла","sha256":"3ab44cf3111d4483","parser":"sfr","converter":3,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика60, 13.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-13","source":"https://o-site.spb.ru/_races/15061215_NA/150613_split.htm","local":"o-site.spb.ru/_races/15061215_NA/150613_split.htm","date_from":"имя файла","sha256":"3ab44cf3111d4483","parser":"sfr","converter":4,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика60, 13.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[34,33,48,60,35,37,71,72,36,38,73,39,54,46,41,42,43,44,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"Эверест","bib":"130","status":"OK","place":1,"time":4488,"splits":[160,336,518,763,956,1321,1684,1863,2138,2339,2592,2785,3280,3687,3971,4111,4286,4411,4472]},
@@ -1708,7 +1708,7 @@
 {"last":"ПУСТОШКИНА","first":"ДАРЬЯ","team":"31КП-СЕСТРОРЕЦК","bib":"21111","status":"MP","splits":[374,763,null,null,null]}
 ]}
 ]},
-{"date":"2015-06-14","race":"150614_split_G","source":"https://o-site.spb.ru/_races/15061215_NA/150614_split_G.htm","local":"o-site.spb.ru/_races/15061215_NA/150614_split_G.htm","date_from":"имя файла","sha256":"eabb4b72a5b376c3","parser":"sfr","converter":3,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика40, 14.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-14","race":"150614_split_G","source":"https://o-site.spb.ru/_races/15061215_NA/150614_split_G.htm","local":"o-site.spb.ru/_races/15061215_NA/150614_split_G.htm","date_from":"имя файла","sha256":"eabb4b72a5b376c3","parser":"sfr","converter":4,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика40, 14.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[85,84,31,52,53,54,56,59,61,63,65,69,71,90,92,91,74,75,76,78,79,80,81,83,47,88,50,100],"results":[
 {"last":"МАЛЫШЕВ","first":"ВЛАДИСЛАВ","team":"ЛИЧНО","bib":"111","status":"OK","place":1,"time":3162,"splits":[67,120,170,247,338,586,779,1174,1233,1394,1554,1664,1791,1916,2018,2054,2110,2195,2291,2433,2519,2612,2774,2908,2987,3110,3133,3149]},
@@ -2084,7 +2084,7 @@
 {"last":"КОЛТУНОВА","first":"АНАСТАСИЯ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"832","status":"MP","splits":[150,301,null,2510,2993,3344,3543,3584,null,null,null]}
 ]}
 ]},
-{"date":"2015-06-14","race":"150614_split_Ut","source":"https://o-site.spb.ru/_races/15061215_NA/150614_split_Ut.htm","local":"o-site.spb.ru/_races/15061215_NA/150614_split_Ut.htm","date_from":"имя файла","sha256":"877a74d2ff06b534","parser":"sfr","converter":3,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика40, 14.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-14","race":"150614_split_Ut","source":"https://o-site.spb.ru/_races/15061215_NA/150614_split_Ut.htm","local":"o-site.spb.ru/_races/15061215_NA/150614_split_Ut.htm","date_from":"имя файла","sha256":"877a74d2ff06b534","parser":"sfr","converter":4,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика40, 14.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ф1","controls":[70,72,69,60,61,62,64,65,32,91,74,75,76,77,93,35,82,45,48,87,100],"results":[
 {"last":"КАБЕЕВ","first":"ИГОРЬ","team":"Новгород","bib":"31004","status":"OK","place":1,"time":4013,"splits":[153,375,491,719,767,839,1092,1169,1278,1583,1668,1810,2005,2707,2887,3402,3546,3614,3832,3928,3997]},
@@ -2608,7 +2608,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-06-12","source":"https://o-site.spb.ru/_races/15061215_NA/150612_res.htm","local":"o-site.spb.ru/_races/15061215_NA/150612_res.htm","date_from":"имя файла","sha256":"0b09441091bc0e80","parser":"sfr","converter":3,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Спринт25, 12.06.2015. Протокол результатов.",
+{"date":"2015-06-12","source":"https://o-site.spb.ru/_races/15061215_NA/150612_res.htm","local":"o-site.spb.ru/_races/15061215_NA/150612_res.htm","date_from":"имя файла","sha256":"0b09441091bc0e80","parser":"sfr","converter":4,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Спринт25, 12.06.2015. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"МАЛЫШЕВ","first":"ВЛАДИСЛАВ","year":1996,"team":"ЛИЧНО","bib":"111","rank":"мс","status":"OK","place":1,"time":1538},
@@ -3444,7 +3444,7 @@
 {"last":"НИКИТЕНКОВ","first":"АНДРЕЙ","year":2003,"team":"Школа № 641 (Олимпионик)","bib":"1092","status":"MP"}
 ]}
 ]},
-{"date":"2015-06-13","source":"https://o-site.spb.ru/_races/15061215_NA/150613_res.htm","local":"o-site.spb.ru/_races/15061215_NA/150613_res.htm","date_from":"имя файла","sha256":"a34dd70127f4ddb7","parser":"sfr","converter":3,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика60, 13.06.2015. Протокол результатов.",
+{"date":"2015-06-13","source":"https://o-site.spb.ru/_races/15061215_NA/150613_res.htm","local":"o-site.spb.ru/_races/15061215_NA/150613_res.htm","date_from":"имя файла","sha256":"a34dd70127f4ddb7","parser":"sfr","converter":4,"software":"SFR","title":"\"НЕВСКИЙ АЗИМУТ\". Классика60, 13.06.2015. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","year":1983,"team":"Эверест","bib":"130","rank":"мс","status":"OK","place":1,"time":4488},

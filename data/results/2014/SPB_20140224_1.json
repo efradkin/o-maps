@@ -5,7 +5,7 @@
 "date":"2014-02-24",
 "name":"III Зимняя Универсиада: Спортивное ориентирование",
 "split":[
-{"date":"2014-02-24","source":"https://o-site.spb.ru/_races/140224/120224_split.htm","local":"o-site.spb.ru/_races/140224/120224_split.htm","date_from":"запись","sha256":"bde8c07d0f8ea4b7","parser":"sfr","converter":3,"software":"SFR","title":"3-я ЗИМНЯЯ УНИВЕРСИАДА САНКТ-ПЕТЕРБУРГА (ориентирование). , 24.02.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-02-24","source":"https://o-site.spb.ru/_races/140224/120224_split.htm","local":"o-site.spb.ru/_races/140224/120224_split.htm","date_from":"запись","sha256":"bde8c07d0f8ea4b7","parser":"sfr","converter":4,"software":"SFR","title":"3-я ЗИМНЯЯ УНИВЕРСИАДА САНКТ-ПЕТЕРБУРГА (ориентирование). , 24.02.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мстуд","controls":[31,32,33,44,34,39,45,47,35,36,37,38,100],"results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","team":"УНИВЕРСИТЕТ","bib":"112","status":"OK","place":1,"time":1791},
@@ -109,7 +109,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-02-24","source":"https://o-site.spb.ru/_races/140224/120224_res.htm","local":"o-site.spb.ru/_races/140224/120224_res.htm","date_from":"запись","sha256":"d7df3dd013c9966d","parser":"sfr","converter":3,"software":"SFR","title":"3-я ЗИМНЯЯ УНИВЕРСИАДА САНКТ-ПЕТЕРБУРГА (ориентирование). , 24.02.2014. Протокол результатов.",
+{"date":"2014-02-24","source":"https://o-site.spb.ru/_races/140224/120224_res.htm","local":"o-site.spb.ru/_races/140224/120224_res.htm","date_from":"запись","sha256":"d7df3dd013c9966d","parser":"sfr","converter":4,"software":"SFR","title":"3-я ЗИМНЯЯ УНИВЕРСИАДА САНКТ-ПЕТЕРБУРГА (ориентирование). , 24.02.2014. Протокол результатов.",
 "classes":[
 {"name":"Мстуд","results":[
 {"last":"БОРЕВИЧ","first":"АЛЕКСАНДР","year":1992,"team":"УНИВЕРСИТЕТ","bib":"112","rank":"кмс","status":"OK","place":1,"time":1791},

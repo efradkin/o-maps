@@ -5,7 +5,7 @@
 "date":"2015-05-17",
 "name":"Российский Азимут СПб",
 "split":[
-{"date":"2015-05-17","source":"https://o-site.spb.ru/_races/150517_RA_SPb/20150517_split.htm","local":"o-site.spb.ru/_races/150517_RA_SPb/20150517_split.htm","date_from":"запись","sha256":"86808b56fd4443f0","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2015. Пискаревский парк, 17.05.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-05-17","source":"https://o-site.spb.ru/_races/150517_RA_SPb/20150517_split.htm","local":"o-site.spb.ru/_races/150517_RA_SPb/20150517_split.htm","date_from":"запись","sha256":"86808b56fd4443f0","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут - 2015. Пискаревский парк, 17.05.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"АНИКИН","first":"АЛЕКСАНДР","team":"ДДТ Калининский","bib":"2630","status":"OK","place":1,"time":979,"punches":[[31,106],[32,287],[48,388],[47,627],[49,814],[50,908],[100,945]]},

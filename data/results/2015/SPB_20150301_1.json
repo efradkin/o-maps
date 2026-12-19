@@ -5,7 +5,7 @@
 "date":"2015-03-01",
 "name":"Лыжный рогейн 100Х24",
 "res":[
-{"date":"2015-03-01","source":"http://www.100x24.ru/2015/results/100x24_20150301.htm","local":"100x24.ru/2015/results/100x24_20150301.htm","date_from":"запись","sha256":"7f09f151ed44eb5a","parser":"sfr","converter":3,"software":"SFR","title":"100*24, лыжи. Семиозерье, 01.03.2015. Протокол результатов.",
+{"date":"2015-03-01","source":"http://www.100x24.ru/2015/results/100x24_20150301.htm","local":"100x24.ru/2015/results/100x24_20150301.htm","date_from":"запись","sha256":"7f09f151ed44eb5a","parser":"sfr","converter":4,"software":"SFR","title":"100*24, лыжи. Семиозерье, 01.03.2015. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"Гусев И.","bib":"65","status":"OK","place":1,"time":15395},

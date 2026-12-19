@@ -5,7 +5,7 @@
 "date":"2015-08-16",
 "name":"Яркий Кубок 2015, 5 этап",
 "split":[
-{"date":"2015-08-16","source":"http://www.o-site.spb.ru/_races/2015CupYM/150816_split.htm","local":"o-site.spb.ru/_races/2015CupYM/150816_split.htm","date_from":"запись","sha256":"c4c7f7101f5f5f0d","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок 2015. 5 этап, 16.08.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-08-16","source":"http://www.o-site.spb.ru/_races/2015CupYM/150816_split.htm","local":"o-site.spb.ru/_races/2015CupYM/150816_split.htm","date_from":"запись","sha256":"c4c7f7101f5f5f0d","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок 2015. 5 этап, 16.08.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,100],"results":[
 {"last":"Куприенко","first":"Ульяна","team":"БелыеНочи-ВсевДЮСШ","bib":"1360","rank":"1ю","status":"OK","place":1,"time":868,"splits":[265,421,489,588,733,861]},

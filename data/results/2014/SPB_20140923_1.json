@@ -5,7 +5,7 @@
 "date":"2014-09-23",
 "name":"Ориентир-10",
 "split":[
-{"date":"2014-09-23","source":"http://o-site.spb.ru/_races/140323_OR/140923_split.htm","local":"o-site.spb.ru/_races/140323_OR/140923_split.htm","date_from":"запись","sha256":"96f4ef91927df3bb","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-10. трен.дистанция, 23.09.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-09-23","source":"http://o-site.spb.ru/_races/140323_OR/140923_split.htm","local":"o-site.spb.ru/_races/140323_OR/140923_split.htm","date_from":"запись","sha256":"96f4ef91927df3bb","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-10. трен.дистанция, 23.09.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,34,37,39,40,38,51,50,37,41,43,45,47,48,43,50,49,51,53,34,54,55],"results":[
 {"last":"КОПЕЛЕВИЧ","first":"АЛЕКСАНДР","team":"Азимут","bib":"175","status":"MP","splits":[null,970,1311,1673,1807,2077,2302,2814,2967,3430,3543,null,4851,4961,5172,null,null,null,null,null,null,null]},

@@ -5,7 +5,7 @@
 "date":"2015-06-06",
 "name":"Горный кросс-47",
 "split":[
-{"date":"2015-06-06","source":"https://o-site.spb.ru/_races/150606GK/150606R_split.htm","local":"o-site.spb.ru/_races/150606GK/150606R_split.htm","date_from":"запись","sha256":"e4ec32d0b30463fa","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-47, ЛО, п.Кузнечное, рогейн, 06.06.2015. Сплиты.",
+{"date":"2015-06-06","source":"https://o-site.spb.ru/_races/150606GK/150606R_split.htm","local":"o-site.spb.ru/_races/150606GK/150606R_split.htm","date_from":"запись","sha256":"e4ec32d0b30463fa","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-47, ЛО, п.Кузнечное, рогейн, 06.06.2015. Сплиты.",
 "classes":[
 {"name":"Ru6-M","results":[
 {"name":"КасимовИльгиз, КвасовРоман","team":"МВАА","bib":"322","status":"OK","place":1,"time":19492,"punches":[[22,2939],[29,4958],[56,7527],[40,10439],[55,11620],[35,13301],[20,14378],[21,15407],[30,17873],[26,19094]]},

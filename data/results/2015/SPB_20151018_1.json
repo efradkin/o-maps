@@ -5,7 +5,7 @@
 "date":"2015-10-18",
 "name":"Открытое пер-во СДЮСШОР Курортного района, посв.памяти З.В.Пятаковой",
 "split":[
-{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018/151018_split.htm","local":"o-site.spb.ru/_races/151018/151018_split.htm","date_from":"запись","sha256":"90d8038c873aa931","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШОР Курортного р-на памяти З.В.Пятаковой. ВЫБОР 25 мин 0830121511Я, 18.10.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018/151018_split.htm","local":"o-site.spb.ru/_races/151018/151018_split.htm","date_from":"запись","sha256":"90d8038c873aa931","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШОР Курортного р-на памяти З.В.Пятаковой. ВЫБОР 25 мин 0830121511Я, 18.10.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М8","results":[
 {"last":"ЛАУРИЛЛО","first":"ВИТЯ","team":"сестрорецк -1","bib":"71","status":"OK","place":1,"time":614,"punches":[[38,133],[39,309],[42,436],[90,603]]},
@@ -154,7 +154,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018/151018_res.htm","local":"o-site.spb.ru/_races/151018/151018_res.htm","date_from":"запись","sha256":"c0e65983879be22b","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШОР Курортного р-на памяти З.В.Пятаковой. ВЫБОР 25 мин 0830121511Я, 18.10.2015. Протокол результатов.",
+{"date":"2015-10-18","source":"https://o-site.spb.ru/_races/151018/151018_res.htm","local":"o-site.spb.ru/_races/151018/151018_res.htm","date_from":"запись","sha256":"c0e65983879be22b","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШОР Курортного р-на памяти З.В.Пятаковой. ВЫБОР 25 мин 0830121511Я, 18.10.2015. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"ЛАУРИЛЛО","first":"ВИТЯ","year":2007,"team":"сестрорецк -1","bib":"71","rank":"3ю","status":"OK","place":1,"time":614},

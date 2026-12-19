@@ -6,7 +6,7 @@
 "endDate":"2014-06-29",
 "name":"XXII Мемориал Михаила Святкина",
 "split":[
-{"date":"2014-06-27","source":"https://o-site.spb.ru/_races/14062729/140627_SPLIT.htm","local":"o-site.spb.ru/_races/14062729/140627_SPLIT.htm","date_from":"имя файла","sha256":"a3fbdc35ef0defe5","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Супер спринт, 27.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-27","source":"https://o-site.spb.ru/_races/14062729/140627_SPLIT.htm","local":"o-site.spb.ru/_races/14062729/140627_SPLIT.htm","date_from":"имя файла","sha256":"a3fbdc35ef0defe5","parser":"sfr","converter":4,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Супер спринт, 27.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,45,48,53,54],"results":[
 {"last":"ШВЕДОВ","first":"ЯРОСЛАВ","team":"Москва Ориента SKI-O","bib":"514","status":"OK","place":1,"time":526,"splits":[92,223,333,445,490]},
@@ -1209,7 +1209,7 @@
 {"last":"ГУРЦЕВ","first":"АНАТОЛИЙ","team":"МО Долгоп. Юрманова","bib":"5010","status":"OK","place":18,"time":6402,"splits":[1939,2497,2666,3027,3341,4493,5272,5467,5976,6134,6317]}
 ]}
 ]},
-{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/14062729/140628_split.htm","local":"o-site.spb.ru/_races/14062729/140628_split.htm","date_from":"имя файла","sha256":"9ccd57b38705f6eb","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Классика, полуфинал, 28.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/14062729/140628_split.htm","local":"o-site.spb.ru/_races/14062729/140628_split.htm","date_from":"имя файла","sha256":"9ccd57b38705f6eb","parser":"sfr","converter":4,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Классика, полуфинал, 28.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[60,63,84,96,98,155],"results":[
 {"last":"ТИМОХИН","first":"МАКСИМ","team":"Москва ETG","bib":"519","status":"OK","place":1,"time":856,"splits":[150,270,422,613,778,822]},
@@ -2696,7 +2696,7 @@
 {"last":"СОКОЛОВ","first":"ЮРИЙ","team":"ЛИЧНО","bib":"5057","status":"MP","splits":[250,582,719,882,982,1188,null,2217,2316,2528,2648]}
 ]}
 ]},
-{"date":"2014-06-29","source":"https://o-site.spb.ru/_races/14062729/140629_split.htm","local":"o-site.spb.ru/_races/14062729/140629_split.htm","date_from":"имя файла","sha256":"55fe32406267a0d4","parser":"sfr","converter":3,"software":"SFR","title":"XXII МЕМОРИАЛ МИХАИЛА СВЯТКИНА. ФИНАЛ, 29.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-29","source":"https://o-site.spb.ru/_races/14062729/140629_split.htm","local":"o-site.spb.ru/_races/14062729/140629_split.htm","date_from":"имя файла","sha256":"55fe32406267a0d4","parser":"sfr","converter":4,"software":"SFR","title":"XXII МЕМОРИАЛ МИХАИЛА СВЯТКИНА. ФИНАЛ, 29.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21Е","controls":[104,107,108,112,116,117,118,119,120,121,118,122,125,118,127,128,129,130,96,138,155,139,140,143,144,140,141,142,140,77,106,113,133,137,99,155],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"СПб Mass-sport","bib":"4045","status":"OK","place":1,"time":4367,"splits":[119,261,368,534,735,841,1047,1134,1191,1270,1355,1463,1526,1564,1703,1951,2038,2181,2611,2694,2730,2953,2997,3092,3138,3200,3273,3314,3372,3607,3743,3838,3925,4154,4300,4340]},
@@ -4128,7 +4128,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-06-27","source":"https://o-site.spb.ru/_races/14062729/140627_res.htm","local":"o-site.spb.ru/_races/14062729/140627_res.htm","date_from":"имя файла","sha256":"24eee6b073938c46","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Супер спринт, 27.06.2014. Протокол результатов.",
+{"date":"2014-06-27","source":"https://o-site.spb.ru/_races/14062729/140627_res.htm","local":"o-site.spb.ru/_races/14062729/140627_res.htm","date_from":"имя файла","sha256":"24eee6b073938c46","parser":"sfr","converter":4,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Супер спринт, 27.06.2014. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ШВЕДОВ","first":"ЯРОСЛАВ","year":2004,"team":"Москва Ориента SKI-O","bib":"514","rank":"1ю","status":"OK","place":1,"time":526},
@@ -5575,7 +5575,7 @@
 {"last":"ГУРЦЕВ","first":"АНАТОЛИЙ","year":1966,"team":"МО Долгоп. Юрманова","bib":"5010","status":"OK","place":18,"time":6402}
 ]}
 ]},
-{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/14062729/140628_res.htm","local":"o-site.spb.ru/_races/14062729/140628_res.htm","date_from":"имя файла","sha256":"6d4b17885539e3cb","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Классика, полуфинал, 28.06.2014. Протокол результатов.",
+{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/14062729/140628_res.htm","local":"o-site.spb.ru/_races/14062729/140628_res.htm","date_from":"имя файла","sha256":"6d4b17885539e3cb","parser":"sfr","converter":4,"software":"SFR","title":"МЕМОРИАЛ МИХАИЛА СВЯТКИНА - 2014. Классика, полуфинал, 28.06.2014. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ТИМОХИН","first":"МАКСИМ","year":2004,"team":"Москва ETG","bib":"519","rank":"3ю","status":"OK","place":1,"time":856},
@@ -7116,7 +7116,7 @@
 {"last":"БЛИНОВ","first":"ДМИТРИЙ","year":1966,"team":"ЛО БЕЛЫЕ НОЧИ Всев.ДЮСШ","bib":"5040","rank":"3р","status":"DNS"}
 ]}
 ]},
-{"date":"2014-06-29","source":"https://o-site.spb.ru/_races/14062729/140629_res.htm","local":"o-site.spb.ru/_races/14062729/140629_res.htm","date_from":"имя файла","sha256":"63c91ead467fa9b5","parser":"sfr","converter":3,"software":"SFR","title":"XXII МЕМОРИАЛ МИХАИЛА СВЯТКИНА. ФИНАЛ, 29.06.2014. Протокол результатов.",
+{"date":"2014-06-29","source":"https://o-site.spb.ru/_races/14062729/140629_res.htm","local":"o-site.spb.ru/_races/14062729/140629_res.htm","date_from":"имя файла","sha256":"63c91ead467fa9b5","parser":"sfr","converter":4,"software":"SFR","title":"XXII МЕМОРИАЛ МИХАИЛА СВЯТКИНА. ФИНАЛ, 29.06.2014. Протокол результатов.",
 "classes":[
 {"name":"М21Е","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"СПб Mass-sport","bib":"4045","rank":"мсмк","status":"OK","place":1,"time":4367},

@@ -5,7 +5,7 @@
 "date":"2015-11-07",
 "name":"Ночной Рогейн",
 "res":[
-{"date":"2015-11-07","source":"https://o-site.spb.ru/_races/151107/151107_res.htm","local":"o-site.spb.ru/_races/151107/151107_res.htm","date_from":"запись","sha256":"acfc5bb9ab88debd","parser":"sfr","converter":3,"software":"SFR","title":"Ночной Рогейн. Яппиля, 07.11.2015. Предварительный протокол результатов.",
+{"date":"2015-11-07","source":"https://o-site.spb.ru/_races/151107/151107_res.htm","local":"o-site.spb.ru/_races/151107/151107_res.htm","date_from":"запись","sha256":"acfc5bb9ab88debd","parser":"sfr","converter":4,"software":"SFR","title":"Ночной Рогейн. Яппиля, 07.11.2015. Предварительный протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"РУСАКОВ","first":"СЕРГЕЙ","team":"Азимут-Русак","bib":"50","status":"OK","place":1,"time":10515},

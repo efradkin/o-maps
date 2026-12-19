@@ -5,7 +5,7 @@
 "date":"2014-06-28",
 "name":"Чемпионат и первенство СПб по ориентированию на велосипедах: велокросс-классика",
 "split":[
-{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/140628_velo/140628_split.htm","local":"o-site.spb.ru/_races/140628_velo/140628_split.htm","date_from":"запись","sha256":"1bfaa52f4f01a942","parser":"sfr","converter":3,"software":"SFR","title":"ЧиПМТBOКлассика. Классика, 28.06.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/140628_velo/140628_split.htm","local":"o-site.spb.ru/_races/140628_velo/140628_split.htm","date_from":"запись","sha256":"1bfaa52f4f01a942","parser":"sfr","converter":4,"software":"SFR","title":"ЧиПМТBOКлассика. Классика, 28.06.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","controls":[162,163,167,166,165,49,171,176,179,181,178,173,175,73,183,184,185,186,187,161,189,155],"results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","year":1988,"team":"Северный ветер","bib":"47","rank":"мс","status":"OK","place":1,"time":2501,"splits":[80,166,299,389,442,null,688,899,978,1040,1102,1231,1283,null,1623,1760,1876,1985,2099,2323,2397,2477]},
@@ -131,7 +131,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/140628_velo/140628_res_v.htm","local":"o-site.spb.ru/_races/140628_velo/140628_res_v.htm","date_from":"запись","sha256":"f5c3645778482755","parser":"sfr","converter":3,"software":"SFR","title":"ЧиПМТBOКлассика. Классика, 28.06.2014. Протокол результатов.",
+{"date":"2014-06-28","source":"https://o-site.spb.ru/_races/140628_velo/140628_res_v.htm","local":"o-site.spb.ru/_races/140628_velo/140628_res_v.htm","date_from":"запись","sha256":"f5c3645778482755","parser":"sfr","converter":4,"software":"SFR","title":"ЧиПМТBOКлассика. Классика, 28.06.2014. Протокол результатов.",
 "classes":[
 {"name":"МЭ","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","year":1988,"team":"Северный ветер","bib":"47","status":"OK","place":1,"time":2501},

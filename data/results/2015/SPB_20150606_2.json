@@ -5,7 +5,7 @@
 "date":"2015-06-06",
 "name":"Памяти Сергея Кузнецова",
 "split":[
-{"date":"2015-06-06","source":"https://o-site.spb.ru/_races/150606/150606_splits.htm","local":"o-site.spb.ru/_races/150606/150606_splits.htm","date_from":"запись","sha256":"8b97d6863ebdae11","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Сергея Кузнецова. спедняя дистанция, 06.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-06","source":"https://o-site.spb.ru/_races/150606/150606_splits.htm","local":"o-site.spb.ru/_races/150606/150606_splits.htm","date_from":"запись","sha256":"8b97d6863ebdae11","parser":"sfr","converter":4,"software":"SFR","title":"Памяти Сергея Кузнецова. спедняя дистанция, 06.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо11","controls":[56,57,58,59,60,61,100],"results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","year":2005,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"234","rank":"3ю","status":"OK","place":1,"time":1171,"splits":[121,461,615,781,965,1057,1143]},
@@ -420,7 +420,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-06-06","source":"https://o-site.spb.ru/_races/150606/150606_res_correct.htm","local":"o-site.spb.ru/_races/150606/150606_res_correct.htm","date_from":"запись","sha256":"a7cf0e787c1674a6","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Сергея Кузнецова. спедняя дистанция, 06.06.2015. Протокол результатов.",
+{"date":"2015-06-06","source":"https://o-site.spb.ru/_races/150606/150606_res_correct.htm","local":"o-site.spb.ru/_races/150606/150606_res_correct.htm","date_from":"запись","sha256":"a7cf0e787c1674a6","parser":"sfr","converter":4,"software":"SFR","title":"Памяти Сергея Кузнецова. спедняя дистанция, 06.06.2015. Протокол результатов.",
 "classes":[
 {"name":"Мдо11","results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","year":2005,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"234","rank":"3ю","status":"OK","place":1,"time":1171},

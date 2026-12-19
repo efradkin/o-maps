@@ -5,7 +5,7 @@
 "date":"2014-10-07",
 "name":"Первенство СДЮСШОР Экран",
 "split":[
-{"date":"2014-10-07","source":"https://o-site.spb.ru/_races/141007/141007_split.htm","local":"o-site.spb.ru/_races/141007/141007_split.htm","date_from":"запись","sha256":"64d57a6027288b90","parser":"sfr","converter":3,"software":"SFR","title":"Открытое первенство СДЮСШОР \"Экран\". Выбор, 07.10.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-10-07","source":"https://o-site.spb.ru/_races/141007/141007_split.htm","local":"o-site.spb.ru/_races/141007/141007_split.htm","date_from":"запись","sha256":"64d57a6027288b90","parser":"sfr","converter":4,"software":"SFR","title":"Открытое первенство СДЮСШОР \"Экран\". Выбор, 07.10.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо10","results":[
 {"last":"АНИКИН","first":"АЛЕКСАНДР","team":"СДЮСШОР Экран-П","bib":"170","status":"OK","place":1,"time":1275,"punches":[[39,179],[34,894],[47,1114],[40,1247]]},
@@ -144,7 +144,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-10-07","source":"https://o-site.spb.ru/_races/141007/141007_res.htm","local":"o-site.spb.ru/_races/141007/141007_res.htm","date_from":"запись","sha256":"bf5ae3c0c9587284","parser":"sfr","converter":3,"software":"SFR","title":"Открытое первенство СДЮСШОР \"Экран\". Выбор, 07.10.2014. Протокол результатов.",
+{"date":"2014-10-07","source":"https://o-site.spb.ru/_races/141007/141007_res.htm","local":"o-site.spb.ru/_races/141007/141007_res.htm","date_from":"запись","sha256":"bf5ae3c0c9587284","parser":"sfr","converter":4,"software":"SFR","title":"Открытое первенство СДЮСШОР \"Экран\". Выбор, 07.10.2014. Протокол результатов.",
 "classes":[
 {"name":"Мдо10","results":[
 {"last":"АНИКИН","first":"АЛЕКСАНДР","team":"СДЮСШОР Экран-П","bib":"170","status":"OK","place":1,"time":1275},

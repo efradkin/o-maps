@@ -5,7 +5,7 @@
 "date":"2015-05-14",
 "name":"Спортивное ориентирование - в школу, (Центральный р-н)",
 "split":[
-{"date":"2015-05-14","source":"https://o-site.spb.ru/_races/150514/150514_split.htm","local":"o-site.spb.ru/_races/150514/150514_split.htm","date_from":"запись","sha256":"f4ae3584548d7d3b","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 14.05.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-05-14","source":"https://o-site.spb.ru/_races/150514/150514_split.htm","local":"o-site.spb.ru/_races/150514/150514_split.htm","date_from":"запись","sha256":"f4ae3584548d7d3b","parser":"sfr","converter":4,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 14.05.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,36,37,100],"results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","team":"ЛИЧНО","bib":"234","status":"OK","place":1,"time":280,"splits":[19,59,82,117,160,209,237,270]},

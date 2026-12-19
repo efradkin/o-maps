@@ -5,7 +5,7 @@
 "date":"2014-01-19",
 "name":"Снежная тропа, 2 этап",
 "split":[
-{"date":"2014-01-19","source":"https://o-site.spb.ru/_races/130119/140119_split.htm","local":"o-site.spb.ru/_races/130119/140119_split.htm","date_from":"запись","sha256":"1473ba487bebaebf","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Санкт-Петербурга СНЕЖНАЯ ТРОПА 2014 2 этап. Ориентирование по выбору, 19.01.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-01-19","source":"https://o-site.spb.ru/_races/130119/140119_split.htm","local":"o-site.spb.ru/_races/130119/140119_split.htm","date_from":"запись","sha256":"1473ba487bebaebf","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Санкт-Петербурга СНЕЖНАЯ ТРОПА 2014 2 этап. Ориентирование по выбору, 19.01.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ЗОРИН","first":"ВЛАДИСЛАВ","team":"048_КАЛИНКА ИВС","bib":"572","status":"OK","place":1,"time":767,"punches":[[46,115],[35,208],[36,387],[33,538],[32,617],[100,748]]},

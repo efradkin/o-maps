@@ -5,7 +5,7 @@
 "date":"2015-10-04",
 "name":"Чемпионат и Первенство СПб, средняя дистанция",
 "split":[
-{"date":"2015-10-04","source":"https://o-site.spb.ru/_races/151004/151004_split.htm","local":"o-site.spb.ru/_races/151004/151004_split.htm","date_from":"запись","sha256":"ee60a28c0fe051a3","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СПБ. Классика, 04.10.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-10-04","source":"https://o-site.spb.ru/_races/151004/151004_split.htm","local":"o-site.spb.ru/_races/151004/151004_split.htm","date_from":"запись","sha256":"ee60a28c0fe051a3","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство СПБ. Классика, 04.10.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо11","controls":[82,38,44,71,100],"results":[
 {"last":"СТРИМОВСКИЙ","first":"МАРК","year":2005,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"105","status":"OK","place":1,"time":470,"splits":[87,154,211,352,461]},

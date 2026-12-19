@@ -5,7 +5,7 @@
 "date":"2015-04-30",
 "name":"Открытое Первенство СДЮСШОР№2",
 "split":[
-{"date":"2015-04-30","source":"https://o-site.spb.ru/_races/150419_SD/150430_split.htm","local":"o-site.spb.ru/_races/150419_SD/150430_split.htm","date_from":"запись","sha256":"4716ee0eceac6125","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШОР№2. Классическая дистанция, 30.04.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-04-30","source":"https://o-site.spb.ru/_races/150419_SD/150430_split.htm","local":"o-site.spb.ru/_races/150419_SD/150430_split.htm","date_from":"запись","sha256":"4716ee0eceac6125","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШОР№2. Классическая дистанция, 30.04.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","controls":[34,49,40,57,100],"results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","team":"ДДТ Калининского р.","bib":"133","status":"OK","place":1,"time":1437,"splits":[70,349,577,1068,1404]},
@@ -225,7 +225,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-04-30","source":"https://o-site.spb.ru/_races/150419_SD/150430_res.htm","local":"o-site.spb.ru/_races/150419_SD/150430_res.htm","date_from":"запись","sha256":"1847ecc561c47aa9","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СДЮСШОР№2. Классическая дистанция, 30.04.2015. Протокол результатов.",
+{"date":"2015-04-30","source":"https://o-site.spb.ru/_races/150419_SD/150430_res.htm","local":"o-site.spb.ru/_races/150419_SD/150430_res.htm","date_from":"запись","sha256":"1847ecc561c47aa9","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СДЮСШОР№2. Классическая дистанция, 30.04.2015. Протокол результатов.",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","year":2007,"team":"ДДТ Калининского р.","bib":"133","rank":"3ю","status":"OK","place":1,"time":1437},

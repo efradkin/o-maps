@@ -5,7 +5,7 @@
 "date":"2015-12-12",
 "name":"Ночной Рогейн TrailAdventure",
 "split":[
-{"date":"2015-12-12","source":"https://o-site.spb.ru/_races/151107/TANR12122015s.htm","local":"o-site.spb.ru/_races/151107/TANR12122015s.htm","date_from":"запись","sha256":"d8507011a051cf71","parser":"sfr","converter":3,"software":"SFR","title":"ТА+NR, 12.12.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-12-12","source":"https://o-site.spb.ru/_races/151107/TANR12122015s.htm","local":"o-site.spb.ru/_races/151107/TANR12122015s.htm","date_from":"запись","sha256":"d8507011a051cf71","parser":"sfr","converter":4,"software":"SFR","title":"ТА+NR, 12.12.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M","results":[
 {"last":"РУСАКОВ","first":"СЕРГЕЙ","team":"азимут","bib":"1","status":"OK","place":1,"time":29722,"punches":[[11,340],[30,771],[42,1680],[51,2413],[41,3129],[23,4046],[10,4858],[20,5595],[31,6361],[80,7550],[81,8948],[72,10303],[91,11915],[90,12998],[61,13823],[40,15107],[52,16399],[62,17253],[71,18691],[70,20006],[60,21484],[43,22341],[50,23820],[22,24671],[13,25585],[32,26875],[21,28586],[12,29492]]},
@@ -105,7 +105,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-12-12","source":"https://o-site.spb.ru/_races/151107/TANR12122015r.htm","local":"o-site.spb.ru/_races/151107/TANR12122015r.htm","date_from":"запись","sha256":"2a6e92811363514d","parser":"sfr","converter":3,"software":"SFR","title":"ТА+NR, 12.12.2015. Протокол результатов.",
+{"date":"2015-12-12","source":"https://o-site.spb.ru/_races/151107/TANR12122015r.htm","local":"o-site.spb.ru/_races/151107/TANR12122015r.htm","date_from":"запись","sha256":"2a6e92811363514d","parser":"sfr","converter":4,"software":"SFR","title":"ТА+NR, 12.12.2015. Протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"РУСАКОВ","first":"СЕРГЕЙ","team":"азимут","bib":"1","status":"OK","place":1,"time":29722},

@@ -5,7 +5,7 @@
 "date":"2015-08-16",
 "name":"Велорогейн 100x24",
 "split":[
-{"date":"2015-08-16","source":"http://100x24.ru/2015/results/20150816_split.htm","local":"100x24.ru/2015/results/20150816_split.htm","date_from":"запись","sha256":"0979de5f5129dbe0","parser":"sfr","converter":3,"software":"SFR","title":"Велорогейн 100x24. 16 августа 2015. Зеленогорск. SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины МЖ Мужчины",
+{"date":"2015-08-16","source":"http://100x24.ru/2015/results/20150816_split.htm","local":"100x24.ru/2015/results/20150816_split.htm","date_from":"запись","sha256":"0979de5f5129dbe0","parser":"sfr","converter":4,"software":"SFR","title":"Велорогейн 100x24. 16 августа 2015. Зеленогорск. SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины МЖ Мужчины",
 "classes":[
 {"name":"Мужчины","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"лично","bib":"32","status":"OK","place":1,"time":10087,"punches":[[34,113],[36,551],[43,756],[29,1074],[62,1272],[28,1819],[44,2091],[53,2394],[27,2887],[32,3511],[33,3754],[51,4145],[21,4541],[61,4884],[41,5129],[22,5538],[42,5748],[31,6077],[35,6490],[46,6790],[52,7212],[47,7722],[39,8031],[45,8366],[25,8670],[38,8898],[37,9176],[26,9383],[24,9626]]},
@@ -50,7 +50,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-08-16","source":"http://100x24.ru/2015/results/20150816_res.htm","local":"100x24.ru/2015/results/20150816_res.htm","date_from":"запись","sha256":"e7e20b838167a64b","parser":"sfr","converter":3,"software":"SFR","title":"Велорогейн 100x24. 16 августа 2015. Зеленогорск. SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины МЖ МЖ-2 Мужчины",
+{"date":"2015-08-16","source":"http://100x24.ru/2015/results/20150816_res.htm","local":"100x24.ru/2015/results/20150816_res.htm","date_from":"запись","sha256":"e7e20b838167a64b","parser":"sfr","converter":4,"software":"SFR","title":"Велорогейн 100x24. 16 августа 2015. Зеленогорск. SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины МЖ МЖ-2 Мужчины",
 "classes":[
 {"name":"Мужчины","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"лично","bib":"32","status":"OK","place":1,"time":10087},

@@ -5,7 +5,7 @@
 "date":"2015-02-01",
 "name":"Университетский маркир",
 "split":[
-{"date":"2015-02-01","source":"https://o-site.spb.ru/_races/150201/150201_split.htm","local":"o-site.spb.ru/_races/150201/150201_split.htm","date_from":"запись","sha256":"412090477ad3c091","parser":"sfr","converter":3,"software":"SFR","title":"Университетский маркир. Маркированная дистанция, 01.02.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-02-01","source":"https://o-site.spb.ru/_races/150201/150201_split.htm","local":"o-site.spb.ru/_races/150201/150201_split.htm","date_from":"запись","sha256":"412090477ad3c091","parser":"sfr","converter":4,"software":"SFR","title":"Университетский маркир. Маркированная дистанция, 01.02.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[54,55,56,57,58,59,60],"results":[
 {"last":"БУТКО","first":"ДАНИЛА","year":2003,"team":"КУЗЬМОЛОВО","bib":"154","rank":"1ю","status":"OK","place":1,"time":2196,"penalty":5,"splits":[151,593,809,1046,1310,1597,1765]},
@@ -232,7 +232,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-02-01","source":"https://o-site.spb.ru/_races/150201/150201_res.htm","local":"o-site.spb.ru/_races/150201/150201_res.htm","date_from":"запись","sha256":"ef654f9af8dcfc96","parser":"sfr","converter":3,"software":"SFR","title":"Университетский маркир. Маркированная дистанция, 01.02.2015. Протокол результатов.",
+{"date":"2015-02-01","source":"https://o-site.spb.ru/_races/150201/150201_res.htm","local":"o-site.spb.ru/_races/150201/150201_res.htm","date_from":"запись","sha256":"ef654f9af8dcfc96","parser":"sfr","converter":4,"software":"SFR","title":"Университетский маркир. Маркированная дистанция, 01.02.2015. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"БУТКО","first":"ДАНИЛА","year":2003,"team":"КУЗЬМОЛОВО","bib":"154","rank":"1ю","status":"OK","place":1,"time":2196,"penalty":5},

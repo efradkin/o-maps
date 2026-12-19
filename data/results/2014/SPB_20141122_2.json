@@ -5,7 +5,7 @@
 "date":"2014-11-22",
 "name":"Кубок Белых Ночей 2014/15, 2 этап",
 "res":[
-{"date":"2014-11-22","source":"http://o-site.spb.ru/_races/WNC2015/141122_res.htm","local":"o-site.spb.ru/_races/WNC2015/141122_res.htm","date_from":"запись","sha256":"95eac8a986cd2383","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей 2 этап. классика, 5:40 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2014-11-22","source":"http://o-site.spb.ru/_races/WNC2015/141122_res.htm","local":"o-site.spb.ru/_races/WNC2015/141122_res.htm","date_from":"запись","sha256":"95eac8a986cd2383","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей 2 этап. классика, 5:40 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","bib":"131","status":"OK","place":1,"time":2494},

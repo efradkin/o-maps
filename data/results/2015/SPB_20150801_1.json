@@ -5,7 +5,7 @@
 "date":"2015-08-01",
 "name":"RedFox мультирогейн, RedFox мульти-kids",
 "split":[
-{"date":"2015-08-01","race":"150801_split","source":"https://o-site.spb.ru/_races/150801/150801_split.htm","local":"o-site.spb.ru/_races/150801/150801_split.htm","date_from":"запись","sha256":"15e1c3ef9d3e8a6b","parser":"sfr","converter":3,"software":"SFR","title":"REDFOX мультирогейн. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MR-6 M MR-6 W MR-3 M MR-3 W MR-6 M",
+{"date":"2015-08-01","race":"150801_split","source":"https://o-site.spb.ru/_races/150801/150801_split.htm","local":"o-site.spb.ru/_races/150801/150801_split.htm","date_from":"запись","sha256":"15e1c3ef9d3e8a6b","parser":"sfr","converter":4,"software":"SFR","title":"REDFOX мультирогейн. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MR-6 M MR-6 W MR-3 M MR-3 W MR-6 M",
 "classes":[
 {"name":"MR-6 M","results":[
 {"last":"АГАФОНЦЕВ","first":"ЮРИЙ","year":1987,"team":"MASS-SPORT Noname","bib":"199","rank":"мс","status":"OK","place":1,"time":21500,"punches":[[60,238],[52,693],[83,1065],[82,1381],[67,1684],[53,1982],[84,2363],[77,2580],[86,3022],[58,3389],[74,3739],[75,3956],[85,4385],[90,4769],[63,5429],[76,5802],[87,6046],[57,6285],[80,6644],[41,7036],[35,7239],[62,7422],[66,7787],[61,8205],[36,8760],[55,9031],[54,9322],[32,9584],[89,10696],[79,10807],[69,11005],[59,11065],[30,11529],[51,12124],[56,12359],[73,12742],[81,13146],[78,13621],[72,14019],[71,14715],[88,14937],[70,15447],[46,15730],[40,17608],[68,16795],[37,17077],[38,17323],[48,17534],[50,17824],[43,18169],[33,18551],[64,19149],[44,19424],[65,19637],[34,20052],[47,20689],[31,21190]],"invalid":"накопленные времена убывают"},
@@ -115,7 +115,7 @@
 {"last":"БЕЛЯКОВА","first":"КАРИНА","year":1992,"team":"Орлов Константин","bib":"126","status":"OK","place":18,"time":10856,"punches":[[60,499],[52,1698]]}
 ]}
 ]},
-{"date":"2015-08-01","race":"150801_split_kids","source":"https://o-site.spb.ru/_races/150801/150801_split_kids.htm","local":"o-site.spb.ru/_races/150801/150801_split_kids.htm","date_from":"запись","sha256":"e814189a3fbda1dc","parser":"sfr","converter":3,"software":"SFR","title":"RedFox мульти-kids. Мультирогейн, 01.08.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-08-01","race":"150801_split_kids","source":"https://o-site.spb.ru/_races/150801/150801_split_kids.htm","local":"o-site.spb.ru/_races/150801/150801_split_kids.htm","date_from":"запись","sha256":"e814189a3fbda1dc","parser":"sfr","converter":4,"software":"SFR","title":"RedFox мульти-kids. Мультирогейн, 01.08.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Kids 12-14","controls":[137,138,139,140,141,142,143,144,133,135,136,100,200],"results":[
 {"last":"ОШЕРОВ","first":"АЛЕКСАНДР","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"7","status":"OK","place":1,"time":2058,"splits":[61,153,380,487,563,704,961,1154,1311,1435,1563,1570,1913]},

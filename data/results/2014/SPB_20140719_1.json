@@ -5,7 +5,7 @@
 "date":"2014-07-19",
 "name":"Горный кросс-42",
 "split":[
-{"date":"2014-07-19","source":"https://o-site.spb.ru/_races/140719/140719_split.htm","local":"o-site.spb.ru/_races/140719/140719_split.htm","date_from":"запись","sha256":"defa15874318e788","parser":"sfr","converter":3,"software":"SFR","title":"Горный кросс - 42. рогейн, 19.07.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-07-19","source":"https://o-site.spb.ru/_races/140719/140719_split.htm","local":"o-site.spb.ru/_races/140719/140719_split.htm","date_from":"запись","sha256":"defa15874318e788","parser":"sfr","converter":4,"software":"SFR","title":"Горный кросс - 42. рогейн, 19.07.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ru3-M","results":[
 {"last":"ЗноевНикол","first":"ГлебовСерге","team":"ALKO-STOP","bib":"102","status":"OK","place":1,"time":10032,"points":31,"punches":[[21,270],[35,1269],[51,3123],[25,4646],[40,5651],[34,6625],[42,7229],[32,8201],[30,8973],[20,9458]]},

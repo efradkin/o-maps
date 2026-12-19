@@ -5,7 +5,7 @@
 "date":"2015-11-14",
 "name":"Кубок Белых Ночей 2015/16, 2 этап",
 "split":[
-{"date":"2015-11-14","source":"http://o-site.spb.ru/_races/151107wn/151114_split.htm","local":"o-site.spb.ru/_races/151107wn/151114_split.htm","date_from":"запись","sha256":"9efb2dba3d7d2084","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей - 2 этап. 2 этап , 14.11.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-11-14","source":"http://o-site.spb.ru/_races/151107wn/151114_split.htm","local":"o-site.spb.ru/_races/151107wn/151114_split.htm","date_from":"запись","sha256":"9efb2dba3d7d2084","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей - 2 этап. 2 этап , 14.11.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[49,50,46,47,48,33,41,39,48,38,52,53,36,40,42,37,35,49,45,51,43,44,100],"results":[
 {"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","team":"Белые Ночи Панасенко","bib":"36","status":"OK","place":1,"time":3688,"splits":[425,0,802,891,1044,1117,1334,1474,1582,1719,1849,2007,2242,2451,2657,2887,2950,3055,3242,3317,3398,3518,3647],"invalid":"накопленные времена убывают"},
@@ -115,7 +115,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-11-14","source":"http://o-site.spb.ru/_races/151107wn/151114_res.htm","local":"o-site.spb.ru/_races/151107wn/151114_res.htm","date_from":"запись","sha256":"1f3846c739d2f89f","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей - 2 этап. 2 этап , 14.11.2015. Протокол результатов.",
+{"date":"2015-11-14","source":"http://o-site.spb.ru/_races/151107wn/151114_res.htm","local":"o-site.spb.ru/_races/151107wn/151114_res.htm","date_from":"запись","sha256":"1f3846c739d2f89f","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей - 2 этап. 2 этап , 14.11.2015. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПАНАСЕНКО","first":"НИКОЛАЙ","year":1980,"team":"Белые Ночи Панасенко","bib":"36","rank":"мс","status":"OK","place":1,"time":3688},

@@ -5,7 +5,7 @@
 "date":"2014-05-18",
 "name":"Российский Азимут - ЛО",
 "split":[
-{"date":"2014-05-18","source":"https://o-site.spb.ru/_races/140518_LO/140518_lo_split.htm","local":"o-site.spb.ru/_races/140518_LO/140518_lo_split.htm","date_from":"запись","sha256":"b5ba4a08d9484af9","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут-2014 18.05.2014, Лен.область, п.Бернгардовка, выбор из 27 кп SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж16 М16 Ж18 М18 Ж21 М21 Ж35 М35 Ж55 М55 МЖ5-список Ж10",
+{"date":"2014-05-18","source":"https://o-site.spb.ru/_races/140518_LO/140518_lo_split.htm","local":"o-site.spb.ru/_races/140518_LO/140518_lo_split.htm","date_from":"запись","sha256":"b5ba4a08d9484af9","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут-2014 18.05.2014, Лен.область, п.Бернгардовка, выбор из 27 кп SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Ж10 М10 Ж12 М12 Ж14 М14 Ж16 М16 Ж18 М18 Ж21 М21 Ж35 М35 Ж55 М55 МЖ5-список Ж10",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Горбатенкова","first":"Анна","year":2004,"team":"БН-ВсеволожскаяДЮСШ","bib":"137","status":"OK","place":1,"time":344,"punches":[[39,48],[32,71],[52,96],[33,143],[53,164],[34,186],[35,136],[55,236],[36,278],[37,314],[100,337]],"invalid":"накопленные времена убывают"},

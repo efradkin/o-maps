@@ -5,7 +5,7 @@
 "date":"2015-04-11",
 "name":"Кубок Белых Ночей 2014/15, 8 этап",
 "split":[
-{"date":"2015-04-11","source":"http://o-site.spb.ru/_races/WNC2015/150411_split.htm","local":"o-site.spb.ru/_races/WNC2015/150411_split.htm","date_from":"запись","sha256":"299c6c80bb5bb1ff","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 8 этап. классика, аC \u0002\u0010N \u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2015-04-11","source":"http://o-site.spb.ru/_races/WNC2015/150411_split.htm","local":"o-site.spb.ru/_races/WNC2015/150411_split.htm","date_from":"запись","sha256":"299c6c80bb5bb1ff","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 8 этап. классика, аC \u0002\u0010N \u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[45,43,37,54,55,31,37,52,39,32,37,40,49,38,53,48,41,47,42,33,51,50,57,46,56,35,44,100],"results":[
 {"last":"НОСКОВ","first":"РОМАН","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"114","status":"OK","place":1,"time":2464,"splits":[168,206,339,371,419,492,542,615,698,809,908,1076,1279,1339,1418,1506,1657,1720,1760,1798,1856,1914,1976,2026,2209,2271,2404,2452]},
@@ -302,7 +302,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-04-11","source":"http://o-site.spb.ru/_races/WNC2015/150411_res.htm","local":"o-site.spb.ru/_races/WNC2015/150411_res.htm","date_from":"запись","sha256":"25ebf45a293d9772","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 8 этап. классика, аC2\u0002\u0010N0\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2015-04-11","source":"http://o-site.spb.ru/_races/WNC2015/150411_res.htm","local":"o-site.spb.ru/_races/WNC2015/150411_res.htm","date_from":"запись","sha256":"25ebf45a293d9772","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 8 этап. классика, аC2\u0002\u0010N0\u0002 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"НОСКОВ","first":"РОМАН","team":"Белые ночи Всеволожская ДЮСШ-К","bib":"114","status":"OK","place":1,"time":2464},

@@ -5,7 +5,7 @@
 "date":"2014-10-25",
 "name":"Петербургская осень - Открытое п-во КСО Азимут",
 "split":[
-{"date":"2014-10-25","source":"https://o-site.spb.ru/_races/141025_Az/141025_split.htm","local":"o-site.spb.ru/_races/141025_Az/141025_split.htm","date_from":"запись","sha256":"a483a5f293b921c3","parser":"sfr","converter":3,"software":"SFR","title":"\"Петербургская осень\" - Открытое п-во КСО \"Азимут\". Классика50, 25.10.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-10-25","source":"https://o-site.spb.ru/_races/141025_Az/141025_split.htm","local":"o-site.spb.ru/_races/141025_Az/141025_split.htm","date_from":"запись","sha256":"a483a5f293b921c3","parser":"sfr","converter":4,"software":"SFR","title":"\"Петербургская осень\" - Открытое п-во КСО \"Азимут\". Классика50, 25.10.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[36,45,40,38,43,32,46,47,48,51,52,53,54,55,39,37,41,42,35,33,100],"results":[
 {"last":"ВАЛЬКОВСКИЙ","first":"ВЛАДИСЛАВ","team":"КАЛИНКА","bib":"119","status":"OK","place":1,"time":3044,"splits":[132,221,342,476,589,698,null,883,1103,1525,1721,1873,2028,2238,2455,2552,2639,2765,2922,2993,3024]},
@@ -318,7 +318,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-10-25","source":"https://o-site.spb.ru/_races/141025_Az/141025_res.htm","local":"o-site.spb.ru/_races/141025_Az/141025_res.htm","date_from":"запись","sha256":"5844d157b6410cb8","parser":"sfr","converter":3,"software":"SFR","title":"\"Петербургская осень\" - Открытое п-во КСО \"Азимут\". Классика50, 25.10.2014. Протокол результатов.",
+{"date":"2014-10-25","source":"https://o-site.spb.ru/_races/141025_Az/141025_res.htm","local":"o-site.spb.ru/_races/141025_Az/141025_res.htm","date_from":"запись","sha256":"5844d157b6410cb8","parser":"sfr","converter":4,"software":"SFR","title":"\"Петербургская осень\" - Открытое п-во КСО \"Азимут\". Классика50, 25.10.2014. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ВАЛЬКОВСКИЙ","first":"ВЛАДИСЛАВ","year":1988,"team":"КАЛИНКА","bib":"119","rank":"мс","status":"OK","place":1,"time":3044},

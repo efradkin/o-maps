@@ -5,7 +5,7 @@
 "date":"2014-05-18",
 "name":"Российский Азимут - СПб",
 "split":[
-{"date":"2014-05-18","source":"https://o-site.spb.ru/_races/140518_SPb/140518_split.htm","local":"o-site.spb.ru/_races/140518_SPb/140518_split.htm","date_from":"запись","sha256":"53679df8b02a9742","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут. Пискаревский парк, 18.05.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-05-18","source":"https://o-site.spb.ru/_races/140518_SPb/140518_split.htm","local":"o-site.spb.ru/_races/140518_SPb/140518_split.htm","date_from":"запись","sha256":"53679df8b02a9742","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут. Пискаревский парк, 18.05.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"СТЕЦЕВИЧ","first":"ГЕОРГИЙ","team":"Выборгский (ГБОУ школа № 559)","bib":"2404","status":"OK","place":1,"time":801,"punches":[[36,138],[39,388],[40,579],[50,678],[100,770]]},
@@ -1757,7 +1757,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-05-18","source":"https://o-site.spb.ru/_races/140518_SPb/140518_res.htm","local":"o-site.spb.ru/_races/140518_SPb/140518_res.htm","date_from":"запись","sha256":"b808a203ad3da3a2","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут. Пискаревский парк, 18.05.2014. Протокол результатов.",
+{"date":"2014-05-18","source":"https://o-site.spb.ru/_races/140518_SPb/140518_res.htm","local":"o-site.spb.ru/_races/140518_SPb/140518_res.htm","date_from":"запись","sha256":"b808a203ad3da3a2","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут. Пискаревский парк, 18.05.2014. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"СТЕЦЕВИЧ","first":"ГЕОРГИЙ","year":2005,"team":"Выборгский (ГБОУ школа № 559)","bib":"2404","status":"OK","place":1,"time":801},

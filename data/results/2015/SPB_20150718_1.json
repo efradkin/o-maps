@@ -5,7 +5,7 @@
 "date":"2015-07-18",
 "name":"Тренировочный старт О-Выборга №1",
 "split":[
-{"date":"2015-07-18","source":"https://o-site.spb.ru/_races/150718/150718_split.htm","local":"o-site.spb.ru/_races/150718/150718_split.htm","date_from":"запись","sha256":"937dd09ac4177fa1","parser":"sfr","converter":3,"software":"SFR","title":"О-Выборг 18.07.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В А",
+{"date":"2015-07-18","source":"https://o-site.spb.ru/_races/150718/150718_split.htm","local":"o-site.spb.ru/_races/150718/150718_split.htm","date_from":"запись","sha256":"937dd09ac4177fa1","parser":"sfr","converter":4,"software":"SFR","title":"О-Выборг 18.07.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В А",
 "classes":[
 {"name":"А","controls":[33,34,43,45,44,43,37,36,35,37,46,41,31,40,39,41,38,42,32],"results":[
 {"last":"МАТРОСЕНКОВ","first":"ЕВГЕНИЙ","team":"ВЫБОРГ","bib":"16","status":"OK","place":1,"time":2873,"splits":[293,481,557,609,690,760,878,964,1040,1093,1336,1551,1738,1831,2150,2260,2367,2478,2772]},
@@ -44,7 +44,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-07-18","source":"https://o-site.spb.ru/_races/150718/150718_res.htm","local":"o-site.spb.ru/_races/150718/150718_res.htm","date_from":"запись","sha256":"5c4d47fa3bb28cda","parser":"sfr","converter":3,"software":"SFR","title":"О-Выборг 18.07.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В А",
+{"date":"2015-07-18","source":"https://o-site.spb.ru/_races/150718/150718_res.htm","local":"o-site.spb.ru/_races/150718/150718_res.htm","date_from":"запись","sha256":"5c4d47fa3bb28cda","parser":"sfr","converter":4,"software":"SFR","title":"О-Выборг 18.07.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru А В А",
 "classes":[
 {"name":"А","results":[
 {"last":"МАТРОСЕНКОВ","first":"ЕВГЕНИЙ","team":"ВЫБОРГ","bib":"16","status":"OK","place":1,"time":2873},

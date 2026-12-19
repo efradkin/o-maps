@@ -5,7 +5,7 @@
 "date":"2015-07-25",
 "name":"Тренировочный старт О-Выборга №2",
 "split":[
-{"date":"2015-07-25","source":"https://o-site.spb.ru/_races/150725_tr/150725_split.htm","local":"o-site.spb.ru/_races/150725_tr/150725_split.htm","date_from":"запись","sha256":"255d82ac91308fb2","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка О-Выборг 25.07.2015. , puр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B A",
+{"date":"2015-07-25","source":"https://o-site.spb.ru/_races/150725_tr/150725_split.htm","local":"o-site.spb.ru/_races/150725_tr/150725_split.htm","date_from":"запись","sha256":"255d82ac91308fb2","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка О-Выборг 25.07.2015. , puр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B A",
 "classes":[
 {"name":"A","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"58","status":"OK","place":1,"time":3237,"splits":[421,627,872,1132,1200,1541,1633,1887,2036,2340,2568,2743,2870,3175]},
@@ -42,7 +42,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-07-25","source":"https://o-site.spb.ru/_races/150725_tr/150725_res.htm","local":"o-site.spb.ru/_races/150725_tr/150725_res.htm","date_from":"запись","sha256":"ce0500dacbab099e","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка О-Выборг 25.07.2015. , puр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B A",
+{"date":"2015-07-25","source":"https://o-site.spb.ru/_races/150725_tr/150725_res.htm","local":"o-site.spb.ru/_races/150725_tr/150725_res.htm","date_from":"запись","sha256":"ce0500dacbab099e","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка О-Выборг 25.07.2015. , puр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B A",
 "classes":[
 {"name":"A","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"58","status":"OK","place":1,"time":3237},

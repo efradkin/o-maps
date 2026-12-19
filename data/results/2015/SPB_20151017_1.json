@@ -5,7 +5,7 @@
 "date":"2015-10-17",
 "name":"Золотая осень",
 "split":[
-{"date":"2015-10-17","source":"https://o-site.spb.ru/_races/151017/151017_ZO_split.htm","local":"o-site.spb.ru/_races/151017/151017_ZO_split.htm","date_from":"запись","sha256":"f9a5ae141b1ab112","parser":"sfr","converter":3,"software":"SFR","title":"\"Золотая осень\" им. Б.В. Фролова 17.10.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж35 Ж40 Ж50 Ж60 М10 М12 М14 М16 М18 М21 М35 М40 М50 М60 М70 М80 ФИТНЕС",
+{"date":"2015-10-17","source":"https://o-site.spb.ru/_races/151017/151017_ZO_split.htm","local":"o-site.spb.ru/_races/151017/151017_ZO_split.htm","date_from":"запись","sha256":"f9a5ae141b1ab112","parser":"sfr","converter":4,"software":"SFR","title":"\"Золотая осень\" им. Б.В. Фролова 17.10.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж35 Ж40 Ж50 Ж60 М10 М12 М14 М16 М18 М21 М35 М40 М50 М60 М70 М80 ФИТНЕС",
 "classes":[
 {"name":"ДТР","controls":[31,50,51,54,55,100],"results":[
 {"last":"ШУРПАТОВА","first":"ВЕРОНИКА","team":"Гатчина","bib":"156","status":"OK","place":1,"time":1731,"splits":[251,758,968,1274,1594,1668]},
@@ -177,7 +177,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-10-17","source":"https://o-site.spb.ru/_races/151017/151017_ZO_res.htm","local":"o-site.spb.ru/_races/151017/151017_ZO_res.htm","date_from":"запись","sha256":"4ac0e67d7ebb2cb3","parser":"sfr","converter":3,"software":"SFR","title":"\"Золотая осень\" им. Б.В. Фролова 17.10.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж35 Ж40 Ж50 Ж60 М10 М12 М14 М16 М18 М21 М35 М40 М50 М60 М70 М80 ФИТНЕС",
+{"date":"2015-10-17","source":"https://o-site.spb.ru/_races/151017/151017_ZO_res.htm","local":"o-site.spb.ru/_races/151017/151017_ZO_res.htm","date_from":"запись","sha256":"4ac0e67d7ebb2cb3","parser":"sfr","converter":4,"software":"SFR","title":"\"Золотая осень\" им. Б.В. Фролова 17.10.2015. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж21 Ж35 Ж40 Ж50 Ж60 М10 М12 М14 М16 М18 М21 М35 М40 М50 М60 М70 М80 ФИТНЕС",
 "classes":[
 {"name":"ДТР","results":[
 {"last":"ШУРПАТОВА","first":"ВЕРОНИКА","team":"Гатчина","bib":"156","status":"OK","place":1,"time":1731},

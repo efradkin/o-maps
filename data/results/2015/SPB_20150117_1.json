@@ -5,7 +5,7 @@
 "date":"2015-01-17",
 "name":"Горный кросс-45",
 "split":[
-{"date":"2015-01-17","source":"https://o-site.spb.ru/_races/150117/150117_split.htm","local":"o-site.spb.ru/_races/150117/150117_split.htm","date_from":"запись","sha256":"684a2428447e6ae9","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-45. рогейн, 17.01.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-01-17","source":"https://o-site.spb.ru/_races/150117/150117_split.htm","local":"o-site.spb.ru/_races/150117/150117_split.htm","date_from":"запись","sha256":"684a2428447e6ae9","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-45. рогейн, 17.01.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ru3-M","results":[
 {"name":"СоловьевВладими","team":"ПКТ-Ветераны","bib":"420","status":"OK","place":1,"time":10832,"points":31,"punches":[[22,820],[23,1334],[32,2635],[33,3435],[34,5218],[35,6250],[60,7206],[36,8315],[50,9057],[24,10194]]},

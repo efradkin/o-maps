@@ -5,7 +5,7 @@
 "date":"2015-05-02",
 "name":"Первоцветы Яппиля",
 "split":[
-{"date":"2015-05-02","source":"https://o-site.spb.ru/_races/150502_zerkal/150502_split.htm","local":"o-site.spb.ru/_races/150502_zerkal/150502_split.htm","date_from":"запись","sha256":"c608316ce3c56fbb","parser":"sfr","converter":3,"software":"SFR","title":"Первоцветы Яппиля. Классическая дистанция, 02.05.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-05-02","source":"https://o-site.spb.ru/_races/150502_zerkal/150502_split.htm","local":"o-site.spb.ru/_races/150502_zerkal/150502_split.htm","date_from":"запись","sha256":"c608316ce3c56fbb","parser":"sfr","converter":4,"software":"SFR","title":"Первоцветы Яппиля. Классическая дистанция, 02.05.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","controls":[32,33,35,52,42,54,49,100],"results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","team":"ДДТ Калининского р.","bib":"133","status":"OK","place":1,"time":1247,"splits":[135,282,413,591,678,839,974,1203]},
@@ -242,7 +242,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-05-02","source":"https://o-site.spb.ru/_races/150502_zerkal/150502_res.htm","local":"o-site.spb.ru/_races/150502_zerkal/150502_res.htm","date_from":"запись","sha256":"0b98c0b6366dfc79","parser":"sfr","converter":3,"software":"SFR","title":"Первоцветы Яппиля. Классическая дистанция, 02.05.2015. Протокол результатов.",
+{"date":"2015-05-02","source":"https://o-site.spb.ru/_races/150502_zerkal/150502_res.htm","local":"o-site.spb.ru/_races/150502_zerkal/150502_res.htm","date_from":"запись","sha256":"0b98c0b6366dfc79","parser":"sfr","converter":4,"software":"SFR","title":"Первоцветы Яппиля. Классическая дистанция, 02.05.2015. Протокол результатов.",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"САМОХИН","first":"ВАСИЛИЙ","year":2007,"team":"ДДТ Калининского р.","bib":"133","rank":"3ю","status":"OK","place":1,"time":1247},

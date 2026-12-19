@@ -5,7 +5,7 @@
 "date":"2014-09-09",
 "name":"Ориентир-8",
 "split":[
-{"date":"2014-09-09","source":"http://o-site.spb.ru/_races/140323_OR/140909_split.htm","local":"o-site.spb.ru/_races/140323_OR/140909_split.htm","date_from":"запись","sha256":"a80e337969666bdd","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-8. Укороченная дистанция, 09.09.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-09-09","source":"http://o-site.spb.ru/_races/140323_OR/140909_split.htm","local":"o-site.spb.ru/_races/140323_OR/140909_split.htm","date_from":"запись","sha256":"a80e337969666bdd","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-8. Укороченная дистанция, 09.09.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[33,35,37,36,35,44,38,41,40,39,38,42,43,44,45,46,47,48,50],"results":[
 {"last":"КОМАРОВ","first":"КИРИЛЛ","team":"КАЛИНКА","bib":"92","status":"OK","place":1,"time":2388,"splits":[105,228,300,409,479,694,872,1006,1144,1238,1306,1572,1669,1726,1855,2094,2168,2269,2379]},
@@ -65,7 +65,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-09-09","source":"http://o-site.spb.ru/_races/140323_OR/140909_res.htm","local":"o-site.spb.ru/_races/140323_OR/140909_res.htm","date_from":"запись","sha256":"da42e33a565138e4","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-8. Укороченная дистанция, 09.09.2014. Протокол результатов.",
+{"date":"2014-09-09","source":"http://o-site.spb.ru/_races/140323_OR/140909_res.htm","local":"o-site.spb.ru/_races/140323_OR/140909_res.htm","date_from":"запись","sha256":"da42e33a565138e4","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-8. Укороченная дистанция, 09.09.2014. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"КОМАРОВ","first":"КИРИЛЛ","year":1997,"team":"КАЛИНКА","bib":"92","rank":"мс","status":"OK","place":1,"time":2388},

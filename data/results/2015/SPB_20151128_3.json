@@ -5,7 +5,7 @@
 "date":"2015-11-28",
 "name":"Кубок Белых Ночей 2015/16, 3 этап",
 "split":[
-{"date":"2015-11-28","source":"http://o-site.spb.ru/_races/151107wn/151128_split.htm","local":"o-site.spb.ru/_races/151107wn/151128_split.htm","date_from":"запись","sha256":"d1487f9a290ecb30","parser":"sfr","converter":3,"software":"SFR","title":"3 этап Кубка Белых Ночей. 3 этап, 21.11.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-11-28","source":"http://o-site.spb.ru/_races/151107wn/151128_split.htm","local":"o-site.spb.ru/_races/151107wn/151128_split.htm","date_from":"запись","sha256":"d1487f9a290ecb30","parser":"sfr","converter":4,"software":"SFR","title":"3 этап Кубка Белых Ночей. 3 этап, 21.11.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[47,46,55,42,44,43,48,33,34,41,36,45,37,31,40,56,51,54,53,52,50,49,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Белые ночи","bib":"182","status":"OK","place":1,"time":2531,"splits":[54,210,382,479,546,618,687,801,969,1095,1161,1248,1281,1345,1403,1699,1794,1930,2037,2101,2210,2369,2506]},
@@ -183,7 +183,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-11-28","source":"http://o-site.spb.ru/_races/151107wn/151128_res.htm","local":"o-site.spb.ru/_races/151107wn/151128_res.htm","date_from":"запись","sha256":"6867f6c1227c3c17","parser":"sfr","converter":3,"software":"SFR","title":"3 этап Кубка Белых Ночей. 3 этап, 21.11.2015. Протокол результатов.",
+{"date":"2015-11-28","source":"http://o-site.spb.ru/_races/151107wn/151128_res.htm","local":"o-site.spb.ru/_races/151107wn/151128_res.htm","date_from":"запись","sha256":"6867f6c1227c3c17","parser":"sfr","converter":4,"software":"SFR","title":"3 этап Кубка Белых Ночей. 3 этап, 21.11.2015. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Белые ночи","bib":"182","status":"OK","place":1,"time":2531},

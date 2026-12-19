@@ -5,7 +5,7 @@
 "date":"2015-04-22",
 "name":"Спортивное ориентирование - в школу, Пушкинский р-н",
 "split":[
-{"date":"2015-04-22","source":"https://o-site.spb.ru/_races/150422/150422_split_.htm","local":"o-site.spb.ru/_races/150422/150422_split_.htm","date_from":"запись","sha256":"ac20d53e71682bac","parser":"sfr","converter":3,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 22.04.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-04-22","source":"https://o-site.spb.ru/_races/150422/150422_split_.htm","local":"o-site.spb.ru/_races/150422/150422_split_.htm","date_from":"запись","sha256":"ac20d53e71682bac","parser":"sfr","converter":4,"software":"SFR","title":"Спортивное ориентирование - в школу. Спринт, 22.04.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,36,37,50],"results":[
 {"last":"ЕГОРОВ","first":"ЛЁНЯ","team":"Школа 606-6","bib":"352","status":"OK","place":1,"time":247,"splits":[21,50,80,100,132,151,205,243]},

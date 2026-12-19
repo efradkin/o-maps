@@ -6,7 +6,7 @@
 "endDate":"2015-06-21",
 "name":"Фестиваль «Белые Ночи»",
 "split":[
-{"date":"2015-06-16","source":"https://o-site.spb.ru/_races/15061621/150616_split.htm","local":"o-site.spb.ru/_races/15061621/150616_split.htm","date_from":"имя файла","sha256":"bd990cb285d29691","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 1-день, классика 40 мин, код 0830021181Я, 16.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-16","source":"https://o-site.spb.ru/_races/15061621/150616_split.htm","local":"o-site.spb.ru/_races/15061621/150616_split.htm","date_from":"имя файла","sha256":"bd990cb285d29691","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 1-день, классика 40 мин, код 0830021181Я, 16.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"Максимов","first":"Артем","team":"БелыеНочи-ВсевДЮСШ","bib":"537","status":"OK","place":1,"time":948,"splits":[198,131,456,354,526,599,931],"invalid":"накопленные времена убывают"},
@@ -933,7 +933,7 @@
 {"last":"Куприянов","first":"Виктор","team":"лично","bib":"1477","status":"MP","splits":[1867,1992,3242,null,null,null,null,null,null,null,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2015-06-17","race":"150617_split1","source":"https://o-site.spb.ru/_races/15061621/150617_split1.htm","local":"o-site.spb.ru/_races/15061621/150617_split1.htm","date_from":"имя файла","sha256":"c23437df26478f23","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 2-день, кросс 70 мин, код 0830031181Я, 17.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-17","race":"150617_split1","source":"https://o-site.spb.ru/_races/15061621/150617_split1.htm","local":"o-site.spb.ru/_races/15061621/150617_split1.htm","date_from":"имя файла","sha256":"c23437df26478f23","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 2-день, кросс 70 мин, код 0830031181Я, 17.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[57,63,64,65,67,100],"results":[
 {"last":"Сазонова","first":"Алиса","team":"Тула-ДЮСШ-Юность","bib":"1157","rank":"3ю","status":"OK","place":1,"time":1050,"splits":[112,210,402,612,907,1025]},
@@ -1652,7 +1652,7 @@
 {"last":"Соловьев","first":"Василий","team":"Азимут","bib":"417","rank":"1р","status":"MP","splits":[231,478,516,626,853,1207,1542,1943,2079,2589,2869,2941,3249,3378]}
 ]}
 ]},
-{"date":"2015-06-17","race":"150617_split2","source":"https://o-site.spb.ru/_races/15061621/150617_split2.htm","local":"o-site.spb.ru/_races/15061621/150617_split2.htm","date_from":"имя файла","sha256":"ecdadf237767c63a","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. day-2, 17.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-17","race":"150617_split2","source":"https://o-site.spb.ru/_races/15061621/150617_split2.htm","local":"o-site.spb.ru/_races/15061621/150617_split2.htm","date_from":"имя файла","sha256":"ecdadf237767c63a","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. day-2, 17.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,60,61,62,34,33,200],"results":[
 {"last":"Европейцев","first":"Александр","team":"БалтийскийБерег-ЛЛ","bib":"472","rank":"3ю","status":"OK","place":1,"time":735,"splits":[45,128,257,328,554,663,730]},
@@ -1860,7 +1860,7 @@
 {"last":"Марченко","first":"Анна","team":"U","bib":"216","rank":"3р","status":"OK","place":16,"time":8787,"splits":[200,684,989,1326,null,2022,2831,3138,3268,3439,3635,4044,4228,4804,7747,8776]}
 ]}
 ]},
-{"date":"2015-06-18","source":"https://o-site.spb.ru/_races/15061621/150618_split.htm","local":"o-site.spb.ru/_races/15061621/150618_split.htm","date_from":"имя файла","sha256":"2f9b32c100144c89","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 3-день, кросс 75 мин, код 0830031181Я, 18.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-18","source":"https://o-site.spb.ru/_races/15061621/150618_split.htm","local":"o-site.spb.ru/_races/15061621/150618_split.htm","date_from":"имя файла","sha256":"2f9b32c100144c89","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 3-день, кросс 75 мин, код 0830031181Я, 18.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[34,35,54,63,62,39,70,33,200],"results":[
 {"last":"Бебик","first":"Ярослав","team":"БелыеНочи-ВсевДЮСШ","bib":"472","status":"OK","place":1,"time":1167,"splits":[125,214,433,547,639,751,854,1018,1160]},
@@ -2788,7 +2788,7 @@
 {"last":"Крымова","first":"Елена","team":"лично","bib":"194","status":"MP","splits":[767,1147,1357,1699,4281,4600,5328,6120,6639,null,7329,7433,7524,7580,7749,7883]}
 ]}
 ]},
-{"date":"2015-06-19","source":"https://o-site.spb.ru/_races/15061621/150619_split.htm","local":"o-site.spb.ru/_races/15061621/150619_split.htm","date_from":"имя файла","sha256":"957fd922c2debff7","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 4-день, выбор 40 мин, код 0830121181Я, 19.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-19","source":"https://o-site.spb.ru/_races/15061621/150619_split.htm","local":"o-site.spb.ru/_races/15061621/150619_split.htm","date_from":"имя файла","sha256":"957fd922c2debff7","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 4-день, выбор 40 мин, код 0830121181Я, 19.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","results":[
 {"last":"Бебик","first":"Ярослав","team":"БелыеНочи-ВсевДЮСШ","bib":"472","status":"OK","place":1,"time":753,"punches":[[49,159],[31,206],[32,305],[36,370],[56,540],[200,739]]},
@@ -3743,7 +3743,7 @@
 {"last":"Степанова","first":"Анна","team":"МИР","bib":"1479","status":"OK","place":20,"time":3525,"punches":[[49,469],[31,852],[36,1021],[32,1134],[40,1433],[37,1632],[47,1975],[43,2240],[34,2391],[42,2504],[39,3008],[35,3108],[200,3503]]}
 ]}
 ]},
-{"date":"2015-06-20","source":"https://o-site.spb.ru/_races/15061621/150620_split.htm","local":"o-site.spb.ru/_races/15061621/150620_split.htm","date_from":"имя файла","sha256":"9bf4e3f55d1b7e28","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 5-день, кросс 80 мин, код 0830031181Я, 20.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-20","source":"https://o-site.spb.ru/_races/15061621/150620_split.htm","local":"o-site.spb.ru/_races/15061621/150620_split.htm","date_from":"имя файла","sha256":"9bf4e3f55d1b7e28","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 5-день, кросс 80 мин, код 0830031181Я, 20.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[84,75,76,77,200],"results":[
 {"last":"Бебик","first":"Ярослав","team":"БелыеНочи-ВсевДЮСШ","bib":"472","status":"OK","place":1,"time":477,"splits":[75,165,289,424,464]},
@@ -4854,7 +4854,7 @@
 {"last":"Muukkonen","first":"Kaija","team":"Joutsenon Kullervo","bib":"349","status":"MP","splits":[1316,1769,2872,3158,3385,3830,5252,null,null,null,null,null]}
 ]}
 ]},
-{"date":"2015-06-21","source":"https://o-site.spb.ru/_races/15061621/150621_split.htm","local":"o-site.spb.ru/_races/15061621/150621_split.htm","date_from":"имя файла","sha256":"5fdec064842cd712","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 6-день, классика 60 мин, код 0830021181Я, 21.06.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-06-21","source":"https://o-site.spb.ru/_races/15061621/150621_split.htm","local":"o-site.spb.ru/_races/15061621/150621_split.htm","date_from":"имя файла","sha256":"5fdec064842cd712","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль БелыеНочи-2015. 6-день, классика 60 мин, код 0830021181Я, 21.06.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,41,36,33,34,39,100],"results":[
 {"last":"Бебик","first":"Ярослав","team":"БелыеНочи-ВсевДЮСШ","bib":"472","status":"OK","place":1,"time":893,"splits":[139,361,440,518,689,793,868]},

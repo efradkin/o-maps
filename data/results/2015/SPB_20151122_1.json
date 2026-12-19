@@ -5,7 +5,7 @@
 "date":"2015-11-22",
 "name":"Кубок Санкт-Петербурга «СНЕЖНАЯ ТРОПА 2015/2016», 1 этап",
 "split":[
-{"date":"2015-11-22","source":"https://o-site.spb.ru/_races/151122_ST/151122_split.htm","local":"o-site.spb.ru/_races/151122_ST/151122_split.htm","date_from":"запись","sha256":"c76e21514a5d1ba4","parser":"sfr","converter":3,"software":"SFR","title":"СНЕЖНАЯ ТРОПА 2015/16 1 этап. Заданное направление СПРИНТ 25 мин., 22.11.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-11-22","source":"https://o-site.spb.ru/_races/151122_ST/151122_split.htm","local":"o-site.spb.ru/_races/151122_ST/151122_split.htm","date_from":"запись","sha256":"c76e21514a5d1ba4","parser":"sfr","converter":4,"software":"SFR","title":"СНЕЖНАЯ ТРОПА 2015/16 1 этап. Заданное направление СПРИНТ 25 мин., 22.11.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,43,61,47,59,100],"results":[
 {"last":"СТРЕЛЬНИКОВ","first":"ДМИТРИЙ","team":"022_БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"1318","status":"OK","place":1,"time":720,"splits":[138,244,310,443,615,715]},

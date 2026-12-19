@@ -5,7 +5,7 @@
 "date":"2014-02-16",
 "name":"Снежная тропа, 3 этап",
 "split":[
-{"date":"2014-02-16","source":"https://o-site.spb.ru/_races/140216/140216_split.htm","local":"o-site.spb.ru/_races/140216/140216_split.htm","date_from":"запись","sha256":"dbd0678230e2c89b","parser":"sfr","converter":3,"software":"SFR","title":"СНЕЖНАЯ ТРОПА 2013/14 3 ЭТАП. спринт (до 25мин) код: 0830011811Я, 16.02.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-02-16","source":"https://o-site.spb.ru/_races/140216/140216_split.htm","local":"o-site.spb.ru/_races/140216/140216_split.htm","date_from":"запись","sha256":"dbd0678230e2c89b","parser":"sfr","converter":4,"software":"SFR","title":"СНЕЖНАЯ ТРОПА 2013/14 3 ЭТАП. спринт (до 25мин) код: 0830011811Я, 16.02.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[48,49,50,33,41,46,100],"results":[
 {"last":"ДМИТРИЕВСКИЙ","first":"ЮРИЙ","team":"031_Веста СДЮСШОР2","bib":"404","status":"OK","place":1,"time":867,"splits":[318,386,467,567,705,824,856]},

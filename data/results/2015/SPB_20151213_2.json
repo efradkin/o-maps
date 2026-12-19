@@ -5,7 +5,7 @@
 "date":"2015-12-13",
 "name":"Рогейн-44",
 "split":[
-{"date":"2015-12-13","source":"https://o-site.spb.ru/_races/151213/151213_split.htm","local":"o-site.spb.ru/_races/151213/151213_split.htm","date_from":"запись","sha256":"dd873b03cf8632b4","parser":"sfr","converter":3,"software":"SFR","title":"\"Рогейн-44\". Спринт-рогейн, 13.12.2015. Протокол результатов (промежуточные времена).",
+{"date":"2015-12-13","source":"https://o-site.spb.ru/_races/151213/151213_split.htm","local":"o-site.spb.ru/_races/151213/151213_split.htm","date_from":"запись","sha256":"dd873b03cf8632b4","parser":"sfr","converter":4,"software":"SFR","title":"\"Рогейн-44\". Спринт-рогейн, 13.12.2015. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M-L","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"БЕЛЫЕ НОЧИ","bib":"404","status":"OK","place":1,"time":3385,"punches":[[11,65],[12,117],[17,207],[26,275],[13,424],[29,521],[27,605],[15,709],[16,866],[24,989],[21,1102],[22,1192],[19,1253],[31,1337],[18,1631],[33,1785],[30,1950],[28,2099],[32,2294],[25,2404],[34,2594],[44,2828],[14,3097],[23,3176],[20,3297]]},
@@ -151,7 +151,7 @@
 ]}
 ],
 "res":[
-{"date":"2015-12-13","source":"https://o-site.spb.ru/_races/151213/151213_res.htm","local":"o-site.spb.ru/_races/151213/151213_res.htm","date_from":"запись","sha256":"59fd868987aa4f43","parser":"sfr","converter":3,"software":"SFR","title":"\"Рогейн-44\". Спринт-рогейн, 13.12.2015. Протокол результатов.",
+{"date":"2015-12-13","source":"https://o-site.spb.ru/_races/151213/151213_res.htm","local":"o-site.spb.ru/_races/151213/151213_res.htm","date_from":"запись","sha256":"59fd868987aa4f43","parser":"sfr","converter":4,"software":"SFR","title":"\"Рогейн-44\". Спринт-рогейн, 13.12.2015. Протокол результатов.",
 "classes":[
 {"name":"M-L","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"БЕЛЫЕ НОЧИ","bib":"404","rank":"змс","status":"OK","place":1,"time":3385},

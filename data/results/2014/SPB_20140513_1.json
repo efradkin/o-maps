@@ -5,7 +5,7 @@
 "date":"2014-05-13",
 "name":"Ориентир-4",
 "split":[
-{"date":"2014-05-13","source":"http://o-site.spb.ru/_races/140323_OR/140513_split.htm","local":"o-site.spb.ru/_races/140323_OR/140513_split.htm","date_from":"запись","sha256":"0e9742bca848ae85","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4 - Первенство ЛТУ. Спринт, 13.05.2014. Протокол результатов (промежуточные времена).",
+{"date":"2014-05-13","source":"http://o-site.spb.ru/_races/140323_OR/140513_split.htm","local":"o-site.spb.ru/_races/140323_OR/140513_split.htm","date_from":"запись","sha256":"0e9742bca848ae85","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-4 - Первенство ЛТУ. Спринт, 13.05.2014. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мстуд","controls":[31,32,33,34,35,36,37,38,39,40,50,100],"results":[
 {"last":"БОБКОВ","first":"АНДРЕЙ","team":"ЛМФ","bib":"136","status":"OK","place":1,"time":954,"splits":[119,246,284,330,387,413,459,712,787,847,898,942]},
@@ -192,7 +192,7 @@
 ]}
 ],
 "res":[
-{"date":"2014-05-13","source":"http://o-site.spb.ru/_races/140323_OR/140513_res.htm","local":"o-site.spb.ru/_races/140323_OR/140513_res.htm","date_from":"запись","sha256":"1ba92daac36cb1f0","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4 - Первенство ЛТУ. Спринт, 13.05.2014. Протокол результатов.",
+{"date":"2014-05-13","source":"http://o-site.spb.ru/_races/140323_OR/140513_res.htm","local":"o-site.spb.ru/_races/140323_OR/140513_res.htm","date_from":"запись","sha256":"1ba92daac36cb1f0","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-4 - Первенство ЛТУ. Спринт, 13.05.2014. Протокол результатов.",
 "classes":[
 {"name":"Мстуд","results":[
 {"last":"БОБКОВ","first":"АНДРЕЙ","team":"ЛМФ","bib":"136","status":"OK","place":1,"time":954},
