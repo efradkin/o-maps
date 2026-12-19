@@ -5,7 +5,7 @@
 "date":"2012-03-14",
 "name":"Царскосельский Азимут",
 "res":[
-{"date":"2012-03-14","source":"https://o-site.spb.ru/_races/120314/120314_res.htm","local":"o-site.spb.ru/_races/120314/120314_res.htm","date_from":"запись","sha256":"372f7cc8d49f6137","parser":"sfr","converter":3,"software":"SFR","title":"Царкосельский Азимут. Соревнования по выбору, 14.03.2012. Протокол результатов.","duplicates":[{"source":"https://o-site.spb.ru/_races/120314/120314_split.htm","local":"o-site.spb.ru/_races/120314/120314_split.htm","sha256":"bd67bfc7e5ef9515"}],
+{"date":"2012-03-14","source":"https://o-site.spb.ru/_races/120314/120314_res.htm","local":"o-site.spb.ru/_races/120314/120314_res.htm","date_from":"запись","sha256":"372f7cc8d49f6137","parser":"sfr","converter":4,"software":"SFR","title":"Царкосельский Азимут. Соревнования по выбору, 14.03.2012. Протокол результатов.","duplicates":[{"source":"https://o-site.spb.ru/_races/120314/120314_split.htm","local":"o-site.spb.ru/_races/120314/120314_split.htm","sha256":"bd67bfc7e5ef9515"}],
 "classes":[
 {"name":"М12","results":[
 {"last":"ПРЕДКО","first":"ФЁДОР","year":2001,"team":"OK Orientir","bib":"254","status":"OK","time":1200},

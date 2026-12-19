@@ -5,7 +5,7 @@
 "date":"2013-05-26",
 "name":"Российский Азимут СПб",
 "res":[
-{"date":"2013-05-26","source":"https://o-site.spb.ru/_races/130526_SPb/130526_split.htm","local":"o-site.spb.ru/_races/130526_SPb/130526_split.htm","date_from":"запись","sha256":"058fccdc81139434","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2013. Удельный парк, 26.05.2013. Протокол результатов (порядки прохождения).",
+{"date":"2013-05-26","source":"https://o-site.spb.ru/_races/130526_SPb/130526_split.htm","local":"o-site.spb.ru/_races/130526_SPb/130526_split.htm","date_from":"запись","sha256":"058fccdc81139434","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут - 2013. Удельный парк, 26.05.2013. Протокол результатов (порядки прохождения).",
 "classes":[
 {"name":"М12","results":[
 {"last":"ДАНЧИШЕН","first":"ДАНИИЛ","team":"Красногвардейский (ЦДЮТТ \"Охта\")Ах\u0012","bib":"2200","status":"OK","place":1,"time":857},

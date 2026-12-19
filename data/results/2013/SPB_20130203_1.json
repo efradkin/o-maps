@@ -5,7 +5,7 @@
 "date":"2013-02-03",
 "name":"Университетский маркир",
 "split":[
-{"date":"2013-02-03","source":"https://o-site.spb.ru/_races/130203_Un/130203_split.htm","local":"o-site.spb.ru/_races/130203_Un/130203_split.htm","date_from":"запись","sha256":"1a445a95832ae8d2","parser":"sfr","converter":3,"software":"SFR","title":"Университетский маркир. Маркир, 03.02.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-02-03","source":"https://o-site.spb.ru/_races/130203_Un/130203_split.htm","local":"o-site.spb.ru/_races/130203_Un/130203_split.htm","date_from":"запись","sha256":"1a445a95832ae8d2","parser":"sfr","converter":4,"software":"SFR","title":"Университетский маркир. Маркир, 03.02.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[54,55,56,57,58,59,60],"results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","year":2001,"team":"калинка-Б","bib":"137","rank":"1ю","status":"OK","place":1,"time":1519,"penalty":7,"splits":[80,360,492,559,667,757,1002]},
@@ -185,7 +185,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-02-03","source":"https://o-site.spb.ru/_races/130203_Un/130203_res.htm","local":"o-site.spb.ru/_races/130203_Un/130203_res.htm","date_from":"запись","sha256":"35fc66e0c757ca89","parser":"sfr","converter":3,"software":"SFR","title":"Университетский маркир. Маркир, 03.02.2013. Протокол результатов.",
+{"date":"2013-02-03","source":"https://o-site.spb.ru/_races/130203_Un/130203_res.htm","local":"o-site.spb.ru/_races/130203_Un/130203_res.htm","date_from":"запись","sha256":"35fc66e0c757ca89","parser":"sfr","converter":4,"software":"SFR","title":"Университетский маркир. Маркир, 03.02.2013. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"ВЕРЕСОВ","first":"МИХАИЛ","year":2001,"team":"калинка-Б","bib":"137","rank":"1ю","status":"OK","place":1,"time":1519,"penalty":7},

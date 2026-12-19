@@ -5,7 +5,7 @@
 "date":"2012-09-15",
 "name":"Золотые кольца",
 "split":[
-{"date":"2012-09-15","source":"https://o-site.spb.ru/_races/120915_ZK/120915_split.htm","local":"o-site.spb.ru/_races/120915_ZK/120915_split.htm","date_from":"запись","sha256":"6c03886620f7f447","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 15.09.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-09-15","source":"https://o-site.spb.ru/_races/120915_ZK/120915_split.htm","local":"o-site.spb.ru/_races/120915_ZK/120915_split.htm","date_from":"запись","sha256":"6c03886620f7f447","parser":"sfr","converter":4,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 15.09.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"A60","results":[
 {"last":"ЛЕБЕДЕВА Н.","first":"ГРАБИС А.","team":"60, ЛЕТ","bib":"62","status":"OK","place":1,"time":6596,"punches":[[48,502],[46,659],[47,909],[45,1301],[59,2070],[58,2215],[49,2748],[100,3365],[60,3832],[57,4353],[56,4654],[55,5218],[54,5410],[53,5558],[52,5927],[51,6138]]},
@@ -54,7 +54,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-09-15","source":"https://o-site.spb.ru/_races/120915_ZK/120915_res.htm","local":"o-site.spb.ru/_races/120915_ZK/120915_res.htm","date_from":"запись","sha256":"b627545b52866c53","parser":"sfr","converter":3,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 15.09.2012. Протокол результатов.",
+{"date":"2012-09-15","source":"https://o-site.spb.ru/_races/120915_ZK/120915_res.htm","local":"o-site.spb.ru/_races/120915_ZK/120915_res.htm","date_from":"запись","sha256":"b627545b52866c53","parser":"sfr","converter":4,"software":"SFR","title":"Золотые кольца. Эстафета-выбор, 15.09.2012. Протокол результатов.",
 "classes":[
 {"name":"A60","results":[
 {"last":"ЛЕБЕДЕВА Н.","first":"ГРАБИС А.","year":1982,"team":"60, ЛЕТ","bib":"62","status":"OK","place":1,"time":6596},

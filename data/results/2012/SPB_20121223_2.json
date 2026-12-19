@@ -5,7 +5,7 @@
 "date":"2012-12-23",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2012-12-23","source":"https://o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm","local":"o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm","date_from":"запись","sha256":"6cc0642a0e96cc88","parser":"sfr","converter":3,"software":"SFR","title":"ПризДедаМороза-2012. Городской спринт бегом, 23.12.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-12-23","source":"https://o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm","local":"o-site.spb.ru/_races/121223_DMP/121223dmp_split.htm","date_from":"запись","sha256":"6cc0642a0e96cc88","parser":"sfr","converter":4,"software":"SFR","title":"ПризДедаМороза-2012. Городской спринт бегом, 23.12.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж8","controls":[31,32,33,34,35,36,37,38,39],"results":[
 {"last":"Горбатенкова","first":"Анна","team":"БН-ВсеволожскаяДЮСШ","bib":"290","rank":"1ю","status":"OK","place":1,"time":996,"splits":[60,192,305,408,470,558,732,860,966]},

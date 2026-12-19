@@ -5,7 +5,7 @@
 "date":"2012-12-15",
 "name":"Юкковский Лабиринт",
 "res":[
-{"date":"2012-12-15","source":"https://o-site.spb.ru/_races/121215/121215_res.htm","local":"o-site.spb.ru/_races/121215/121215_res.htm","date_from":"запись","sha256":"d434658c2e3731a8","parser":"sfr","converter":3,"software":"SFR","title":"Юкковский Лабиринт. КОНТРОЛЬНАЯ, 15.12.2012. Протокол результатов.",
+{"date":"2012-12-15","source":"https://o-site.spb.ru/_races/121215/121215_res.htm","local":"o-site.spb.ru/_races/121215/121215_res.htm","date_from":"запись","sha256":"d434658c2e3731a8","parser":"sfr","converter":4,"software":"SFR","title":"Юкковский Лабиринт. КОНТРОЛЬНАЯ, 15.12.2012. Протокол результатов.",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"ДИКУШНИКОВА","first":"АННА","year":2003,"team":"559школа О-СЕСТРОРЕЦК","bib":"21","status":"OK","place":1,"time":890,"penalty":0},

@@ -5,7 +5,7 @@
 "date":"2013-10-27",
 "name":"Кубок Яркого Мира. Финал",
 "split":[
-{"date":"2013-10-27","source":"http://www.o-site.spb.ru/_races/2013CupYM/131027_split.htm","local":"o-site.spb.ru/_races/2013CupYM/131027_split.htm","date_from":"запись","sha256":"afec4575d9e08372","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира, финал, п.Первомайское, 27.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-27","source":"http://www.o-site.spb.ru/_races/2013CupYM/131027_split.htm","local":"o-site.spb.ru/_races/2013CupYM/131027_split.htm","date_from":"запись","sha256":"afec4575d9e08372","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира, финал, п.Первомайское, 27.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,100],"results":[
 {"last":"Колтунова","first":"Полина","team":"БалтийскийБерег-Ф","bib":"149","rank":"1ю","status":"OK","place":1,"time":1456,"splits":[192,451,558,758,952,1201,1348,1446]},

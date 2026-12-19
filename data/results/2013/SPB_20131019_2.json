@@ -5,7 +5,7 @@
 "date":"2013-10-19",
 "name":"Золотая Осень им. Б.В.Фролова",
 "split":[
-{"date":"2013-10-19","source":"https://o-site.spb.ru/_races/131019_ZO/131019_split.htm","local":"o-site.spb.ru/_races/131019_ZO/131019_split.htm","date_from":"запись","sha256":"a46345f302258a52","parser":"sfr","converter":3,"software":"SFR","title":"\"ЗОЛОТАЯ ОСЕНЬ 2013 им. Б.В.ФРОЛОВА\". г.Выборг, спринт (25-30 мин), 19.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-19","source":"https://o-site.spb.ru/_races/131019_ZO/131019_split.htm","local":"o-site.spb.ru/_races/131019_ZO/131019_split.htm","date_from":"запись","sha256":"a46345f302258a52","parser":"sfr","converter":4,"software":"SFR","title":"\"ЗОЛОТАЯ ОСЕНЬ 2013 им. Б.В.ФРОЛОВА\". г.Выборг, спринт (25-30 мин), 19.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[58,37,63,47,62,60,35,50,66,64],"results":[
 {"last":"ПЕТРОВ","first":"АРТЕМ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"10","status":"OK","place":1,"time":1773,"splits":[144,243,499,611,843,931,1478,1521,1657,1746]},
@@ -246,7 +246,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-10-19","source":"https://o-site.spb.ru/_races/131019_ZO/131019_res.htm","local":"o-site.spb.ru/_races/131019_ZO/131019_res.htm","date_from":"запись","sha256":"b47b4a17c58b66b9","parser":"sfr","converter":3,"software":"SFR","title":"\"ЗОЛОТАЯ ОСЕНЬ 2013 им. Б.В.ФРОЛОВА\". г.Выборг, спринт (25-30 мин), 19.10.2013. Протокол результатов.",
+{"date":"2013-10-19","source":"https://o-site.spb.ru/_races/131019_ZO/131019_res.htm","local":"o-site.spb.ru/_races/131019_ZO/131019_res.htm","date_from":"запись","sha256":"b47b4a17c58b66b9","parser":"sfr","converter":4,"software":"SFR","title":"\"ЗОЛОТАЯ ОСЕНЬ 2013 им. Б.В.ФРОЛОВА\". г.Выборг, спринт (25-30 мин), 19.10.2013. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ПЕТРОВ","first":"АРТЕМ","year":2003,"team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"10","rank":"1ю","status":"OK","place":1,"time":1773},

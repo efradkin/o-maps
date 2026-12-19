@@ -5,7 +5,7 @@
 "date":"2013-05-19",
 "name":"Первенство СПб среди обучающихся",
 "split":[
-{"date":"2013-05-19","source":"https://o-site.spb.ru/_races/130519/130519_split.htm","local":"o-site.spb.ru/_races/130519/130519_split.htm","date_from":"запись","sha256":"033c1b642f6e8004","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПб по спортивному ориентированию среди обучающихся. Классика 35, 19.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-19","source":"https://o-site.spb.ru/_races/130519/130519_split.htm","local":"o-site.spb.ru/_races/130519/130519_split.htm","date_from":"запись","sha256":"033c1b642f6e8004","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СПб по спортивному ориентированию среди обучающихся. Классика 35, 19.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо10","controls":[33,42,45,60,100],"results":[
 {"last":"ТКАЧЁВ","first":"МИХАИЛ","team":"О-СЕСТРОРЕЦК","bib":"111","status":"OK","place":1,"time":1254,"splits":[296,545,806,1152,1213]},
@@ -604,7 +604,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-05-19","source":"https://o-site.spb.ru/_races/130519/130519_res.htm","local":"o-site.spb.ru/_races/130519/130519_res.htm","date_from":"запись","sha256":"151e3c454095196d","parser":"sfr","converter":3,"software":"SFR","title":"Первенство СПб по спортивному ориентированию среди обучающихся. Классика 35, 19.05.2013. Протокол результатов.",
+{"date":"2013-05-19","source":"https://o-site.spb.ru/_races/130519/130519_res.htm","local":"o-site.spb.ru/_races/130519/130519_res.htm","date_from":"запись","sha256":"151e3c454095196d","parser":"sfr","converter":4,"software":"SFR","title":"Первенство СПб по спортивному ориентированию среди обучающихся. Классика 35, 19.05.2013. Протокол результатов.",
 "classes":[
 {"name":"Мдо10","results":[
 {"last":"ТКАЧЁВ","first":"МИХАИЛ","year":2004,"team":"О-СЕСТРОРЕЦК","bib":"111","rank":"3ю","status":"OK","place":1,"time":1254},

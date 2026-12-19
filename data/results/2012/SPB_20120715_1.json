@@ -5,7 +5,7 @@
 "date":"2012-07-15",
 "name":"Кубок Яркого Мира 2012, 3 этап",
 "split":[
-{"date":"2012-07-15","source":"http://www.o-site.spb.ru/_races/2012CupYM/120715_split.htm","local":"o-site.spb.ru/_races/2012CupYM/120715_split.htm","date_from":"запись","sha256":"7c094f7cc8ed7fbf","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 3-й этап, 15.07.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-07-15","source":"http://www.o-site.spb.ru/_races/2012CupYM/120715_split.htm","local":"o-site.spb.ru/_races/2012CupYM/120715_split.htm","date_from":"запись","sha256":"7c094f7cc8ed7fbf","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира. 3-й этап, 15.07.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,56,37,100],"results":[
 {"last":"Меркулова","first":"Маргарита","team":"лично","bib":"377","rank":"1ю","status":"OK","place":1,"time":1768,"splits":[83,287,717,977,1414,1605,1707]},

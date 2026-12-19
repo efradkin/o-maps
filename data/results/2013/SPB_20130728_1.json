@@ -5,7 +5,7 @@
 "date":"2013-07-28",
 "name":"Ориентир-10",
 "split":[
-{"date":"2013-07-28","source":"http://o-site.spb.ru/_races/130331_OR/130728_split.htm","local":"o-site.spb.ru/_races/130331_OR/130728_split.htm","date_from":"запись","sha256":"5264d237e3d1583f","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-10. Классика, 28.07.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-07-28","source":"http://o-site.spb.ru/_races/130331_OR/130728_split.htm","local":"o-site.spb.ru/_races/130331_OR/130728_split.htm","date_from":"запись","sha256":"5264d237e3d1583f","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-10. Классика, 28.07.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,33,57,34,36,37,46,38,40,42,43,44,39,45,47,48,50,51,53,54,56],"results":[
 {"last":"ИСТОМИН","first":"РОМАН","team":"ЛИЧНО","bib":"232","status":"OK","place":1,"time":4384,"splits":[317,550,788,892,1006,1205,1416,1739,1973,2266,2412,2598,2896,3128,3286,3364,3575,3831,4097,4210,4362]},
@@ -118,7 +118,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-07-28","source":"http://o-site.spb.ru/_races/130331_OR/130728_res.htm","local":"o-site.spb.ru/_races/130331_OR/130728_res.htm","date_from":"запись","sha256":"1a0497f48590bf1f","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-10. Классика, 28.07.2013. Протокол результатов.",
+{"date":"2013-07-28","source":"http://o-site.spb.ru/_races/130331_OR/130728_res.htm","local":"o-site.spb.ru/_races/130331_OR/130728_res.htm","date_from":"запись","sha256":"1a0497f48590bf1f","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-10. Классика, 28.07.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ИСТОМИН","first":"РОМАН","year":1984,"team":"ЛИЧНО","bib":"232","rank":"кмс","status":"OK","place":1,"time":4384},

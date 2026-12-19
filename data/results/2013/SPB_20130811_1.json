@@ -5,7 +5,7 @@
 "date":"2013-08-11",
 "name":"Ориентир-11",
 "split":[
-{"date":"2013-08-11","source":"http://o-site.spb.ru/_races/130331_OR/130811_split.htm","local":"o-site.spb.ru/_races/130331_OR/130811_split.htm","date_from":"запись","sha256":"e2c755a6f2f263b0","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-11. Классика40, 11.08.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-08-11","source":"http://o-site.spb.ru/_races/130331_OR/130811_split.htm","local":"o-site.spb.ru/_races/130331_OR/130811_split.htm","date_from":"запись","sha256":"e2c755a6f2f263b0","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-11. Классика40, 11.08.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[52,48,47,46,45,44,43,42,41,40,39,38,37,49,54,36,35,53,34,33,32,31,33,53,55],"results":[
 {"last":"НАУМОВ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"84","status":"OK","place":1,"time":2673,"splits":[66,134,209,301,492,543,681,772,835,990,1101,1323,1449,1612,1708,1878,1942,2099,2193,2275,2350,2432,2530,2599,2654]},
@@ -101,7 +101,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-08-11","source":"http://o-site.spb.ru/_races/130331_OR/130811_res.htm","local":"o-site.spb.ru/_races/130331_OR/130811_res.htm","date_from":"запись","sha256":"38f90a4fceabb079","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-11. Классика40, 11.08.2013. Протокол результатов.",
+{"date":"2013-08-11","source":"http://o-site.spb.ru/_races/130331_OR/130811_res.htm","local":"o-site.spb.ru/_races/130331_OR/130811_res.htm","date_from":"запись","sha256":"38f90a4fceabb079","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-11. Классика40, 11.08.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"НАУМОВ","first":"ДМИТРИЙ","year":1994,"team":"Белые Ночи","bib":"84","rank":"мс","status":"OK","place":1,"time":2673},

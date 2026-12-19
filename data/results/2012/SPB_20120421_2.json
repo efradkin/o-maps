@@ -6,7 +6,7 @@
 "endDate":"2012-04-22",
 "name":"Сосновоборские Дюны",
 "split":[
-{"date":"2012-04-21","source":"https://o-site.spb.ru/_races/12042122/120421_split.htm","local":"o-site.spb.ru/_races/12042122/120421_split.htm","date_from":"имя файла","sha256":"af91848de31e194d","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны - 2012. Спринт 25 мин., 21.04.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-04-21","source":"https://o-site.spb.ru/_races/12042122/120421_split.htm","local":"o-site.spb.ru/_races/12042122/120421_split.htm","date_from":"имя файла","sha256":"af91848de31e194d","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские дюны - 2012. Спринт 25 мин., 21.04.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[77,55,52,59,60,62,67,100],"results":[
 {"last":"ИГРУНОВ","first":"ВАСИЛИЙ","team":"ЮВЕНТА_СОСНОВЫЙ БОР_шк","bib":"878","status":"OK","place":1,"time":1019,"splits":[80,320,373,601,636,753,869,1006]},
@@ -537,7 +537,7 @@
 {"last":"ЯБЛОНСКАЯ","first":"СОФИЯ","team":"Азимут","bib":"254","status":"MP","splits":[291,585,709,791,1112,null,null,2084,null,null,null,null,null,2884]}
 ]}
 ]},
-{"date":"2012-04-22","source":"https://o-site.spb.ru/_races/12042122/120422_split1.htm","local":"o-site.spb.ru/_races/12042122/120422_split1.htm","date_from":"имя файла","sha256":"3a74853b1716c6dc","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны - 2012. Классика 45 мин., 22.04.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-04-22","source":"https://o-site.spb.ru/_races/12042122/120422_split1.htm","local":"o-site.spb.ru/_races/12042122/120422_split1.htm","date_from":"имя файла","sha256":"3a74853b1716c6dc","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские дюны - 2012. Классика 45 мин., 22.04.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[34,38,39,50,45,55,94,32,31,100],"results":[
 {"last":"КУЗЬМИН","first":"АНДРЕЙ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"332","status":"OK","place":1,"time":1325,"splits":[73,219,345,502,668,917,1118,1202,1229,1297]},
@@ -1409,7 +1409,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-04-21","source":"https://o-site.spb.ru/_races/12042122/120421_res.htm","local":"o-site.spb.ru/_races/12042122/120421_res.htm","date_from":"имя файла","sha256":"541cd0a13eb46378","parser":"sfr","converter":3,"software":"SFR","title":"Сосновоборские дюны - 2012. Спринт 25 мин., 21.04.2012. Протокол результатов.",
+{"date":"2012-04-21","source":"https://o-site.spb.ru/_races/12042122/120421_res.htm","local":"o-site.spb.ru/_races/12042122/120421_res.htm","date_from":"имя файла","sha256":"541cd0a13eb46378","parser":"sfr","converter":4,"software":"SFR","title":"Сосновоборские дюны - 2012. Спринт 25 мин., 21.04.2012. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"ИГРУНОВ","first":"ВАСИЛИЙ","year":2002,"team":"ЮВЕНТА_СОСНОВЫЙ БОР_шк","bib":"878","rank":"1ю","status":"OK","place":1,"time":1019},

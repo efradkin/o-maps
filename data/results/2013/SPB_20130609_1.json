@@ -5,7 +5,7 @@
 "date":"2013-06-09",
 "name":"Ориентир-8",
 "split":[
-{"date":"2013-06-09","source":"http://o-site.spb.ru/_races/130331_OR/130609_split.htm","local":"o-site.spb.ru/_races/130331_OR/130609_split.htm","date_from":"запись","sha256":"67698db790469b7b","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-8. Тренировочный старт, 09.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-09","source":"http://o-site.spb.ru/_races/130331_OR/130609_split.htm","local":"o-site.spb.ru/_races/130331_OR/130609_split.htm","date_from":"запись","sha256":"67698db790469b7b","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-8. Тренировочный старт, 09.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[51,31,33,34,36,39,49,48,46,45,44,43,41,45,47,40,39,35,37,32,38,50,52,53],"results":[
 {"last":"МЕДЯНЦЕВ","first":"ВЛАДИМИР","team":"ВИФК","bib":"4","status":"OK","place":1,"time":4684,"splits":[89,207,357,533,757,856,1017,1130,1523,1728,1847,2055,2163,2498,2804,3041,3132,3322,3530,3771,3996,4223,4527,4643]},
@@ -124,7 +124,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-06-09","source":"http://o-site.spb.ru/_races/130331_OR/130609_res.htm","local":"o-site.spb.ru/_races/130331_OR/130609_res.htm","date_from":"запись","sha256":"05ee009c7c08927f","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-8. Тренировочный старт, 09.06.2013. Протокол результатов.",
+{"date":"2013-06-09","source":"http://o-site.spb.ru/_races/130331_OR/130609_res.htm","local":"o-site.spb.ru/_races/130331_OR/130609_res.htm","date_from":"запись","sha256":"05ee009c7c08927f","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-8. Тренировочный старт, 09.06.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"МЕДЯНЦЕВ","first":"ВЛАДИМИР","year":1990,"team":"ВИФК","bib":"4","status":"OK","place":1,"time":4684},

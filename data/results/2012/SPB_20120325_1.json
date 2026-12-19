@@ -5,7 +5,7 @@
 "date":"2012-03-25",
 "name":"Ориентир-1",
 "split":[
-{"date":"2012-03-25","source":"http://o-site.spb.ru/_races/120325_Or/120325_split_.htm","local":"o-site.spb.ru/_races/120325_Or/120325_split_.htm","date_from":"запись","sha256":"08bad8bef5313f35","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-1. Заданное направление, 25.03.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-03-25","source":"http://o-site.spb.ru/_races/120325_Or/120325_split_.htm","local":"o-site.spb.ru/_races/120325_Or/120325_split_.htm","date_from":"запись","sha256":"08bad8bef5313f35","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-1. Заданное направление, 25.03.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[47,43,44,45,42,41,40,39,38,37,36,35,46,33,32],"results":[
 {"last":"ЯКУПОВ","first":"РАФИК","team":"УЛЬЯНОВСК","bib":"67","status":"OK","place":1,"time":1546,"splits":[139,319,359,413,571,663,722,771,811,907,998,1066,1159,1235,1377]},
@@ -122,7 +122,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-03-25","source":"http://o-site.spb.ru/_races/120325_Or/120325_res_.htm","local":"o-site.spb.ru/_races/120325_Or/120325_res_.htm","date_from":"запись","sha256":"1f9206a42d247d54","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-1. Заданное направление, 25.03.2012. Протокол результатов.",
+{"date":"2012-03-25","source":"http://o-site.spb.ru/_races/120325_Or/120325_res_.htm","local":"o-site.spb.ru/_races/120325_Or/120325_res_.htm","date_from":"запись","sha256":"1f9206a42d247d54","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-1. Заданное направление, 25.03.2012. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЯКУПОВ","first":"РАФИК","year":1984,"team":"УЛЬЯНОВСК","bib":"67","rank":"кмс","status":"OK","place":1,"time":1546},

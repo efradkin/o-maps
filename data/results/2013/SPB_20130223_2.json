@@ -5,7 +5,7 @@
 "date":"2013-02-23",
 "name":"Всеволожская тропа, 3 этап",
 "split":[
-{"date":"2013-02-23","source":"http://www.o-site.spb.ru/_races/130407/130223_split.htm","local":"o-site.spb.ru/_races/130407/130223_split.htm","date_from":"запись","sha256":"190e52991e6780ff","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа - 3-й этап. Выбор, 23.02.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-02-23","source":"http://www.o-site.spb.ru/_races/130407/130223_split.htm","local":"o-site.spb.ru/_races/130407/130223_split.htm","date_from":"запись","sha256":"190e52991e6780ff","parser":"sfr","converter":4,"software":"SFR","title":"Всеволожская тропа - 3-й этап. Выбор, 23.02.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М8","results":[
 {"last":"СОРОКИН","first":"КИРИЛЛ","year":2005,"team":"КУЗЬМОЛОВО 110%","bib":"771","status":"OK","place":1,"time":2067,"punches":[[41,301],[43,603],[42,1175],[40,1738]]}
@@ -153,7 +153,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-02-23","source":"http://www.o-site.spb.ru/_races/130407/130223_res.htm","local":"o-site.spb.ru/_races/130407/130223_res.htm","date_from":"запись","sha256":"ee7261c19648d5eb","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа - 3-й этап. Выбор, 23.02.2013. Протокол результатов.",
+{"date":"2013-02-23","source":"http://www.o-site.spb.ru/_races/130407/130223_res.htm","local":"o-site.spb.ru/_races/130407/130223_res.htm","date_from":"запись","sha256":"ee7261c19648d5eb","parser":"sfr","converter":4,"software":"SFR","title":"Всеволожская тропа - 3-й этап. Выбор, 23.02.2013. Протокол результатов.",
 "classes":[
 {"name":"М8","results":[
 {"last":"СОРОКИН","first":"КИРИЛЛ","year":2005,"team":"КУЗЬМОЛОВО 110%","bib":"771","status":"OK","place":1,"time":2067}

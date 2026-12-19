@@ -5,7 +5,7 @@
 "date":"2013-03-31",
 "name":"Ориентир-1",
 "split":[
-{"date":"2013-03-31","source":"http://o-site.spb.ru/_races/130331_OR/130331_split_.htm","local":"o-site.spb.ru/_races/130331_OR/130331_split_.htm","date_from":"запись","sha256":"b6d9f34be013a446","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-1. Выбор, 31.03.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-03-31","source":"http://o-site.spb.ru/_races/130331_OR/130331_split_.htm","local":"o-site.spb.ru/_races/130331_OR/130331_split_.htm","date_from":"запись","sha256":"b6d9f34be013a446","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-1. Выбор, 31.03.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГАВРИЛОВ","first":"ИГОРЬ","team":"ПРО-СПОРТ","bib":"25","status":"OK","place":1,"time":1616,"punches":[[44,303],[45,416],[42,473],[41,563],[46,682],[40,767],[43,874],[37,1012],[36,1111],[34,1187],[35,1233],[32,1359],[33,1408],[31,1506]]},
@@ -130,7 +130,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-03-31","source":"http://o-site.spb.ru/_races/130331_OR/130331_res_.htm","local":"o-site.spb.ru/_races/130331_OR/130331_res_.htm","date_from":"запись","sha256":"8152a4c6a33eb2e4","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-1. Выбор, 31.03.2013. Протокол результатов.",
+{"date":"2013-03-31","source":"http://o-site.spb.ru/_races/130331_OR/130331_res_.htm","local":"o-site.spb.ru/_races/130331_OR/130331_res_.htm","date_from":"запись","sha256":"8152a4c6a33eb2e4","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-1. Выбор, 31.03.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГАВРИЛОВ","first":"ИГОРЬ","year":1973,"team":"ПРО-СПОРТ","bib":"25","rank":"кмс","status":"OK","place":1,"time":1616},

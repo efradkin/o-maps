@@ -5,7 +5,7 @@
 "date":"2013-08-31",
 "name":"Кубок Яркого Мира 2013, 8 этап",
 "split":[
-{"date":"2013-08-31","source":"http://www.o-site.spb.ru/_races/2013CupYM/130831_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130831_split.htm","date_from":"запись","sha256":"8ddaf61278246ba8","parser":"sfr","converter":3,"software":"SFR","title":"КубокЯркогоМиа. 8 этап, 31.08.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-08-31","source":"http://www.o-site.spb.ru/_races/2013CupYM/130831_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130831_split.htm","date_from":"запись","sha256":"8ddaf61278246ba8","parser":"sfr","converter":4,"software":"SFR","title":"КубокЯркогоМиа. 8 этап, 31.08.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,35,36,31,32,33,100],"results":[
 {"last":"Засимовская","first":"Ксения","team":"БалтийскийБерег-Ф","bib":"377","rank":"1ю","status":"OK","place":1,"time":1240,"splits":[98,281,457,815,1009,1111,1225]},

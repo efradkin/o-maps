@@ -5,7 +5,7 @@
 "date":"2012-09-19",
 "name":"Sprint Tour Spb",
 "split":[
-{"date":"2012-09-19","source":"http://o-site.spb.ru/_races/121013/120919_split.htm","local":"o-site.spb.ru/_races/121013/120919_split.htm","date_from":"запись","sha256":"59ef91dec0680c81","parser":"sfr","converter":3,"software":"SFR","title":"Sprint Tour SPB 1 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины х Мужчины",
+{"date":"2012-09-19","source":"http://o-site.spb.ru/_races/121013/120919_split.htm","local":"o-site.spb.ru/_races/121013/120919_split.htm","date_from":"запись","sha256":"59ef91dec0680c81","parser":"sfr","converter":4,"software":"SFR","title":"Sprint Tour SPB 1 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины х Мужчины",
 "classes":[
 {"name":"Мужчины","controls":[35,36,37,38,39,40,42,43,44,45,47,41,46,31,32,33,34],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"ЛИЧНО","bib":"35","status":"OK","place":1,"time":958,"splits":[40,127,189,224,273,297,341,408,494,538,574,596,null,715,833,881,946]},

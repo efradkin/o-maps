@@ -5,7 +5,7 @@
 "date":"2013-12-22",
 "name":"Приз Деда Мороза",
 "split":[
-{"date":"2013-12-22","source":"https://o-site.spb.ru/_races/131222wn/131222_split.htm","local":"o-site.spb.ru/_races/131222wn/131222_split.htm","date_from":"запись","sha256":"944a59bfb26f2d04","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. Средняя дист., 22.12.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-12-22","source":"https://o-site.spb.ru/_races/131222wn/131222_split.htm","local":"o-site.spb.ru/_races/131222wn/131222_split.htm","date_from":"запись","sha256":"944a59bfb26f2d04","parser":"sfr","converter":4,"software":"SFR","title":"Приз Деда Мороза. Средняя дист., 22.12.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭлита","controls":[38,32,42,37,31,33,34,39,48,45,46,43,47,40,49,44,41,50,35,36],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"110%","bib":"777","status":"OK","place":1,"time":1179,"splits":[72,118,140,180,218,296,372,476,582,624,746,810,855,876,934,988,1079,1109,1134,1169]},
@@ -484,7 +484,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-12-22","source":"https://o-site.spb.ru/_races/131222wn/131222_res.htm","local":"o-site.spb.ru/_races/131222wn/131222_res.htm","date_from":"запись","sha256":"4602ebf98f6282a3","parser":"sfr","converter":3,"software":"SFR","title":"Приз Деда Мороза. Средняя дист., 22.12.2013. Протокол результатов.",
+{"date":"2013-12-22","source":"https://o-site.spb.ru/_races/131222wn/131222_res.htm","local":"o-site.spb.ru/_races/131222wn/131222_res.htm","date_from":"запись","sha256":"4602ebf98f6282a3","parser":"sfr","converter":4,"software":"SFR","title":"Приз Деда Мороза. Средняя дист., 22.12.2013. Протокол результатов.",
 "classes":[
 {"name":"МЭлита","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"110%","bib":"777","rank":"змс","status":"OK","place":1,"time":1179},

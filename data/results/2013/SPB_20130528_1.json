@@ -5,7 +5,7 @@
 "date":"2013-05-28",
 "name":"Ориентир-7",
 "split":[
-{"date":"2013-05-28","source":"http://o-site.spb.ru/_races/130331_OR/130528_split.htm","local":"o-site.spb.ru/_races/130331_OR/130528_split.htm","date_from":"запись","sha256":"a74c4a075272981a","parser":"sfr","converter":3,"software":"SFR","title":"Ориетир-7. Трен.старт, 28.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-28","source":"http://o-site.spb.ru/_races/130331_OR/130528_split.htm","local":"o-site.spb.ru/_races/130331_OR/130528_split.htm","date_from":"запись","sha256":"a74c4a075272981a","parser":"sfr","converter":4,"software":"SFR","title":"Ориетир-7. Трен.старт, 28.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[52,50,49,47,35,36,40,38,37,42,43,44,45,46,34,31,32,33,53],"results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"Гусев","bib":"44","status":"OK","place":1,"time":2469,"splits":[187,303,388,454,596,702,833,875,1042,1204,1369,1502,1617,1776,1957,2140,2266,2330,2418]},
@@ -63,7 +63,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-05-28","source":"http://o-site.spb.ru/_races/130331_OR/130528_res.htm","local":"o-site.spb.ru/_races/130331_OR/130528_res.htm","date_from":"запись","sha256":"2186a7ecc5fd73d9","parser":"sfr","converter":3,"software":"SFR","title":"Ориетир-7. Трен.старт, 28.05.2013. Протокол результатов.",
+{"date":"2013-05-28","source":"http://o-site.spb.ru/_races/130331_OR/130528_res.htm","local":"o-site.spb.ru/_races/130331_OR/130528_res.htm","date_from":"запись","sha256":"2186a7ecc5fd73d9","parser":"sfr","converter":4,"software":"SFR","title":"Ориетир-7. Трен.старт, 28.05.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","year":1970,"team":"Гусев","bib":"44","rank":"мс","status":"OK","place":1,"time":2469},

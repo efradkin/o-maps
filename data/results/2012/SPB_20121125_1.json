@@ -5,7 +5,7 @@
 "date":"2012-11-25",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2012-11-25","source":"https://o-site.spb.ru/_races/120325_Or/121125_split_.htm","local":"o-site.spb.ru/_races/120325_Or/121125_split_.htm","date_from":"запись","sha256":"24d46aae7fc78331","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-11-25","source":"https://o-site.spb.ru/_races/120325_Or/121125_split_.htm","local":"o-site.spb.ru/_races/120325_Or/121125_split_.htm","date_from":"запись","sha256":"24d46aae7fc78331","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А","controls":[31,34,37,46,40,49,43,100],"results":[
 {"last":"ГОРБАТЕНКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"301","status":"OK","place":1,"time":2214,"splits":[167,715,818,1153,1362,1859,null,2210]},
@@ -254,7 +254,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-11-25","source":"https://o-site.spb.ru/_races/120325_Or/121125_res_.htm","local":"o-site.spb.ru/_races/120325_Or/121125_res_.htm","date_from":"запись","sha256":"9744a4000644a271","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2012. Протокол результатов.",
+{"date":"2012-11-25","source":"https://o-site.spb.ru/_races/120325_Or/121125_res_.htm","local":"o-site.spb.ru/_races/120325_Or/121125_res_.htm","date_from":"запись","sha256":"9744a4000644a271","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир \"НатАлка\". Тренировка, 25.11.2012. Протокол результатов.",
 "classes":[
 {"name":"А","results":[
 {"last":"ГОРБАТЕНКОВ","first":"ИГОРЬ","year":1971,"team":"БЕЛЫЕ НОЧИ Всеволожская ДЮСШ","bib":"301","rank":"мс","status":"OK","place":1,"time":2214},

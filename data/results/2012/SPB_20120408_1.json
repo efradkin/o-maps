@@ -5,7 +5,7 @@
 "date":"2012-04-08",
 "name":"Всеволожская тропа 2012, 5 этап",
 "split":[
-{"date":"2012-04-08","source":"https://o-site.spb.ru/_races/120408_tropa/120408_split.htm","local":"o-site.spb.ru/_races/120408_tropa/120408_split.htm","date_from":"запись","sha256":"072b3961cb13646c","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа-2012 5 этап. Спринт, 08.04.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-04-08","source":"https://o-site.spb.ru/_races/120408_tropa/120408_split.htm","local":"o-site.spb.ru/_races/120408_tropa/120408_split.htm","date_from":"запись","sha256":"072b3961cb13646c","parser":"sfr","converter":4,"software":"SFR","title":"Всеволожская тропа-2012 5 этап. Спринт, 08.04.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,110],"results":[
 {"last":"ГОРОХОВ","first":"СЕРГЕЙ","team":"NORD WEST","bib":"161","status":"OK","place":1,"time":1075,"splits":[77,189,256,327,null,441,513,557,609,657,697,822,879,918,1034,1066]},
@@ -256,7 +256,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-04-08","source":"https://o-site.spb.ru/_races/120408_tropa/120408_res.htm","local":"o-site.spb.ru/_races/120408_tropa/120408_res.htm","date_from":"запись","sha256":"401a8ff9e7fbece9","parser":"sfr","converter":3,"software":"SFR","title":"Всеволожская тропа-2012 5 этап. Спринт, 08.04.2012. Протокол результатов.",
+{"date":"2012-04-08","source":"https://o-site.spb.ru/_races/120408_tropa/120408_res.htm","local":"o-site.spb.ru/_races/120408_tropa/120408_res.htm","date_from":"запись","sha256":"401a8ff9e7fbece9","parser":"sfr","converter":4,"software":"SFR","title":"Всеволожская тропа-2012 5 этап. Спринт, 08.04.2012. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ГОРОХОВ","first":"СЕРГЕЙ","year":1987,"team":"NORD WEST","bib":"161","rank":"мс","status":"OK","place":1,"time":1075},

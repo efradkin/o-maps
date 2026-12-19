@@ -5,7 +5,7 @@
 "date":"2013-04-24",
 "name":"Первенство Фрунзенского р-на среди школьников",
 "split":[
-{"date":"2013-04-24","source":"https://o-site.spb.ru/_races/130424_Fr/130424_split.htm","local":"o-site.spb.ru/_races/130424_Fr/130424_split.htm","date_from":"запись","sha256":"4e752f7bfd6fbd6a","parser":"sfr","converter":3,"software":"SFR","title":"П-во Фрунз.р-на среди школьников. Спринт, 10:55:38 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М18 Ж18 М16 Ж16 М14 Ж14 М12 Ж12 М18",
+{"date":"2013-04-24","source":"https://o-site.spb.ru/_races/130424_Fr/130424_split.htm","local":"o-site.spb.ru/_races/130424_Fr/130424_split.htm","date_from":"запись","sha256":"4e752f7bfd6fbd6a","parser":"sfr","converter":4,"software":"SFR","title":"П-во Фрунз.р-на среди школьников. Спринт, 10:55:38 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М18 Ж18 М16 Ж16 М14 Ж14 М12 Ж12 М18",
 "classes":[
 {"name":"М18","controls":[43,21,34,38,22,23,36,31,32],"results":[
 {"last":"ПЕРКОВ","first":"СЕРГЕЙ","team":"292-1","bib":"121","status":"OK","place":1,"time":2281,"splits":[192,441,559,669,780,905,1481,1681,2156]},
@@ -228,7 +228,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-04-24","source":"https://o-site.spb.ru/_races/130424_Fr/130424_res.htm","local":"o-site.spb.ru/_races/130424_Fr/130424_res.htm","date_from":"запись","sha256":"d3ad130d1fac725f","parser":"sfr","converter":3,"software":"SFR","title":"П-во Фрунз.р-на среди школьников. Спринт, 10:55:38 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М18 Ж18 М16 Ж16 М14 Ж14 М12 Ж12 ФИТ",
+{"date":"2013-04-24","source":"https://o-site.spb.ru/_races/130424_Fr/130424_res.htm","local":"o-site.spb.ru/_races/130424_Fr/130424_res.htm","date_from":"запись","sha256":"d3ad130d1fac725f","parser":"sfr","converter":4,"software":"SFR","title":"П-во Фрунз.р-на среди школьников. Спринт, 10:55:38 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М18 Ж18 М16 Ж16 М14 Ж14 М12 Ж12 ФИТ",
 "classes":[
 {"name":"М18","results":[
 {"last":"ПЕРКОВ","first":"СЕРГЕЙ","year":1997,"team":"292-1","bib":"1","status":"OK","place":1,"time":2281},

@@ -5,7 +5,7 @@
 "date":"2013-09-29",
 "name":"Марафон на холмах Яппиля",
 "split":[
-{"date":"2013-09-29","source":"https://o-site.spb.ru/_races/130929/130929_split.htm","local":"o-site.spb.ru/_races/130929/130929_split.htm","date_from":"запись","sha256":"8cc5a468cc581e34","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля. Удлиненная дистанция, 29.09.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-09-29","source":"https://o-site.spb.ru/_races/130929/130929_split.htm","local":"o-site.spb.ru/_races/130929/130929_split.htm","date_from":"запись","sha256":"8cc5a468cc581e34","parser":"sfr","converter":4,"software":"SFR","title":"Марафон на холмах Яппиля. Удлиненная дистанция, 29.09.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо9","controls":[81,82,83,84,85,100],"results":[
 {"last":"КОМАРОВ","first":"ОЛЕГ","team":"КАЛИНКА ИВС","bib":"905","status":"OK","place":1,"time":1113,"splits":[206,328,465,647,969,1090]},
@@ -690,7 +690,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-09-29","source":"https://o-site.spb.ru/_races/130929/130929_res.htm","local":"o-site.spb.ru/_races/130929/130929_res.htm","date_from":"запись","sha256":"f52204b8eb545360","parser":"sfr","converter":3,"software":"SFR","title":"Марафон на холмах Яппиля. Удлиненная дистанция, 29.09.2013. Протокол результатов.",
+{"date":"2013-09-29","source":"https://o-site.spb.ru/_races/130929/130929_res.htm","local":"o-site.spb.ru/_races/130929/130929_res.htm","date_from":"запись","sha256":"f52204b8eb545360","parser":"sfr","converter":4,"software":"SFR","title":"Марафон на холмах Яппиля. Удлиненная дистанция, 29.09.2013. Протокол результатов.",
 "classes":[
 {"name":"Мдо9","results":[
 {"last":"КОМАРОВ","first":"ОЛЕГ","year":2005,"team":"КАЛИНКА ИВС","bib":"905","rank":"3ю","status":"OK","place":1,"time":1113},

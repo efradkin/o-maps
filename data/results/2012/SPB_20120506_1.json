@@ -5,7 +5,7 @@
 "date":"2012-05-06",
 "name":"Кубок Яркого Мира 2012, 1 этап",
 "split":[
-{"date":"2012-05-06","source":"http://www.o-site.spb.ru/_races/2012CupYM/120506_split.htm","local":"o-site.spb.ru/_races/2012CupYM/120506_split.htm","date_from":"запись","sha256":"253b3f421dfe621e","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 1 этап, 06.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-06","source":"http://www.o-site.spb.ru/_races/2012CupYM/120506_split.htm","local":"o-site.spb.ru/_races/2012CupYM/120506_split.htm","date_from":"запись","sha256":"253b3f421dfe621e","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира. 1 этап, 06.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,34,40,35,36,39,33,100],"results":[
 {"last":"Брусова","first":"Елена","team":"СеверныйВетер","bib":"226","rank":"1ю","status":"OK","place":1,"time":1173,"splits":[77,140,204,396,513,648,808,1102,1166]},

@@ -5,7 +5,7 @@
 "date":"2012-10-03",
 "name":"Sprint Tour SPb, 3 этап",
 "split":[
-{"date":"2012-10-03","source":"http://o-site.spb.ru/_races/121013/121003_split.htm","local":"o-site.spb.ru/_races/121013/121003_split.htm","date_from":"запись","sha256":"4dd8a0e88b380011","parser":"sfr","converter":3,"software":"SFR","title":"Sprint Tour SPb 3 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Мужчины",
+{"date":"2012-10-03","source":"http://o-site.spb.ru/_races/121013/121003_split.htm","local":"o-site.spb.ru/_races/121013/121003_split.htm","date_from":"запись","sha256":"4dd8a0e88b380011","parser":"sfr","converter":4,"software":"SFR","title":"Sprint Tour SPb 3 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Мужчины",
 "classes":[
 {"name":"Мужчины","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,46,47],"results":[
 {"last":"МАСЛОВСКИЙ","first":"ДМИТРИЙ","team":"ПЕТРОДВОРЕЦ","bib":"7","status":"OK","place":1,"time":877,"splits":[57,163,180,213,267,291,355,393,434,498,532,651,700,756,785,809,null,857]},
@@ -108,7 +108,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-10-03","source":"http://o-site.spb.ru/_races/121013/121003_res.htm","local":"o-site.spb.ru/_races/121013/121003_res.htm","date_from":"запись","sha256":"2e8587dc744db175","parser":"sfr","converter":3,"software":"SFR","title":"Sprint Tour SPb 3 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Мужчины",
+{"date":"2012-10-03","source":"http://o-site.spb.ru/_races/121013/121003_res.htm","local":"o-site.spb.ru/_races/121013/121003_res.htm","date_from":"запись","sha256":"2e8587dc744db175","parser":"sfr","converter":4,"software":"SFR","title":"Sprint Tour SPb 3 этап. , SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Мужчины Женщины Мужчины",
 "classes":[
 {"name":"Мужчины","results":[
 {"last":"МАСЛОВСКИЙ","first":"ДМИТРИЙ","year":1991,"team":"ПЕТРОДВОРЕЦ","bib":"7","rank":"мс","status":"OK","place":1,"time":877},

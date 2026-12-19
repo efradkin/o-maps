@@ -5,7 +5,7 @@
 "date":"2012-10-11",
 "name":"Кубок школьного двора",
 "split":[
-{"date":"2012-10-11","source":"https://o-site.spb.ru/_races/121011/121011_split.htm","local":"o-site.spb.ru/_races/121011/121011_split.htm","date_from":"запись","sha256":"cee0ec9b4a4eff4c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок школьного двора 1 этап 11.10.2012 г.. , 11.10.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-10-11","source":"https://o-site.spb.ru/_races/121011/121011_split.htm","local":"o-site.spb.ru/_races/121011/121011_split.htm","date_from":"запись","sha256":"cee0ec9b4a4eff4c","parser":"sfr","converter":4,"software":"SFR","title":"Кубок школьного двора 1 этап 11.10.2012 г.. , 11.10.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[55,32,57,62,35,58,36,37,41,45,46,48,34,33],"results":[
 {"last":"БИНАС","first":"ДЕНИС","team":"339 шк. Невский р-он","bib":"8","status":"OK","place":1,"time":533,"splits":[20,39,59,85,144,161,184,212,243,394,411,452,481,520]},
@@ -266,7 +266,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-10-11","source":"https://o-site.spb.ru/_races/121011/121011_res.htm","local":"o-site.spb.ru/_races/121011/121011_res.htm","date_from":"запись","sha256":"cfb46d2ad7492ef1","parser":"sfr","converter":3,"software":"SFR","title":"Кубок школьного двора 1 этап 11.10.2012 г.. , 11.10.2012. Протокол результатов.",
+{"date":"2012-10-11","source":"https://o-site.spb.ru/_races/121011/121011_res.htm","local":"o-site.spb.ru/_races/121011/121011_res.htm","date_from":"запись","sha256":"cfb46d2ad7492ef1","parser":"sfr","converter":4,"software":"SFR","title":"Кубок школьного двора 1 этап 11.10.2012 г.. , 11.10.2012. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БИНАС","first":"ДЕНИС","team":"339 шк. Невский р-он","bib":"8","status":"OK","place":1,"time":533},

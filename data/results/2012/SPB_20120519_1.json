@@ -5,7 +5,7 @@
 "date":"2012-05-19",
 "name":"Первенство г. Выборга",
 "split":[
-{"date":"2012-05-19","source":"https://o-site.spb.ru/_races/120519/120519_split.htm","local":"o-site.spb.ru/_races/120519/120519_split.htm","date_from":"запись","sha256":"f967618aa9ddbbd4","parser":"sfr","converter":3,"software":"SFR","title":"Первенство г.Выборга. Интендантская гора, 19.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-19","source":"https://o-site.spb.ru/_races/120519/120519_split.htm","local":"o-site.spb.ru/_races/120519/120519_split.htm","date_from":"запись","sha256":"f967618aa9ddbbd4","parser":"sfr","converter":4,"software":"SFR","title":"Первенство г.Выборга. Интендантская гора, 19.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[47,52,53,54,57,56,55,100],"results":[
 {"last":"МИЩЕНКО","first":"МАКСИМ","team":"Выборг шк. 9","bib":"146","status":"OK","place":1,"time":691,"splits":[106,182,238,277,385,480,621,681]},

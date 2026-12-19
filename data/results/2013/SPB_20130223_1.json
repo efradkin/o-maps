@@ -5,7 +5,7 @@
 "date":"2013-02-23",
 "name":"Чемпионат и Первенство СПб, средняя дистанция",
 "split":[
-{"date":"2013-02-23","source":"https://o-site.spb.ru/_races/130223Ch/130223_split.htm","local":"o-site.spb.ru/_races/130223Ch/130223_split.htm","date_from":"запись","sha256":"294d9f5836df9869","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство СПб по спортивному ориентированию на лыжах. Классика, 23.02.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-02-23","source":"https://o-site.spb.ru/_races/130223Ch/130223_split.htm","local":"o-site.spb.ru/_races/130223Ch/130223_split.htm","date_from":"запись","sha256":"294d9f5836df9869","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство СПб по спортивному ориентированию на лыжах. Классика, 23.02.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо13","controls":[41,44,54,65,61,100],"results":[
 {"last":"КОТОВ","first":"ВЯЧЕСЛАВ","team":"Охта - Сестрорецк","bib":"962","status":"OK","place":1,"time":1120,"splits":[123,321,592,807,884,1072]},

@@ -5,7 +5,7 @@
 "date":"2013-10-12",
 "name":"Ночные соревнования памяти А.Окинчица",
 "split":[
-{"date":"2013-10-12","source":"https://o-site.spb.ru/_races/131012/131013_split.htm","local":"o-site.spb.ru/_races/131012/131013_split.htm","date_from":"запись","sha256":"538a10fbd655da9e","parser":"sfr","converter":3,"software":"SFR","title":"42 ночные соревнования памяти А.Окинчица. Сосново, 12.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-12","source":"https://o-site.spb.ru/_races/131012/131013_split.htm","local":"o-site.spb.ru/_races/131012/131013_split.htm","date_from":"запись","sha256":"538a10fbd655da9e","parser":"sfr","converter":4,"software":"SFR","title":"42 ночные соревнования памяти А.Окинчица. Сосново, 12.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА4","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,100],"results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"SPB-O-TEAM","bib":"1035","status":"OK","place":1,"time":6256,"splits":[218,481,580,750,1436,1682,1872,2302,2784,3010,3186,3576,3799,3920,4308,4636,4972,5113,5562,5779,6111,6247]},
@@ -1072,7 +1072,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-10-12","source":"https://o-site.spb.ru/_races/131012/131013_res.htm","local":"o-site.spb.ru/_races/131012/131013_res.htm","date_from":"запись","sha256":"af6192d4a97e7f97","parser":"sfr","converter":3,"software":"SFR","title":"42 ночные соревнования памяти А.Окинчица. Сосново, 12.10.2013. Протокол результатов.",
+{"date":"2013-10-12","source":"https://o-site.spb.ru/_races/131012/131013_res.htm","local":"o-site.spb.ru/_races/131012/131013_res.htm","date_from":"запись","sha256":"af6192d4a97e7f97","parser":"sfr","converter":4,"software":"SFR","title":"42 ночные соревнования памяти А.Окинчица. Сосново, 12.10.2013. Протокол результатов.",
 "classes":[
 {"name":"МА4","results":[
 {"last":"ГУСЕВ","first":"ИЛЬЯ","team":"SPB-O-TEAM","bib":"1035","status":"OK","place":1,"time":6256},

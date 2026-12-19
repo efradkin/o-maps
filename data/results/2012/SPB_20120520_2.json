@@ -5,7 +5,7 @@
 "date":"2012-05-20",
 "name":"Российский Азимут СПб",
 "split":[
-{"date":"2012-05-20","source":"https://o-site.spb.ru/_races/120520/120520_split.htm","local":"o-site.spb.ru/_races/120520/120520_split.htm","date_from":"запись","sha256":"771d6ba5290d5cd0","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2012. Выбор, Удельный парк, 20.05.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-05-20","source":"https://o-site.spb.ru/_races/120520/120520_split.htm","local":"o-site.spb.ru/_races/120520/120520_split.htm","date_from":"запись","sha256":"771d6ba5290d5cd0","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут - 2012. Выбор, Удельный парк, 20.05.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","results":[
 {"last":"ЯКОВЛЕВ","first":"ЗАХАР","year":2001,"team":"Выборгский (Школа №534)","bib":"3227","status":"OK","place":1,"time":1205,"punches":[[47,307],[38,382],[46,479],[40,545],[35,662],[36,800],[48,915],[44,1013],[50,1133],[53,1179]]},
@@ -1473,7 +1473,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-05-20","source":"https://o-site.spb.ru/_races/120520/120520_fam.htm","local":"o-site.spb.ru/_races/120520/120520_fam.htm","date_from":"запись","sha256":"076e260a091c8a33","parser":"sfr","converter":3,"software":"SFR","title":"Российский Азимут - 2012. Выбор, Удельный парк, 20.05.2012. Протокол результатов.",
+{"date":"2012-05-20","source":"https://o-site.spb.ru/_races/120520/120520_fam.htm","local":"o-site.spb.ru/_races/120520/120520_fam.htm","date_from":"запись","sha256":"076e260a091c8a33","parser":"sfr","converter":4,"software":"SFR","title":"Российский Азимут - 2012. Выбор, Удельный парк, 20.05.2012. Протокол результатов.",
 "classes":[
 {"name":"МПР(мл)","results":[
 {"last":"Адмиралтейский","first":"/","team":"Адмиралтейский (СЕМЬИ)","bib":"5101","status":"OK","place":1,"time":1194},

@@ -6,7 +6,7 @@
 "endDate":"2013-06-23",
 "name":"Фестиваль БелыеНочи-2013",
 "split":[
-{"date":"2013-06-18","source":"https://o-site.spb.ru/_races/13061823/130618_split.htm","local":"o-site.spb.ru/_races/13061823/130618_split.htm","date_from":"имя файла","sha256":"f253db5f608af2f4","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 1день, 18.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-18","source":"https://o-site.spb.ru/_races/13061823/130618_split.htm","local":"o-site.spb.ru/_races/13061823/130618_split.htm","date_from":"имя файла","sha256":"f253db5f608af2f4","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 1день, 18.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,34,35,36,37,38,100],"results":[
 {"last":"Ломтева","first":"Надежда","team":"БелыеНочи","bib":"584","status":"OK","place":1,"time":1136,"splits":[241,372,485,697,823,943,1067,1122]},
@@ -1046,7 +1046,7 @@
 {"last":"Гуржиев","first":"Никита","team":"Выборг-Олень","bib":"686","status":"MP","splits":[191,675,1055,1424,null,1791,null,null,null,2376,2513,2663]}
 ]}
 ]},
-{"date":"2013-06-19","source":"https://o-site.spb.ru/_races/13061823/130619_split.htm","local":"o-site.spb.ru/_races/13061823/130619_split.htm","date_from":"имя файла","sha256":"d3b5ed007717bd57","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 2день, 19.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-19","source":"https://o-site.spb.ru/_races/13061823/130619_split.htm","local":"o-site.spb.ru/_races/13061823/130619_split.htm","date_from":"имя файла","sha256":"d3b5ed007717bd57","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 2день, 19.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,100],"results":[
 {"last":"Булавина","first":"Софья","team":"СосновыйБор-Ювента","bib":"1249","status":"OK","place":1,"time":1394,"splits":[146,371,639,820,992,1322,1384]},
@@ -2091,7 +2091,7 @@
 {"last":"Пилипенко","first":"Вера","team":"O-DEAF","bib":"374","status":"OK","place":17,"time":5620,"splits":[142,337,1898,2716,3393,3755,4560,4746,5199,5313,5581,5610]}
 ]}
 ]},
-{"date":"2013-06-20","source":"https://o-site.spb.ru/_races/13061823/130620_split.htm","local":"o-site.spb.ru/_races/13061823/130620_split.htm","date_from":"имя файла","sha256":"20e582f83e67f022","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 3день, 20.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-20","source":"https://o-site.spb.ru/_races/13061823/130620_split.htm","local":"o-site.spb.ru/_races/13061823/130620_split.htm","date_from":"имя файла","sha256":"20e582f83e67f022","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 3день, 20.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,38,100],"results":[
 {"last":"Булавина","first":"Софья","team":"СосновыйБор-Ювента","bib":"1249","rank":"1ю","status":"OK","place":1,"time":1380,"splits":[107,248,505,648,734,975,1158,1297,1367]},
@@ -3127,7 +3127,7 @@
 {"last":"Белянкин","first":"Егор","team":"Выборг-Олень","bib":"683","status":"MP","splits":[410,3454,null,null,null,null,null,null,null,null,3714,3794]}
 ]}
 ]},
-{"date":"2013-06-21","source":"https://o-site.spb.ru/_races/13061823/130621_split.htm","local":"o-site.spb.ru/_races/13061823/130621_split.htm","date_from":"имя файла","sha256":"cf076c41df4c0767","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 4день, выбор, 21.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-21","source":"https://o-site.spb.ru/_races/13061823/130621_split.htm","local":"o-site.spb.ru/_races/13061823/130621_split.htm","date_from":"имя файла","sha256":"cf076c41df4c0767","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 4день, выбор, 21.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","results":[
 {"last":"Горбатенкова","first":"Анна","team":"БелыеНочи","bib":"571","rank":"1ю","status":"OK","place":1,"time":1846,"punches":[[43,266],[42,427],[40,639],[35,1010],[34,1207],[54,1455],[100,1838]]},
@@ -4314,7 +4314,7 @@
 {"last":"Снегирева","first":"Анна","team":"Снегири","bib":"1242","rank":"2р","status":"OK","place":17,"time":3275,"punches":[[54,796],[37,1126],[31,2055],[32,2762],[100,3249]]}
 ]}
 ]},
-{"date":"2013-06-22","source":"https://o-site.spb.ru/_races/13061823/130622_split.htm","local":"o-site.spb.ru/_races/13061823/130622_split.htm","date_from":"имя файла","sha256":"d740f93a2885b976","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 5день, 22.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-22","source":"https://o-site.spb.ru/_races/13061823/130622_split.htm","local":"o-site.spb.ru/_races/13061823/130622_split.htm","date_from":"имя файла","sha256":"d740f93a2885b976","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 5день, 22.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[51,31,32,39,40,34,35,46,42,100],"results":[
 {"last":"Булавина","first":"Софья","team":"СосновыйБор-Ювента","bib":"1249","rank":"1ю","status":"OK","place":1,"time":1838,"splits":[110,200,518,624,852,1109,1374,1580,1738,1805]},
@@ -5540,7 +5540,7 @@
 {"last":"Брынцев","first":"Виктор","team":"Азимут","bib":"413","rank":"мс","status":"OK","place":1,"time":2714,"splits":[151,540,760,878,1583,1731,1994,2271,2524,2662]}
 ]}
 ]},
-{"date":"2013-06-23","source":"https://o-site.spb.ru/_races/13061823/130623_split.htm","local":"o-site.spb.ru/_races/13061823/130623_split.htm","date_from":"имя файла","sha256":"7a19ed4b5765405d","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 6день, 23.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-23","source":"https://o-site.spb.ru/_races/13061823/130623_split.htm","local":"o-site.spb.ru/_races/13061823/130623_split.htm","date_from":"имя файла","sha256":"7a19ed4b5765405d","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"БелыеНочи-2013\". 6день, 23.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,33,35,40,36,37,100],"results":[
 {"last":"Булавина","first":"Софья","team":"СосновыйБор-Ювента","bib":"1249","rank":"1ю","status":"OK","place":1,"time":1306,"splits":[248,544,868,943,1126,1216,1287]},

@@ -5,7 +5,7 @@
 "date":"2012-12-16",
 "name":"Открытие зимнего сезона 2012-13",
 "split":[
-{"date":"2012-12-16","source":"https://o-site.spb.ru/_races/121216_2/121216_split.htm","local":"o-site.spb.ru/_races/121216_2/121216_split.htm","date_from":"запись","sha256":"36b793e9612ef69c","parser":"sfr","converter":3,"software":"SFR","title":"Открытие зимнего сезона 2012-13. Маркированная трасса , 16.12.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-12-16","source":"https://o-site.spb.ru/_races/121216_2/121216_split.htm","local":"o-site.spb.ru/_races/121216_2/121216_split.htm","date_from":"запись","sha256":"36b793e9612ef69c","parser":"sfr","converter":4,"software":"SFR","title":"Открытие зимнего сезона 2012-13. Маркированная трасса , 16.12.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","controls":[32,33,35,37,50,51,52,53,56,60],"results":[
 {"last":"БАЛАЕВ","first":"ВАСИЛИЙ","team":"О-СЕСТРОРЕЦК","bib":"107","status":"OK","place":1,"time":1242,"penalty":0,"splits":[98,180,275,439,642,673,794,900,1035,1160]},
@@ -238,7 +238,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-12-16","source":"https://o-site.spb.ru/_races/121216_2/121216_res.htm","local":"o-site.spb.ru/_races/121216_2/121216_res.htm","date_from":"запись","sha256":"a050f2cccb09c7e7","parser":"sfr","converter":3,"software":"SFR","title":"Открытие зимнего сезона 2012-13. Маркированная трасса , 16.12.2012. Протокол результатов.",
+{"date":"2012-12-16","source":"https://o-site.spb.ru/_races/121216_2/121216_res.htm","local":"o-site.spb.ru/_races/121216_2/121216_res.htm","date_from":"запись","sha256":"a050f2cccb09c7e7","parser":"sfr","converter":4,"software":"SFR","title":"Открытие зимнего сезона 2012-13. Маркированная трасса , 16.12.2012. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"БАЛАЕВ","first":"ВАСИЛИЙ","year":2001,"team":"О-СЕСТРОРЕЦК","bib":"107","rank":"1ю","status":"OK","place":1,"time":1242,"penalty":0},

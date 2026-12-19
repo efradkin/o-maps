@@ -1,0 +1,147 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SKI_20120226_1",
+"date":"2012-02-26",
+"name":"Киришский лыжный марафон",
+"res":[
+{"date":"2012-02-26","local":"orgeo.ru/110/1_2012-02-26.json","date_from":"orgeo","sha256":"7680082cf47815d8","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"12Ж98-99","results":[
+{"name":"Петрова Анна","team":"СиМ-Кириши","bib":"1011","status":"OK","place":1,"time":2962},
+{"name":"Баскова Дарья","team":"Кириши","bib":"1021","status":"OK","place":2,"time":3643},
+{"name":"Маничева Елена","team":"Кириши","bib":"1015","status":"OK","place":3,"time":3784},
+{"name":"Сидорова Анна","team":"СиМ-Кириши","bib":"1012","status":"OK","place":4,"time":4256},
+{"name":"Розанова Екатерина","team":"О-Кинеф","bib":"1019","status":"OK","place":5,"time":4369},
+{"name":"Курочкина Фаина","team":"Л-Кириши","bib":"1199","status":"OK","place":6,"time":4445},
+{"name":"Петрова Дарья","team":"Кириши","bib":"1018","status":"OK","place":7,"time":5452},
+{"name":"Трифанова Анастасия","team":"Кириши","bib":"1003","status":"OK","place":8,"time":5582},
+{"name":"Сорокина Полина","team":"Кириши","bib":"1009","status":"OK","place":9,"time":5800},
+{"name":"Гусарова Алина","team":"Кириши","bib":"1020","status":"OK","place":10,"time":6422},
+{"name":"Баскова Дарья","team":"Л-Кириши","bib":"1204","status":"DNF","info":"сошел"},
+{"name":"Иванова Валерия","team":"Л-Кириши","bib":"1208","status":"DNF","info":"сошел"}
+]},
+{"name":"12М98-99","results":[
+{"name":"Чернышев Евгений","team":"О-Кинеф","bib":"1001","status":"OK","place":1,"time":2743},
+{"name":"Снетков Денис","team":"Л-Кириши","bib":"1014","status":"OK","place":2,"time":2769},
+{"name":"Шлапаков Александр","team":"СиМ-Кириши","bib":"1013","status":"OK","place":3,"time":2949},
+{"name":"Мудренов Дмитрий","team":"О-Кинеф","bib":"1005","status":"OK","place":4,"time":3277},
+{"name":"Сойкка Дмитрий","team":"Кириши","bib":"1008","status":"OK","place":5,"time":3366},
+{"name":"Савченко Артем","team":"О-Кинеф","bib":"1007","status":"OK","place":6,"time":3980},
+{"name":"Семенец Влад","team":"Кириши","bib":"1004","status":"OK","place":7,"time":4238},
+{"name":"Тимофеев Елисей","team":"О-Кинеф","bib":"1006","status":"OK","place":8,"time":4488},
+{"name":"Ильин Павел","team":"Кириши","bib":"1010","status":"OK","place":9,"time":4510},
+{"name":"Кисиль Семен","team":"Колтуши","bib":"1016","status":"OK","place":10,"time":4584},
+{"name":"Шарков Юрий","team":"Кириши","bib":"1002","status":"OK","place":11,"time":4789},
+{"name":"Кисиль Лука","team":"Колтуши","bib":"1017","status":"OK","place":12,"time":5614},
+{"name":"Бойцев Юлий","team":"О-Кинеф","bib":"1201","status":"DNF","info":"сошел"},
+{"name":"Лебединский Александр","team":"О-Кинеф","bib":"1207","status":"DNF","info":"сошел"},
+{"name":"Лебединский Александр","team":"О-Кинеф","bib":"1214","status":"DNF","info":"сошел"},
+{"name":"Нечаев Евгений","team":"Кириши","bib":"1209","status":"DNF","info":"сошел"},
+{"name":"Нечаев Евгений","team":"О-Кинеф","bib":"1215","status":"DNF","info":"сошел"},
+{"name":"Савченко Влад","team":"О-Кинеф","bib":"1213","status":"DNF","info":"сошел"},
+{"name":"Сергиенко Даниил","team":"О-Кинеф","bib":"1205","status":"DNF","info":"сошел"}
+]},
+{"name":"25Ж62СТ","results":[
+{"name":"Чупарева Тамара","team":"Кириши","bib":"24","status":"OK","place":1,"time":7762},
+{"name":"Агапова Наталья","team":"Кириши","bib":"27","status":"OK","place":2,"time":8857},
+{"name":"Ефремова Надежда","team":"Кириши","bib":"28","status":"OK","place":3,"time":8965}
+]},
+{"name":"25Ж72-63","results":[
+{"name":"Васильева Елена","team":"Кириши","bib":"25","status":"OK","place":1,"time":6947}
+]},
+{"name":"25Ж73-91","results":[
+{"name":"Ефремова Татьяна","team":"Кириши","bib":"1","status":"OK","place":1,"time":5945},
+{"name":"Ганжинова Анастасия","team":"Л-Кириши","bib":"2","status":"OK","place":2,"time":6251}
+]},
+{"name":"25Ж96-97","results":[
+{"name":"Иванова Евгения","team":"СиМ-Кириши","bib":"3","status":"OK","place":1,"time":5907},
+{"name":"Лапухова Алина","team":"Л-Кириши","bib":"5","status":"OK","place":2,"time":6422},
+{"name":"Иванова Мария","team":"Л-Кириши","bib":"6","status":"OK","place":3,"time":6528},
+{"name":"Малюкова Наталья","team":"СиМ-Кириши","bib":"4","status":"OK","place":4,"time":7062}
+]},
+{"name":"25М42СТ","results":[
+{"name":"Иноятов Игорь","team":"Кириши","bib":"31","status":"OK","place":1,"time":5992},
+{"name":"Низов Виктор","team":"Кириши","bib":"20","status":"OK","place":2,"time":6152},
+{"name":"Рыжков Юрий","team":"Кириши","bib":"29","status":"OK","place":3,"time":6217},
+{"name":"Потапов Владимир","team":"Кириши","bib":"22","status":"OK","place":4,"time":6273},
+{"name":"Безобразов Виктор","team":"Кириши","bib":"26","status":"OK","place":5,"time":6293},
+{"name":"Беспалов Владимир","team":"Кириши","bib":"30","status":"OK","place":6,"time":6654}
+]},
+{"name":"25М92-93","results":[
+{"name":"Ручьев Юрий","team":"п.Сиверский","bib":"21","status":"OK","place":1,"time":5306}
+]},
+{"name":"25М94-95","results":[
+{"name":"Евсеев Максим","team":"О-Кинеф","bib":"15","status":"OK","place":1,"time":6186},
+{"name":"Румянцев Максим","team":"Л-Кириши","bib":"8","status":"OK","place":2,"time":6337},
+{"name":"Малов Андрей-А","team":"Кириши","bib":"11","status":"DNS"},
+{"name":"Чуркин Андрей","team":"Л-Кириши","bib":"10","status":"DNS"}
+]},
+{"name":"25М96-97","results":[
+{"name":"Бондарь Алексей","team":"Л-Кириши","bib":"12","status":"OK","place":1,"time":5005},
+{"name":"Митрохин Павел","team":"О-Кинеф","bib":"9","status":"OK","place":2,"time":5139},
+{"name":"Петров Егор","team":"О-Кинеф","bib":"13","status":"OK","place":3,"time":5557},
+{"name":"Степанов Сергей","team":"О-Кинеф","bib":"7","status":"OK","place":4,"time":5720},
+{"name":"Осипов Егор","team":"Кириши","bib":"23","status":"OK","place":5,"time":5826},
+{"name":"Леонтьев Иван","team":"Л-Кириши","bib":"18","status":"OK","place":6,"time":6339},
+{"name":"Кагукин Иван","team":"Л-Кириши","bib":"16","status":"OK","place":7,"time":8241},
+{"name":"Голубев Никита","team":"Л-Кириши","bib":"14","status":"DNS"},
+{"name":"Казаков Кирилл","team":"Л-Кириши","bib":"17","status":"DNS"},
+{"name":"Пафатнов Глеб","team":"Л-Кириши","bib":"19","status":"DNS"}
+]},
+{"name":"50М52-43","results":[
+{"name":"Зарецкий Владимир","team":"п.Сиверский","bib":"126","status":"OK","place":1,"time":11500},
+{"name":"Таранов Алексей","team":"Кириши","bib":"128","status":"OK","place":2,"time":13096}
+]},
+{"name":"50М62-53","results":[
+{"name":"Петров Александр","team":"Кириши","bib":"106","status":"OK","place":1,"time":9383},
+{"name":"Иванов Анатолий","team":"СПб","bib":"123","status":"OK","place":2,"time":10518},
+{"name":"Иринчев Константин","team":"СПб","bib":"132","status":"OK","place":3,"time":12085},
+{"name":"Островский Анатолий","team":"Кириши","bib":"127","status":"OK","place":4,"time":12629},
+{"name":"Шельков Леонид","team":"Кириши","bib":"131","status":"OK","place":5,"time":14173},
+{"name":"Кожин Петр","team":"СПб","bib":"118","status":"OK","place":6,"time":14504},
+{"name":"Басов Анатолий","team":"Кириши","bib":"110","status":"DNS"},
+{"name":"Рыжков Роман","team":"В.Новгород","bib":"111","status":"DNS"}
+]},
+{"name":"50М72-63","results":[
+{"name":"Малов Андрей-Б","team":"Кириши","bib":"108","status":"OK","place":1,"time":9811},
+{"name":"Севастьянов Александр","team":"Кириши","bib":"101","status":"OK","place":2,"time":10438},
+{"name":"Кузнецов Алексей","team":"Гатчина","bib":"115","status":"OK","place":3,"time":10710},
+{"name":"Высоцкий Андрей","team":"СПб","bib":"119","status":"OK","place":4,"time":10837},
+{"name":"Кисиль Олег","team":"Колтуши","bib":"135","status":"OK","place":5,"time":14579},
+{"name":"Алешин Роман","team":"Кириши","bib":"122","status":"DNS"},
+{"name":"Андронов Игорь","team":"Кириши","bib":"107","status":"DNS"},
+{"name":"Осипов Алексей","team":"Кириши","bib":"134","status":"DNF","info":"сошел"},
+{"name":"Салаткин Евгений","team":"О-Кинеф","bib":"103","status":"DNS"}
+]},
+{"name":"50М73-91","results":[
+{"name":"Ерохин Александр","team":"СПб","bib":"116","status":"OK","place":1,"time":9273},
+{"name":"Зернов Сергей","team":"О-Кинеф","bib":"104","status":"OK","place":2,"time":9941},
+{"name":"Андронов Антон","team":"Кириши","bib":"105","status":"OK","place":3,"time":10111},
+{"name":"Клюев Иван","team":"Кириши","bib":"109","status":"OK","place":4,"time":10276},
+{"name":"Александров Денис","team":"СПб","bib":"125","status":"OK","place":5,"time":10625},
+{"name":"Медведев Алексей","team":"п.Сиверский","bib":"130","status":"OK","place":6,"time":10725},
+{"name":"Фролов Дмитрий","team":"п.Сиверский","bib":"129","status":"OK","place":7,"time":11092},
+{"name":"Голованов Александр","team":"Кириши","bib":"136","status":"OK","place":8,"time":11104},
+{"name":"Рахманов Евгений","team":"Торжок","bib":"102","status":"OK","place":9,"time":11107},
+{"name":"Соколов Александр","team":"СПб","bib":"117","status":"OK","place":10,"time":11323},
+{"name":"Гаврилов Александр","team":"СПб","bib":"133","status":"OK","place":11,"time":11428},
+{"name":"Воронов Дмитрий","team":"Кириши","bib":"124","status":"OK","place":12,"time":11553},
+{"name":"Данилов Сергей","team":"В.Новгород","bib":"114","status":"OK","place":13,"time":11643},
+{"name":"Кондратюк Анатолий","team":"Софрино1","bib":"120","status":"OK","place":14,"time":12060},
+{"name":"Кувшинов Евгений","team":"Дубовое","bib":"121","status":"OK","place":15,"time":13122},
+{"name":"Малов Сергей","team":"О-Кинеф","bib":"112","status":"DNS"}
+]},
+{"name":"Фитнес","results":[
+{"name":"Бойцов Артем","team":"Кириши","bib":"1198","status":"OK","place":1,"time":11026},
+{"name":"Абрамов Сергей","team":"СПб","bib":"1206","status":"DNF","info":"сошел"},
+{"name":"Губина Анна","team":"О-Кинеф","bib":"1212","status":"DNF","info":"сошел"},
+{"name":"Камешков Влад","team":"СиМ-Кириши","bib":"1200","status":"DNF","info":"сошел"},
+{"name":"Карасик Анна","team":"О-Кинеф","bib":"1210","status":"DNF","info":"сошел"},
+{"name":"Панкратова Мария","team":"О-Кинеф","bib":"1211","status":"DNF","info":"сошел"},
+{"name":"Рябцева Екатерина","team":"О-Кинеф","bib":"1202","status":"DNF","info":"сошел"},
+{"name":"Шелковская Анастасия","team":"Кириши","bib":"1203","status":"DNF","info":"сошел"}
+]}
+]}
+]
+}

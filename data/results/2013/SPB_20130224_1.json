@@ -5,7 +5,7 @@
 "date":"2013-02-24",
 "name":"Мемориал Андрея Волкова",
 "split":[
-{"date":"2013-02-24","source":"https://o-site.spb.ru/_races/130224/130224_split.htm","local":"o-site.spb.ru/_races/130224/130224_split.htm","date_from":"запись","sha256":"90f8c2c06e5dd6c3","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ АНДРЕЯ ВОЛКОВА. Маркированная трасса, 24.02.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-02-24","source":"https://o-site.spb.ru/_races/130224/130224_split.htm","local":"o-site.spb.ru/_races/130224/130224_split.htm","date_from":"запись","sha256":"90f8c2c06e5dd6c3","parser":"sfr","converter":4,"software":"SFR","title":"МЕМОРИАЛ АНДРЕЯ ВОЛКОВА. Маркированная трасса, 24.02.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Мдо11","controls":[38,39,42,43],"results":[
 {"last":"АЛЕКСЕЕВ","first":"ВАСИЛИЙ","team":"ЦФК АВС","bib":"114","status":"OK","place":1,"time":923,"splits":[147,406,802,889]},
@@ -453,7 +453,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-02-24","source":"https://o-site.spb.ru/_races/130224/130224_res.htm","local":"o-site.spb.ru/_races/130224/130224_res.htm","date_from":"запись","sha256":"6da498e46f172cff","parser":"sfr","converter":3,"software":"SFR","title":"МЕМОРИАЛ АНДРЕЯ ВОЛКОВА. Маркированная трасса, 24.02.2013. Протокол результатов.",
+{"date":"2013-02-24","source":"https://o-site.spb.ru/_races/130224/130224_res.htm","local":"o-site.spb.ru/_races/130224/130224_res.htm","date_from":"запись","sha256":"6da498e46f172cff","parser":"sfr","converter":4,"software":"SFR","title":"МЕМОРИАЛ АНДРЕЯ ВОЛКОВА. Маркированная трасса, 24.02.2013. Протокол результатов.",
 "classes":[
 {"name":"Мдо11","results":[
 {"last":"АЛЕКСЕЕВ","first":"ВАСИЛИЙ","year":2003,"team":"ЦФК АВС","bib":"114","rank":"3ю","status":"OK","place":1,"time":983,"penalty":1},

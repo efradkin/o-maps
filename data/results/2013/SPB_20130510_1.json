@@ -5,7 +5,7 @@
 "date":"2013-05-10",
 "name":"Кубок Яркого Мира 2013, 3 этап",
 "split":[
-{"date":"2013-05-10","source":"http://www.o-site.spb.ru/_races/2013CupYM/130510_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130510_split.htm","date_from":"запись","sha256":"e09cad8e44407e2a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Яркого Мира. 3-й этап, 10.05.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-05-10","source":"http://www.o-site.spb.ru/_races/2013CupYM/130510_split.htm","local":"o-site.spb.ru/_races/2013CupYM/130510_split.htm","date_from":"запись","sha256":"e09cad8e44407e2a","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Яркого Мира. 3-й этап, 10.05.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,33,34,35,100],"results":[
 {"last":"Горбатенкова","first":"Анна","year":2004,"team":"БН-ВсевДЮСШ","bib":"794","rank":"1ю","status":"OK","place":1,"time":1237,"splits":[350,563,765,977,1220]},

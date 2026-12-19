@@ -5,7 +5,7 @@
 "date":"2013-11-04",
 "name":"Осенний марафон",
 "split":[
-{"date":"2013-11-04","source":"https://o-site.spb.ru/_races/131104_Az/131104_split_.htm","local":"o-site.spb.ru/_races/131104_Az/131104_split_.htm","date_from":"запись","sha256":"d26726b20331ddba","parser":"sfr","converter":3,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-11-04","source":"https://o-site.spb.ru/_races/131104_Az/131104_split_.htm","local":"o-site.spb.ru/_races/131104_Az/131104_split_.htm","date_from":"запись","sha256":"d26726b20331ddba","parser":"sfr","converter":4,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[32,33,34,36,37,38,40,42,43,44,45,46,35,34,33,50,52,41,72,48,100,32,51,53,54,55,56,57,59,61,64,73,69,65,70,71,100],"results":[
 {"last":"ГОРОХОВ","first":"СЕРГЕЙ","team":"Горохов Сергей NordWest","bib":"166","status":"OK","place":1,"time":6668,"splits":[151,225,438,560,766,875,1120,1250,1323,1453,1624,1791,1920,2009,2189,2352,2504,2797,3029,3200,3262,3475,3670,3988,4250,4365,4622,4724,4900,5056,5321,5528,5786,6105,6343,6581,6663]},
@@ -397,7 +397,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-11-04","source":"https://o-site.spb.ru/_races/131104_Az/131104_res_.htm","local":"o-site.spb.ru/_races/131104_Az/131104_res_.htm","date_from":"запись","sha256":"924b484f35efc7f8","parser":"sfr","converter":3,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2013. Протокол результатов.",
+{"date":"2013-11-04","source":"https://o-site.spb.ru/_races/131104_Az/131104_res_.htm","local":"o-site.spb.ru/_races/131104_Az/131104_res_.htm","date_from":"запись","sha256":"924b484f35efc7f8","parser":"sfr","converter":4,"software":"SFR","title":"\"Осенний марафон\". Удлинённая дистанция, 04.11.2013. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ГОРОХОВ","first":"СЕРГЕЙ","year":1987,"team":"Горохов Сергей NordWest","bib":"166","rank":"мс","status":"OK","place":1,"time":6668},

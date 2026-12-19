@@ -5,7 +5,7 @@
 "date":"2013-12-29",
 "name":"Ориентир Заключительный",
 "split":[
-{"date":"2013-12-29","source":"http://o-site.spb.ru/_races/130331_OR/131229_split.htm","local":"o-site.spb.ru/_races/130331_OR/131229_split.htm","date_from":"запись","sha256":"fee1451d632d0870","parser":"sfr","converter":3,"software":"SFR","title":"ОРИЕНТИР Заключительный. Средняя дист., 29.12.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-12-29","source":"http://o-site.spb.ru/_races/130331_OR/131229_split.htm","local":"o-site.spb.ru/_races/130331_OR/131229_split.htm","date_from":"запись","sha256":"fee1451d632d0870","parser":"sfr","converter":4,"software":"SFR","title":"ОРИЕНТИР Заключительный. Средняя дист., 29.12.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[47,50,48,47,51,46,47,44,32,31,45,32,33,42,43,40,35,36,37,39,38,37,35,44,53,54],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"110%","bib":"211","status":"OK","place":1,"time":2101,"splits":[75,125,157,190,237,294,340,478,559,670,781,875,946,1137,1199,1297,1396,1463,1552,1621,1685,1740,1822,1936,2039,2090]},
@@ -141,7 +141,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-12-29","source":"http://o-site.spb.ru/_races/130331_OR/131229_res.htm","local":"o-site.spb.ru/_races/130331_OR/131229_res.htm","date_from":"запись","sha256":"c21ab4d7a45a19ff","parser":"sfr","converter":3,"software":"SFR","title":"ОРИЕНТИР Заключительный. Средняя дист., 29.12.2013. Протокол результатов.",
+{"date":"2013-12-29","source":"http://o-site.spb.ru/_races/130331_OR/131229_res.htm","local":"o-site.spb.ru/_races/130331_OR/131229_res.htm","date_from":"запись","sha256":"c21ab4d7a45a19ff","parser":"sfr","converter":4,"software":"SFR","title":"ОРИЕНТИР Заключительный. Средняя дист., 29.12.2013. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","year":1983,"team":"110%","bib":"211","rank":"змс","status":"OK","place":1,"time":2101},

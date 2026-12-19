@@ -5,7 +5,7 @@
 "date":"2013-10-20",
 "name":"Закрытие летнего сезона Вело-О",
 "split":[
-{"date":"2013-10-20","source":"http://velopiter.spb.ru/cls2013/mtbo-split.htm","local":"velopiter.spb.ru/cls2013/mtbo-split.htm","date_from":"запись","sha256":"c754dd318d49bb17","parser":"sfr","converter":3,"software":"SFR","title":"Закрытие сезона ВелоПитер 2013. Велокросс-классика, 20.10.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-10-20","source":"http://velopiter.spb.ru/cls2013/mtbo-split.htm","local":"velopiter.spb.ru/cls2013/mtbo-split.htm","date_from":"запись","sha256":"c754dd318d49bb17","parser":"sfr","converter":4,"software":"SFR","title":"Закрытие сезона ВелоПитер 2013. Велокросс-классика, 20.10.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","controls":[39,49,41,40,42,44,47,31,33,35,43,45,46,38,48,32,34,37],"results":[
 {"last":"ЗДЕБЛОВСКИЙ","first":"АЛЕКСЕЙ","year":1973,"team":"ВBB-team","bib":"40","rank":"мс","status":"OK","place":1,"time":5733,"splits":[144,341,704,859,987,1432,1835,2237,2570,2964,3344,3750,4139,4669,4919,5087,5363,5626]},
@@ -83,7 +83,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-10-20","source":"http://velopiter.spb.ru/cls2013/mtbo-fin.htm","local":"velopiter.spb.ru/cls2013/mtbo-fin.htm","date_from":"запись","sha256":"214b26ed5a07d1da","parser":"sfr","converter":3,"software":"SFR","title":"Закрытие сезона ВелоПитер 2013. Велокросс-классика, 20.10.2013. Протокол результатов.",
+{"date":"2013-10-20","source":"http://velopiter.spb.ru/cls2013/mtbo-fin.htm","local":"velopiter.spb.ru/cls2013/mtbo-fin.htm","date_from":"запись","sha256":"214b26ed5a07d1da","parser":"sfr","converter":4,"software":"SFR","title":"Закрытие сезона ВелоПитер 2013. Велокросс-классика, 20.10.2013. Протокол результатов.",
 "classes":[
 {"name":"МЭ","results":[
 {"last":"ЗДЕБЛОВСКИЙ","first":"АЛЕКСЕЙ","year":1973,"team":"ВBB-team","bib":"40","rank":"мс","status":"OK","place":1,"time":5733},

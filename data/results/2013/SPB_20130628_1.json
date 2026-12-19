@@ -6,7 +6,7 @@
 "endDate":"2013-07-02",
 "name":"XXI Мемориал Михаила Святкина, ЧиП СЗФО",
 "split":[
-{"date":"2013-06-28","source":"https://o-site.spb.ru/_races/13062830_MS/130628_split.htm","local":"o-site.spb.ru/_races/13062830_MS/130628_split.htm","date_from":"имя файла","sha256":"ab8ea4707cc215e8","parser":"sfr","converter":3,"software":"SFR","title":"XXI Мемориал Михаила Святкина - 2013. Укороченная дистанция в заданном направлении, 28.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-28","source":"https://o-site.spb.ru/_races/13062830_MS/130628_split.htm","local":"o-site.spb.ru/_races/13062830_MS/130628_split.htm","date_from":"имя файла","sha256":"ab8ea4707cc215e8","parser":"sfr","converter":4,"software":"SFR","title":"XXI Мемориал Михаила Святкина - 2013. Укороченная дистанция в заданном направлении, 28.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,50,54,57,59,150],"results":[
 {"last":"БАХАЕВ","first":"АЛЕКСЕЙ","year":2003,"team":"ЛО С.Бор Ювента Кириченко","bib":"1039","rank":"1ю","status":"OK","place":1,"time":815,"splits":[84,199,446,574,710,798]},
@@ -1350,7 +1350,7 @@
 {"last":"ЧЕРНОИЗЮМСКАЯ","first":"ТАТЬЯНА","year":1974,"team":"СПб Азимут","bib":"5308","status":"OK","place":12,"time":5602,"splits":[171,638,779,1363,2659,3266,3798,4383,4732,5072,5450,5576]}
 ]}
 ]},
-{"date":"2013-06-29","source":"https://o-site.spb.ru/_races/13062830_MS/130629_split.htm","local":"o-site.spb.ru/_races/13062830_MS/130629_split.htm","date_from":"имя файла","sha256":"604ad4dac403e4dc","parser":"sfr","converter":3,"software":"SFR","title":"XXI Мемориал Михаила Святкина - 2013. Классическая дистанция в заданном направлении, 29.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-29","source":"https://o-site.spb.ru/_races/13062830_MS/130629_split.htm","local":"o-site.spb.ru/_races/13062830_MS/130629_split.htm","date_from":"имя файла","sha256":"604ad4dac403e4dc","parser":"sfr","converter":4,"software":"SFR","title":"XXI Мемориал Михаила Святкина - 2013. Классическая дистанция в заданном направлении, 29.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[61,67,68,70,71,72,105],"results":[
 {"last":"СТОРОЖИЛОВ","first":"ВЛАДИСЛАВ","team":"СПб Б.НОЧИ Всеволожская ДЮСШ","bib":"1057","status":"OK","place":1,"time":1015,"splits":[67,338,501,605,793,923,1002]},
@@ -2966,7 +2966,7 @@
 {"last":"КЕЕВИС","first":"АНТОНИНА","team":"ЛО С.БОР VIMA","bib":"5352","status":"MP","splits":[477,2423,3487,4524,null,null,null,null,null,null,null,6234]}
 ]}
 ]},
-{"date":"2013-06-30","source":"https://o-site.spb.ru/_races/13062830_MS/130630_split.htm","local":"o-site.spb.ru/_races/13062830_MS/130630_split.htm","date_from":"имя файла","sha256":"c081fd40b9265cff","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина - Финал. г.Выборг, 30.06.2013. Протокол результатов (промежуточные времена).",
+{"date":"2013-06-30","source":"https://o-site.spb.ru/_races/13062830_MS/130630_split.htm","local":"o-site.spb.ru/_races/13062830_MS/130630_split.htm","date_from":"имя файла","sha256":"c081fd40b9265cff","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина - Финал. г.Выборг, 30.06.2013. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21Е","controls":[109,142,138,128,114,115,117,111,119,121,110,113,116,120,124,131,132,133,140,141,144,150],"results":[
 {"last":"ГРИШМАН","first":"ДЕНИС","team":"ПЕТРОЗАВОДСК","bib":"30","status":"OK","place":1,"time":3948,"splits":[260,432,496,781,1280,1334,1653,1810,1950,2169,2340,2462,2569,2660,2951,3286,3374,3475,3635,3707,3805,3935]},
@@ -4537,7 +4537,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-06-30","source":"https://o-site.spb.ru/_races/13062830_MS/130630_res.htm","local":"o-site.spb.ru/_races/13062830_MS/130630_res.htm","date_from":"имя файла","sha256":"bdcc617976190a57","parser":"sfr","converter":3,"software":"SFR","title":"Мемориал Михаила Святкина - Финал. г.Выборг, 30.06.2013. Протокол результатов.",
+{"date":"2013-06-30","source":"https://o-site.spb.ru/_races/13062830_MS/130630_res.htm","local":"o-site.spb.ru/_races/13062830_MS/130630_res.htm","date_from":"имя файла","sha256":"bdcc617976190a57","parser":"sfr","converter":4,"software":"SFR","title":"Мемориал Михаила Святкина - Финал. г.Выборг, 30.06.2013. Протокол результатов.",
 "classes":[
 {"name":"М21Е","results":[
 {"last":"ГРИШМАН","first":"ДЕНИС","year":1981,"team":"ПЕТРОЗАВОДСК","bib":"30","rank":"мс","status":"OK","place":1,"time":3948},

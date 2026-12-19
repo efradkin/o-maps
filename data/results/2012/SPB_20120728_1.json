@@ -6,7 +6,7 @@
 "endDate":"2012-07-29",
 "name":"Три-О-Тлон",
 "res":[
-{"date":"2012-07-29","source":"https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip","local":"o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip.unpacked/120729_res_R.htm","date_from":"имя файла","sha256":"6ff9d574c427eec9","parser":"sfr","converter":3,"software":"SFR","title":"ТОТ-рогейн. Приозерск, 28.07.2012. Протокол результатов.",
+{"date":"2012-07-29","source":"https://o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip","local":"o-site.spb.ru/_races/tri-o-tlon-2012/TOT_res.zip.unpacked/120729_res_R.htm","date_from":"имя файла","sha256":"6ff9d574c427eec9","parser":"sfr","converter":4,"software":"SFR","title":"ТОТ-рогейн. Приозерск, 28.07.2012. Протокол результатов.",
 "classes":[
 {"name":"R","results":[
 {"last":"ЧЕГАРОВСКИЙ В.","first":"СОБОЛЕВ А.","team":"Piterhappening.ru","bib":"229","status":"OK","place":1,"time":17679},

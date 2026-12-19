@@ -5,7 +5,7 @@
 "date":"2013-04-23",
 "name":"Ориентир-4",
 "split":[
-{"date":"2013-04-23","source":"http://o-site.spb.ru/_races/130331_OR/130423_split.htm","local":"o-site.spb.ru/_races/130331_OR/130423_split.htm","date_from":"запись","sha256":"cb0ec3a8344d5102","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4. Заданное направление, \u0010\u000fр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА",
+{"date":"2013-04-23","source":"http://o-site.spb.ru/_races/130331_OR/130423_split.htm","local":"o-site.spb.ru/_races/130331_OR/130423_split.htm","date_from":"запись","sha256":"cb0ec3a8344d5102","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-4. Заданное направление, \u0010\u000fр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[35,34,43,42,41,31,32,37,40,39,38,36,44,33],"results":[
 {"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","team":"Дефспорт","bib":"24","status":"OK","place":1,"time":2416,"splits":[113,150,402,515,710,974,1110,1294,1639,1878,2044,2143,2248,2335]},
@@ -122,7 +122,7 @@
 ]}
 ],
 "res":[
-{"date":"2013-04-23","source":"http://o-site.spb.ru/_races/130331_OR/130423_res.htm","local":"o-site.spb.ru/_races/130331_OR/130423_res.htm","date_from":"запись","sha256":"bbe30a533591abea","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-4. Заданное направление, \u0010\u000fр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА",
+{"date":"2013-04-23","source":"http://o-site.spb.ru/_races/130331_OR/130423_res.htm","local":"o-site.spb.ru/_races/130331_OR/130423_res.htm","date_from":"запись","sha256":"bbe30a533591abea","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-4. Заданное направление, \u0010\u000fр SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ФАРХУТДИНОВ","first":"РАВИЛЬ","year":1981,"team":"Дефспорт","bib":"24","rank":"мс","status":"OK","place":1,"time":2416},

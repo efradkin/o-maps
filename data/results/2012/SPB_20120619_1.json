@@ -6,7 +6,7 @@
 "endDate":"2012-06-24",
 "name":"Фестиваль «Белые Ночи-2012»",
 "split":[
-{"date":"2012-06-19","source":"https://o-site.spb.ru/_races/12061924/fest-1day.htm","local":"o-site.spb.ru/_races/12061924/fest-1day.htm","date_from":"заголовок","sha256":"8e3a3f2cfdd2a3fd","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 1 день, 19.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-19","source":"https://o-site.spb.ru/_races/12061924/fest-1day.htm","local":"o-site.spb.ru/_races/12061924/fest-1day.htm","date_from":"заголовок","sha256":"8e3a3f2cfdd2a3fd","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 1 день, 19.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,60,38,39,35,32,34,100],"results":[
 {"last":"Чистова","first":"Ксения","team":"Москва-ЮЗАО-Тeam","bib":"283","rank":"1ю","status":"OK","place":1,"time":1205,"splits":[108,377,580,684,833,952,1112,1189]},
@@ -1112,7 +1112,7 @@
 {"last":"Колосова","first":"Елизавета","team":"Долгопрудный","bib":"878","status":"MP","splits":[null,null,null,null,null,null,null,1647,null,null,1997,2266]}
 ]}
 ]},
-{"date":"2012-06-20","source":"https://o-site.spb.ru/_races/12061924/fest-2day.htm","local":"o-site.spb.ru/_races/12061924/fest-2day.htm","date_from":"заголовок","sha256":"f49a10464cfc67dc","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 2 день, 20.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-20","source":"https://o-site.spb.ru/_races/12061924/fest-2day.htm","local":"o-site.spb.ru/_races/12061924/fest-2day.htm","date_from":"заголовок","sha256":"f49a10464cfc67dc","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 2 день, 20.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[64,31,40,32,35,36,37,34,100],"results":[
 {"last":"Бокарева","first":"Софья","team":"Сестрорецк-Богатырь","bib":"1339","rank":"3ю","status":"OK","place":1,"time":1372,"splits":[122,208,300,413,494,808,956,1257,1355]},
@@ -2244,7 +2244,7 @@
 {"last":"Андреева","first":"Надежда","team":"Андреев","bib":"131","status":"MP","splits":[null,960,1053,null,1600,1801,2078,2159,2257,2338]}
 ]}
 ]},
-{"date":"2012-06-21","source":"https://o-site.spb.ru/_races/12061924/fest-3day.htm","local":"o-site.spb.ru/_races/12061924/fest-3day.htm","date_from":"заголовок","sha256":"466fe281f57b90c2","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 3 день, 21.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-21","source":"https://o-site.spb.ru/_races/12061924/fest-3day.htm","local":"o-site.spb.ru/_races/12061924/fest-3day.htm","date_from":"заголовок","sha256":"466fe281f57b90c2","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 3 день, 21.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,37,38,39,40,100],"results":[
 {"last":"Дмитриевская","first":"Ксения","team":"Веста","bib":"667","rank":"1ю","status":"OK","place":1,"time":1418,"splits":[83,666,834,958,1200,1383]},
@@ -3335,7 +3335,7 @@
 {"last":"Миропольцев","first":"Александр","team":"ЛосиныйОстров","bib":"1062","status":"MP","splits":[144,253,639,1070,1306,4122,5006,null,null]}
 ]}
 ]},
-{"date":"2012-06-22","source":"https://o-site.spb.ru/_races/12061924/fest-4day.htm","local":"o-site.spb.ru/_races/12061924/fest-4day.htm","date_from":"заголовок","sha256":"21a5e425efff3b21","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 4 день, 22.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-22","source":"https://o-site.spb.ru/_races/12061924/fest-4day.htm","local":"o-site.spb.ru/_races/12061924/fest-4day.htm","date_from":"заголовок","sha256":"21a5e425efff3b21","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 4 день, 22.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[42,32,39,34,35,43,100],"results":[
 {"last":"Дмитриевская","first":"Ксения","team":"Веста","bib":"667","rank":"1ю","status":"OK","place":1,"time":1299,"splits":[223,555,589,882,1017,1120,1288]},
@@ -4560,7 +4560,7 @@
 {"last":"Степанов","first":"Егор","team":"Выборг-Олень","bib":"719","status":"MP"}
 ]}
 ]},
-{"date":"2012-06-23","source":"https://o-site.spb.ru/_races/12061924/fest-5day.htm","local":"o-site.spb.ru/_races/12061924/fest-5day.htm","date_from":"заголовок","sha256":"0fb30db48b88a6ba","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 5 день, 23.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-23","source":"https://o-site.spb.ru/_races/12061924/fest-5day.htm","local":"o-site.spb.ru/_races/12061924/fest-5day.htm","date_from":"заголовок","sha256":"0fb30db48b88a6ba","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 5 день, 23.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[36,42,37,38,33,39,40,45,100],"results":[
 {"last":"Булавина","first":"Софья","team":"Ювента-СосновыйБор","bib":"1554","rank":"1ю","status":"OK","place":1,"time":2497,"splits":[241,446,565,910,1067,1394,1687,2261,2485]},
@@ -5971,7 +5971,7 @@
 {"last":"Катанцева","first":"Анна","team":"Выборг-2","bib":"711","status":"MP","splits":[569,1040,1697,2474,3195,4003]}
 ]}
 ]},
-{"date":"2012-06-24","source":"https://o-site.spb.ru/_races/12061924/fest-6day.htm","local":"o-site.spb.ru/_races/12061924/fest-6day.htm","date_from":"заголовок","sha256":"6d632a2d76b5105d","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 6 день, 24.06.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-06-24","source":"https://o-site.spb.ru/_races/12061924/fest-6day.htm","local":"o-site.spb.ru/_races/12061924/fest-6day.htm","date_from":"заголовок","sha256":"6d632a2d76b5105d","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль \"Белые Ночи - 2012\". 6 день, 24.06.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[32,40,33,41,35,36,42,43,100],"results":[
 {"last":"Меркулова","first":"Маргарита","team":"Панда574","bib":"1243","rank":"3ю","status":"OK","place":1,"time":1081,"splits":[120,166,220,356,441,544,812,956,1066]},

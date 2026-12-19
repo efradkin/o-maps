@@ -5,7 +5,7 @@
 "date":"2012-08-19",
 "name":"Ориентир-7",
 "split":[
-{"date":"2012-08-19","source":"http://o-site.spb.ru/_races/120325_Or/120819_split.htm","local":"o-site.spb.ru/_races/120325_Or/120819_split.htm","date_from":"запись","sha256":"b3ccf943846f2870","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-7. Классика40, 19.08.2012. Протокол результатов (промежуточные времена).",
+{"date":"2012-08-19","source":"http://o-site.spb.ru/_races/120325_Or/120819_split.htm","local":"o-site.spb.ru/_races/120325_Or/120819_split.htm","date_from":"запись","sha256":"b3ccf943846f2870","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-7. Классика40, 19.08.2012. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[52,37,35,31,33,34,36,38,50,49,39,40,43,45,48,47,46,44,51,100],"results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"ГОЛЬФСТРИМ","bib":"57","status":"OK","place":1,"time":4193,"splits":[185,356,716,912,1056,1285,1453,1661,1863,2050,2194,2297,2665,2889,3074,3303,3460,3682,3922,4092]},
@@ -131,7 +131,7 @@
 ]}
 ],
 "res":[
-{"date":"2012-08-19","source":"http://o-site.spb.ru/_races/120325_Or/120819_res.htm","local":"o-site.spb.ru/_races/120325_Or/120819_res.htm","date_from":"запись","sha256":"e24754e24173d466","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир-7. Классика40, 19.08.2012. Протокол результатов.",
+{"date":"2012-08-19","source":"http://o-site.spb.ru/_races/120325_Or/120819_res.htm","local":"o-site.spb.ru/_races/120325_Or/120819_res.htm","date_from":"запись","sha256":"e24754e24173d466","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир-7. Классика40, 19.08.2012. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"ГОЛЬФСТРИМ","bib":"57","rank":"мс","status":"OK","place":1,"time":4193},
