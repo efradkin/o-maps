@@ -6,7 +6,7 @@
 "endDate":"2019-02-04",
 "name":"Всероссийские соревнования в Цвелодубово",
 "split":[
-{"date":"2019-02-01","source":"https://o-site.spb.ru/_races/190201/split1.htm","local":"o-site.spb.ru/_races/190201/split1.htm","date_from":"заголовок","sha256":"13b5414ed621c645","parser":"sfr","converter":3,"software":"SFR","title":"Всероссийские. Спринт, 01.02.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-02-01","source":"https://o-site.spb.ru/_races/190201/split1.htm","local":"o-site.spb.ru/_races/190201/split1.htm","date_from":"заголовок","sha256":"13b5414ed621c645","parser":"sfr","converter":4,"software":"SFR","title":"Всероссийские. Спринт, 01.02.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","controls":[44,38,50,37,36,45,34,54,41,51,39,47,42,52,33,100],"results":[
 {"last":"Сазыкин","first":"Герман","year":2000,"team":"24_Красноярский край","bib":"167","rank":"мс","status":"OK","place":1,"time":1600,"splits":[223,320,391,476,612,758,863,933,983,1021,1101,1216,1374,1450,1485,1559]},
@@ -432,7 +432,7 @@
 {"last":"Васильева","first":"Валентина","year":1935,"team":"78_Азимут","bib":"970","rank":"1р","status":"OK","place":2,"time":4677,"splits":[1750,2281,3260,3971]}
 ]}
 ]},
-{"date":"2019-02-02","source":"https://o-site.spb.ru/_races/190201/split2.htm","local":"o-site.spb.ru/_races/190201/split2.htm","date_from":"заголовок","sha256":"794d5ff3e44a234b","parser":"sfr","converter":3,"software":"SFR","title":"Всероссийские. Классика, 02.02.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-02-02","source":"https://o-site.spb.ru/_races/190201/split2.htm","local":"o-site.spb.ru/_races/190201/split2.htm","date_from":"заголовок","sha256":"794d5ff3e44a234b","parser":"sfr","converter":4,"software":"SFR","title":"Всероссийские. Классика, 02.02.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","controls":[31,32,33,34,38,39,35,36,37,40,41,42,43,44,45,46,47,100],"results":[
 {"last":"Горланов","first":"Сергей","team":"27_Хабаровский край","bib":"239","status":"OK","place":1,"time":2811,"splits":[88,243,399,551,655,755,881,1113,1391,1537,1716,1980,2105,2270,2447,2594,2738,2769]},
@@ -876,7 +876,7 @@
 {"last":"Васильева","first":"Валентина","team":"78_Азимут","bib":"732","status":"OK","place":2,"time":3962,"splits":[1110,1636,2234,2742,3391]}
 ]}
 ]},
-{"date":"2019-02-03","source":"https://o-site.spb.ru/_races/190201/split3.htm","local":"o-site.spb.ru/_races/190201/split3.htm","date_from":"заголовок","sha256":"0e5d315c5459ebd4","parser":"sfr","converter":3,"software":"SFR","title":"Всероссийские. Лонг, 03.02.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-02-03","source":"https://o-site.spb.ru/_races/190201/split3.htm","local":"o-site.spb.ru/_races/190201/split3.htm","date_from":"заголовок","sha256":"0e5d315c5459ebd4","parser":"sfr","converter":4,"software":"SFR","title":"Всероссийские. Лонг, 03.02.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МЭ","controls":[31,32,33,45,34,35,48,53,36,37,38,67,100,73,40,41,42,43,44,100],"results":[
 {"last":"Никольский","first":"Артем","team":"47_Кировский район","bib":"217","status":"OK","place":1,"time":4148,"splits":[98,180,815,937,1072,1280,1358,1665,1859,1938,2025,2311,2488,2564,2981,3241,3374,3456,3775,4113]},

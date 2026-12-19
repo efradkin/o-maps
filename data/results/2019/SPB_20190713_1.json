@@ -5,7 +5,7 @@
 "date":"2019-07-13",
 "name":"Горный кросс",
 "split":[
-{"date":"2019-07-13","source":"http://www.o-site.spb.ru/_races/2019GK/190713R_split.htm","local":"o-site.spb.ru/_races/2019GK/190713R_split.htm","date_from":"запись","sha256":"cd89849b1de86e7d","parser":"sfr","converter":3,"software":"SFR","title":"Горный Кросс - 69. рогейн, 13.07.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-07-13","source":"http://www.o-site.spb.ru/_races/2019GK/190713R_split.htm","local":"o-site.spb.ru/_races/2019GK/190713R_split.htm","date_from":"запись","sha256":"cd89849b1de86e7d","parser":"sfr","converter":4,"software":"SFR","title":"Горный Кросс - 69. рогейн, 13.07.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"TR10","results":[
 {"last":"Елизаров-Даниил","first":"-","team":"Mass-Sport","bib":"3","status":"OK","place":1,"time":3050,"punches":[[13,2087]]},

@@ -5,7 +5,7 @@
 "date":"2019-07-06",
 "name":"Кубок Белых Ночей 2018/19, 14 этап",
 "split":[
-{"date":"2019-07-06","source":"http://o-site.spb.ru/_races/201819_BN/190706_res.htm","local":"o-site.spb.ru/_races/201819_BN/190706_res.htm","date_from":"запись","sha256":"72c64f82b1f2cdd8","parser":"sfr","converter":3,"software":"SFR","title":"14 этап КБН. классика, 06.07.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-07-06","source":"http://o-site.spb.ru/_races/201819_BN/190706_res.htm","local":"o-site.spb.ru/_races/201819_BN/190706_res.htm","date_from":"запись","sha256":"72c64f82b1f2cdd8","parser":"sfr","converter":4,"software":"SFR","title":"14 этап КБН. классика, 06.07.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,41,38,39,40,41,42,43,44,45,46,47,48,49,50,51,100],"results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","team":"ВЫБОРГ","bib":"102","status":"OK","place":1,"time":3133,"splits":[28,207,292,433,660,881,943,1143,1201,1277,1348,1407,1609,1732,1985,2162,2369,2492,2687,2793,2910,2998,3109]},
@@ -103,7 +103,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-07-06","source":"http://o-site.spb.ru/_races/201819_BN/190706_split.htm","local":"o-site.spb.ru/_races/201819_BN/190706_split.htm","date_from":"запись","sha256":"87a6f17b28d2f8a8","parser":"sfr","converter":3,"software":"SFR","title":"14 этап КБН. классика, 06.07.2019. Протокол результатов.",
+{"date":"2019-07-06","source":"http://o-site.spb.ru/_races/201819_BN/190706_split.htm","local":"o-site.spb.ru/_races/201819_BN/190706_split.htm","date_from":"запись","sha256":"87a6f17b28d2f8a8","parser":"sfr","converter":4,"software":"SFR","title":"14 этап КБН. классика, 06.07.2019. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"АРТЁМОВ","first":"ЕВГЕНИЙ","team":"ВЫБОРГ","bib":"102","status":"OK","place":1,"time":3133},

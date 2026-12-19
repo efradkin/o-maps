@@ -1,0 +1,124 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20191019_1",
+"date":"2019-10-19",
+"name":"НОЧНАЯ ПРИЗМА",
+"split":[
+{"date":"2019-10-19","local":"orgeo.ru/10964/2_2019-10-19.json","date_from":"orgeo","sha256":"01634c17ad12a431","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"М10","controls":[34,35,36,37,38,50,51,53,54,100],"results":[
+{"name":"Маринин Кирилл","team":"САКСОР - \"Динамика\"","bib":"42","status":"OK","place":1,"time":860,"splits":[89,272,315,432,498,591,675,708,821,856]},
+{"name":"Горлов Матвей","team":"САКСОР - \"Динамика\"","bib":"36","status":"DNS"},
+{"name":"Добрянский Артем","team":"PRIZMA TEAM 63.RU","bib":"37","status":"DNS"},
+{"name":"Дорогавцев Дмитрий","team":"PRIZMA TEAM 63.RU","bib":"39","status":"DNS"},
+{"name":"Жеребёнков Егор","team":"\"Сокол\"","bib":"40","status":"DNS"},
+{"name":"Квасов Денис","team":"PRIZMA TEAM 63.RU","bib":"41","status":"DNS"},
+{"name":"Кожемяко Андрей","team":"\"Сокол\"","bib":"23","status":"DNS"}
+]},
+{"name":"М12","controls":[31,34,36,37,38,33,48,49,50,51,52,53,54,100],"results":[
+{"name":"Романов Егор","team":"PRIZMA TEAM 63.RU","bib":"55","status":"OK","place":1,"time":1102,"splits":[33,132,320,387,459,650,748,790,923,979,1013,1036,1047,1097]},
+{"name":"Гетманенко Кирилл","team":"САКСОР-Энергетик","bib":"44","status":"DNS"},
+{"name":"Григорьев Егор","team":"\"Сокол\"","bib":"46","status":"DNS"},
+{"name":"Жумабаев Назар","team":"САКСОР - \"Динамика\"","bib":"47","status":"DNS"},
+{"name":"Калинчев Никита","team":"PRIZMA TEAM 63.RU","bib":"48","status":"DNS"},
+{"name":"Кедняев Иван","team":"PRIZMA TEAM 63.RU","bib":"49","status":"DNS"},
+{"name":"Лукъянчиков Михаил","team":"\"Сокол\"","bib":"50","status":"DNS"},
+{"name":"Матвеев Денис","team":"PRIZMA TEAM 63.RU","bib":"51","status":"DNS"},
+{"name":"Мещеряков Даниил","team":"САКСОР - \"Динамика\"","bib":"52","status":"DNS"},
+{"name":"Мустяц Михаил","team":"PRIZMA TEAM 63.RU","bib":"53","status":"DNS"},
+{"name":"Руденко Александр","team":"\"Сокол\"","bib":"56","status":"DNS"},
+{"name":"Севастьянов Михаил","team":"PRIZMA TEAM 63.RU","bib":"57","status":"DNS"},
+{"name":"Тумаев Егор","team":"PRIZMA TEAM 63.RU","bib":"58","status":"DNS"},
+{"name":"Шведчиков Александр","team":"PRIZMA TEAM 63.RU","bib":"59","status":"DNS"}
+]},
+{"name":"OPEN","results":[
+{"name":"Антонова Кира","team":"PRIZMA TEAM 63.RU","bib":"1","status":"DNS"},
+{"name":"Добрянский Андрей","team":"PRIZMA TEAM 63.RU","bib":"3","status":"DNS"},
+{"name":"Дорогавцева Анна","team":"PRIZMA TEAM 63.RU","bib":"4","status":"DNS"},
+{"name":"Коновалова Вика","team":"PRIZMA TEAM 63.RU","bib":"6","status":"DNS"},
+{"name":"Кораблев Артем","team":"PRIZMA TEAM 63.RU","bib":"7","status":"DNS"},
+{"name":"Литвинов Олег","team":"PRIZMA TEAM 63.RU","bib":"8","status":"DNS"},
+{"name":"Новичок 1","team":"PRIZMA TEAM 63.RU","bib":"9","status":"DNS"},
+{"name":"Новичок 4","team":"PRIZMA TEAM 63.RU","bib":"12","status":"DNS"},
+{"name":"Чечин Егор","team":"PRIZMA TEAM 63.RU","bib":"13","status":"DNS"},
+{"name":"Юртаев Алексей","team":"PRIZMA TEAM 63.RU","bib":"14","status":"DNS"}
+]},
+{"name":"Ж10","results":[
+{"name":"Александрова Кристина","team":"PRIZMA TEAM 63.RU","bib":"15","status":"DNS"},
+{"name":"Григорьева Елизавета","team":"\"Сокол\"","bib":"16","status":"DNS"},
+{"name":"Житлова Полина","team":"PRIZMA TEAM 63.RU","bib":"17","status":"DNS"},
+{"name":"Тихонова Руслана","team":"PRIZMA TEAM 63.RU","bib":"20","status":"DNS"}
+]},
+{"name":"Ж12","results":[
+{"name":"Калачева Елизавета","team":"PRIZMA TEAM 63.RU","bib":"21","status":"DNS"},
+{"name":"Мотькина Виктория","team":"PRIZMA TEAM 63.RU","bib":"22","status":"DNS"},
+{"name":"Терехина Ольга","team":"САКСОР - \"Динамика\"","bib":"24","status":"DNS"}
+]},
+{"name":"Ж14","results":[
+{"name":"Садомская Ксения","team":"\"Сокол\"","bib":"25","status":"DNS"}
+]},
+{"name":"Ж16","results":[
+{"name":"Гончарова Екатерина","team":"\"Сокол\"","bib":"26","status":"DNS"}
+]},
+{"name":"Ж21","results":[
+{"name":"Балахонкина Елена","team":"Балахонкина","bib":"27","status":"DNS"},
+{"name":"Лапикова Алена","team":"САКСОР - \"Динамика\"","bib":"28","status":"DNS"},
+{"name":"Лукъянчикова Вероника","team":"\"Сокол\"","bib":"29","status":"DNS"},
+{"name":"Ракова Кристина","team":"Саксор","bib":"30","status":"DNS"},
+{"name":"Ревина Кристина","team":"\"Сокол\"","bib":"31","status":"DNS"},
+{"name":"Сорокоумова Лилия","team":"Пух и Ко","bib":"32","status":"DNS"},
+{"name":"Шитова Юлианна","team":"САКСОР - \"Динамика\"","bib":"33","status":"DNS"}
+]},
+{"name":"М ВЕТЕРАНЫ","results":[
+{"name":"Семенов Борис","team":"Самара, лично","bib":"34","status":"DNS"},
+{"name":"Фокеев Михаил","team":"Саксор-Фокеева","bib":"35","status":"DNS"}
+]},
+{"name":"М14","results":[
+{"name":"Боков Владимир","team":"PRIZMA TEAM 63.RU","bib":"60","status":"DNS"},
+{"name":"Волков Егор","team":"PRIZMA TEAM 63.RU","bib":"61","status":"DNS"},
+{"name":"Воробьев Кирилл","team":"PRIZMA TEAM 63.RU","bib":"62","status":"DNS"},
+{"name":"Гребеньщиков Никита","team":"PRIZMA TEAM 63.RU","bib":"63","status":"DNS"},
+{"name":"Губанов Максим","team":"\"Сокол\"","bib":"64","status":"DNS"},
+{"name":"Коновалов Максим","team":"PRIZMA TEAM 63.RU","bib":"66","status":"DNS"},
+{"name":"Лаптев Степан","team":"\"Сокол\"","bib":"67","status":"DNS"},
+{"name":"Лебедев Владимир","team":"\"Сокол\"","bib":"68","status":"DNS"},
+{"name":"Никитин Федор","team":"САКСОР-HUNTER","bib":"69","status":"DNS"},
+{"name":"Показеев Никита","team":"\"Сокол\"","bib":"70","status":"DNS"},
+{"name":"Польщиков Максим","team":"\"Сокол\"","bib":"71","status":"DNS"},
+{"name":"Тулубаев Трофим","team":"PRIZMA TEAM 63.RU","bib":"72","status":"DNS"},
+{"name":"Шавель Степан","team":"PRIZMA TEAM 63.RU","bib":"73","status":"DNS"}
+]},
+{"name":"М16","results":[
+{"name":"Коротков Павел","team":"САКСОР-\"Контур\"","bib":"76","status":"DNS"},
+{"name":"Нуйкин Алексей","team":"САКСОР - \"Динамика\"","bib":"77","status":"DNS"}
+]},
+{"name":"М21","results":[
+{"name":"Gvozdev Pavel","team":"Gvozdevteam","bib":"79","status":"DNS"},
+{"name":"Агафодоров Андрей","team":"ЗАРЯ САМАРА","bib":"80","status":"DNS"},
+{"name":"Дорогавцев Антон","team":"PRIZMA TEAM 63.RU","bib":"81","status":"DNS"},
+{"name":"Дунин Игорь","team":"\"Сокол\"","bib":"104","status":"DNS"},
+{"name":"Елисеев Антон","team":"САКСОР - \"Динамика\"","bib":"82","status":"DNS"},
+{"name":"Каюков Илья","team":"САКСОР-Энергетик","bib":"84","status":"DNS"},
+{"name":"Литвинов Павел","team":"САКСОР - \"Динамика\"","bib":"85","status":"DNS"},
+{"name":"Лысиков Дмитрий","team":"\"Сокол\"","bib":"86","status":"DNS"},
+{"name":"Пронин Максим","team":"Пух и Ко","bib":"88","status":"DNS"},
+{"name":"Сорокоумов Павел","team":"Пух и Ко","bib":"89","status":"DNS"},
+{"name":"Спектор Илья","team":"САКСОР-HUNTER","bib":"103","status":"DNS"},
+{"name":"Тузов Дмитрий","team":"Самара, лично","bib":"90","status":"DNS"}
+]},
+{"name":"МЖК","results":[
+{"name":"Волков Владимир","team":"PRIZMA TEAM 63.RU","bib":"91","status":"DNS"},
+{"name":"Волкова Юля","team":"PRIZMA TEAM 63.RU","bib":"92","status":"DNS"},
+{"name":"Воронкова Инна","team":"САКСОР-Энергетик","bib":"93","status":"DNS"},
+{"name":"Григорьева Юлия","team":"\"Сокол\"","bib":"94","status":"DNS"},
+{"name":"Калачев Сергей","team":"PRIZMA TEAM 63.RU","bib":"95","status":"DNS"},
+{"name":"Короткова Ольга","team":"САКСОР-\"Контур\"","bib":"96","status":"DNS"},
+{"name":"Маринин Павел","team":"САКСОР - \"Динамика\"","bib":"97","status":"DNS"},
+{"name":"Сидорина Ирина","team":"САКСОР - \"Динамика\"","bib":"98","status":"DNS"},
+{"name":"Симдянова Светлана","team":"PRIZMA TEAM 63.RU","bib":"99","status":"DNS"},
+{"name":"Спектор Алена","team":"САКСОР-HUNTER","bib":"102","status":"DNS"}
+]}
+]}
+]
+}

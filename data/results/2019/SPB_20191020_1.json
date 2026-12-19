@@ -5,7 +5,7 @@
 "date":"2019-10-20",
 "name":"Соревнования памяти Зои Викторовны Пятаковой",
 "split":[
-{"date":"2019-10-20","source":"https://o-site.spb.ru/_races/191020/191020_SPLIT.htm","local":"o-site.spb.ru/_races/191020/191020_SPLIT.htm","date_from":"запись","sha256":"cbe785c76cd262be","parser":"sfr","converter":3,"software":"SFR","title":"ПАМЯТИ ЗОИ ВИКТОРОВНЫ ПЯТАКОВОЙ. КРОСС-ВЫБОР 0830121411Я, 20.10.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-10-20","source":"https://o-site.spb.ru/_races/191020/191020_SPLIT.htm","local":"o-site.spb.ru/_races/191020/191020_SPLIT.htm","date_from":"запись","sha256":"cbe785c76cd262be","parser":"sfr","converter":4,"software":"SFR","title":"ПАМЯТИ ЗОИ ВИКТОРОВНЫ ПЯТАКОВОЙ. КРОСС-ВЫБОР 0830121411Я, 20.10.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ДЕМИДОВ","first":"НИКОЛАЙ","year":2009,"team":"Сестрорецк А.С.","bib":"236","rank":"1ю","status":"OK","place":1,"time":559,"punches":[[37,171],[36,228],[34,280],[35,339],[42,432],[41,460],[90,551]]},

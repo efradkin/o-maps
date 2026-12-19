@@ -5,7 +5,7 @@
 "date":"2019-12-29",
 "name":"Новогодний ориентир",
 "res":[
-{"date":"2019-12-29","source":"http://reg.o-time.ru/result/19236.htm","local":"reg.o-time.ru/result/19236.htm","date_from":"запись","sha256":"6c6381916ae7c9b8","parser":"sfr","converter":3,"software":"SFR","title":"Новогодний ориентир 29.12.2019 М60 Ж60 М50 М9 Ж12 Ж16 Ж9 М14 М10 Ж50 Ж21 Ж18 Ж40 М16 М21 ДТР Ж-фит Ж10 М12 Ж14 М18 М-фит М40 М60",
+{"date":"2019-12-29","source":"http://reg.o-time.ru/result/19236.htm","local":"reg.o-time.ru/result/19236.htm","date_from":"запись","sha256":"6c6381916ae7c9b8","parser":"sfr","converter":4,"software":"SFR","title":"Новогодний ориентир 29.12.2019 М60 Ж60 М50 М9 Ж12 Ж16 Ж9 М14 М10 Ж50 Ж21 Ж18 Ж40 М16 М21 ДТР Ж-фит Ж10 М12 Ж14 М18 М-фит М40 М60",
 "classes":[
 {"name":"М60 ","results":[
 {"last":"Шадрин Владим","team":"RUS Санкт-Петербург Экстремумт","bib":"177","status":"OK","place":1,"time":1746},

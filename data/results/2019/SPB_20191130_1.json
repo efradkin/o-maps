@@ -5,7 +5,7 @@
 "date":"2019-11-30",
 "name":"Ориентир НатАлка",
 "split":[
-{"date":"2019-11-30","source":"https://o-site.spb.ru/_races/191130_NatAlka/Split_191130.htm","local":"o-site.spb.ru/_races/191130_NatAlka/Split_191130.htm","date_from":"запись","sha256":"a64abc84ebcc9308","parser":"sfr","converter":3,"software":"SFR","title":"Наталка. Тренировочный старт, 30.11.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-11-30","source":"https://o-site.spb.ru/_races/191130_NatAlka/Split_191130.htm","local":"o-site.spb.ru/_races/191130_NatAlka/Split_191130.htm","date_from":"запись","sha256":"a64abc84ebcc9308","parser":"sfr","converter":4,"software":"SFR","title":"Наталка. Тренировочный старт, 30.11.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МA","controls":[34,57,40,38,37,35,43,55,54,50,52,53,46,48,100],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"_Ижора ДТДиМ","bib":"197","status":"OK","place":1,"time":2442,"splits":[135,360,571,779,922,1030,1266,1515,1581,1785,1862,1945,2253,2316,2429]},

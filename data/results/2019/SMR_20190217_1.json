@@ -1,0 +1,150 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SMR_20190217_1",
+"date":"2019-02-17",
+"name":"3 этап кубка маркировки",
+"res":[
+{"date":"2019-02-17","local":"orgeo.ru/8749/2_2019-02-17.json","date_from":"orgeo","sha256":"96c90217b8456392","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"OPEN","results":[
+{"name":"Гребеньщиков Никита","team":"PRIZMA TEAM 63.RU","bib":"32","status":"DNS"}
+]},
+{"name":"Ж10","results":[
+{"name":"Быкова Анастасия","team":"САКСОР-Энергетик","bib":"119","status":"DNS"},
+{"name":"Григорьева Елизавета","team":"\"Сокол\"","bib":"12","status":"DNS"},
+{"name":"Житлова Полина","team":"PRIZMA TEAM 63.RU","bib":"33","status":"DNS"},
+{"name":"Каськова Варвара","team":"Саксор-Шлямова","bib":"130","status":"DNS"}
+]},
+{"name":"Ж12","results":[
+{"name":"Белова Алина","team":"САКСОР-HUNTER","bib":"88","status":"DNS"},
+{"name":"Гопоненко Дарья","team":"САКСОР-Энергетик","bib":"113","status":"DNS"},
+{"name":"Железнова Милена","team":"САКСОР-Энергетик","bib":"108","status":"DNS"},
+{"name":"Корнетова Виктория","team":"САКСОР-Энергетик","bib":"116","status":"DNS"},
+{"name":"Мотькина Виктория","team":"PRIZMA TEAM 63.RU","bib":"35","status":"DNS"},
+{"name":"Низамова Наталья","team":"\"Сокол\"","bib":"13","status":"DNS"},
+{"name":"Хвастунова Арина","team":"Saksor-ski","bib":"54","status":"DNS"}
+]},
+{"name":"Ж14","results":[
+{"name":"Африкантова Дарья","team":"Saksor-ski","bib":"56","status":"DNS"},
+{"name":"Беркова Анна","team":"\"Сокол\"","bib":"14","status":"DNS"},
+{"name":"Курелюк Варвара","team":"САКСОР-HUNTER","bib":"85","status":"DNS"},
+{"name":"Пронина Анастасия","team":"САКСОР-Энергетик","bib":"104","status":"DNS"},
+{"name":"Раевская Виктория","team":"САКСОР-HUNTER","bib":"82","status":"DNS"},
+{"name":"Садомская Ксения","team":"\"Сокол\"","bib":"15","status":"DNS"},
+{"name":"Сердюкова Анна","team":"\"Сокол\"","bib":"16","status":"DNS"},
+{"name":"Филатова Яна","team":"САКСОР-HUNTER","bib":"93","status":"DNS"}
+]},
+{"name":"Ж17","results":[
+{"name":"Воронкова Инна","team":"САКСОР-Энергетик","bib":"98","status":"DNS"},
+{"name":"Гончарова Екатерина","team":"\"Сокол\"","bib":"17","status":"DNS"},
+{"name":"Красикова Ирина","team":"САКСОР-Энергетик","bib":"94","status":"DNS"},
+{"name":"Маслова Ольга","team":"САКСОР-Энергетик","bib":"95","status":"DNS"},
+{"name":"Сазонова Елизавета","team":"САКСОР-Энергетик","bib":"96","status":"DNS"},
+{"name":"Сорокина Дана","team":"САКСОР-HUNTER","bib":"79","status":"DNS"},
+{"name":"Столбова Мария","team":"САКСОР-HUNTER","bib":"84","status":"DNS"},
+{"name":"Хакимова Екатерина","team":"САКСОР-Энергетик","bib":"97","status":"DNS"}
+]},
+{"name":"Ж21","results":[
+{"name":"Будаева Елена","team":"САКСОР-HUNTER","bib":"77","status":"DNS"},
+{"name":"Князева Светлана","team":"САКСОР-HUNTER","bib":"87","status":"DNS"},
+{"name":"Красикова Олеся","team":"САКСОР-Энергетик","bib":"112","status":"DNS"},
+{"name":"Лукъянчикова Вероника","team":"\"Сокол\"","bib":"137","status":"DNS"},
+{"name":"Сорокоумова Лилия","team":"Самара","bib":"134","status":"DNS"}
+]},
+{"name":"М10","results":[
+{"name":"Адут Андрей","team":"Саксор-Исток","bib":"121","status":"DNS"},
+{"name":"Горлов Матвей","team":"САКСОР - \"Динамика\"","bib":"70","status":"DNS"},
+{"name":"Дорогавцев Дмитрий","team":"PRIZMA TEAM 63.RU","bib":"36","status":"DNS"},
+{"name":"Жеребёнков Егор","team":"\"Сокол\"","bib":"30","status":"DNS"},
+{"name":"Квасов Денис","team":"PRIZMA TEAM 63.RU","bib":"37","status":"DNS"},
+{"name":"Прокудин Тимофей","team":"Саксор-Фокеева","bib":"125","status":"DNS"},
+{"name":"Сахарнов Алексей","team":"САКСОР-Энергетик","bib":"110","status":"MP"},
+{"name":"Синицских Иван","team":"Saksor-ski","bib":"57","status":"DNS"},
+{"name":"Синицских Федор","team":"Saksor-ski","bib":"58","status":"DNS"},
+{"name":"Софьин Захар","team":"\"Сокол\"","bib":"19","status":"DNS"}
+]},
+{"name":"М12","results":[
+{"name":"Артемьев Ярослав","team":"САКСОР-Энергетик","bib":"117","status":"DNS"},
+{"name":"Богданович Кирилл","team":"САКСОР-Энергетик","bib":"106","status":"DNS"},
+{"name":"Боков Владимир","team":"PRIZMA TEAM 63.RU","bib":"38","status":"DNS"},
+{"name":"Волков Егор","team":"PRIZMA TEAM 63.RU","bib":"31","status":"DNS"},
+{"name":"Воронин Виктор","team":"САКСОР-Энергетик","bib":"107","status":"DNS"},
+{"name":"Горлатов Павел","team":"PRIZMA TEAM 63.RU","bib":"39","status":"DNS"},
+{"name":"Григорьев Егор","team":"\"Сокол\"","bib":"20","status":"DNS"},
+{"name":"Григорян Арсен","team":"САКСОР-Энергетик","bib":"115","status":"MP"},
+{"name":"Данодин Леонид","team":"САКСОР-Энергетик","bib":"118","status":"MP"},
+{"name":"Докукин Глеб","team":"Саксор-Фокеева","bib":"126","status":"DNS"},
+{"name":"Жумабаев Назар","team":"САКСОР - \"Динамика\"","bib":"72","status":"DNS"},
+{"name":"Игонин Виктор","team":"PRIZMA TEAM 63.RU","bib":"40","status":"DNS"},
+{"name":"Калинчев Никита","team":"PRIZMA TEAM 63.RU","bib":"41","status":"DNS"},
+{"name":"Кедняев Иван","team":"PRIZMA TEAM 63.RU","bib":"42","status":"MP"},
+{"name":"Козырев Григорий","team":"Saksor-ski","bib":"68","status":"DNS"},
+{"name":"Лукъянчиков Михаил","team":"\"Сокол\"","bib":"71","status":"DNS"},
+{"name":"Лыков Иван","team":"САКСОР - \"Динамика\"","bib":"73","status":"DNS"},
+{"name":"Матвеев Денис","team":"PRIZMA TEAM 63.RU","bib":"43","status":"DNS"},
+{"name":"Миненков Иван","team":"САКСОР-Энергетик","bib":"111","status":"DNS"},
+{"name":"Муравицкий Михаил","team":"САКСОР-HUNTER","bib":"86","status":"DNS"},
+{"name":"Мустяц Михаил","team":"PRIZMA TEAM 63.RU","bib":"44","status":"DNS"},
+{"name":"Прокудин Никита","team":"Саксор-Фокеева","bib":"127","status":"DNS"},
+{"name":"Романов Егор","team":"PRIZMA TEAM 63.RU","bib":"45","status":"DNS"},
+{"name":"Романов Константин","team":"PRIZMA TEAM 63.RU","bib":"46","status":"DNS"},
+{"name":"Тулубаев Трофим","team":"PRIZMA TEAM 63.RU","bib":"53","status":"DNS"},
+{"name":"Тумаев Егор","team":"PRIZMA TEAM 63.RU","bib":"47","status":"DNS"},
+{"name":"Тягнирядно Максим","team":"САКСОР-Энергетик","bib":"114","status":"DNS"},
+{"name":"Шакарян Дмитрий","team":"Саксор-Исток","bib":"123","status":"DNS"},
+{"name":"Шакиров Амир","team":"Saksor-ski","bib":"59","status":"DNS"},
+{"name":"Шведчиков Александр","team":"PRIZMA TEAM 63.RU","bib":"48","status":"DNS"},
+{"name":"Яремчук Кирилл","team":"\"Сокол\"","bib":"21","status":"DNS"}
+]},
+{"name":"М14","results":[
+{"name":"Азизов Михаил","team":"САКСОР - \"Динамика\"","bib":"75","status":"DNS"},
+{"name":"Болотников Владимир","team":"Saksor-ski","bib":"60","status":"DNS"},
+{"name":"Воробьев Кирилл","team":"PRIZMA TEAM 63.RU","bib":"49","status":"DNS"},
+{"name":"Гиниятуллин Артем","team":"\"Сокол\"","bib":"22","status":"MP"},
+{"name":"Горячев Максим","team":"Saksor-ski","bib":"61","status":"MP"},
+{"name":"Губанов Максим","team":"\"Сокол\"","bib":"23","status":"DNS"},
+{"name":"Еськов Сергей","team":"Saksor-ski","bib":"62","status":"DNS"},
+{"name":"Илларионов Егор","team":"Саксор-Шлямова","bib":"132","status":"DNS"},
+{"name":"Каленик Тимофей","team":"Saksor-ski","bib":"63","status":"DNS"},
+{"name":"Кузьмин Егор","team":"САКСОР-HUNTER","bib":"90","status":"DNS"},
+{"name":"Лаптев Степан","team":"\"Сокол\"","bib":"25","status":"DNS"},
+{"name":"Лебедев Владимир","team":"\"Сокол\"","bib":"26","status":"DNS"},
+{"name":"Моисеев Кирилл","team":"\"Сокол\"","bib":"27","status":"DNS"},
+{"name":"Мохнатов Игорь","team":"САКСОР-HUNTER","bib":"92","status":"DNS"},
+{"name":"Никитин Федор","team":"САКСОР-HUNTER","bib":"83","status":"DNS"},
+{"name":"Никитов Богдан","team":"Saksor-ski","bib":"65","status":"DNS"},
+{"name":"Польщиков Максим","team":"\"Сокол\"","bib":"28","status":"DNS"},
+{"name":"Сазонов Василий","team":"САКСОР-Энергетик","bib":"99","status":"DNS"},
+{"name":"Сорокин Василий","team":"САКСОР-Энергетик","bib":"103","status":"DNS"},
+{"name":"Федоров Федор","team":"САКСОР - \"Динамика\"","bib":"74","status":"DNS"},
+{"name":"Шаранин Алексей","team":"САКСОР-HUNTER","bib":"89","status":"DNS"},
+{"name":"Шикин Константин","team":"PRIZMA TEAM 63.RU","bib":"51","status":"DNS"}
+]},
+{"name":"М17","results":[
+{"name":"Балахонкин Ярослав","team":"САКСОР-Энергетик","bib":"101","status":"DNS"},
+{"name":"Барышников Никита","team":"Саксор-Исток","bib":"124","status":"DNS"},
+{"name":"Берков Алексей","team":"\"Сокол\"","bib":"29","status":"DNS"},
+{"name":"Гуторов Влад","team":"САКСОР-HUNTER","bib":"81","status":"DNS"},
+{"name":"Желябин Константин","team":"САКСОР-Энергетик","bib":"105","status":"DNS"},
+{"name":"Иванов Константин","team":"САКСОР-HUNTER","bib":"78","status":"DNS"},
+{"name":"Илларионов Михаил","team":"Саксор-Шлямова","bib":"133","status":"DNS"},
+{"name":"Каськов Александр","team":"Саксор-Шлямова","bib":"131","status":"DNS"},
+{"name":"Миронов Олег","team":"САКСОР-HUNTER","bib":"91","status":"DNS"},
+{"name":"Самыкин Леонид","team":"САКСОР-Энергетик","bib":"102","status":"DNS"},
+{"name":"Ференс Михаил","team":"САКСОР-HUNTER","bib":"80","status":"DNS"}
+]},
+{"name":"М21","results":[
+{"name":"Каськов Александр","team":"PRIZMA TEAM 63.RU","bib":"52","status":"DNS"},
+{"name":"Козырев Павел","team":"Saksor-ski","bib":"69","status":"DNS"},
+{"name":"Литвинов Павел","team":"САКСОР - \"Динамика\"","bib":"76","status":"DNS"},
+{"name":"Пронин Максим","team":"Саксор","bib":"120","status":"DNS"},
+{"name":"Самыкин Артем","team":"САКСОР-Энергетик","bib":"100","status":"MP"},
+{"name":"Сорокин Николай","team":"САКСОР-Энергетик","bib":"138","status":"DNS"},
+{"name":"Сорокоумов Павел","team":"Самара","bib":"135","status":"DNS"},
+{"name":"Тузов Дмитрий","team":"Самара, лично","bib":"136","status":"DNS"},
+{"name":"Фокеев Михаил","team":"Саксор-Фокеева","bib":"129","status":"DNS"}
+]}
+]}
+]
+}

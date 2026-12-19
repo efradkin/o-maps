@@ -5,7 +5,7 @@
 "date":"2019-09-08",
 "name":"Классика Белых Ночей",
 "split":[
-{"date":"2019-09-08","source":"https://o-site.spb.ru/_races/190908/190908_split.htm","local":"o-site.spb.ru/_races/190908/190908_split.htm","date_from":"запись","sha256":"b512432d3d9afe7f","parser":"sfr","converter":3,"software":"SFR","title":"Классика Белых Ночей. кросс-лонг, 08.09.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-09-08","source":"https://o-site.spb.ru/_races/190908/190908_split.htm","local":"o-site.spb.ru/_races/190908/190908_split.htm","date_from":"запись","sha256":"b512432d3d9afe7f","parser":"sfr","converter":4,"software":"SFR","title":"Классика Белых Ночей. кросс-лонг, 08.09.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,36,37,100],"results":[
 {"last":"Татаранович","first":"Валерия","year":2009,"team":"СДЮCШОР2-Stroganova","bib":"101","status":"OK","place":1,"time":2007,"splits":[260,732,903,1125,1278,1491,1876,1985]},

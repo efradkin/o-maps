@@ -5,7 +5,7 @@
 "date":"2019-10-12",
 "name":"Петербургская осень",
 "split":[
-{"date":"2019-10-12","source":"https://o-site.spb.ru/_races/191012_/Split_PetOs.htm","local":"o-site.spb.ru/_races/191012_/Split_PetOs.htm","date_from":"запись","sha256":"98d05dcc2fb958dd","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат СПб среди студентов образовательных организаций высшего образования по. Кросс-классика, 12.10.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-10-12","source":"https://o-site.spb.ru/_races/191012_/Split_PetOs.htm","local":"o-site.spb.ru/_races/191012_/Split_PetOs.htm","date_from":"запись","sha256":"98d05dcc2fb958dd","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат СПб среди студентов образовательных организаций высшего образования по. Кросс-классика, 12.10.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,33,34,38,100],"results":[
 {"last":"БУРЫЙ","first":"ФЕДОР","team":"СДЮCШОР №2 - Stroganova","bib":"507","status":"OK","place":1,"time":960,"splits":[154,404,536,758,934]},
@@ -158,7 +158,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-10-12","source":"https://o-site.spb.ru/_races/191012_/Res_PetOs.htm","local":"o-site.spb.ru/_races/191012_/Res_PetOs.htm","date_from":"запись","sha256":"86f8dc1f4b91f911","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат СПб среди студентов образовательных организаций высшего образования по. Кросс-классика, 12.10.2019. Протокол результатов.",
+{"date":"2019-10-12","source":"https://o-site.spb.ru/_races/191012_/Res_PetOs.htm","local":"o-site.spb.ru/_races/191012_/Res_PetOs.htm","date_from":"запись","sha256":"86f8dc1f4b91f911","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат СПб среди студентов образовательных организаций высшего образования по. Кросс-классика, 12.10.2019. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"БУРЫЙ","first":"ФЕДОР","year":2010,"team":"СДЮCШОР №2 - Stroganova","bib":"507","status":"OK","place":1,"time":960},

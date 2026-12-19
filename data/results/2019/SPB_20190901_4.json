@@ -5,7 +5,7 @@
 "date":"2019-09-01",
 "name":"Яркий Кубок 2019/2020, 2 этап",
 "split":[
-{"date":"2019-09-01","source":"http://www.o-site.spb.ru/_races/2019YC/190901_split.htm","local":"o-site.spb.ru/_races/190901/190901_split.htm","date_from":"запись","sha256":"c1416ffb299d47a5","parser":"sfr","converter":3,"software":"SFR","title":"Ч-т и П-во Всеволожского р-на. кросс-спринт, 01.09.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-09-01","source":"http://www.o-site.spb.ru/_races/2019YC/190901_split.htm","local":"o-site.spb.ru/_races/190901/190901_split.htm","date_from":"запись","sha256":"c1416ffb299d47a5","parser":"sfr","converter":4,"software":"SFR","title":"Ч-т и П-во Всеволожского р-на. кросс-спринт, 01.09.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,35,36,38,37,32,100],"results":[
 {"last":"Артамошина","first":"Виктория","year":2009,"team":"Калинка ИВС","bib":"372","rank":"2ю","status":"OK","place":1,"time":1078,"splits":[163,314,515,544,710,978,1065]},

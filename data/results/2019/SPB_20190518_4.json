@@ -5,7 +5,7 @@
 "date":"2019-05-18",
 "name":"Весенний Марш-бросок",
 "split":[
-{"date":"2019-05-18","source":"https://kandid.ru/vmb19s.htm","local":"kandid.ru/vmb19s.htm","date_from":"запись","sha256":"895c49e865c41318","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 18.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-18","source":"https://kandid.ru/vmb19s.htm","local":"kandid.ru/vmb19s.htm","date_from":"запись","sha256":"895c49e865c41318","parser":"sfr","converter":4,"software":"SFR","title":"Весенний Марш-Бросок 18.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"M","results":[
 {"last":"ЯКИМОВ","first":"СЕМЁН","team":"Blizzard","bib":"377","status":"OK","place":1,"time":28280,"punches":[[31,585],[32,1626],[33,2502],[34,3687],[35,4636],[36,5580],[37,6590],[38,7690],[39,9321],[40,11050],[41,11742],[42,13133],[43,14898],[44,15711],[45,16974],[250,74790],[47,75837],[48,77154],[49,78806],[50,81436],[51,82979],[52,84049],[53,85647]],"invalid":"время на КП 85647 с больше результата 28280 с"},
@@ -304,7 +304,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-05-18","source":"https://kandid.ru/vmb19r.htm","local":"kandid.ru/vmb19r.htm","date_from":"запись","sha256":"301e48da815139cd","parser":"sfr","converter":3,"software":"SFR","title":"Весенний Марш-Бросок 18.05.2019. Протокол результатов.",
+{"date":"2019-05-18","source":"https://kandid.ru/vmb19r.htm","local":"kandid.ru/vmb19r.htm","date_from":"запись","sha256":"301e48da815139cd","parser":"sfr","converter":4,"software":"SFR","title":"Весенний Марш-Бросок 18.05.2019. Протокол результатов.",
 "classes":[
 {"name":"M","results":[
 {"last":"ЯКИМОВ","first":"СЕМЁН","team":"Blizzard","bib":"377","status":"OK","place":1,"time":28280},

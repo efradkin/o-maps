@@ -5,7 +5,7 @@
 "date":"2019-03-10",
 "name":"П-во пос.Кузьмоловский",
 "split":[
-{"date":"2019-03-10","source":"https://o-site.spb.ru/_races/190310kuz/190310_splits_kuzm.htm","local":"o-site.spb.ru/_races/190310kuz/190310_splits_kuzm.htm","date_from":"запись","sha256":"bc247811c79285d2","parser":"sfr","converter":3,"software":"SFR","title":"Первенство пос. Кузьмоловский. Классика, 10.03.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-03-10","source":"https://o-site.spb.ru/_races/190310kuz/190310_splits_kuzm.htm","local":"o-site.spb.ru/_races/190310kuz/190310_splits_kuzm.htm","date_from":"запись","sha256":"bc247811c79285d2","parser":"sfr","converter":4,"software":"SFR","title":"Первенство пос. Кузьмоловский. Классика, 10.03.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж12","controls":[31,53,36,45,47,48,43,41,49,50,100],"results":[
 {"last":"Константинова","first":"Арина","year":2007,"team":"МБУ ВСШОР Кузьмолово","bib":"505","rank":"3ю","status":"OK","place":1,"time":3285,"splits":[145,288,716,1068,1183,1657,2169,2576,2801,3093,3255]},
@@ -110,7 +110,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-03-10","source":"https://o-site.spb.ru/_races/190310kuz/190310_results_kuzm.htm","local":"o-site.spb.ru/_races/190310kuz/190310_results_kuzm.htm","date_from":"запись","sha256":"8ad37df1548a8a64","parser":"sfr","converter":3,"software":"SFR","title":"Первенство пос. Кузьмоловский. Классика, 10.03.2019. Протокол результатов.",
+{"date":"2019-03-10","source":"https://o-site.spb.ru/_races/190310kuz/190310_results_kuzm.htm","local":"o-site.spb.ru/_races/190310kuz/190310_results_kuzm.htm","date_from":"запись","sha256":"8ad37df1548a8a64","parser":"sfr","converter":4,"software":"SFR","title":"Первенство пос. Кузьмоловский. Классика, 10.03.2019. Протокол результатов.",
 "classes":[
 {"name":"Ж12","results":[
 {"last":"Константинова","first":"Арина","year":2007,"team":"МБУ ВСШОР Кузьмолово","bib":"505","rank":"3ю","status":"OK","place":1,"time":3285},

@@ -5,7 +5,7 @@
 "date":"2019-05-12",
 "name":"Соревнования Памяти друзей",
 "split":[
-{"date":"2019-05-12","race":"AdultSplit","source":"https://o-site.spb.ru/_races/190512/AdultSplit.htm","local":"o-site.spb.ru/_races/190512/AdultSplit.htm","date_from":"запись","sha256":"ec460da1356c4364","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Друзей 2019. кросс-выбор, 12.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-12","race":"AdultSplit","source":"https://o-site.spb.ru/_races/190512/AdultSplit.htm","local":"o-site.spb.ru/_races/190512/AdultSplit.htm","date_from":"запись","sha256":"ec460da1356c4364","parser":"sfr","converter":4,"software":"SFR","title":"Памяти Друзей 2019. кросс-выбор, 12.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж21","results":[
 {"last":"КОНЬКОВА","first":"ТАТЬЯНА","team":"__Дефспорт","bib":"156","status":"OK","place":1,"time":3027,"punches":[[14,99],[20,176],[18,239],[22,299],[27,397],[23,438],[33,552],[24,784],[17,846],[25,955],[29,1014],[26,1184],[28,1333],[34,1505],[35,1629],[36,1689],[43,1803],[32,1969],[39,2102],[38,2285],[41,2445],[31,2634],[21,2956],[100,3016]]},
@@ -179,7 +179,7 @@
 {"last":"ГРИГОРЬЕВА","first":"ЕКАТЕРИНА","team":"_Бегемотики","bib":"200","status":"OK","place":12,"time":7123,"punches":[[13,373],[15,617],[10,773],[16,966],[20,1197],[18,1360],[22,1659],[27,1932],[23,2110],[33,2424],[29,3279],[25,3517],[26,4040],[24,4694],[17,4972],[19,5421],[14,5663],[12,5849],[21,6921],[100,7103]]}
 ]}
 ]},
-{"date":"2019-05-12","race":"Split_deti_120919","source":"https://o-site.spb.ru/_races/190512/Split_deti_120919.htm","local":"o-site.spb.ru/_races/190512/Split_deti_120919.htm","date_from":"запись","sha256":"f96e3128052b7a52","parser":"sfr","converter":3,"software":"SFR","title":"Памяти Друзей 2019. кросс-классика, 12.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-12","race":"Split_deti_120919","source":"https://o-site.spb.ru/_races/190512/Split_deti_120919.htm","local":"o-site.spb.ru/_races/190512/Split_deti_120919.htm","date_from":"запись","sha256":"f96e3128052b7a52","parser":"sfr","converter":4,"software":"SFR","title":"Памяти Друзей 2019. кросс-классика, 12.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[14,19,27,25,17,12,11],"results":[
 {"last":"ЖИЛИНА","first":"ПОЛИНА","team":"ЛИЧНО","bib":"235","status":"OK","place":1,"time":1491,"splits":[394,531,704,1001,1197,1389,null]}

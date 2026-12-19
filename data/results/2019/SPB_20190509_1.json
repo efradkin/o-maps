@@ -5,7 +5,7 @@
 "date":"2019-05-09",
 "name":"Соревнования, посвященные Дню Победы",
 "split":[
-{"date":"2019-05-09","source":"https://o-site.spb.ru/_races/190509/Split_090519.htm","local":"o-site.spb.ru/_races/190509/Split_090519.htm","date_from":"запись","sha256":"cd09420fac8a0c5d","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования посвящённые Дню Победы. кросс-классика, 09.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-09","source":"https://o-site.spb.ru/_races/190509/Split_090519.htm","local":"o-site.spb.ru/_races/190509/Split_090519.htm","date_from":"запись","sha256":"cd09420fac8a0c5d","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования посвящённые Дню Победы. кросс-классика, 09.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"last":"НАЗАРКИН","first":"ЯРОСЛАВ","team":"_СпортТур СПб","bib":"368","status":"OK","place":1,"time":1983,"splits":[101,357,681,1300,1896,1957]},
@@ -379,7 +379,7 @@
 ]}
 ],
 "res":[
-{"date":"2019-05-09","source":"https://o-site.spb.ru/_races/190509/RES_090519.htm","local":"o-site.spb.ru/_races/190509/RES_090519.htm","date_from":"запись","sha256":"c012d0328d78b2e8","parser":"sfr","converter":3,"software":"SFR","title":"Соревнования посвящённые Дню Победы. кросс-классика, 09.05.2019. Протокол результатов.",
+{"date":"2019-05-09","source":"https://o-site.spb.ru/_races/190509/RES_090519.htm","local":"o-site.spb.ru/_races/190509/RES_090519.htm","date_from":"запись","sha256":"c012d0328d78b2e8","parser":"sfr","converter":4,"software":"SFR","title":"Соревнования посвящённые Дню Победы. кросс-классика, 09.05.2019. Протокол результатов.",
 "classes":[
 {"name":"М10","results":[
 {"last":"НАЗАРКИН","first":"ЯРОСЛАВ","year":2009,"team":"_СпортТур СПб","bib":"368","status":"OK","place":1,"time":1983},

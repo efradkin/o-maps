@@ -5,7 +5,7 @@
 "date":"2019-05-04",
 "name":"Яркий Кубок 2018/2019, 4 этап",
 "split":[
-{"date":"2019-05-04","source":"http://www.o-site.spb.ru/_races/2019YC/190504_split.htm","local":"o-site.spb.ru/_races/2019YC/190504_split.htm","date_from":"запись","sha256":"3d72fd7a81c7f486","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок - 2018/2019. 4-й этап. классика, 04.05.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-05-04","source":"http://www.o-site.spb.ru/_races/2019YC/190504_split.htm","local":"o-site.spb.ru/_races/2019YC/190504_split.htm","date_from":"запись","sha256":"3d72fd7a81c7f486","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок - 2018/2019. 4-й этап. классика, 04.05.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,35,61,100],"results":[
 {"last":"Чупина","first":"Нина","year":2012,"team":"СШОР Экран - Белов","bib":"737","status":"OK","place":1,"time":4410,"splits":[295,639,949,1816,2203,4093,4396]},

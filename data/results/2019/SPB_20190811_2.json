@@ -5,7 +5,7 @@
 "date":"2019-08-11",
 "name":"Кубок Белых Ночей, 18 этап",
 "split":[
-{"date":"2019-08-11","source":"http://o-site.spb.ru/_races/201819_BN/190811_split.htm","local":"o-site.spb.ru/_races/201819_BN/190811_split.htm","date_from":"запись","sha256":"310428a6161b8b57","parser":"sfr","converter":3,"software":"SFR","title":"Кубо БН 18 этап. классика, 14:31:53 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
+{"date":"2019-08-11","source":"http://o-site.spb.ru/_races/201819_BN/190811_split.htm","local":"o-site.spb.ru/_races/201819_BN/190811_split.htm","date_from":"запись","sha256":"310428a6161b8b57","parser":"sfr","converter":4,"software":"SFR","title":"Кубо БН 18 этап. классика, 14:31:53 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МА",
 "classes":[
 {"name":"МА","controls":[53,41,44,46,45,55,40,47,56,49,50,51,58,52,35,33,57,43,100],"results":[
 {"last":"ФЕДОСИН","first":"АНТОН","team":"Лично","bib":"152","status":"OK","place":1,"time":4371,"splits":[244,467,509,649,963,1307,1908,2120,2365,2692,2942,3093,3311,3402,3671,3835,3979,4302,4352]},

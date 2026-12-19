@@ -5,7 +5,7 @@
 "date":"2019-07-21",
 "name":"Яркий Кубок 2018/2019, 7 этап",
 "split":[
-{"date":"2019-07-21","source":"http://www.o-site.spb.ru/_races/2019YC/190721_split.htm","local":"o-site.spb.ru/_races/2019YC/190721_split.htm","date_from":"запись","sha256":"2fd632797c13cbcf","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 7 этап, 21.07.2019. Протокол результатов (промежуточные времена).",
+{"date":"2019-07-21","source":"http://www.o-site.spb.ru/_races/2019YC/190721_split.htm","local":"o-site.spb.ru/_races/2019YC/190721_split.htm","date_from":"запись","sha256":"2fd632797c13cbcf","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок. 7 этап, 21.07.2019. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[31,32,33,34,40,100],"results":[
 {"last":"Пархоменко-в/к","first":"Алена","year":2012,"team":"Пыжики","bib":"730","status":"OK","place":1,"time":1544,"splits":[212,350,522,987,1323,1514]},
