@@ -5,7 +5,7 @@
 "date":"2018-05-01",
 "name":"Первенство СДЮСШ ОР №2 СПБ ГДТЮ",
 "split":[
-{"date":"2018-05-01","source":"https://o-site.spb.ru/_races/180415_SD2/180501_split.htm","local":"o-site.spb.ru/_races/180415_SD2/180501_split.htm","date_from":"запись","sha256":"fcf26f7ece13a3f8","parser":"sfr","converter":3,"software":"SFR","title":"ПЕРВЕНСТВО СДЮСШ ОР № 2. Кросс-спринт, 01.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-01","source":"https://o-site.spb.ru/_races/180415_SD2/180501_split.htm","local":"o-site.spb.ru/_races/180415_SD2/180501_split.htm","date_from":"запись","sha256":"fcf26f7ece13a3f8","parser":"sfr","converter":4,"software":"SFR","title":"ПЕРВЕНСТВО СДЮСШ ОР № 2. Кросс-спринт, 01.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,33,34,35,36,38,100],"results":[
 {"last":"СПЕСИВЦЕВ","first":"ЕГОР","team":"NORD-WEST СДЮСШ ОР2","bib":"217","status":"OK","place":1,"time":955,"splits":[114,178,202,518,693,806,934]},

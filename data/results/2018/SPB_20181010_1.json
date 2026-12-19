@@ -5,7 +5,7 @@
 "date":"2018-10-10",
 "name":"Спортивное ориентирование в школу, Калининский р-н",
 "split":[
-{"date":"2018-10-10","source":"https://o-site.spb.ru/_races/181010/181010_split.htm","local":"o-site.spb.ru/_races/181010/181010_split.htm","date_from":"запись","sha256":"eb1fb8fa172ff575","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 10.10.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-10-10","source":"https://o-site.spb.ru/_races/181010/181010_split.htm","local":"o-site.spb.ru/_races/181010/181010_split.htm","date_from":"запись","sha256":"eb1fb8fa172ff575","parser":"sfr","converter":4,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 10.10.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,33,34,35,36,41],"results":[
 {"last":"ЕВГЕНОВ","first":"СЕРГЕЙ","team":"Калинка ИВС (ДДТ Калининского р-","bib":"530","status":"OK","place":1,"time":117,"splits":[5,23,45,72,98,111]},

@@ -5,7 +5,7 @@
 "date":"2018-07-22",
 "name":"Яркий Кубок 2018/2019, 3 этап. Кросс-классика",
 "split":[
-{"date":"2018-07-22","source":"http://www.o-site.spb.ru/_races/2018YC/180722_split.htm","local":"o-site.spb.ru/_races/2018YC/180722_split.htm","date_from":"запись","sha256":"e1b88649707b9964","parser":"sfr","converter":3,"software":"SFR","title":"Ладожский Ориентир.",
+{"date":"2018-07-22","source":"http://www.o-site.spb.ru/_races/2018YC/180722_split.htm","local":"o-site.spb.ru/_races/2018YC/180722_split.htm","date_from":"запись","sha256":"e1b88649707b9964","parser":"sfr","converter":4,"software":"SFR","title":"Ладожский Ориентир.",
 "classes":[
 {"name":"Радиоориентирование (выбор)","results":[
 {"last":"Родионов","first":"Иван","team":"rezerv","bib":"711","rank":"мс","status":"OK","place":1,"time":2625,"punches":[[56,277],[71,323],[42,655],[82,692],[38,944],[72,1199],[73,1428],[84,1705],[74,2054]]},

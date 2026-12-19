@@ -5,7 +5,7 @@
 "date":"2018-06-10",
 "name":"BondCup MTBO",
 "split":[
-{"date":"2018-06-10","source":"https://o-site.spb.ru/_races/180610V/180610V_split.htm","local":"o-site.spb.ru/_races/180610V/180610V_split.htm","date_from":"запись","sha256":"b5fda678d2ab8f95","parser":"sfr","converter":3,"software":"SFR","title":"BondCup MTBO. велокросс-классика, 10.06.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-06-10","source":"https://o-site.spb.ru/_races/180610V/180610V_split.htm","local":"o-site.spb.ru/_races/180610V/180610V_split.htm","date_from":"запись","sha256":"b5fda678d2ab8f95","parser":"sfr","converter":4,"software":"SFR","title":"BondCup MTBO. велокросс-классика, 10.06.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж13","controls":[44,43,40,100],"results":[
 {"last":"Вахитова","first":"Екатерина","year":2008,"team":"СШОР-Экран-ГЕН,ГЛВ","bib":"109","rank":"2ю","status":"OK","place":1,"time":1462,"splits":[414,742,1050,1425]},

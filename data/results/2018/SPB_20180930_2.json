@@ -5,7 +5,7 @@
 "date":"2018-09-30",
 "name":"Чемпионат и первенство СПб - эстафета - 3 чел",
 "split":[
-{"date":"2018-09-30","source":"https://o-site.spb.ru/_races/180930/180930_split.htm","local":"o-site.spb.ru/_races/180930/180930_split.htm","date_from":"запись","sha256":"d5b89c897b9c39fa","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство С-Петербурга - Эстафета. Лемболово, 30.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-30","source":"https://o-site.spb.ru/_races/180930/180930_split.htm","local":"o-site.spb.ru/_races/180930/180930_split.htm","date_from":"запись","sha256":"d5b89c897b9c39fa","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство С-Петербурга - Эстафета. Лемболово, 30.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","team":"СШОР Пушкинского р-на СВ","bib":"330.2","status":"OK","place":1,"time":843,"punches":[[71,324],[57,500],[78,688],[100,763]]},

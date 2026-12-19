@@ -5,7 +5,7 @@
 "date":"2018-11-18",
 "name":"Кубок Коротких Рогейнов",
 "split":[
-{"date":"2018-11-18","source":"https://o-site.spb.ru/_races/181118_rog/181118_split.htm","local":"o-site.spb.ru/_races/181118_rog/181118_split.htm","date_from":"запись","sha256":"d6d2ffad65696e73","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов . 5 этап, 18.11.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-11-18","source":"https://o-site.spb.ru/_races/181118_rog/181118_split.htm","local":"o-site.spb.ru/_races/181118_rog/181118_split.htm","date_from":"запись","sha256":"d6d2ffad65696e73","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Коротких Рогейнов . 5 этап, 18.11.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МО","results":[
 {"last":"ЗЕМЛЯКОВ","first":"АЛЕКСЕЙ","year":1985,"team":"КУЗЬМОЛОВО","bib":"144","status":"OK","place":1,"time":9194,"punches":[[24,423],[34,814],[43,1195],[71,1633],[51,2187],[40,2633],[54,2908],[29,3389],[41,3830],[31,4129],[63,4591],[33,4976],[28,5194],[44,5575],[67,6233],[70,6820],[49,7185],[35,7683],[25,8134],[42,8782]]},
@@ -71,7 +71,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-11-18","source":"https://o-site.spb.ru/_races/181118_rog/181118_res.htm","local":"o-site.spb.ru/_races/181118_rog/181118_res.htm","date_from":"запись","sha256":"101cd7b48db7d8e5","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Коротких Рогейнов . 5 этап, 18.11.2018. Протокол результатов.",
+{"date":"2018-11-18","source":"https://o-site.spb.ru/_races/181118_rog/181118_res.htm","local":"o-site.spb.ru/_races/181118_rog/181118_res.htm","date_from":"запись","sha256":"101cd7b48db7d8e5","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Коротких Рогейнов . 5 этап, 18.11.2018. Протокол результатов.",
 "classes":[
 {"name":"МО","results":[
 {"last":"ЗЕМЛЯКОВ","first":"АЛЕКСЕЙ","year":1985,"team":"КУЗЬМОЛОВО","bib":"144","status":"OK","place":1,"time":9194},

@@ -5,7 +5,7 @@
 "date":"2018-04-22",
 "name":"Открытая тренировка МТБО",
 "split":[
-{"date":"2018-04-22","source":"https://o-site.spb.ru/_races/180422/180422_split.htm","local":"o-site.spb.ru/_races/180422/180422_split.htm","date_from":"запись","sha256":"7cb0abee6c28658a","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка МТБО. 100x24. классика, 22.04.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-04-22","source":"https://o-site.spb.ru/_races/180422/180422_split.htm","local":"o-site.spb.ru/_races/180422/180422_split.htm","date_from":"запись","sha256":"7cb0abee6c28658a","parser":"sfr","converter":4,"software":"SFR","title":"Открытая тренировка МТБО. 100x24. классика, 22.04.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,34,48,49],"results":[
 {"last":"ЛОГВИНЧУК","first":"ЕВГЕНИЙ","team":"ГУАП","bib":"13","status":"OK","place":1,"time":2059,"splits":[82,167,261,410,523,617,659,737,864,964,1035,1194,1319,1422,1515,1678,1761,1842,1950,1996]},
@@ -73,7 +73,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-04-22","source":"https://o-site.spb.ru/_races/180422/180422_result.htm","local":"o-site.spb.ru/_races/180422/180422_result.htm","date_from":"запись","sha256":"b2d117f14cf2a39d","parser":"sfr","converter":3,"software":"SFR","title":"Открытая тренировка МТБО. 100x24. классика, 22.04.2018. Протокол результатов.",
+{"date":"2018-04-22","source":"https://o-site.spb.ru/_races/180422/180422_result.htm","local":"o-site.spb.ru/_races/180422/180422_result.htm","date_from":"запись","sha256":"b2d117f14cf2a39d","parser":"sfr","converter":4,"software":"SFR","title":"Открытая тренировка МТБО. 100x24. классика, 22.04.2018. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЛОГВИНЧУК","first":"ЕВГЕНИЙ","year":1992,"team":"ГУАП","bib":"13","rank":"мс","status":"OK","place":1,"time":2059},

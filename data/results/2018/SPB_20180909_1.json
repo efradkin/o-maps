@@ -5,7 +5,7 @@
 "date":"2018-09-09",
 "name":"Классика Белых Ночей",
 "split":[
-{"date":"2018-09-09","source":"https://o-site.spb.ru/_races/180909_/180909_split_.htm","local":"o-site.spb.ru/_races/180909_/180909_split_.htm","date_from":"запись","sha256":"a45d4ae0fd645ea8","parser":"sfr","converter":3,"software":"SFR","title":"Классика Белых Ночей. Кросс - лонг, 09.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-09","source":"https://o-site.spb.ru/_races/180909_/180909_split_.htm","local":"o-site.spb.ru/_races/180909_/180909_split_.htm","date_from":"запись","sha256":"a45d4ae0fd645ea8","parser":"sfr","converter":4,"software":"SFR","title":"Классика Белых Ночей. Кросс - лонг, 09.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","controls":[55,43,62,44,54,58,63,53,57,54,78,77,58,83,64,65,80,70,71,72,67,74,75,76,81,48,49,51,61,60,45,82,46,38,100],"results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","team":"КУЗЬМОЛОВО","bib":"328","status":"OK","place":1,"time":3943,"splits":[55,255,283,335,533,564,628,753,802,877,929,986,1033,1100,1187,1334,1693,1860,2163,2292,2417,2622,null,2753,2901,2980,3091,3213,3240,3347,3577,3627,3706,3820,3923]},
@@ -546,7 +546,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-09-09","source":"https://o-site.spb.ru/_races/180909_/180909_res_.htm","local":"o-site.spb.ru/_races/180909_/180909_res_.htm","date_from":"запись","sha256":"0a2340172d13f804","parser":"sfr","converter":3,"software":"SFR","title":"Классика Белых Ночей. Кросс - лонг, 09.09.2018. Протокол результатов.",
+{"date":"2018-09-09","source":"https://o-site.spb.ru/_races/180909_/180909_res_.htm","local":"o-site.spb.ru/_races/180909_/180909_res_.htm","date_from":"запись","sha256":"0a2340172d13f804","parser":"sfr","converter":4,"software":"SFR","title":"Классика Белых Ночей. Кросс - лонг, 09.09.2018. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","year":1995,"team":"КУЗЬМОЛОВО","bib":"328","rank":"мс","status":"OK","place":1,"time":3943},

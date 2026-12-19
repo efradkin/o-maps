@@ -5,7 +5,7 @@
 "date":"2018-07-14",
 "name":"Кубок Белых Ночей 2017/18, 15 этап",
 "split":[
-{"date":"2018-07-14","source":"http://o-site.spb.ru/_races/2018WN/180714_split.htm","local":"o-site.spb.ru/_races/2018WN/180714_split.htm","date_from":"запись","sha256":"55a76053af459ca6","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 15 этап. классика, 15:19:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф МА",
+{"date":"2018-07-14","source":"http://o-site.spb.ru/_races/2018WN/180714_split.htm","local":"o-site.spb.ru/_races/2018WN/180714_split.htm","date_from":"запись","sha256":"55a76053af459ca6","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 15 этап. классика, 15:19:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,38,39,48,32,51,52,53,54,49,40,41,43,42,41,44,45,41,36,35,50,46,47,37,31,100],"results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"Гольфстрим-Кузьмолово","bib":"132","status":"OK","place":1,"time":3335,"splits":[51,140,239,296,500,675,735,858,996,1204,1366,1570,1673,1752,1835,1910,1984,2081,2236,2420,2709,2861,2968,3116,3221,3318]},
@@ -147,7 +147,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-07-14","source":"http://o-site.spb.ru/_races/2018WN/180714_res.htm","local":"o-site.spb.ru/_races/2018WN/180714_res.htm","date_from":"запись","sha256":"02ffa2a6c731e33c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 15 этап. классика, 15:19:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф МА",
+{"date":"2018-07-14","source":"http://o-site.spb.ru/_races/2018WN/180714_res.htm","local":"o-site.spb.ru/_races/2018WN/180714_res.htm","date_from":"запись","sha256":"02ffa2a6c731e33c","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 15 этап. классика, 15:19:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"БУРАГО","first":"АЛЕКСЕЙ","team":"Гольфстрим-Кузьмолово","bib":"132","status":"OK","place":1,"time":3335},

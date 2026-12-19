@@ -5,7 +5,7 @@
 "date":"2018-10-07",
 "name":"Чемпионат и первенство СПб - классика",
 "split":[
-{"date":"2018-10-07","source":"https://o-site.spb.ru/_races/181007/181007_split3.htm","local":"o-site.spb.ru/_races/181007/181007_split3.htm","date_from":"запись","sha256":"efd9e14541f208f9","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Классика, 07.10.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-10-07","source":"https://o-site.spb.ru/_races/181007/181007_split3.htm","local":"o-site.spb.ru/_races/181007/181007_split3.htm","date_from":"запись","sha256":"efd9e14541f208f9","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и Первенство Санкт-Петербурга. Классика, 07.10.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[32,34,35,44,102,48],"results":[
 {"last":"ЕГОРОВ","first":"ВЛАДИСЛАВ","year":2008,"team":"СШОР Пушкинского р-на СВ","bib":"874","rank":"1ю","status":"OK","place":1,"time":861,"splits":[68,245,363,482,753,839]},

@@ -5,7 +5,7 @@
 "date":"2018-07-15",
 "name":"Горный кросс-63",
 "split":[
-{"date":"2018-07-15","source":"https://o-site.spb.ru/_races/180715R/180715R_split.htm","local":"o-site.spb.ru/_races/180715R/180715R_split.htm","date_from":"запись","sha256":"0156f533bed417c4","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-63. рогейн, 15.07.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-07-15","source":"https://o-site.spb.ru/_races/180715R/180715R_split.htm","local":"o-site.spb.ru/_races/180715R/180715R_split.htm","date_from":"запись","sha256":"0156f533bed417c4","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-63. рогейн, 15.07.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"6-Ru","results":[
 {"name":"Русаков-Сергей","team":"Азимут","bib":"177","status":"OK","place":1,"time":20357,"points":54,"punches":[[23,750],[31,1672],[50,2819],[43,3776],[45,4672],[38,5521],[41,7283],[37,8894],[42,10621],[44,11644],[60,14008],[34,15768],[33,16617],[22,17911],[21,18738],[20,19778]]},

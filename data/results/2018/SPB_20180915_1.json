@@ -5,7 +5,7 @@
 "date":"2018-09-15",
 "name":"Чемпионат и п-во Ленинградской обл., эстафета",
 "split":[
-{"date":"2018-09-15","source":"https://o-site.spb.ru/_races/180915_LO/180915_split_.htm","local":"o-site.spb.ru/_races/180915_LO/180915_split_.htm","date_from":"запись","sha256":"cf49fa9f405ea6c9","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - эстафета - 2 чел., 15.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-15","source":"https://o-site.spb.ru/_races/180915_LO/180915_split_.htm","local":"o-site.spb.ru/_races/180915_LO/180915_split_.htm","date_from":"запись","sha256":"cf49fa9f405ea6c9","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - эстафета - 2 чел., 15.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"ЯГАНОВ","first":"АЛЕКСЕЙ","team":"БЕЛЫЕ НОЧИ Всеволожская СШОР","bib":"114.2","status":"OK","place":1,"time":1669,"punches":[[31,198],[33,396],[34,601],[36,681],[37,744],[39,788],[40,869],[44,1198],[45,1247],[50,1302],[46,1468],[47,1502],[48,1611]]},
@@ -290,7 +290,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-09-15","source":"https://o-site.spb.ru/_races/180915_LO/180915_res_.htm","local":"o-site.spb.ru/_races/180915_LO/180915_res_.htm","date_from":"запись","sha256":"21adeb02fa810221","parser":"sfr","converter":3,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - эстафета - 2 чел., 15.09.2018. Протокол результатов.",
+{"date":"2018-09-15","source":"https://o-site.spb.ru/_races/180915_LO/180915_res_.htm","local":"o-site.spb.ru/_races/180915_LO/180915_res_.htm","date_from":"запись","sha256":"21adeb02fa810221","parser":"sfr","converter":4,"software":"SFR","title":"Чемпионат и первенство Лен.области. Кросс - эстафета - 2 чел., 15.09.2018. Протокол результатов.",
 "classes":[
 {"name":"М21","results":[
 {"last":"КУРГУЗКИН ЯГАНОВ","first":"ВИКТОР АЛЕКСЕЙ","team":"БЕЛЫЕ НОЧИ Всеволожская СШОР, БЕЛЫЕ НОЧИ Всеволожская СШОР","bib":"114","rank":"мс, мс","status":"OK","place":1,"time":3449},

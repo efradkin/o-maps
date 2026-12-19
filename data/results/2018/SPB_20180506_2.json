@@ -5,7 +5,7 @@
 "date":"2018-05-06",
 "name":"Кубок Белых Ночей 2017/18, 12 этап",
 "split":[
-{"date":"2018-05-06","source":"http://o-site.spb.ru/_races/2018WN/180506_split_BN.htm","local":"o-site.spb.ru/_races/2018WN/180506_split_BN.htm","date_from":"запись","sha256":"215216dea455763a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. Классика, 06.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-06","source":"http://o-site.spb.ru/_races/2018WN/180506_split_BN.htm","local":"o-site.spb.ru/_races/2018WN/180506_split_BN.htm","date_from":"запись","sha256":"215216dea455763a","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей. Классика, 06.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[38,39,40,41,33,34,35,42,43,44,45,46,36,37,31,47,48,49,50,51,100],"results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"Белые ночи-Н","bib":"224","status":"OK","place":1,"time":2859,"splits":[111,298,403,566,814,973,1032,1200,1321,1379,1478,1544,1670,1731,1822,2081,2192,2501,2634,2728,2837]},
@@ -289,7 +289,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-05-06","source":"http://o-site.spb.ru/_races/2018WN/180506_res_BN.htm","local":"o-site.spb.ru/_races/2018WN/180506_res_BN.htm","date_from":"запись","sha256":"1d1106586b373995","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Белых Ночей. Классика, 06.05.2018. Протокол результатов.",
+{"date":"2018-05-06","source":"http://o-site.spb.ru/_races/2018WN/180506_res_BN.htm","local":"o-site.spb.ru/_races/2018WN/180506_res_BN.htm","date_from":"запись","sha256":"1d1106586b373995","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Белых Ночей. Классика, 06.05.2018. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","year":1991,"team":"Белые ночи-Н","bib":"224","rank":"мс","status":"OK","place":1,"time":2859},

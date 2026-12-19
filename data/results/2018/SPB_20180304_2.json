@@ -5,7 +5,7 @@
 "date":"2018-03-04",
 "name":"Кубок Белых Ночей 2017/18, 9 этап",
 "split":[
-{"date":"2018-03-04","source":"http://o-site.spb.ru/_races/2018WN/180304_split.htm","local":"o-site.spb.ru/_races/2018WN/180304_split.htm","date_from":"запись","sha256":"7bd3abd457a35d3a","parser":"sfr","converter":3,"software":"SFR","title":"КубокБН9этап. классика, 21:58:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2018-03-04","source":"http://o-site.spb.ru/_races/2018WN/180304_split.htm","local":"o-site.spb.ru/_races/2018WN/180304_split.htm","date_from":"запись","sha256":"7bd3abd457a35d3a","parser":"sfr","converter":4,"software":"SFR","title":"КубокБН9этап. классика, 21:58:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[47,36,41,40,50,45,56,43,54,53,52,51,42,55,44,45,49,38,48,33,39,32,36,57,100],"results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","team":"КУЗЬМОЛОВО","bib":"204","status":"OK","place":1,"time":4321,"splits":[50,268,457,675,832,952,1299,1678,1800,1916,2103,2198,2336,2402,2531,2761,2919,3060,3151,3224,3433,3524,3720,null,4305]},
@@ -123,7 +123,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-03-04","source":"http://o-site.spb.ru/_races/2018WN/180304_res.htm","local":"o-site.spb.ru/_races/2018WN/180304_res.htm","date_from":"запись","sha256":"ae2f3e406b86f9dc","parser":"sfr","converter":3,"software":"SFR","title":"КубокБН9этап. классика, 21:58:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
+{"date":"2018-03-04","source":"http://o-site.spb.ru/_races/2018WN/180304_res.htm","local":"o-site.spb.ru/_races/2018WN/180304_res.htm","date_from":"запись","sha256":"ae2f3e406b86f9dc","parser":"sfr","converter":4,"software":"SFR","title":"КубокБН9этап. классика, 21:58:28 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","team":"КУЗЬМОЛОВО","bib":"204","status":"OK","place":1,"time":4321},

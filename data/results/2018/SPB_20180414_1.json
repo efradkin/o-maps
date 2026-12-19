@@ -5,7 +5,7 @@
 "date":"2018-04-14",
 "name":"Кубок Всеволожского района",
 "split":[
-{"date":"2018-04-14","source":"https://o-site.spb.ru/_races/180414/180414_split.htm","local":"o-site.spb.ru/_races/180414/180414_split.htm","date_from":"запись","sha256":"a19526984f20c30a","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Всеволожского района. классика, 0:48 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М10 М12 М14 М16 М18 М40 М50 М60 МЭлита ФИТНЕС ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж40 Ж50 Ж60 ЖЭлита М10",
+{"date":"2018-04-14","source":"https://o-site.spb.ru/_races/180414/180414_split.htm","local":"o-site.spb.ru/_races/180414/180414_split.htm","date_from":"запись","sha256":"a19526984f20c30a","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Всеволожского района. классика, 0:48 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М10 М12 М14 М16 М18 М40 М50 М60 МЭлита ФИТНЕС ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж40 Ж50 Ж60 ЖЭлита М10",
 "classes":[
 {"name":"М10","controls":[31,32,33,34,35,100],"results":[
 {"last":"САЙГИН","first":"ДАНИИЛ","team":"Балтийский Берег - Охта","bib":"143","status":"OK","place":1,"time":987,"splits":[109,277,0,715,851,980],"invalid":"накопленные времена убывают"},
@@ -267,7 +267,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-04-14","source":"https://o-site.spb.ru/_races/180414/180414_res.htm","local":"o-site.spb.ru/_races/180414/180414_res.htm","date_from":"запись","sha256":"f287d5b6767e9b49","parser":"sfr","converter":3,"software":"SFR","title":"Кубок Всеволожского района. классика, 8:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М10 М12 М14 М16 М18 М40 М50 М60 МЭлита ФИТНЕС ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж40 Ж50 Ж60 ЖЭлита М10",
+{"date":"2018-04-14","source":"https://o-site.spb.ru/_races/180414/180414_res.htm","local":"o-site.spb.ru/_races/180414/180414_res.htm","date_from":"запись","sha256":"f287d5b6767e9b49","parser":"sfr","converter":4,"software":"SFR","title":"Кубок Всеволожского района. классика, 8:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru М10 М12 М14 М16 М18 М40 М50 М60 МЭлита ФИТНЕС ДТР Ж10 Ж12 Ж14 Ж16 Ж18 Ж40 Ж50 Ж60 ЖЭлита М10",
 "classes":[
 {"name":"М10","results":[
 {"last":"САЙГИН","first":"ДАНИИЛ","team":"Балтийский Берег - Охта","bib":"143","status":"OK","place":1,"time":987},

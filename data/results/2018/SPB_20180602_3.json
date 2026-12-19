@@ -5,7 +5,7 @@
 "date":"2018-06-02",
 "name":"Кубок Белых Ночей 2017/18, 14 этап",
 "split":[
-{"date":"2018-06-02","source":"http://o-site.spb.ru/_races/2018WN/180602_split.htm","local":"o-site.spb.ru/_races/2018WN/180602_split.htm","date_from":"запись","sha256":"607b279d05c89866","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 14 этап. классика, 4:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2018-06-02","source":"http://o-site.spb.ru/_races/2018WN/180602_split.htm","local":"o-site.spb.ru/_races/2018WN/180602_split.htm","date_from":"запись","sha256":"607b279d05c89866","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 14 этап. классика, 4:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[49,42,40,39,49,48,45,43,47,53,44,52,50,46,41,52,51,56,53,34,32,54,38,36,55,100],"results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"Северный-Ветер","bib":"251","status":"OK","place":1,"time":2994,"splits":[99,257,314,492,521,611,779,900,1067,1134,1201,1320,1503,1586,1729,1933,2044,2174,2303,2392,2577,2651,2729,2815,2877,2977]},
@@ -234,7 +234,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-06-02","source":"http://o-site.spb.ru/_races/2018WN/180602_res.htm","local":"o-site.spb.ru/_races/2018WN/180602_res.htm","date_from":"запись","sha256":"f9e37e18e31009db","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 14 этап. классика, 4:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2018-06-02","source":"http://o-site.spb.ru/_races/2018WN/180602_res.htm","local":"o-site.spb.ru/_races/2018WN/180602_res.htm","date_from":"запись","sha256":"f9e37e18e31009db","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 14 этап. классика, 4:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"Северный-Ветер","bib":"251","status":"OK","place":1,"time":2994},

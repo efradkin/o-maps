@@ -6,7 +6,7 @@
 "endDate":"2018-06-16",
 "name":"Спортивный Фестиваль «Яркий Мир»",
 "split":[
-{"date":"2018-06-13","source":"https://o-site.spb.ru/_races/18061216/180613_split.htm","local":"o-site.spb.ru/_races/18061216/180613_split.htm","date_from":"имя файла","sha256":"afa89b6cc59b9c11","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. выбор, 13.06.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-06-13","source":"https://o-site.spb.ru/_races/18061216/180613_split.htm","local":"o-site.spb.ru/_races/18061216/180613_split.htm","date_from":"имя файла","sha256":"afa89b6cc59b9c11","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. выбор, 13.06.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","results":[
 {"last":"Конановы","team":"NordWest","bib":"1093","status":"OK","place":1,"time":2012,"punches":[[36,279],[59,507],[40,816],[52,980],[39,1125],[32,1331],[53,1703],[100,1995]]},
@@ -515,7 +515,7 @@
 {"last":"Семенова","first":"Анна","year":1929,"team":"Азимут","bib":"612","status":"OK","place":1,"time":5030,"punches":[[32,579],[39,810],[52,1049],[41,1461],[51,1730],[58,2140],[54,2536],[44,2767],[59,3061],[34,3250],[36,3727],[38,4146],[56,4525],[100,4992]]}
 ]}
 ]},
-{"date":"2018-06-15","source":"https://o-site.spb.ru/_races/18061216/180615_split.htm","local":"o-site.spb.ru/_races/18061216/180615_split.htm","date_from":"имя файла","sha256":"4cd3fdfe80f35666","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. вечерний спринт, 15.06.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-06-15","source":"https://o-site.spb.ru/_races/18061216/180615_split.htm","local":"o-site.spb.ru/_races/18061216/180615_split.htm","date_from":"имя файла","sha256":"4cd3fdfe80f35666","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. вечерний спринт, 15.06.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,32,33,39,34,37,38,35,100],"results":[
 {"last":"Никитин","first":"Артем","team":"Калинка-ИВС","bib":"1096","status":"OK","place":1,"time":1102,"splits":[113,351,496,533,703,753,914,978,1081]},
@@ -1013,7 +1013,7 @@
 {"last":"Семенова","first":"Анна","year":1929,"team":"Азимут","bib":"612","status":"OK","place":2,"time":4551,"splits":[238,501,643,997,1198,2254,2536,2913,3272,3660,3877,4055,4273,4479]}
 ]}
 ]},
-{"date":"2018-06-16","source":"https://o-site.spb.ru/_races/18061216/180616_split.htm","local":"o-site.spb.ru/_races/18061216/180616_split.htm","date_from":"имя файла","sha256":"ba6ab5d5a62a2ac1","parser":"sfr","converter":3,"software":"SFR","title":"Фестиваль Яркий Мир. средняя, 16.06.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-06-16","source":"https://o-site.spb.ru/_races/18061216/180616_split.htm","local":"o-site.spb.ru/_races/18061216/180616_split.htm","date_from":"имя файла","sha256":"ba6ab5d5a62a2ac1","parser":"sfr","converter":4,"software":"SFR","title":"Фестиваль Яркий Мир. средняя, 16.06.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ДТР","controls":[31,32,42,35,62,36,100],"results":[
 {"last":"Никитин","first":"Артем","team":"Калинка-ИВС","bib":"1096","status":"OK","place":1,"time":1239,"splits":[278,377,null,834,938,null,1222]},

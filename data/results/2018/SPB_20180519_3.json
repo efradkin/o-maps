@@ -6,7 +6,7 @@
 "endDate":"2018-05-20",
 "name":"Весенний водный рогейн",
 "split":[
-{"date":"2018-05-19","source":"http://www.multsport.ru/images/rogCanoe18/split.htm","local":"multsport.ru/images/rogCanoe18/split.htm","date_from":"заголовок","sha256":"2d7566fc9888496d","parser":"sfr","converter":3,"software":"SFR","title":"Весенний водный рогейн 2018. п.Горы, 19.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-19","source":"http://www.multsport.ru/images/rogCanoe18/split.htm","local":"multsport.ru/images/rogCanoe18/split.htm","date_from":"заголовок","sha256":"2d7566fc9888496d","parser":"sfr","converter":4,"software":"SFR","title":"Весенний водный рогейн 2018. п.Горы, 19.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"16 абс","results":[
 {"last":"Бородулин Ю.","first":"Эдуардов А.","team":"Санкт-Петербург","bib":"173","status":"OK","place":1,"time":57319,"punches":[[10,1049],[40,2363],[41,3090],[42,4418],[43,5566],[21,6132],[45,6707],[52,7370],[46,8121],[22,8873],[44,9610],[55,11739],[61,12725],[32,13806],[70,14513],[33,15531],[80,16473],[34,18587],[81,20002],[92,21961],[73,22475],[72,23235],[64,24943],[59,27552],[76,29650],[91,31826],[90,34563],[75,35936],[74,37406],[63,39442],[49,41898],[71,42867],[48,45596],[57,46625],[23,47921],[54,49059],[60,49983],[53,50869],[47,51725],[51,53147],[50,53711],[31,55125],[20,56309],[58,56309],[0,122340]],"invalid":"время на КП 122340 с больше результата 57319 с"},
@@ -215,7 +215,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-05-19","source":"http://www.multsport.ru/images/rogCanoe18/rezult.htm","local":"multsport.ru/images/rogCanoe18/rezult.htm","date_from":"заголовок","sha256":"c9a06b38f5ea8609","parser":"sfr","converter":3,"software":"SFR","title":"Весенний водный рогейн 2018. п.Горы, 19.05.2018. Протокол результатов.",
+{"date":"2018-05-19","source":"http://www.multsport.ru/images/rogCanoe18/rezult.htm","local":"multsport.ru/images/rogCanoe18/rezult.htm","date_from":"заголовок","sha256":"c9a06b38f5ea8609","parser":"sfr","converter":4,"software":"SFR","title":"Весенний водный рогейн 2018. п.Горы, 19.05.2018. Протокол результатов.",
 "classes":[
 {"name":"ММ-16","results":[
 {"last":"Бородулин Ю.","first":"Эдуардов А.","team":"Санкт-Петербург","bib":"173","status":"OK","place":1,"time":57319},

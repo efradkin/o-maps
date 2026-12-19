@@ -5,7 +5,7 @@
 "date":"2018-07-28",
 "name":"Кубок Белых Ночей 2017/18, 16 этап",
 "split":[
-{"date":"2018-07-28","source":"http://o-site.spb.ru/_races/2018WN/180728_split.htm","local":"o-site.spb.ru/_races/2018WN/180728_split.htm","date_from":"запись","sha256":"64b96864cdb373cf","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 16-й этап. классика, 21:18:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖС-рельеф МА",
+{"date":"2018-07-28","source":"http://o-site.spb.ru/_races/2018WN/180728_split.htm","local":"o-site.spb.ru/_races/2018WN/180728_split.htm","date_from":"запись","sha256":"64b96864cdb373cf","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 16-й этап. классика, 21:18:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[53,48,46,45,44,43,46,42,41,35,46,54,50,33,51,32,38,40,39,38,36,47,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"216","status":"OK","place":1,"time":2324,"splits":[97,231,360,506,565,632,714,790,868,923,1032,1084,1174,1288,1320,1494,1605,1737,1814,1925,2077,2228,2294]},
@@ -157,7 +157,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-07-28","source":"http://o-site.spb.ru/_races/2018WN/180728_res.htm","local":"o-site.spb.ru/_races/2018WN/180728_res.htm","date_from":"запись","sha256":"97d09d84cbfb2442","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 16-й этап. классика, 21:18:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖС-рельеф МА",
+{"date":"2018-07-28","source":"http://o-site.spb.ru/_races/2018WN/180728_res.htm","local":"o-site.spb.ru/_races/2018WN/180728_res.htm","date_from":"запись","sha256":"97d09d84cbfb2442","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 16-й этап. классика, 21:18:10 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","team":"Белые Ночи","bib":"216","status":"OK","place":1,"time":2324},

@@ -5,7 +5,7 @@
 "date":"2018-07-15",
 "name":"Тренировка FoxTeam",
 "split":[
-{"date":"2018-07-15","source":"https://o-site.spb.ru/_races/180715_Fox/180715_split.htm","local":"o-site.spb.ru/_races/180715_Fox/180715_split.htm","date_from":"запись","sha256":"c7c9eb5bf446e384","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка, 15.07.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-07-15","source":"https://o-site.spb.ru/_races/180715_Fox/180715_split.htm","local":"o-site.spb.ru/_races/180715_Fox/180715_split.htm","date_from":"запись","sha256":"c7c9eb5bf446e384","parser":"sfr","converter":4,"software":"SFR","title":"FoxTeam. Тренировка, 15.07.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[48,35,34,32,33,31,50,47,36,37,49,40,41,39,38,42,43,44,45,46],"results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"Северный-Ветер,INOV-8","bib":"61","status":"OK","place":1,"time":2196,"splits":[55,215,345,535,595,623,816,939,996,1071,1260,1363,1436,1563,1646,1826,2008,2091,2120,2188]},
@@ -122,7 +122,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-07-15","source":"https://o-site.spb.ru/_races/180715_Fox/180715_res.htm","local":"o-site.spb.ru/_races/180715_Fox/180715_res.htm","date_from":"запись","sha256":"6fba9e194d9c7b96","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка, 15.07.2018. Протокол результатов.",
+{"date":"2018-07-15","source":"https://o-site.spb.ru/_races/180715_Fox/180715_res.htm","local":"o-site.spb.ru/_races/180715_Fox/180715_res.htm","date_from":"запись","sha256":"6fba9e194d9c7b96","parser":"sfr","converter":4,"software":"SFR","title":"FoxTeam. Тренировка, 15.07.2018. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"Северный-Ветер,INOV-8","bib":"61","status":"OK","place":1,"time":2196},

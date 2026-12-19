@@ -5,7 +5,7 @@
 "date":"2018-03-09",
 "name":"Кубок Белых Ночей 2017/18, 10 этап",
 "split":[
-{"date":"2018-03-09","source":"http://o-site.spb.ru/_races/2018WN/180309_split.htm","local":"o-site.spb.ru/_races/2018WN/180309_split.htm","date_from":"запись","sha256":"8d7b6761039f8ed6","parser":"sfr","converter":3,"software":"SFR","title":"БН 10-этап. классика, 13:46:3 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
+{"date":"2018-03-09","source":"http://o-site.spb.ru/_races/2018WN/180309_split.htm","local":"o-site.spb.ru/_races/2018WN/180309_split.htm","date_from":"запись","sha256":"8d7b6761039f8ed6","parser":"sfr","converter":4,"software":"SFR","title":"БН 10-этап. классика, 13:46:3 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[38,39,41,50,42,40,31,32,51,55,56,54,33,43,52,35,53,44,57,53,45,46,47,37,48,49,100],"results":[
 {"last":"ЛЯШКОВ","first":"ЕФИМ","team":"О-здоровья","bib":"142","status":"OK","place":1,"time":4492,"splits":[64,211,411,562,714,996,1161,1287,1433,1698,1843,2155,2236,2459,2625,2767,3123,3230,null,3507,3676,3809,4073,4193,4348,4413,4483]},
@@ -78,7 +78,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-03-09","source":"http://o-site.spb.ru/_races/2018WN/180309_res.htm","local":"o-site.spb.ru/_races/2018WN/180309_res.htm","date_from":"запись","sha256":"d34f74afdf6ec0c1","parser":"sfr","converter":3,"software":"SFR","title":"БН 10-этап. классика, 13:46:3 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
+{"date":"2018-03-09","source":"http://o-site.spb.ru/_races/2018WN/180309_res.htm","local":"o-site.spb.ru/_races/2018WN/180309_res.htm","date_from":"запись","sha256":"d34f74afdf6ec0c1","parser":"sfr","converter":4,"software":"SFR","title":"БН 10-этап. классика, 13:46:3 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЛЯШКОВ","first":"ЕФИМ","team":"О-здоровья","bib":"142","status":"OK","place":1,"time":4492},

@@ -5,7 +5,7 @@
 "date":"2018-10-13",
 "name":"Мемориал Анатолия Окинчица",
 "split":[
-{"date":"2018-10-13","source":"https://reskeep.ru/event/download/results-file?id=60","local":"reskeep.ru/event/download/results-file_id-60.html","date_from":"запись","sha256":"648789d305292a48","parser":"sfr","converter":3,"software":"SFR","title":"47 мемориал А.Окинчица. ст. Орехово, в районе оз. Фигурное, 13.10.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-10-13","source":"https://reskeep.ru/event/download/results-file?id=60","local":"reskeep.ru/event/download/results-file_id-60.html","date_from":"запись","sha256":"648789d305292a48","parser":"sfr","converter":4,"software":"SFR","title":"47 мемориал А.Окинчица. ст. Орехово, в районе оз. Фигурное, 13.10.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА4","controls":[31,32,33,34,55,70,35,36,37,38,39,40,41,42,43,44,45,46,47,48,62,49,50,51,52,57,56,53,58,59,60,100],"results":[
 {"last":"ТРОФИМУК","first":"ФЕДОР","team":"ХОБОТНЯ","bib":"111","status":"OK","place":1,"time":12952,"splits":[458,688,965,1441,1969,2192,2394,2971,3642,4260,null,4852,5489,5712,5984,6377,6818,7474,7883,8150,8274,8502,8777,9414,10293,11339,11663,11943,12159,12335,12867,12944]},
@@ -1028,7 +1028,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-10-13","source":"https://o-site.spb.ru/_races/18101314/Results2018.htm","local":"o-site.spb.ru/_races/18101314/Results2018.htm","date_from":"запись","sha256":"ea45a9e436d1cff8","parser":"sfr","converter":3,"software":"SFR","title":"47 мемориал А.Окинчица. ст. Орехово, в районе оз. Фигурное, 13.10.2018. Протокол результатов.",
+{"date":"2018-10-13","source":"https://o-site.spb.ru/_races/18101314/Results2018.htm","local":"o-site.spb.ru/_races/18101314/Results2018.htm","date_from":"запись","sha256":"ea45a9e436d1cff8","parser":"sfr","converter":4,"software":"SFR","title":"47 мемориал А.Окинчица. ст. Орехово, в районе оз. Фигурное, 13.10.2018. Протокол результатов.",
 "classes":[
 {"name":"МА4","results":[
 {"last":"ТРОФИМУК","first":"ФЕДОР","team":"ХОБОТНЯ","bib":"111","status":"OK","place":1,"time":12952},

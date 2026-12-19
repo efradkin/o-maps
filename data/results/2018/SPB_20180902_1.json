@@ -5,7 +5,7 @@
 "date":"2018-09-02",
 "name":"Яркий Кубок, 2 этап. Общий старт",
 "split":[
-{"date":"2018-09-02","source":"http://www.o-site.spb.ru/_races/2018YC/180902_split.htm","local":"o-site.spb.ru/_races/2018YC/180902_split.htm","date_from":"запись","sha256":"2b9519d55fd48715","parser":"sfr","converter":3,"software":"SFR","title":"Яркий Кубок. 2 этап, 02.09.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-09-02","source":"http://www.o-site.spb.ru/_races/2018YC/180902_split.htm","local":"o-site.spb.ru/_races/2018YC/180902_split.htm","date_from":"запись","sha256":"2b9519d55fd48715","parser":"sfr","converter":4,"software":"SFR","title":"Яркий Кубок. 2 этап, 02.09.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Ж10","controls":[34,31,35,43,61,37,100],"results":[
 {"last":"Вахитова","first":"Екатерина","year":2008,"team":"СШОР-Экран-ГЕН,ГЛВ","bib":"663","rank":"2ю","status":"OK","place":1,"time":1260,"splits":[498,653,794,893,1072,1218,1248]},

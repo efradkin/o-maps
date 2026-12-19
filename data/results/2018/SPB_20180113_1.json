@@ -5,7 +5,7 @@
 "date":"2018-01-13",
 "name":"Горный кросс-61",
 "split":[
-{"date":"2018-01-13","source":"https://o-site.spb.ru/_races/180113R/180113R_split.htm","local":"o-site.spb.ru/_races/180113R/180113R_split.htm","date_from":"запись","sha256":"83bcb847a75664cd","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-61. Рогейн, 13.01.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-01-13","source":"https://o-site.spb.ru/_races/180113R/180113R_split.htm","local":"o-site.spb.ru/_races/180113R/180113R_split.htm","date_from":"запись","sha256":"83bcb847a75664cd","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-61. Рогейн, 13.01.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"3-Ru","results":[
 {"name":"Шаврин-Александ","team":"Искатель","bib":"118","status":"OK","place":1,"time":10724,"points":39,"punches":[[30,554],[31,1210],[33,1649],[34,5831],[35,2812],[43,3656],[42,4279],[41,4866],[39,5492],[37,6159],[38,7573],[24,8642],[11,10207]],"invalid":"накопленные времена убывают"},

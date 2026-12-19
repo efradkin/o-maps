@@ -5,7 +5,7 @@
 "date":"2018-01-27",
 "name":"Зимний рогейн в Токсово, 1 этап Кубка ЛО по рогейну",
 "split":[
-{"date":"2018-01-27","source":"http://www.multsport.ru/images/rog1cup18/split.htm","local":"multsport.ru/images/rog1cup18/split.htm","date_from":"запись","sha256":"5fe9ce80a5711b14","parser":"sfr","converter":3,"software":"SFR","title":"Зимний рогейн в Токсово - 2018. Первый этап кубка Ленинградской области по рогейну 2018 года, 27.01.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-01-27","source":"http://www.multsport.ru/images/rog1cup18/split.htm","local":"multsport.ru/images/rog1cup18/split.htm","date_from":"запись","sha256":"5fe9ce80a5711b14","parser":"sfr","converter":4,"software":"SFR","title":"Зимний рогейн в Токсово - 2018. Первый этап кубка Ленинградской области по рогейну 2018 года, 27.01.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М/ММ","results":[
 {"last":"Осипов Игорь","team":"100x24.ru","bib":"28","status":"OK","place":1,"time":13845,"punches":[[23,138],[42,544],[41,833],[52,1298],[53,1727],[22,2258],[24,2835],[36,3282],[58,3652],[48,4124],[55,4625],[62,5252],[45,5772],[54,6438],[35,6929],[33,7198],[57,7600],[34,8075],[40,8478],[44,9172],[49,9910],[32,10161],[46,10547],[47,11119],[43,11691],[37,12609],[31,13112],[21,13644]]},
@@ -83,7 +83,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-01-27","source":"http://www.multsport.ru/images/rog1cup18/rezult.htm","local":"multsport.ru/images/rog1cup18/rezult.htm","date_from":"запись","sha256":"9aada9f086186bdc","parser":"sfr","converter":3,"software":"SFR","title":"Зимний рогейн в Токсово - 2018. Первый этап кубка Ленинградской области по рогейну 2018 года, 27.01.2018. Протокол результатов.",
+{"date":"2018-01-27","source":"http://www.multsport.ru/images/rog1cup18/rezult.htm","local":"multsport.ru/images/rog1cup18/rezult.htm","date_from":"запись","sha256":"9aada9f086186bdc","parser":"sfr","converter":4,"software":"SFR","title":"Зимний рогейн в Токсово - 2018. Первый этап кубка Ленинградской области по рогейну 2018 года, 27.01.2018. Протокол результатов.",
 "classes":[
 {"name":"М/ММ","results":[
 {"last":"Осипов Игорь","team":"100x24.ru","bib":"28","status":"OK","place":1,"time":13845},

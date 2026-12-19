@@ -5,7 +5,7 @@
 "date":"2018-10-13",
 "name":"Тренировка от FoxTeam",
 "split":[
-{"date":"2018-10-13","source":"https://o-site.spb.ru/_races/181013_Fox/181013_split.htm","local":"o-site.spb.ru/_races/181013_Fox/181013_split.htm","date_from":"запись","sha256":"945e38133694d737","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC WA WB WC E1 E2 E3 E4 MA",
+{"date":"2018-10-13","source":"https://o-site.spb.ru/_races/181013_Fox/181013_split.htm","local":"o-site.spb.ru/_races/181013_Fox/181013_split.htm","date_from":"запись","sha256":"945e38133694d737","parser":"sfr","converter":4,"software":"SFR","title":"FoxTeam. Тренировка, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC WA WB WC E1 E2 E3 E4 MA",
 "classes":[
 {"name":"MA","controls":[31,32,33,34,35,36,40,41,43,44,48,49,45,46,47],"results":[
 {"last":"ЧЕГАРОВСКИЙ","first":"ЮРИЙ","team":"лично","bib":"2001","status":"OK","place":1,"time":3588,"splits":[199,288,528,1275,1490,1582,1943,2356,2740,2960,3068,3137,3281,3377,3524]},
@@ -102,7 +102,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-10-13","source":"https://o-site.spb.ru/_races/181013_Fox/181013_res.htm","local":"o-site.spb.ru/_races/181013_Fox/181013_res.htm","date_from":"запись","sha256":"d606ba89ab3b36c2","parser":"sfr","converter":3,"software":"SFR","title":"FoxTeam. Тренировка, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC WA WB WC E1 E2 E3 E4 MA",
+{"date":"2018-10-13","source":"https://o-site.spb.ru/_races/181013_Fox/181013_res.htm","local":"o-site.spb.ru/_races/181013_Fox/181013_res.htm","date_from":"запись","sha256":"d606ba89ab3b36c2","parser":"sfr","converter":4,"software":"SFR","title":"FoxTeam. Тренировка, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru MA MB MC WA WB WC E1 E2 E3 E4 MA",
 "classes":[
 {"name":"MA","results":[
 {"last":"ЧЕГАРОВСКИЙ","first":"ЮРИЙ","year":1954,"team":"лично","bib":"2001","rank":"мс","status":"OK","place":1,"time":3588},

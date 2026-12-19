@@ -5,7 +5,7 @@
 "date":"2018-05-16",
 "name":"Спортивное ориентирование в школу, Василеостровский район",
 "split":[
-{"date":"2018-05-16","source":"https://o-site.spb.ru/_races/180516/180516_split.htm","local":"o-site.spb.ru/_races/180516/180516_split.htm","date_from":"запись","sha256":"721a412b31ec00bc","parser":"sfr","converter":3,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 16.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-16","source":"https://o-site.spb.ru/_races/180516/180516_split.htm","local":"o-site.spb.ru/_races/180516/180516_split.htm","date_from":"запись","sha256":"721a412b31ec00bc","parser":"sfr","converter":4,"software":"SFR","title":"Ориентирование - в школу. Кросс - спринт, 16.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М10","controls":[33,34,35,37,38,39],"results":[
 {"last":"ЛЕНИН","first":"АРТЕМ","team":"642 гимназия 3Б","bib":"198","status":"OK","place":1,"time":127,"splits":[10,23,47,80,101,115]},

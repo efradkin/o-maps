@@ -5,7 +5,7 @@
 "date":"2018-11-17",
 "name":"Горный кросс-65",
 "split":[
-{"date":"2018-11-17","source":"https://o-site.spb.ru/_races/181117R/181117R_split.htm","local":"o-site.spb.ru/_races/181117R/181117R_split.htm","date_from":"запись","sha256":"6d07d043689f7e36","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКроcс-65. рогейн, 17.11.2018. -----------Сплиты----.",
+{"date":"2018-11-17","source":"https://o-site.spb.ru/_races/181117R/181117R_split.htm","local":"o-site.spb.ru/_races/181117R/181117R_split.htm","date_from":"запись","sha256":"6d07d043689f7e36","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКроcс-65. рогейн, 17.11.2018. -----------Сплиты----.",
 "classes":[
 {"name":"2-Ru","results":[
 {"name":"Семенов-А, Малышев-И","team":"МВАА 6ф","bib":"102","status":"OK","place":1,"time":6883,"points":11,"punches":[[11,809],[31,2181],[40,3359],[37,4770]]},

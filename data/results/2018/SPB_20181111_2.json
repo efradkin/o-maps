@@ -5,7 +5,7 @@
 "date":"2018-11-11",
 "name":"Кубок Белых ночей, 4 этап",
 "split":[
-{"date":"2018-11-11","source":"http://o-site.spb.ru/_races/201819_BN/181110_split.htm","local":"o-site.spb.ru/_races/201819_BN/181110_split.htm","date_from":"запись","sha256":"7d737fdceb3f3d53","parser":"sfr","converter":3,"software":"SFR","title":"КУБОК БЕЛЫХ НОЧЕЙ. 4 этап , 10.11.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-11-11","source":"http://o-site.spb.ru/_races/201819_BN/181110_split.htm","local":"o-site.spb.ru/_races/201819_BN/181110_split.htm","date_from":"запись","sha256":"7d737fdceb3f3d53","parser":"sfr","converter":4,"software":"SFR","title":"КУБОК БЕЛЫХ НОЧЕЙ. 4 этап , 10.11.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[46,36,41,47,48,55,53,52,51,54,50,49,44,43,42,34,40,37,39,45,33,46,38,100],"results":[
 {"last":"АНУЧКИН","first":"МИХАИЛ","bib":"272","status":"OK","place":1,"time":3759,"splits":[125,253,369,523,708,1110,1251,1349,1442,1623,1960,2055,2312,2375,2525,2572,2752,2924,3106,3303,3364,3541,3657,3754]},

@@ -5,7 +5,7 @@
 "date":"2018-05-12",
 "name":"Кубок Коротких рогейнов, 2 этап",
 "split":[
-{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018_kkr/180512_kkr_split.htm","local":"o-site.spb.ru/_races/2018_kkr/180512_kkr_split.htm","date_from":"запись","sha256":"2b1eb2ca47f8c6e6","parser":"sfr","converter":3,"software":"SFR","title":"кубок коротких рогейнов . 2 этап, 12.05.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018_kkr/180512_kkr_split.htm","local":"o-site.spb.ru/_races/2018_kkr/180512_kkr_split.htm","date_from":"запись","sha256":"2b1eb2ca47f8c6e6","parser":"sfr","converter":4,"software":"SFR","title":"кубок коротких рогейнов . 2 этап, 12.05.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МО","results":[
 {"last":"ДЕШКО","first":"ВАЛЕРИЙ","year":1957,"team":"ЛИЧНО","bib":"103","status":"OK","place":1,"time":10402,"punches":[[44,673],[31,1484],[51,2025],[61,2549],[21,2825],[23,3597],[91,3853],[22,4338],[41,4527],[24,4784],[32,5626],[42,6124],[35,6716],[71,7089],[52,7711],[13,7864],[26,8097],[36,8276],[27,8686],[33,9160],[34,9489]]},
@@ -77,7 +77,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018_kkr/180512_kkr_res.htm","local":"o-site.spb.ru/_races/2018_kkr/180512_kkr_res.htm","date_from":"запись","sha256":"8a8c0f98417c1533","parser":"sfr","converter":3,"software":"SFR","title":"кубок коротких рогейнов . 2 этап, 12.05.2018. Протокол результатов.",
+{"date":"2018-05-12","source":"http://o-site.spb.ru/_races/2018_kkr/180512_kkr_res.htm","local":"o-site.spb.ru/_races/2018_kkr/180512_kkr_res.htm","date_from":"запись","sha256":"8a8c0f98417c1533","parser":"sfr","converter":4,"software":"SFR","title":"кубок коротких рогейнов . 2 этап, 12.05.2018. Протокол результатов.",
 "classes":[
 {"name":"МО","results":[
 {"last":"ДЕШКО","first":"ВАЛЕРИЙ","year":1957,"team":"ЛИЧНО","bib":"103","status":"OK","place":1,"time":10402},

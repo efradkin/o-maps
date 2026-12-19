@@ -5,7 +5,7 @@
 "date":"2018-02-04",
 "name":"Выбор50 - зимний Кубок Белых Ночей",
 "split":[
-{"date":"2018-02-04","source":"https://o-site.spb.ru/_races/180204_BN/180204_split.htm","local":"o-site.spb.ru/_races/180204_BN/180204_split.htm","date_from":"запись","sha256":"433ea4904a39251c","parser":"sfr","converter":3,"software":"SFR","title":"Выбор50. выбор, 04.02.2018. Протокол результатов (промежуточные времена).",
+{"date":"2018-02-04","source":"https://o-site.spb.ru/_races/180204_BN/180204_split.htm","local":"o-site.spb.ru/_races/180204_BN/180204_split.htm","date_from":"запись","sha256":"433ea4904a39251c","parser":"sfr","converter":4,"software":"SFR","title":"Выбор50. выбор, 04.02.2018. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный ветер СДЮСШОР2","bib":"214","status":"OK","place":1,"time":4098,"punches":[[49,64],[50,179],[32,211],[48,253],[31,289],[46,343],[33,416],[43,499],[42,524],[41,578],[37,713],[38,790],[39,868],[40,921],[36,961],[35,1032],[45,1143],[34,1217],[44,1270],[47,1327],[52,2019],[53,2095],[54,2155],[65,2245],[55,2347],[56,2492],[57,2626],[61,2795],[59,2980],[60,3082],[62,3246],[58,3321],[64,3501],[63,3547],[51,3615]]},
@@ -138,7 +138,7 @@
 ]}
 ],
 "res":[
-{"date":"2018-02-04","source":"https://o-site.spb.ru/_races/180204_BN/180204_res.htm","local":"o-site.spb.ru/_races/180204_BN/180204_res.htm","date_from":"запись","sha256":"a80da6bc250e7ba2","parser":"sfr","converter":3,"software":"SFR","title":"Выбор50. выбор, 04.02.2018. Протокол результатов.",
+{"date":"2018-02-04","source":"https://o-site.spb.ru/_races/180204_BN/180204_res.htm","local":"o-site.spb.ru/_races/180204_BN/180204_res.htm","date_from":"запись","sha256":"a80da6bc250e7ba2","parser":"sfr","converter":4,"software":"SFR","title":"Выбор50. выбор, 04.02.2018. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"МАВЧУН","first":"ГЕОРГИЙ","team":"Северный ветер СДЮСШОР2","bib":"214","status":"OK","place":1,"time":4098},
