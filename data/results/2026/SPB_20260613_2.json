@@ -1,0 +1,38 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"SPB_20260613_2",
+"date":"2026-06-13",
+"name":"Пирамида",
+"res":[
+{"date":"2026-06-13","source":"https://sportident.online/ol_new/?id=2829","local":"sportident.online/ol_new/index_id-2829.html","date_from":"запись","sha256":"15e83a31330e9054","parser":"sportident","converter":1,"software":"sportident.online","title":"ККП-пирамида 13.06.2026",
+"classes":[
+{"name":"M-open","results":[
+{"name":"Плис Святослав","bib":"645.1","status":"OK","time":3501,"leg":1,"team_time":3501,"team_place":1},
+{"name":"Демиденков Даниил","year":2009,"team":"СШ 18 ИМПУЛЬС","rank":"I","bib":"649.1","status":"OK","time":3823,"leg":1,"team_time":3823,"team_place":2},
+{"name":"Кухта Сергей","year":1994,"team":"ДЮКСО \"Коршунята","rank":"КМС","bib":"658.1","status":"OK","time":3968,"leg":1,"team_time":3968,"team_place":3},
+{"name":"Есин Денис","year":2003,"team":"Фрязино-Есин","rank":"II","bib":"652.1","status":"OK","time":5541,"leg":1,"team_time":5541,"team_place":4},
+{"name":"Игнатьев Степан","bib":"656.1","status":"OK","time":5640,"leg":1,"team_time":5640,"team_place":5},
+{"name":"Бабенков Евгений","bib":"647.1","status":"OK","time":5739,"leg":1,"team_time":5739,"team_place":6},
+{"name":"Русаков Сергей","year":1988,"team":"Азимут","rank":"II","bib":"665.1","status":"OK","time":5739,"leg":1,"team_time":5739,"team_place":6},
+{"name":"Нужный Геннадий","bib":"661.1","status":"OK","time":5787,"leg":1,"team_time":5787,"team_place":8},
+{"name":"Нестеренко Руслан","year":1984,"team":"СК ФОТОН","bib":"660.1","status":"OK","time":5833,"leg":1,"team_time":5833,"team_place":9},
+{"name":"Арсеньев Пётр","year":1974,"team":"СК ФОТОН","bib":"646.1","status":"OK","time":5852,"leg":1,"team_time":5852,"team_place":10},
+{"name":"Логвинен Василий","bib":"643.1","status":"OK","time":6040,"leg":1,"team_time":6040,"team_place":11},
+{"name":"Зелин Алексей","bib":"644.1","status":"OK","time":6105,"leg":1,"team_time":6105,"team_place":12},
+{"name":"Попов Родион","year":2008,"team":"СШ 18 Паровоз","rank":"II","bib":"662.1","status":"OK","time":6125,"leg":1,"team_time":6125,"team_place":13},
+{"name":"Новиков Илья","bib":"640.1","status":"OK","time":6308,"leg":1,"team_time":6308,"team_place":14},
+{"name":"Фоминых Павел","bib":"642.1","status":"OK","time":6309,"leg":1,"team_time":6309,"team_place":15},
+{"name":"Септа Александр","bib":"641.1","status":"OK","time":6318,"leg":1,"team_time":6318,"team_place":16},
+{"name":"Есин Павел","year":1966,"team":"Фрязино-Есин","bib":"653.1","status":"OK","time":6565,"leg":1,"team_time":6565,"team_place":17},
+{"name":"Проценко Алексей","year":1975,"team":"СК ФОТОН","bib":"663.1","status":"OK","time":6802,"leg":1,"team_time":6802,"team_place":18},
+{"name":"Дятлов Алексей","year":1986,"team":"Любители ориентиров","bib":"650.1","status":"OK","time":8210,"leg":1,"team_time":8210,"team_place":19},
+{"name":"Атлетова Мария","year":1988,"team":"Любители ориентиров","rank":"I","bib":"615.1","status":"OK","time":8211,"leg":1,"team_time":8211,"team_place":20},
+{"name":"Шангин Николай","bib":"639.1","status":"OK","time":10004,"leg":1,"team_time":10004,"team_place":21},
+{"name":"Журавлёв Константин","year":1991,"team":"Добрый Еж","rank":"II","bib":"654.1","status":"OK","time":11169,"leg":1,"team_time":11169,"team_place":22},
+{"name":"Волков Константин","year":1990,"team":"Добрый Еж","rank":"II","bib":"648.1","status":"OK","time":11171,"leg":1,"team_time":11171,"team_place":23},
+{"name":"Чепурных Роман","year":1998,"team":"СШ Турист Белгород","bib":"666.1","status":"DSQ","leg":1}
+]}
+]}
+]
+}

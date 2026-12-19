@@ -170,8 +170,11 @@ SportOrg (данные в JSON внутри страницы) и IOF XML опр�
 «результаты», ни «сплиты» («Протокол»). Скачанные документы хранятся в любом
 случае, даже «не протоколы».
 Соцсети и файлообменники (vk, t.me, Яндекс.Диск, Google Docs) не скачиваются;
-онлайн-сервисы (orgeo, sportident.online, o-time), где данные подгружаются
-скриптом, получают вид online. И те и другие остаются там, где записаны.
+онлайн-сервисы (orgeo, o-time), где данные подгружаются скриптом, получают
+вид online. И те и другие остаются там, где записаны. Исключение —
+sportident.online/ol_new/?id=N (и /ol/): страница сервера по одной группе;
+скачиваются все группы события (&g=M из кнопок) и складываются в один HTML
+(si_event), свежий старт (до FRESH_EVENT_DAYS) — раз в сутки заново.
 
 Серии: одна страница — несколько записей, один файл — несколько записей
 ------------------------------------------------------------------------
@@ -611,6 +614,50 @@ def local_rel(url, ext):
 
 
 # ------------------------------------------------------------------- сеть
+
+# sportident.online/ol_new/?id=N (и старый /ol/): страница сервера, одна группа на страницу
+# (&g=M, список групп — в кнопках), без g — «6 лидеров». Скачиваются все группы события и
+# складываются в один HTML (таблицы tb_print подряд); по нему — вид и разбор (convert_results.py).
+SI_OL_RE = re.compile(r'^(https?)://(?:www\.)?sportident\.online/(ol(?:_new)?)/?\?(?:[^#]*&)?id=(\d+)', re.I)
+SI_TABLE_RE = re.compile(r"""<table[^>]*class=['"]tb_print['"].*?</table>""", re.S | re.I)
+SI_VERSION = 1          # смена — события sportident.online скачиваются заново
+
+
+def si_event(net, url):
+    """Все группы события sportident.online одним HTML -> Resp (как net.get). Не скачалась хоть
+    одна группа — ошибка (неполный протокол не сохраняется, в другой раз — заново)."""
+    m = SI_OL_RE.match(url)
+    base = '%s://sportident.online/%s/?id=%s' % (m.group(1).lower(), m.group(2).lower(), m.group(3))
+    r0 = net.get(base)
+    if not r0.ok:
+        return Resp(url, status=r0.status, error=r0.error)
+    text = decode(r0.data, r0.charset)
+    groups = list(dict.fromkeys(re.findall(
+        r"""href=['"]\?id=%s&(?:amp;)?g=(\d+)['"]""" % m.group(3), text)))
+    tables = []
+    for g in groups:
+        r = net.get('%s&g=%s' % (base, g))
+        if not r.ok:
+            return Resp(url, status=r.status, error='группа g=%s: %s' % (g, r.error or 'HTTP %s' % r.status))
+        tables += SI_TABLE_RE.findall(decode(r.data, r.charset))
+    if not groups:                          # страница без списка групп — какая есть
+        tables = SI_TABLE_RE.findall(text)
+    tm = re.search(r'<title>(.*?)</title>', text, re.S | re.I)
+    page = ('<!DOCTYPE html>\n<html><head><meta charset="utf-8">\n'
+            '<meta name="generator" content="sportident.online">\n<title>%s</title></head><body>\n'
+            '<!-- %s, групп %d -->\n%s\n</body></html>\n') % (
+        tm.group(1).strip() if tm else 'sportident.online', base, len(groups), '\n'.join(tables))
+    return Resp(url, status=200, data=page.encode('utf-8'), final=base, charset='utf-8')
+
+
+def si_kind(url, data, v):
+    """Событие sportident.online, где есть и группы без отметок (эстафета, фитнес): по счёту строк
+    выходит «результаты», но колонки КП есть — это сплиты."""
+    if SI_OL_RE.match(url or '') and v['kind'] == 'res' and \
+            re.search(rb"""<th[^>]*class=['"][^'"]*\bth_ol\b""", data):
+        v['kind'], v['why'] = 'split', v['why'] + '; sportident.online: есть колонки КП'
+    return v
+
 
 class Resp:
     def __init__(self, url, status=0, data=b'', final=None, charset='', error=''):
@@ -1813,6 +1860,14 @@ class Job:
             return True
         if self.a.refresh:
             return True
+        if SI_OL_RE.match(url):
+            if e.get('si') != SI_VERSION:
+                return True                              # раньше бралась одна страница (группа или «6 лидеров»)
+            last = max(e.get('dates') or [''])
+            if e.get('path') and last and days_since(last) <= FRESH_EVENT_DAYS and days_since(e.get('checked')) >= 1:
+                return True                              # свежий старт: протокол ещё дополняется
+            if not e.get('path') and e.get('kind') != 'dead' and days_since(e.get('checked')) >= 7:
+                return True                              # результатов ещё не было (старт впереди)
         if e.get('kind') == 'dead' or e.get('error'):
             if e.get('error_status', e.get('status')) not in (400, 401, 403, 404, 410):
                 return True                              # сбой связи, а не «файла нет»
@@ -1839,12 +1894,12 @@ class Job:
         done = 0
 
         def one(u):
-            r = self.net.get(u)
+            r = si_event(self.net, u) if SI_OL_RE.match(u) else self.net.get(u)
             if not r.ok:
                 return u, r, None
             name = posixpath.basename(urllib.parse.urlsplit(r.final).path)
             try:
-                return u, r, analyse(r.data, name, r.charset)
+                return u, r, si_kind(u, r.data, analyse(r.data, name, r.charset))
             except Exception as ex:                      # сбой разбора не должен ронять прогон
                 return u, r, verdict('unknown', '', 'low', 'сбой разбора: %s: %s' % (type(ex).__name__, ex))
         with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
@@ -1861,6 +1916,8 @@ class Job:
         self.fetched.add(k)
         old = self.store.files.get(k, {})
         e = dict(url=url, checked=self.today.isoformat(), clf=CLF_VERSION)
+        if SI_OL_RE.match(url):
+            e['si'] = SI_VERSION
         if v is None:
             if old.get('path') and self.store.has(old['path']):
                 # сбой связи или файл с сайта убрали: локальная копия и её вид остаются
@@ -1919,7 +1976,8 @@ class Job:
             if n % 200 == 0:
                 self.store.save()
             before = (e.get('kind'), e.get('why'))
-            v = analyse(self.store.read(e['path']), posixpath.basename(e['path']))
+            data = self.store.read(e['path'])
+            v = si_kind(e.get('url'), data, analyse(data, posixpath.basename(e['path'])))
             e.update(kind=v['kind'], fmt=v['fmt'], conf=v['conf'], why=v['why'], title=v['title'],
                      dates=v['dates'], rows=v['n'], clf=CLF_VERSION)
             if v['members']:

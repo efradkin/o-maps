@@ -2407,6 +2407,8 @@ let events2026 = [
         link: 'https://o-nw.ru/kkp',
         reg: 'https://sportident.online/entry/?id=6854',
         res: 'https://sportident.online/ol_new/?id=2829',
+        starters: 24,
+        finishers: 23,
         o_gps: {
             'М1':25329,
             'М2':25331,
@@ -2433,6 +2435,8 @@ let events2026 = [
         link: 'https://o-nw.ru/kkp',
         reg: 'https://sportident.online/entry/?id=6853',
         res: 'https://sportident.online/ol_new/?id=2830',
+        starters: 349,
+        finishers: 323,
         o_gps: 25345,
         photo: ['https://www.sport-images.ru/events/detskaya-estafeta-kamenukola-2026/','https://vk.com/album-227779225_311462402'],
         video: [
