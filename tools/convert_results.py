@@ -290,6 +290,7 @@ PARSER_VERSIONS = OrderedDict([
     ('orgeo', 3),           # JSON и CSV orgeo (3 — эстафеты)
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
     ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
+    ('sportident', 1),      # sportident.online: все группы события (sync_results.py складывает в один HTML)
 ])
 STATUS_VERSION = 2      # вид convert-status.json
 
@@ -456,6 +457,8 @@ def status_of(text: str) -> Optional[str]:
 # --------------------------------------------------------------------------- #
 
 SOFTWARE = [
+    ('sportident.online', re.compile(r'<meta name="generator" content="sportident\.online">|'
+                                     r'<title>\s*On-line результаты sportident\.online', re.I)),
     ('SFR', re.compile(r'SFR event centre|sportsystem\.ru', re.I)),
     ('WinOrient', re.compile(r'WinOrient', re.I)),
     ('SportOrg', re.compile(r'sportorg', re.I)),
@@ -2371,8 +2374,164 @@ def parse_official_pdf(text: str) -> Tuple[str, List[dict]]:
     return title, classes
 
 
+# --------------------------------------------------------------------------- #
+#  sportident.online (ol_new): таблицы групп подряд                             #
+# --------------------------------------------------------------------------- #
+
+SI_TABLE_RE = re.compile(r"""<table[^>]*class=['"]tb_print['"].*?</table>""", re.S | re.I)
+SI_TR_RE = re.compile(r'<tr\b[^>]*>(.*?)</tr>', re.S | re.I)
+SI_CELL_RE = re.compile(r'<(t[dh])\b([^>]*)>(.*?)</t[dh]>', re.S | re.I)
+SI_COLS = {'№пп': 'no', '№': 'no', 'фамилия,имя': 'name', 'коллектив': 'team', 'квал': 'rank', 'номер': 'bib',
+           'гр': 'year', 'старт': 'start', 'чип': 'chip', 'результат': 'result', 'место': 'place', 'прим': 'info'}
+SI_STATUS = [(re.compile(r'н\.?\s*старт|не\s*старт', re.I), 'DNS'), (re.compile(r'сош|dnf', re.I), 'DNF'),
+             (re.compile(r'dsq|дискв', re.I), 'DSQ'), (re.compile(r'сн[яе]т|mp\b|п\.?\s*п', re.I), 'MP'),
+             (re.compile(r'в/?к|nc\b', re.I), 'NC')]
+SI_TIME_RE = re.compile(r'(?<![\d:])(\d{1,4}:\d{2}(?::\d{2})?)(?:[.,]\d+)?(?![\d:])')
+
+
+def si_status(text: str) -> Optional[str]:
+    return next((st for rx, st in SI_STATUS if rx.search(text or '')), None)
+
+
+def si_person(o: OrderedDict, f: Dict[str, str]) -> None:
+    name = ' '.join((f.get('name') or '').split())
+    o['name'] = '' if name in ('.', '-') else name
+    if re.fullmatch(r'\d{4}', f.get('year') or ''):
+        o['year'] = int(f['year'])
+    team = ' '.join((f.get('team') or '').split())
+    if team and team not in ('.', '-'):
+        o['team'] = team
+    if f.get('rank'):
+        o['rank'] = f['rank']
+
+
+def parse_sportident(text: str) -> Tuple[str, List[dict]]:
+    """sportident.online: таблицы групп (class tb_print) подряд. Личная группа: колонки по
+    заголовку, КП — колонки th_ol («КП41 / 383м / 0,38км»), в ячейке время перегона (место) и
+    под ним накопленное (место) — берётся накопленное; последняя ячейка без заголовка — финиш. Эстафета (колонки «на этапе» / «команды»): строка с одним числом — команда,
+    дальше строки этапов «номер.этап»; место команды считается по времени команды на последнем
+    этапе среди команд, у которых все этапы в порядке."""
+    title, classes = '', []
+    for tb in SI_TABLE_RE.findall(text):
+        gname, head, ctrls, rows, relay = '', [], [], [], False
+        for tr in SI_TR_RE.findall(tb):
+            cells = SI_CELL_RE.findall(tr)
+            if not cells:
+                continue
+            tag0, attr0, _ = cells[0]
+            if 'name_comp' in attr0:
+                title = title or ' '.join(cell_text(cells[0][2]).split())
+                continue
+            if 'name_grup' in attr0:
+                gname = cell_text(cells[0][2]).split(',')[0].strip()
+                continue
+            if tag0.lower() == 'th':
+                for tag, attr, body in cells:
+                    t = cell_text(body)
+                    if 'th_ol' in attr:
+                        m = re.match(r'\s*КП\s*(\d+)', t, re.I)
+                        ctrls.append(int(m.group(1)) if m else None)
+                    elif t.lower() == 'время' and 'colspan' in attr.lower():
+                        head += ['leg', 'cum']      # под ней — «на этапе» и «команды» (вторая строка)
+                    elif t.lower() in ('на этапе', 'команды'):
+                        relay = True
+                    else:
+                        head.append(SI_COLS.get(t.lower().replace(' ', ''), '' if t else 'mark'))
+                continue
+            rows.append([(attr, body) for _, attr, body in cells])
+        if not head:
+            continue
+        cls = si_relay(gname, head, rows) if relay else si_individual(gname, head, ctrls, rows)
+        if cls is not None:
+            classes.append(cls)
+    if not classes:
+        raise Unsupported('sportident.online: таблиц групп нет')
+    if not any(r['time'] is not None for c in classes for r in c['results']):
+        raise Unsupported('sportident.online: результатов ещё нет')
+    return title, classes
+
+
+def si_individual(gname: str, head: List[str], ctrls: List[Optional[int]], rows) -> Optional[dict]:
+    out = []
+    n = len(head)
+    for row in rows:
+        if len(row) < n - 1:
+            continue
+        f = {k: cell_text(b) for k, (_, b) in zip(head, row) if k}
+        o = OrderedDict()
+        si_person(o, f)
+        if f.get('bib'):
+            o['bib'] = f['bib']
+        t = seconds(f.get('result') or '')
+        st = 'OK' if t is not None else si_status(f.get('result')) or si_status(f.get('info')) or 'NR'
+        if t is not None and (si_status(f.get('info')) == 'NC' or re.search(r'в/?к', f.get('place') or '', re.I)):
+            st = 'NC'
+        if t is not None and si_status(f.get('info')) in ('MP', 'DSQ', 'DNF'):
+            st = si_status(f.get('info'))
+        o['status'] = st
+        o['place'] = int(f['place']) if st == 'OK' and (f.get('place') or '').isdigit() else None
+        o['time'] = t if st in ('OK', 'NC') else None
+        if f.get('info') and st == 'OK':
+            o['info'] = f['info']
+        if ctrls:
+            sp = []
+            for attr, body in row[n:n + len(ctrls)]:
+                times = SI_TIME_RE.findall(cell_text(body))
+                sp.append(seconds(times[-1]) if times else None)
+            o['splits'] = sp + [None] * (len(ctrls) - len(sp))
+        out.append(o)
+    if not out:
+        return None
+    return OrderedDict([('name', gname), ('controls', list(ctrls) if ctrls else None), ('results', out)])
+
+
+def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
+    teams: List[List[OrderedDict]] = []
+    for row in rows:
+        texts = [cell_text(b) for _, b in row]
+        if len(row) == 1:                   # строка команды (номер по порядку, не место)
+            teams.append([])
+            continue
+        f = {k: v for k, v in zip(head, texts) if k}
+        m = re.fullmatch(r'(\d+)\.(\d+)', f.get('no') or texts[1] if len(texts) > 1 else '')
+        if not teams:
+            teams.append([])
+        o = OrderedDict()
+        si_person(o, f)
+        if m:
+            o['bib'] = f.get('no') or m.group(0)
+        leg_t, cum = seconds(f.get('leg') or ''), seconds(f.get('cum') or '')
+        word = si_status(f.get('cum')) or si_status(f.get('leg')) or si_status(f.get('info'))
+        if leg_t is not None and word in (None, 'NC'):
+            st = word or 'OK'
+        elif word:
+            st = word
+        else:
+            st = 'NR' if o['name'] else 'DNS'
+        o['status'] = st
+        o['place'] = None
+        o['time'] = leg_t if st in ('OK', 'NC') else None
+        o['leg'] = int(m.group(2)) if m else None
+        o['team_time'] = cum if st in ('OK', 'NC') else None
+        o['team_place'] = None
+        teams[-1].append(o)
+    teams = [t for t in teams if t]
+    ok = [t for t in teams if all(x['status'] == 'OK' for x in t) and t[-1]['team_time'] is not None]
+    ok.sort(key=lambda t: t[-1]['team_time'])
+    for i, t in enumerate(ok):
+        p = ok[i - 1][0]['team_place'] if i and ok[i - 1][-1]['team_time'] == t[-1]['team_time'] else i + 1
+        for x in t:
+            x['team_place'] = p
+    rank = {id(t): i for i, t in enumerate(ok)}
+    teams.sort(key=lambda t: rank.get(id(t), len(ok)))
+    out = [x for t in teams for x in t]
+    if not out:
+        return None
+    return OrderedDict([('name', gname), ('controls', None), ('results', out)])
+
+
 PARSERS = {'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
-           'SportOrg': ('sportorg', parse_sportorg)}
+           'SportOrg': ('sportorg', parse_sportorg), 'sportident.online': ('sportident', parse_sportident)}
 
 
 # --------------------------------------------------------------------------- #
@@ -3858,13 +4017,13 @@ def save_fails(P: Paths) -> None:
 CACHE_FILE = 'convert-cache.json'        # там же: отпечатки записей и sha256 файлов между запусками
 
 
+RULES_VERSION = 1       # правила автоматики (auto_section: выбор файлов, даты, дубли): при смене — все записи заново
+
+
 def code_key() -> str:
-    """Версия кода: convert_results.py и sync_results.py (правило выбора файлов, даты, сайты)."""
-    h = hashlib.sha256()
-    for mod in (__file__, SR.__file__):
-        with open(mod, 'rb') as fh:
-            h.update(fh.read())
-    return h.hexdigest()[:16]
+    """Версия правил: RULES_VERSION, версии разборщиков и классификации sync_results. Правка
+    кода, не меняющая результата, кэш не сбрасывает (поднимать RULES_VERSION, если меняет)."""
+    return 'r%d:%s:clf%s:si%s' % (RULES_VERSION, versions_key(), SR.CLF_VERSION, getattr(SR, 'SI_VERSION', 0))
 
 
 def load_cache(P: Paths) -> dict:
@@ -3877,7 +4036,8 @@ def load_cache(P: Paths) -> dict:
         return {'records': {}}
     for path, v in (data.get('sha') or {}).items():
         SHA.setdefault(path, tuple(v))
-    if data.get('code') != code_key():
+    code = str(data.get('code') or '')
+    if code != code_key() and not re.fullmatch(r'[0-9a-f]{16}', code):    # прежний вид ключа (хэш файлов) — годится
         return {'records': {}}
     return {'records': data.get('records') or {}}
 
@@ -4022,7 +4182,6 @@ def _main(argv=None) -> int:
             recs = [kv for kv in recs if kv[0] in set(a.id)]
             for rid in set(a.id) - {k for k, _ in recs}:
                 print('%s: записи нет в records.json (у неё нет ссылок на протоколы)' % rid)
-        recs_all = recs
         if a.year:
             recs = [kv for kv in recs if str(kv[1].get('date') or '').startswith(a.year)]
         if a.major or a.local:
@@ -4037,6 +4196,7 @@ def _main(argv=None) -> int:
                     doc[k] = old[k]
             return doc
 
+        recs_all = recs                         # все записи этого запуска (после --id/--year/--major/--local)
         # 0. записи, у которых с прошлого запуска ничего не поменялось (ни строка records.json, ни файлы,
         #    ни JSON, ни код скрипта), не разбираются и не перезаписываются; starters / finishers — из кэша
         cache = load_cache(P)
