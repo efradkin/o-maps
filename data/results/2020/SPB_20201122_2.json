@@ -5,7 +5,7 @@
 "date":"2020-11-22",
 "name":"Кубок Белых Ночей, 8 этап",
 "split":[
-{"date":"2020-11-22","source":"http://o-site.spb.ru/_races/2021BN/201122_split.htm","local":"o-site.spb.ru/_races/2021BN/201122_split.htm","date_from":"запись","sha256":"3815abdc212d69da","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 8-й этап. классика, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2020-11-22","source":"http://o-site.spb.ru/_races/2021BN/201122_split.htm","local":"o-site.spb.ru/_races/2021BN/201122_split.htm","date_from":"запись","sha256":"3815abdc212d69da","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 8-й этап. классика, SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[40,45,47,51,50,46,49,41,48,52,42,43,44,36,34,33,32,37,31,100],"results":[
 {"last":"КОТОВ","first":"ВЯЧЕСЛАВ","team":"Большая Охта","bib":"138","status":"OK","place":1,"time":3372,"splits":[266,478,701,791,861,970,1191,1526,1695,1816,2069,2140,2241,2541,2762,2868,3011,3081,3236,3354]},

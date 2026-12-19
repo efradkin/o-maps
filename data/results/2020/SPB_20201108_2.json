@@ -5,7 +5,7 @@
 "date":"2020-11-08",
 "name":"Индивидуальная тренировка Перспектива - 2",
 "split":[
-{"date":"2020-11-08","source":"https://o-site.spb.ru/_races/201108_perspectiva_2/201108_split.htm","local":"o-site.spb.ru/_races/201108_perspectiva_2/201108_split.htm","date_from":"запись","sha256":"9862d1e139f88592","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 08.11.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-11-08","source":"https://o-site.spb.ru/_races/201108_perspectiva_2/201108_split.htm","local":"o-site.spb.ru/_races/201108_perspectiva_2/201108_split.htm","date_from":"запись","sha256":"9862d1e139f88592","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. , 08.11.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М","results":[
 {"last":"СТЕПАНОВ","first":"НИКИТА","year":1995,"team":"Nord-West","bib":"102.2","status":"OK","place":1,"time":2007,"punches":[[31,173],[33,327],[35,473],[37,557],[38,688],[39,771],[56,867],[60,924],[58,992],[43,1091],[42,1222],[46,1377],[47,1448],[49,1669],[50,1717],[51,1783],[53,1970],[100,1989]]},
@@ -439,7 +439,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-11-08","source":"https://o-site.spb.ru/_races/201108_perspectiva_2/201108_relay.htm","local":"o-site.spb.ru/_races/201108_perspectiva_2/201108_relay.htm","date_from":"запись","sha256":"0d3c96ad8a3da89b","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 08.11.2020. Протокол результатов.",
+{"date":"2020-11-08","source":"https://o-site.spb.ru/_races/201108_perspectiva_2/201108_relay.htm","local":"o-site.spb.ru/_races/201108_perspectiva_2/201108_relay.htm","date_from":"запись","sha256":"0d3c96ad8a3da89b","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. , 08.11.2020. Протокол результатов.",
 "classes":[
 {"name":"М","results":[
 {"last":"ПАЛАДИЕВ СТЕПАНОВ","first":"ЕВГЕНИЙ НИКИТА","team":"Nord-West, Nord-West","bib":"102","status":"OK","place":1,"time":4375},

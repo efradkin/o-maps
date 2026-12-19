@@ -1,0 +1,19 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20201010_2",
+"date":"2020-10-10",
+"name":"НАШ ЛЕС осень 2020 Этап 7",
+"res":[
+{"date":"2020-10-10","local":"orgeo.ru/13864/1_2020-10-10.json","date_from":"orgeo","sha256":"dda1c7553a139eb8","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Д1","results":[
+{"name":"Гришин Сергей","team":"Курсачи","bib":"2","status":"OK","place":1,"time":5184},
+{"name":"Румянцева ОЛЬГА","team":"Курсачи","bib":"1","status":"OK","place":2,"time":5428}
+]},
+{"name":"Д3","results":[
+{"name":"Осяйкин Алексей","team":"Истринский р-н, лично","bib":"3","status":"OK","place":1,"time":4664}
+]}
+]}
+]
+}

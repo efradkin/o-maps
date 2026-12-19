@@ -1,0 +1,49 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200312_1",
+"date":"2020-03-12",
+"name":"НАШ ЛЕС весна 2020 Этап 2",
+"res":[
+{"date":"2020-03-12","local":"orgeo.ru/12321/1_2020-03-12.json","date_from":"orgeo","sha256":"1ebf01f86dccdf01","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Ж14","results":[
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"1","status":"OK","place":1,"time":6093}
+]},
+{"name":"Ж18","results":[
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК, г.о.Истра","bib":"4","status":"OK","place":1,"time":4045},
+{"name":"Кононова Ева","team":"Истра 3","bib":"3","status":"OK","place":2,"time":5267},
+{"name":"Габатюк Дарья","team":"Истра 3","bib":"2","status":"DNS"}
+]},
+{"name":"Ж21","results":[
+{"name":"Алентьева Маша","team":"Окябрьская СОШ","bib":"19","status":"OK","place":1,"time":7581}
+]},
+{"name":"М12","results":[
+{"name":"Утин Максим","team":"Окябрьская СОШ","bib":"17","status":"OK","place":1,"time":7063},
+{"name":"Амамбаев Тимур","team":"Красногорский р-н, лично","bib":"5","status":"OK","place":2,"time":9340}
+]},
+{"name":"М14","results":[
+{"name":"Бондаренко Дима","team":"Чеховская школа","bib":"14","status":"OK","place":1,"time":6362},
+{"name":"Тарасов Василий","team":"Чеховская школа","bib":"15","status":"OK","place":2,"time":6623},
+{"name":"Гузун Игорь","team":"Чеховская школа","bib":"13","status":"OK","place":3,"time":6633},
+{"name":"Шлапак Егор","team":"Чеховская школа","bib":"16","status":"OK","place":4,"time":8465},
+{"name":"Аракилян Генрик","team":"Истра 3","bib":"20","status":"OK","place":5,"time":9130},
+{"name":"Погосян Эдик","team":"Истра 3","bib":"6","status":"OK","place":6,"time":9134},
+{"name":"Утин Артем","team":"Окябрьская СОШ","bib":"18","status":"OK","place":7,"time":10968}
+]},
+{"name":"М16","results":[
+{"name":"Беззубов Даниил","team":"Истра 3","bib":"7","status":"OK","place":1,"time":4443}
+]},
+{"name":"М18","results":[
+{"name":"Шабалкин Михаил","team":"Новопетровск","bib":"8","status":"OK","place":1,"time":6129}
+]},
+{"name":"М21","results":[
+{"name":"Воскресенский Александр","team":"лично","bib":"21","status":"OK","place":1,"time":2783},
+{"name":"Шабалкин Владимир","team":"\"Ац-Ац\"","bib":"12","status":"OK","place":2,"time":2965},
+{"name":"Ляхов Андрей","team":"Истринский р-н, лично","bib":"9","status":"OK","place":3,"time":3322},
+{"name":"Осяйкин Алексей","team":"Истринский р-н, лично","bib":"10","status":"OK","place":4,"time":4900},
+{"name":"Скаковский Ярослав","team":"Истра 3","bib":"11","status":"OK","place":5,"time":6085}
+]}
+]}
+]
+}

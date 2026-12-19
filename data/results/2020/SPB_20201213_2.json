@@ -5,7 +5,7 @@
 "date":"2020-12-13",
 "name":"Индивидуальная тренировка от клуба Аврора",
 "split":[
-{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213_1/201213_split.htm","local":"o-site.spb.ru/_races/201213_1/201213_split.htm","date_from":"запись","sha256":"5953a002b578f140","parser":"sfr","converter":3,"software":"SFR","title":"201213 ИНДИВИДУАЛЬНАЯ ТРЕНИРОВКА ОТ АВРОРЫ. , 10:46:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213_1/201213_split.htm","local":"o-site.spb.ru/_races/201213_1/201213_split.htm","date_from":"запись","sha256":"5953a002b578f140","parser":"sfr","converter":4,"software":"SFR","title":"201213 ИНДИВИДУАЛЬНАЯ ТРЕНИРОВКА ОТ АВРОРЫ. , 10:46:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","controls":[35,37,48,47,46,44,45,46,41,39,40,42,43,41,38,34,49,36,33,32],"results":[
 {"last":"БИБИЧ","first":"ПАВЕЛ","year":1998,"team":"31КП-СЕСТРОРЕЦК","bib":"110","status":"OK","place":1,"time":2748,"splits":[72,248,449,570,685,892,1067,1170,1409,1558,1654,1846,1926,2011,2164,2293,2389,2448,2522,2654]},
@@ -157,7 +157,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213_1/201213_res.htm","local":"o-site.spb.ru/_races/201213_1/201213_res.htm","date_from":"запись","sha256":"1cdcbdf897c3dba6","parser":"sfr","converter":3,"software":"SFR","title":"201213 ИНДИВИДУАЛЬНАЯ ТРЕНИРОВКА ОТ АВРОРЫ. , 10:46:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
+{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213_1/201213_res.htm","local":"o-site.spb.ru/_races/201213_1/201213_res.htm","date_from":"запись","sha256":"1cdcbdf897c3dba6","parser":"sfr","converter":4,"software":"SFR","title":"201213 ИНДИВИДУАЛЬНАЯ ТРЕНИРОВКА ОТ АВРОРЫ. , 10:46:04 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru A B C D A",
 "classes":[
 {"name":"A","results":[
 {"last":"БИБИЧ","first":"ПАВЕЛ","year":1998,"team":"31КП-СЕСТРОРЕЦК","bib":"110","status":"OK","place":1,"time":2748},

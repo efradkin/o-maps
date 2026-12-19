@@ -1,0 +1,34 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20201015_1",
+"date":"2020-10-15",
+"name":"НАШ ЛЕС осень 2020 Этап 8",
+"res":[
+{"date":"2020-10-15","local":"orgeo.ru/13840/1_2020-10-15.json","date_from":"orgeo","sha256":"49a62e76423fe516","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Ж18","results":[
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК г.о.Истра","bib":"102","status":"OK","place":1,"time":4898}
+]},
+{"name":"Ж21","results":[
+{"name":"Румянцева Ольга","team":"Курсачи","bib":"103","status":"OK","place":1,"time":3538}
+]},
+{"name":"М21","results":[
+{"name":"Панарин Семён","team":"Истра 3","bib":"104","status":"OK","place":1,"time":4269},
+{"name":"Воскресенский АЛЕКСАНДР","team":"Воскры","bib":"110","status":"MP"}
+]},
+{"name":"М35","results":[
+{"name":"Гришин Сергей","team":"Курсачи","bib":"105","status":"OK","place":1,"time":3944}
+]},
+{"name":"Ж14","results":[
+{"name":"Буравилина ВИКТОРИЯ","team":"Истра 3","bib":"109","status":"MP"},
+{"name":"Глухова КРИСТИНА","team":"Истра 3","bib":"108","status":"MP"},
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"101","status":"DNS"},
+{"name":"Михайлова АНАСТАСИЯ","team":"Истра 3","bib":"107","status":"MP"}
+]},
+{"name":"М45","results":[
+{"name":"Осяйкин Алексей","team":"Истринский р-н, лично","bib":"106","status":"DNS"}
+]}
+]}
+]
+}

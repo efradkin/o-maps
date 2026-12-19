@@ -5,7 +5,7 @@
 "date":"2020-03-07",
 "name":"Снежная Тропа, 1 этап",
 "split":[
-{"date":"2020-03-07","source":"https://o-site.spb.ru/_races/200307/split.htm","local":"o-site.spb.ru/_races/200307/split.htm","date_from":"запись","sha256":"40e050676a1e782e","parser":"sfr","converter":3,"software":"SFR","title":"Снежная Тропа, 1 этап. Кросс-спринт (0830011811Я), 07.03.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-03-07","source":"https://o-site.spb.ru/_races/200307/split.htm","local":"o-site.spb.ru/_races/200307/split.htm","date_from":"запись","sha256":"40e050676a1e782e","parser":"sfr","converter":4,"software":"SFR","title":"Снежная Тропа, 1 этап. Кросс-спринт (0830011811Я), 07.03.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М09","controls":[58,38,57,35,100],"results":[
 {"last":"МЕЖУЕВ","first":"МИХАИЛ","year":2011,"team":"ДТ Пушкин","bib":"423","status":"OK","place":1,"time":795,"splits":[78,224,448,671,754]},

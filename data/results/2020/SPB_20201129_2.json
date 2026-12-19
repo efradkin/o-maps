@@ -5,7 +5,7 @@
 "date":"2020-11-29",
 "name":"Кубок Белых Ночей, 9 этап",
 "split":[
-{"date":"2020-11-29","source":"http://o-site.spb.ru/_races/2021BN/201129_split.htm","local":"o-site.spb.ru/_races/2021BN/201129_split.htm","date_from":"запись","sha256":"27e8b5dbde31d208","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 9 этап. классика, 12:35:38 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2020-11-29","source":"http://o-site.spb.ru/_races/2021BN/201129_split.htm","local":"o-site.spb.ru/_races/2021BN/201129_split.htm","date_from":"запись","sha256":"27e8b5dbde31d208","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 9 этап. классика, 12:35:38 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[54,48,55,56,32,38,31,37,42,41,40,39,34,35,46,53,52,51,50,49,43,45,100],"results":[
 {"last":"НАКОНЕЧНЫЙ","first":"ДМИТРИЙ","team":"Белые ночи-Н","bib":"169","status":"OK","place":1,"time":3098,"splits":[111,157,296,553,659,743,788,851,1124,1259,1334,1424,1547,1652,1917,2139,2300,2382,2488,2614,2681,2846,3087]},

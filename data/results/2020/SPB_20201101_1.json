@@ -5,7 +5,7 @@
 "date":"2020-11-01",
 "name":"Индивидуальная тренировка Перспектива",
 "split":[
-{"date":"2020-11-01","source":"https://o-site.spb.ru/_races/201101_perspectiva/201101_split.htm","local":"o-site.spb.ru/_races/201101_perspectiva/201101_split.htm","date_from":"запись","sha256":"8522922f92ab9b69","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 16:02:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС МD ЖD МА",
+{"date":"2020-11-01","source":"https://o-site.spb.ru/_races/201101_perspectiva/201101_split.htm","local":"o-site.spb.ru/_races/201101_perspectiva/201101_split.htm","date_from":"запись","sha256":"8522922f92ab9b69","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. , 16:02:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС МD ЖD МА",
 "classes":[
 {"name":"МА","controls":[31,33,32,46,47,35,39,36,34,37,38,48,49,41,40,43,44,42],"results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Ижора ДТДиМ Колпино","bib":"235","status":"OK","place":1,"time":3090,"splits":[222,282,546,802,879,929,1014,1259,1476,1792,2035,2187,2236,2374,2555,2677,2813,3026]},
@@ -362,7 +362,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-11-01","source":"https://o-site.spb.ru/_races/201101_perspectiva/201101_res.htm","local":"o-site.spb.ru/_races/201101_perspectiva/201101_res.htm","date_from":"запись","sha256":"0e4c5fd2e394a01f","parser":"sfr","converter":3,"software":"SFR","title":"Перспектива. , 16:02:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС МD ЖD МА",
+{"date":"2020-11-01","source":"https://o-site.spb.ru/_races/201101_perspectiva/201101_res.htm","local":"o-site.spb.ru/_races/201101_perspectiva/201101_res.htm","date_from":"запись","sha256":"0e4c5fd2e394a01f","parser":"sfr","converter":4,"software":"SFR","title":"Перспектива. , 16:02:26 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА ЖА МВ ЖВ МС ЖС МD ЖD МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЛАХМАНОВ","first":"АЛЕКСЕЙ","team":"Ижора ДТДиМ Колпино","bib":"235","status":"OK","place":1,"time":3090},

@@ -5,7 +5,7 @@
 "date":"2020-11-14",
 "name":"«Горный кросс-78»",
 "split":[
-{"date":"2020-11-14","race":"200111R_split","source":"http://www.o-site.spb.ru/_races/2020GK/200111R_split.htm","local":"o-site.spb.ru/_races/2020GK/200111R_split.htm","date_from":"запись","sha256":"223104e3ff542454","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-72. рогейн, 11.01.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-11-14","race":"200111R_split","source":"http://www.o-site.spb.ru/_races/2020GK/200111R_split.htm","local":"o-site.spb.ru/_races/2020GK/200111R_split.htm","date_from":"запись","sha256":"223104e3ff542454","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-72. рогейн, 11.01.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"5-Ru","results":[
 {"name":"Монахов-Антон, Шубин-Юрий","team":"Твой выбор","bib":"247","status":"OK","place":1,"time":16880,"points":68,"punches":[[21,244],[22,584],[34,1115],[35,1753],[27,2148],[37,2757],[46,3498],[45,4049],[32,4489],[43,5096],[36,6279],[39,6856],[42,7457],[26,8280],[41,9086],[40,10560],[38,11744],[31,12961],[25,13449],[24,14163],[44,14979],[23,15659],[20,16380]]},
@@ -113,7 +113,7 @@
 {"name":"Коротеев-Михаил","team":"Вихрь","bib":"113","status":"OK","place":44,"time":12665,"punches":[[21,270],[22,638],[34,1233],[37,2353],[46,3313],[45,4533],[32,5078],[39,6441],[36,7462],[43,9110]]}
 ]}
 ]},
-{"date":"2020-11-14","race":"201114R_split","source":"https://o-site.spb.ru/_races/2020GK/201114R_split.htm","local":"o-site.spb.ru/_races/2020GK/201114R_split.htm","date_from":"запись","sha256":"e1dcf7a11fc0cdc6","parser":"sfr","converter":3,"software":"SFR","title":"ГорныйКросс-78. рогейн, 14.11.2020. СПЛИТЫ.",
+{"date":"2020-11-14","race":"201114R_split","source":"https://o-site.spb.ru/_races/2020GK/201114R_split.htm","local":"o-site.spb.ru/_races/2020GK/201114R_split.htm","date_from":"запись","sha256":"e1dcf7a11fc0cdc6","parser":"sfr","converter":4,"software":"SFR","title":"ГорныйКросс-78. рогейн, 14.11.2020. СПЛИТЫ.",
 "classes":[
 {"name":"3-Ru","results":[
 {"name":"Некрасов-Геннад","team":"лично","bib":"113","status":"OK","place":1,"time":10092,"points":36,"punches":[[22,491],[25,1039],[23,1353],[24,1956],[36,2873],[52,10715],[46,4749],[29,5876],[35,6435],[34,7288],[28,8368],[27,8873],[26,9257],[21,9942]],"invalid":"накопленные времена убывают"},

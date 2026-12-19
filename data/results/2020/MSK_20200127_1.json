@@ -1,0 +1,20 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200127_1",
+"date":"2020-01-27",
+"name":"Тренировки НАШ ЛЕС 27.01.2020",
+"res":[
+{"date":"2020-01-27","local":"orgeo.ru/11857/1_2020-01-27.json","date_from":"orgeo","sha256":"29ac0f23e5c34343","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"ЕДИНАЯ ГРУППА","results":[
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК, г.о.Истра","bib":"4","status":"OK","place":1,"time":2708},
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"3","status":"OK","place":2,"time":2772},
+{"name":"Осяйкин Алексей","team":"Истринский р-н, лично","bib":"5","status":"OK","place":3,"time":3190},
+{"name":"Сёмченко Анастасия","team":"Истра 3","bib":"6","status":"OK","place":4,"time":3489},
+{"name":"Кононова Ева","team":"Истра 3","bib":"2","status":"OK","place":5,"time":3541},
+{"name":"Габатюк Дарья","team":"Истра 3","bib":"1","status":"OK","place":6,"time":3797}
+]}
+]}
+]
+}

@@ -6,7 +6,7 @@
 "endDate":"2020-02-09",
 "name":"Зимний Кубок СФСО СПб, День зимних видов спорта",
 "split":[
-{"date":"2020-02-08","source":"https://o-site.spb.ru/_races/200209/200208_split.htm","local":"o-site.spb.ru/_races/200209/200208_split.htm","date_from":"имя файла","sha256":"534b2c0f2a41723e","parser":"sfr","converter":3,"software":"SFR","title":"День зимних видов спорта. кросс-классика, 08.02.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-02-08","source":"https://o-site.spb.ru/_races/200209/200208_split.htm","local":"o-site.spb.ru/_races/200209/200208_split.htm","date_from":"имя файла","sha256":"534b2c0f2a41723e","parser":"sfr","converter":4,"software":"SFR","title":"День зимних видов спорта. кросс-классика, 08.02.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М_студ","controls":[31,32,35,36,37,41,49,60,56,48,54,53,52,58,100],"results":[
 {"last":"БОТЫГИН","first":"ДАНИИЛ","team":"НГУ им.Лесгафта","bib":"1107","status":"OK","place":1,"time":1096,"splits":[63,98,165,237,309,382,485,545,613,673,788,857,950,1023,1078]},
@@ -319,7 +319,7 @@
 {"last":"ВАСИЛЬЕВА","first":"ВАЛЕНТИНА","team":"Азимут","bib":"292","status":"MP","punches":[[34,1586]]}
 ]}
 ]},
-{"date":"2020-02-09","source":"https://o-site.spb.ru/_races/200209/200209_split.htm","local":"o-site.spb.ru/_races/200209/200209_split.htm","date_from":"имя файла","sha256":"5faac1569d0b1d47","parser":"sfr","converter":3,"software":"SFR","title":"День зимних видов спорта. кросс-выбор, 09.02.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-02-09","source":"https://o-site.spb.ru/_races/200209/200209_split.htm","local":"o-site.spb.ru/_races/200209/200209_split.htm","date_from":"имя файла","sha256":"5faac1569d0b1d47","parser":"sfr","converter":4,"software":"SFR","title":"День зимних видов спорта. кросс-выбор, 09.02.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М_студ","controls":[54,45,31,33,41,42,44,37,38,40,58,47,49,52,55,100],"results":[
 {"last":"КАШИН","first":"ДАНИИЛ","team":"ГУАП","bib":"1108","status":"OK","place":1,"time":1930,"splits":[128,363,433,639,842,955,1086,1197,1305,1371,1481,1571,1622,1684,1758,1892]},
@@ -816,7 +816,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-02-08","source":"https://o-site.spb.ru/_races/200209/200208_res.htm","local":"o-site.spb.ru/_races/200209/200208_res.htm","date_from":"имя файла","sha256":"7ab3fa1c51432da4","parser":"sfr","converter":3,"software":"SFR","title":"День зимних видов спорта. кросс-классика, 08.02.2020. Протокол результатов.",
+{"date":"2020-02-08","source":"https://o-site.spb.ru/_races/200209/200208_res.htm","local":"o-site.spb.ru/_races/200209/200208_res.htm","date_from":"имя файла","sha256":"7ab3fa1c51432da4","parser":"sfr","converter":4,"software":"SFR","title":"День зимних видов спорта. кросс-классика, 08.02.2020. Протокол результатов.",
 "classes":[
 {"name":"М_студ","results":[
 {"last":"БОТЫГИН","first":"ДАНИИЛ","year":1999,"team":"НГУ им.Лесгафта","bib":"1107","rank":"кмс","status":"OK","place":1,"time":1096},

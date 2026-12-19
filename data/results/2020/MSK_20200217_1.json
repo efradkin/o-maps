@@ -1,0 +1,23 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200217_1",
+"date":"2020-02-17",
+"name":"Тренировки НАШ ЛЕС 17.02.2020",
+"res":[
+{"date":"2020-02-17","local":"orgeo.ru/12111/1_2020-02-17.json","date_from":"orgeo","sha256":"465916362274d04a","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Д1","results":[
+{"name":"Ляхов Андрей","team":"Истринский р-н, лично","bib":"3","status":"OK","place":1,"time":2629},
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК, г.о.Истра","bib":"4","status":"OK","place":2,"time":3118},
+{"name":"Осяйкин Алексей","team":"Истринский р-н, лично","bib":"5","status":"OK","place":3,"time":3447},
+{"name":"Беззубов Даниил","team":"Истра 3","bib":"1","status":"OK","place":4,"time":3459},
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"2","status":"OK","place":5,"time":3598}
+]},
+{"name":"Д2","results":[
+{"name":"Габатюк Дарья","team":"Истра 3","bib":"6","status":"DNS"},
+{"name":"Дроган Владик","team":"Истра 3","bib":"7","status":"DNS"}
+]}
+]}
+]
+}

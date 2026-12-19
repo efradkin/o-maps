@@ -5,7 +5,7 @@
 "date":"2020-12-27",
 "name":"Предновогодняя индивидуальная тренировка Ингрия",
 "split":[
-{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227i/201227_split.htm","local":"o-site.spb.ru/_races/201227i/201227_split.htm","date_from":"запись","sha256":"51037dc53a793fb4","parser":"sfr","converter":3,"software":"SFR","title":"Предновогодняя тренировка 2020. Тренировка , 27.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227i/201227_split.htm","local":"o-site.spb.ru/_races/201227i/201227_split.htm","date_from":"запись","sha256":"51037dc53a793fb4","parser":"sfr","converter":4,"software":"SFR","title":"Предновогодняя тренировка 2020. Тренировка , 27.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,100],"results":[
 {"last":"Цветков","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"185","status":"OK","place":1,"time":2929,"splits":[99,206,336,406,546,786,943,1062,1113,1148,1211,1278,1404,1454,1596,1864,2150,2242,2417,2473,2635,2682,2791,2864,2911]},
@@ -101,7 +101,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227i/201227_res.htm","local":"o-site.spb.ru/_races/201227i/201227_res.htm","date_from":"запись","sha256":"e9f2cea9e8f764a0","parser":"sfr","converter":3,"software":"SFR","title":"Предновогодняя тренировка 2020. Тренировка , 27.12.2020. Протокол результатов.",
+{"date":"2020-12-27","source":"https://o-site.spb.ru/_races/201227i/201227_res.htm","local":"o-site.spb.ru/_races/201227i/201227_res.htm","date_from":"запись","sha256":"e9f2cea9e8f764a0","parser":"sfr","converter":4,"software":"SFR","title":"Предновогодняя тренировка 2020. Тренировка , 27.12.2020. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"Цветков","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"185","status":"OK","place":1,"time":2929},

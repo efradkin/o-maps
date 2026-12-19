@@ -5,7 +5,7 @@
 "date":"2020-08-30",
 "name":"Ориентир на Победу",
 "split":[
-{"date":"2020-08-30","source":"https://o-site.spb.ru/_races/200830_pobeda/200830_split.htm","local":"o-site.spb.ru/_races/200830_pobeda/200830_split.htm","date_from":"запись","sha256":"32118b2cedea6e74","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир на Победу. кросс-классика, 30.08.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-08-30","source":"https://o-site.spb.ru/_races/200830_pobeda/200830_split.htm","local":"o-site.spb.ru/_races/200830_pobeda/200830_split.htm","date_from":"запись","sha256":"32118b2cedea6e74","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир на Победу. кросс-классика, 30.08.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"Long","controls":[63,50,33,31,62,48,36,34,51,46,61,41,54,64,63,55,44,49,45,36,56,58,32,54,100],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"NORD WEST","bib":"346","status":"OK","place":1,"time":3966,"splits":[95,287,362,433,797,914,1002,1073,1216,1434,2037,2078,2134,2221,2344,2470,2771,2827,3084,3239,3382,3547,3701,3782,3929]},
@@ -238,7 +238,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-08-30","source":"https://o-site.spb.ru/_races/200830_pobeda/200830_res.htm","local":"o-site.spb.ru/_races/200830_pobeda/200830_res.htm","date_from":"запись","sha256":"9ff48488ea07dc64","parser":"sfr","converter":3,"software":"SFR","title":"Ориентир на Победу. кросс-классика, 30.08.2020. Протокол результатов.",
+{"date":"2020-08-30","source":"https://o-site.spb.ru/_races/200830_pobeda/200830_res.htm","local":"o-site.spb.ru/_races/200830_pobeda/200830_res.htm","date_from":"запись","sha256":"9ff48488ea07dc64","parser":"sfr","converter":4,"software":"SFR","title":"Ориентир на Победу. кросс-классика, 30.08.2020. Протокол результатов.",
 "classes":[
 {"name":"Long","results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","team":"NORD WEST","bib":"346","status":"OK","place":1,"time":3966},

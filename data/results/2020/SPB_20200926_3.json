@@ -5,7 +5,7 @@
 "date":"2020-09-26",
 "name":"Кубок Белых ночей 2019/20, 2 этап",
 "split":[
-{"date":"2020-09-26","source":"http://o-site.spb.ru/_races/2021BN/200926_split.htm","local":"o-site.spb.ru/_races/2021BN/200926_split.htm","date_from":"запись","sha256":"0f6b30245819c1aa","parser":"sfr","converter":3,"software":"SFR","title":"2 этап КБН. 2 этап, 26.09.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-09-26","source":"http://o-site.spb.ru/_races/2021BN/200926_split.htm","local":"o-site.spb.ru/_races/2021BN/200926_split.htm","date_from":"запись","sha256":"0f6b30245819c1aa","parser":"sfr","converter":4,"software":"SFR","title":"2 этап КБН. 2 этап, 26.09.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Белые Ночи","bib":"163","status":"OK","place":1,"time":3283,"splits":[185,263,557,702,959,1098,1297,1456,null,1868,1951,2039,2439,2661,2825,3019,3122,3249]},

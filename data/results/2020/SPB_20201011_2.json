@@ -5,7 +5,7 @@
 "date":"2020-10-11",
 "name":"Кубок Белых ночей 2019/20, 4 этап",
 "split":[
-{"date":"2020-10-11","source":"http://o-site.spb.ru/_races/2021BN/201011_split.htm","local":"o-site.spb.ru/_races/2021BN/201011_split.htm","date_from":"запись","sha256":"07b55b3dab49e01c","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 4-й этап. классика, 13:04:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
+{"date":"2020-10-11","source":"http://o-site.spb.ru/_races/2021BN/201011_split.htm","local":"o-site.spb.ru/_races/2021BN/201011_split.htm","date_from":"запись","sha256":"07b55b3dab49e01c","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 4-й этап. классика, 13:04:22 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф МА",
 "classes":[
 {"name":"МА","controls":[31,49,35,44,34,49,45,50,51,41,47,40,42,46,39,52,53,54,55,38,48,32,43,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"801","status":"OK","place":1,"time":3058,"splits":[98,229,300,325,433,510,779,null,1039,1167,1311,1420,1550,1633,1819,1887,2020,2072,2317,2518,2645,2798,2902,3048]},

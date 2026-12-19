@@ -1,0 +1,22 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20201019_1",
+"date":"2020-10-19",
+"name":"НАШ ЛЕС осень 2020 Этап 9",
+"res":[
+{"date":"2020-10-19","local":"orgeo.ru/14083/1_2020-10-19.json","date_from":"orgeo","sha256":"a33626cffd948414","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Ж18","results":[
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК г.о.Истра","bib":"101","status":"OK","place":1,"time":5267}
+]},
+{"name":"Ж21","results":[
+{"name":"Румянцева Ольга","team":"Курсачи","bib":"102","status":"OK","place":1,"time":5565}
+]},
+{"name":"М21","results":[
+{"name":"Панарин Семён","team":"Набат","bib":"104","status":"OK","place":1,"time":5142},
+{"name":"Вороной Вадим","team":"Москва ЗАО, лично","bib":"103","status":"OK","place":2,"time":5528}
+]}
+]}
+]
+}

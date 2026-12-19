@@ -5,7 +5,7 @@
 "date":"2020-12-12",
 "name":"White Nights middle, 3 этап",
 "split":[
-{"date":"2020-12-12","race":"201128_split","source":"http://o-site.spb.ru/_races/2020WN/201128_split.htm","local":"o-site.spb.ru/_races/2020WN/201128_split.htm","date_from":"запись","sha256":"f568b1bf5c9e6881","parser":"sfr","converter":3,"software":"SFR","title":"White Nights middle #1. middle, 19:05:58 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2020-12-12","race":"201128_split","source":"http://o-site.spb.ru/_races/2020WN/201128_split.htm","local":"o-site.spb.ru/_races/2020WN/201128_split.htm","date_from":"запись","sha256":"f568b1bf5c9e6881","parser":"sfr","converter":4,"software":"SFR","title":"White Nights middle #1. middle, 19:05:58 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[38,39,35,40,41,42,43,44,34,32,45,33,46,47,48,49,50,51,52,53,54,31,55,37,36,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ Горбатенковы","bib":"214","status":"OK","place":1,"time":2467,"splits":[35,142,243,544,586,633,715,792,941,1048,1094,1173,1247,1344,1465,1577,1654,1731,1797,2039,2055,2131,2193,2323,2411,2460]},
@@ -331,7 +331,7 @@
 {"last":"МЕНЬШИКОВА","first":"ПЕЛАГЕЯ","team":"ПОЛЯРНАЯ ЗВЕЗДА","bib":"355","status":"MP","splits":[333,803,976,1427,null,2662,3126,3553,null]}
 ]}
 ]},
-{"date":"2020-12-12","race":"201212_split","source":"https://o-site.spb.ru/_races/2020WN/201212_split.htm","local":"o-site.spb.ru/_races/2020WN/201212_split.htm","date_from":"запись","sha256":"006172e308c3f87f","parser":"sfr","converter":3,"software":"SFR","title":"White Nights middle #3. классика, 11 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2020-12-12","race":"201212_split","source":"https://o-site.spb.ru/_races/2020WN/201212_split.htm","local":"o-site.spb.ru/_races/2020WN/201212_split.htm","date_from":"запись","sha256":"006172e308c3f87f","parser":"sfr","converter":4,"software":"SFR","title":"White Nights middle #3. классика, 11 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,56,53,54,55,52,35,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","bib":"506","status":"OK","place":1,"time":2052,"splits":[92,141,189,261,337,606,698,755,826,878,920,1154,1213,1279,1338,1418,1473,1517,1599,1667,1717,1752,1839,1899,1942,1989,2040]},

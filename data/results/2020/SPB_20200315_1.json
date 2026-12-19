@@ -5,7 +5,7 @@
 "date":"2020-03-15",
 "name":"Кубок Белых Ночей 2019/20, 16 этап",
 "split":[
-{"date":"2020-03-15","source":"http://o-site.spb.ru/_races/2020BN/200315_split.htm","local":"o-site.spb.ru/_races/2020BN/200315_split.htm","date_from":"запись","sha256":"99f21c975cfa05f4","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 16 этап. классика, 12:40:01 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
+{"date":"2020-03-15","source":"http://o-site.spb.ru/_races/2020BN/200315_split.htm","local":"o-site.spb.ru/_races/2020BN/200315_split.htm","date_from":"запись","sha256":"99f21c975cfa05f4","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 16 этап. классика, 12:40:01 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА-рельеф МВ-рельеф МС-рельеф ЖА-рельеф ЖВ-рельеф ЖС-рельеф МА",
 "classes":[
 {"name":"МА","controls":[42,48,47,45,49,50,51,52,33,34,40,39,35,36,31,53,44,43,38,37,36,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"Белые ночи","bib":"1983","status":"OK","place":1,"time":2684,"splits":[125,186,343,483,533,null,838,1020,1245,1266,1426,1540,1687,1760,1872,2017,null,2398,2471,2492,2607,2661]},

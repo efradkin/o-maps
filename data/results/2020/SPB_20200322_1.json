@@ -5,7 +5,7 @@
 "date":"2020-03-22",
 "name":"Кубок Белых Ночей, 18 этап",
 "split":[
-{"date":"2020-03-22","race":"200322_split_g","source":"https://o-site.spb.ru/_races/2020BN/200322_split_g.htm","local":"o-site.spb.ru/_races/2020BN/200322_split_g.htm","date_from":"запись","sha256":"f550ec2798b738ff","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 18 этап. классика, 18.03.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-03-22","race":"200322_split_g","source":"https://o-site.spb.ru/_races/2020BN/200322_split_g.htm","local":"o-site.spb.ru/_races/2020BN/200322_split_g.htm","date_from":"запись","sha256":"f550ec2798b738ff","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 18 этап. классика, 18.03.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"ЖА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,52,100],"results":[
 {"last":"ЗАСИМОВСКАЯ","first":"КСЕНИЯ","team":"БАЛТИЙСКИЙ БЕРЕГ-Ф","bib":"138","status":"OK","place":1,"time":4178,"splits":[141,285,682,739,897,1149,1198,2093,2257,2523,2734,3034,3286,3400,3604,3918,4050,4117,4156]},
@@ -99,7 +99,7 @@
 {"last":"ПОКУДИНА","first":"ВЕРОНИКА","team":"О-СЕСТРОРЕЦК","bib":"256","status":"MP","splits":[null,440,879,1231,1498,1769,2016,2247,2623,2672]}
 ]}
 ]},
-{"date":"2020-03-22","race":"200322_split_m","source":"https://o-site.spb.ru/_races/2020BN/200322_split_m.htm","local":"o-site.spb.ru/_races/2020BN/200322_split_m.htm","date_from":"запись","sha256":"89b7c5905c7f9b63","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 18 этап. классика, 18.03.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-03-22","race":"200322_split_m","source":"https://o-site.spb.ru/_races/2020BN/200322_split_m.htm","local":"o-site.spb.ru/_races/2020BN/200322_split_m.htm","date_from":"запись","sha256":"89b7c5905c7f9b63","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 18 этап. классика, 18.03.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,52,100],"results":[
 {"last":"СЕРЕБРЯНИЦКИЙ","first":"КОНСТАНТИН","team":"КУЗЬМОЛОВО","bib":"201","status":"OK","place":1,"time":2445,"splits":[91,197,322,361,448,612,659,1153,1265,1436,1563,1755,1871,1932,2063,2275,2368,2399,2429]},

@@ -5,7 +5,7 @@
 "date":"2020-11-15",
 "name":"Кубок Белых Ночей 2019/20, 7 этап",
 "split":[
-{"date":"2020-11-15","source":"http://o-site.spb.ru/_races/2021BN/201115_split.htm","local":"o-site.spb.ru/_races/2021BN/201115_split.htm","date_from":"запись","sha256":"ac4cb04920607aeb","parser":"sfr","converter":3,"software":"SFR","title":"Кубок БН 7 этап. классика, 15.11.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-11-15","source":"http://o-site.spb.ru/_races/2021BN/201115_split.htm","local":"o-site.spb.ru/_races/2021BN/201115_split.htm","date_from":"запись","sha256":"ac4cb04920607aeb","parser":"sfr","converter":4,"software":"SFR","title":"Кубок БН 7 этап. классика, 15.11.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[32,45,36,50,35,34,43,40,39,38,48,33,46,47,41,49,42,33,44,31,37,100],"results":[
 {"last":"ЦВЕТКОВ","first":"ДМИТРИЙ","team":"БЕЛЫЕ НОЧИ","bib":"1000","status":"OK","place":1,"time":2306,"splits":[128,192,299,429,473,552,649,800,879,1011,1066,1125,1451,1582,1654,1742,1772,1993,2025,2133,2223,2292]},

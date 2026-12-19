@@ -1,0 +1,48 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200921_1",
+"date":"2020-09-21",
+"name":"НАШ ЛЕС осень 2020 Этап 3",
+"res":[
+{"date":"2020-09-21","local":"orgeo.ru/13484/1_2020-09-21.json","date_from":"orgeo","sha256":"c8047d6a3495bddb","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Ж10","results":[
+{"name":"Румянцева Полина","team":"Курсачи","bib":"101","status":"OK","place":1,"time":2421}
+]},
+{"name":"Ж12","results":[
+{"name":"Михайлова АНАСТАСИЯ","team":"Истра 3","bib":"118","status":"OK","place":1,"time":2679},
+{"name":"Чернышова Таисия","team":"СТК \"Слобода\"","bib":"102","status":"OK","place":2,"time":6193},
+{"name":"Давыденко АННА","team":"Истра 3","bib":"117","status":"OK","place":3,"time":9818},
+{"name":"Саютинская СТАНИСЛАВА","team":"Истра 3","bib":"116","status":"OK","place":4,"time":9844}
+]},
+{"name":"Ж14","results":[
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"103","status":"OK","place":1,"time":2645},
+{"name":"Чернышова Полина","team":"СТК \"Слобода\"","bib":"105","status":"OK","place":2,"time":6167},
+{"name":"Молчанова Анна","team":"СТК \"Слобода\" Павловская СОШ","bib":"104","status":"OK","place":3,"time":6203}
+]},
+{"name":"Ж16","results":[
+{"name":"Лемягова Диана","team":"СТК \"Слобода\" Павловская СОШ","bib":"106","status":"OK","place":1,"time":5038}
+]},
+{"name":"Ж18","results":[
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК г.о.Истра","bib":"107","status":"OK","place":1,"time":3635}
+]},
+{"name":"Ж21","results":[
+{"name":"Румянцева Ольга","team":"Курсачи","bib":"108","status":"OK","place":1,"time":3149}
+]},
+{"name":"М14","results":[
+{"name":"Чернявский Дмитрий","team":"Октябрьская СОШ","bib":"112","status":"OK","place":1,"time":2427},
+{"name":"Тарасов Василий","team":"Октябрьская СОШ","bib":"111","status":"OK","place":2,"time":2718},
+{"name":"Бондаренко Дмитрий","team":"Октябрьская СОШ","bib":"109","status":"OK","place":3,"time":2732},
+{"name":"Шлапак Егор","team":"Октябрьская СОШ","bib":"113","status":"OK","place":4,"time":2754},
+{"name":"Кузнецов Егор","team":"СТК \"Слобода\" Павловская СОШ","bib":"110","status":"OK","place":5,"time":3477}
+]},
+{"name":"М16","results":[
+{"name":"Тельбух Иван","team":"СТК \"Слобода\" Павловская СОШ","bib":"114","status":"OK","place":1,"time":2341}
+]},
+{"name":"М35","results":[
+{"name":"Гришин Сергей","team":"Курсачи","bib":"115","status":"OK","place":1,"time":3662}
+]}
+]}
+]
+}

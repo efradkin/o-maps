@@ -5,7 +5,7 @@
 "date":"2020-08-29",
 "name":"History Race",
 "split":[
-{"date":"2020-08-29","source":"https://o-site.spb.ru/_races/200829/200829_split.htm","local":"o-site.spb.ru/_races/200829/200829_split.htm","date_from":"запись","sha256":"70bf9ff0a063de79","parser":"sfr","converter":3,"software":"SFR","title":"History Race 2020. Sakkijarvi, 29.08.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-08-29","source":"https://o-site.spb.ru/_races/200829/200829_split.htm","local":"o-site.spb.ru/_races/200829/200829_split.htm","date_from":"запись","sha256":"70bf9ff0a063de79","parser":"sfr","converter":4,"software":"SFR","title":"History Race 2020. Sakkijarvi, 29.08.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"SHORT ММ","results":[
 {"last":"Гусев И","first":"Земляков А","team":"O-site","bib":"8","status":"OK","place":1,"time":21405,"punches":[[32,585],[45,1428],[80,1672],[28,2123],[10,2527],[90,2921],[24,3083],[49,3175],[56,3445],[36,4325],[61,4818],[51,5421],[22,5605],[12,5958],[25,6600],[71,6770],[43,7970],[18,8425],[31,8642],[50,9116],[15,10538],[101,11296],[26,12466],[44,12881],[37,13738],[19,14694],[55,16003],[48,16384],[62,17700],[40,18160],[16,18742],[29,18874],[41,20036],[20,19964],[11,20896]],"invalid":"накопленные времена убывают"},
@@ -120,7 +120,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-08-29","source":"https://o-site.spb.ru/_races/200829/200829_res.htm","local":"o-site.spb.ru/_races/200829/200829_res.htm","date_from":"запись","sha256":"a5d6b9c04be5078b","parser":"sfr","converter":3,"software":"SFR","title":"History Race 2020. Sakkijarvi, 29.08.2020. Протокол результатов.",
+{"date":"2020-08-29","source":"https://o-site.spb.ru/_races/200829/200829_res.htm","local":"o-site.spb.ru/_races/200829/200829_res.htm","date_from":"запись","sha256":"a5d6b9c04be5078b","parser":"sfr","converter":4,"software":"SFR","title":"History Race 2020. Sakkijarvi, 29.08.2020. Протокол результатов.",
 "classes":[
 {"name":"SHORT ММ","results":[
 {"last":"Гусев И","first":"Земляков А","team":"O-site","bib":"8","status":"OK","place":1,"time":21405},

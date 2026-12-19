@@ -5,7 +5,7 @@
 "date":"2020-01-26",
 "name":"Тренировка в Орехово",
 "split":[
-{"date":"2020-01-26","race":"200126_ZNsplit","source":"https://o-site.spb.ru/_races/200126_t/200126_ZNsplit.htm","local":"o-site.spb.ru/_races/200126_t/200126_ZNsplit.htm","date_from":"запись","sha256":"0cec15241a0a0d32","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка в Орехово. МАРКИР, 23:44:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Дистанция 1 Дистанция 2 Дистанция 1",
+{"date":"2020-01-26","race":"200126_ZNsplit","source":"https://o-site.spb.ru/_races/200126_t/200126_ZNsplit.htm","local":"o-site.spb.ru/_races/200126_t/200126_ZNsplit.htm","date_from":"запись","sha256":"0cec15241a0a0d32","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка в Орехово. МАРКИР, 23:44:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru Дистанция 1 Дистанция 2 Дистанция 1",
 "classes":[
 {"name":"Дистанция 1","controls":[31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,50],"results":[
 {"last":"БЕЛОВ","first":"СЕРГЕЙ","team":"Лично","bib":"1349","status":"OK","place":1,"time":2650,"splits":[135,213,328,608,723,989,1093,1271,1442,1639,1815,1887,2014,2135,2420,2527,2632]},
@@ -86,7 +86,7 @@
 {"last":"ЦАРЕНКОВА","first":"АНАСТАСИЯ","year":1984,"team":"Лично","bib":"1504","status":"MP","splits":[0,0,0,0,null,null,null,992]}
 ]}
 ]},
-{"date":"2020-01-26","race":"200126_split","source":"https://o-site.spb.ru/_races/200126_t/200126_split.htm","local":"o-site.spb.ru/_races/200126_t/200126_split.htm","date_from":"запись","sha256":"f833d3e7d051e6eb","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка в Орехово. МАРКИР, 23:44:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА",
+{"date":"2020-01-26","race":"200126_split","source":"https://o-site.spb.ru/_races/200126_t/200126_split.htm","local":"o-site.spb.ru/_races/200126_t/200126_split.htm","date_from":"запись","sha256":"f833d3e7d051e6eb","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка в Орехово. МАРКИР, 23:44:21 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС МD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[131,32,133,134,35,136,37,38,139,140,141,142,143,145,146,47,148],"results":[
 {"last":"ПОЛЯКОВ","first":"ДМИТРИЙ","year":1994,"team":"СДЮСШОР №2 NORD WEST","bib":"328","rank":"мс","status":"OK","place":1,"time":2140,"splits":[113,213,291,386,529,625,746,855,1030,1213,1353,1503,1627,1757,1827,1896,2025]},

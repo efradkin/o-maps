@@ -1,0 +1,21 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200113_1",
+"date":"2020-01-13",
+"name":"Тренировки НАШ ЛЕС",
+"res":[
+{"date":"2020-01-13","local":"orgeo.ru/11683/1_2020-01-13.json","date_from":"orgeo","sha256":"e8358a7d0b47d6ac","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"ЕДИНАЯ ГРУППА","results":[
+{"name":"Ляхов Андрей","team":"Истринский р-н, лично","bib":"5","status":"OK","place":1,"time":1418},
+{"name":"Кононова Ева","team":"Истра 3","bib":"3","status":"OK","place":2,"time":2025},
+{"name":"Сёмченко Анастасия","team":"Истра 3","bib":"6","status":"OK","place":3,"time":2248},
+{"name":"Дроган Влад","team":"Истра 3","bib":"9","status":"OK","place":4,"time":2525},
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"4","status":"OK","place":5,"time":3219},
+{"name":"Сухова Даша","bib":"7","status":"OK","place":6,"time":7017},
+{"name":"Постникова Маша","team":"Истра 3","bib":"8","status":"OK","place":7,"time":7321}
+]}
+]}
+]
+}

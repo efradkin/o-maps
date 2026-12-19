@@ -5,7 +5,7 @@
 "date":"2020-09-06",
 "name":"Индивидуальная тренировка Белых Ночей",
 "split":[
-{"date":"2020-09-06","source":"https://o-site.spb.ru/_races/200906/200906_split.htm","local":"o-site.spb.ru/_races/200906/200906_split.htm","date_from":"запись","sha256":"1927dcfefd8bc083","parser":"sfr","converter":3,"software":"SFR","title":"Индивидуальная тренировка Белых Ночей. классика, 13:08:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2020-09-06","source":"https://o-site.spb.ru/_races/200906/200906_split.htm","local":"o-site.spb.ru/_races/200906/200906_split.htm","date_from":"запись","sha256":"1927dcfefd8bc083","parser":"sfr","converter":4,"software":"SFR","title":"Индивидуальная тренировка Белых Ночей. классика, 13:08:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","controls":[31,45,34,35,47,46,38,37,39,40,48,42,43,44,49,50,51,52,53,54,41,100],"results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"275","status":"OK","place":1,"time":2962,"splits":[71,161,325,396,722,826,879,1052,1208,1301,1577,1716,1874,1938,2178,2277,2351,2476,2591,2786,2881,2955]},
@@ -187,7 +187,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-09-06","source":"https://o-site.spb.ru/_races/200906/200906_res.htm","local":"o-site.spb.ru/_races/200906/200906_res.htm","date_from":"запись","sha256":"52baf0a989d9f67e","parser":"sfr","converter":3,"software":"SFR","title":"Индивидуальная тренировка Белых Ночей. классика, 13:08:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
+{"date":"2020-09-06","source":"https://o-site.spb.ru/_races/200906/200906_res.htm","local":"o-site.spb.ru/_races/200906/200906_res.htm","date_from":"запись","sha256":"52baf0a989d9f67e","parser":"sfr","converter":4,"software":"SFR","title":"Индивидуальная тренировка Белых Ночей. классика, 13:08:29 SFR event centre. Copyright (C) Sportservice Ltd. www.sportsystem.ru МА МВ МС MD ЖА ЖВ ЖС ЖD МА",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"ИГОРЬ","bib":"275","status":"OK","place":1,"time":2962},

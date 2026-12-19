@@ -1,0 +1,26 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200203_1",
+"date":"2020-02-03",
+"name":"Тренировки НАШ ЛЕС 03.02.2020",
+"res":[
+{"date":"2020-02-03","local":"orgeo.ru/11889/1_2020-02-03.json","date_from":"orgeo","sha256":"e6b6e8fc65ea2da3","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"Д1","results":[
+{"name":"Ляхов Андрей","team":"Истринский р-н, лично","bib":"2","status":"OK","place":1,"time":2144},
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК, г.о.Истра","bib":"3","status":"OK","place":2,"time":2809},
+{"name":"Осяйкин Алексей","team":"Истринский р-н, лично","bib":"4","status":"OK","place":3,"time":3102},
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"10","status":"OK","place":4,"time":3202},
+{"name":"Чернявский Дмитрий","team":"Истринский р-н, лично","bib":"11","status":"OK","place":5,"time":3456},
+{"name":"Сёмченко Анастасия","team":"Истра 3","bib":"5","status":"OK","place":6,"time":3603}
+]},
+{"name":"Д2","results":[
+{"name":"Додихудоева Диля","team":"Истра 3","bib":"7","status":"OK","place":1,"time":3398},
+{"name":"Кадышев Рустам","team":"Истра 3","bib":"8","status":"OK","place":2,"time":3489},
+{"name":"Михайлова Анастасия","team":"Истра 3","bib":"9","status":"OK","place":3,"time":3837},
+{"name":"Габатюк Дарья","team":"Истра 3","bib":"6","status":"OK","place":4,"time":3988}
+]}
+]}
+]
+}

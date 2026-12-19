@@ -5,7 +5,7 @@
 "date":"2020-10-24",
 "name":"ЧиП СПб, эстафета",
 "split":[
-{"date":"2020-10-24","source":"https://o-site.spb.ru/_races/201024_relay/split.htm","local":"o-site.spb.ru/_races/201024_relay/split.htm","date_from":"запись","sha256":"dba7f2d693fb34c5","parser":"sfr","converter":3,"software":"SFR","title":"ЧиП СПб - эстафета. Дюны, 24.10.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-10-24","source":"https://o-site.spb.ru/_races/201024_relay/split.htm","local":"o-site.spb.ru/_races/201024_relay/split.htm","date_from":"запись","sha256":"dba7f2d693fb34c5","parser":"sfr","converter":4,"software":"SFR","title":"ЧиП СПб - эстафета. Дюны, 24.10.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М21","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"Северный ветер СДЮСШОР2","bib":"1.3","status":"OK","place":1,"time":1479,"punches":[[33,207],[34,230],[64,350],[35,381],[37,450],[46,543],[41,620],[44,722],[52,781],[54,805],[53,874],[45,922],[40,941],[36,1028],[47,1102],[50,1164],[61,1217],[58,1313],[60,1341],[63,1437],[100,1462]]},

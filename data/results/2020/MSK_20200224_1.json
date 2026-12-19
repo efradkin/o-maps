@@ -1,0 +1,21 @@
+{
+"format":"o-maps-results",
+"version":3,
+"event":"MSK_20200224_1",
+"date":"2020-02-24",
+"name":"Тренировки НАШ ЛЕС 24.02.2020",
+"res":[
+{"date":"2020-02-24","local":"orgeo.ru/12202/1_2020-02-24.json","date_from":"orgeo","sha256":"fe3da02b67e7b62c","parser":"orgeo","converter":3,"software":"Orgeo",
+"classes":[
+{"name":"МИНИРОГЕЙН","results":[
+{"name":"Кононова Ева","team":"Истра 3","bib":"4","status":"OK","place":1,"time":1708},
+{"name":"Ляхов Андрей","team":"Истринский р-н, лично","bib":"6","status":"OK","place":2,"time":1860},
+{"name":"Громыко Анастасия","team":"Москва ЮЗАО, лично","bib":"2","status":"OK","place":3,"time":1867},
+{"name":"Громыко Ольга","team":"Москва ЮЗАО, лично","bib":"3","status":"OK","place":4,"time":2315},
+{"name":"Кружилина Дарья","team":"Истра 3","bib":"5","status":"OK","place":5,"time":2468},
+{"name":"Огрызкова Анастасия","team":"ЦДЮТК, г.о.Истра","bib":"7","status":"OK","place":6,"time":2470},
+{"name":"Беззубов Даниил","team":"Истра 3","bib":"1","status":"OK","place":7,"time":2525}
+]}
+]}
+]
+}

@@ -5,7 +5,7 @@
 "date":"2020-10-17",
 "name":"Индивидуальная тренировка Weekly Orient",
 "split":[
-{"date":"2020-10-17","source":"https://o-site.spb.ru/_races/2020_WO/201017_split.htm","local":"o-site.spb.ru/_races/2020_WO/201017_split.htm","date_from":"запись","sha256":"8e69a18ea7a754a2","parser":"sfr","converter":3,"software":"SFR","title":"weekly orient. тренировка, 17.10.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-10-17","source":"https://o-site.spb.ru/_races/2020_WO/201017_split.htm","local":"o-site.spb.ru/_races/2020_WO/201017_split.htm","date_from":"запись","sha256":"8e69a18ea7a754a2","parser":"sfr","converter":4,"software":"SFR","title":"weekly orient. тренировка, 17.10.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,32,34,35,36,37,38,39,40,41,42,43,44,45,54,55,46,47,48,49],"results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ","bib":"156","status":"OK","place":1,"time":2552,"splits":[109,260,366,489,579,714,898,1018,1116,1511,1574,1681,1729,1820,1919,1988,2158,2313,2415,2537]},
@@ -80,7 +80,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-10-17","source":"https://o-site.spb.ru/_races/2020_WO/201017_res.htm","local":"o-site.spb.ru/_races/2020_WO/201017_res.htm","date_from":"запись","sha256":"3a4ea989e97212fe","parser":"sfr","converter":3,"software":"SFR","title":"weekly orient. тренировка, 17.10.2020. Протокол результатов.",
+{"date":"2020-10-17","source":"https://o-site.spb.ru/_races/2020_WO/201017_res.htm","local":"o-site.spb.ru/_races/2020_WO/201017_res.htm","date_from":"запись","sha256":"3a4ea989e97212fe","parser":"sfr","converter":4,"software":"SFR","title":"weekly orient. тренировка, 17.10.2020. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ЦВЕТКОВ","first":"ИГОРЬ","team":"БЕЛЫЕ НОЧИ","bib":"156","status":"OK","place":1,"time":2552},

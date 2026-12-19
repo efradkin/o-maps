@@ -5,7 +5,7 @@
 "date":"2020-12-13",
 "name":"Индивидуальная тренировка Блиц-Рогейн",
 "split":[
-{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213/201213_split.htm","local":"o-site.spb.ru/_races/201213/201213_split.htm","date_from":"запись","sha256":"cabeb480d6e065bb","parser":"sfr","converter":3,"software":"SFR","title":"БЛИЦ-РОГЕЙН. , 13.12.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213/201213_split.htm","local":"o-site.spb.ru/_races/201213/201213_split.htm","date_from":"запись","sha256":"cabeb480d6e065bb","parser":"sfr","converter":4,"software":"SFR","title":"БЛИЦ-РОГЕЙН. , 13.12.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"М12","results":[
 {"last":"МАРАНЬЯ ЛЕМУС","first":"ДМИТРИЙ","team":"Ижора ДТДиМ Колпино","bib":"137","status":"OK","place":1,"time":2592,"punches":[[52,116],[72,273],[51,375],[41,565],[25,746],[55,1003],[34,1158],[53,1595],[46,1867],[60,2136],[35,2316],[37,2400],[100,2587]]},
@@ -158,7 +158,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213/201213_res.htm","local":"o-site.spb.ru/_races/201213/201213_res.htm","date_from":"запись","sha256":"d6c903150caa30b9","parser":"sfr","converter":3,"software":"SFR","title":"БЛИЦ-РОГЕЙН. , 13.12.2020. Протокол результатов.",
+{"date":"2020-12-13","source":"https://o-site.spb.ru/_races/201213/201213_res.htm","local":"o-site.spb.ru/_races/201213/201213_res.htm","date_from":"запись","sha256":"d6c903150caa30b9","parser":"sfr","converter":4,"software":"SFR","title":"БЛИЦ-РОГЕЙН. , 13.12.2020. Протокол результатов.",
 "classes":[
 {"name":"М12","results":[
 {"last":"МАРАНЬЯ ЛЕМУС","first":"ДМИТРИЙ","year":2008,"team":"Ижора ДТДиМ Колпино","bib":"137","status":"OK","place":1,"time":2592},

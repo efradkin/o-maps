@@ -5,7 +5,7 @@
 "date":"2020-11-21",
 "name":"Индивидуальная тренировка Перспектива - 3",
 "split":[
-{"date":"2020-11-21","source":"https://o-site.spb.ru/_races/201121/201121_split.htm","local":"o-site.spb.ru/_races/201121/201121_split.htm","date_from":"запись","sha256":"3443c8f9666f8b03","parser":"sfr","converter":3,"software":"SFR","title":"Индивидуальная тренировка Перспектива. ЗН, 21.11.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-11-21","source":"https://o-site.spb.ru/_races/201121/201121_split.htm","local":"o-site.spb.ru/_races/201121/201121_split.htm","date_from":"запись","sha256":"3443c8f9666f8b03","parser":"sfr","converter":4,"software":"SFR","title":"Индивидуальная тренировка Перспектива. ЗН, 21.11.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,42,32,36,35,34,33,46,37,38,39,40,44,41,47,43,45],"results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"ЛИЧНО_Северный Ветер INOV-8","bib":"302","status":"OK","place":1,"time":2904,"splits":[128,269,414,651,832,923,1029,1232,1354,1398,1670,1968,2134,2439,2637,2708,2810]},
@@ -259,7 +259,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-11-21","source":"https://o-site.spb.ru/_races/201121/201121_res.htm","local":"o-site.spb.ru/_races/201121/201121_res.htm","date_from":"запись","sha256":"2fce45d15082d33a","parser":"sfr","converter":3,"software":"SFR","title":"Индивидуальная тренировка Перспектива. ЗН, 21.11.2020. Протокол результатов.",
+{"date":"2020-11-21","source":"https://o-site.spb.ru/_races/201121/201121_res.htm","local":"o-site.spb.ru/_races/201121/201121_res.htm","date_from":"запись","sha256":"2fce45d15082d33a","parser":"sfr","converter":4,"software":"SFR","title":"Индивидуальная тренировка Перспектива. ЗН, 21.11.2020. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ПОПОВ","first":"АРТЕМ","team":"ЛИЧНО_Северный Ветер INOV-8","bib":"302","status":"OK","place":1,"time":2904},

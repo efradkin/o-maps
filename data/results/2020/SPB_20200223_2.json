@@ -5,7 +5,7 @@
 "date":"2020-02-23",
 "name":"Тренировка в Яппиля",
 "split":[
-{"date":"2020-02-23","source":"https://o-site.spb.ru/_races/200223/200223_split.htm","local":"o-site.spb.ru/_races/200223/200223_split.htm","date_from":"запись","sha256":"c1dab6be5a5263b0","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка а ЯППИЛЯ. Кросс-классика, 23.02.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-02-23","source":"https://o-site.spb.ru/_races/200223/200223_split.htm","local":"o-site.spb.ru/_races/200223/200223_split.htm","date_from":"запись","sha256":"c1dab6be5a5263b0","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка а ЯППИЛЯ. Кросс-классика, 23.02.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"А","controls":[31,32,33,49,35,34,50,37,39,40,41,42,44,47,48,45,46],"results":[
 {"last":"ЛЯШКОВ","first":"ЕФИМ","team":"Лично","bib":"270","status":"OK","place":1,"time":2733,"splits":[187,477,716,805,956,1050,1230,1374,1689,1811,1861,1948,2148,2251,2515,2586,2702]},
@@ -227,7 +227,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-02-23","source":"https://o-site.spb.ru/_races/200223/200223_res.htm","local":"o-site.spb.ru/_races/200223/200223_res.htm","date_from":"запись","sha256":"f111ddffaa59a4b7","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка а ЯППИЛЯ. Кросс-классика, 23.02.2020. Протокол результатов.",
+{"date":"2020-02-23","source":"https://o-site.spb.ru/_races/200223/200223_res.htm","local":"o-site.spb.ru/_races/200223/200223_res.htm","date_from":"запись","sha256":"f111ddffaa59a4b7","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка а ЯППИЛЯ. Кросс-классика, 23.02.2020. Протокол результатов.",
 "classes":[
 {"name":"А","results":[
 {"last":"ЛЯШКОВ","first":"ЕФИМ","year":1995,"team":"Лично","bib":"270","status":"OK","place":1,"time":2733},

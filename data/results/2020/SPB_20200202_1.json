@@ -5,7 +5,7 @@
 "date":"2020-02-02",
 "name":"Официальная тренировка СФСО СПб",
 "split":[
-{"date":"2020-02-02","source":"https://o-site.spb.ru/_races/200202/200202_split.htm","local":"o-site.spb.ru/_races/200202/200202_split.htm","date_from":"запись","sha256":"84e156fb5ddb0e1b","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка в Орехово. Маркир вариант Г, 02.02.2020. Протокол результатов (промежуточные времена).",
+{"date":"2020-02-02","source":"https://o-site.spb.ru/_races/200202/200202_split.htm","local":"o-site.spb.ru/_races/200202/200202_split.htm","date_from":"запись","sha256":"84e156fb5ddb0e1b","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка в Орехово. Маркир вариант Г, 02.02.2020. Протокол результатов (промежуточные времена).",
 "classes":[
 {"name":"МА","controls":[31,36,39,40,44,47,51,53,56,58,62,66,67,71,74,77,79],"results":[
 {"last":"ТВОРОГОВ","first":"МАКСИМ","year":2000,"team":"ВИФК","bib":"183","status":"OK","place":1,"time":2581,"penalty":1,"splits":[77,212,347,529,583,846,993,1142,null,1349,1472,1707,1928,2118,2296,2378,2457]},
@@ -304,7 +304,7 @@
 ]}
 ],
 "res":[
-{"date":"2020-02-02","source":"https://o-site.spb.ru/_races/200202/200202_rez.htm","local":"o-site.spb.ru/_races/200202/200202_rez.htm","date_from":"запись","sha256":"a9fc6ec659995907","parser":"sfr","converter":3,"software":"SFR","title":"Тренировка в Орехово. Маркир вариант Г, 02.02.2020. Протокол результатов.",
+{"date":"2020-02-02","source":"https://o-site.spb.ru/_races/200202/200202_rez.htm","local":"o-site.spb.ru/_races/200202/200202_rez.htm","date_from":"запись","sha256":"a9fc6ec659995907","parser":"sfr","converter":4,"software":"SFR","title":"Тренировка в Орехово. Маркир вариант Г, 02.02.2020. Протокол результатов.",
 "classes":[
 {"name":"МА","results":[
 {"last":"ТВОРОГОВ","first":"МАКСИМ","year":2000,"team":"ВИФК","bib":"183","status":"OK","place":1,"time":2581,"penalty":1},
