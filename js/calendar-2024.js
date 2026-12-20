@@ -34,14 +34,20 @@ let events2024 = [
         res: [
             'https://o-site.spb.ru/_races/240108_RS/240107_of_res.pdf',
             'https://o-site.spb.ru/_races/240108_RS/240108_of_res.pdf',
-            'https://o-site.spb.ru/_races/240108_RS/summ_RS.htm'
+            'https://o-site.spb.ru/_races/240108_RS/summ_RS.htm',
+            'https://sportident.online/ol_new/?id=1560'
         ],
-        split: ['https://o-site.spb.ru/_races/240108_RS/07_01_split_RS.htm', 'https://o-site.spb.ru/_races/240108_RS/08_01_split_RS.htm'],
+        split: [
+            'https://o-site.spb.ru/_races/240108_RS/07_01_split_RS.htm',
+            'https://o-site.spb.ru/_races/240108_RS/08_01_split_RS.htm',
+            'https://sportident.online/ol_new/?id=1562'
+        ],
         starters: {'2024-01-07': 218, '2024-01-08': 237},
         finishers: {'2024-01-07': 209, '2024-01-08': 224},
         info: 'Традиционные Рождественские старты от клуба Норд Вест',
         owner: 'NW',
         o_site: '240108_RS',
+        reg: 'https://sportident.online/entry/?id=6013',
         bulletin: 'https://o-site.spb.ru/_races/240108_RS/info2_rozhd_start2024.pdf',
         reskeep: [637, 638],
         map: 'tsvelodubovo_winter_2003',
@@ -893,12 +899,8 @@ let events2024 = [
         name: 'Чемпионат и первенство Санкт-Петербурга, велокросс-классика',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: [
-            'http://sportident.online/ol/?id=1746',
-            'https://o-site.spb.ru/_races/240428/240428_resof.pdf',
-            'https://o-site.spb.ru/_races/240428/0428_result_velo_classic.htm'
-        ],
-        split: 'https://o-site.spb.ru/_races/240428/0428_split_velo_classic.htm',
+        res: ['https://o-site.spb.ru/_races/240428/240428_resof.pdf', 'https://o-site.spb.ru/_races/240428/0428_result_velo_classic.htm'],
+        split: ['https://o-site.spb.ru/_races/240428/0428_split_velo_classic.htm', 'http://sportident.online/ol/?id=1746'],
         starters: 130,
         finishers: 128,
         o_site: '240428',
@@ -1486,6 +1488,7 @@ let events2024 = [
         bulletin: 'https://o-site.spb.ru/_races/240526/240526-info-2.pdf',
         coord: [60.386765, 30.456762],
         orgeo: 36008,
+        orgeo_live: true,
         reskeep: [655, 656],
         start: 'SPB_CHAMP',
         map: 'garbolovo_sirkijarvi_2022',
@@ -1710,6 +1713,7 @@ let events2024 = [
         strava: 11661372372,
         start: 'KKP',
         o_site: '240610-16_UTS_KKP',
+        reg: 'https://sportident.online/entry/?id=6162',
         split: [
             'https://o-site.spb.ru/_races/240610-16_UTS_KKP/result_UTS_0610.htm',
             'https://o-site.spb.ru/_races/240610-16_UTS_KKP/result_UTS_0611.htm',
@@ -1755,6 +1759,7 @@ let events2024 = [
         fmt: 'ночная эстафета',
         start: 'KKP',
         o_site: '240615-20_KKP',
+        reg: 'https://sportident.online/entry/?id=6059',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
         map: ['kkp_obkhodnoe_2024_06_15', 'kkp_novinskoe_2024_06_15'],
         o_gps: {
@@ -1765,7 +1770,10 @@ let events2024 = [
             'М': 19767,
             'Open 5': 19835,
         },
-        video: 'https://vkvideo.ru/video-93257360_456239235'
+        video: 'https://vkvideo.ru/video-93257360_456239235',
+        res: 'https://sportident.online/ol_new/?id=1829',
+        starters: 301,
+        finishers: 290
     },
     {
         id: 'SPB_20240616_2',
@@ -1775,7 +1783,11 @@ let events2024 = [
         fmt: 'детская эстафета',
         start: 'KKP',
         o_site: '240615-20_KKP',
+        reg: 'https://sportident.online/entry/?id=6060',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
+        split: 'https://sportident.online/ol_new/?id=1830',
+        starters: 370,
+        finishers: 360,
         map: ['kkp_obkhodnoe_2024_06_15', 'kkp_novinskoe_2024_06_15', 'kkp_obkhodnoe_2024_06_16'],
         o_gps: 19768,
         video: ['https://www.youtube.com/watch?v=AvwPOqkj22k','https://vkvideo.ru/video-93257360_456239236']
@@ -2159,17 +2171,23 @@ let events2024 = [
         place: 'Выборг',
         name: 'Выборгская Тройка',
         start: 'VYBORGSKY_TROIKA',
-        res: 'https://o-site.spb.ru/_races/240817-18_VTR/VTR_summ_3.htm',
+        res: [
+            'https://o-site.spb.ru/_races/240817-18_VTR/VTR_summ_3.htm',
+            'https://sportident.online/ol_new/?id=1868',
+            'https://sportident.online/ol_new/?id=1871'
+        ],
         split: [
             'https://o-site.spb.ru/_races/240817-18_VTR/VTR_split_1.htm',
             'https://o-site.spb.ru/_races/240817-18_VTR/VTR_split_2.htm',
-            'https://o-site.spb.ru/_races/240817-18_VTR/VTR_split_3.htm'
+            'https://o-site.spb.ru/_races/240817-18_VTR/VTR_split_3.htm',
+            'https://sportident.online/ol_new/?id=1866'
         ],
-        starters: 0,
-        finishers: 0,
+        starters: {'2024-08-17': 138, '2024-08-18': 325},
+        finishers: {'2024-08-17': 113, '2024-08-18': 294},
         info: 'Соревнования пройдут в традиционном формате: 1 старт - Cб 17.08 ДЕНЬ 2 старт - Сб 17.08 НОЧЬ 3 старт - Вс 18.08 ДЕНЬ Ночной старт проводится в группах MЖ16-MЖ55. Спортсмены MЖ60 могут участвовать в ночном старте, но при подведении итогов он не учитывается.',
         owner: ['VYBORG','NW'],
         o_site: '240817-18_VTR',
+        reg: 'https://sportident.online/entry/?id=6286',
         bulletin: 'https://o-site.spb.ru/_races/240817-18_VTR/Info%20VTR-2024.pdf',
         o_gps: 20249
     },
@@ -2742,7 +2760,7 @@ let events2024 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, велокросс-эстафета 2 человека',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: 'https://o-site.spb.ru/_races/241005_velo/241005_ofrez.pdf',
+        res: ['https://o-site.spb.ru/_races/241005_velo/241005_ofrez.pdf', 'https://sportident.online/ol_new/?id=1950'],
         split: 'https://o-site.spb.ru/_races/241005_velo/241005_split.htm',
         starters: 162,
         finishers: 151,
@@ -2806,7 +2824,9 @@ let events2024 = [
         coord: [59.441673, 32.011719],
         orgeo: 38178,
         orgeo_live: true,
-        endReg: '2024-10-04 13:00'
+        endReg: '2024-10-04 13:00',
+        starters: 73,
+        finishers: 59
     },
     {
         id: 'SPB_20241006_1',
@@ -2816,7 +2836,10 @@ let events2024 = [
         coord: [59.828262, 30.568319],
         name: 'Соревнования по спортивному ориентированию «Нева-трейл»',
         orgeo: 38192,
+        orgeo_live: true,
         endReg: '2024-10-03 23:00',
+        starters: 144,
+        finishers: 116,
         o_site: '241006nt',
         map: 'nevsky_2024'
     },
@@ -3458,7 +3481,10 @@ let events2024 = [
         place: 'Ювента',
         fmt: 'эстафета 4, классика, спринт',
         coord: [59.885307, 29.08267],
-        orgeo: 35163
+        starters: 311,
+        finishers: 256,
+        orgeo: 35163,
+        orgeo_live: true
     },
     {
         id: 'SPB_20241203_1',

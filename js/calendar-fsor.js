@@ -11382,6 +11382,8 @@ let fsorEvents = [
             'https://rufso.ru/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-33/',
             'https://ms.r52.ru/2021/07/18/%d1%87%d0%b5%d0%bc%d0%bf%d0%b8%d0%be%d0%bd%d0%b0%d1%82-%d1%80%d0%be%d1%81%d1%81%d0%b8%d0%b8-%d0%bf%d0%be%d0%bb-%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d0%bc%d1%83-%d0%be%d1%80%d0%b8/'
         ],
+        orgeo: 17373,
+        orgeo_live: true,
         res: ['https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/', 'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'],
         fmt: 'выбор, лонг, общий старт, эстафета 2х',
         coord: [53.34861, 83.77639],
@@ -11393,7 +11395,8 @@ let fsorEvents = [
             '17-Ж': 10516,
             '18-М': 10537,
             '18-Ж': 10538
-        }
+        },
+        endReg: '2021-07-11 20:00'
     },
     {
         id: 'MAJOR_20210716_2',
@@ -13709,6 +13712,8 @@ let fsorEvents = [
         orgeo: 28751,
         orgeo_live: true,
         bulletin: 'https://o-site.spb.ru/_races/230511/info_1.pdf',
+        starters: 289,
+        finishers: 279,
         map: 'lembolovo_velo_2023'
     },
     {

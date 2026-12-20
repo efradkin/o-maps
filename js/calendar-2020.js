@@ -584,6 +584,15 @@ let events2020 = [
         endReg: '2020-03-31 14:00'
     },
     {
+        id: 'SPB_20200410_5',
+        date: '2020-04-10',
+        name: 'Тренировочный полигон. Изумрудное оз',
+        place: 'Токсово, Изумрудное оз',
+        coord: [60.146965, 30.486351],
+        orgeo: 12550,
+        endReg: '2020-03-31 14:00'
+    },
+    {
         id: 'SPB_20200411_1',
         date: '2020-04-11',
         name: 'Онлайн-старт по трейл-ориентированию',
@@ -2061,12 +2070,8 @@ let events2020 = [
         start: 'SPB_CHAMP',
         type: 'VELO',
         o_reg: 1191,
-        res: [
-            'http://sportident.online/ol/?id=127',
-            'https://o-site.spb.ru/_races/201031_MTBO/20201031_res.htm',
-            'https://o-site.spb.ru/_races/201031_MTBO/prot_velo_klassika1.pdf'
-        ],
-        split: 'https://o-site.spb.ru/_races/201031_MTBO/20201031_spl.htm',
+        res: ['https://o-site.spb.ru/_races/201031_MTBO/20201031_res.htm', 'https://o-site.spb.ru/_races/201031_MTBO/prot_velo_klassika1.pdf'],
+        split: ['https://o-site.spb.ru/_races/201031_MTBO/20201031_spl.htm', 'http://sportident.online/ol/?id=127'],
         starters: 132,
         finishers: 121,
         o_site: '201031_MTBO',

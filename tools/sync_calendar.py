@@ -3429,6 +3429,7 @@ SI_FIRST_YEAR = 2020    # раньше списков по годам на са�
 SI_OL_TYPES = {6, 7, 11}   # значки списка трансляций: ориентирование, другое, туризм (рогейны)
 SI_CACHE = os.path.join(TOOLS, 'sportident_cache.json')
 SI_SCAN_BACK = 300      # без --all/--year просматриваются только столько последних номеров трансляций
+SI_EMPTY_BACK = 60      # пустые трансляции (ещё без групп) перечитываются только среди стольких последних номеров
 SI_WORKERS = 2          # сайт сбрасывает соединения при частых запросах
 SI_ENTRY = re.compile(r'sportident\.online/entry/?\?(?:[^#\s\'"]*?&)?id=(\d+)', re.I)
 SI_OL = re.compile(r'sportident\.online/ol(?:_new)?/?\?(?:[^#\s\'"]*?&)?id=(\d+)', re.I)
@@ -3580,7 +3581,7 @@ def sportident_load(scope, workers, rep):
     top = max([top] + list(need))
     lo = 1 if scope.kind in ('all', 'years') else max(1, top - SI_SCAN_BACK)
     scan = {o for o in range(lo, top + 1)
-            if str(o) not in known or (known[str(o)].get('empty') and o > top - SI_SCAN_BACK)}
+            if str(o) not in known or (known[str(o)].get('empty') and o > top - SI_EMPTY_BACK)}
     scan |= {o for o in need if str(o) not in known or known[str(o)].get('empty')}
     if scan:
         print('sportident: шапок трансляций загрузить %d (номера %d–%d)%s' % (
@@ -5290,6 +5291,7 @@ def step_otime(work, scope, workers, verbose):
 def run_external(cmd, title):
     print('\n== %s ==' % title)
     print('$ ' + ' '.join(cmd[1:]), file=sys.stderr)
+    t0 = time.time()
     env = dict(os.environ, PYTHONUNBUFFERED='1', PYTHONIOENCODING='utf-8')
     p = subprocess.Popen(cmd, stdout=subprocess.PIPE, env=env, text=True, encoding='utf-8', errors='replace')
     for line in p.stdout:
@@ -5297,6 +5299,7 @@ def run_external(cmd, title):
     p.wait()
     if p.returncode:
         print('  ! %s завершился с кодом %d' % (os.path.basename(cmd[1]), p.returncode))
+    print('Время шага: %s' % OG.duration(time.time() - t0))
     return p.returncode
 
 
@@ -5647,9 +5650,13 @@ def main():
             run_external([py, os.path.join(TOOLS, 'import_calendar_malakhit.py'), '--src', work] + scope.args(),
                          'Календарь «Малахита» (import_calendar_malakhit.py)')
         if {'osite', 'orgeo', 'reskeep', 'sportident', 'endreg', 'names'} & set(steps):
+            t1 = time.time()
             step_sites(work, scope, steps, a.workers, a.verbose, os.path.join(src, 'starts.js'))
+            print('Время шага: %s' % OG.duration(time.time() - t1))
         if 'otime' in steps:
+            t1 = time.time()
             step_otime(work, scope, a.workers, a.verbose)
+            print('Время шага: %s' % OG.duration(time.time() - t1))
         if 'results' in steps:
             # --root: хранилище external/results и ссылки './docs/…' — от корня сайта, а не от копии
             cmd = [py, os.path.join(TOOLS, 'sync_results.py'), '--src', work,

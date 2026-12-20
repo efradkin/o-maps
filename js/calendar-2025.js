@@ -53,9 +53,14 @@ let events2025 = [
             'https://o-site.spb.ru/_races/250108_RS/250107_RS_result.htm',
             'https://o-site.spb.ru/_races/250108_RS/250107-08_RS_summ.htm',
             'https://o-site.spb.ru/_races/250108_RS/20250108_of_res.pdf',
-            'https://o-site.spb.ru/_races/250108_RS/250108_RS_result.htm'
+            'https://o-site.spb.ru/_races/250108_RS/250108_RS_result.htm',
+            'https://sportident.online/ol_new/?id=2014'
         ],
-        split: ['https://o-site.spb.ru/_races/250108_RS/250107_RS_split.htm', 'https://o-site.spb.ru/_races/250108_RS/250108_RS_split.htm'],
+        split: [
+            'https://o-site.spb.ru/_races/250108_RS/250107_RS_split.htm',
+            'https://o-site.spb.ru/_races/250108_RS/250108_RS_split.htm',
+            'https://sportident.online/ol_new/?id=2090'
+        ],
         starters: {'2025-01-07': 157, '2025-01-08': 141},
         finishers: {'2025-01-07': 153, '2025-01-08': 127},
         o_gps: {
@@ -289,7 +294,7 @@ let events2025 = [
         o_site: '250215',
         bulletin: 'https://o-site.spb.ru/_races/250215/250215-info3.pdf',
         res: ['https://o-site.spb.ru/_races/250215/250215_res_of.pdf', 'https://o-site.spb.ru/_races/250215/250215_result.htm'],
-        split: 'https://o-site.spb.ru/_races/250215/250215_split.htm',
+        split: ['https://o-site.spb.ru/_races/250215/250215_split.htm', 'https://sportident.online/ol_new/?id=2161'],
         starters: 347,
         finishers: 322,
         o_reg: 1651,
@@ -453,7 +458,9 @@ let events2025 = [
             'https://o-site.spb.ru/_races/250302/250301_res_of.pdf',
             'https://o-site.spb.ru/_races/250302/250301_markir_result.htm',
             'https://o-site.spb.ru/_races/250302/250302-res_of.pdf',
-            'https://o-site.spb.ru/_races/250302/250302_est_result.htm'
+            'https://o-site.spb.ru/_races/250302/250302_est_result.htm',
+            'https://sportident.online/ol_new/?id=2178',
+            'https://sportident.online/ol_new/?id=2183'
         ],
         split: ['https://o-site.spb.ru/_races/250302/250301_markir_split.htm', 'https://o-site.spb.ru/_races/250302/250302_est_split.htm'],
         starters: {'2025-03-01': 344, '2025-03-02': 341},
@@ -1164,9 +1171,14 @@ let events2025 = [
         res: [
             'https://o-site.spb.ru/_races/250503-04_Dmay/250503_result_Dmay.htm',
             'https://o-site.spb.ru/_races/250503-04_Dmay/250503-04_summ_Dmay.htm',
-            'https://o-site.spb.ru/_races/250503-04_Dmay/250504_result_Dmay.htm'
+            'https://o-site.spb.ru/_races/250503-04_Dmay/250504_result_Dmay.htm',
+            'https://sportident.online/ol_new/?id=2259'
         ],
-        split: ['https://o-site.spb.ru/_races/250503-04_Dmay/250503_split_Dmay.htm', 'https://o-site.spb.ru/_races/250503-04_Dmay/250504_split_Dmay.htm'],
+        split: [
+            'https://o-site.spb.ru/_races/250503-04_Dmay/250503_split_Dmay.htm',
+            'https://o-site.spb.ru/_races/250503-04_Dmay/250504_split_Dmay.htm',
+            'https://sportident.online/ol_new/?id=2258'
+        ],
         starters: {'2025-05-03': 72, '2025-05-04': 56},
         finishers: {'2025-05-03': 64, '2025-05-04': 52},
         map: 'michurinskoe_2022',
@@ -1313,7 +1325,7 @@ let events2025 = [
         o_site: '250510_velo',
         bulletin: 'https://o-site.spb.ru/_races/250510_velo/250510_info_2.pdf',
         res: ['https://o-site.spb.ru/_races/250510_velo/250510_resof.pdf', 'https://o-site.spb.ru/_races/250510_velo/250510_velo_result.htm'],
-        split: 'https://o-site.spb.ru/_races/250510_velo/250510_velo_split.htm',
+        split: ['https://o-site.spb.ru/_races/250510_velo/250510_velo_split.htm', 'https://sportident.online/ol_new/?id=2268'],
         starters: 112,
         finishers: 110,
         o_reg: 1691,
@@ -1596,12 +1608,14 @@ let events2025 = [
         res: [
             'https://o-site.spb.ru/_races/250524-25_VTR/250524_of_res.pdf',
             'https://o-site.spb.ru/_races/250524-25_VTR/250524-25_VTR_summ.htm',
-            'https://o-site.spb.ru/_races/250524-25_VTR/250525_of_res.pdf'
+            'https://o-site.spb.ru/_races/250524-25_VTR/250525_of_res.pdf',
+            'https://sportident.online/ol_new/?id=2295'
         ],
         split: [
             'https://o-site.spb.ru/_races/250524-25_VTR/250524_VTR_split_1.htm',
             'https://o-site.spb.ru/_races/250524-25_VTR/250524_VTR_split_2.htm',
-            'https://o-site.spb.ru/_races/250524-25_VTR/250525_VTR_split_3.htm'
+            'https://o-site.spb.ru/_races/250524-25_VTR/250525_VTR_split_3.htm',
+            'https://sportident.online/ol_new/?id=2293'
         ],
         starters: 518,
         finishers: 450,
@@ -1936,8 +1950,9 @@ let events2025 = [
         fmt: 'ночная эстафета',
         coord: [61.036001, 29.083465],
         o_site: '250616-19_KKP',
+        reg: 'https://sportident.online/entry/?id=6419',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
-        split: 'http://sportident.online/ol/?id=2317',
+        split: ['http://sportident.online/ol/?id=2317', 'http://sportident.online/ol/?id=2317&g=25908'],
         starters: 403,
         finishers: 376,
         o_gps: {
@@ -1958,6 +1973,7 @@ let events2025 = [
         fmt: 'детская эстафета',
         coord: [61.036001, 29.083465],
         o_site: '250616-19_KKP',
+        reg: 'https://sportident.online/entry/?id=6418',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
         res: 'http://sportident.online/ol/?id=2318',
         starters: 457,
@@ -2334,7 +2350,7 @@ let events2025 = [
         o_site: '250810',
         bulletin: 'https://o-site.spb.ru/_races/250810/250810_info2.pdf',
         res: ['https://o-site.spb.ru/_races/250810/250810_ofres.pdf', 'https://o-site.spb.ru/_races/250810/20250810_result.htm'],
-        split: 'https://o-site.spb.ru/_races/250810/20250810_split.htm',
+        split: ['https://o-site.spb.ru/_races/250810/20250810_split.htm', 'https://sportident.online/ol_new/?id=2381'],
         starters: 100,
         finishers: 92,
         o_reg: 1691,
@@ -3221,10 +3237,10 @@ let events2025 = [
         fmt: 'ночная эстафета',
         o_site: '251011_50',
         bulletin: 'https://o-site.spb.ru/_races/251011_50/251011_info_50_vyorst_2025.pdf',
-        res: 'https://o-site.spb.ru/_races/251011_50/251011_50V_result.htm',
+        res: ['https://o-site.spb.ru/_races/251011_50/251011_50V_result.htm', 'https://sportident.online/ol_new/?id=2494'],
         split: 'https://o-site.spb.ru/_races/251011_50/251011_50V_split.htm',
-        starters: 211,
-        finishers: 211,
+        starters: 261,
+        finishers: 248,
         reg: 'https://sportident.online/entry/?id=6732',
         o_gps: {
             'М1': 23623,
@@ -3251,10 +3267,10 @@ let events2025 = [
         fmt: 'детская эстафета',
         o_site: '251011_50',
         bulletin: 'https://o-site.spb.ru/_races/251011_50/251011_info_50_vyorst_2025.pdf',
-        res: 'https://o-site.spb.ru/_races/251011_50/251012_5V_result.htm',
+        res: ['https://o-site.spb.ru/_races/251011_50/251012_5V_result.htm', 'https://sportident.online/ol_new/?id=2496'],
         split: ['https://o-site.spb.ru/_races/251011_50/251012_5V_split.htm', 'https://o-site.spb.ru/_races/251011_50/251012_tren_split.htm'],
-        starters: {'2025-10-12': 157, '2025-10-12 251012_5V_split': 166, '2025-10-12 251012_tren_split': 117},
-        finishers: {'2025-10-12': 157, '2025-10-12 251012_5V_split': 157, '2025-10-12 251012_tren_split': 108},
+        starters: {'2025-10-12 251012_5V_split': 166, '2025-10-12 251012_tren_split': 117},
+        finishers: {'2025-10-12 251012_5V_split': 157, '2025-10-12 251012_tren_split': 108},
         reg: 'http://sportident.online/entry/?id=6733',
         photo: [
             'https://byzinaphoto.ru/disk/12-10-2025-50-vyorst-deti-llk1dm',
@@ -3306,7 +3322,7 @@ let events2025 = [
         o_site: '251011_velo',
         bulletin: 'https://o-site.spb.ru/_races/251011_velo/251011_info.pdf',
         res: 'https://o-site.spb.ru/_races/251011_velo/251011_ofrez.pdf',
-        split: 'https://o-site.spb.ru/_races/251011_velo/251011_spl.htm',
+        split: ['https://o-site.spb.ru/_races/251011_velo/251011_spl.htm', 'https://sportident.online/ol_new/?id=2491'],
         starters: 158,
         finishers: 151,
         o_reg: 1701,
@@ -3571,10 +3587,14 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_Kubok_D2Run_4_info1.pdf',
         orgeo: 47228,
         endReg: '2025-10-23 23:55',
-        res: ['https://t.me/dlitelnyy/355', 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_result.htm'],
+        res: [
+            'https://t.me/dlitelnyy/355',
+            'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_result.htm',
+            'https://sportident.online/ol_new/?id=2522'
+        ],
         split: ['https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_tren_split.htm', 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_split.htm'],
-        starters: {'2025-10-25': 137, '2025-10-25 251025_D2run_split': 140, '2025-10-25 251025_D2run_tren_split': 61},
-        finishers: {'2025-10-25': 137, '2025-10-25 251025_D2run_split': 137, '2025-10-25 251025_D2run_tren_split': 58},
+        starters: {'2025-10-25 251025_D2run_split': 140, '2025-10-25 251025_D2run_tren_split': 61},
+        finishers: {'2025-10-25 251025_D2run_split': 137, '2025-10-25 251025_D2run_tren_split': 58},
         video: [
             'https://rutube.ru/video/216997ead3de6a02137df69df57f27b6/',
             'https://www.youtube.com/watch?v=1J4VobkEBK4'

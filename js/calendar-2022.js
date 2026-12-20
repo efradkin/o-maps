@@ -346,6 +346,9 @@ let events2022 = [
         name: 'Первенство г.Кириши - Маркированная трасса',
         place: 'Водоканал, автодром (поляна мотокросса)',
         coord: [59.437054, 31.996506],
+        split: 'https://sportident.online/ol_new/?id=641',
+        starters: 28,
+        finishers: 19,
         orgeo: 15076,
         endReg: '2022-03-11 23:55'
     },
@@ -1485,6 +1488,7 @@ let events2022 = [
         ],
         start: 'KKP',
         o_site: '220606-12',
+        reg: 'https://sportident.online/entry/?id=5194',
         map: ['kkp_paltsevo_2022_06_08','kkp_paltsevo_2022_06_10','kkp_paltsevo_2022_06_12'],
         o_gps: {
             '08-1': 13320,
@@ -1551,6 +1555,7 @@ let events2022 = [
         fmt: 'детская эстафета',
         start: 'KKP',
         o_site: '220613-16_KKP',
+        reg: 'https://sportident.online/entry/?id=5139',
         res: 'http://o-site.spb.ru/_races/220613-16_KKP/220612_Kamenukola_result.htm',
         split: 'http://o-site.spb.ru/_races/220613-16_KKP/220612_Kamenukola_split.htm',
         starters: 215,
@@ -1634,6 +1639,8 @@ let events2022 = [
         orgeo: 21592,
         orgeo_live: true,
         endReg: '2022-06-18 23:55',
+        starters: 195,
+        finishers: 181,
         map: 'snegirevka_2021'
     },
     {
@@ -1732,7 +1739,11 @@ let events2022 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, велокросс - спринт',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: ['https://o-site.spb.ru/_races/220626_mtbo/220626_rez.htm', 'https://o-site.spb.ru/_races/220626_mtbo/220626_of_res.pdf'],
+        res: [
+            'https://o-site.spb.ru/_races/220626_mtbo/220626_rez.htm',
+            'https://o-site.spb.ru/_races/220626_mtbo/220626_of_res.pdf',
+            'https://sportident.online/ol_new/?id=795'
+        ],
         split: 'https://o-site.spb.ru/_races/220626_mtbo/220626_split.htm',
         starters: 81,
         finishers: 74,
@@ -1973,6 +1984,9 @@ let events2022 = [
         place: 'ДНТ Свердловец',
         name: 'МТБО Орехово 4 день',
         type: 'VELO',
+        split: 'https://sportident.online/ol_new/?id=836',
+        starters: 40,
+        finishers: 40,
         o_gps: 13866,
         map: 'sverdlovets_velo_2021'
     },
@@ -2023,7 +2037,11 @@ let events2022 = [
         name: 'Чемпионат и Первенство Санкт-Петербурга, велокросс - классика',
         start: 'SPB_CHAMP',
         type: 'VELO',
-        res: ['https://o-site.spb.ru/_races/210822_MTBO/220821_rez.htm', 'https://o-site.spb.ru/_races/210822_MTBO/220821_prot.pdf'],
+        res: [
+            'https://o-site.spb.ru/_races/210822_MTBO/220821_rez.htm',
+            'https://o-site.spb.ru/_races/210822_MTBO/220821_prot.pdf',
+            'https://sportident.online/ol_new/?id=841'
+        ],
         split: 'https://o-site.spb.ru/_races/210822_MTBO/220821_split.htm',
         starters: 103,
         finishers: 99,
@@ -2038,15 +2056,19 @@ let events2022 = [
         place: 'Выборг',
         name: 'Выборгская Тройка',
         start: 'VYBORGSKY_TROIKA',
-        res: [
+        res: ['https://o-site.spb.ru/_races/220827-28_VTR/220827%20VTR%20sum%203%20start.htm', 'https://o-site.spb.ru/_races/220827-28_VTR/220828_res.rar'],
+        split: [
             'http://sportident.online/ol/?id=854',
-            'https://o-site.spb.ru/_races/220827-28_VTR/220827%20VTR%20sum%203%20start.htm',
-            'https://o-site.spb.ru/_races/220827-28_VTR/220828_res.rar'
+            'https://sportident.online/ol_new/?id=855',
+            'https://sportident.online/ol_new/?id=856'
         ],
+        starters: 85,
+        finishers: 73,
         info: 'Онлайн результаты. Старт 1 - Спринт Онлайн результаты. Старт 2 - Ночной старт Онлайн результаты. Старт 3 - Классика',
         strava: [7709561105,7711144645,7715434631],
         owner: ['VYBORG','NW'],
         o_site: '220827-28_VTR',
+        reg: 'https://sportident.online/entry/?id=5443',
         bulletin: 'https://o-site.spb.ru/_races/220827-28_VTR/220827_VTR_info2.pdf'
     },
     {
@@ -2611,8 +2633,8 @@ let events2022 = [
         orgeo: 23011,
         orgeo_live: true,
         endReg: '2022-10-02 23:55',
-        starters: {'2022-10-07': 551, '2022-10-08': 823, '2022-10-09': 493},
-        finishers: {'2022-10-07': 535, '2022-10-08': 792, '2022-10-09': 441}
+        starters: {'2022-10-07': 551, '2022-10-08': 823, '2022-10-09': 493, '2022-10-09 день 3': 357},
+        finishers: {'2022-10-07': 535, '2022-10-08': 792, '2022-10-09': 441, '2022-10-09 день 3': 312}
     },
     {
         id: 'SPB_20221008_1',
@@ -2779,13 +2801,18 @@ let events2022 = [
         place: 'Цвелодубово, б/о Голубое озеро',
         name: '50 ВЁРСТ',
         fmt: 'ночная эстафета',
-        res: ['http://sportident.online/ol/?id=942', 'https://o-site.spb.ru/_races/221022_50Verst/result_50_Voyrst_2022.pdf'],
-        split: ['https://o-site.spb.ru/_races/221022_50Verst/split_fitnes_50_Voyrst_2022.htm', 'https://o-site.spb.ru/_races/221022_50Verst/split_50_Voyrst_2022.htm'],
-        starters: {'2022-10-22': 2, '2022-10-22 split_50_Voyrst_2022': 100, '2022-10-22 split_fitnes_50_Voyrst_2022': 22},
-        finishers: {'2022-10-22': 0, '2022-10-22 split_50_Voyrst_2022': 98, '2022-10-22 split_fitnes_50_Voyrst_2022': 20},
+        res: 'https://o-site.spb.ru/_races/221022_50Verst/result_50_Voyrst_2022.pdf',
+        split: [
+            'https://o-site.spb.ru/_races/221022_50Verst/split_fitnes_50_Voyrst_2022.htm',
+            'https://o-site.spb.ru/_races/221022_50Verst/split_50_Voyrst_2022.htm',
+            'http://sportident.online/ol/?id=942'
+        ],
+        starters: 2,
+        finishers: 0,
         video: 'https://vkvideo.ru/video-93257360_456239204',
         info: 'III клубная ночная эстафета 50 ВЁРСТ',
         o_site: '221022_50Verst',
+        reg: 'https://sportident.online/entry/?id=5193',
         map: 'tsvelodubovo_2020',
         o_gps: 14441,
         owner: 'NW'
@@ -2835,8 +2862,8 @@ let events2022 = [
         name: 'ЧиП ЛО',
         start: 'LO_CHAMP',
         fmt: 'кросс-классика',
-        res: ['http://sportident.online/ol/?id=946', 'https://o-site.spb.ru/_races/221023/221023_chemp_LO_Predv_result3.htm'],
-        split: 'https://o-site.spb.ru/_races/221023/221023_chemp_LO_split3.htm',
+        res: 'https://o-site.spb.ru/_races/221023/221023_chemp_LO_Predv_result3.htm',
+        split: ['https://o-site.spb.ru/_races/221023/221023_chemp_LO_split3.htm', 'http://sportident.online/ol/?id=946'],
         starters: 510,
         finishers: 510,
         info: 'Чемпионат и Первенство Ленинградской области Соревнования на призы клуба Норд Вест',

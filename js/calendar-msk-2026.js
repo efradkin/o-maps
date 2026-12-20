@@ -3605,7 +3605,7 @@ let mskEvents2026 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
-        reg: "https://sportident.online/entry/?id=7264",
+        reg: ["https://sportident.online/entry/?id=7264", "https://sportident.online/?en&c=6&land=643&reg=77"],
         map: '20230130_140',
         res: "https://sportident.online/ol_new/?id=2960"
     },
@@ -3733,7 +3733,7 @@ let mskEvents2026 = [
         fmt: "кросс-спринт",
         coord: [55.826338, 37.487866],
         link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
-        reg: "https://sportident.online/entry/?id=7265",
+        reg: ["https://sportident.online/entry/?id=7265", "https://sportident.online/?en&c=6&land=643&reg=77"],
         map: '20230130_140',
         res: "https://sportident.online/ol_new/?id=2970"
     },

@@ -695,6 +695,9 @@ class Net:
     """Загрузка с повторами и паузой на сайт (потокобезопасно). Исключений не бросает."""
 
     DOWN_AFTER = 2          # столько сбоев связи подряд — сайт до конца запуска считается лежащим
+    # sportident.online часто рвёт соединение, но тут же отвечает снова: два сбоя подряд для него —
+    # не повод пропускать сайт до конца запуска (20.12.2026 так пропущено 124 ссылки)
+    DOWN_AFTER_HOST = {'sportident.online': 8}
 
     def __init__(self, timeout=20, retries=2, delay=0.5, offline=False):
         self.timeout, self.retries, self.delay, self.offline = timeout, retries, delay, offline
@@ -734,7 +737,7 @@ class Net:
         while attempt < tries:
             with self.lock:
                 st = self._stat(host)
-                if st['row'] >= self.DOWN_AFTER:
+                if st['row'] >= self.DOWN_AFTER_HOST.get(host, self.DOWN_AFTER):
                     st['skip'] += 1         # сайт не отвечает: не ждать таймаута на каждой ссылке
                     return Resp(url, error='сайт не отвечает, в этом запуске пропущен')
             self._wait(host)
