@@ -194,7 +194,9 @@ external/results/manual/<id>/ и запустите sync_results.py --offline.
 текстовые протоколы SFR-manager
 (o-site 2007–2008; в HTML, TXT и RTF), протоколы SportOrg, сохранённые из браузера
 в PDF (o-site 2024–2026; нужен pypdf 4 и новее — текст читается с расположением
-колонок, у снятых пустые ячейки КП остаются null), файлы
+колонок, у снятых пустые ячейки КП остаются null), официальные протоколы результатов
+в PDF из Word и из Excel и протоколы результатов SFR, напечатанные в PDF (только для
+секции res, без сплитов; сканы без текста не разбираются), файлы
 .osv (формат импорта WinSplits) и распечатки сплитов по участникам (блоки
 «Старт … Финиш», любая программа). Остальные программы определяются (WinOrient, SportOrg, SI-Config,
 OE2010, MeOS, Orgeo …) и попадают в отчёт как «не поддерживается» — со счётчиком
@@ -290,6 +292,8 @@ PARSER_VERSIONS = OrderedDict([
     ('orgeo', 3),           # JSON и CSV orgeo (3 — эстафеты)
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
     ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
+    ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
+    ('sfr-pdf', 1),         # протокол результатов SFR event centre, напечатанный в PDF
     ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
 STATUS_VERSION = 2      # вид convert-status.json
@@ -2059,7 +2063,11 @@ def pdf_text(data: bytes) -> str:
     logging.getLogger('pypdf').setLevel(logging.ERROR)
     try:
         reader = pypdf.PdfReader(io.BytesIO(data), strict=False)
-        pages = [p.extract_text(extraction_mode='layout') or '' for p in reader.pages]
+        pages = []
+        for p in reader.pages:
+            if '/Contents' not in p:        # пустая страница (Excel): режим layout на ней падает (KeyError)
+                continue
+            pages.append(p.extract_text(extraction_mode='layout') or '')
     except TypeError:
         raise Unsupported('PDF: нужен pypdf новее 4.0 (pip install -U pypdf)')
     except Exception as e:                  # битый файл
@@ -2302,13 +2310,8 @@ def is_official_pdf(text: str) -> bool:
     return bool(re.search(r'ПРОТОКОЛ\s+РЕЗУЛЬТАТОВ', text)) and any(OFP_HEAD_RE.match(x) for x in text.splitlines())
 
 
-def parse_official_pdf(text: str) -> Tuple[str, List[dict]]:
-    """Официальный протокол результатов (Word → PDF): группа «Девочки (до 11 лет), 6 КП, 1,2 км, …»,
-    заголовок «№п/п Фамилия, имя Коллектив Квал Номер ГР Результат Место», строки участников.
-    Колонки разбираются с конца строки: место, результат (время или пункт правил), год, номер,
-    квалификация; что осталось — имя и коллектив: они разделены двумя пробелами, а нет —
-    имя — первые два слова. Сплитов нет — только для секции res."""
-    lines = text.splitlines()
+def ofp_title(lines: List[str]) -> str:
+    """Заголовок протокола: строки над «ПРОТОКОЛ РЕЗУЛЬТАТОВ» (до строки с организатором) и строка под ним."""
     title_parts: List[str] = []
     for i, ln in enumerate(lines):
         if re.search(r'ПРОТОКОЛ\s+РЕЗУЛЬТАТОВ', ln):
@@ -2325,7 +2328,17 @@ def parse_official_pdf(text: str) -> Tuple[str, List[dict]]:
             if nxt:
                 title_parts.append(nxt)
             break
-    title = '. '.join(title_parts)
+    return '. '.join(title_parts)
+
+
+def parse_official_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Официальный протокол результатов (Word → PDF): группа «Девочки (до 11 лет), 6 КП, 1,2 км, …»,
+    заголовок «№п/п Фамилия, имя Коллектив Квал Номер ГР Результат Место», строки участников.
+    Колонки разбираются с конца строки: место, результат (время или пункт правил), год, номер,
+    квалификация; что осталось — имя и коллектив: они разделены двумя пробелами, а нет —
+    имя — первые два слова. Сплитов нет — только для секции res."""
+    lines = text.splitlines()
+    title = ofp_title(lines)
     classes: List[dict] = []
     cls = None
     for ln in lines:
@@ -2371,6 +2384,175 @@ def parse_official_pdf(text: str) -> Tuple[str, List[dict]]:
         raise Unsupported('официальный протокол (PDF): участники не найдены')
     if not RES_MODE:
         raise Unsupported('официальный протокол (PDF): нет времён на КП')
+    return title, classes
+
+
+# --------------------------------------------------------------------------- #
+#  PDF: протокол из Excel (o-site: студенческие игры, Of_res_*.pdf)            #
+# --------------------------------------------------------------------------- #
+# Группа «Женщины 16 КП  5,2 км», заголовок «№п/п Фамилия, имя  Коллектив  ГР  Квал  Результат
+# Отставание Место Очки», номеров нет. Текст — с расположением (pdf_text): имя и коллектив
+# разделены широким промежутком.
+
+XLP_HEAD_RE = re.compile(r'^\s*№\s*п/п\s*Фамилия,\s*имя\s+Коллектив\s+ГР\s+Квал\s+Результат', re.I)
+XLP_GROUP_RE = re.compile(r'^\s*([^\d\s].*?)\s*,?\s+\d+\s*КП\b')
+XLP_QUAL = r'(?:мсмк|змс|кмс|мс|[123]\s?р|[123]\s?ю|б/р|III|II|I)'
+XLP_ROW_RE = re.compile(r'^\s*(\d+)\s+(\S.*?)\s+(\d{4})(?:\s+(' + XLP_QUAL + r'))?(?:\s+(\S.*?))?\s*$', re.I)
+XLP_RESULT_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})(?:\s+\+?\d{1,2}:\d{2}:\d{2})?(?:\s+(\d+|в/?к))?(?:\s+\d+)?$', re.I)
+XLP_RANK = {'мсмк': 'МСМК', 'змс': 'ЗМС', 'кмс': 'КМС', 'мс': 'МС', '1р': 'I', '2р': 'II', '3р': 'III',
+            '1ю': 'Iю', '2ю': 'IIю', '3ю': 'IIIю', 'б/р': 'б/р'}
+
+
+def is_excel_pdf(text: str) -> bool:
+    return bool(re.search(r'ПРОТОКОЛ\s+РЕЗУЛЬТАТОВ', text)) and any(XLP_HEAD_RE.match(x) for x in text.splitlines())
+
+
+def parse_excel_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Протокол результатов из Excel в PDF. Колонки разбираются с конца строки: место и очки,
+    отставание, результат (время или пункт правил), квалификация, год; что осталось — имя
+    и коллектив (разделены двумя пробелами, а нет — имя — первые два слова). Сплитов нет —
+    только для секции res."""
+    lines = text.splitlines()
+    title = ofp_title(lines)
+    classes: List[dict] = []
+    cls = None
+    in_head = False                         # шапка страницы: от «ПРОТОКОЛ РЕЗУЛЬТАТОВ» до заголовка колонок
+    for ln in lines:
+        if re.search(r'ПРОТОКОЛ\s+РЕЗУЛЬТАТОВ', ln):
+            in_head = True                  # строка даты «8 февраля 2026 г. …» похожа на строку участника
+            continue
+        if XLP_HEAD_RE.match(ln):
+            in_head = False
+            continue
+        g = XLP_GROUP_RE.match(ln)
+        if g:
+            name = g.group(1).strip()
+            # группа повторяется на следующей странице — продолжаем её
+            cls = next((c for c in classes if c['name'] == name), None)
+            if cls is None:
+                cls = OrderedDict([('name', name), ('controls', None), ('results', [])])
+                classes.append(cls)
+            continue
+        if in_head:
+            continue
+        if cls is None:
+            continue
+        m = XLP_ROW_RE.match(ln)
+        if not m:
+            continue
+        mid = m.group(2)
+        parts = re.split(r'\s{2,}', mid.strip(), maxsplit=1)
+        if len(parts) == 2 and 2 <= len(parts[0].split()) <= 3:
+            name, team = parts
+        else:
+            w = mid.split()
+            name, team = ' '.join(w[:2]), ' '.join(w[2:])
+        r = OrderedDict()
+        r['name'] = ' '.join(name.split())
+        r['year'] = int(m.group(3))
+        if team.strip():
+            r['team'] = ' '.join(team.split())
+        if m.group(4):
+            q = re.sub(r'\s+', '', m.group(4)).lower()
+            r['rank'] = XLP_RANK.get(q, m.group(4).upper())
+        res = ' '.join((m.group(5) or '').split())
+        rm = XLP_RESULT_RE.match(res)
+        if rm:
+            place = rm.group(2) or ''
+            r['status'] = 'NC' if status_of(place) == 'NC' else 'OK'
+            r['place'] = int(place) if place.isdigit() else None
+            r['time'] = seconds(rm.group(1))
+        else:
+            r['status'] = rule_status(res) or status_of(res) or 'NR'
+            r['place'] = None
+            r['time'] = None
+        cls['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('протокол из Excel (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('протокол из Excel (PDF): нет времён на КП')
+    return title, classes
+
+
+# --------------------------------------------------------------------------- #
+#  PDF: протокол результатов SFR event centre, напечатанный в PDF              #
+# --------------------------------------------------------------------------- #
+# Группа «Девочки (до 13 лет)  8 кп  1,200 км», заголовок «№ п/п  Номер  Фамилия, Имя  Г.р  Разр.
+# Команда  Результат  Место  Отставание». Текст — с расположением (pdf_text): колонки
+# разделены широкими промежутками, но не всегда (длинное имя — один пробел до года).
+
+SFP_HEAD_RE = re.compile(r'^\s*№\s*п/п\s+Номер\s+Фамилия,\s*Имя.*Результат', re.I)
+SFP_GROUP_RE = re.compile(r'^\s*([^\d\s№].*?)\s+\d+\s*кп\b', re.I)
+SFP_ROW_RE = re.compile(r'^\s*(\d+)\s+(?:(\d+)\s+)?(\S.*?)\s+(\d{4})\s+(?:(' + XLP_QUAL + r')\s+)?(\S.*?)\s*$', re.I)
+SFP_TIME_RE = re.compile(r'^(.*?)\s+(\d{1,2}:\d{2}:\d{2})(?:\s+(\d+|в/?к))?(?:\s+\+[\d:]+)?$', re.I)
+
+
+def is_sfr_pdf(text: str) -> bool:
+    return bool(re.search(r'SFR event centre|sportsystem\.ru', text, re.I)) and \
+        any(SFP_HEAD_RE.match(x) for x in text.splitlines())
+
+
+def parse_sfr_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Протокол результатов SFR event centre в PDF (печать из браузера или «Microsoft Print to PDF»).
+    Строка: №, номер, имя, год, разряд, команда, результат (время или «снят»), место, отставание.
+    Хвост — время, место, отставание или слово статуса после широкого промежутка. Сплитов
+    нет — только для секции res."""
+    lines = text.splitlines()
+    title = ofp_title(lines)
+    classes: List[dict] = []
+    cls = None
+    for ln in lines:
+        if SFP_HEAD_RE.match(ln):
+            continue
+        g = SFP_GROUP_RE.match(ln)
+        if g:
+            name = ' '.join(g.group(1).split())
+            cls = next((c for c in classes if c['name'] == name), None)
+            if cls is None:
+                cls = OrderedDict([('name', name), ('controls', None), ('results', [])])
+                classes.append(cls)
+            continue
+        if cls is None:
+            continue
+        m = SFP_ROW_RE.match(ln)
+        if not m:
+            continue
+        r = OrderedDict()
+        r['name'] = ' '.join(m.group(3).split())
+        r['year'] = int(m.group(4))
+        rest = m.group(6)
+        tm = SFP_TIME_RE.match(rest)
+        if tm:
+            team, res, place = tm.group(1), tm.group(2), tm.group(3) or ''
+        else:
+            parts = re.split(r'\s{2,}', rest.strip())
+            if len(parts) > 1 and status_of(parts[-1]):
+                team, res = ' '.join(parts[:-1]), parts[-1]
+            else:
+                team, res = rest, ''
+            place = ''
+        if team.strip():
+            r['team'] = ' '.join(team.split())
+        if m.group(2):
+            r['bib'] = m.group(2)
+        if m.group(5):
+            q = re.sub(r'\s+', '', m.group(5)).lower()
+            r['rank'] = XLP_RANK.get(q, m.group(5).upper())
+        if tm:
+            r['status'] = 'NC' if status_of(place) == 'NC' else 'OK'
+            r['place'] = int(place) if place.isdigit() else None
+            r['time'] = seconds(res)
+        else:
+            r['status'] = rule_status(res) or status_of(res) or 'NR'
+            r['place'] = None
+            r['time'] = None
+        cls['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('SFR (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('SFR (PDF): нет времён на КП')
     return title, classes
 
 
@@ -2683,15 +2865,23 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         return 'stations-xlsx', 'выгрузка станций (XLSX)', title, classes
     if fmt == 'pdf':
         text = pdf_text(data)
+        if not text.strip():
+            raise Unsupported('PDF без текста (скан): не разбирается')
         if is_sportorg_pdf(text):
             title, classes = parse_sportorg_pdf(text)
             return 'sportorg-pdf', 'SportOrg', title, classes
+        if is_sfr_pdf(text):
+            title, classes = parse_sfr_pdf(text)
+            return 'sfr-pdf', 'SFR', title, classes
+        if is_excel_pdf(text):
+            title, classes = parse_excel_pdf(text)
+            return 'excel-pdf', 'протокол из Excel', title, classes
         plain = pdf_plain(data)
         if is_official_pdf(plain):
             title, classes = parse_official_pdf(plain)
             return 'official-pdf', 'официальный протокол (Word)', title, classes
-        raise Unsupported('формат файла pdf: вид протокола не определён (разбираются SportOrg и '
-                          'официальный протокол из Word)')
+        raise Unsupported('формат файла pdf: вид протокола не определён (разбираются SportOrg, SFR, '
+                          'официальный протокол из Word и протокол из Excel)')
     if fmt != 'html':
         raise Unsupported(f'формат файла {fmt}')
     text = decode_text(data)
@@ -4580,7 +4770,9 @@ table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 6px;verti
 .yh{width:200px;flex:none;font-size:12px;line-height:18px;display:flex;align-items:center}.yl{width:76px;flex:none}
 .yh span{color:#888}.bar{display:flex;height:6px;width:110px;background:#f4f4f4}.bar i{display:block;height:6px}
 .cells{display:flex;flex-wrap:wrap;gap:2px;padding-top:4px;margin-left:6px}.c{display:block;width:10px;height:10px;border-radius:2px;cursor:pointer}
-.c:hover{outline:2px solid #000}.c-none{background:#e8e8e8}
+.c:hover{outline:2px solid #000}
+.c.seen{background-image:linear-gradient(45deg,transparent 40%,rgba(0,0,0,.75) 40%,rgba(0,0,0,.75) 60%,transparent 60%),linear-gradient(-45deg,transparent 40%,rgba(0,0,0,.75) 40%,rgba(0,0,0,.75) 60%,transparent 60%)}
+#unseen{margin-left:8px;font-size:12px;cursor:pointer}.c-none{background:#e8e8e8}
 dialog{max-width:760px;width:90vw;border:1px solid #888;border-radius:6px;padding:14px 18px}
 dialog::backdrop{background:rgba(0,0,0,.35)}
 dialog h2{margin:0 0 2px;font-size:18px}dialog h3{margin:12px 0 4px;font-size:15px}
@@ -4599,7 +4791,7 @@ dialog h2{margin:0 0 2px;font-size:18px}dialog h3{margin:12px 0 4px;font-size:15
  Поиск: <input id="q" placeholder="название или id" size="24">
  <label title="как галочки календаря; запись дня — по общей записи"><input type="checkbox" id="onlyMaj"> важные</label>
  <label title="как галочки календаря; запись дня — по общей записи"><input type="checkbox" id="onlyLoc"> местные</label>
- <span id="tot"></span></div>
+ <span id="tot"></span> <button id="unseen" title="клетки, которые вы открывали, перечёркнуты (запоминается в браузере)">снять отметки</button></div>
 <div id="leg"></div>
 <div id="map"></div>
 <p class="sec">Клетка — запись календаря (по дате). Щелчок — окно с подробностями.
@@ -4657,12 +4849,18 @@ function draw(){
  var html='';Object.keys(by).sort(function(a,b){return a==='—'?1:b==='—'?-1:a<b?1:a>b?-1:0}).forEach(function(y){
   var rs=by[y],c={};rs.forEach(function(r){c[r[4]]=(c[r[4]]||0)+1});
   var bar='';CATS.forEach(function(k){if(c[k[0]])bar+='<i class="c-'+k[0]+'" style="width:'+(100*c[k[0]]/rs.length)+'%" title="'+k[1]+': '+c[k[0]]+'"></i>'});
-  var cells='';rs.forEach(function(r){cells+='<a class="c c-'+r[4]+'" data-id="'+e(r[0])+'" title="'+e(r[0]+'  '+r[1]+(r[2]&&r[2]!==r[1]?' … '+r[2]:'')+'\n'+r[3]+'\n'+title[r[4]])+'"></a>'});
+  var cells='';rs.forEach(function(r){cells+='<a class="c c-'+r[4]+(seen[r[0]]?' seen':'')+'" data-id="'+e(r[0])+'" title="'+e(r[0]+'  '+r[1]+(r[2]&&r[2]!==r[1]?' … '+r[2]:'')+'\n'+r[3]+'\n'+title[r[4]])+'"></a>'});
   html+='<div class="yr"><div class="yh"><div class="yl"><b>'+y+'</b> <span>'+rs.length+'</span></div><div class="bar">'+bar+'</div></div><div class="cells">'+cells+'</div></div>'});
  document.getElementById('map').innerHTML=html;save()}
 // состояние страницы (вкладка, фильтры, открытая запись) — в адресе после #: ссылку можно сохранить,
 // после обновления страницы всё на месте
 var dlgId='',ready=false;
+// открытые клетки перечёркиваются крест-накрест; список — в localStorage (живёт и после нового отчёта)
+var SEEN_KEY='convert-report-seen',seen={};
+try{seen=JSON.parse(localStorage.getItem(SEEN_KEY)||'{}')||{}}catch(x){seen={}}
+function markSeen(id){if(seen[id])return;seen[id]=1;
+ try{localStorage.setItem(SEEN_KEY,JSON.stringify(seen))}catch(x){}
+ [].forEach.call(document.querySelectorAll('#map .c'),function(c){if(c.dataset.id===id)c.classList.add('seen')})}
 function save(){if(!ready)return;var s=new URLSearchParams(),t=document.querySelector('.tabs button.on');
  if(t&&t.dataset.t!=='cal')s.set('tab',t.dataset.t);
  if(ps.value)s.set('pre',ps.value);if(ss.value)s.set('start',ss.value);
@@ -4705,7 +4903,7 @@ function items(list,id,f){
    return '<li>'+(/^http/.test(k)?'<a href="'+e(k)+'" target="_blank">'+l+'</a>':l)+(r.kind?' <i>('+e(r.kind)+')</i>':'')
     +' <button class="cp" title="Скопировать команду ручного режима:\n'+e(c)+'" data-c="'+e(c)+'">⧉ вручную</button></li>'}).join('')+'</ul>';
   return s+'</div>'}).join('')}
-function show(id){var r=byId[id];if(!r)return;dlgId=id;save();
+function show(id){var r=byId[id];if(!r)return;dlgId=id;save();markSeen(id);
  var s='<h2>'+e(r[3]||r[0])+'</h2><div class="sec">'+e(r[0])+' · '+e(r[1])+(r[2]&&r[2]!==r[1]?' … '+e(r[2]):'')+'</div>'
   +'<p><span class="cat c-'+r[4]+'"></span>'+e(title[r[4]])+(r[6]?' · <code>'+e(r[6])+'</code>':'')+'</p>';
  if(!r[5])s+='<p class="sec">'+(r[4]==='none'?'В records.json у записи нет ссылок на протоколы.':'Запись ещё не обрабатывалась.')+'</p>';
@@ -4720,6 +4918,9 @@ document.getElementById('dlg').addEventListener('close',function(){dlgId='';save
 document.getElementById('dlg').addEventListener('click',function(ev){if(ev.target===this)this.close()});
 document.getElementById('leg').addEventListener('click',function(ev){var t=ev.target.closest('.lg');if(!t)return;
  off[t.dataset.c]=!off[t.dataset.c];draw()});
+document.getElementById('unseen').addEventListener('click',function(){seen={};
+ try{localStorage.removeItem(SEEN_KEY)}catch(x){}
+ [].forEach.call(document.querySelectorAll('#map .seen'),function(c){c.classList.remove('seen')})});
 ps.addEventListener('change',draw);ss.addEventListener('change',draw);document.getElementById('q').addEventListener('input',draw);
 document.getElementById('map').addEventListener('click',function(ev){var t=ev.target.closest('.c');if(t)show(t.dataset.id)});
 document.getElementById('rep').addEventListener('click',function(ev){var t=ev.target.closest('.op');if(!t)return;
