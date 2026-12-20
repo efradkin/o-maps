@@ -4,8 +4,8 @@
 
    Столбец — год, высота — сколько стартовало (поле starters записей
    календаря; его ставит tools/convert_results.py). Части столбца —
-   пять организаторов (owners) с наибольшим числом участников за все
-   годы, «другие» и «не указан». Всё считается при открытии страницы.
+   в каждом году своя пятёрка организаторов (owners) с наибольшим числом
+   за этот год, «другие» и «не указан». Всё считается при открытии страницы.
    Организаторы старта — owner записи (он переопределяет остальное), без
    него — owner её стартов (js/starts.js), без них — от общей записи (у
    записи дня); если организаторов несколько, участники делятся поровну.
@@ -17,6 +17,8 @@
 
    Многодневка: числа берутся у записей дней, у общей записи — только
    на даты, которых нет у дней (как вкладка «Участники» start.html).
+   Одно число у многодневной записи — общий протокол (участники
+   многодневки): оно считается в каждый день date..endDate.
 
    Подключение: до этого файла — Chart.js, owners.js, starts.js и все
    календари из ATT_LOCAL_SOURCES и ATT_OTHER_SOURCES; на странице —
@@ -28,14 +30,21 @@
 // Всё внутри функции: на charts-spb.html много своих глобальных имён.
 // Наружу выходит только initAttendanceChart.
 const initAttendanceChart = (() => {
-    // Сколько организаторов показывать отдельно (остальные - «Другие организаторы»).
-    // Можно менять: цвета берутся по порядку из ATT_COLORS.owners.
+    // Сколько организаторов показывать отдельно в каждом году (остальные за этот
+    // год - «Другие организаторы»). Можно менять: цвета - по порядку из ATT_COLORS.owners.
     const ATT_TOP = 6;
 
     /* Короткие названия для легенды; остальные — title или name из owners.js. */
     const ATT_SHORT_NAMES = {
-        SFSO_SPB: 'Федерация ориентирования СПб',
-        SFSO_LO: 'Федерация ориентирования ЛО',
+        SFSO_SPB: 'ФСО СПб',
+        SFSO_LO: 'ФСО ЛО',
+        AZIMUT: 'Азимут',
+        FENIX: 'Феникс',
+        FSOR: 'ФСОР',
+        TEAM_110: '110%',
+        GOLFSTREAM: 'Гольфстрим',
+        VYBORG: 'Выборг',
+        RFAR: 'RFAR',
     };
 
     const ATT_LOCAL_SOURCES = [
@@ -157,6 +166,16 @@ const initAttendanceChart = (() => {
             }
             return [...rows.values()];
         };
+        // Для счёта участников: одно число у многодневной записи - это общий
+        // протокол (участники многодневки), он считается в каждый её день
+        // (date..endDate). Дни, у которых есть свои записи с числами, потом
+        // берутся из них.
+        const peopleRowsOf = e => {
+            const rows = rowsOf(e);
+            const days = eventDays(e);
+            if (rows.length !== 1 || rows[0].key !== null || days.length < 2) return rows;
+            return days.map(day => ({...rows[0], key: day, date: day}));
+        };
 
         const local = records.filter(r => isLocal(r) && (r.evt.starters !== undefined || r.evt.finishers !== undefined));
         // даты, на которые есть числа у записей дней, - по id общей записи
@@ -164,14 +183,14 @@ const initAttendanceChart = (() => {
         for (const r of local) {
             if (!parentOf(r)) continue;
             const set = dayDates.get(r.evt.parent) || new Set();
-            for (const row of rowsOf(r.evt)) set.add(String(row.date || r.evt.date || '').substring(0, 10));
+            for (const row of peopleRowsOf(r.evt)) set.add(String(row.date || r.evt.date || '').substring(0, 10));
             dayDates.set(r.evt.parent, set);
         }
         const points = [];
         for (const r of local) {
             if (typesOf(r).some(t => String(t).includes('ROGAINE'))) continue;
             const covered = r.evt.id ? dayDates.get(r.evt.id) : null;
-            for (const row of rowsOf(r.evt)) {
+            for (const row of peopleRowsOf(r.evt)) {
                 const date = String(row.date || r.evt.date || '').substring(0, 10);
                 if (covered && (!date || row.key === '?' || covered.has(date))) continue;
                 const n = row.starters ?? row.finishers;
@@ -213,7 +232,7 @@ const initAttendanceChart = (() => {
         if (ATT_SHORT_NAMES[code]) return ATT_SHORT_NAMES[code];
         const o = (globalValue('owners') || {})[code];
         if (!o) return code;
-        const names = [o.title, o.name].filter(Boolean).map(t => plainText(t).replace(/\s*\([^)]*\)\s*$/, ''));
+        const names = [o.title, o.name].filter(Boolean).map(t => plainText(t).replace(/\s*\([^)]*\)\s*$/, '').replace(/\.$/, ''));
         names.sort((a, b) => a.length - b.length);
         return names[0] || code;
     }
@@ -226,26 +245,36 @@ const initAttendanceChart = (() => {
         return p.owners.map(o => [o, p.n / p.owners.length]);
     }
 
-    // keep - организаторы, чьи цвета (места в палитре) надо сохранить:
+    // Цвет (номер в ATT_COLORS.owners) закреплён за организатором на всю страницу:
     // при переключении вида цвет остаётся за организатором, а не за местом.
-    function buildData(points, keep = []) {
-        const totals = new Map();
+    const ownerSlots = new Map();
+    function ownerSlot(code) {
+        if (!ownerSlots.has(code)) ownerSlots.set(code, ownerSlots.size);
+        return ownerSlots.get(code);
+    }
+
+    // В каждом году отдельно - ATT_TOP организаторов с наибольшим числом за этот
+    // год, остальные - «Другие организаторы». Части диаграммы - все, кто хоть раз
+    // попал в пятёрку года; снизу вверх - по сумме за годы, где они в пятёрке.
+    function buildData(points) {
+        const perYear = new Map();          // год -> Map(организатор -> число)
         for (const p of points) {
-            for (const [o, n] of shares(p)) if (o) totals.set(o, (totals.get(o) || 0) + n);
+            const m = perYear.get(p.year) || new Map();
+            for (const [o, n] of shares(p)) if (o) m.set(o, (m.get(o) || 0) + n);
+            perYear.set(p.year, m);
         }
-        const top = [...totals.entries()].sort((a, b) => b[1] - a[1]).slice(0, ATT_TOP).map(x => x[0]);
-        // slot - номер цвета в ATT_COLORS.owners. Без keep - 0..ATT_TOP-1; кого нет
-        // в keep - запасные ATT_TOP, ATT_TOP+1, ... (свободные места keep не занимаются,
-        // иначе цвет перешёл бы к другому организатору)
-        let spare = ATT_TOP;
-        const cats = top.map((code, i) => {
-            const kept = keep.indexOf(code);
-            const slot = !keep.length ? i : (kept >= 0 ? kept : spare++);
-            return {key: code, label: ownerLabel(code), slot: slot};
-        });
+        const yearTop = new Map();          // год -> Set(организаторы пятёрки)
+        const shown = new Map();            // организатор -> сумма за годы в пятёрке
+        for (const [year, m] of perYear) {
+            const top = [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, ATT_TOP);
+            yearTop.set(year, new Set(top.map(x => x[0])));
+            for (const [o, n] of top) shown.set(o, (shown.get(o) || 0) + n);
+        }
+        const order = [...shown.entries()].sort((a, b) => b[1] - a[1]).map(x => x[0]);
+        const cats = order.map(code => ({key: code, label: ownerLabel(code), slot: ownerSlot(code)}));
         cats.push({key: 'OTHER', label: 'Другие организаторы', slot: 'other'});
         cats.push({key: 'NONE', label: 'Организатор не указан', slot: 'none'});
-        const catOf = o => top.includes(o) ? o : (o ? 'OTHER' : 'NONE');
+        const catOf = (o, year) => !o ? 'NONE' : (yearTop.get(year).has(o) ? o : 'OTHER');
 
         const years = new Map();
         for (const p of points) {
@@ -255,7 +284,7 @@ const initAttendanceChart = (() => {
             y.days++;
             const dayCats = new Set();
             for (const [o, n] of shares(p)) {
-                const c = catOf(o);
+                const c = catOf(o, p.year);
                 const part = y.parts[c] || (y.parts[c] = {n: 0, days: 0});
                 part.n += n;
                 if (!dayCats.has(c)) {
@@ -268,7 +297,7 @@ const initAttendanceChart = (() => {
         const catTotals = {};
         for (const y of list) for (const [c, part] of Object.entries(y.parts)) catTotals[c] = (catTotals[c] || 0) + part.n;
         return {
-            cats: cats, top: top, years: list, catTotals: catTotals,
+            cats: cats, years: list, catTotals: catTotals,
             total: list.reduce((s, y) => s + y.total, 0),
             days: list.reduce((s, y) => s + y.days, 0)
         };
@@ -282,12 +311,14 @@ const initAttendanceChart = (() => {
     const ATT_COLORS = {
         light: {
             owners: ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2', '#008a17', '#ec4647',
-                '#00808f', '#a05a2c', '#8f6bb5', '#5c7a29'],
+                '#00808f', '#a05a2c', '#8f6bb5', '#5c7a29', '#b8336a', '#4f6d7a', '#c99a2e', '#3d348b',
+                '#d1495b', '#00a6a6', '#8a5a83', '#6b8f71'],
             other: '#7d848c', none: '#e3e6e9', noneLine: '#a9afb5',
         },
         dark: {
             owners: ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#9887ef', '#0aac23', '#eb6263',
-                '#1fa3b3', '#c47a45', '#b08fd6', '#86a94a'],
+                '#1fa3b3', '#c47a45', '#b08fd6', '#86a94a', '#d65a8a', '#7a98a6', '#d8ad4a', '#7a70d0',
+                '#e0707f', '#33c1c1', '#b585ad', '#93b89a'],
             other: '#8d949c', none: '#2c312d', noneLine: '#5f6660',
         },
     };
@@ -472,7 +503,7 @@ const initAttendanceChart = (() => {
         const first = people.years[0].year, last = people.years[people.years.length - 1].year;
         const data = {
             people: people,
-            starts: buildData(points.starts.filter(p => p.year >= first && p.year <= last), people.top),
+            starts: buildData(points.starts.filter(p => p.year >= first && p.year <= last)),
         };
         const summary = summaryId && document.getElementById(summaryId);
 
