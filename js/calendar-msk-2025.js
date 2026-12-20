@@ -4079,11 +4079,11 @@ let mskEvents2025 = [
         coord: [55.736843, 37.346714],
         orgeo: 13592,
         endReg: "2020-10-08 23:55",
+        split: "https://sportident.online/ol_new/?id=108",
         o_gps: {
             'М': 8303,
             'Ж': 8304
-        },
-        res: "https://sportident.online/ol_new/?id=108"
+        }
     },
     {
         id: 'MSK_20201010_2',
@@ -4401,8 +4401,8 @@ let mskEvents2025 = [
         coord: [55.60075, 37.8787],
         orgeo: 14277,
         endReg: "2020-11-12 23:55",
-        start: "MSK_WEDDING",
-        res: "https://sportident.online/ol_new/?id=142"
+        split: "https://sportident.online/ol_new/?id=142",
+        start: "MSK_WEDDING"
     },
     {
         id: 'MSK_20201115_2',
@@ -4423,9 +4423,9 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
+        split: "https://sportident.online/ol_new/?id=140",
         orgeo: 14147,
-        endReg: "2020-11-12 23:55",
-        res: "https://sportident.online/ol_new/?id=140"
+        endReg: "2020-11-12 23:55"
     },
     {
         id: 'MSK_20201121_1',
@@ -5130,9 +5130,9 @@ let mskEvents2025 = [
         place: "2-й квартал р-на Кунцево, спортплощадка",
         type: "ORIENT",
         coord: [55.748486, 37.40514],
+        split: "https://sportident.online/ol_new/?id=289",
         orgeo: 15960,
-        endReg: "2021-04-01 23:55",
-        res: "https://sportident.online/ol_new/?id=289"
+        endReg: "2021-04-01 23:55"
     },
     {
         id: 'MSK_20210404_2',
@@ -6267,9 +6267,9 @@ let mskEvents2025 = [
         place: "Ромашковский л/п",
         type: "ORIENT",
         coord: [55.746021, 37.353336],
+        split: "https://sportident.online/ol_new/?id=458",
         orgeo: 18031,
-        endReg: "2021-09-15 23:55",
-        res: "https://sportident.online/ol_new/?id=458"
+        endReg: "2021-09-15 23:55"
     },
     {
         id: 'MSK_20210919_2',
@@ -6334,9 +6334,9 @@ let mskEvents2025 = [
         place: "Пойма р. Городня в Борисово",
         type: "ORIENT",
         coord: [55.632179, 37.739845],
+        split: "https://sportident.online/ol_new/?id=468",
         orgeo: 18426,
-        endReg: "2021-09-24 23:55",
-        res: "https://sportident.online/ol_new/?id=468"
+        endReg: "2021-09-24 23:55"
     },
     {
         id: 'MSK_20210925_3',
@@ -6346,9 +6346,9 @@ let mskEvents2025 = [
         place: "Серебряный Бор (Лукойл)",
         type: "ORIENT",
         coord: [55.777924, 37.438782],
+        split: "https://sportident.online/ol_new/?id=462",
         orgeo: 18396,
-        endReg: "2021-09-23 00:00",
-        res: "https://sportident.online/ol_new/?id=462"
+        endReg: "2021-09-23 00:00"
     },
     {
         id: 'MSK_20210925_4',
@@ -6496,8 +6496,8 @@ let mskEvents2025 = [
         coord: [55.736168, 37.403042],
         orgeo: 18707,
         endReg: "2021-10-14 18:00",
-        start: "O_KUNTSEVO",
-        res: "https://sportident.online/ol_new/?id=493"
+        split: "https://sportident.online/ol_new/?id=493",
+        start: "O_KUNTSEVO"
     },
     {
         id: 'MSK_20211016_1',
@@ -6507,9 +6507,9 @@ let mskEvents2025 = [
         place: "Модуль \"СШОР №102\"",
         type: "ORIENT",
         coord: [55.816086, 37.406708],
+        split: "https://sportident.online/ol_new/?id=495",
         orgeo: 18397,
-        endReg: "2021-10-15 04:00",
-        res: "https://sportident.online/ol_new/?id=495"
+        endReg: "2021-10-15 04:00"
     },
     {
         id: 'MSK_20211016_2',
@@ -6632,8 +6632,8 @@ let mskEvents2025 = [
         coord: [55.596268, 37.919655],
         orgeo: 18887,
         endReg: "2021-10-27 23:55",
-        start: "MSK_WEDDING",
-        res: "https://sportident.online/ol_new/?id=503"
+        split: "https://sportident.online/ol_new/?id=503",
+        start: "MSK_WEDDING"
     },
     {
         id: 'MSK_20211030_2',
@@ -6996,9 +6996,9 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
+        split: "https://sportident.online/ol_new/?id=450",
         orgeo: 19318,
-        endReg: "2021-12-16 23:55",
-        res: "https://sportident.online/ol_new/?id=450"
+        endReg: "2021-12-16 23:55"
     },
     {
         id: 'MSK_20211219_2',
@@ -7051,13 +7051,13 @@ let mskEvents2025 = [
         place: "Ильинское",
         type: "SKI",
         coord: [56.275711, 37.59034],
-        orgeo: 19402,
-        endReg: "2022-01-05 18:00",
-        res: [
+        split: [
             "https://sportident.online/ol_new/?id=546",
             "https://sportident.online/ol_new/?id=549",
             "https://sportident.online/ol_new/?id=550"
-        ]
+        ],
+        orgeo: 19402,
+        endReg: "2022-01-05 18:00"
     },
     {
         id: 'MSK_20220107_1',
@@ -7136,9 +7136,9 @@ let mskEvents2025 = [
         type: "SKI",
         fmt: "лыжная - гонка спринт 0830133811я, классика 0830143811я",
         coord: [55.775787, 37.807129],
+        split: ["https://sportident.online/ol_new/?id=566", "https://sportident.online/ol_new/?id=568"],
         orgeo: 20068,
-        endReg: "2022-01-20 22:00",
-        res: ["https://sportident.online/ol_new/?id=566", "https://sportident.online/ol_new/?id=568"]
+        endReg: "2022-01-20 22:00"
     },
     {
         id: 'MSK_20220123_1',
@@ -7476,9 +7476,9 @@ let mskEvents2025 = [
         place: "13-й квартал района Кунцево",
         type: "ORIENT",
         coord: [55.736168, 37.403042],
+        split: "https://sportident.online/ol_new/?id=665",
         orgeo: 21068,
-        endReg: "2022-03-31 23:55",
-        res: "https://sportident.online/ol_new/?id=665"
+        endReg: "2022-03-31 23:55"
     },
     {
         id: 'MSK_20220408_1',
@@ -7619,9 +7619,9 @@ let mskEvents2025 = [
         type: "VELO",
         fmt: "спринт, строгино, классика, битца, общий старт, кузьминки",
         coord: [55.816067, 37.406681],
+        split: "https://sportident.online/ol_new/?id=709",
         orgeo: [21890, 22118],
-        endReg: "2022-05-05 23:55",
-        res: "https://sportident.online/ol_new/?id=709"
+        endReg: "2022-05-05 23:55"
     },
     {
         id: 'MSK_20220507_2',
@@ -7718,9 +7718,9 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "чип москвы, кросс - классика",
         coord: [55.738998, 37.346867],
+        split: "https://sportident.online/ol_new/?id=741",
         orgeo: 21914,
-        endReg: "2022-05-12 21:00",
-        res: "https://sportident.online/ol_new/?id=741"
+        endReg: "2022-05-12 21:00"
     },
     {
         id: 'MSK_20220515_2',
@@ -7927,9 +7927,9 @@ let mskEvents2025 = [
         place: "Сосновка",
         type: "VELO",
         coord: [55.759418, 37.399029],
+        split: "https://sportident.online/ol_new/?id=783",
         orgeo: 22751,
-        endReg: "2022-06-15 06:00",
-        res: "https://sportident.online/ol_new/?id=783"
+        endReg: "2022-06-15 06:00"
     },
     {
         id: 'MSK_20220616_1',
@@ -8427,9 +8427,9 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт, удлиненная классика, классика",
         coord: [53.427818, 34.337814],
+        split: "https://sportident.online/ol_new/?id=876",
         orgeo: 23595,
-        endReg: "2022-09-07 23:55",
-        res: "https://sportident.online/ol_new/?id=876"
+        endReg: "2022-09-07 23:55"
     },
     {
         id: 'MSK_20220910_1',
@@ -8506,9 +8506,9 @@ let mskEvents2025 = [
         place: "Серебряный бор (от Лукойла вглубь)",
         type: "ORIENT",
         coord: [55.777576, 37.435444],
+        split: "https://sportident.online/ol_new/?id=895",
         orgeo: 24247,
-        endReg: "2022-09-23 12:00",
-        res: "https://sportident.online/ol_new/?id=895"
+        endReg: "2022-09-23 12:00"
     },
     {
         id: 'MSK_20220924_2',
@@ -8661,9 +8661,9 @@ let mskEvents2025 = [
         place: "Строгино, Исаковского 8А",
         type: "ORIENT",
         coord: [55.816483, 37.406986],
+        split: "https://sportident.online/ol_new/?id=930",
         orgeo: 24596,
-        endReg: "2022-10-13 23:55",
-        res: "https://sportident.online/ol_new/?id=930"
+        endReg: "2022-10-13 23:55"
     },
     {
         id: 'MSK_20221016_1',
@@ -8746,9 +8746,9 @@ let mskEvents2025 = [
         type: "ORIENT",
         fmt: "спринт - общий старт, спринт",
         coord: [55.77132, 37.413094],
+        split: ["https://sportident.online/ol_new/?id=945", "https://sportident.online/ol_new/?id=947"],
         orgeo: 24632,
-        endReg: "2022-10-20 23:55",
-        res: ["https://sportident.online/ol_new/?id=945", "https://sportident.online/ol_new/?id=947"]
+        endReg: "2022-10-20 23:55"
     },
     {
         id: 'MSK_20221023_4',
@@ -8988,9 +8988,9 @@ let mskEvents2025 = [
         place: "Бобруйская улица, д.20",
         type: "ORIENT",
         coord: [55.738014, 37.39967],
+        split: "https://sportident.online/ol_new/?id=967",
         orgeo: 24959,
-        endReg: "2022-11-17 23:55",
-        res: "https://sportident.online/ol_new/?id=967"
+        endReg: "2022-11-17 23:55"
     },
     {
         id: 'MSK_20221120_3',
@@ -9210,9 +9210,9 @@ let mskEvents2025 = [
         place: "парк \"Малевича\"",
         type: "ORIENT",
         coord: [55.738388, 37.30011],
+        split: "https://sportident.online/ol_new/?id=986",
         orgeo: 25510,
-        endReg: "2022-12-15 23:55",
-        res: "https://sportident.online/ol_new/?id=986"
+        endReg: "2022-12-15 23:55"
     },
     {
         id: 'MSK_20221218_2',
@@ -9304,8 +9304,8 @@ let mskEvents2025 = [
         finishers: 330,
         orgeo: 26158,
         reg: "https://sportident.online/entry/?id=5623",
-        orgeo_live: true,
-        res: "https://sportident.online/ol_new/?id=1019"
+        split: "https://sportident.online/ol_new/?id=1019",
+        orgeo_live: true
     },
     {
         id: 'MSK_20230121_1',
@@ -9905,16 +9905,16 @@ let mskEvents2025 = [
         coord: [55.570873, 37.553493],
         orgeo: 28120,
         endReg: "2023-04-25 23:55",
+        split: [
+            "https://sportident.online/ol_new/?id=1222",
+            "https://sportident.online/ol_new/?id=1226",
+            "https://sportident.online/ol_new/?id=1228"
+        ],
         o_gps: {
             '29-М18/35': 15857,
             '30-М18/35': 15923,
             '01-М18/35': 15933
-        },
-        res: [
-            "https://sportident.online/ol_new/?id=1222",
-            "https://sportident.online/ol_new/?id=1226",
-            "https://sportident.online/ol_new/?id=1228"
-        ]
+        }
     },
     {
         id: 'MSK_20230430_1',
@@ -10055,8 +10055,8 @@ let mskEvents2025 = [
         coord: [55.834728, 37.383579],
         orgeo: 28914,
         reg: "https://sportident.online/entry/?id=5763",
-        orgeo_live: true,
-        res: "https://sportident.online/ol_new/?id=1257"
+        split: "https://sportident.online/ol_new/?id=1257",
+        orgeo_live: true
     },
     {
         id: 'MSK_20230521_1',
@@ -10203,8 +10203,8 @@ let mskEvents2025 = [
         coord: [55.738388, 37.30011],
         orgeo: 26860,
         endReg: "2023-06-15 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/26860_d81ee82774.pdf",
-        res: ["https://sportident.online/ol_new/?id=1317", "https://sportident.online/ol_new/?id=1318"]
+        split: ["https://sportident.online/ol_new/?id=1317", "https://sportident.online/ol_new/?id=1318"],
+        bulletin: "https://orgeo.ru/files/event/file/26860_d81ee82774.pdf"
     },
     {
         id: 'MSK_20230620_1',
@@ -11749,8 +11749,8 @@ let mskEvents2025 = [
         coord: [55.73679, 37.405785],
         orgeo: 33976,
         endReg: "2024-03-29 12:00",
-        bulletin: "https://orgeo.ru/files/event/file/33976_df7a79f963.pdf",
-        res: "https://sportident.online/ol_new/?id=1693"
+        split: "https://sportident.online/ol_new/?id=1693",
+        bulletin: "https://orgeo.ru/files/event/file/33976_df7a79f963.pdf"
     },
     {
         id: 'MSK_20240406_1',
@@ -11878,9 +11878,9 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
+        split: "https://sportident.online/ol_new/?id=1712",
         orgeo: 34622,
-        endReg: "2024-04-10 23:50",
-        res: "https://sportident.online/ol_new/?id=1712"
+        endReg: "2024-04-10 23:50"
     },
     {
         id: 'MSK_20240414_2',
@@ -11988,9 +11988,9 @@ let mskEvents2025 = [
         coord: [55.688148, 37.804665],
         orgeo: 35246,
         endReg: "2024-05-02 22:50",
+        split: "https://sportident.online/ol_new/?id=1747",
         start: "MSK",
-        bulletin: "https://orgeo.ru/files/event/file/35246_18c3a0f209.pdf",
-        res: "https://sportident.online/ol_new/?id=1747"
+        bulletin: "https://orgeo.ru/files/event/file/35246_18c3a0f209.pdf"
     },
     {
         id: 'MSK_20240504_2',
@@ -12026,8 +12026,8 @@ let mskEvents2025 = [
         coord: [55.688148, 37.804665],
         orgeo: 35247,
         endReg: "2024-05-02 22:55",
-        bulletin: "https://orgeo.ru/files/event/file/35247_705a747d49.pdf",
-        res: "https://sportident.online/ol_new/?id=1748"
+        split: "https://sportident.online/ol_new/?id=1748",
+        bulletin: "https://orgeo.ru/files/event/file/35247_705a747d49.pdf"
     },
     {
         id: 'MSK_20240509_1',
@@ -12077,9 +12077,9 @@ let mskEvents2025 = [
         coord: [55.771378, 37.414501],
         orgeo: 34934,
         endReg: "2024-05-09 22:00",
+        split: ["https://sportident.online/ol_new/?id=1765", "https://sportident.online/ol_new/?id=1769"],
         start: "MSK",
-        bulletin: "https://docs.google.com/document/d/1CHRiXYfFX6Jbr6yCBC975qGX7Ytk7le0I5Ht53iS4vA/edit?usp=sharing",
-        res: ["https://sportident.online/ol_new/?id=1765", "https://sportident.online/ol_new/?id=1769"]
+        bulletin: "https://docs.google.com/document/d/1CHRiXYfFX6Jbr6yCBC975qGX7Ytk7le0I5Ht53iS4vA/edit?usp=sharing"
     },
     {
         id: 'MSK_20240512_1',
@@ -12126,8 +12126,8 @@ let mskEvents2025 = [
         coord: [55.78677, 37.530262],
         orgeo: 35108,
         endReg: "2024-05-16 23:55",
-        bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=1778"
+        split: "https://sportident.online/ol_new/?id=1778",
+        bulletin: "https://docs.google.com/document/d/10ZcoS-myNw3lHnt2l9N_qM3vDaBOwvdl27Qgj6X1zsY/edit?usp=sharing"
     },
     {
         id: 'MSK_20240519_1',
@@ -12140,8 +12140,8 @@ let mskEvents2025 = [
         orgeo: 35136,
         reg: "https://sportident.online/entry/?id=6218",
         endReg: "2024-05-16 22:00",
-        bulletin: "https://docs.google.com/document/d/1wUmmoZ9FzyQK1hTpGzPUp7KtfxxfyRDXmKpRJlUxabU/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=1780"
+        split: "https://sportident.online/ol_new/?id=1780",
+        bulletin: "https://docs.google.com/document/d/1wUmmoZ9FzyQK1hTpGzPUp7KtfxxfyRDXmKpRJlUxabU/edit?usp=sharing"
     },
     {
         id: 'MSK_20240519_2',
@@ -12679,8 +12679,8 @@ let mskEvents2025 = [
         coord: [55.771378, 37.414501],
         orgeo: 36881,
         endReg: "2024-08-09 23:55",
-        bulletin: "https://docs.google.com/document/d/1SRS_pi6Hl43ievqNUbzI3iyH1-F7ga8QOhdoJQ7tJQs/edit",
-        res: "https://sportident.online/ol_new/?id=1861"
+        split: "https://sportident.online/ol_new/?id=1861",
+        bulletin: "https://docs.google.com/document/d/1SRS_pi6Hl43ievqNUbzI3iyH1-F7ga8QOhdoJQ7tJQs/edit"
     },
     {
         id: 'MSK_20240811_2',
@@ -13156,9 +13156,9 @@ let mskEvents2025 = [
         coord: [55.734112, 37.355591],
         orgeo: 38293,
         endReg: "2024-10-03 22:55",
+        split: "https://sportident.online/ol_new/?id=1945",
         start: "MSK",
-        bulletin: "http://o-mephi.net/cup/teh/mtbo_2024_long_inf1.pdf",
-        res: "https://sportident.online/ol_new/?id=1945"
+        bulletin: "http://o-mephi.net/cup/teh/mtbo_2024_long_inf1.pdf"
     },
     {
         id: 'MSK_20241006_1',
@@ -13180,8 +13180,8 @@ let mskEvents2025 = [
         coord: [55.628819, 37.541019],
         orgeo: 38369,
         reg: "https://sportident.online/entry/?id=6319",
-        o_gps: 20764,
-        res: "https://sportident.online/ol_new/?id=1944"
+        split: "https://sportident.online/ol_new/?id=1944",
+        o_gps: 20764
     },
     {
         id: 'MSK_20241008_1',
@@ -13684,8 +13684,8 @@ let mskEvents2025 = [
         coord: [55.762096, 37.402733],
         orgeo: 38588,
         endReg: "2024-11-14 23:55",
-        bulletin: "https://docs.google.com/document/d/1vzHKr4wAqKrsuzCEnfEc_cxfsF0zhPOa-Tjah-1j1us/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2029"
+        split: "https://sportident.online/ol_new/?id=2029",
+        bulletin: "https://docs.google.com/document/d/1vzHKr4wAqKrsuzCEnfEc_cxfsF0zhPOa-Tjah-1j1us/edit?usp=sharing"
     },
     {
         id: 'MSK_20241117_5',
@@ -13873,8 +13873,8 @@ let mskEvents2025 = [
         coord: [55.773506, 37.749226],
         orgeo: 39506,
         endReg: "2024-12-05 23:55",
-        bulletin: "https://orgeo.ru/files/event/file/39506_9012e3f299.pdf",
-        res: ["https://sportident.online/ol_new/?id=2058", "https://sportident.online/ol_new/?id=2059"]
+        split: ["https://sportident.online/ol_new/?id=2058", "https://sportident.online/ol_new/?id=2059"],
+        bulletin: "https://orgeo.ru/files/event/file/39506_9012e3f299.pdf"
     },
     {
         id: 'MSK_20241212_1',
@@ -13967,9 +13967,9 @@ let mskEvents2025 = [
         place: "Стадион Ромашково, Лыжная база/кафе",
         type: "ORIENT",
         coord: [55.734337, 37.355148],
+        split: "https://sportident.online/ol_new/?id=2070",
         orgeo: 39728,
-        endReg: "2024-12-19 23:55",
-        res: "https://sportident.online/ol_new/?id=2070"
+        endReg: "2024-12-19 23:55"
     },
     {
         id: 'MSK_20241222_2',
@@ -14370,8 +14370,8 @@ let mskEvents2025 = [
         coord: [55.742252, 37.391785],
         orgeo: 40142,
         endReg: "2025-02-13 23:55",
-        bulletin: "https://docs.google.com/document/d/1eQjRWCQFOBSe66RDTNhYSFkYf2UlUVGvXezbocJgq8Q/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2157"
+        split: "https://sportident.online/ol_new/?id=2157",
+        bulletin: "https://docs.google.com/document/d/1eQjRWCQFOBSe66RDTNhYSFkYf2UlUVGvXezbocJgq8Q/edit?usp=sharing"
     },
     {
         id: 'MSK_20250216_1',
@@ -14870,8 +14870,8 @@ let mskEvents2025 = [
         coord: [55.77132, 37.413094],
         orgeo: 39784,
         endReg: "2025-03-28 23:55",
-        bulletin: "https://docs.google.com/document/d/1gy3KbP970r3DgZITs1lyFwppBA-OhgbyvolqegmZuMc/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2204"
+        split: "https://sportident.online/ol_new/?id=2204",
+        bulletin: "https://docs.google.com/document/d/1gy3KbP970r3DgZITs1lyFwppBA-OhgbyvolqegmZuMc/edit?usp=sharing"
     },
     {
         id: 'MSK_20250401_1',
@@ -15031,9 +15031,9 @@ let mskEvents2025 = [
         place: "Сквер по адресу: Новинский бульвар, 18А",
         type: "ORIENT",
         coord: [55.754276, 37.585926],
+        split: "https://sportident.online/ol_new/?id=2213",
         orgeo: 40290,
-        bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2213"
+        bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
     {
         id: 'MSK_20250413_1',
@@ -15101,9 +15101,9 @@ let mskEvents2025 = [
         place: "Вост. часть Верхнего Кузьминского пруда",
         type: "ORIENT",
         coord: [55.688923, 37.800564],
+        split: "https://sportident.online/ol_new/?id=2220",
         orgeo: 42329,
-        endReg: "2025-04-09 23:55",
-        res: "https://sportident.online/ol_new/?id=2220"
+        endReg: "2025-04-09 23:55"
     },
     {
         id: 'MSK_20250415_1',
@@ -15287,6 +15287,7 @@ let mskEvents2025 = [
         place: "Лыткарино (Волкуша, бугор)",
         type: "ORIENT",
         coord: [55.600044, 37.90942],
+        split: "https://sportident.online/ol_new/?id=2248",
         orgeo: 43840,
         o_gps: {
             '26-М21Э': 22335,
@@ -15309,8 +15310,7 @@ let mskEvents2025 = [
             '27-Ж16А/15': 22351,
             '27-ALL': 22352,
             '27-М35/40': 22411
-        },
-        res: "https://sportident.online/ol_new/?id=2248"
+        }
     },
     {
         id: 'MSK_20250429_1',
@@ -16310,10 +16310,10 @@ let mskEvents2025 = [
         place: "Когда-нибудь мы побегаем и тут",
         type: "ORIENT",
         coord: [55.75206, 37.617775],
+        split: "https://sportident.online/ol_new/?id=2366",
         orgeo: 44866,
         owner: "OPEN_BAND",
-        bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2366"
+        bulletin: "https://docs.google.com/document/d/1vo09hp9m8VVmJmCJ9KpzPgsRyg1WhopQqbMKTZ8JJd8/edit?usp=sharing"
     },
     {
         id: 'MSK_20250802_1',
@@ -17102,8 +17102,8 @@ let mskEvents2025 = [
         coord: [55.625355, 37.899097],
         orgeo: 46619,
         endReg: "2025-10-02 23:55",
-        bulletin: "https://docs.google.com/document/d/1Q9Zulzo94sUhNz3tc49jDHwKg-5Bpa_V67JfGpRncZM/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2467"
+        split: "https://sportident.online/ol_new/?id=2467",
+        bulletin: "https://docs.google.com/document/d/1Q9Zulzo94sUhNz3tc49jDHwKg-5Bpa_V67JfGpRncZM/edit?usp=sharing"
     },
     {
         id: 'MSK_20251004_3',
@@ -17170,8 +17170,8 @@ let mskEvents2025 = [
         coord: [55.762096, 37.402733],
         orgeo: 39787,
         endReg: "2025-10-09 23:55",
-        bulletin: "https://docs.google.com/document/d/1U1V6yYfnvtPjtGDTyd6YQ7IBayg1VWJbEd8LLndZnz8/edit?usp=sharing",
-        res: "https://sportident.online/ol_new/?id=2487"
+        split: "https://sportident.online/ol_new/?id=2487",
+        bulletin: "https://docs.google.com/document/d/1U1V6yYfnvtPjtGDTyd6YQ7IBayg1VWJbEd8LLndZnz8/edit?usp=sharing"
     },
     {
         id: 'MSK_20251011_1',
@@ -18062,9 +18062,9 @@ let mskEvents2025 = [
         place: "МФТИ",
         type: "ORIENT",
         coord: [55.929585, 37.521267],
+        split: "https://sportident.online/ol_new/?id=2454",
         orgeo: 47956,
-        reg: "https://sportident.online/entry/?id=6845",
-        res: "https://sportident.online/ol_new/?id=2454"
+        reg: "https://sportident.online/entry/?id=6845"
     },
     {
         id: 'MSK_20251204_1',
@@ -18105,11 +18105,11 @@ let mskEvents2025 = [
         orgeo: 47961,
         endReg: "2025-12-03 23:55",
         bulletin: "https://docs.google.com/document/d/1oFkA8BmL6_x5As83JYIjbC0ppWTwSq07ph8eVXU1hZ0/edit?usp=sharing",
+        split: ["https://sportident.online/ol_new/?id=2562", "https://sportident.online/ol_new/?id=2563"],
         o_gps: {
             'М40-1': 23949,
             'М40-2': 23950
-        },
-        res: ["https://sportident.online/ol_new/?id=2562", "https://sportident.online/ol_new/?id=2563"]
+        }
     },
     {
         id: 'MSK_20251211_1',

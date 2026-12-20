@@ -11227,7 +11227,6 @@ let fsorEvents = [
             'https://mayaksbor.ru/news/sports/v_sosnovom_boru_zavershilsya_chempionat_rossii_po_sportivnomu_orientirovaniyu/'
         ],
         res: [
-            'http://sportident.online/ol/?id=356',
             'https://rufso.ru/wp-content/uploads/2021/08/ЧР-кросс-спринт.pdf',
             'https://o-site.spb.ru/_races/210531/210529_REZ_CHEMP.htm',
             'https://o-site.spb.ru/_races/210531/210530_REZ_CHEMP.htm',
@@ -11239,7 +11238,8 @@ let fsorEvents = [
         split: [
             'https://o-site.spb.ru/_races/210531/210529_split_CHEMP.htm',
             'https://o-site.spb.ru/_races/210531/210530_spl_champ.htm',
-            'https://o-site.spb.ru/_races/210531/210531_spl_champ.htm'
+            'https://o-site.spb.ru/_races/210531/210531_spl_champ.htm',
+            'http://sportident.online/ol/?id=356'
         ],
         starters: {'2021-05-29': 117, '2021-05-30': 121, '2021-05-31': 114},
         finishers: {'2021-05-29': 109, '2021-05-30': 117, '2021-05-31': 104},

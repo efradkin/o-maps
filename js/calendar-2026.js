@@ -5038,13 +5038,13 @@ let events2026 = [
         coord: [60.173629, 30.524763],
         endReg: '2026-12-17',
         bulletin: 'https://o-site.spb.ru/_races/261220/261220_info.pdf',
+        res: 'https://o-site.spb.ru/_races/261220/261220_resof.pdf',
         split: 'https://o-site.spb.ru/_races/261220/split.html',
         starters: 591,
         finishers: 556,
         owner: 'WN',
         map: 'kavgolovo_2017',
-        reskeep: 960,
-        foto: 4
+        reskeep: 960
     },
     {
         id: 'SPB_20261220_2',

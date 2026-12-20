@@ -9643,7 +9643,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
-        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220613_KKP_1split.htm',
+        split: ['https://o-site.spb.ru/_races/220613-16_KKP/220613_KKP_1split.htm', 'https://sportident.online/ol_new/?id=777'],
         starters: 2279,
         finishers: 2166,
         video: [
@@ -9660,8 +9660,7 @@ let commonEvents = [
             'Ж': 13334,
             'М45/21А': 13401,
             'ALL': 13348
-        },
-        res: 'https://sportident.online/ol_new/?id=777'
+        }
     },
     {
         id: 'SPB_20220614_1',
@@ -9673,7 +9672,7 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
-        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220614_KKP_2split.htm',
+        split: ['https://o-site.spb.ru/_races/220613-16_KKP/220614_KKP_2split.htm', 'https://sportident.online/ol_new/?id=778'],
         starters: 2208,
         finishers: 2051,
         map: 'kkp_paltsevo_2022_06_14',
@@ -9692,8 +9691,7 @@ let commonEvents = [
             'https://rutube.ru/video/dde67d2dd1ae459b0693e8b180183657/'
         ],
         reskeep: 547,
-        strava: 7306552917,
-        res: 'https://sportident.online/ol_new/?id=778'
+        strava: 7306552917
     },
     {
         id: 'SPB_20220615_1',
@@ -9735,8 +9733,8 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '220613-16_KKP',
-        res: ['https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_of.rar', 'https://sportident.online/ol_new/?id=780'],
-        split: 'https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_4split.htm',
+        res: 'https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_of.rar',
+        split: ['https://o-site.spb.ru/_races/220613-16_KKP/220616_KKP_4split.htm', 'https://sportident.online/ol_new/?id=780'],
         starters: 2119,
         finishers: 2026,
         map: 'kkp_paltsevo_2022_06_16',
@@ -9856,8 +9854,8 @@ let commonEvents = [
         name: 'Чемпионат и Первенство ЦФО',
         info: 'Лично-командные соревнования. Группы: МЖ-Элита, МЖ-14, 16, 18.',
         fmt: 'спринт, лонг, эстафета 3х',
-        owner: 'FSOR',
-        res: 'https://sportident.online/ol_new/?id=793'
+        split: 'https://sportident.online/ol_new/?id=793',
+        owner: 'FSOR'
     },
     {
         id: 'MAJOR_20220623_5',
@@ -10205,11 +10203,8 @@ let commonEvents = [
             '18-М': 14126,
             '18-Ж': 14127
         },
-        res: [
-            'https://sportident.online/ol_new/?id=881',
-            'https://sportident.online/ol_new/?id=883',
-            'https://sportident.online/ol_new/?id=885'
-        ]
+        res: ['https://sportident.online/ol_new/?id=881', 'https://sportident.online/ol_new/?id=883'],
+        split: 'https://sportident.online/ol_new/?id=885'
     },
     {
         id: 'SPB_20220917_1',
@@ -10915,11 +10910,11 @@ let commonEvents = [
         o_stuff: [5474, 5475, 5476, 5482, 5496, 5497, 5498, 5499, 5530],
         map: 'pavlovsk_school_464',
         res: [
-            'https://sportident.online/ol_new/?id=1189',
             'https://sportident.online/ol_new/?id=1190',
             'https://sportident.online/ol_new/?id=1197',
             'https://sportident.online/ol_new/?id=1198'
-        ]
+        ],
+        split: 'https://sportident.online/ol_new/?id=1189'
     },
     {
         id: 'MAJOR_20230413_4',
@@ -11117,8 +11112,8 @@ let commonEvents = [
         coord: [54.718834, 37.249088],
         owner: 'FSOR',
         orgeo: 28427,
-        res: [
-            'https://rufso.orgeo.ru/event/results/28427',
+        res: 'https://rufso.orgeo.ru/event/results/28427',
+        split: [
             'https://sportident.online/ol_new/?id=1219',
             'https://sportident.online/ol_new/?id=1220',
             'https://sportident.online/ol_new/?id=1221'
@@ -11375,7 +11370,10 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
-        res: ['https://o-site.spb.ru/_races/230617-22_KKP/230619_res.pdf', 'https://sportident.online/ol_new/?id=1306'],
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230619_res.pdf',
+        split: 'https://sportident.online/ol_new/?id=1306',
+        starters: 2281,
+        finishers: 2157,
         strava: 9321298380,
         reskeep: 599,
         map: 'kkp_prudy_2023_06_19',
@@ -11411,7 +11409,10 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
-        res: ['https://o-site.spb.ru/_races/230617-22_KKP/230620_res.pdf', 'https://sportident.online/ol_new/?id=1307'],
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230620_res.pdf',
+        split: 'https://sportident.online/ol_new/?id=1307',
+        starters: 2236,
+        finishers: 2133,
         strava: 9321303067,
         reskeep: 600,
         map: 'kkp_prudy_2023_06_20',
@@ -11445,7 +11446,10 @@ let commonEvents = [
         start: 'KKP',
         region: 'SPB',
         o_site: '230617-22_KKP',
-        res: ['https://o-site.spb.ru/_races/230617-22_KKP/230621-res.pdf', 'https://sportident.online/ol_new/?id=1308'],
+        res: 'https://o-site.spb.ru/_races/230617-22_KKP/230621-res.pdf',
+        split: 'https://sportident.online/ol_new/?id=1308',
+        starters: 2214,
+        finishers: 2090,
         strava: 9321307758,
         reskeep: 601,
         video: [
@@ -12657,7 +12661,8 @@ let commonEvents = [
         orgeo: 33202,
         orgeo_live: true,
         endReg: '2024-02-11 20:00',
-        res: ['https://orgeo.ru/files/event/file/33202_f0bf45d81e.zip', 'https://sportident.online/ol_new/?id=1621'],
+        res: 'https://orgeo.ru/files/event/file/33202_f0bf45d81e.zip',
+        split: 'https://sportident.online/ol_new/?id=1621',
         starters: 153,
         finishers: 149,
         o_gps: {
@@ -13235,7 +13240,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
-        res: ['https://o-site.spb.ru/_races/240615-20_KKP/240617_res1.pdf', 'https://sportident.online/ol_new/?id=1831'],
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240617_res1.pdf',
+        split: 'https://sportident.online/ol_new/?id=1831',
         starters: 2497,
         finishers: 2304,
         strava: 11675022463,
@@ -13267,7 +13273,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
-        res: ['https://o-site.spb.ru/_races/240615-20_KKP/240618_res2.pdf', 'https://sportident.online/ol_new/?id=1832'],
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240618_res2.pdf',
+        split: 'https://sportident.online/ol_new/?id=1832',
         starters: 2453,
         finishers: 2337,
         strava: 11681133944,
@@ -13298,7 +13305,10 @@ let commonEvents = [
         region: 'SPB',
         o_site: '240615-20_KKP',
         bulletin: 'http://o-nw.ru/kkp_bulletin',
-        res: ['https://o-site.spb.ru/_races/240615-20_KKP/240619_res3.pdf', 'https://sportident.online/ol_new/?id=1835'],
+        res: 'https://o-site.spb.ru/_races/240615-20_KKP/240619_res3.pdf',
+        split: 'https://sportident.online/ol_new/?id=1835',
+        starters: 2466,
+        finishers: 2324,
         strava: 11688407003,
         map: 'kkp_2024_06_19',
         o_gps: {
@@ -14885,11 +14895,8 @@ let commonEvents = [
         fmt: 'спринт, лонг',
         owner: 'FSOR',
         map: 'pavlovsk_school_464',
-        res: [
-            'https://sportident.online/ol_new/?id=2212',
-            'https://sportident.online/ol_new/?id=2214',
-            'https://sportident.online/ol_new/?id=2217'
-        ]
+        res: ['https://sportident.online/ol_new/?id=2212', 'https://sportident.online/ol_new/?id=2214'],
+        split: 'https://sportident.online/ol_new/?id=2217'
     },
     {
         id: 'MAJOR_20250410_2',
@@ -16252,11 +16259,8 @@ let commonEvents = [
         fmt: 'спринт, классика, эстафета 3х',
         owner: 'FSOR',
         map: 'dp_shk71_2021',
-        res: [
-            'https://sportident.online/ol_new/?id=2420',
-            'https://sportident.online/ol_new/?id=2426',
-            'https://sportident.online/ol_new/?id=2429'
-        ]
+        res: ['https://sportident.online/ol_new/?id=2420', 'https://sportident.online/ol_new/?id=2426'],
+        split: 'https://sportident.online/ol_new/?id=2429'
     },
     {
         id: 'MAJOR_20250918_2',

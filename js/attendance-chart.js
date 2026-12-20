@@ -21,13 +21,16 @@
    Подключение: до этого файла — Chart.js, owners.js, starts.js и все
    календари из ATT_LOCAL_SOURCES и ATT_OTHER_SOURCES; на странице —
    <canvas> и <p> для итогов, затем initAttendanceChart(id canvas, id p).
+   Над диаграммой — переключатель «Участники» / «Старты» (стартовые дни).
    Для другого региона — третий аргумент {region, localSources, otherSources}.
    ===================================================================== */
 
 // Всё внутри функции: на charts-spb.html много своих глобальных имён.
 // Наружу выходит только initAttendanceChart.
 const initAttendanceChart = (() => {
-    const ATT_TOP = 5;
+    // Сколько организаторов показывать отдельно (остальные - «Другие организаторы»).
+    // Можно менять: цвета берутся по порядку из ATT_COLORS.owners.
+    const ATT_TOP = 6;
 
     /* Короткие названия для легенды; остальные — title или name из owners.js. */
     const ATT_SHORT_NAMES = {
@@ -75,6 +78,21 @@ const initAttendanceChart = (() => {
         if (m10 === 1 && m100 !== 11) return one;
         if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
         return many;
+    }
+
+    // Дни события 'YYYY-MM-DD': date..endDate включительно (не больше 400).
+    function eventDays(e) {
+        const first = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(listOf(e.date)[0] ?? ''));
+        if (!first) return [];
+        const last = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(listOf(e.endDate)[0] ?? '')) || first;
+        const d = new Date(Date.UTC(+first[1], first[2] - 1, +first[3]));
+        const end = new Date(Date.UTC(+last[1], last[2] - 1, +last[3]));
+        const days = [];
+        while (d <= end && days.length < 400) {
+            days.push(d.toISOString().substring(0, 10));
+            d.setUTCDate(d.getUTCDate() + 1);
+        }
+        return days.length ? days : [first[0]];
     }
 
     /* ============================ разбор ============================ */
@@ -161,7 +179,34 @@ const initAttendanceChart = (() => {
                 points.push({year: +date.substring(0, 4), n: n, owners: [...new Set(ownersOf(r))]});
             }
         }
-        return points;
+
+        // Старты: один стартовый день записи = 1 (числа участников не нужны).
+        // Дни записи - даты из ключей starters/finishers, иначе date..endDate.
+        // У общей записи - только дни, которых нет у её записей дней.
+        // Отменённые, будущие и рогейны не считаются.
+        const today = new Date().toISOString().substring(0, 10);
+        const daysOf = e => {
+            const keyed = rowsOf(e).map(row => row.key ? row.date : null).filter(Boolean);
+            return keyed.length ? [...new Set(keyed)] : eventDays(e);
+        };
+        const localAll = records.filter(r => isLocal(r) && !r.evt.cancelled);
+        const childDays = new Map();
+        for (const r of localAll) {
+            if (!parentOf(r)) continue;
+            const set = childDays.get(r.evt.parent) || new Set();
+            daysOf(r.evt).forEach(day => set.add(day));
+            childDays.set(r.evt.parent, set);
+        }
+        const starts = [];
+        for (const r of localAll) {
+            if (typesOf(r).some(t => String(t).includes('ROGAINE'))) continue;
+            const covered = r.evt.id ? childDays.get(r.evt.id) : null;
+            for (const day of daysOf(r.evt)) {
+                if (day > today || (covered && covered.has(day))) continue;
+                starts.push({year: +day.substring(0, 4), n: 1, owners: [...new Set(ownersOf(r))]});
+            }
+        }
+        return {people: points, starts: starts};
     }
 
     function ownerLabel(code) {
@@ -181,17 +226,25 @@ const initAttendanceChart = (() => {
         return p.owners.map(o => [o, p.n / p.owners.length]);
     }
 
-    function buildData(points) {
+    // keep - организаторы, чьи цвета (места в палитре) надо сохранить:
+    // при переключении вида цвет остаётся за организатором, а не за местом.
+    function buildData(points, keep = []) {
         const totals = new Map();
         for (const p of points) {
             for (const [o, n] of shares(p)) if (o) totals.set(o, (totals.get(o) || 0) + n);
         }
         const top = [...totals.entries()].sort((a, b) => b[1] - a[1]).slice(0, ATT_TOP).map(x => x[0]);
-        const cats = top.map((code, i) => ({
-            key: code, label: ownerLabel(code), slot: i
-        }));
-        cats.push({key: 'OTHER', label: 'Другие организаторы', slot: 5});
-        cats.push({key: 'NONE', label: 'Организатор не указан', slot: 6});
+        // slot - номер цвета в ATT_COLORS.owners. Без keep - 0..ATT_TOP-1; кого нет
+        // в keep - запасные ATT_TOP, ATT_TOP+1, ... (свободные места keep не занимаются,
+        // иначе цвет перешёл бы к другому организатору)
+        let spare = ATT_TOP;
+        const cats = top.map((code, i) => {
+            const kept = keep.indexOf(code);
+            const slot = !keep.length ? i : (kept >= 0 ? kept : spare++);
+            return {key: code, label: ownerLabel(code), slot: slot};
+        });
+        cats.push({key: 'OTHER', label: 'Другие организаторы', slot: 'other'});
+        cats.push({key: 'NONE', label: 'Организатор не указан', slot: 'none'});
         const catOf = o => top.includes(o) ? o : (o ? 'OTHER' : 'NONE');
 
         const years = new Map();
@@ -215,7 +268,7 @@ const initAttendanceChart = (() => {
         const catTotals = {};
         for (const y of list) for (const [c, part] of Object.entries(y.parts)) catTotals[c] = (catTotals[c] || 0) + part.n;
         return {
-            cats: cats, years: list, catTotals: catTotals,
+            cats: cats, top: top, years: list, catTotals: catTotals,
             total: list.reduce((s, y) => s + y.total, 0),
             days: list.reduce((s, y) => s + y.days, 0)
         };
@@ -223,11 +276,45 @@ const initAttendanceChart = (() => {
 
     /* ============================ вывод ============================ */
 
-    // Цвета частей: 5 организаторов, «другие», «не указан»; для тёмной темы - свои ступени.
+    // Цвета частей: owners - организаторы по порядку (первые восемь проверены на
+    // различимость, в том числе при дальтонизме; дальше - по кругу), other -
+    // «Другие организаторы», none - «Организатор не указан». Для тёмной темы - свои ступени.
     const ATT_COLORS = {
-        light: ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#8a9099', '#c9ced4'],
-        dark: ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#7d848c', '#4a5049'],
+        light: {
+            owners: ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#6a4ce2', '#008a17', '#ec4647',
+                '#00808f', '#a05a2c', '#8f6bb5', '#5c7a29'],
+            other: '#7d848c', none: '#e3e6e9', noneLine: '#a9afb5',
+        },
+        dark: {
+            owners: ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#9887ef', '#0aac23', '#eb6263',
+                '#1fa3b3', '#c47a45', '#b08fd6', '#86a94a'],
+            other: '#8d949c', none: '#2c312d', noneLine: '#5f6660',
+        },
     };
+
+    // «Организатор не указан» - штриховка, чтобы не путать с серыми «Другими».
+    function hatch(base, line) {
+        const c = document.createElement('canvas');
+        c.width = c.height = 8;
+        const g = c.getContext('2d');
+        g.fillStyle = base;
+        g.fillRect(0, 0, 8, 8);
+        g.strokeStyle = line;
+        g.lineWidth = 1.5;
+        g.beginPath();
+        for (const o of [-8, 0, 8]) {
+            g.moveTo(o, 8);
+            g.lineTo(o + 8, 0);
+        }
+        g.stroke();
+        return g.createPattern(c, 'repeat');
+    }
+
+    function catColor(palette, slot) {
+        if (typeof slot === 'number') return palette.owners[slot % palette.owners.length];
+        if (slot === 'none') return hatch(palette.none, palette.noneLine);
+        return palette[slot];
+    }
 
     function isDark() {
         return document.documentElement.classList.contains('o-dark');
@@ -264,7 +351,7 @@ const initAttendanceChart = (() => {
     function chartColors(chart) {
         const palette = isDark() ? ATT_COLORS.dark : ATT_COLORS.light;
         chart.data.datasets.forEach((ds, i) => {
-            ds.backgroundColor = palette[attData.cats[i].slot];
+            ds.backgroundColor = catColor(palette, attData.cats[i].slot);
         });
         const ink = cssVar('--o-text', '#1e2620');
         const muted = cssVar('--o-text-muted', '#6a7468');
@@ -278,34 +365,43 @@ const initAttendanceChart = (() => {
         o.scales.x.grid.color = grid;
     }
 
-    function summaryHtml(d) {
+    // Два вида: участники (поле starters) и старты (стартовые дни).
+    const ATT_MODES = {
+        people: {
+            button: 'Участники',
+            title: 'Посещаемость местных стартов: участников за год',
+            unit: n => plural(n, 'участник', 'участника', 'участников'),
+        },
+        starts: {
+            button: 'Старты',
+            title: 'Местные старты: стартовых дней за год',
+            unit: n => plural(n, 'стартовый день', 'стартовых дня', 'стартовых дней'),
+        },
+    };
+
+    function summaryHtml(d, mode) {
         const last = d.years[d.years.length - 1];
         const best = d.years.reduce((a, b) => b.total > a.total ? b : a);
         const now = new Date();
         const lastNote = last.year === now.getFullYear()
             ? ' (по ' + now.toLocaleDateString('ru-RU', {day: 'numeric', month: 'long'}) + ')' : '';
         const share = d.total ? Math.round((d.catTotals.NONE || 0) * 100 / d.total) : 0;
-        return `<strong>Рекорд: ${nf.format(best.total)} участников в ${best.year} году. ` +
+        const unit = ATT_MODES[mode].unit;
+        let html = `<strong>Рекорд: ${nf.format(best.total)} ${unit(best.total)} в ${best.year} году. ` +
             `В ${last.year} году${lastNote}: ${nf.format(last.total)}. ` +
-            `Всего за ${d.years.length} ${plural(d.years.length, 'год', 'года', 'лет')}: ${nf.format(d.total)}, ` +
-            `${nf.format(d.days)} ${plural(d.days, 'стартовый день', 'стартовых дня', 'стартовых дней')}.</strong><br />` +
-            `Рогейны не учтены. Организатор не указан у ${share}% участий. Ранние годы неполные: протоколы есть не у всех стартов.`;
+            `Всего за ${d.years.length} ${plural(d.years.length, 'год', 'года', 'лет')}: ${nf.format(d.total)} ${unit(d.total)}` +
+            (mode === 'people' ? `, ${nf.format(d.days)} ${plural(d.days, 'стартовый день', 'стартовых дня', 'стартовых дней')}` : '') +
+            '.</strong><br />Рогейны не учтены. ';
+        html += mode === 'people'
+            ? `Организатор не указан у ${share}% участий. Ранние годы неполные: протоколы есть не у всех стартов.`
+            : `Стартовый день — день соревнований в календаре; отменённые не учтены. Организатор не указан у ${share}% дней.`;
+        return html;
     }
 
-    // opts (необязательно): {region: 'MSK', localSources: ['mskEvents2026', ...],
-    // otherSources: [...]} - по умолчанию СПб, как в calendar.html.
-    function initAttendanceChart(canvasId, summaryId, opts = {}) {
-        attRegion = opts.region || attRegion;
-        attLocalSources = opts.localSources || attLocalSources;
-        attOtherSources = opts.otherSources || attOtherSources;
-        const canvas = document.getElementById(canvasId);
-        if (!canvas || typeof Chart === 'undefined') return;
-        const points = collectPoints();
-        if (!points.length) return;
-        attData = buildData(points);
-        const d = attData;
+    function chartConfig(d, mode) {
         const narrow = window.innerWidth < 700;
-        const chart = new Chart(canvas, {
+        const unit = ATT_MODES[mode].unit;
+        return {
             type: 'bar',
             data: {
                 labels: d.years.map(y => String(y.year)),
@@ -332,7 +428,7 @@ const initAttendanceChart = (() => {
                 plugins: {
                     title: {
                         display: true,
-                        text: 'Посещаемость местных стартов: участников за год',
+                        text: ATT_MODES[mode].title,
                         font: {size: 15, weight: '600'},
                     },
                     legend: {position: 'top', labels: {boxWidth: 14, font: {size: 12}}},
@@ -342,33 +438,77 @@ const initAttendanceChart = (() => {
                         callbacks: {
                             title: items => items.length ? items[0].label + ' год' : '',
                             label: item => {
-                                const yr = d.years[item.dataIndex];
-                                const part = yr.parts[d.cats[item.datasetIndex].key];
-                                return ` ${item.dataset.label}: ${nf.format(Math.round(item.raw))} (${part.days} ` +
-                                    `${plural(part.days, 'день', 'дня', 'дней')})`;
+                                const value = ` ${item.dataset.label}: ${nf.format(Math.round(item.raw))}`;
+                                if (mode !== 'people') return value;
+                                const part = d.years[item.dataIndex].parts[d.cats[item.datasetIndex].key];
+                                return value + ` (${part.days} ${plural(part.days, 'день', 'дня', 'дней')})`;
                             },
                             footer: items => {
                                 if (!items.length) return '';
                                 const yr = d.years[items[0].dataIndex];
-                                return `Всего: ${nf.format(yr.total)}, ${yr.days} ` +
-                                    plural(yr.days, 'стартовый день', 'стартовых дня', 'стартовых дней');
+                                return `Всего: ${nf.format(yr.total)} ${unit(yr.total)}` + (mode === 'people'
+                                    ? `, ${yr.days} ${plural(yr.days, 'стартовый день', 'стартовых дня', 'стартовых дней')}` : '');
                             }
                         }
                     }
                 }
             },
             plugins: [totalsPlugin]
+        };
+    }
+
+    // opts (необязательно): {region: 'MSK', localSources: ['mskEvents2026', ...],
+    // otherSources: [...]} - по умолчанию СПб, как в calendar.html.
+    function initAttendanceChart(canvasId, summaryId, opts = {}) {
+        attRegion = opts.region || attRegion;
+        attLocalSources = opts.localSources || attLocalSources;
+        attOtherSources = opts.otherSources || attOtherSources;
+        const canvas = document.getElementById(canvasId);
+        if (!canvas || typeof Chart === 'undefined') return;
+        const points = collectPoints();
+        if (!points.people.length) return;
+        const people = buildData(points.people);
+        // старты - за те же годы, что и участники
+        const first = people.years[0].year, last = people.years[people.years.length - 1].year;
+        const data = {
+            people: people,
+            starts: buildData(points.starts.filter(p => p.year >= first && p.year <= last), people.top),
+        };
+        const summary = summaryId && document.getElementById(summaryId);
+
+        // переключатель вида - над диаграммой (классы bootstrap)
+        const bar = document.createElement('div');
+        bar.className = 'text-center mb-2';
+        bar.innerHTML = '<div class="btn-group btn-group-sm" role="group" aria-label="Что показывать">' +
+            Object.entries(ATT_MODES).map(([key, m]) =>
+                `<button type="button" class="btn btn-outline-secondary" data-mode="${key}">${m.button}</button>`).join('') +
+            '</div>';
+        canvas.parentNode.insertBefore(bar, canvas);
+
+        let chart = null;
+        const show = mode => {
+            attData = data[mode];
+            if (chart) chart.destroy();
+            chart = new Chart(canvas, chartConfig(attData, mode));
+            chartColors(chart);
+            chart.update();
+            if (summary) summary.innerHTML = summaryHtml(attData, mode);
+            bar.querySelectorAll('button').forEach(b => {
+                const on = b.dataset.mode === mode;
+                b.classList.toggle('active', on);
+                b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+        };
+        bar.addEventListener('click', ev => {
+            const b = ev.target.closest('button[data-mode]');
+            if (b && !b.classList.contains('active')) show(b.dataset.mode);
         });
-        chartColors(chart);
-        chart.update();
+        show('people');
         // смена темы (js/theme-toggle.js ставит класс на <html>) - перекрасить
         new MutationObserver(() => {
             chartColors(chart);
             chart.update();
         }).observe(document.documentElement, {attributes: true, attributeFilter: ['class']});
-
-        const summary = summaryId && document.getElementById(summaryId);
-        if (summary) summary.innerHTML = summaryHtml(d);
     }
 
     return initAttendanceChart;
