@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 sync_calendar.py — получение и обновление записей календаря O-Maps (js/calendar-*.js)
-по сайтам o-site.spb.ru, orgeo.ru, reg.o-time.ru и o-gps-center.ru, а также
+по сайтам o-site.spb.ru, orgeo.ru, reg.o-time.ru, sportident.online и o-gps-center.ru, а также
 по таблицам календарей Москвы.
 
 Шаги (по порядку; любой можно отключить ключом --skip или выбрать --only):
@@ -29,6 +29,9 @@ sync_calendar.py — получение и обновление записей �
   reskeep   reskeep.ru: номера протоколов (главная страница, весь список) —
             в поле reskeep записей (см. ниже); сертификат reskeep.ru отдаётся
             без промежуточного — он лежит в tools/extra_ca.pem;
+  sportident sportident.online: соревнования (entry/?id=N) — в reg, их
+            онлайн-трансляции (ol_new/?id=M) — в res записи своего дня (см.
+            «sportident.online» ниже);
   endreg    срок окончания заявок (endReg) по страницам регистрации из reg —
             orgeo, o-reg.spb.ru, sportident.online, reg.o-time.ru (как в
             fill_end_reg.py);
@@ -256,6 +259,41 @@ orgeo.ru/live/#/N) — запись с ним в поле orgeo; та же сс�
 («// reskeep: 123» или ссылка …event/get?id=123) не вписывается. Неуверенные
 совпадения — в «Проверить вручную», протоколы без записи — с -v в «Не созданы».
 
+sportident.online (шаг sportident). Два вида страниц: «Соревнования»
+(регистрация, entry/?id=N) и «Трансляции» (онлайн-результаты и сплиты,
+ol_new/?id=M; старый адрес ol/?id=M — та же трансляция). Отдельного поля нет:
+соревнование пишется ссылкой в reg, трансляция — ссылкой в res; дальше
+sync_results.py скачивает трансляцию (все группы) и, если в ней есть КП,
+переносит ссылку в split.
+  * Соревнования — из списков «Ориентирование» по регионам и годам
+    (?en&d=<год>&c=6&land=643&reg=<код>): СПб 78 и ЛО 47 — записи СПб, Москва 77
+    и МО 50 — записи Москвы, Самарская обл. 63 — Самары (SI_REGIONS); годы — с
+    2020 (раньше списков нет). Запись ищется по ссылке entry/?id=N в любом поле,
+    иначе по дате и словам, как события orgeo (только записи без своей ссылки
+    на соревнование sportident). Найденной записи ссылка добавляется в reg;
+    ссылка на список sportident (sportident.online/?en&…&reg=77) в reg
+    заменяется ссылкой на соревнование. Новые записи не создаются: не найденные
+    соревнования — с -v в «Не созданы», сомнительные — в «Проверить вручную».
+  * Трансляции соревнования — с кнопки «online» в списке и со страницы
+    соревнования («Протоколы старта и Онлайн результаты», по ссылке на день).
+    Трансляция идёт в запись соревнования, в даты которой входит её день; у
+    «зонтика» — в его дочернюю запись этого дня (ККП: соревнование в записи
+    «Камни Карельского перешейка», трансляции — в «ККП #1», «ККП #2»…).
+  * Трансляции без соревнования (их организаторы заводят отдельно) по региону
+    не отбираются: на сайте такого фильтра нет, а список трансляций показывает
+    только 15 последних. Поэтому шапки трансляций (название, дата, место)
+    просматриваются по номерам подряд и кэшируются в tools/sportident_cache.json
+    (как кэш, пишется и с -n; файл в .gitignore). С --all и --year — все номера,
+    которых нет в кэше (первый проход — около 3000 страниц, полчаса), иначе —
+    только последние SI_SCAN_BACK (300) номеров. Такая трансляция ищется по дате
+    и словам, как протокол reskeep, но в названии записи должно совпасть хотя бы
+    одно слово названия трансляции (одного места мало). Трансляции другого вида
+    спорта (по значку в списке трансляций, если он известен) пропускаются.
+  * Трансляция, ссылка на которую уже есть в любом поле записи (res, split…,
+    в любой форме: http/https, ol/ol_new, с &g=…), не добавляется.
+    Соревнование или трансляция в комментарии («// reg: 'https://sportident.online/entry/?id=7198'»)
+    — отвергнуты, не вписываются.
+
 Фиксация полей — комментарий «// !». Чтобы ни один шаг (в том числе
 import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не менял
 поле записи, поставьте после его значения, в той же строке, комментарий,
@@ -310,8 +348,8 @@ place: начальные п., д., ст., гор. удаляются во вс�
   --year Y         старты года Y (YYYY или YYYY-YYYY; можно повторять).
   --all            вся история.
   --only STEPS     выполнить только эти шаги (через запятую:
-                   msk,malakhit,osite,orgeo,otime,reskeep,endreg,names,
-                   results,ogps,tracks).
+                   msk,malakhit,osite,orgeo,otime,reskeep,sportident,
+                   endreg,names,results,ogps,tracks).
   --skip STEPS     пропустить эти шаги.
   -n, --dry-run    ничего не записывать в --src, только показать.
   -v, --verbose    подробный отчёт: расхождения name/place/fmt/type, события
@@ -338,6 +376,7 @@ import argparse
 import concurrent.futures as cf
 import datetime as dt
 import html
+import json
 import math
 import os
 import re
@@ -362,7 +401,7 @@ import fill_ogps as OG          # noqa: E402  токены, прогресс, Te
 import fill_bulletins as FB     # noqa: E402  разбор calendar-*.js, бюллетени
 import fill_end_reg as FE       # noqa: E402  сайты регистрации
 
-STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'endreg', 'names', 'results', 'ogps', 'tracks']
+STEPS = ['msk', 'malakhit', 'osite', 'orgeo', 'otime', 'reskeep', 'sportident', 'endreg', 'names', 'results', 'ogps', 'tracks']
 FRESH_DEFAULT = 14
 SERIES_DAYS = 14        # страница о-сайта длиннее — серия/сезон, а не один старт
 UMBRELLA_DAYS = 60      # записи длиннее — «зонтики», по словам не сопоставляются
@@ -3381,6 +3420,435 @@ def link_reskeep(cal, events, rep, scope, fetcher=None, workers=2):
               'reskeep ' + ', '.join('%d «%s» %s' % (rid, n, how) for rid, n, how in items))
 
 
+# ------------------------------------------------------------------- sportident.online
+
+SI = 'https://sportident.online/'
+SI_REGIONS = {'SPB': (78, 47), 'MSK': (77, 50), 'SAMARA': (63,)}   # коды регионов в списке соревнований
+SI_SPORT = 6            # вид «Ориентирование» в списке соревнований (c=6)
+SI_FIRST_YEAR = 2020    # раньше списков по годам на сайте нет
+SI_OL_TYPES = {6, 7, 11}   # значки списка трансляций: ориентирование, другое, туризм (рогейны)
+SI_CACHE = os.path.join(TOOLS, 'sportident_cache.json')
+SI_SCAN_BACK = 300      # без --all/--year просматриваются только столько последних номеров трансляций
+SI_WORKERS = 2          # сайт сбрасывает соединения при частых запросах
+SI_ENTRY = re.compile(r'sportident\.online/entry/?\?(?:[^#\s\'"]*?&)?id=(\d+)', re.I)
+SI_OL = re.compile(r'sportident\.online/ol(?:_new)?/?\?(?:[^#\s\'"]*?&)?id=(\d+)', re.I)
+SI_LIST_LINK = re.compile(r'^https?://(?:www\.)?sportident\.online/?(?:\?(?![^#]*\bid=)[^#]*)?$', re.I)
+SI_MONTH = re.compile(r"""class=['"]month_en['"][^>]*>\s*[А-Яа-яЁё]+\s+(\d{4})""")
+SI_DATES = re.compile(r'<b>(\d{1,2})\.(\d{1,2})(?:<br>(\d{1,2})\.(\d{1,2}))?</b>')
+SI_OL_ROW = re.compile(r"""<b>(\d{2})\.(\d{2})\.(\d{4})</b>.*?ONLINE\((\d+)\)['"]?>\s*<img[^>]*src=['"][^'"]*img/(\d+)\.png""",
+                       re.S | re.I)
+
+
+def si_entry_url(eid):
+    return SI + 'entry/?id=%d' % eid
+
+
+def si_ol_url(oid):
+    return SI + 'ol_new/?id=%d' % oid
+
+
+def si_place(text):
+    """«Россия > Ленинградская обл. > Яппиля» -> «Яппиля» (страна и регион не нужны для сравнения)."""
+    parts = [clean(x) for x in (text or '').split('>')]
+    parts = [x for x in parts if x]
+    return ', '.join(parts[2:] or parts[-1:])
+
+
+def si_competitions(page, region):
+    """Список соревнований (?en&d=Y&c=6&land=643&reg=R) -> [dict(id, d0, d1, name, place, region, ol)].
+    Дата в строке — без года: год берётся из ближайшего заголовка месяца выше («Октябрь 2026»);
+    ol — номера трансляций с кнопки «online» (ONLINE(N))."""
+    heads = [(m.start(), int(m.group(1))) for m in SI_MONTH.finditer(page)]
+    ds = list(SI_DATES.finditer(page))
+    out = []
+    for k, m in enumerate(ds):
+        chunk = page[m.end(): ds[k + 1].start() if k + 1 < len(ds) else len(page)]
+        e = re.search(r"""entry/\?id=(\d+)['"][^>]*>(.*?)</a>""", chunk, re.S)
+        year = next((y for p, y in reversed(heads) if p < m.start()), None)
+        if not e or not year:
+            continue
+        try:
+            d0 = d1 = dt.date(year, int(m.group(2)), int(m.group(1)))
+            if m.group(3):
+                d1 = dt.date(year, int(m.group(4)), int(m.group(3)))
+                if d1 < d0:                 # 30.12–02.01
+                    d1 = d1.replace(year=year + 1)
+        except ValueError:
+            continue
+        pl = re.search(r"""<font color=['"]black['"]>(.*?)</font>""", chunk, re.S)
+        out.append(dict(id=int(e.group(1)), d0=d0, d1=d1, name=clean(e.group(2)),
+                        place=si_place(pl.group(1) if pl else ''), region=region,
+                        ol=[int(x) for x in re.findall(r'ONLINE\((\d+)\)', chunk)]))
+    return out
+
+
+def si_ol_head(page):
+    """Шапка трансляции (ol_new/?id=N): «название<br>дата<br>место» -> dict(date, name, place) или None
+    (трансляции нет или она пуста)."""
+    m = re.search(r"""class=['"]name_comp['"]>(.*?)</td>""", page or '', re.S)
+    if not m:
+        return None
+    lines = [clean(x) for x in re.split(r'<br\s*/?>', m.group(1))]
+    for k, s in enumerate(lines):
+        d = re.fullmatch(r'(\d{1,2})\.(\d{1,2})\.(\d{4})', s)
+        if not d:
+            continue
+        try:
+            day = dt.date(int(d.group(3)), int(d.group(2)), int(d.group(1)))
+        except ValueError:
+            return None
+        rest = [x for x in lines[k + 1:] if x]
+        return dict(date=day.isoformat(), name=' '.join(x for x in lines[:k] if x),
+                    place=rest[0] if rest else '')
+    return None
+
+
+def si_load_cache():
+    try:
+        with open(SI_CACHE, encoding='utf-8') as f:
+            c = json.load(f)
+        if isinstance(c, dict) and isinstance(c.get('ol'), dict):
+            return c
+    except (OSError, ValueError):
+        pass
+    return {'version': 1, 'ol': {}}
+
+
+def si_save_cache(cache, rep):
+    try:
+        tmp = SI_CACHE + '.tmp'
+        with open(tmp, 'w', encoding='utf-8') as f:
+            json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
+        os.replace(tmp, SI_CACHE)
+    except OSError as ex:
+        rep.error('sportident: кэш не записан: %s' % ex)
+
+
+def si_years(scope):
+    today = dt.date.today()
+    last = today.year + 1
+    if scope.kind == 'fresh':
+        return list(range(max(scope.since.year, SI_FIRST_YEAR), last + 1))
+    if scope.kind == 'years':
+        return [y for y in scope.years if SI_FIRST_YEAR <= y <= last]
+    return list(range(SI_FIRST_YEAR, last + 1))
+
+
+def sportident_load(scope, workers, rep):
+    """Всё, что нужно шагу sportident: (соревнования {id: dict}, трансляции {id: dict(date, name,
+    place, type, entry)}). Шапки трансляций кэшируются в tools/sportident_cache.json."""
+    fetcher = Fetcher(retries=4)
+    workers = max(1, min(workers, SI_WORKERS))
+    # 1. списки соревнований по регионам и годам
+    urls = {}
+    for region, codes in SI_REGIONS.items():
+        for code in codes:
+            for y in si_years(scope):
+                urls[SI + '?en&d=%d&c=%d&land=643&reg=%d' % (y, SI_SPORT, code)] = region
+    comps = {}
+    for u, x in fetcher.many(list(urls), 'utf-8', workers, 'списки sportident').items():
+        if isinstance(x, Exception):
+            rep.error('sportident: список %s: %s' % (u, x))
+            continue
+        for c in si_competitions(x[0], urls[u]):
+            comps.setdefault(c['id'], c)
+    wanted = {i: c for i, c in comps.items() if scope.hits(c['d0'], c['d1'])}
+    # 2. страницы соревнований: ссылки «Протоколы старта и Онлайн результаты» (по дню каждая)
+    pages = {si_entry_url(i) + '&inf': c for i, c in wanted.items()}
+    for u, x in fetcher.many(list(pages), 'utf-8', workers, 'соревнования sportident').items():
+        c = pages[u]
+        if isinstance(x, Exception):
+            rep.error('sportident: соревнование %d: %s' % (c['id'], x))
+            continue
+        for oid in SI_OL.findall(x[0]):
+            if int(oid) not in c['ol']:
+                c['ol'].append(int(oid))
+    # 3. список трансляций (15 последних): номер, дата и значок вида
+    types, top = {}, 0
+    try:
+        page, _ = fetcher.get(SI + '?ol', 'utf-8')
+        for m in SI_OL_ROW.finditer(page):
+            types[int(m.group(4))] = int(m.group(5))
+        top = max(types or [0])
+    except Exception as ex:
+        rep.error('sportident: список трансляций: %s' % ex)
+    # 4. шапки трансляций: новые номера (и пустые — среди последних SI_SCAN_BACK) — по одной
+    #    странице первой группы (&g=1, она лёгкая)
+    cache = si_load_cache()
+    known = cache['ol']
+    need = {o for c in wanted.values() for o in c['ol']}
+    top = max([top] + list(need))
+    lo = 1 if scope.kind in ('all', 'years') else max(1, top - SI_SCAN_BACK)
+    scan = {o for o in range(lo, top + 1)
+            if str(o) not in known or (known[str(o)].get('empty') and o > top - SI_SCAN_BACK)}
+    scan |= {o for o in need if str(o) not in known or known[str(o)].get('empty')}
+    if scan:
+        print('sportident: шапок трансляций загрузить %d (номера %d–%d)%s' % (
+            len(scan), min(scan), max(scan), ' — первый полный проход, долго' if len(scan) > 500 else ''))
+    bad, todo = 0, sorted(scan)
+    for k in range(0, len(todo), 200):     # частями: длинный проход сохраняет кэш по ходу (обрыв не страшен)
+        part = todo[k:k + 200]
+        got = fetcher.many([si_ol_url(o) + '&g=1' for o in part], 'utf-8', workers,
+                           'трансляции sportident %d/%d' % (k + len(part), len(todo)))
+        for o in part:
+            x = got.get(si_ol_url(o) + '&g=1')
+            if isinstance(x, Exception) or x is None:
+                bad += 1
+                continue
+            head = si_ol_head(x[0])
+            known[str(o)] = head if head else {'empty': True}
+        if len(todo) > 200:
+            si_save_cache(cache, rep)
+    if bad:
+        rep.error('sportident: не загружено шапок трансляций: %d (в другой раз — заново)' % bad)
+    for o, t in types.items():
+        if str(o) in known and not known[str(o)].get('empty'):
+            known[str(o)]['type'] = t
+    si_save_cache(cache, rep)
+    entry_of = {o: i for i, c in wanted.items() for o in c['ol']}
+    ols = {}
+    for k, v in known.items():
+        if v.get('empty') or not v.get('date'):
+            continue
+        o = int(k)
+        ols[o] = dict(v, id=o, day=D(v['date']), entry=entry_of.get(o))
+    print('sportident: соревнований %d (в области %d), трансляций с датой %d; загружено страниц %d' % (
+        len(comps), len(wanted), len(ols), fetcher.count))
+    return wanted, ols
+
+
+def si_record_ids(r, rx):
+    """Номера sportident (rx — SI_ENTRY или SI_OL) во всех ссылках записи."""
+    out = set()
+    for k, v in r.v.items():
+        if k in ('id', 'date', 'endDate', 'name', 'place', 'info'):
+            continue
+        for u in rec_urls(r.get(k)):
+            out.update(int(x) for x in rx.findall(u))
+    return out
+
+
+def append_record_res(record, urls, why):
+    """Добавить ссылки в res (строка -> массив), не дублируя записанные."""
+    old = record.get('res')
+    vals = [x for x in aslist(old) if x not in (None, '')]
+    known = {url_key(x) for x in vals if isinstance(x, str)}
+    add = [u for u in urls if url_key(u) not in known]
+    if add:
+        vals += add
+        record.set('res', vals[0] if len(vals) == 1 else vals, why)
+
+
+# слова, которые есть в названиях стартов любого региона: по ним одним sportident не сопоставляется
+SI_GENERIC = {'открыт', 'городс', 'город', 'среди', 'москвы', 'москов', 'санкт', 'петерб', 'ленинг', 'област',
+              'большо', 'традиц', 'весенн', 'осенни', 'летний', 'зимний', 'юношес', 'детски', 'ветера', 'спорти',
+              'ориент', 'муници', 'районн', 'област', 'посвящ', 'памяти', 'приз', 'призы', 'турнир', 'фестив',
+              'спб', 'велокр', 'кросс', 'выбор', 'заданн', 'направ', 'общего', 'старта', 'ночном', 'ночной',
+              'осень', 'весна', 'зима', 'лето', 'кубка', 'ксо', 'клуб', 'федера', 'минист', 'спорта', 'лыжня',
+              'лыжным', 'гонкам', 'спарта'}
+# слова места, которые сами по себе ничего не говорят («Тарховский лесопарк» и «Томилинский лесопарк»)
+SI_PLACE_GENERIC = {'лесопа', 'парк', 'лесной', 'лес', 'база', 'стадио', 'озеро', 'поляна', 'площад', 'район',
+                    'посело', 'деревн', 'улица', 'ул', 'дом', 'пруд', 'пруды', 'гора', 'река', 'берег', 'школа',
+                    'лагерь', 'дол', 'центр', 'сквер', 'карьер'}
+SI_HIDDEN = re.compile(r'не\s+показывать|удалить|\bтест', re.I)   # служебные трансляции
+SI_SPB = re.compile(r'(?<!\w)(?:СПб|С-Пб|Санкт-Петербург\w*|Петербург\w*)(?!\w)', re.I)
+SI_KKP = re.compile(r'(?:камни|кубок)\s+карельск\w*\s+перешей', re.I)   # = «ККП»
+SI_MSK = re.compile(r'(?<!\w)(?:Москвы|Москва|МСК)(?!\w)', re.I)
+
+
+def si_name_toks(name):
+    """Слова названия для сравнения с записью: как OG.toks, плюс общие метки ЧиП, СПб и Москвы
+    (в записях — «ЧиП СПб», «ЧиП Москвы», в названиях sportident — «Чемпионат и Первенство
+    Санкт-Петербурга», «… города Москвы»)."""
+    name = name or ''
+    out = set(OG.toks(name))
+    if CHIP_ABBR.search(name) or CHIP_FULL.search(name):
+        out.add(CHIP_TOKEN)
+    if SI_SPB.search(name):
+        out.add('спб')
+    if SI_MSK.search(name):
+        out.add('москвы')
+    if SI_KKP.search(name):
+        out.add('ккп')
+    return out
+
+
+def si_fit(name, place, r):
+    """Подходит ли запись r названию и месту sportident -> (вес, общие слова, уверенно) или None.
+    Подходит: хотя бы одно «своё» общее слово названий (не из SI_GENERIC и GENERIC6) или два
+    общих слова названий (ЧиП + город) и общее слово места. Уверенно (для трансляций без
+    соревнования: их регион неизвестен) — «своё» слово названий и ещё общее слово места (или
+    место трансляции есть в названии записи) или второе «своё» слово; или ЧиП, город (СПб,
+    Москва) и общее слово места."""
+    en, rn = si_name_toks(name), si_name_toks(r.get('name'))
+    nn = en & rn
+    spec = {t for t in nn if t not in SI_GENERIC and t not in OG.GENERIC6 and t != CHIP_TOKEN}
+    ep = OG.toks(place or '') | OG.toks(name)
+    pp = (ep & OG.toks(r.get('place') or '')) - nn - SI_PLACE_GENERIC
+    if not spec and not (len(nn) >= 2 and pp):
+        return None
+    own_place = (OG.toks(place or '') & r.tok) - SI_PLACE_GENERIC                 # место трансляции — в названии или месте записи
+    strict = (bool(spec) and (bool(pp) or len(spec) >= 2 or bool(own_place))) or \
+        (CHIP_TOKEN in nn and bool(nn & {'спб', 'москвы'}) and bool(pp))   # «ЧиП СПб» + место
+    return len(spec) * 10 + len(pp) * 3 + len(nn), nn | pp, strict, spec
+
+
+def si_match(pool, children, name, place, d0, d1, strict=False):
+    """Записи для соревнования/трансляции sportident (даты d0..d1). Многодневное — записи внутри
+    его дат, по лучшей на каждый день (или «зонтик» на все дни); однодневное — запись, в даты
+    которой входит день, «зонтик» уступает дочерней записи этого дня.
+    strict — годятся только уверенные совпадения si_fit, остальные идут в сомнительные.
+    -> (записи, сомнительные [(запись, вес, слова)])."""
+    if not (si_name_toks(name) | OG.toks(place or '')):
+        return [], []
+    hits, sure_ids, spec_of = [], set(), {}
+    for r in pool:
+        if not (r.d0 and overlap(r.d0, r.d1, d0, d1)):
+            continue
+        if d1 > d0 and not (d0 <= r.d0 and r.d1 <= d1):
+            continue
+        fit = si_fit(name, place, r)
+        if fit:
+            hits.append((fit[0], r, fit[1]))
+            spec_of[r.id] = fit[3]
+            if fit[2] or not strict:
+                sure_ids.add(r.id)
+    if d0 == d1:
+        hits = day_records(hits, children, d0)
+        groups = [hits]
+    else:
+        ids = {h[1].id for h in hits}
+        hits = [h for h in hits if h[1].get('parent') not in ids]    # дочерние уступают «зонтику»
+        byday = defaultdict(list)
+        for h in hits:
+            byday[h[1].d0].append(h)
+        groups = list(byday.values())
+    sure, maybe = [], []
+    for g in groups:
+        if not g:
+            continue
+        g.sort(key=lambda h: -h[0])
+        best = g[0][1]
+        if (len(g) == 1 or g[1][0] < g[0][0]) and (best.id in sure_ids or best.get('parent') in sure_ids):
+            sure.append(best)
+        else:
+            maybe += [(h[1], h[0], sorted('ЧиП' if w == CHIP_TOKEN else w for w in h[2])) for h in g[:3]]
+    if d1 > d0 and len(sure) > 2:
+        # дни многодневного соревнования должны совпасть по одному слову: запись другого старта
+        # в один из дней («Фестиваль трейл-о (Карельские скалы)» в первый день ККП) отбрасывается
+        cnt = Counter(t for r in sure for t in spec_of.get(r.id, ()))
+        if cnt:
+            top, n = cnt.most_common(1)[0]
+            if n * 2 > len(sure):
+                for r in [r for r in sure if top not in spec_of.get(r.id, ())]:
+                    sure.remove(r)
+                    maybe.append((r, 0.0, sorted(spec_of.get(r.id, ()))))
+    return sure, maybe
+
+
+def link_sportident(cal, comps, ols, rep, scope):
+    """sportident.online: соревнование (entry/?id=N) — в reg записи, трансляции (ol_new/?id=M) — в res
+    записи своего дня (sync_results.py потом скачает их и перенесёт сплиты в split)."""
+    by_entry, by_ol = defaultdict(list), defaultdict(list)
+    for r in cal.recs:
+        for i in si_record_ids(r, SI_ENTRY):
+            by_entry[i].append(r)
+        for o in si_record_ids(r, SI_OL):
+            by_ol[o].append(r)
+    ign_entry, ign_ol = set(), set()
+    for f in cal.files.values():
+        for c in js_comments(f.text):
+            ign_entry.update(int(x) for x in SI_ENTRY.findall(c))
+            ign_ol.update(int(x) for x in SI_OL.findall(c))
+    children = defaultdict(list)
+    for r in cal.recs:
+        if r.get('parent') and r.d0:
+            children[r.get('parent')].append(r)
+
+    # 1. соревнования -> записи (запись, которую выбрали два соревнования, не связывается)
+    recs_of, claims = {}, defaultdict(list)
+    for i, c in sorted(comps.items(), key=lambda kv: (kv[1]['d0'], kv[0])):
+        if by_entry.get(i):
+            recs_of[i] = by_entry[i]
+            continue
+        title = 'sportident %d %s «%s»' % (i, c['d0'], c['name'])
+        if i in ign_entry:
+            rep.ignored.append(title)
+            continue
+        pool = [r for r in word_pool(cal, c['region'], scope) if not si_record_ids(r, SI_ENTRY)]
+        sure, maybe = si_match(pool, children, c['name'], c['place'], c['d0'], c['d1'])
+        if not sure:
+            if maybe:
+                rep.manual('%s (%s): возможно, %s' % (title, c['place'], near_text(maybe)))
+            elif rep.verbose:
+                rep.notnew.append('%s (%s): записи в календаре не найдено' % (title, c['place']))
+            continue
+        for r in sure:
+            claims[r].append(i)
+    for r, ids in claims.items():
+        if len(ids) > 1:
+            rep.manual('sportident: запись %s «%s» подходит нескольким соревнованиям: %s' % (
+                r.id, r.get('name'), ', '.join('%d «%s»' % (i, comps[i]['name']) for i in ids)))
+            continue
+        i = ids[0]
+        recs_of.setdefault(i, []).append(r)
+        old = aslist(r.get('reg'))
+        keep = [x for x in old if not (isinstance(x, str) and SI_LIST_LINK.match(x.strip()))]
+        why = 'sportident %d «%s» по дате и словам' % (i, comps[i]['name'])
+        if len(keep) != len(old):           # ссылка на список sportident -> на само соревнование
+            new = keep + [si_entry_url(i)]
+            r.set('reg', new[0] if len(new) == 1 else new, why + ' (вместо списка sportident)')
+        else:
+            append_record_reg(r, [si_entry_url(i)], why)
+
+    # 2. трансляции -> записи дня
+    pool = [r for r in cal.recs if r.d0 and (r.d1 - r.d0).days <= UMBRELLA_DAYS
+            and r.cf.name not in NOAUTO_FILES and r.cf.name != 'calendar-ski.js'
+            and not (r.types() & NOAUTO_TYPES)]
+    added = defaultdict(list)
+    for o, b in sorted(ols.items()):
+        day = b['day']
+        if by_ol.get(o) or not scope.hits(day, day):
+            continue
+        title = 'sportident трансляция %d %s «%s»' % (o, day, b['name'])
+        if o in ign_ol:
+            rep.ignored.append(title)
+            continue
+        if b['entry'] is not None:
+            recs = recs_of.get(b['entry'])
+            if not recs:
+                continue                    # соревнование не нашлось — о нём уже сказано
+            hits = [(1, r, set()) for r in recs if r.d0 <= day <= r.d1]
+            hits += [(1, k, set()) for r in recs for k in children.get(r.id, [])
+                     if k.d0 <= day <= k.d1 and k not in recs]
+            hits = day_records(hits, children, day)
+            if len(hits) > 1:
+                single = [h for h in hits if h[1].d0 == h[1].d1 == day]
+                hits = single if len(single) == 1 else hits
+            if len(hits) != 1:
+                rep.manual('%s (соревнование %d): %s' % (
+                    title, b['entry'], 'в этот день записей несколько: ' + ', '.join(h[1].id for h in hits)
+                    if hits else 'в этот день у записей соревнования (%s) нет старта' % ', '.join(r.id for r in recs)))
+                continue
+            added[hits[0][1]].append((o, b['name'], 'по соревнованию %d' % b['entry']))
+            continue
+        if b.get('type') is not None and b['type'] not in SI_OL_TYPES:
+            continue                        # другой вид спорта (по значку в списке трансляций)
+        if SI_HIDDEN.search(b['name']):
+            continue
+        sure, maybe = si_match(pool, children, b['name'], b['place'], day, day, strict=True)
+        r = sure[0] if sure else None
+        if r is None:
+            if maybe:
+                rep.manual('%s (%s): возможно, %s' % (title, b['place'], '; '.join(
+                    '%s «%s» (%.1f: %s)' % (x.id, x.get('name'), sc, ','.join(cm)) for x, sc, cm in maybe)))
+            continue
+        added[r].append((o, b['name'], 'по дате и словам'))
+    for r, items in added.items():
+        append_record_res(r, [si_ol_url(o) for o, _, _ in items],
+                          'sportident ' + ', '.join('%d «%s» %s' % (o, n, how) for o, n, how in items))
+
+
 def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
     """endReg по страницам регистрации и сопоставленным событиям Orgeo."""
     tasks = []
@@ -4876,7 +5344,7 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
     for f in cal.files.values():
         if f.error:
             rep.error('%s: файл не разобран: %s' % (f.name, f.error))
-    print('\n== o-site / orgeo / reskeep / endReg (%s) ==' % scope)
+    print('\n== o-site / orgeo / reskeep / sportident / endReg (%s) ==' % scope)
     in_scope = [r for r in cal.recs if r.d0 and scope.hits(r.d0, r.d1)]
     print('Записей календаря: %d, в области: %d' % (len(cal.recs), len(in_scope)), file=sys.stderr)
 
@@ -4975,6 +5443,9 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
         rk = reskeep_list(fetcher, rep)
         print('reskeep: протоколов %d' % len(rk))
         link_reskeep(cal, rk, rep, scope, fetcher, min(workers, 2))
+    if 'sportident' in steps:
+        comps, ols = sportident_load(scope, workers, rep)
+        link_sportident(cal, comps, ols, rep, scope)
     if 'names' in steps:
         owners = start_owners(starts_js)
         if owners is None:
@@ -5175,7 +5646,7 @@ def main():
         if 'malakhit' in steps:
             run_external([py, os.path.join(TOOLS, 'import_calendar_malakhit.py'), '--src', work] + scope.args(),
                          'Календарь «Малахита» (import_calendar_malakhit.py)')
-        if {'osite', 'orgeo', 'reskeep', 'endreg', 'names'} & set(steps):
+        if {'osite', 'orgeo', 'reskeep', 'sportident', 'endreg', 'names'} & set(steps):
             step_sites(work, scope, steps, a.workers, a.verbose, os.path.join(src, 'starts.js'))
         if 'otime' in steps:
             step_otime(work, scope, a.workers, a.verbose)

@@ -167,7 +167,8 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-Лонг",
         coord: [55.625459, 37.898916],
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
+        reg: ["https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=", "https://sportident.online/entry/?id=6951"],
+        split: "https://sportident.online/ol_new/?id=2631",
         map: '20250403_510'
     },
     {
@@ -187,7 +188,8 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "ЛГ-эст. 3 чел.",
         coord: [55.625459, 37.898916],
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
+        reg: ["https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=", "https://sportident.online/entry/?id=6952"],
+        split: "https://sportident.online/ol_new/?id=2632",
         map: '20250403_510'
     },
     {
@@ -737,7 +739,9 @@ let mskEvents2026 = [
         coord: [55.742275, 37.629002],
         endReg: "2026-04-01 23:55",
         bulletin: "https://docs.google.com/document/d/1_jzZs6Sv3zshjP0MKLynoqy2ZZpjDzvmhs2XfFzBSuQ/edit?tab=t.0",
-        map: 'novokuznetskaya_2026'
+        map: 'novokuznetskaya_2026',
+        res: "https://sportident.online/ol_new/?id=2745",
+        split: ["https://sportident.online/ol_new/?id=2746", "https://sportident.online/ol_new/?id=2748"]
     },
     {
         id: 'MSK_20260404_3',
@@ -746,6 +750,7 @@ let mskEvents2026 = [
         place: "Мега Белая Дача",
         type: "INDOOR",
         coord: [55.656368, 37.84515],
+        split: "https://sportident.online/ol_new/?id=2743",
         orgeo: 50819,
         bulletin: "https://docs.google.com/document/d/1_jzZs6Sv3zshjP0MKLynoqy2ZZpjDzvmhs2XfFzBSuQ/edit?tab=t.0"
     },
@@ -773,6 +778,7 @@ let mskEvents2026 = [
         coord: [55.738855, 37.394],
         endReg: "2026-04-02 23:55",
         bulletin: "https://docs.google.com/document/d/1v2tdCKAz6Ur-up4m-5fYTf1lZeGJcpgSpopG-zOn3ZA/edit?tab=t.0",
+        split: "https://sportident.online/ol_new/?id=2742",
         map: '20210531_872'
     },
     {
@@ -787,6 +793,7 @@ let mskEvents2026 = [
         coord: [55.742275, 37.629002],
         endReg: "2026-04-01 23:55",
         bulletin: "https://docs.google.com/document/d/1_jzZs6Sv3zshjP0MKLynoqy2ZZpjDzvmhs2XfFzBSuQ/edit?tab=t.0",
+        split: ["https://sportident.online/ol_new/?id=2750", "https://sportident.online/ol_new/?id=2751"],
         map: 'novokuznetskaya_2026'
     },
     {
@@ -838,7 +845,8 @@ let mskEvents2026 = [
         orgeo: [51346, 51446],
         orgeo_live: true,
         bulletin: "https://orgeo.ru/files/event/file/51446_e290db9240.pdf",
-        endReg: "2026-04-08 23:50"
+        endReg: "2026-04-08 23:50",
+        res: "https://sportident.online/ol_new/?id=2763"
     },
     {
         id: 'MSK_20260411_2',
@@ -884,7 +892,8 @@ let mskEvents2026 = [
         endReg: "2026-04-09 23:55",
         bulletin: "https://docs.google.com/document/d/1P46PuvgpEUD9uhOLCFQV-nUistPO8DRdJLE6uax8Ync/edit?usp=sharing",
         starters: {"2026-04-12 день 1": 753, "2026-04-12 день 2": 74},
-        finishers: {"2026-04-12 день 1": 668, "2026-04-12 день 2": 64}
+        finishers: {"2026-04-12 день 1": 668, "2026-04-12 день 2": 64},
+        res: "https://sportident.online/ol_new/?id=2759"
     },
     {
         id: 'MSK_20260412_4',
@@ -1166,6 +1175,8 @@ let mskEvents2026 = [
     },
     {
         id: 'MSK_20260502_1',
+        res: "https://sportident.online/ol_new/?id=2800",
+        split: "https://sportident.online/ol_new/?id=2794",
         date: "2026-05-02",
         name: "ЧиП г. Москвы",
         start: 'MSK',
@@ -3044,7 +3055,7 @@ let mskEvents2026 = [
         place: "на согласовании",
         type: "ORIENT",
         fmt: "кросс-эст. 8 этапов",
-        reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
+        reg: ["https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=", "https://sportident.online/entry/?id=7224"],
         owner: "FSO_MSK"
     },
     {
@@ -3594,8 +3605,9 @@ let mskEvents2026 = [
         fmt: "кросс-классика",
         coord: [55.826338, 37.487866],
         link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
-        reg: "https://sportident.online/?en&c=6&land=643&reg=77",
-        map: '20230130_140'
+        reg: "https://sportident.online/entry/?id=7264",
+        map: '20230130_140',
+        res: "https://sportident.online/ol_new/?id=2960"
     },
     {
         id: 'MSK_20261010_2',
@@ -3646,6 +3658,8 @@ let mskEvents2026 = [
         fmt: "кросс-классика",
         coord: [55.613575, 37.576565],
         orgeo: 46826,
+        reg: "https://sportident.online/entry/?id=7227",
+        split: "https://sportident.online/ol_new/?id=2956",
         owner: "FSO_MSK",
         map: 'big_bitsa_2024'
     },
@@ -3719,8 +3733,9 @@ let mskEvents2026 = [
         fmt: "кросс-спринт",
         coord: [55.826338, 37.487866],
         link: ["http://horoshevo-o-team.ru/", "https://vk.com/horoshevo_o_team"],
-        reg: "https://sportident.online/?en&c=6&land=643&reg=77",
-        map: '20230130_140'
+        reg: "https://sportident.online/entry/?id=7265",
+        map: '20230130_140',
+        res: "https://sportident.online/ol_new/?id=2970"
     },
     {
         id: 'MSK_20261017_2',
@@ -3751,6 +3766,8 @@ let mskEvents2026 = [
     },
     {
         id: 'MSK_20261018_1',
+        res: "https://sportident.online/ol_new/?id=2982",
+        split: "https://sportident.online/ol_new/?id=2972",
         date: "2026-10-18",
         name: "ЧиП Москвы, One Man Relay",
         start: 'MSK',
