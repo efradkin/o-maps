@@ -5028,8 +5028,10 @@ let events2026 = [
         coord: [60.173629, 30.524763],
         endReg: '2026-12-17',
         bulletin: 'https://o-site.spb.ru/_races/261220/261220_info.pdf',
+        split: 'https://o-site.spb.ru/_races/261220/split.html',
         owner: 'WN',
-        map: 'kavgolovo_2017'
+        map: 'kavgolovo_2017',
+        reskeep: 960
     },
     {
         id: 'SPB_20261220_2',

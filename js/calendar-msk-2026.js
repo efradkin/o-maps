@@ -4576,6 +4576,7 @@ let mskEvents2026 = [
         fmt: "рогейн",
         coord: [55.563934, 37.535591],
         orgeo: 57184,
+        orgeo_live: true,
         endReg: "2026-12-18 18:00"
     },
     {
