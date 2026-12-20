@@ -165,6 +165,12 @@ function calculateAuthorsStats() {
         if (m.excluded || !m.author || !m.bounds || !isMapAcceptable(m)) {
             continue;
         }
+        // в таблицах картографов на страницах статистики - только ориентировщицкие карты
+        // (без рогейнов и FUN/FOTO), как фильтр «Ориент» в сводной таблице;
+        // в сводной таблице (authors.html) тип карт выбирается фильтром, поэтому там - как выбрано
+        if (!isGlobalTable && !(isOrientMap(m) && !isRogaine(m))) {
+            continue;
+        }
 
         let area = Number(m.area);
         if (!Number.isFinite(area) || area <= 0) {
