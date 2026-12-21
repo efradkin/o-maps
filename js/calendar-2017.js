@@ -160,8 +160,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170205_res_.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170205_split_.htm',
-        starters: 266,
-        finishers: 242,
+        starters: 219,
+        finishers: 198,
         o_site: '2017WN',
         map: 'orovo_2019'
     },
@@ -196,8 +196,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170212_res_.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170212_split_.htm',
-        starters: 197,
-        finishers: 187,
+        starters: 175,
+        finishers: 165,
         o_site: '2017WN'
     },
     {
@@ -422,8 +422,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170312_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170312_split.htm',
-        starters: 362,
-        finishers: 321,
+        starters: 317,
+        finishers: 279,
         o_site: '2017WN',
         map: 'toksovo_malinovaya_gora_2013'
     },
@@ -546,7 +546,7 @@ let events2017 = [
         reg: 'http://o-reg.spb.ru/',
         res: 'https://o-site.spb.ru/_races/170223_VT/170409_rez.htm',
         split: 'https://o-site.spb.ru/_races/170223_VT/170409_spl.htm',
-        starters: 376,
+        starters: 470,
         finishers: 376,
         o_site: '170223_VT',
         bulletin: 'https://o-site.spb.ru/_races/170223_VT/170409_info.pdf',
@@ -560,8 +560,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170409_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170409_split.htm',
-        starters: 194,
-        finishers: 176,
+        starters: 168,
+        finishers: 153,
         o_site: '2017WN'
     },
     {
@@ -739,8 +739,8 @@ let events2017 = [
         o_reg: 743,
         res: 'https://o-site.spb.ru/_races/170429_WOr/170429_res.htm',
         split: 'https://o-site.spb.ru/_races/170429_WOr/170429_split.htm',
-        starters: 113,
-        finishers: 91,
+        starters: 99,
+        finishers: 80,
         o_site: '170429_WOr',
         bulletin: 'https://o-site.spb.ru/_races/170429_WOr/170429_info.pdf',
         map: 'pastorskoe_mednoe_2009'
@@ -810,8 +810,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170430_rez_MT.pdf',
         split: 'http://o-site.spb.ru/_races/170416/170430_split_MT.htm',
-        starters: 102,
-        finishers: 93,
+        starters: 183,
+        finishers: 174,
         o_site: '170416'
     },
     {
@@ -841,8 +841,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170501_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170501_split.htm',
-        starters: 307,
-        finishers: 290,
+        starters: 288,
+        finishers: 272,
         o_site: '2017WN'
     },
     {
@@ -869,8 +869,8 @@ let events2017 = [
         reg: 'http://sport-orient.ru/products/sorevnovaniya-po-rogeynu/kvr-2017-vtoroy-etap',
         res: 'https://o-site.spb.ru/_races/170506/170506_res.htm',
         split: 'https://o-site.spb.ru/_races/170506/170506_split.htm',
-        starters: 82,
-        finishers: 82,
+        starters: 41,
+        finishers: 41,
         o_site: '170506',
         bulletin: 'https://o-site.spb.ru/_races/170506/170506_info.pdf',
         map: 'voejkovo_2014'
@@ -882,8 +882,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2017WN/170506_res.htm',
         split: 'http://o-site.spb.ru/_races/2017WN/170506_split.htm',
-        starters: 161,
-        finishers: 139,
+        starters: 152,
+        finishers: 131,
         o_site: '2017WN',
         map: ['krasnaja_gorka_2016','toksovo_malinovaya_gora_2013','garbolovo_sirkkajarvi']
     },
@@ -1236,7 +1236,7 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170427-28_VT/170528_split_night.htm',
             'https://o-site.spb.ru/_races/170427-28_VT/170528_split_day.htm'
         ],
-        starters: 612,
+        starters: 684,
         finishers: 566,
         video: [
             'https://www.youtube.com/watch?v=1KuUhE1SI3Y',
@@ -1297,8 +1297,8 @@ let events2017 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/ba2017-2.png'
         ],
         split: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017s.htm',
-        starters: 119,
-        finishers: 119,
+        starters: 120,
+        finishers: 120,
         bulletin: 'https://www.bikeadventure.ru/upload/files/arhiv-2017-1/BA2017_polojenie.pdf',
     },
     {
@@ -1652,8 +1652,8 @@ let events2017 = [
         reg: 'http://sportident.ru/entry/event_info.php?id=3389',
         res: 'https://o-site.spb.ru/_races/17072930/17072930_sum.htm',
         split: ['https://o-site.spb.ru/_races/17072930/170729_split.htm', 'https://o-site.spb.ru/_races/17072930/170730_split.htm'],
-        starters: {'2017-07-29': 177, '2017-07-30': 0},
-        finishers: {'2017-07-29': 172, '2017-07-30': 0},
+        starters: {'2017-07-29': 177, '2017-07-30': 218},
+        finishers: {'2017-07-29': 172, '2017-07-30': 169},
         o_site: '17072930',
         bulletin: 'https://o-site.spb.ru/_races/17072930/17072930_info.pdf'
     },
@@ -1746,7 +1746,7 @@ let events2017 = [
         o_reg: 782,
         res: 'https://o-site.spb.ru/_races/170826_Per/170826_res.htm',
         split: 'https://o-site.spb.ru/_races/170826_Per/170826_split.htm',
-        starters: 112,
+        starters: 113,
         finishers: 105,
         info: 'Серия из четырёх личных стартов',
         o_site: '170826_Per',
@@ -1859,8 +1859,8 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170909_res.pdf',
         split: 'http://o-site.spb.ru/_races/170416/170909_split.htm',
-        starters: 16,
-        finishers: 0,
+        starters: 119,
+        finishers: 103,
         o_site: '170416'
     },
     {
@@ -2184,7 +2184,7 @@ let events2017 = [
         start: 'MATRESHKA',
         res: 'http://o-site.spb.ru/_races/170416/170930_mt_rez.htm',
         split: 'http://o-site.spb.ru/_races/170416/170930_mt_split.htm',
-        starters: 83,
+        starters: 89,
         finishers: 83,
         o_site: '170416',
         o_gps: {
@@ -2453,8 +2453,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171028_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171028_split.htm',
-        starters: 156,
-        finishers: 152,
+        starters: 138,
+        finishers: 134,
         o_site: '2018WN',
         map: 'pukhtolova_gora_2023'
     },
@@ -2526,8 +2526,8 @@ let events2017 = [
         reg: 'http://sport-orient.ru/products/sorevnovaniya-po-rogeynu/kvr-2017-vtoroy-etap',
         res: 'https://o-site.spb.ru/_races/171105/171105_res.htm',
         split: 'https://o-site.spb.ru/_races/171105/171105_split.htm',
-        starters: 82,
-        finishers: 82,
+        starters: 44,
+        finishers: 44,
         video: 'https://www.youtube.com/watch?v=5S494VBMeFc',
         o_site: '171105',
         bulletin: 'https://o-site.spb.ru/_races/171105/171105_info.pdf'
@@ -2613,8 +2613,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171118_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171118_split.htm',
-        starters: 194,
-        finishers: 175,
+        starters: 175,
+        finishers: 157,
         o_site: '2018WN'
     },
     {
@@ -2674,8 +2674,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171202_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171202_split.htm',
-        starters: 161,
-        finishers: 134,
+        starters: 149,
+        finishers: 124,
         o_site: '2018WN'
     },
     {
@@ -2742,8 +2742,8 @@ let events2017 = [
         start: 'KBN',
         res: 'http://o-site.spb.ru/_races/2018WN/171216_res.htm',
         split: 'http://o-site.spb.ru/_races/2018WN/171216_split.htm',
-        starters: 99,
-        finishers: 90,
+        starters: 90,
+        finishers: 83,
         o_site: '2018WN',
         map: 'orovo_2019'
     },

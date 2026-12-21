@@ -213,8 +213,8 @@ let events2010 = [
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/100223_LO/100223_res.htm',
         split: 'https://o-site.spb.ru/_races/100223_LO/100223_split.htm',
-        starters: 28,
-        finishers: 26,
+        starters: 70,
+        finishers: 68,
         info: 'Эстафета, заданное направление.',
         o_site: '100223_LO',
         bulletin: 'https://o-site.spb.ru/_races/100223_LO/10023_info.html'
@@ -1365,7 +1365,7 @@ let events2010 = [
         name: 'Ночные Эстафеты',
         res: 'https://o-site.spb.ru/_races/101016/101016_res.htm',
         split: 'https://o-site.spb.ru/_races/101016/101016_split.htm',
-        starters: 85,
+        starters: 103,
         finishers: 85,
         o_site: '101016',
         map: 'pesochnaya_2005'

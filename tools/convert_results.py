@@ -58,7 +58,7 @@ reskeep, дни трансляции orgeo, ручные файлы из externa
 (orgeo со сплитами, страница SportOrg с данными забега) — только в секции split:
 результаты из сплитов не делаются (решение Triton 19.12.2026; раскладывает
 sync_results.py в records.json). Прежние автоматические старты res из такого файла
-удаляются сразу, без --prune. starters/finishers — из res, а нет её — из split.
+удаляются сразу, без --prune. starters/finishers — из split или res, где стартовало больше.
 
 Повторный запуск ничего не меняет. Автоматический старт разбирается заново,
 только если изменился файл (sha256) или версия его разборщика (PARSER_VERSIONS); JSON
@@ -77,7 +77,10 @@ sync_results.py в records.json). Прежние автоматические с
                неявка); снятые, сошедшие, вне конкурса — стартовали;
   finishers  — с результатом: зачётным (status OK) или вне конкурса (NC) со временем;
                снятые, дисквалифицированные, сошедшие, превысившие КВ — не входят.
-По каждому старту — из res, а нет его там — из split. Один старт — число; несколько
+По каждому старту — из того протокола (split или res), где стартовало больше (при
+равенстве — split): в официальные результаты попадают не все. Участник с тем же
+номером в двух группах («Абсолют», основная + возрастная) считается один раз.
+Один старт — число; несколько
 — объект по стартам: {'2025-07-02': 212, '2025-07-03': 198}, в день несколько
 стартов — {'2025-07-02 Пролог': 120, '2025-07-02 Финал': 60}, дата не известна —
 ключ «?». Поля с «// !» не меняются; без JSON поля не удаляются (их могли вписать
@@ -3122,9 +3125,27 @@ def started(r: dict) -> bool:
     return True
 
 
+def unique_rows(st: dict) -> List[dict]:
+    """Строки протокола старта без повторов: та же строка (номер bib, имя, этап эстафеты, время,
+    статус) в другой группе («Абсолют», «М_осн» + возрастная) считается один раз. Тот же человек
+    с другим временем (вторая дистанция в тот же день) — два старта. Номер без имени — не повтор
+    (в рогейне у членов команды один номер). Без номера — каждая строка."""
+    out, seen = [], set()
+    for c in st.get('classes') or []:
+        for r in c['results']:
+            bib = r.get('bib')
+            if bib not in (None, '') and (r.get('name') or r.get('last')):
+                key = (str(bib), r.get('name'), r.get('last'), r.get('first'), r.get('leg'), r.get('time'), r.get('status'))
+                if key in seen:
+                    continue
+                seen.add(key)
+            out.append(r)
+    return out
+
+
 def counts(st: dict) -> Tuple[int, int]:
-    """(стартовало, с зачётным результатом) в протоколе старта."""
-    rs = [r for c in st.get('classes') or [] for r in c['results']]
+    """(стартовало, с зачётным результатом) в протоколе старта, без повторов (unique_rows)."""
+    rs = unique_rows(st)
     return sum(1 for r in rs if started(r)), sum(1 for r in rs if finished(r))
 
 
@@ -4189,21 +4210,29 @@ def count_key(st: dict) -> str:
     return ' '.join(x for x in (st.get('date') or '?', st.get('race') or '') if x)
 
 
+COUNTS_VERSION = 2      # правило starters/finishers (section_counts): при смене — пересчёт из готовых JSON
+
+
 def section_counts(doc: dict) -> Tuple[object, object]:
-    """starters, finishers: по каждому старту из res, а нет его там — из split. Один старт — число, несколько —
-    объект {ключ старта: число} (видно, к какому дню относится число)."""
-    by = OrderedDict()
-    for f in ('split', 'res'):                  # у старта есть результаты — по ним, иначе по сплитам
+    """starters, finishers: по каждому старту — из того протокола (split или res), где стартовало больше,
+    при равенстве — из split (решение Triton 21.12.2026: в официальные результаты попадают не все,
+    например у ЧиП только группы чемпионата и первенства, без ветеранов). Оба числа — из одного файла.
+    Один старт — число, несколько — объект {ключ старта: число} (видно, к какому дню относится число)."""
+    by: Dict[str, Tuple[int, int]] = OrderedDict()
+    order: Dict[str, dict] = {}
+    for f in ('split', 'res'):
         for st in doc.get(f) or []:
-            by[start_id(st)] = st
+            sid, c = start_id(st), counts(st)
+            if sid not in by or c[0] > by[sid][0]:
+                by[sid], order[sid] = c, st
     if not by:
         return None, None
-    starts = sorted(by.values(), key=start_order)
-    if len(starts) == 1:
-        return counts(starts[0])
+    sids = sorted(by, key=lambda k: start_order(order[k]))
+    if len(sids) == 1:
+        return by[sids[0]]
     s, f = OrderedDict(), OrderedDict()
-    for st in starts:
-        s[count_key(st)], f[count_key(st)] = counts(st)
+    for sid in sids:
+        s[count_key(order[sid])], f[count_key(order[sid])] = by[sid]
     return s, f
 
 
@@ -4571,6 +4600,11 @@ def _main(argv=None) -> int:
             same = {rid for rid, _ in recs if rid in status and (cached.get(rid) or {}).get('fp') == fps[rid]}
             for rid in same:
                 sf = cached[rid].get('counts')
+                if cached[rid].get('cv') != COUNTS_VERSION:     # правило счёта поменялось — по готовому JSON
+                    doc = load_doc(P.json_path(rid, records[rid]))
+                    sf = section_counts(doc) if doc else None
+                    sf = list(sf) if sf and sf[0] is not None else None
+                    cached[rid] = dict(cached[rid], counts=sf, cv=COUNTS_VERSION)
                 if sf:
                     docs[rid] = tuple(sf)
             recs = [kv for kv in recs if kv[0] not in same]
@@ -4612,7 +4646,8 @@ def _main(argv=None) -> int:
             sf = section_counts(doc) if res in ('written', 'same') else None
             if sf:
                 docs[rid] = sf
-            cached[rid] = {'fp': record_fp(P, rid, rec, records, par), 'counts': list(sf) if sf and sf[0] is not None else None}
+            cached[rid] = {'fp': record_fp(P, rid, rec, records, par), 'counts': list(sf) if sf and sf[0] is not None else None,
+                           'cv': COUNTS_VERSION}
             if a.verbose or res in ('written', 'removed') or log:
                 what = {'written': 'записан', 'removed': 'удалён', 'same': 'без изменений', '': 'нет JSON'}[res]
                 lines.append('%s: %s %s%s' % (rid, P.rel(path), what, ''.join('; ' + x for x in log)))

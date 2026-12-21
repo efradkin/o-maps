@@ -2363,7 +2363,7 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/150621-27/150624_splitKKP.html',
             'https://o-site.spb.ru/_races/150621-27/150625_splitKKP.html'
         ],
-        starters: {'2015-06-22': 1408, '2015-06-23': 1395, '2015-06-24': 1489, '2015-06-25': 1465},
+        starters: {'2015-06-22': 1493, '2015-06-23': 1395, '2015-06-24': 1489, '2015-06-25': 1465},
         finishers: {'2015-06-22': 1408, '2015-06-23': 1395, '2015-06-24': 1370, '2015-06-25': 1364},
         o_gps: {
             'М': 558,
@@ -2433,8 +2433,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/15062628/150627_SPLIT.htm',
             'https://o-site.spb.ru/_races/15062628/150628_SPLIT.htm'
         ],
-        starters: {'2015-06-26': 1055, '2015-06-27': 1192, '2015-06-28': 1148},
-        finishers: {'2015-06-26': 1008, '2015-06-27': 1129, '2015-06-28': 1032},
+        starters: {'2015-06-26': 1055, '2015-06-27': 1321, '2015-06-28': 1263},
+        finishers: {'2015-06-26': 1008, '2015-06-27': 1241, '2015-06-28': 1131},
         video: 'https://www.youtube.com/watch?v=vGTwNTZuqT4',
         start: 'MMS',
         region: 'SPB',
@@ -6028,7 +6028,7 @@ let commonEvents = [
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
         res: 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar',
-        starters: 1746,
+        starters: 1745,
         finishers: 1602,
         map: 'kkp_prudy_2019_06_20',
         o_gps: {
@@ -8205,7 +8205,7 @@ let commonEvents = [
         livelox: 65137,
         res: 'https://sportident.online/ol_new/?id=369',
         starters: 1952,
-        finishers: 1816
+        finishers: 1817
     },
     {
         id: 'SPB_20210615_1',
@@ -8259,8 +8259,8 @@ let commonEvents = [
             'ALL': 10212
         },
         res: 'https://sportident.online/ol_new/?id=371',
-        starters: 1890,
-        finishers: 1768
+        starters: 1891,
+        finishers: 1769
     },
     {
         id: 'SPB_20210617_1',
@@ -8287,7 +8287,7 @@ let commonEvents = [
             'ALL': 10228
         },
         res: 'https://sportident.online/ol_new/?id=373',
-        starters: 1870,
+        starters: 1871,
         finishers: 1784
     },
     {
@@ -11172,8 +11172,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/230511/230513_split.htm',
             'https://o-site.spb.ru/_races/230511/230514_split.htm'
         ],
-        starters: {'2023-05-12': 172, '2023-05-13': 184, '2023-05-14': 108},
-        finishers: {'2023-05-12': 159, '2023-05-13': 162, '2023-05-14': 100}
+        starters: {'2023-05-12': 172, '2023-05-13': 184, '2023-05-14': 289},
+        finishers: {'2023-05-12': 159, '2023-05-13': 162, '2023-05-14': 281}
     },
     {
         id: 'MAJOR_20230525_1',
@@ -13380,8 +13380,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2024/split1.htm',
             'https://o-site.spb.ru/_races/mms2024/split2.htm'
         ],
-        starters: {'2024-06-21': 764, '2024-06-22': 463, '2024-06-23': 467},
-        finishers: {'2024-06-21': 643, '2024-06-22': 444, '2024-06-23': 404},
+        starters: {'2024-06-21': 764, '2024-06-22': 1293, '2024-06-23': 1201},
+        finishers: {'2024-06-21': 643, '2024-06-22': 1214, '2024-06-23': 1065},
         reskeep: [660, 661, 662],
         map: ['mms_2024_06_22','mms_2024_06_23'],
         planner: ['NKTN_I','ILVS']
@@ -15357,8 +15357,8 @@ let commonEvents = [
         bulletin: 'http://o-nw.ru/kkp_bulletin',
         split: 'http://sportident.online/ol/?id=2319',
         res: ['https://o-site.spb.ru/_races/250616-19_KKP/250616_res.pdf', 'https://o-site.spb.ru/_races/250616-19_KKP/2025-06-16_KKP1_result.htm'],
-        starters: 2613,
-        finishers: 2613,
+        starters: 2733,
+        finishers: 2615,
         start: 'KKP',
         region: 'SPB',
         strava: 14818986127,
