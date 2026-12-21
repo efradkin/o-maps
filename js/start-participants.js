@@ -1,6 +1,6 @@
 /*
  * start-participants.js — вкладка «Участники» на страницах старта
- * (start.html и start-details.html): посещаемость по годам и по дням.
+ * (start.html и start-details.html): посещаемость по годам, в среднем и по дням.
  *
  * Данные — только поля записей календаря starters / finishers (их ставит
  * tools/convert_results.py; разбор см. eventParticipantsRows в js/utils.js).
@@ -10,7 +10,9 @@
  * дат, между годами зазор. Высота столбца — сколько стартовало; нижняя тёмная часть — сколько
  * с результатом. Если у старта только одно число — столбец одного цвета.
  * Переключатель «по годам» / «по дням»: по годам — один столбец на год, сумма
- * всех стартов года (так открывается). Под диаграммой — таблица (свёрнута).
+ * всех стартов года (так открывается). Между ними «в среднем»: один столбец
+ * на год, средняя посещаемость старта (этапа) года - например, этапы 200, 300
+ * и 700 дают 400. Под диаграммой — таблица (свёрнута).
  *
  * Записи старта — с этим кодом в поле start и их записи дней (parent).
  * Многодневка с общей записью и записями дней: берутся числа записей дней,
@@ -92,6 +94,19 @@ function participantsByYear(points) {
             year: year, date: String(year), label: String(year), days: list.length,
             starters: total.starters, finishers: total.finishers, evt: null
         };
+    });
+}
+
+// Режим «в среднем»: один «старт» на год, числа - среднее по стартам (дням) года,
+// у каждого поля - по тем стартам, где оно есть (округлено до целого).
+function participantsAverageByYear(points) {
+    return participantsByYear(points).map(y => {
+        const list = points.filter(p => p.year === y.year);
+        const avg = field => {
+            const vals = list.map(p => p[field]).filter(v => v !== null && v !== undefined);
+            return vals.length ? Math.round(vals.reduce((a, v) => a + v, 0) / vals.length) : null;
+        };
+        return {...y, starters: avg('starters'), finishers: avg('finishers'), avg: true};
     });
 }
 
@@ -196,7 +211,9 @@ function renderStartParticipantsChart(points, canvasBox) {
                         footer: items => {
                             const p = items.length ? pointOf(items[0].dataIndex) : null;
                             if (!p) return '';
-                            return p.evt ? stripTags(p.evt.name) : p.days + ' ' + pluralRu(p.days, 'старт', 'старта', 'стартов');
+                            if (p.evt) return stripTags(p.evt.name);
+                            if (p.avg) return 'в среднем на старт, стартов: ' + p.days;
+                            return p.days + ' ' + pluralRu(p.days, 'старт', 'старта', 'стартов');
                         }
                     }
                 }
@@ -258,6 +275,7 @@ function initStartParticipants(code) {
         '<span class="start-participants-key" style="background:' + participantsChartColors().finishers + '"></span> из них с результатом. ' +
         '</p><div class="btn-group btn-group-sm mb-2" role="group" aria-label="Режим диаграммы">' +
         '<button type="button" class="btn btn-outline-secondary active" data-mode="years" aria-pressed="true">По годам</button>' +
+        '<button type="button" class="btn btn-outline-secondary" data-mode="avg" aria-pressed="false">В среднем</button>' +
         '<button type="button" class="btn btn-outline-secondary" data-mode="days" aria-pressed="false">По дням</button></div>' +
         '<p class="text-muted mb-2"><small class="start-participants-hint"></small></p>' +
         '<div style="overflow-x: auto"><div class="start-participants-chart"><canvas></canvas></div></div>' +
@@ -266,6 +284,7 @@ function initStartParticipants(code) {
 
     const HINTS = {
         years: 'Столбец — год, сумма всех стартов года.',
+        avg: 'Столбец — год, средняя посещаемость одного старта (этапа) года.',
         days: 'Столбец — один старт (день); в году столбцы по порядку дат. Нажмите на столбец, чтобы открыть событие.'
     };
     let mode = 'years';
@@ -273,7 +292,9 @@ function initStartParticipants(code) {
     const draw = () => {
         if (chart && chart !== 'loading') chart.destroy();
         pane.querySelector('.start-participants-hint').textContent = HINTS[mode];
-        chart = renderStartParticipantsChart(mode === 'years' ? participantsByYear(points) : points,
+        const data = mode === 'years' ? participantsByYear(points)
+            : mode === 'avg' ? participantsAverageByYear(points) : points;
+        chart = renderStartParticipantsChart(data,
             pane.querySelector('.start-participants-chart'));
     };
     const render = () => {
