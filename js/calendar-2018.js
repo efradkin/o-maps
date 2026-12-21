@@ -2370,7 +2370,6 @@ let events2018 = [
         date: '2018-10-27',
         place: 'Васкелово',
         name: 'Чемпионат СПб по ориентированию среди ВУЗов',
-        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         res: [
             'http://www.northernwind.spb.ru/videosplit/2018/pervenstvostudetov_zolotayaosen/',

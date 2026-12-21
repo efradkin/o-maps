@@ -294,7 +294,6 @@ let events2015 = [
         place: 'Ильичёво, Болотная станция',
         type: 'SKI',
         name: 'Чемпионат СПб среди ВУЗов - Приз закрытия зимнего сезона',
-        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         reg: 'http://o-reg.spb.ru/',
         res: [
             'https://o-site.spb.ru/_races/150309_St/150309_res.htm',
@@ -1719,7 +1718,6 @@ let events2015 = [
         date: '2015-09-20',
         place: 'Пухтолова гора',
         name: 'Чемпионат и Первенство СПб среди инвалидов по слуху',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         reg: 'http://o-reg.spb.ru/',
         res: ['https://o-site.spb.ru/_races/15091920_slep/150919_res.htm', 'https://o-site.spb.ru/_races/15091920_slep/150920_res.htm'],
         split: 'https://o-site.spb.ru/_races/15091920_slep/150920_split.htm',

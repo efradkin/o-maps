@@ -641,7 +641,6 @@ let events2010 = [
         date: '2010-05-23',
         place: 'Осиновая роща',
         name: 'Первенство Санкт-Петербурга среди обучающихся',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: [
             'https://o-site.spb.ru/_races/100523/100523_res.htm',
             'https://o-site.spb.ru/_races/100523/100523_res.pdf',

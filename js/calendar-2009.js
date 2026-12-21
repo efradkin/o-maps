@@ -100,7 +100,7 @@ let events2009 = [
         fmt: 'маркир',
         res: 'https://o-site.spb.ru/_races/090201/090201_res.zip',
         info: '4-й Мемориал Андрея Волкова, Первенство школьников СПб. Возрастные группы на первенстве учащихся - МЖ14, 17, 20, у взрослых спортсменов на Мемориале А.Волкова - МЖ 21, 40, 50, 60',
-        start: ['VOLKOV_A','SPB_CHAMP','SPB_CHAMP_SKI'],
+        start: 'VOLKOV_A',
         o_site: '090201',
         bulletin: 'https://o-site.spb.ru/_races/090201/090201_info2.htm',
         map: 'volkov_2009_02_01',
@@ -579,7 +579,6 @@ let events2009 = [
         date: '2009-05-23',
         endDate: '2009-05-24',
         name: 'Пер-во СПб среди обучающихся',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         place: 'Комарово, Ушково',
         res: [
             'https://o-site.spb.ru/_races/09052324/090523_RES.htm',

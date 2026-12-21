@@ -278,7 +278,6 @@ let events2008 = [
         date: '2008-04-19',
         place: 'Солнечное, Дюны',
         name: 'Первенство СПб среди обучающихся',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: [
             'https://o-site.spb.ru/_races/08041920/KNO_res.zip',
             'https://o-site.spb.ru/_races/08041920/080419_res.htm',
@@ -860,7 +859,7 @@ let events2008 = [
         place: 'Каменногорск',
         name: 'III Чемпионат СПб по рогейну',
         info: 'Совмещён с «Горным кроссом-11».',
-        start: ['SPB_CHAMP','GORNY_CROSS'],
+        start: 'GORNY_CROSS',
         type: 'ROGAINE',
         res: 'https://o-site.spb.ru/_races/08082224/080824_res.htm',
         split: 'https://o-site.spb.ru/_races/08082224/080824_splits.htm',

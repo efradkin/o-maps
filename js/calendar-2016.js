@@ -1739,7 +1739,6 @@ let events2016 = [
         date: '2016-09-24',
         place: 'Васкелово',
         name: 'Чемпионат СПб среди студентов ВУЗов',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         o_reg: 640,
         res: ['https://o-site.spb.ru/_races/160924_V/160924_rez.htm', 'https://o-site.spb.ru/_races/160924_V/160924_res_com.xls'],
         split: 'https://o-site.spb.ru/_races/160924_V/160924_splits.htm',

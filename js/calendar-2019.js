@@ -341,7 +341,6 @@ let events2019 = [
         place: 'Кузьмолововский',
         name: 'Чемпионат Санкт-Петербурга среди студентов ВУЗов',
         type: 'SKI',
-        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         o_reg: 992,
         res: [
             'https://o-site.spb.ru/_races/190310/190310_off_team_rez.pdf',
@@ -2228,7 +2227,6 @@ let events2019 = [
         id: 'SPB_20191012_4',
         date: '2019-10-12',
         name: 'Чемпионат СПб по ориентированию среди ВУЗов',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         place: 'Болотная станция',
         res: ['https://o-site.spb.ru/_races/191012_1/Stud_Res.pdf', 'https://o-site.spb.ru/_races/191012_1/Stud_Res_Kom_1.pdf'],
         split: 'https://o-site.spb.ru/_races/191012_1/Split_Stud.htm',

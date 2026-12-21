@@ -3699,7 +3699,6 @@ let events2025 = [
         date: '2025-10-26',
         place: 'Колосково',
         name: 'Чемпионат СПб среди ВУЗов',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         o_site: '251026_St',
         res: ['https://o-site.spb.ru/_races/251026_St/251026_res_s.pdf', 'https://o-site.spb.ru/_races/251026_St/251026_res_team1.pdf'],
         split: 'https://o-site.spb.ru/_races/251026_St/251026_split_student.htm',

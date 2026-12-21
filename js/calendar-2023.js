@@ -3019,7 +3019,6 @@ let events2023 = [
         date: '2023-10-22',
         place: 'Каннельярви',
         name: 'Чемпионат СПб по ориентированию среди ВУЗов',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         o_reg: 1567,
         res: [
             'http://sportident.online/ol/?id=1493',

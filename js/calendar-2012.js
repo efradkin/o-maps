@@ -76,7 +76,6 @@ let events2012 = [
         date: '2012-01-29',
         place: 'Кузьмоловский',
         name: 'Пер-во СПб среди обучающихся по лыжному ориентированию',
-        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/120129/120129_res.pdf',
         split: 'https://o-site.spb.ru/_races/120129/120129_split.htm',
@@ -608,7 +607,6 @@ let events2012 = [
         endDate: '2012-05-18',
         place: 'Дюны',
         name: 'Чемпионат и Первенство СПб среди инвалидов по слуху',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: [
             'https://o-site.spb.ru/_races/12051718/120517_res.htm',
             'https://o-site.spb.ru/_races/12051718/12051718_res.htm',
@@ -769,7 +767,6 @@ let events2012 = [
         id: 'SPB_20120527_1',
         date: '2012-05-27',
         name: 'Первенство СПб среди обучающихся',
-        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         place: 'Пухтола гора',
         res: ['https://o-site.spb.ru/_races/120527/120527_res.htm', 'https://o-site.spb.ru/_races/120527/120527_res.pdf'],
         split: 'https://o-site.spb.ru/_races/120527/120527_split.htm',
