@@ -5079,7 +5079,8 @@ let events2026 = [
         finishers: 556,
         owner: 'WN',
         map: 'kavgolovo_2017',
-        reskeep: 960
+        reskeep: 960,
+        foto: 4
     },
     {
         id: 'SPB_20261220_2',
