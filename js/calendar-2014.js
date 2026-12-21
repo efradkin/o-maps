@@ -892,7 +892,7 @@ let events2014 = [
         reg: 'http://www.o-reg.spb.ru/',
         res: 'http://100x24.ru/2014/results/20140607.htm',
         split: ['http://100x24.ru/2014/results/20140607_split2.htm', 'http://100x24.ru/2014/results/20140607_split.htm'],
-        starters: 38,
+        starters: 39,
         finishers: 38,
         o_site: '140107',
         bulletin: 'https://o-site.spb.ru/_races/140107/140607_mtbo_info2.pdf',

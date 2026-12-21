@@ -4851,6 +4851,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '180617-18',
         res: 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar',
+        starters: 1848,
+        finishers: 1703,
         video: 'http://northernwind.spb.ru/videosplit/2018//kkp/day1',
         reskeep: 13,
         o_gps: {
@@ -4888,6 +4890,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '180617-18',
         res: ['http://www.moscompass.ru/news/2018/20180620.htm', 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar'],
+        starters: 1792,
+        finishers: 1629,
         map: 'kkp_solnechnoe_2018_06_20',
         o_gps: {
             'М': 4036,
@@ -4911,6 +4915,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '180617-18',
         res: 'https://o-site.spb.ru/_races/180617-18/balt_games_res.rar',
+        starters: 1741,
+        finishers: 1601,
         map: 'kkp_trostinka_2018_06_21',
         o_gps: {
             'Ж': 4039,
@@ -4935,8 +4941,8 @@ let commonEvents = [
         endReg: '2018-06-12 23:55',
         res: ['https://o-site.spb.ru/_races/180622mms/1rez.htm', 'https://o-site.spb.ru/_races/180622mms/res3.htm'],
         split: ['https://o-site.spb.ru/_races/180622mms/1split.htm', 'https://o-site.spb.ru/_races/180622mms/split3.htm'],
-        starters: {'2018-06-22': 1171, '2018-06-24': 1219},
-        finishers: {'2018-06-22': 1110, '2018-06-24': 1165},
+        starters: {'2018-06-22': 1171, '2018-06-23': 32, '2018-06-24': 1224},
+        finishers: {'2018-06-22': 1110, '2018-06-23': 31, '2018-06-24': 1165},
         video: 'https://www.youtube.com/watch?v=DmBYqYQ_XwQ',
         start: 'MMS',
         region: 'SPB',
@@ -6022,6 +6028,8 @@ let commonEvents = [
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
         res: 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar',
+        starters: 1745,
+        finishers: 1602,
         map: 'kkp_prudy_2019_06_20',
         o_gps: {
             'М': 5967,

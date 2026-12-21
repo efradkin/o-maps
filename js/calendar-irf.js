@@ -254,8 +254,9 @@ let irfEvents = [
             'https://rogaining.ru/results/erc-results/3erc/results.html',
             'https://web.archive.org/web/20070222051324/http://rogaining.org.ua:80/ec2006/eng/results.html',
             'https://web.archive.org/web/20070627050901/http://www.rogaining.org.ua:80/ec2006/eng/print_results.html',
-            'https://rogaining.org/attachments/article/228/ERC2006%20results.pdf'
+            'https://rogaining.org/attachments/article/228/ERC2006%20results.pdf',
             // 'http://rogaining.bukovinaorient.org.ua/ec2006/eng/print_results.html' // недоступна
+            'https://web.archive.org/web/20070222051021/http:/rogaining.org.ua:80/ec2006/eng/results.html'
         ],
         bulletin: [
             // 'https://web.archive.org/web/20070627050754/http://www.rogaining.org.ua:80/ec2006/eng/print_bulletin.html'
@@ -591,7 +592,8 @@ let irfEvents = [
         res: [
             'http://rogaining.lv/erc2011/results/results24h.htm',
             'https://web.archive.org/web/20120302233058/http://erc2011.rogaining.lv:80/results/results24h.htm',
-            'http://rogaining.lv/erc2011/results/punches.htm'
+            'http://rogaining.lv/erc2011/results/punches.htm',
+            'https://web.archive.org/web/20111014225455/http:/erc2011.rogaining.lv/index.php?category=36&z=3'
         ],
         bulletin: [
             // 'http://rogaining.lv/erc2011/jaunumi/file.php?file=Bulletin_1.pdf'
@@ -1009,7 +1011,9 @@ let irfEvents = [
             'https://act.rogaine.asn.au/navlight/ARA/WRC2016/html/catresults.html',
             'https://act.rogaine.asn.au/navlight/ARA/WRC2016/html/',
             'https://rogaining.org/world-rogaining-championships/wrc-past-results/380-14th-world-rogaining-championships-ross-river-northern-territory-australia',
-            'https://rogaining.com.au/results/wrc-results/14th-world-championship-2016-results'
+            'https://rogaining.com.au/results/wrc-results/14th-world-championship-2016-results',
+            'https://web.archive.org/web/20161215110024/http://www.worldrogainingchamps.com.au/index.php/event/results',
+            'https://web.archive.org/web/20161215110024/http://act.rogaine.asn.au/navlight/ARA/WRC2016/html'
         ],
         bulletin: 'https://web.archive.org/web/20170301173523id_/http://vra.rogaine.asn.au/wrc2016/docs/14WRC2016_Spinifex_Bulletin.pdf',
         maps: [
@@ -1057,9 +1061,13 @@ let irfEvents = [
             'https://web.archive.org/web/20160904112851/http://www.erc2016.com:80/wordpress/en/final-results-24h-erc-iberogaine-and-efrc/',
             'https://web.archive.org/web/20160909204201id_/http://www.erc2016.com:80/wordpress/wp-content/uploads/2016/09/Absolut-results_ERC24H-ARALAR-oficial.pdf',
             'https://web.archive.org/web/20161219080146/http://www.erc2016.com/wordpress/en/splits-punching-time/',
-            'https://web.archive.org/web/20161219045620/http://www.erc2016.com/wordpress/en/final-results-sportident/'
+            'https://web.archive.org/web/20161219045620/http://www.erc2016.com/wordpress/en/final-results-sportident/',
             // 'http://www.erc2016.com/wordpress/en/final-results-24h-erc-iberogaine-and-efrc/' // недоступна
+            'https://web.archive.org/web/20161220073839/http://www.erc2016.com/wordpress/en/final-results-6h-vii-rogaine-de-navarra/',
+            'https://web.archive.org/web/20161220073839/http://www.erc2016.com/wordpress/en/final-results-24h-erc-iberogaine-and-efrc/',
+            'https://web.archive.org/web/20161220073839/http://www.erc2016.com/wordpress/en/final-results-sportident/'
         ],
+        split: 'https://web.archive.org/web/20161220073839/http://www.erc2016.com/wordpress/en/splits-punching-time/',
         bulletin: [
             // 'https://web.archive.org/web/20160609202418id_/http://www.erc2016.com/wordpress/wp-content/uploads/2015/12/ERC_2016_Bulletin1_web1.pdf'
             // 'https://web.archive.org/web/20160325105435id_/http://www.erc2016.com/wordpress/wp-content/uploads/2016/03/ERC_2016_Bulletin2_web.pdf'
@@ -1180,8 +1188,9 @@ let irfEvents = [
         res: [
             'https://web.archive.org/web/20181116173542id_/http://erc2018.com/sites/default/files/documents/ERC2018%20Results.pdf',
             'https://web.archive.org/web/20180902104850/http://erc2018.com:80/en/results',
-            'https://web.archive.org/web/20180920163439id_/http://erc2018.com:80/sites/default/files/documents/ERC2018_5.pdf'
+            'https://web.archive.org/web/20180920163439id_/http://erc2018.com:80/sites/default/files/documents/ERC2018_5.pdf',
             // 'http://www.rogaining.org.ua/images/stories/380%20rezultaty%20ERC2018.pdf' // недоступна
+            'https://web.archive.org/web/20181117110539/http://erc2018.com/en/results'
         ],
         bulletin: [
             // 'https://web.archive.org/web/20180219034800id_/http://erc2018.com:80/sites/default/files/documents/%D0%91%D1%8E%D0%BB%D0%BB%D0%B5%D1%82%D0%B5%D0%BD%D1%8C%201.pdf'
@@ -1212,8 +1221,9 @@ let irfEvents = [
             'https://rogaining.ru/results/wrc-results/wrc2019/wrc2019_results.pdf',
             'https://web.archive.org/web/20190923075513id_/https://www.wrc2019.cat/wp-content/uploads/2019/08/Results-WRC19_02_08_2019.pdf',
             'https://rogaine-results.com/event/results/2019/world-rogaine-champs',
-            'https://rogaining.org/world-rogaining-championships/wrc-past-results/359-16th-world-rogaining-championships-la-molina-spain-2019'
+            'https://rogaining.org/world-rogaining-championships/wrc-past-results/359-16th-world-rogaining-championships-la-molina-spain-2019',
             // 'https://www.wrc2019.cat/wp-content/uploads/2019/08/Results-WRC19_02_08_2019.pdf' // недоступна
+            'https://web.archive.org/web/20190731044452/https://www.wrc2019.cat/en/results/'
         ],
         bulletin: [
             // 'https://web.archive.org/web/20191206211144/https://www.wrc2019.cat/en/bulletins/'
@@ -1258,8 +1268,9 @@ let irfEvents = [
         ],
         res: [
             'https://www.rogaining.lv/erc2020.lv/results/Final_ERC2020/results.htm',
-            'https://www.rogaining.lv/erc2020.lv/results/Final_6H/results.htm'
+            'https://www.rogaining.lv/erc2020.lv/results/Final_6H/results.htm',
             // 'https://www.erc2020.lv/results/Final_ERC2020/results.htm' // недоступна
+            'https://web.archive.org/web/20210128115355/https://www.erc2020.lv/results/Final_ERC2020/results.htm'
         ],
         bulletin: [
             // 'https://www.rogaining.lv/erc2020.lv/augsuplades/files/bul/Bulletin_2.pdf'

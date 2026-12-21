@@ -293,7 +293,8 @@ PARSER_VERSIONS = OrderedDict([
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
     ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
-    ('sfr-pdf', 1),         # протокол результатов SFR event centre, напечатанный в PDF
+    ('sfr-pdf', 1),
+    ('reskeep', 1),         # результаты и перегоны из базы Reskeep (HTML, собранный sync_results.rk_event)         # протокол результатов SFR event centre, напечатанный в PDF
     ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
 STATUS_VERSION = 2      # вид convert-status.json
@@ -463,6 +464,7 @@ def status_of(text: str) -> Optional[str]:
 SOFTWARE = [
     ('sportident.online', re.compile(r'<meta name="generator" content="sportident\.online">|'
                                      r'<title>\s*On-line результаты sportident\.online', re.I)),
+    ('Reskeep', re.compile(r'<meta name="generator" content="reskeep\.ru">', re.I)),
     ('SFR', re.compile(r'SFR event centre|sportsystem\.ru', re.I)),
     ('WinOrient', re.compile(r'WinOrient', re.I)),
     ('SportOrg', re.compile(r'sportorg', re.I)),
@@ -2557,6 +2559,71 @@ def parse_sfr_pdf(text: str) -> Tuple[str, List[dict]]:
 
 
 # --------------------------------------------------------------------------- #
+#  Reskeep: результаты и перегоны из базы (HTML от sync_results.rk_event)       #
+# --------------------------------------------------------------------------- #
+# Группа — <div class="rk-group" data-name="М">: JSON /results.json/G (results[].result: number,
+# name, club-name, time «18:30» или «∞», place — место или «п.п.3.13.12.2», «дискв.») и таблица
+# перегонов (строка tr id=номер, колонки «1 (31)» — номер и код КП; перегона на финиш нет).
+
+RK_GROUP_RE = re.compile(r'<div class="rk-group" data-id="[^"]*" data-name="([^"]*)">(.*?)</div>', re.S)
+RK_HEAD_RE = re.compile(r'<th[^>]*class="col-header center">\s*(\d+)\s*\((\w+)\)\s*</th>')
+
+
+def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
+    tm = re.search(r'<title>(.*?)</title>', text, re.S)
+    title = html.unescape(tm.group(1)).strip() if tm else ''
+    classes = []
+    for gname, body in RK_GROUP_RE.findall(text):
+        js = re.search(r'<script type="application/json">(.*?)</script>', body, re.S)
+        data = json.loads(js.group(1).replace('<\\/', '</')) if js else {}
+        items = [x.get('result') or {} for x in data.get('results') or []]
+        if not items:
+            continue
+        controls = [int(c) if c.isdigit() else c for _, c in RK_HEAD_RE.findall(body)] or None
+        legs: Dict[str, List[Optional[int]]] = {}
+        for rid, row in re.findall(r'<tr id="([^"]*)">(.*?)</tr>', body, re.S):
+            cells = [cell_text(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)][2:]
+            legs[html.unescape(rid)] = [seconds(c) if c else None for c in cells]
+        results = []
+        for it in items:
+            r = OrderedDict()
+            r['name'] = ' '.join(str(it.get('name') or '').split())
+            if it.get('club-name'):
+                r['team'] = ' '.join(str(it['club-name']).split())
+            bib = str(it.get('number') or '').strip()
+            if bib:
+                r['bib'] = bib
+            t = seconds(str(it.get('time') or ''))
+            place = str(it.get('place') or '').strip()
+            if t is not None:
+                r['status'] = 'NC' if status_of(place) == 'NC' else 'OK'
+                r['place'] = int(place) if place.isdigit() else None
+            else:
+                r['status'] = rule_status(place) or status_of(place) or 'NR'
+                r['place'] = None
+            r['time'] = t
+            if controls:
+                lg = legs.get(bib) or []
+                lg = (lg + [None] * len(controls))[:len(controls)]
+                # накопленное = сумма перегонов; после пропущенного перегона — неизвестно
+                splits: List[Optional[int]] = []
+                acc: Optional[int] = 0
+                for x in lg:
+                    acc = acc + x if acc is not None and x is not None else None
+                    splits.append(acc)
+                if r['status'] in ('OK', 'NC') or any(v is not None for v in splits):
+                    r['splits'] = splits
+            results.append(r)
+        if controls and not RES_MODE and not any(any(v is not None for v in r.get('splits') or [])
+                                                 for r in results):
+            continue                        # у группы нет перегонов — это не сплиты
+        classes.append(OrderedDict([('name', html.unescape(gname)), ('controls', controls), ('results', results)]))
+    if not classes:
+        raise Unsupported('Reskeep: в данных нет результатов' if RES_MODE else 'Reskeep: нет перегонов')
+    return title, classes
+
+
+# --------------------------------------------------------------------------- #
 #  sportident.online (ol_new): таблицы групп подряд                             #
 # --------------------------------------------------------------------------- #
 
@@ -2769,7 +2836,7 @@ def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
     return OrderedDict([('name', gname), ('controls', None), ('results', out)])
 
 
-PARSERS = {'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
+PARSERS = {'Reskeep': ('reskeep', lambda t: parse_reskeep(t)), 'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
            'SportOrg': ('sportorg', parse_sportorg), 'sportident.online': ('sportident', parse_sportident)}
 
 
@@ -3503,6 +3570,13 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
                 lst = ok
         skip_note = ('пропущены (формат не разбирается): %s' % ', '.join(
             posixpath.basename(r.get('local') or row_key(r)) for r in skipped)) if skipped else ''
+        # сплиты из базы Reskeep (sync_results собирает их, когда в файле организаторов результатов
+        # нет) — запасной источник: есть на старт другой файл сплитов — берётся он
+        rk = [x for x in lst if x[0].get('format') == 'reskeep-html'] if f == 'split' else []
+        if rk and len(rk) < len(lst):
+            lst = [x for x in lst if x not in rk]
+            skipped += [x[0] for x in rk]
+            skip_note = '; '.join(x for x in (skip_note, 'пропущены сплиты из базы Reskeep (есть другой файл)') if x)
         og = [x for x in lst if x[0].get('source') == 'orgeo' and x[0].get('day') is not None]
         pref = preferred_split(lst) if f == 'split' else None
         sites = {link_site(x[0]) for x in lst}
@@ -4264,7 +4338,7 @@ def save_fails(P: Paths) -> None:
 CACHE_FILE = 'convert-cache.json'        # там же: отпечатки записей и sha256 файлов между запусками
 
 
-RULES_VERSION = 1       # правила автоматики (auto_section: выбор файлов, даты, дубли): при смене — все записи заново
+RULES_VERSION = 2       # правила автоматики (auto_section: выбор файлов, даты, дубли): при смене — все записи заново
 
 
 def code_key() -> str:

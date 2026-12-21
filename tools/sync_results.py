@@ -386,7 +386,11 @@ import fill_bulletins as FB     # noqa: E402  запись calendar-*.js, node -
 import sync_calendar as SC      # noqa: E402  разбор и правка записей календаря
 
 SFR_JS_CLF = 7                  # с этой версии читаются SFR event centre (таблица в JS) и сжатый SportOrg
-CLF_VERSION = 7                 # версия правил классификации: при смене файлы хранилища пересматриваются
+CLF_VERSION = 8                 # версия правил классификации: при смене файлы хранилища пересматриваются
+# Какие форматы (fmt в описи) затронула смена версии: остальные файлы при пересмотре не разбираются
+# заново, им только ставится новая версия (пересмотр всего хранилища — около часа). Версии, которой
+# здесь нет, касается всё хранилище.
+CLF_CHANGES = {8: {'sportorg-html'}}    # 8 — стартовый протокол SportOrg (результатов нет) — «не протокол»
 F_RES, F_SPLIT = 'res', 'split'
 MANUAL = 'manual'               # подкаталог хранилища для файлов, скачанных вручную
 SOURCES = ['res', 'osite', 'link', 'reskeep', 'orgeo']
@@ -679,6 +683,107 @@ def si_kind(url, data, v):
             re.search(rb"""<th[^>]*class=['"][^'"]*\bth_ol\b""", data):
         v['kind'], v['why'] = 'split', v['why'] + '; sportident.online: есть колонки КП'
     return v
+
+
+# reskeep.ru: файл results-file?id=N — то, что загрузили организаторы. Бывает, что это стартовый
+# протокол, а результаты и сплиты Reskeep хранит у себя в базе: группы — вкладки на странице
+# события (/event/get?id=N, href="#G"), результаты группы — /results.json/G (JSON), перегоны —
+# таблица /analysis/splits/all?eventId=N&groupIds=G (колонки «1 (31)» — номер и код КП, в ячейках
+# перегоны, перегона на финиш нет). Если в файле нет результатов, всё это складывается в один
+# HTML (meta generator reskeep.ru, данные групп — JSON в <script>, таблицы перегонов как есть);
+# по нему — вид и разбор (convert_results.py, parse_reskeep).
+RK_FILE_RE = re.compile(r'^https?://(?:www\.)?reskeep\.ru/event/download/results-file\?id=(\d+)', re.I)
+RK_VERSION = 1          # смена — файлы Reskeep без результатов скачиваются заново
+RK_RECHECK_DAYS = 7     # файл Reskeep без результатов (стартовый протокол) — перепроверять раз в столько дней
+RK_MONTHS = {m: i for i, m in enumerate(('jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct',
+                                         'nov', 'dec'), 1)}
+
+
+def rk_event(net, url):
+    """Файл Reskeep -> Resp. Есть в файле результаты — он как есть; нет (стартовый протокол, пусто) —
+    результаты и перегоны из базы Reskeep одним HTML. Не скачалась хоть одна группа — ошибка
+    (неполный протокол не сохраняется, в другой раз — заново)."""
+    r = net.get(url)
+    if r.ok:
+        try:
+            v = analyse(r.data, 'results-file.html', r.charset)
+        except Exception:                   # noqa: BLE001  сбой разбора — пробуем базу
+            v = {'kind': 'unknown'}
+        if v['kind'] in ('res', 'split', 'mixed'):
+            return r
+    eid = RK_FILE_RE.match(url).group(1)
+    base = 'https://reskeep.ru'
+    page = net.get('%s/event/get?id=%s' % (base, eid))
+    if not page.ok:
+        return r if r.ok else page
+    text = decode(page.data, page.charset)
+    groups = list(dict.fromkeys(re.findall(
+        r'<a[^>]*href="#(\d+)"[^>]*data-href="/results\.json/\1"[^>]*>\s*([^<]*?)\s*</a>', text)))
+    parts, total = [], 0
+    for gid, gname in groups:
+        rj = net.get('%s/results.json/%s' % (base, gid))
+        if not rj.ok:
+            return Resp(url, status=rj.status, error='Reskeep, группа %s: %s' % (gid, rj.error or 'HTTP %s' % rj.status))
+        try:
+            data = json.loads(decode(rj.data, rj.charset or 'utf-8'))
+        except ValueError:
+            return Resp(url, status=200, error='Reskeep, группа %s: не JSON' % gid)
+        n = len(data.get('results') or [])
+        total += n
+        table = ''
+        if n:
+            sp = net.get('%s/analysis/splits/all?eventId=%s&groupIds=%s' % (base, eid, gid))
+            if not sp.ok:
+                return Resp(url, status=sp.status, error='Reskeep, сплиты группы %s: %s' % (
+                    gid, sp.error or 'HTTP %s' % sp.status))
+            m = re.search(r'<table id="myTable".*?</table>', decode(sp.data, sp.charset), re.S)
+            table = m.group(0) if m else ''
+        parts.append('<div class="rk-group" data-id="%s" data-name="%s">\n<script type="application/json">%s'
+                     '</script>\n%s\n</div>' % (gid, html.escape(gname, quote=True),
+                                                 json.dumps(data, ensure_ascii=False).replace('</', '<\\/'), table))
+    if not total:
+        return r if r.ok else Resp(url, status=200, error='Reskeep: в базе нет результатов')
+    tm = re.search(r'<div class="header-text">\s*<div>(.*?)</div>', text, re.S)
+    title = html.unescape(re.sub(r'<[^>]+>', '', tm.group(1))).strip() if tm else 'Reskeep %s' % eid
+    dm = re.search(r'>\s*([A-Z][a-z]{2})[a-z]*\.? (\d{1,2}), (\d{4})\s*<', text)
+    day = ('%s-%02d-%02d' % (dm.group(3), RK_MONTHS.get(dm.group(1).lower(), 0), int(dm.group(2)))
+           if dm and RK_MONTHS.get(dm.group(1).lower()) else '')
+    out = ('<!DOCTYPE html>\n<html><head><meta charset="utf-8">\n<meta name="generator" content="reskeep.ru">\n'
+           '<meta name="date" content="%s">\n<title>%s</title></head><body>\n<!-- %s/event/get?id=%s, групп %d, '
+           'результатов %d (в файле организаторов результатов нет) -->\n%s\n</body></html>\n') % (
+        day, html.escape(title), base, eid, len(groups), total, '\n'.join(parts))
+    return Resp(url, status=200, data=out.encode('utf-8'), final=url, charset='utf-8')
+
+
+def clf_affects(e):
+    """Затрагивают ли правила новее версии файла (e['clf']) его формат (CLF_CHANGES)."""
+    try:
+        c = int(e.get('clf') or 0)
+    except (TypeError, ValueError):
+        c = 0
+    for v in range(c + 1, CLF_VERSION + 1):
+        if v not in CLF_CHANGES or e.get('fmt') in CLF_CHANGES[v]:
+            return True
+    return c > CLF_VERSION              # файл от более новой версии скрипта — разобрать заново
+
+
+def rk_verdict(text):
+    """Вид HTML, собранного rk_event: перегоны есть — сплиты, иначе результаты."""
+    if not re.search(r'<meta name="generator" content="reskeep\.ru">', text[:400]):
+        return None
+    n = 0
+    for m in re.finditer(r'<script type="application/json">(.*?)</script>', text, re.S):
+        try:
+            n += len(json.loads(m.group(1).replace('<\\/', '</')).get('results') or [])
+        except ValueError:
+            pass
+    legs = len(re.findall(r'<td[^>]*class="center">\d{1,3}:\d{2}</td>', text))
+    tm = re.search(r'<title>(.*?)</title>', text, re.S)
+    dm = re.search(r'<meta name="date" content="(\d{4}-\d{2}-\d{2})">', text)
+    return verdict('split' if legs else 'res', 'reskeep-html', 'high',
+                   'Reskeep (база): результатов %d, перегонов %d' % (n, legs), n=n,
+                   title=html.unescape(tm.group(1)).strip()[:160] if tm else '',
+                   dates=[dm.group(1)] if dm else [])
 
 
 class Resp:
@@ -1383,6 +1488,9 @@ def sportorg_packed(text):
     except Exception:
         return verdict('unknown', 'sportorg-html', 'low', 'SportOrg: сжатые данные не распакованы')
     n = len(results)
+    if not n:                                # стартовый протокол (Start List): участники есть, результатов нет
+        return verdict('other', 'sportorg-html', 'high', 'SportOrg (сжатый): стартовый протокол, результатов нет',
+                       title=' '.join(str(info.get('title') or '').split())[:160])
     sp = sum(1 for r in results if isinstance(r, dict) and r.get('splits'))
     toggle = 's_splits=1' in text            # шаблон «результаты»: сплиты — по галочке или ?s_splits=1
     kind = ('mixed' if toggle else 'split') if sp else 'res'
@@ -1460,6 +1568,9 @@ def analyse(data, name='', charset='', depth=0):
                            dates=text_dates(' '.join(re.findall(r'<Date>([^<]+)</Date>', text)[:3])))
         return verdict('other', 'xml', 'medium', 'XML, но не список результатов IOF')
     if kind == 'html':
+        rk = rk_verdict(text)
+        if rk:
+            return rk
         packed = sportorg_packed(text)
         if packed:
             return packed
@@ -1467,6 +1578,10 @@ def analyse(data, name='', charset='', depth=0):
             sp = len(re.findall(r'"splits"\s*:\s*\[\s*\{', text))
             n = len(re.findall(r'"bib"\s*:', text))
             tm = re.search(r'<title>(.*?)</title>', text, re.S | re.I)
+            if re.search(r'"results"\s*:\s*\[\s*\]', text):
+                # стартовый протокол (Start List, напр. reskeep id=892): участники есть, результатов нет
+                return verdict('other', 'sportorg-html', 'high', 'SportOrg: стартовый протокол, результатов нет',
+                               n=n, title=' '.join(html.unescape(tm.group(1)).split())[:160] if tm else '')
             toggle = 's_splits=1' in text            # шаблон «результаты»: сплиты — по галочке или ?s_splits=1
             kind = ('mixed' if toggle else 'split') if sp else 'res'
             why = ('SportOrg: участников с отсечками %d' % sp +
@@ -1893,6 +2008,11 @@ class Job:
                 return True                              # свежий старт: протокол ещё дополняется
             if not e.get('path') and e.get('kind') != 'dead' and days_since(e.get('checked')) >= 7:
                 return True                              # результатов ещё не было (старт впереди)
+        if RK_FILE_RE.match(url) and e.get('kind') in ('other', 'unknown'):
+            if e.get('rk') != RK_VERSION:
+                return True                              # раньше брался только загруженный файл (стартовый протокол)
+            if days_since(e.get('checked')) >= RK_RECHECK_DAYS:
+                return True                              # результаты в базе Reskeep появляются после старта
         if e.get('kind') == 'dead' or e.get('error'):
             if e.get('error_status', e.get('status')) not in (400, 401, 403, 404, 410):
                 return True                              # сбой связи, а не «файла нет»
@@ -1919,7 +2039,8 @@ class Job:
         done = 0
 
         def one(u):
-            r = si_event(self.net, u) if SI_OL_RE.match(u) else self.net.get(u)
+            r = (si_event(self.net, u) if SI_OL_RE.match(u) else rk_event(self.net, u) if RK_FILE_RE.match(u)
+                 else self.net.get(u))
             if not r.ok:
                 return u, r, None
             name = posixpath.basename(urllib.parse.urlsplit(r.final).path)
@@ -1943,6 +2064,8 @@ class Job:
         e = dict(url=url, checked=self.today.isoformat(), clf=CLF_VERSION)
         if SI_OL_RE.match(url):
             e['si'] = SI_VERSION
+        if RK_FILE_RE.match(url):
+            e['rk'] = RK_VERSION
         if v is None:
             if old.get('path') and self.store.has(old['path']):
                 # сбой связи или файл с сайта убрали: локальная копия и её вид остаются
@@ -1992,6 +2115,14 @@ class Job:
                 if e.get('path') and not k.startswith('manual:') and e.get('fmt') != 'orgeo-json'
                 and self.store.has(e['path'])
                 and (e.get('clf') != CLF_VERSION or str(e.get('why', '')).startswith('нечем'))]
+        stamped = 0
+        for k, e in todo:
+            if not clf_affects(e) and not str(e.get('why', '')).startswith('нечем'):
+                e['clf'] = CLF_VERSION      # формат файла смена правил не затронула
+                stamped += 1
+        if stamped:
+            self.store.dirty += 1
+        todo = [(k, e) for k, e in todo if e.get('clf') != CLF_VERSION or str(e.get('why', '')).startswith('нечем')]
         if not todo:
             return
         print('Пересмотр хранилища по новым правилам, без сети — файлов %d' % len(todo), file=sys.stderr, flush=True)
@@ -2718,6 +2849,8 @@ class Job:
                 item[src].append(row)
                 continue
             for path, fk, fmt in files:
+                if src == 'reskeep' and fk == 'other':
+                    continue                    # у Reskeep бывает стартовый протокол вместо результатов
                 # файл с отсечками на КП (и страница SportOrg, где данные забега со сплитами) — только
                 # сплиты: результаты из сплитов не делаются (решение Triton 19.12.2026, по содержимому)
                 if fk == 'mixed':

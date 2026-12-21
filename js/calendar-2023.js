@@ -736,6 +736,8 @@ let events2023 = [
         coord: [59.944309, 30.225912],
         orgeo: [27977, 27978],
         endReg: '2023-04-11 23:55',
+        starters: 104,
+        finishers: 103,
         reskeep: 570,
         map: 'smolenka_2014',
         photo: 'https://vk.ru/album-92124592_292418326'
@@ -881,7 +883,9 @@ let events2023 = [
         map: 'murinsky_east_2023',
         photo: 'https://vk.ru/album-92124592_292708441',
         endReg: '2023-04-26 00:30',
-        bulletin: 'https://orgeo.ru/files/event/file/28238_b833d0b449.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/28238_b833d0b449.pdf',
+        starters: 165,
+        finishers: 157
     },
     {
         id: 'SPB_20230427_1',
@@ -929,6 +933,8 @@ let events2023 = [
         date: '2023-04-29',
         place: 'Кавголово',
         split: 'http://o-site.spb.ru/_races/2023_bn/230429_split.htm',
+        starters: 251,
+        finishers: 230,
         name: 'Кубок Белых Ночей #11',
         start: 'KBN',
         strava: 8977074012,
@@ -1118,6 +1124,8 @@ let events2023 = [
         orgeo: 28576,
         endReg: '2023-05-10 11:00',
         bulletin: 'https://orgeo.ru/files/event/file/28576_2d88471e62.pdf',
+        starters: 79,
+        finishers: 76,
         video: 'https://www.youtube.com/watch?v=m_Uec_whsi4',
         start: 'SPRINT_TOUR',
         reskeep: 586,
@@ -1227,7 +1235,9 @@ let events2023 = [
         reskeep: 587,
         photo: 'https://vk.ru/album-92124592_293157307',
         endReg: '2023-05-16 23:55',
-        bulletin: 'https://orgeo.ru/files/event/file/28743_8e722f3d30.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/28743_8e722f3d30.pdf',
+        starters: 125,
+        finishers: 113
     },
     {
         id: 'SPB_20230517_2',
@@ -2232,6 +2242,8 @@ let events2023 = [
         o_gps: 17114,
         endReg: '2023-09-02 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/30159_49a2aa40fd.pdf',
+        starters: 183,
+        finishers: 167,
         map: 'vorontsovskoe_simagino_2021'
     },
     {
@@ -2697,7 +2709,9 @@ let events2023 = [
         map: 'zhaka_djuklo_2023',
         photo: 'https://vk.ru/album-92124592_297414910',
         endReg: '2023-10-03 23:55',
-        bulletin: 'https://orgeo.ru/files/event/file/30726_023084fad1.pdf'
+        bulletin: 'https://orgeo.ru/files/event/file/30726_023084fad1.pdf',
+        starters: 123,
+        finishers: 119
     },
     {
         id: 'SPB_20231005_2',
@@ -3101,7 +3115,9 @@ let events2023 = [
         start: 'SPRINT_TOUR',
         reskeep: 621,
         photo: 'https://vk.ru/album-92124592_298623345',
-        endReg: '2023-10-27 22:00'
+        endReg: '2023-10-27 22:00',
+        starters: 42,
+        finishers: 40
     },
     {
         id: 'SPB_20231028_4',

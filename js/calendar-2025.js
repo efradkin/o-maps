@@ -3143,6 +3143,8 @@ let events2025 = [
         endReg: '2025-10-01 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/45800_b604682c0d.pdf',
         res: 'https://vk.ru/wall-21755_1416',
+        starters: 646,
+        finishers: 526,
         o_gps: {
             '2М': 23602,
             '4МВ,М20': 23589,
@@ -4221,6 +4223,8 @@ let events2025 = [
         endReg: '2025-12-05 17:00',
         bulletin: 'https://orgeo.ru/files/event/file/48172_11d2382739.pdf',
         res: 'https://t.me/whitenightesspb/776',
+        starters: 137,
+        finishers: 126,
         reskeep: 826,
         o_gps: {
             'А': 23942,

@@ -493,12 +493,16 @@ let events2021 = [
         start: 'VSEVOLOZHSK_WAY',
         reskeep: 426,
         endReg: '2021-03-05 23:55',
+        starters: 54,
+        finishers: 54,
         map: 'kuzmolovo_poligon_2023'
     },
     {
         id: 'SPB_20210321_1',
         date: '2021-03-28',
         place: 'Ржевский л/п',
+        starters: 121,
+        finishers: 113,
         name: 'Тренировка от Авроры',
         reskeep: 424,
         strava: [5023572768,5024474207],
@@ -647,6 +651,8 @@ let events2021 = [
         id: 'SPB_20210417_5',
         date: '2021-04-17',
         place: 'Полюстровский парк',
+        starters: 81,
+        finishers: 72,
         name: 'Тренировка от Авроры',
         reskeep: 444,
         map: 'polyustrovsky_2022'
@@ -683,6 +689,8 @@ let events2021 = [
         id: 'SPB_20210418_4',
         date: '2021-04-18',
         place: 'Петяярви',
+        starters: 169,
+        finishers: 156,
         name: 'Кубок Белых Ночей, 13 этап',
         start: 'KBN',
         reskeep: 442,
@@ -820,8 +828,8 @@ let events2021 = [
         endReg: '2021-04-30 23:55',
         res: 'https://o-site.spb.ru/_races/21050103/result_viktorina_final.pdf',
         split: ['https://o-site.spb.ru/_races/21050103/210501_split.htm', 'https://o-site.spb.ru/_races/21050103/210502_split.htm'],
-        starters: {'2021-05-01': 497, '2021-05-02': 372},
-        finishers: {'2021-05-01': 464, '2021-05-02': 335},
+        starters: {'2021-05-01': 497, '2021-05-02': 372, '2021-05-03': 478},
+        finishers: {'2021-05-01': 464, '2021-05-02': 335, '2021-05-03': 434},
         photo: 'http://vk.com/album-19102553_281720876',
         info: 'Открытые массовые соревнования Ленинградской области 1 мая - кросс-спринт, г. Сертолово 2 мая - кросс-классика, д. Энколово 3 мая - кросс-классика, п. Юкки',
         video: [
@@ -1026,7 +1034,9 @@ let events2021 = [
             'М': 9891,
             'Ж': 9892
         },
-        endReg: '2021-05-12 00:10'
+        endReg: '2021-05-12 00:10',
+        starters: 126,
+        finishers: 122
     },
     {
         id: 'SPB_20210513_1',
@@ -1280,8 +1290,8 @@ let events2021 = [
         orgeo: 14868,
         endReg: '2021-05-27 09:00',
         res: 'http://sportident.online/ol/?id=352',
-        starters: 289,
-        finishers: 263,
+        starters: 288,
+        finishers: 288,
         info: '29 и 30 мая в Сосновом Бору (Ленинградская область) пройдут областные соревнования «Спринт» (кросс-спринт).',
         o_site: '210530',
         bulletin: 'http://o-site.spb.ru/_races/210531/Bulletin3.pdf',
@@ -1414,6 +1424,8 @@ let events2021 = [
         id: 'SPB_20210605_2',
         date: '2021-06-05',
         place: 'м Василеостровская',
+        starters: 76,
+        finishers: 72,
         name: 'White Nights Sprint #4',
         start: 'WHITE_NIGHTS',
         map: 'vasiljevsky_wn_2024',
@@ -2002,6 +2014,8 @@ let events2021 = [
         name: 'White Nights Sprint #5',
         start: 'WHITE_NIGHTS',
         place: 'Литейный проспект',
+        starters: 63,
+        finishers: 60,
         reskeep: 462,
         me: 'М',
         strava: 5902153209,
@@ -2139,7 +2153,9 @@ let events2021 = [
             'М': 10950,
             'Ж': 10954
         },
-        endReg: '2021-09-15 00:20'
+        endReg: '2021-09-15 00:20',
+        starters: 106,
+        finishers: 105
     },
     {
         id: 'SPB_20210916_1',
@@ -2759,6 +2775,8 @@ let events2021 = [
         name: 'White Nights Middle #4',
         start: 'WHITE_NIGHTS',
         place: 'Матокса',
+        starters: 100,
+        finishers: 91,
         reskeep: 344,
         video: [
             'https://www.youtube.com/watch?v=WMpD5ohFhQY',

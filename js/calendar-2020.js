@@ -76,6 +76,8 @@ let events2020 = [
         date: '2020-01-18',
         place: 'Охта-парк',
         split: 'http://o-site.spb.ru/_races/2018WN/200118_split.htm',
+        starters: 235,
+        finishers: 208,
         name: 'Кубок Белых Ночей, 10 этап',
         start: 'KBN',
         reskeep: 299,
@@ -143,6 +145,8 @@ let events2020 = [
         date: '2020-01-25',
         place: 'Сестрорецкие Дюны',
         split: 'http://o-site.spb.ru/_races/2018WN/200125_split.htm',
+        starters: 341,
+        finishers: 305,
         name: 'Кубок Белых Ночей, 11 этап',
         start: 'KBN',
         reskeep: 307,
@@ -199,6 +203,8 @@ let events2020 = [
         date: '2020-02-01',
         place: 'Кавголово',
         split: 'http://o-site.spb.ru/_races/2018WN/200201_split.htm',
+        starters: 284,
+        finishers: 233,
         name: 'Кубок Белых Ночей, 12 этап',
         start: 'KBN',
         reskeep: 306,
@@ -229,6 +235,8 @@ let events2020 = [
         id: 'SPB_20200202_2',
         date: '2020-02-02',
         place: 'Кузьмолово',
+        starters: 139,
+        finishers: 139,
         name: 'Открытая тренировка NordWest',
         reskeep: 312,
         owner: 'NW',
@@ -1085,6 +1093,8 @@ let events2020 = [
         id: 'SPB_20200719_3',
         date: '2020-07-19',
         place: 'Гарболово',
+        starters: 52,
+        finishers: 52,
         name: 'Serebruanitskii Cup 4',
         reskeep: 347
     },
@@ -1101,6 +1111,8 @@ let events2020 = [
         id: 'SPB_20200726_1',
         date: '2020-07-26',
         place: 'Воробьево оз',
+        starters: 85,
+        finishers: 74,
         name: 'Индивидуальная тренировка Белых ночей, 9 этап',
         reskeep: 348,
         map: 'vorobjevo_2024',
@@ -1149,6 +1161,8 @@ let events2020 = [
         name: 'Тренировочный старт Яркого Мира. Техника и тактика 3',
         reskeep: 350,
         endReg: '2020-07-31 09:00',
+        starters: 125,
+        finishers: 81,
         map: 'losevo_2005'
     },
     {
@@ -1202,6 +1216,8 @@ let events2020 = [
         id: 'SPB_20200815_2',
         date: '2020-08-15',
         place: 'Сосново',
+        starters: 140,
+        finishers: 133,
         name: 'Индивидуальная тренировка Белых ночей, 9 этап',
         reskeep: 353,
         map: 'sosnovo_ulovnoe_oz_2023',
@@ -1212,6 +1228,8 @@ let events2020 = [
         id: 'SPB_20200816_1',
         date: '2020-08-16',
         place: 'Сосново',
+        starters: 121,
+        finishers: 98,
         name: 'Индивидуальная тренировка Белых ночей, 10 этап',
         reskeep: 355,
         map: 'sosnovo_ulovnoe_oz_2023',
@@ -1222,6 +1240,8 @@ let events2020 = [
         id: 'SPB_20200822_1',
         date: '2020-08-22',
         place: 'Сосново',
+        starters: 190,
+        finishers: 171,
         name: 'Индивидуальная тренировка Белых ночей, 11 этап',
         reskeep: 357,
         map: 'sosnovo_ulovnoe_oz_2023',
@@ -1246,6 +1266,8 @@ let events2020 = [
         id: 'SPB_20200823_2',
         date: '2020-08-23',
         place: 'Сосново',
+        starters: 115,
+        finishers: 110,
         name: 'Индивидуальная тренировка Белых ночей, 12 этап',
         reskeep: 356,
         map: 'sosnovo_ulovnoe_oz_2023',
@@ -1416,7 +1438,9 @@ let events2020 = [
         reskeep: 363,
         map: 'novocherkasskaya_2020',
         photo: 'https://vk.ru/album-92124592_274798090',
-        endReg: '2020-09-09 10:00'
+        endReg: '2020-09-09 10:00',
+        starters: 140,
+        finishers: 138
     },
     {
         id: 'SPB_20200910_1',
@@ -1549,6 +1573,8 @@ let events2020 = [
         id: 'SPB_20200918_1',
         date: '2020-09-18',
         place: 'Муринский парк',
+        starters: 97,
+        finishers: 86,
         name: 'White Nights Sprint #1',
         start: 'WHITE_NIGHTS',
         reskeep: 374,
@@ -1639,6 +1665,8 @@ let events2020 = [
         id: 'SPB_20200921_1',
         date: '2020-09-21',
         place: 'Большая Пушкарская ул',
+        starters: 30,
+        finishers: 30,
         name: 'Tour de Sprint. Старт 2',
         reskeep: 376,
         maps: './original_maps/starts/other/big_pushkarskaya_2020_09_21_omaps.webp',
@@ -1648,6 +1676,8 @@ let events2020 = [
         id: 'SPB_20200921_2',
         date: '2020-09-21',
         place: 'ул Лизы Чайкиной',
+        starters: 100,
+        finishers: 99,
         name: 'Tour de Sprint. Старт 3',
         reskeep: 377
     },
@@ -1769,7 +1799,9 @@ let events2020 = [
         orgeo: 13790,
         name: 'Тренировочный старт Яркого Мира. Техника и тактика 6',
         reskeep: 379,
-        endReg: '2020-09-26 15:00'
+        endReg: '2020-09-26 15:00',
+        starters: 154,
+        finishers: 130
     },
     {
         id: 'SPB_20200927_2',
@@ -1890,6 +1922,8 @@ let events2020 = [
         id: 'SPB_20201010_1',
         date: '2020-10-10',
         place: 'Яппиля',
+        starters: 46,
+        finishers: 46,
         name: 'Антиковидная эстафета',
         reskeep: [384, 385],
         strava: 4176309175,
@@ -1979,6 +2013,8 @@ let events2020 = [
         reskeep: 387,
         photo: 'https://vk.ru/album-92124592_275383837',
         endReg: '2020-10-16 18:30',
+        starters: 71,
+        finishers: 70,
         map: 'udelnaya_2015'
     },
     {
@@ -2160,6 +2196,8 @@ let events2020 = [
         name: 'Техника и тактика, 7 этап',
         reskeep: 391,
         endReg: '2020-11-06 18:00',
+        starters: 80,
+        finishers: 75,
         map: 'michurinskoe_2022'
     },
     {
@@ -2198,8 +2236,8 @@ let events2020 = [
         o_reg: 1197,
         res: 'https://o-site.spb.ru/_races/201108_perspectiva_2/201108_relay.htm',
         split: 'https://o-site.spb.ru/_races/201108_perspectiva_2/201108_split.htm',
-        starters: 28,
-        finishers: 25,
+        starters: 407,
+        finishers: 357,
         o_site: '201108_perspectiva_2',
         bulletin: 'https://o-site.spb.ru/_races/201108_perspectiva_2/201108_info2.pdf',
         reskeep: [394,395],
@@ -2219,6 +2257,8 @@ let events2020 = [
         name: 'Техника и тактика, 8 этап',
         reskeep: 396,
         endReg: '2020-11-06 18:00',
+        starters: 29,
+        finishers: 23,
         map: 'michurinskoe_2022'
     },
     {
@@ -2259,7 +2299,9 @@ let events2020 = [
         name: 'White Nights Sprint #2',
         start: 'WHITE_NIGHTS',
         reskeep: 398,
-        endReg: '2020-11-13 20:00'
+        endReg: '2020-11-13 20:00',
+        starters: 48,
+        finishers: 45
     },
     {
         id: 'SPB_20201115_1',
@@ -2629,6 +2671,8 @@ let events2020 = [
         name: 'Тренировка FoxTeam',
         o_reg: 1330,
         o_site: '211231',
+        starters: 74,
+        finishers: 74,
         reskeep: 417,
         map: 'sosnovka_2014'
     }

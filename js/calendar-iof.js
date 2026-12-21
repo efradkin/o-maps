@@ -1372,7 +1372,18 @@ let iofEvents = [
             'https://web.archive.org/web/20111016101645/http://moscompass.ru/wsoc2007/',
             'https://rufso.ru/wp-content/uploads/2018/08/2007№2-SkiWOC2007.pdf'
         ],
-        res: ['./docs/2007/2007_02_26_ski_woc_omaps.pdf','./docs/2007/2007_02_27_ski_woc_omaps.pdf','./docs/2007/2007_03_01_ski_woc_omaps.pdf','./docs/2007/2007_03_02_ski_woc_omaps.pdf','https://old.orienteering.sport/events/130/'], // результаты на старом сайте IOF
+        res: [
+            './docs/2007/2007_02_26_ski_woc_omaps.pdf',
+            './docs/2007/2007_02_27_ski_woc_omaps.pdf',
+            './docs/2007/2007_03_01_ski_woc_omaps.pdf',
+            './docs/2007/2007_03_02_ski_woc_omaps.pdf',
+            'https://old.orienteering.sport/events/130/',
+            'https://web.archive.org/web/20111016101645/http:/moscompass.ru/wsoc2007/doc/20070226.htm',
+            'https://web.archive.org/web/20111016101645/http:/moscompass.ru/wsoc2007/doc/20070227.htm',
+            'https://web.archive.org/web/20111016101645/http:/moscompass.ru/wsoc2007/doc/20070301.htm',
+            'https://web.archive.org/web/20111016101645/http:/moscompass.ru/wsoc2007/doc/20070302.htm'
+        ], // результаты на старом сайте IOF
+        split: 'https://web.archive.org/web/20111016101645/http://moscompass.ru/wsoc2007/doc/20070227spl.htm',
         video: [
             'https://www.youtube.com/watch?v=bWW-gadR_0Q', // Middle distance on WSOC 2007 in Moscow. (orienteeringtv)
             'https://www.youtube.com/watch?v=ac17BPisFjU' // World Ski-O Championship 2007, Long Distance (orienteeringtv)

@@ -498,6 +498,8 @@ let events2019 = [
         id: 'SPB_20190417_1',
         date: '2019-04-17',
         place: 'Муринский парк',
+        starters: 298,
+        finishers: 270,
         name: 'Sprint Tour 2019, 2 этап',
         start: 'SPRINT_TOUR',
         reskeep: 112,
@@ -1432,6 +1434,8 @@ let events2019 = [
         id: 'SPB_20190727_1',
         date: '2019-07-27',
         place: 'Воробьево оз',
+        starters: 166,
+        finishers: 139,
         name: 'Кубок Белых Ночей, 16 этап',
         start: 'KBN',
         reskeep: 182,
@@ -1959,6 +1963,8 @@ let events2019 = [
         id: 'SPB_20190928_3',
         date: '2019-09-28',
         place: 'Васкелово',
+        starters: 68,
+        finishers: 61,
         name: 'Кубок Белых ночей, 1 этап',
         start: 'KBN',
         reskeep: 222
@@ -2082,6 +2088,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191005_split.htm',
+        starters: 192,
+        finishers: 179,
         reskeep: 283
     },
     {
@@ -2137,6 +2145,8 @@ let events2019 = [
         coord: [60.146965, 30.486351],
         orgeo: 10295,
         endReg: '2019-10-10 12:00',
+        starters: 66,
+        finishers: 66,
         start: 'KUZMOLOVSKY_STARTS',
         reskeep: 220
     },
@@ -2291,6 +2301,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191019_split.htm',
+        starters: 97,
+        finishers: 87,
         reskeep: 310,
         map: 'ilychevo_2016'
     },
@@ -2362,6 +2374,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191026_split.htm',
+        starters: 157,
+        finishers: 149,
         reskeep: 282
     },
     {
@@ -2396,6 +2410,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191102_split.htm',
+        starters: 81,
+        finishers: 77,
         reskeep: 284,
         map: 'pukhtolova_gora_2023'
     },
@@ -2422,6 +2438,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191103_split.htm',
+        starters: 43,
+        finishers: 41,
         reskeep: 285,
         map: 'pervomayskoe_2021'
     },
@@ -2490,6 +2508,8 @@ let events2019 = [
         name: 'Маркир 110%',
         place: 'Токсово',
         res: 'https://o-site.spb.ru/_races/191110_markir/191110_110_rez.htm',
+        starters: 296,
+        finishers: 296,
         start: 'MARKIR_110',
         fmt: 'маркир',
         o_site: '191110_markir',
@@ -2559,6 +2579,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191123_split.htm',
+        starters: 77,
+        finishers: 71,
         reskeep: 308,
         map: 'voejkovo_2009'
     },
@@ -2675,6 +2697,8 @@ let events2019 = [
         start: 'KBN',
         o_site: '2020BN',
         split: 'http://o-site.spb.ru/_races/2018WN/191207_split.htm',
+        starters: 179,
+        finishers: 154,
         reskeep: 309,
         map: 'bolotnaya_station_2019'
     },
@@ -2714,6 +2738,8 @@ let events2019 = [
         start: 'KBN',
         place: 'Орово',
         split: 'http://o-site.spb.ru/_races/2018WN/191214_split.htm',
+        starters: 88,
+        finishers: 77,
         strava: 2932167797,
         reskeep: 291,
         map: 'orovo_2019',

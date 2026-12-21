@@ -692,7 +692,7 @@ let events2011 = [
         start: 'SPB_CHAMP',
         res: 'https://o-site.spb.ru/_races/110528/110528_res.htm',
         split: 'https://o-site.spb.ru/_races/110528/110528_split.htm',
-        starters: 501,
+        starters: 526,
         finishers: 501,
         o_site: '110528',
         reskeep: 261

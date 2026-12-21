@@ -2771,6 +2771,18 @@ let events2026 = [
         map: 'michurinskoe_2022'
     },
     {
+        id: 'SPB_20260719_2',
+        date: '2026-07-19',
+        name: 'Кубок Белых ночей 15 этап',
+        start: 'KBN',
+        place: 'Мичуринское, Бычьи глазки',
+        coord: [60.590874, 29.885193],
+        starters: 68,
+        finishers: 58,
+        orgeo: 54183,
+        orgeo_live: true
+    },
+    {
         id: 'SPB_20260719_1',
         date: '2026-07-19',
         name: 'Кубок Белых ночей №16',

@@ -169,6 +169,8 @@ let events2022 = [
         place: 'Гатчина',
         reg: 'http://sport-orient.ru/products/sorevnovaniya-po-sportivnomu-orientirovaniyu/gorodskoj-sprint-gatchina-aerodrom',
         res: 'http://sport-orient.ru/wp-content/uploads/2022/02/rezultaty-html.pdf',
+        starters: 167,
+        finishers: 154,
         strava: 6675970809,
         o_site: '220213s',
         reskeep: 509,
@@ -509,6 +511,8 @@ let events2022 = [
         coord: [59.925922, 30.405281],
         orgeo: 21652,
         endReg: '2022-04-19 23:55',
+        starters: 178,
+        finishers: 175,
         strava: 7013752140,
         start: 'SPRINT_TOUR',
         reskeep: 516,
@@ -625,7 +629,9 @@ let events2022 = [
         reskeep: 517,
         map: 'pargolovo_2021',
         photo: 'https://vk.ru/album-92124592_283881261',
-        endReg: '2022-04-26 21:00'
+        endReg: '2022-04-26 21:00',
+        starters: 242,
+        finishers: 224
     },
     {
         id: 'SPB_20220430_1',
@@ -1055,6 +1061,8 @@ let events2022 = [
         coord: [60.035671, 30.346691],
         orgeo: 22306,
         endReg: '2022-05-17 23:55',
+        starters: 134,
+        finishers: 129,
         strava: 7164374564,
         reskeep: 518,
         photo: 'https://vk.ru/album-92124592_284193747',
@@ -1394,7 +1402,9 @@ let events2022 = [
         start: 'SPRINT_TOUR',
         reskeep: 519,
         photo: 'https://vk.ru/album-92124592_284354256',
-        endReg: '2022-06-01 01:00'
+        endReg: '2022-06-01 01:00',
+        starters: 111,
+        finishers: 108
     },
     {
         id: 'SPB_20220604_1',
@@ -1782,7 +1792,9 @@ let events2022 = [
         map: 'ilychevo_2016',
         reskeep: 539,
         o_gps: 13500,
-        endReg: '2022-07-01 20:00'
+        endReg: '2022-07-01 20:00',
+        starters: 105,
+        finishers: 95
     },
     {
         id: 'SPB_20220703_1',
@@ -2136,6 +2148,8 @@ let events2022 = [
         coord: [59.998482, 30.319336],
         orgeo: 23864,
         endReg: '2022-09-06 02:00',
+        starters: 130,
+        finishers: 129,
         reskeep: 555,
         photo: 'https://vk.ru/album-92124592_286471507'
     },
@@ -2297,6 +2311,8 @@ let events2022 = [
         reskeep: 557,
         photo: 'https://vk.ru/album-92124592_286829863',
         endReg: '2022-09-21 09:00',
+        starters: 118,
+        finishers: 112,
         map: 'school_470_2020'
     },
     {
@@ -2533,7 +2549,9 @@ let events2022 = [
         name: 'Noname Sprint Tour SPb - 2022, 8 этап (RUNLAB-SPRINT)',
         start: 'SPRINT_TOUR',
         reskeep: 540,
-        endReg: '2022-09-30 21:00'
+        endReg: '2022-09-30 21:00',
+        starters: 89,
+        finishers: 87
     },
     {
         id: 'SPB_20221001_5',
@@ -2712,8 +2730,8 @@ let events2022 = [
         ],
         orgeo_live: 24205,
         split: 'https://o-site.spb.ru/_races/221015/split1.htm',
-        starters: 483,
-        finishers: 437,
+        starters: {'2022-10-15': 483, '2022-10-16': 465},
+        finishers: {'2022-10-15': 437, '2022-10-16': 408},
         strava: 7966287997,
         owner: 'VYBORG',
         o_site: '221015',
@@ -2864,7 +2882,7 @@ let events2022 = [
         fmt: 'кросс-классика',
         res: 'https://o-site.spb.ru/_races/221023/221023_chemp_LO_Predv_result3.htm',
         split: ['https://o-site.spb.ru/_races/221023/221023_chemp_LO_split3.htm', 'http://sportident.online/ol/?id=946'],
-        starters: 510,
+        starters: 549,
         finishers: 510,
         info: 'Чемпионат и Первенство Ленинградской области Соревнования на призы клуба Норд Вест',
         video: 'https://www.youtube.com/watch?v=RG9FN0K312E',
@@ -2966,7 +2984,9 @@ let events2022 = [
         strava: 8041902569,
         reskeep: 562,
         o_gps: 14518,
-        endReg: '2022-10-29 20:00'
+        endReg: '2022-10-29 20:00',
+        starters: 155,
+        finishers: 141
     },
     {
         id: 'SPB_20221103_1',
@@ -3146,7 +3166,9 @@ let events2022 = [
         reskeep: 564,
         photo: 'https://vk.ru/album-92124592_287990405',
         o_gps: 14620,
-        endReg: '2022-11-11 21:00'
+        endReg: '2022-11-11 21:00',
+        starters: 62,
+        finishers: 52
     },
     {
         id: 'SPB_20221112_3',
