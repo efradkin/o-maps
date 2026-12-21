@@ -6028,7 +6028,7 @@ let commonEvents = [
         o_site: '190616-21_KKP',
         bulletin: 'https://o-site.spb.ru/_races/190616-21_KKP/190616-21_KKP_2019.pdf',
         res: 'https://o-site.spb.ru/_races/190616-21_KKP/190624_vser_res.rar',
-        starters: 1745,
+        starters: 1746,
         finishers: 1602,
         map: 'kkp_prudy_2019_06_20',
         o_gps: {
@@ -7774,7 +7774,8 @@ let commonEvents = [
         endReg: '2021-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/kubok_rossii2021',
         starters: {'2021-04-09': 534, '2021-04-10': 541},
-        finishers: {'2021-04-09': 493, '2021-04-10': 500}
+        finishers: {'2021-04-09': 493, '2021-04-10': 500},
+        reskeep: [434,435,436]
     },
     {
         id: 'MAJOR_20210408_3',
@@ -11487,6 +11488,8 @@ let commonEvents = [
         region: 'SPB',
         o_site: '230617-22_KKP',
         res: ['https://o-site.spb.ru/_races/230617-22_KKP/230622_res.pdf', 'https://sportident.online/ol_new/?id=1309'],
+        starters: 2182,
+        finishers: 2071,
         strava: 9321312836,
         reskeep: 602,
         video: [
@@ -13377,8 +13380,8 @@ let commonEvents = [
             'https://o-site.spb.ru/_races/mms2024/split1.htm',
             'https://o-site.spb.ru/_races/mms2024/split2.htm'
         ],
-        starters: {'2024-06-21': 734, '2024-06-22': 463, '2024-06-23': 467},
-        finishers: {'2024-06-21': 672, '2024-06-22': 444, '2024-06-23': 404},
+        starters: {'2024-06-21': 764, '2024-06-22': 463, '2024-06-23': 467},
+        finishers: {'2024-06-21': 643, '2024-06-22': 444, '2024-06-23': 404},
         reskeep: [660, 661, 662],
         map: ['mms_2024_06_22','mms_2024_06_23'],
         planner: ['NKTN_I','ILVS']
@@ -14346,7 +14349,8 @@ let commonEvents = [
             '02-4': 21008,
             '03': 21011
         },
-        o_stuff: [7119, 7120, 7121, 7122, 7123]
+        o_stuff: [7119, 7120, 7121, 7122, 7123],
+        reskeep: [678, 679]
     },
     {
         id: 'SPB_20241126_1',

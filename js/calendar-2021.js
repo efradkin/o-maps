@@ -494,7 +494,7 @@ let events2021 = [
         reskeep: 426,
         endReg: '2021-03-05 23:55',
         starters: 54,
-        finishers: 54,
+        finishers: 52,
         map: 'kuzmolovo_poligon_2023'
     },
     {
@@ -547,7 +547,9 @@ let events2021 = [
             'М': 9335,
             'Ж': 9340
         },
-        endReg: '2021-04-07 00:25'
+        endReg: '2021-04-07 00:25',
+        starters: 156,
+        finishers: 145
     },
     {
         id: 'SPB_20210410_1',
@@ -585,6 +587,8 @@ let events2021 = [
         coord: [60.02317, 30.312651],
         orgeo: 16409,
         endReg: '2021-04-14 00:10',
+        starters: 165,
+        finishers: 146,
         strava: 5126889730,
         o_gps: {
             'М': 9388,
@@ -814,7 +818,9 @@ let events2021 = [
         map: 'parkhomenko_2018',
         reskeep: 431,
         photo: 'https://vk.ru/album-92124592_279125704',
-        endReg: '2021-04-27 23:55'
+        endReg: '2021-04-27 23:55',
+        starters: 166,
+        finishers: 160
     },
     {
         id: 'SPB_20210501_1',
@@ -1035,7 +1041,7 @@ let events2021 = [
             'Ж': 9892
         },
         endReg: '2021-05-12 00:10',
-        starters: 126,
+        starters: 128,
         finishers: 122
     },
     {
@@ -1264,7 +1270,9 @@ let events2021 = [
             'М': 10004,
             'Ж': 10005
         },
-        endReg: '2021-05-26 00:10'
+        endReg: '2021-05-26 00:10',
+        starters: 165,
+        finishers: 160
     },
     {
         id: 'SPB_20210527_1',
@@ -1290,7 +1298,7 @@ let events2021 = [
         orgeo: 14868,
         endReg: '2021-05-27 09:00',
         res: 'http://sportident.online/ol/?id=352',
-        starters: 288,
+        starters: 313,
         finishers: 288,
         info: '29 и 30 мая в Сосновом Бору (Ленинградская область) пройдут областные соревнования «Спринт» (кросс-спринт).',
         o_site: '210530',
@@ -1983,6 +1991,8 @@ let events2021 = [
         coord: [60.015938, 30.396578],
         orgeo: 18110,
         endReg: '2021-09-01 00:15',
+        starters: 131,
+        finishers: 126,
         photo: 'https://vk.ru/album-92124592_280782453'
     },
     {
@@ -2408,7 +2418,9 @@ let events2021 = [
             'М': 11140,
             'Ж': 11141
         },
-        endReg: '2021-09-29 09:00'
+        endReg: '2021-09-29 09:00',
+        starters: 153,
+        finishers: 147
     },
     {
         id: 'SPB_20210930_1',
@@ -2548,7 +2560,9 @@ let events2021 = [
         strava: 6085105291,
         photo: 'https://vk.ru/album-92124592_281271230',
         o_gps: 11229,
-        endReg: '2021-10-08 22:00'
+        endReg: '2021-10-08 22:00',
+        starters: 67,
+        finishers: 57
     },
     {
         id: 'SPB_20211009_5',
@@ -2767,7 +2781,9 @@ let events2021 = [
             'https://rutube.ru/video/409376f72a7df555a6972b578524e3b1/'
         ],
         start: 'SPRINT_TOUR',
-        endReg: '2021-10-29 18:00'
+        endReg: '2021-10-29 18:00',
+        starters: 89,
+        finishers: 84
     },
     {
         id: 'SPB_20211030_3',

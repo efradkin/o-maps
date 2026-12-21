@@ -3188,33 +3188,58 @@ def not_types(cal, rep, owners_of_start):
                 r.head(), '/'.join(sorted(bad)), '/'.join(sorted(org))))
 
 
-RK_ROW = re.compile(r'<a href="/event/get\?id=(\d+)">\s*<div class="row resultRow">(.*?)</a>', re.S)
+RK_ROW = re.compile(r'<a href="/event/get\?id=(\d+)">\s*<div class="row resultRow[^"]*">(.*?)</a>', re.S)
 RK_CELL = re.compile(r'<div class="col[^"]*">(.*?)</div>', re.S)
+# группа месяца (или года) на главной: <div data-loaded="true|false" data-year="2026" data-month="12" …>;
+# незагруженные (старые) подгружаются браузером с /events/items?year=Y[&month=M] (вёрстка с 12.2026)
+RK_GROUP = re.compile(r'<div data-loaded="(true|false)" data-year="(\d{4})"(?: data-month="(\d{1,2})")?[^>]*>')
 
 
-def reskeep_list(fetcher, rep):
-    """События reskeep.ru с главной страницы (там весь список, по месяцам):
-    [(id, дата, название, место)]."""
+def reskeep_rows(html_part, year):
+    """Строки списка reskeep -> [(id, дата, название, место)]."""
+    out = []
+    for m in RK_ROW.finditer(html_part):
+        c = [clean(x) for x in RK_CELL.findall(m.group(2))]
+        d = re.fullmatch(r'(\d{1,2})\.(\d{1,2})', c[0] if c else '')
+        if not d:
+            continue
+        try:
+            day = dt.date(int(year), int(d.group(2)), int(d.group(1)))
+        except ValueError:
+            continue
+        out.append((int(m.group(1)), day, c[1] if len(c) > 1 else '', c[2] if len(c) > 2 else ''))
+    return out
+
+
+def reskeep_list(fetcher, rep, workers=2):
+    """События reskeep.ru с главной страницы (по месяцам, старые годы целиком): [(id, дата,
+    название, место)]. Свежие месяцы — в самой странице, остальные группы подгружаются
+    с /events/items (как в браузере)."""
     try:
         page, _ = fetcher.get(RESKEEP, 'utf-8')
     except Exception as ex:
         rep.error('reskeep: список не загружен: %s' % ex)
         return []
     out = []
-    for g in re.split(r'<div class="monthRow">', page)[1:]:
-        y = re.search(r'(\d{4})', g[:80])
-        if not y:
-            continue
-        for m in RK_ROW.finditer(g):
-            c = [clean(x) for x in RK_CELL.findall(m.group(2))]
-            d = re.fullmatch(r'(\d{1,2})\.(\d{1,2})', c[0] if c else '')
-            if not d:
-                continue
-            try:
-                day = dt.date(int(y.group(1)), int(d.group(2)), int(d.group(1)))
-            except ValueError:
-                continue
-            out.append((int(m.group(1)), day, c[1] if len(c) > 1 else '', c[2] if len(c) > 2 else ''))
+    marks = list(RK_GROUP.finditer(page))
+    lazy = {}
+    for i, g in enumerate(marks):
+        part = page[g.end():marks[i + 1].start() if i + 1 < len(marks) else len(page)]
+        if g.group(1) == 'true':
+            out += reskeep_rows(part, g.group(2))
+        else:
+            url = RESKEEP + 'events/items?year=%s' % g.group(2) + ('&month=%s' % g.group(3) if g.group(3) else '')
+            lazy[url] = g.group(2)
+    if not marks:                       # прежняя вёрстка: <div class="monthRow">Месяц ГГГГ</div> и строки
+        for g in re.split(r'<div class="monthRow">', page)[1:]:
+            y = re.search(r'(\d{4})', g[:80])
+            if y:
+                out += reskeep_rows(g, y.group(1))
+    for u, x in fetcher.many(list(lazy), 'utf-8', workers, 'список reskeep').items():
+        if isinstance(x, Exception):
+            rep.error('reskeep: список %s не загружен: %s' % (u, x))
+        else:
+            out += reskeep_rows(x[0], lazy[u])
     if not out:
         rep.error('reskeep: на главной странице не найдено ни одного события — изменилась вёрстка?')
     return out

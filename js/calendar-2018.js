@@ -2109,6 +2109,8 @@ let events2018 = [
         id: 'SPB_20181006_2',
         date: '2018-10-06',
         place: 'Васильевский о-в',
+        starters: 114,
+        finishers: 111,
         name: 'Sprint Tour SPb 2018, 4 этап',
         start: 'SPRINT_TOUR',
         reskeep: 58,
@@ -2574,7 +2576,7 @@ let events2018 = [
         start: 'VSEVOLOZHSK_WAY',
         reskeep: 93,
         endReg: '2018-11-16 08:00',
-        starters: 229,
+        starters: 246,
         finishers: 229,
         map: 'garbolovo_2016'
     },

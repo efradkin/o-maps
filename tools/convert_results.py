@@ -293,8 +293,8 @@ PARSER_VERSIONS = OrderedDict([
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
     ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
-    ('sfr-pdf', 1),
-    ('reskeep', 1),         # результаты и перегоны из базы Reskeep (HTML, собранный sync_results.rk_event)         # протокол результатов SFR event centre, напечатанный в PDF
+    ('sfr-pdf', 1),         # протокол результатов SFR event centre, напечатанный в PDF
+    ('reskeep', 2),         # база Reskeep (HTML от sync_results.rk_event); 2 — колонки-перегоны «С→31»
     ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
 STATUS_VERSION = 2      # вид convert-status.json
@@ -2567,6 +2567,31 @@ def parse_sfr_pdf(text: str) -> Tuple[str, List[dict]]:
 
 RK_GROUP_RE = re.compile(r'<div class="rk-group" data-id="[^"]*" data-name="([^"]*)">(.*?)</div>', re.S)
 RK_HEAD_RE = re.compile(r'<th[^>]*class="col-header center">\s*(\d+)\s*\((\w+)\)\s*</th>')
+# другой вид таблицы (в группе несколько дистанций, напр. 932): колонки — перегоны «С→31», «31→32», …
+# (все перегоны всех дистанций группы), у участника заполнены только его перегоны
+RK_EDGE_RE = re.compile(r'<th[^>]*class="col-header center">\s*([^<→]+?)\s*→\s*([^<→]+?)\s*</th>')
+
+
+def rk_route(edges: List[Tuple[str, str]], legs: List[Optional[int]]) -> Optional[List[Tuple[object, int]]]:
+    """Путь участника по перегонам «откуда→куда» (заполненные ячейки): от старта (С/S) по цепочке,
+    из КП с несколькими перегонами — по порядку колонок. -> [(код КП, накопленное)], без финиша;
+    None — цепочка не сходится (не все перегоны пройдены)."""
+    mine = [(a, b, t) for (a, b), t in zip(edges, legs) if t is not None]
+    if not mine:
+        return None
+    used = [False] * len(mine)
+    cur = next((a for a, _, _ in mine if a.upper() in ('С', 'S', 'СТАРТ', 'START')), None)
+    route, acc = [], 0
+    while cur is not None:
+        j = next((i for i, (a, _, _) in enumerate(mine) if not used[i] and a == cur), None)
+        if j is None:
+            break
+        used[j] = True
+        acc += mine[j][2]
+        nxt = mine[j][1]
+        route.append((int(nxt) if nxt.isdigit() else nxt, acc))
+        cur = nxt
+    return route if all(used) else None
 
 
 def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
@@ -2580,6 +2605,7 @@ def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
         if not items:
             continue
         controls = [int(c) if c.isdigit() else c for _, c in RK_HEAD_RE.findall(body)] or None
+        edges = RK_EDGE_RE.findall(body) if controls is None else []
         legs: Dict[str, List[Optional[int]]] = {}
         for rid, row in re.findall(r'<tr id="([^"]*)">(.*?)</tr>', body, re.S):
             cells = [cell_text(c) for c in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)][2:]
@@ -2602,7 +2628,11 @@ def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
                 r['status'] = rule_status(place) or status_of(place) or 'NR'
                 r['place'] = None
             r['time'] = t
-            if controls:
+            if edges:
+                route = rk_route(edges, (legs.get(bib) or []) + [None] * len(edges))
+                if route:
+                    r['punches'] = [[c, v] for c, v in route]
+            elif controls:
                 lg = legs.get(bib) or []
                 lg = (lg + [None] * len(controls))[:len(controls)]
                 # накопленное = сумма перегонов; после пропущенного перегона — неизвестно
@@ -2614,8 +2644,20 @@ def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
                 if r['status'] in ('OK', 'NC') or any(v is not None for v in splits):
                     r['splits'] = splits
             results.append(r)
-        if controls and not RES_MODE and not any(any(v is not None for v in r.get('splits') or [])
-                                                 for r in results):
+        if edges:
+            # дистанция — самая частая последовательность КП у финишировавших (как у orgeo), если она
+            # больше чем у половины: у них controls + splits, у остальных (лишние КП) — punches
+            seqs = Counter(tuple(c for c, _ in r['punches']) for r in results
+                           if r.get('punches') and r['status'] in ('OK', 'NC'))
+            top = seqs.most_common(1)
+            if top and top[0][1] * 2 > sum(seqs.values()):
+                controls = list(top[0][0])
+                for r in results:
+                    pn = r.get('punches')
+                    if pn is not None and tuple(c for c, _ in pn) == tuple(controls):
+                        r['splits'] = [v for _, v in r.pop('punches')]
+        if (controls or edges) and not RES_MODE and not any(
+                any(v is not None for v in r.get('splits') or []) or r.get('punches') for r in results):
             continue                        # у группы нет перегонов — это не сплиты
         classes.append(OrderedDict([('name', html.unescape(gname)), ('controls', controls), ('results', results)]))
     if not classes:

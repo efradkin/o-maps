@@ -235,7 +235,7 @@ let events2020 = [
         id: 'SPB_20200202_2',
         date: '2020-02-02',
         place: 'Кузьмолово',
-        starters: 139,
+        starters: 147,
         finishers: 139,
         name: 'Открытая тренировка NordWest',
         reskeep: 312,
@@ -907,6 +907,8 @@ let events2020 = [
         id: 'SPB_20200627_2',
         date: '2020-06-27',
         place: 'Лемболово',
+        starters: 125,
+        finishers: 108,
         name: 'Serebruanitskii Cup 1',
         reskeep: 336,
         map: 'lembolovo_2024'
@@ -936,6 +938,8 @@ let events2020 = [
         id: 'SPB_20200628_1',
         date: '2020-06-27',
         place: 'Лемболово',
+        starters: 121,
+        finishers: 105,
         name: 'Serebruanitskii Cup 2',
         reskeep: 337,
         strava: 3678989747,
@@ -1093,7 +1097,7 @@ let events2020 = [
         id: 'SPB_20200719_3',
         date: '2020-07-19',
         place: 'Гарболово',
-        starters: 52,
+        starters: 55,
         finishers: 52,
         name: 'Serebruanitskii Cup 4',
         reskeep: 347
@@ -1439,7 +1443,7 @@ let events2020 = [
         map: 'novocherkasskaya_2020',
         photo: 'https://vk.ru/album-92124592_274798090',
         endReg: '2020-09-09 10:00',
-        starters: 140,
+        starters: 148,
         finishers: 138
     },
     {
@@ -2135,7 +2139,9 @@ let events2020 = [
         reskeep: 388,
         strava: 4265390438,
         photo: 'https://vk.ru/album-92124592_275618757',
-        endReg: '2020-10-30 18:00'
+        endReg: '2020-10-30 18:00',
+        starters: 85,
+        finishers: 73
     },
     {
         id: 'SPB_20201031_3',
