@@ -167,6 +167,27 @@ let starts = {
         owner: 'SFSO_SPB',
         region: 'SPB'
     },
+    SPB_CHAMP_FOOT: {
+        short: 'ЧиП СПб (бег)',
+        name: 'Чемпионат и Первенство СПб (бег)',
+        logo: 'sfso.gif',
+        owner: 'SFSO_SPB',
+        region: 'SPB'
+    },
+    SPB_CHAMP_MTBO: {
+        short: 'ЧиП СПб (вело)',
+        name: 'Чемпионат и Первенство СПб (вело)',
+        logo: 'sfso.gif',
+        owner: 'SFSO_SPB',
+        region: 'SPB'
+    },
+    SPB_CHAMP_SKI: {
+        short: 'ЧиП СПб (лыжи)',
+        name: 'Чемпионат и Первенство СПб (лыжи)',
+        logo: 'sfso.gif',
+        owner: 'SFSO_SPB',
+        region: 'SPB'
+    },
     LO_CHAMP: {
         short: 'ЧиП ЛО',
         name: 'Чемпионат и Первенство Ленинградской обл',
