@@ -5080,7 +5080,8 @@ let events2026 = [
         owner: 'WN',
         map: 'kavgolovo_2017',
         reskeep: 960,
-        foto: 4
+        foto: 4,
+        o_gps: 26436
     },
     {
         id: 'SPB_20261220_2',
@@ -5102,5 +5103,15 @@ let events2026 = [
         link: 'https://vk.ru/wall-201330282_2756',
         endReg: '2026-12-23 23:00',
         owner: 'YUVENTA'
+    },
+    {
+        id: 'SPB_20261227_1',
+        date: '2026-12-27',
+        name: 'Шуваловская классика',
+        place: 'Шуваловская классика v1',
+        coord: [60.075413, 30.295387],
+        orgeo: 57701,
+        endReg: '2026-12-26 20:00',
+        bulletin: 'https://orgeo.ru'
     }
 ];
