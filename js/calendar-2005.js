@@ -88,7 +88,7 @@ let events2005 = [
         id: 'SPB_20050227_1',
         date: '2005-02-27',
         name: 'Зимний Чемпионат СПб, эстафеты',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/050227/relay.htm',
         o_site: '050227'
@@ -98,7 +98,7 @@ let events2005 = [
         date: '2005-03-06',
         place: 'Кузьмолово',
         name: 'Чемпионат СПб, маркир + Первенство КНО',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/050306/050306.htm',
         fmt: 'маркир',
@@ -155,7 +155,7 @@ let events2005 = [
         date: '2005-03-20',
         place: 'Кузьмолово',
         name: 'Чемпионат СПБ, классика',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         res: 'https://o-site.spb.ru/_races/050320/20_03_2005.htm',
         o_site: '050320'
@@ -371,7 +371,7 @@ let events2005 = [
         endDate: '2005-05-29',
         name: 'Чемпионат СПб, спринт и средняя дистанция',
         place: 'Ильичёво',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: 'https://o-site.spb.ru/_races/05052829/05052829.zip',
         o_site: '05052829',
         map: 'ilychevo_2005'
@@ -382,7 +382,7 @@ let events2005 = [
         endDate: '2005-06-05',
         place: 'Каннельярви',
         name: 'Чемпионат СПб, эстафеты и классика',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: 'https://o-site.spb.ru/_races/05060405/05060405.zip',
         o_site: '05060405',
         map: 'kanneljarvi_bystrjanka_2006',
@@ -497,7 +497,7 @@ let events2005 = [
         endDate: '2005-07-24',
         place: 'Васкелово, Силанде',
         name: 'МТБ-О Чемпионат СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         o_site: '05072324_mtbo',
         map: 'silande_velo_2005'
@@ -707,7 +707,7 @@ let events2005 = [
         date: '2005-10-15',
         place: 'оз Пасторское',
         name: 'Чемпионат СПБ, марафон',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: 'https://o-site.spb.ru/_races/051015_mar/051015_res.zip',
         o_site: '051015_mar',
         map: 'pastorskoe_mednoe_2009'

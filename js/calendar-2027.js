@@ -65,7 +65,7 @@ let events2027 = [
         date: '2027-01-23',
         place: 'Стеклянный',
         name: 'ЧиП СПб, ЧиП ЛО',
-        start: ['SPB_CHAMP','LO_CHAMP'],
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI','LO_CHAMP'],
         type: 'SKI',
         fmt: 'маркир'
     },
@@ -74,7 +74,7 @@ let events2027 = [
         date: '2027-01-24',
         place: 'Стеклянный',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         fmt: 'масстарт'
     },
@@ -83,7 +83,7 @@ let events2027 = [
         date: '2027-02-06',
         place: 'Стеклянный',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         fmt: 'спринт'
     },
@@ -101,7 +101,7 @@ let events2027 = [
         date: '2027-02-07',
         place: 'Стеклянный',
         name: 'ЧиП СПб, ЧиП ЛО',
-        start: ['SPB_CHAMP','LO_CHAMP'],
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI','LO_CHAMP'],
         type: 'SKI',
         fmt: 'лонг'
     },
@@ -138,7 +138,7 @@ let events2027 = [
         date: '2027-02-22',
         place: 'Зеркальный',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         fmt: 'эстафета 2х, эстафета 3х'
     },
@@ -186,7 +186,7 @@ let events2027 = [
         date: '2027-04-24',
         place: 'Петергоф (ПУНК)',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'эстафета 2х2, эстафета 2х3'
     },
     {
@@ -204,7 +204,7 @@ let events2027 = [
         date: '2027-04-25',
         place: 'Зеленогорск',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'спринт'
     },
     {
@@ -247,7 +247,7 @@ let events2027 = [
         date: '2027-05-16',
         place: 'Лемболово',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'классика'
     },
     {
@@ -274,7 +274,7 @@ let events2027 = [
         date: '2027-05-23',
         place: 'Сосново',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'лонг'
     },
     {
@@ -314,7 +314,7 @@ let events2027 = [
         date: '2027-06-06',
         place: 'Ленинградская область',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         fmt: 'спринт'
     },
@@ -397,7 +397,7 @@ let events2027 = [
         date: '2027-08-08',
         place: 'Санкт-Петербург, Ленинградская область',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         fmt: 'масстарт'
     },
@@ -414,7 +414,7 @@ let events2027 = [
         date: '2027-09-05',
         place: 'Вещево',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'лонг-масстарт'
     },
     {
@@ -429,7 +429,7 @@ let events2027 = [
         date: '2027-09-12',
         place: 'Лемболово',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'эстафета 3х'
     },
     {
@@ -457,7 +457,7 @@ let events2027 = [
         date: '2027-09-25',
         place: 'Санкт-Петербург',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         fmt: 'классика'
     },
@@ -514,7 +514,7 @@ let events2027 = [
         date: '2027-10-10',
         place: 'Ленинградская область',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         fmt: 'эстафета 2х'
     },
@@ -531,7 +531,7 @@ let events2027 = [
         date: '2027-10-16',
         place: 'Зеленогорск',
         name: 'Чемпионат СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'выбор, ночное'
     },
     {
@@ -549,7 +549,7 @@ let events2027 = [
         date: '2027-10-17',
         place: 'Зеленогорск',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         fmt: 'масстарт'
     },
     {

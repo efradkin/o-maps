@@ -142,7 +142,7 @@ let commonEvents = [
         place: 'Васкелово, Силанде',
         name: 'Мемориал Михаила Святкина, ЧиП СПб',
         fmt: 'спринт, классика',
-        start: ['MMS','SPB_CHAMP'],
+        start: ['MMS','SPB_CHAMP','SPB_CHAMP_FOOT'],
         region: 'SPB',
         link: 'https://o-site.spb.ru/history/Knots/mms-93.html',
         map: 'silande_1992',

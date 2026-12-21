@@ -122,7 +122,7 @@ let events2016 = [
         date: '2016-02-13',
         place: 'Орехово',
         name: 'Чемпионат и Первенство СПб, спринт',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         o_reg: 559,
         res: ['https://o-site.spb.ru/_races/160213/160213_res.htm', 'https://o-site.spb.ru/_races/160213/160213_itogres.pdf'],
@@ -137,7 +137,7 @@ let events2016 = [
         date: '2016-02-14',
         place: 'Орехово',
         name: 'Чемпионат и Первенство СПб, масс-старт',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
         o_reg: 560,
         res: ['https://o-site.spb.ru/_races/160214/160214_res.htm', 'https://o-site.spb.ru/_races/160214/160214_itogres.pdf'],
@@ -228,7 +228,7 @@ let events2016 = [
         id: 'SPB_20160228_1',
         date: '2016-02-28',
         name: 'Чемпионат и Первенство Санкт-Петербурга, лыжная гонка – маркированная трасса',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         place: 'Ильичёво, Болотная станция',
         type: 'SKI',
         coord: [59.730087, 30.397814],
@@ -253,7 +253,7 @@ let events2016 = [
         id: 'SPB_20160306_1',
         date: '2016-03-06',
         name: 'Чемпионат и Первенство Санкт-Петербурга, лыжная гонка - классика',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         place: 'Ильичёво, Болотная станция',
         type: 'SKI',
         coord: [59.730087, 30.397814],
@@ -298,7 +298,7 @@ let events2016 = [
         id: 'SPB_20160308_1',
         date: '2016-03-08',
         name: 'Чемпионат и Первенство Санкт-Петербурга, лыжная гонка - лонг',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         place: 'Ильичёво, Болотная станция',
         type: 'SKI',
         coord: [59.730087, 30.397814],
@@ -608,7 +608,7 @@ let events2016 = [
         photo: 'https://o-site.spb.ru/_races/160425/https://goo.gl/photos/ns6eb7Ra1RuSvu2Z6',
         o_site: '160425',
         bulletin: 'http://100x24.ru/2016/docs/20160424_info2.htm',
-        start: ['100x24','SPB_CHAMP']
+        start: ['100x24','SPB_CHAMP','SPB_CHAMP_MTBO']
     },
     {
         id: 'SPB_20160424_2',
@@ -624,7 +624,7 @@ let events2016 = [
         photo: 'https://o-site.spb.ru/_races/160424/https://goo.gl/photos/ns6eb7Ra1RuSvu2Z6',
         o_site: '160424',
         bulletin: 'http://100x24.ru/2016/docs/20160424_info2.htm',
-        start: ['100x24','SPB_CHAMP']
+        start: ['100x24','SPB_CHAMP','SPB_CHAMP_MTBO']
     },
     {
         id: 'SPB_20160424_3',
@@ -907,7 +907,7 @@ let events2016 = [
         date: '2016-05-21',
         place: 'Парк Политехнического Университета',
         name: '58-й летний Чемпионат и Первенство СПб, спринт',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: [
             'https://o-site.spb.ru/_races/160521/160521_res_prv.pdf',
             'https://o-site.spb.ru/_races/160521/160521_res_vet.pdf',
@@ -1081,7 +1081,7 @@ let events2016 = [
         date: '2016-05-29',
         place: 'Симагино',
         name: '58-й летний Чемпионат и Первенство СПб, лонг',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: [
             'https://o-site.spb.ru/_races/160529/160529_res_perv.pdf',
             'https://o-site.spb.ru/_races/160529/160529_res_vet.pdf',
@@ -1739,7 +1739,7 @@ let events2016 = [
         date: '2016-09-24',
         place: 'Васкелово',
         name: 'Чемпионат СПб среди студентов ВУЗов',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         o_reg: 640,
         res: ['https://o-site.spb.ru/_races/160924_V/160924_rez.htm', 'https://o-site.spb.ru/_races/160924_V/160924_res_com.xls'],
         split: 'https://o-site.spb.ru/_races/160924_V/160924_splits.htm',
@@ -1806,7 +1806,7 @@ let events2016 = [
         place: 'Яппиля',
         coord: [60.223824, 29.182177],
         name: '58-й летний Чемпионат и Первенство СПб, марафон',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: [
             'https://o-site.spb.ru/_races/160925/160925_res.htm',
             'https://o-site.spb.ru/_races/160925/160925_res_vet.pdf',
@@ -1867,7 +1867,7 @@ let events2016 = [
         date: '2016-10-01',
         place: 'Цвелодубово',
         name: '58-й летний Чемпионат и Первенство СПб, эстафета',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         o_site: '160904',
         res: [
             'https://o-site.spb.ru/_races/160904/161001_rezPERV.pdf',
@@ -1915,7 +1915,7 @@ let events2016 = [
         date: '2016-10-02',
         place: 'Петяярви',
         name: '58-й летний Чемпионат и Первенство СПб, классика',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         o_reg: 644,
         res: [
             'https://o-site.spb.ru/_races/161002/161002_res.htm',
@@ -1980,7 +1980,7 @@ let events2016 = [
         date: '2016-10-09',
         place: 'Пухтолова гора',
         name: 'Чемпионат и Первенство СПб по велоориентированию, лонг',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         res: [
             'https://o-site.spb.ru/_races/161009_velo/161009_res.htm',

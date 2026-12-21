@@ -2682,7 +2682,7 @@ let eventsEarly = [
         place: 'Лемболово',
         name: 'Зимний чемпионат СПб',
         type: 'SKI',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         me: 'H21',
         planner: ['NKFRV_A','TKHNV_V','VLKV_A'],
         res: './docs/1992/1992_01_25_spb_omaps.pdf'
@@ -2694,7 +2694,7 @@ let eventsEarly = [
         place: 'Васкелово',
         name: 'Зимний чемпионат СПб',
         type: 'SKI',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         me: 'H21',
         planner: ['NKFRV_A','TKHNV_V','VLKV_A'],
         res: './docs/1992/1992_01_25_spb_omaps.pdf'
@@ -2857,7 +2857,7 @@ let eventsEarly = [
         place: 'Яппиля',
         name: 'Первенство СПб',
         fmt: 'эстафета',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         me: 'H21',
         res: './docs/1992/1992_09_05_spb_yappilya_omaps.pdf'
     },
@@ -2866,7 +2866,7 @@ let eventsEarly = [
         date: '1992-09-06',
         place: 'Яппиля',
         name: 'Первенство СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         me: 'H21',
         res: './docs/1992/1992_09_06_spb_yappilya_omaps.pdf'
     },
@@ -2904,7 +2904,7 @@ let eventsEarly = [
         date: '1992-10-04',
         place: 'Воейково',
         name: 'Чемпионат СПб, марафон',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         me: 'H-A',
         planner: 'VSLVSKY',
         res: './docs/1992/1992_10_04_spb_marathon_omaps.pdf',
@@ -2987,7 +2987,7 @@ let eventsEarly = [
         place: 'Токсово',
         name: 'ЧиП СПб',
         fmt: 'эстафета 3х',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         me: 'H21A',
         planner: 'RYLOV_V',
         res: './docs/1993/1993_06_13_spb_relay_omaps.pdf'
@@ -3069,7 +3069,7 @@ let eventsEarly = [
         endDate: '1994-09-04',
         name: 'Чемпионат С-Петербурга',
         fmt: 'спринт, марафон',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         me: 'H21',
         res: './docs/1994/1994_09_03_spb_omaps.pdf'
     },
@@ -3110,7 +3110,7 @@ let eventsEarly = [
         endDate: '1995-06-12',
         place: 'Лемболово',
         name: 'Чемпионат С-Петербурга',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         me: 'М21E',
         res: './docs/1995/1995_06_10_spb_omaps.pdf'
     },
@@ -3248,7 +3248,7 @@ let eventsEarly = [
         date: '1996-09-29',
         place: 'Ильичёво',
         name: 'ЧиП СПб, удлинённая дистанция',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1996/1996_09_29_spb_omaps.pdf',
         map: 'ilychevo_1993'
     },
@@ -3306,7 +3306,7 @@ let eventsEarly = [
         date: '1997-09-27',
         place: 'Можайское',
         name: 'ЧиП СПб, спринт',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1997/1997_09_27_spb_omaps.pdf'
     },
     {
@@ -3314,7 +3314,7 @@ let eventsEarly = [
         date: '1997-09-28',
         place: 'Ольгино',
         name: 'ЧиП СПб, удлинённая дистанция',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1997/1997_09_28_spb_omaps.pdf'
     },
     {
@@ -3353,7 +3353,7 @@ let eventsEarly = [
         date: '1998-06-06',
         place: 'Лемболово',
         name: 'ЧиП СПб, П-во ветеранов',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1998/1998_06_06_spb_omaps.pdf'
     },
     {
@@ -3388,7 +3388,7 @@ let eventsEarly = [
         date: '1998-09-19',
         place: 'Орехово',
         name: 'Чемпионат СПб, спринт',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1998/1998_09_19_spb_sprint_omaps.pdf'
     },
     {
@@ -3396,7 +3396,7 @@ let eventsEarly = [
         date: '1998-09-20',
         place: 'Орехово',
         name: 'Чемпионат СПб, удлинённая дистанция',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1998/1998_09_20_spb_long_omaps.pdf'
     },
     {
@@ -3442,7 +3442,7 @@ let eventsEarly = [
         place: 'Лемболово',
         name: 'Зимний чемпионат СПб, маркир',
         type: 'SKI',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         planner: 'BRDN_V',
         res: './docs/1999/1999_03_07_spb_markir_omaps.pdf'
     },
@@ -3453,7 +3453,7 @@ let eventsEarly = [
         name: 'Зимний чемпионат СПб',
         type: 'SKI',
         fmt: 'эстафета 2х',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         planner: 'BRDN_V',
         res: './docs/1999/1999_03_14_spb_relay_omaps.pdf'
     },
@@ -3463,7 +3463,7 @@ let eventsEarly = [
         place: 'Лемболово',
         name: 'Зимний чемпионат СПб',
         type: 'SKI',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         planner: 'BRDN_V',
         res: './docs/1999/1999_03_21_spb_winter_omaps.pdf'
     },
@@ -3540,7 +3540,7 @@ let eventsEarly = [
         date: '1999-09-19',
         place: 'Орехово',
         name: 'Чемпионат СПб, марафон',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         res: './docs/1999/1999_09_19_spb_marathon_omaps.pdf'
     },
     {
@@ -3632,7 +3632,7 @@ let eventsEarly = [
         date: '2001-09-09',
         place: 'Медное оз',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         maps: './original_maps/starts/other/mednoe_2001_09_09_omaps.webp',
         map: 'mednoe_rfar_2006'
     },
@@ -3700,7 +3700,7 @@ let eventsEarly = [
         date: '2002-08-04',
         place: 'Пасторское оз',
         name: 'ЧиП СПб',
-        start: 'SPB_CHAMP',
+        start: ['SPB_CHAMP','SPB_CHAMP_FOOT'],
         maps: './original_maps/starts/other/pastorskoe_2002_08_04_omaps.webp',
         map: 'pastorskoe_1982'
     },
