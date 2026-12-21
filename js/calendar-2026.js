@@ -5108,10 +5108,11 @@ let events2026 = [
         id: 'SPB_20261227_1',
         date: '2026-12-27',
         name: 'Шуваловская классика',
-        place: 'Шуваловская классика v1',
+        place: 'Шуваловский парк',
         coord: [60.075413, 30.295387],
         orgeo: 57701,
         endReg: '2026-12-26 20:00',
-        bulletin: 'https://orgeo.ru'
+        bulletin: 'https://orgeo.ru',
+        owner: 'WN'
     }
 ];
