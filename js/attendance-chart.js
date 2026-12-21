@@ -23,7 +23,8 @@
    Подключение: до этого файла — Chart.js, owners.js, starts.js и все
    календари из ATT_LOCAL_SOURCES и ATT_OTHER_SOURCES; на странице —
    <canvas> и <p> для итогов, затем initAttendanceChart(id canvas, id p).
-   Над диаграммой — переключатель «Участники» / «Старты» (стартовые дни).
+   Над диаграммой — переключатели «Участники» / «Старты» (стартовые дни)
+   и «Бег» / «Вело» / «Лыжи» / «Все вместе» (по умолчанию — все вместе).
    Для другого региона — третий аргумент {region, localSources, otherSources}.
    ===================================================================== */
 
@@ -45,6 +46,7 @@ const initAttendanceChart = (() => {
         GOLFSTREAM: 'Гольфстрим',
         VYBORG: 'Выборг',
         RFAR: 'RFAR',
+        IMPULS: 'Импульс',
     };
 
     const ATT_LOCAL_SOURCES = [
@@ -149,6 +151,15 @@ const initAttendanceChart = (() => {
             if (!list.length && depth < 5 && parentOf(r)) return typesOf(parentOf(r), depth + 1);
             return list;
         };
+        // Вид спорта для переключателя: SKI - лыжи, VELO - вело, MULTI (несколько
+        // видов) - только в «Все вместе», остальное (без type, INDOOR, ...) - бег.
+        const sportOf = r => {
+            const types = typesOf(r).map(String);
+            if (types.includes('MULTI')) return 'multi';
+            if (types.includes('SKI')) return 'ski';
+            if (types.includes('VELO')) return 'velo';
+            return 'run';
+        };
         const rowsOf = e => {
             const rows = new Map();
             for (const field of ['starters', 'finishers']) {
@@ -189,13 +200,14 @@ const initAttendanceChart = (() => {
         const points = [];
         for (const r of local) {
             if (typesOf(r).some(t => String(t).includes('ROGAINE'))) continue;
+            const sport = sportOf(r);
             const covered = r.evt.id ? dayDates.get(r.evt.id) : null;
             for (const row of peopleRowsOf(r.evt)) {
                 const date = String(row.date || r.evt.date || '').substring(0, 10);
                 if (covered && (!date || row.key === '?' || covered.has(date))) continue;
                 const n = row.starters ?? row.finishers;
                 if (!/^\d{4}-/.test(date) || !n) continue;
-                points.push({year: +date.substring(0, 4), n: n, owners: [...new Set(ownersOf(r))]});
+                points.push({year: +date.substring(0, 4), n: n, sport: sport, owners: [...new Set(ownersOf(r))]});
             }
         }
 
@@ -219,10 +231,11 @@ const initAttendanceChart = (() => {
         const starts = [];
         for (const r of localAll) {
             if (typesOf(r).some(t => String(t).includes('ROGAINE'))) continue;
+            const sport = sportOf(r);
             const covered = r.evt.id ? childDays.get(r.evt.id) : null;
             for (const day of daysOf(r.evt)) {
                 if (day > today || (covered && covered.has(day))) continue;
-                starts.push({year: +day.substring(0, 4), n: 1, owners: [...new Set(ownersOf(r))]});
+                starts.push({year: +day.substring(0, 4), n: 1, sport: sport, owners: [...new Set(ownersOf(r))]});
             }
         }
         return {people: points, starts: starts};
@@ -256,7 +269,9 @@ const initAttendanceChart = (() => {
     // В каждом году отдельно - ATT_TOP организаторов с наибольшим числом за этот
     // год, остальные - «Другие организаторы». Части диаграммы - все, кто хоть раз
     // попал в пятёрку года; снизу вверх - по сумме за годы, где они в пятёрке.
-    function buildData(points) {
+    // range - [первый год, последний год]: годы без данных - пустые столбцы
+    // (ось одна и та же при любом выборе в переключателях).
+    function buildData(points, range) {
         const perYear = new Map();          // год -> Map(организатор -> число)
         for (const p of points) {
             const m = perYear.get(p.year) || new Map();
@@ -277,6 +292,9 @@ const initAttendanceChart = (() => {
         const catOf = (o, year) => !o ? 'NONE' : (yearTop.get(year).has(o) ? o : 'OTHER');
 
         const years = new Map();
+        if (range) {
+            for (let y = range[0]; y <= range[1]; y++) years.set(y, {year: y, total: 0, days: 0, parts: {}});
+        }
         for (const p of points) {
             if (!years.has(p.year)) years.set(p.year, {year: p.year, total: 0, days: 0, parts: {}});
             const y = years.get(p.year);
@@ -396,16 +414,24 @@ const initAttendanceChart = (() => {
         o.scales.x.grid.color = grid;
     }
 
+    // Вид спорта (второй переключатель); all - все вместе.
+    const ATT_SPORTS = {
+        run: {button: 'Бег', title: 'бег'},
+        velo: {button: 'Вело', title: 'вело'},
+        ski: {button: 'Лыжи', title: 'лыжи'},
+        all: {button: 'Все вместе', title: ''},
+    };
+
     // Два вида: участники (поле starters) и старты (стартовые дни).
     const ATT_MODES = {
         people: {
             button: 'Участники',
-            title: 'Посещаемость местных стартов: участников за год',
+            title: 'Посещаемость стартов у организаторов (участников за год)',
             unit: n => plural(n, 'участник', 'участника', 'участников'),
         },
         starts: {
             button: 'Старты',
-            title: 'Местные старты: стартовых дней за год',
+            title: 'Стартовых дней за год (по организаторам)',
             unit: n => plural(n, 'стартовый день', 'стартовых дня', 'стартовых дней'),
         },
     };
@@ -429,7 +455,7 @@ const initAttendanceChart = (() => {
         return html;
     }
 
-    function chartConfig(d, mode) {
+    function chartConfig(d, mode, sport) {
         const narrow = window.innerWidth < 700;
         const unit = ATT_MODES[mode].unit;
         return {
@@ -459,7 +485,9 @@ const initAttendanceChart = (() => {
                 plugins: {
                     title: {
                         display: true,
-                        text: ATT_MODES[mode].title,
+                        text: ATT_SPORTS[sport].title
+                            ? ATT_MODES[mode].title.replace(':', ' (' + ATT_SPORTS[sport].title + '):')
+                            : ATT_MODES[mode].title,
                         font: {size: 15, weight: '600'},
                     },
                     legend: {position: 'top', labels: {boxWidth: 14, font: {size: 12}}},
@@ -498,43 +526,57 @@ const initAttendanceChart = (() => {
         if (!canvas || typeof Chart === 'undefined') return;
         const points = collectPoints();
         if (!points.people.length) return;
-        const people = buildData(points.people);
-        // старты - за те же годы, что и участники
-        const first = people.years[0].year, last = people.years[people.years.length - 1].year;
-        const data = {
-            people: people,
-            starts: buildData(points.starts.filter(p => p.year >= first && p.year <= last)),
+        // годы - как у участников всех видов; старты - за те же годы
+        const all = buildData(points.people);
+        const range = [all.years[0].year, all.years[all.years.length - 1].year];
+        const cache = {};
+        const dataFor = (mode, sport) => {
+            const key = mode + '/' + sport;
+            if (!cache[key]) {
+                const list = points[mode === 'people' ? 'people' : 'starts']
+                    .filter(p => p.year >= range[0] && p.year <= range[1] && (sport === 'all' || p.sport === sport));
+                cache[key] = buildData(list, range);
+            }
+            return cache[key];
         };
+        dataFor('people', 'all');   // первым - чтобы цвета раздавались по участникам всех видов
         const summary = summaryId && document.getElementById(summaryId);
 
-        // переключатель вида - над диаграммой (классы bootstrap)
+        // переключатели над диаграммой (классы bootstrap): что показывать и вид спорта
+        const group = (attr, label, items) =>
+            `<div class="btn-group btn-group-sm mx-2 mb-1" role="group" aria-label="${label}">` +
+            Object.entries(items).map(([key, m]) =>
+                `<button type="button" class="btn btn-outline-secondary" data-${attr}="${key}">${m.button}</button>`).join('') +
+            '</div>';
         const bar = document.createElement('div');
         bar.className = 'text-center mb-2';
-        bar.innerHTML = '<div class="btn-group btn-group-sm" role="group" aria-label="Что показывать">' +
-            Object.entries(ATT_MODES).map(([key, m]) =>
-                `<button type="button" class="btn btn-outline-secondary" data-mode="${key}">${m.button}</button>`).join('') +
-            '</div>';
+        bar.innerHTML = group('mode', 'Что показывать', ATT_MODES) + group('sport', 'Вид спорта', ATT_SPORTS);
         canvas.parentNode.insertBefore(bar, canvas);
 
+        const state = {mode: 'people', sport: 'all'};
         let chart = null;
-        const show = mode => {
-            attData = data[mode];
+        const show = () => {
+            attData = dataFor(state.mode, state.sport);
             if (chart) chart.destroy();
-            chart = new Chart(canvas, chartConfig(attData, mode));
+            chart = new Chart(canvas, chartConfig(attData, state.mode, state.sport));
             chartColors(chart);
             chart.update();
-            if (summary) summary.innerHTML = summaryHtml(attData, mode);
+            if (summary) summary.innerHTML = summaryHtml(attData, state.mode);
             bar.querySelectorAll('button').forEach(b => {
-                const on = b.dataset.mode === mode;
+                const on = b.dataset.mode ? b.dataset.mode === state.mode : b.dataset.sport === state.sport;
                 b.classList.toggle('active', on);
                 b.setAttribute('aria-pressed', on ? 'true' : 'false');
             });
         };
         bar.addEventListener('click', ev => {
-            const b = ev.target.closest('button[data-mode]');
-            if (b && !b.classList.contains('active')) show(b.dataset.mode);
+            const b = ev.target.closest('button');
+            if (!b || b.classList.contains('active')) return;
+            if (b.dataset.mode) state.mode = b.dataset.mode;
+            else if (b.dataset.sport) state.sport = b.dataset.sport;
+            else return;
+            show();
         });
-        show('people');
+        show();
         // смена темы (js/theme-toggle.js ставит класс на <html>) - перекрасить
         new MutationObserver(() => {
             chartColors(chart);
