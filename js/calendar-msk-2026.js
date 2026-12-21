@@ -4582,7 +4582,8 @@ let mskEvents2026 = [
         type: "SKI",
         fmt: "лг-мт",
         reg: "https://orgeo.ru/event/index/type/orienteering/region/moscow+mosobl/no_national/1?search=",
-        owner: "FSO_MSK"
+        owner: "FSO_MSK",
+        o_gps: 26435
     },
     {
         id: 'MSK_20261220_3',

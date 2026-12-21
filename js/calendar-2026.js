@@ -1696,10 +1696,8 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/260511_chemp/260511_info3.pdf',
         res: ['https://o-site.spb.ru/_races/260511_chemp/260511_ofres.pdf', 'https://o-site.spb.ru/_races/260511_chemp/260511_predres_watermark%20(1).pdf'],
         split: 'https://o-site.spb.ru/_races/260511_chemp/split.html',
-        starters: {'2026-05-10': 115, '2026-05-11': 963},
-        finishers: {'2026-05-10': 109, '2026-05-11': 899},
-        orgeo: 52464,
-        orgeo_live: true,
+        starters: 963,
+        finishers: 899,
         o_reg: 1730,
         o_gps: {
             'ALL':24993,
