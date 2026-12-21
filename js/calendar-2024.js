@@ -2985,8 +2985,8 @@ let events2024 = [
         coord: [60.172356, 30.525661],
         res: ['https://o-site.spb.ru/_races/241019GK/241019_mvaa_team_results.pdf', 'https://o-site.spb.ru/_races/241019GK/241019_mvaa_personal_results.pdf'],
         split: ['https://o-site.spb.ru/_races/241019GK/241019_gktren_split.htm', 'https://o-site.spb.ru/_races/241019GK/241019_mvaa_split.htm'],
-        starters: {'2024-10-19 241019_gktren_split': 41, '2024-10-19 241019_mvaa_split': 79},
-        finishers: {'2024-10-19 241019_gktren_split': 41, '2024-10-19 241019_mvaa_split': 79},
+        starters: 120,
+        finishers: 120,
         info: 'Тренировка по рогейну, формат - 1 час бегом.',
         start: 'GORNY_CROSS',
         o_site: '241019GK',
@@ -3451,8 +3451,8 @@ let events2024 = [
         o_site: '241201_est_Dlit',
         bulletin: 'https://orgeo.ru/files/event/file/39278_c07c776e55.pdf',
         split: ['https://o-site.spb.ru/_races/241201_est_Dlit/241201_split_tren_Dlit.htm', 'https://o-site.spb.ru/_races/241201_est_Dlit/241201_split_est_Dlit.htm'],
-        starters: {'2024-12-01 241201_split_est_Dlit': 107, '2024-12-01 241201_split_tren_Dlit': 184},
-        finishers: {'2024-12-01 241201_split_est_Dlit': 104, '2024-12-01 241201_split_tren_Dlit': 176},
+        starters: 291,
+        finishers: 280,
         map: 'toksovo_malinovaya_gora_2018'
     },
     {

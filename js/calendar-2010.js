@@ -542,8 +542,8 @@ let events2010 = [
         name: 'Клубные эстафеты (2+1)',
         res: 'https://o-site.spb.ru/_races/100515_est/100515_res.htm',
         split: ['https://o-site.spb.ru/_races/100515_est/100515_split.htm', 'https://o-site.spb.ru/_races/100515_est/100515_split_fit.htm'],
-        starters: {'2010-05-15': 76, '2010-05-15 100515_split': 230, '2010-05-15 100515_split_fit': 9},
-        finishers: {'2010-05-15': 59, '2010-05-15 100515_split': 211, '2010-05-15 100515_split_fit': 8},
+        starters: 315,
+        finishers: 278,
         info: 'Эстафеты (2+1), входящие в клубный зачёт Кубка СПб и ЛО: МЖ14, МЖ18, МЖ21, а также ветеранские группы «сумма возрастов ≥120» (участники старше 35 лет) и «сумма возрастов ≥150» (участники старше 45 лет).',
         o_site: '100515_est'
     },
@@ -1329,8 +1329,8 @@ let events2010 = [
             'https://www.bikeadventure.ru/upload/files/arhiv-2010-2/bal2010s-1.html',
             'https://www.bikeadventure.ru/upload/files/arhiv-2010-2/bal2010s-2.html'
         ],
-        starters: {'2010-10-09 bal2010s-1': 138, '2010-10-09 bal2010s-2': 19},
-        finishers: {'2010-10-09 bal2010s-1': 138, '2010-10-09 bal2010s-2': 19},
+        starters: 157,
+        finishers: 157,
         photo: 'https://www.bikeadventure.ru/photo-gallery/?PAGE_NAME=section&SECTION_ID=6',
     },
     {
@@ -1441,8 +1441,8 @@ let events2010 = [
         name: 'Петербургская осень, Первенство ВУЗов',
         res: ['https://o-site.spb.ru/_races/101031_Az/101031_res.htm', 'https://o-site.spb.ru/_races/101031_Az/101031_res_studF.xls'],
         split: ['https://o-site.spb.ru/_races/101031_Az/101031_split.htm', 'https://o-site.spb.ru/_races/101031_Az/101031_split_stud.htm'],
-        starters: {'2010-10-31 101031_split': 308, '2010-10-31 101031_split_stud': 172},
-        finishers: {'2010-10-31 101031_split': 287, '2010-10-31 101031_split_stud': 148},
+        starters: 480,
+        finishers: 435,
         info: 'Закрытие сезона КСО Азимут и СДЮСШОР Курортного р-на. Первенство СПб среди студентов ВУЗов',
         start: 'SPB_AUTUMN',
         o_site: '101031_Az',

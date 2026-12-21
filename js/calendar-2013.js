@@ -1016,6 +1016,8 @@ let events2013 = [
         place: 'Кузьмолово',
         reg: 'http://o-reg.spb.ru/',
         res: ['http://o-time.ru/images/all/w13/footo010613spbr.htm', 'https://o-site.spb.ru/_races/130601/130601_res.pdf'],
+        starters: 270,
+        finishers: 248,
         o_site: '130601',
         bulletin: 'https://o-site.spb.ru/_races/130601/130601_info.pdf'
     },

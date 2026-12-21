@@ -3273,8 +3273,8 @@ let events2025 = [
         bulletin: 'https://o-site.spb.ru/_races/251011_50/251011_info_50_vyorst_2025.pdf',
         res: ['https://o-site.spb.ru/_races/251011_50/251012_5V_result.htm', 'https://sportident.online/ol_new/?id=2496'],
         split: ['https://o-site.spb.ru/_races/251011_50/251012_5V_split.htm', 'https://o-site.spb.ru/_races/251011_50/251012_tren_split.htm'],
-        starters: {'2025-10-12 251012_5V_split': 166, '2025-10-12 251012_tren_split': 117},
-        finishers: {'2025-10-12 251012_5V_split': 157, '2025-10-12 251012_tren_split': 108},
+        starters: 283,
+        finishers: 265,
         reg: 'http://sportident.online/entry/?id=6733',
         photo: [
             'https://byzinaphoto.ru/disk/12-10-2025-50-vyorst-deti-llk1dm',
@@ -3597,8 +3597,8 @@ let events2025 = [
             'https://sportident.online/ol_new/?id=2522'
         ],
         split: ['https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_tren_split.htm', 'https://o-site.spb.ru/_races/251025_D2RUN_final/251025_D2run_split.htm'],
-        starters: {'2025-10-25 251025_D2run_split': 140, '2025-10-25 251025_D2run_tren_split': 61},
-        finishers: {'2025-10-25 251025_D2run_split': 137, '2025-10-25 251025_D2run_tren_split': 58},
+        starters: 201,
+        finishers: 195,
         video: [
             'https://rutube.ru/video/216997ead3de6a02137df69df57f27b6/',
             'https://www.youtube.com/watch?v=1J4VobkEBK4'

@@ -843,8 +843,8 @@ let events2016 = [
         o_reg: 605,
         res: ['https://o-site.spb.ru/_races/160515/160515_res.htm', 'https://o-site.spb.ru/_races/160515/160515_res_kids.htm'],
         split: ['https://o-site.spb.ru/_races/160515/160515_split.htm', 'https://o-site.spb.ru/_races/160515/160515_split_kids.htm'],
-        starters: {'2016-05-15 160515_split': 245, '2016-05-15 160515_split_kids': 66},
-        finishers: {'2016-05-15 160515_split': 245, '2016-05-15 160515_split_kids': 64},
+        starters: 311,
+        finishers: 309,
         o_site: '160515',
         bulletin: 'https://o-site.spb.ru/_races/160515/160515_info3.htm',
         owner: 'AZIMUT',
@@ -976,8 +976,8 @@ let events2016 = [
         place: 'Лесколово, Выборг',
         reg: 'http://o-reg.spb.ru',
         split: ['https://o-site.spb.ru/_races/160522_LO/160522_res1.htm', 'https://o-site.spb.ru/_races/160522_LO/160522_res2.htm'],
-        starters: {'2016-05-22 160522_res1': 281, '2016-05-22 160522_res2': 155},
-        finishers: {'2016-05-22 160522_res1': 264, '2016-05-22 160522_res2': 155},
+        starters: 436,
+        finishers: 419,
         video: 'https://www.youtube.com/watch?v=fh3Gmjc_HS0',
         owner: 'SFSO_LO',
         o_site: '160522_LO',
@@ -1213,8 +1213,8 @@ let events2016 = [
             'https://o-site.spb.ru/_races/16061016/160615_split.htm',
             'https://o-site.spb.ru/_races/16061016/160616_split.htm'
         ],
-        starters: {'2016-06-10': 605, '2016-06-11': 727, '2016-06-12': 661, '2016-06-13 160613bond_split': 75, '2016-06-13 160613s_split': 140, '2016-06-13 160613v_split': 59, '2016-06-14': 472, '2016-06-15': 473, '2016-06-16': 458},
-        finishers: {'2016-06-10': 536, '2016-06-11': 652, '2016-06-12': 596, '2016-06-13 160613bond_split': 70, '2016-06-13 160613s_split': 114, '2016-06-13 160613v_split': 59, '2016-06-14': 446, '2016-06-15': 422, '2016-06-16': 441},
+        starters: {'2016-06-10': 605, '2016-06-11': 727, '2016-06-12': 661, '2016-06-13': 274, '2016-06-14': 472, '2016-06-15': 473, '2016-06-16': 458},
+        finishers: {'2016-06-10': 536, '2016-06-11': 652, '2016-06-12': 596, '2016-06-13': 243, '2016-06-14': 446, '2016-06-15': 422, '2016-06-16': 441},
         start: ['WN','YM'],
         o_site: '16061016',
         bulletin: 'https://o-site.spb.ru/_races/16061016/16061016_info.pdf',
@@ -1411,8 +1411,8 @@ let events2016 = [
             'https://o-site.spb.ru/_races/160731/160730_res_kids_.htm'
         ],
         split: ['https://o-site.spb.ru/_races/160731/160730_split.htm', 'https://o-site.spb.ru/_races/160731/160730_split_kids_.htm'],
-        starters: {'2016-07-30 160730_split': 89, '2016-07-30 160730_split_kids_': 32},
-        finishers: {'2016-07-30 160730_split': 89, '2016-07-30 160730_split_kids_': 28},
+        starters: 121,
+        finishers: 117,
         photo: 'http://new.vk.com/album-33130354_234334134',
         video: ['https://www.youtube.com/watch?v=E11GBoQ_QXE','https://www.youtube.com/watch?v=Y7DoWN7Uz_A'],
         info: 'Рогейн в мультиспортивном формате. Участникам предлагаются следующие форматы: «MR-4» мультирогейн в формате 4 часа, «MR-2» мультирогейн в формате 2 часа, «Kids 9-11» (дети от 9 до 11 лет), «Kids 12-14» (дети от 12 до 14 лет).',
@@ -1872,7 +1872,9 @@ let events2016 = [
             'https://o-site.spb.ru/_races/160904/161001_rezPERV.pdf',
             'https://o-site.spb.ru/_races/160904/161001_VETER.pdf',
             'https://o-site.spb.ru/_races/160904/161001_rezCH.pdf'
-        ]
+        ],
+        starters: 342,
+        finishers: 327
     },
     {
         id: 'SPB_20161001_2',

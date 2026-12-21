@@ -1844,8 +1844,8 @@ let events2023 = [
         o_site: 'br_2023',
         bulletin: 'https://o-site.spb.ru/_races/br_2023/230709_info.pdf',
         split: ['https://o-site.spb.ru/_races/br_2023/230709_orient.htm', 'https://o-site.spb.ru/_races/br_2023/230709_rogaine.htm'],
-        starters: {'2023-07-09 230709_orient': 66, '2023-07-09 230709_rogaine': 47},
-        finishers: {'2023-07-09 230709_orient': 58, '2023-07-09 230709_rogaine': 47},
+        starters: 113,
+        finishers: 105,
         o_gps: {
             'Средняя': 16752,
             'Рогейн': 16755
@@ -2429,8 +2429,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/230916_gl/Split_16.09.23.htm',
             'https://o-site.spb.ru/_races/230916_gl/Split_17.09.23.htm'
         ],
-        starters: {'2023-09-16 230916_split_open': 52, '2023-09-16 Split_16.09.23': 52, '2023-09-17 230917_split_open': 51, '2023-09-17 Split_17.09.23': 44},
-        finishers: {'2023-09-16 230916_split_open': 29, '2023-09-16 Split_16.09.23': 38, '2023-09-17 230917_split_open': 42, '2023-09-17 Split_17.09.23': 37},
+        starters: {'2023-09-16': 104, '2023-09-17': 95},
+        finishers: {'2023-09-16': 67, '2023-09-17': 79},
         o_site: '230916_gl',
         bulletin: 'https://o-site.spb.ru/_races/230916_gl/Info_16170923_gl.pdf'
     },

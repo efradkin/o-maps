@@ -83,7 +83,10 @@ sync_results.py в records.json). Прежние автоматические с
 Один старт — число; несколько
 — объект по стартам: {'2025-07-02': 212, '2025-07-03': 198}, в день несколько
 стартов — {'2025-07-02 Пролог': 120, '2025-07-02 Финал': 60}, дата не известна —
-ключ «?». Поля с «// !» не меняются; без JSON поля не удаляются (их могли вписать
+ключ «?». Забеги одной даты складываются в одно число дня, если у каждой пары
+общих участников меньше 10% (разные протоколы одного старта: чемпионат, первенство,
+ветераны); пролог и финал остаются отдельно. Вручную — пометка «+» (сложить) или «=»
+(взять наибольшее) в конце ручного старта (см. ниже). Поля с «// !» не меняются; без JSON поля не удаляются (их могли вписать
 руками). Ключ --no-calendar — календарь не трогать.
 
 Ручной режим
@@ -97,8 +100,19 @@ records.json (ищется в обеих секциях; должна подхо
 необязательные дата старта и его название; без даты она определяется, как в
 автоматическом режиме. Ручной старт заменяет старт с той же датой и названием;
 остальные старты секции остаются.
+  «=» в конце — разные протоколы одного старта (версии, разные сервисы): разбираются все,
+  а число участников дня — из того старта с «=», где стартовало больше ("max": true):
+    --res "res_v1@2025-07-02 Предв=" --res "res_v2@2025-07-02 Оконч="
+  «+» в конце — участников складывать с другими стартами этой даты, помеченными «+»
+  (пометка запоминается: "sum": true; запуск без «+» её снимает):
+    --res "161001_rezCH@2016-10-01 Чемпионат+" --res "161001_rezPERV@2016-10-01 Первенство+"
   -          убрать секцию:            --split -
   auto       убрать ручные старты секции и сделать её автоматически: --res auto
+--split и --res — только вместе с одним --id (весь календарь так не меняется).
+Ключи выполняются по порядку: «--res - --res Ф1@… --res Ф2@…» — секция заново из Ф1 и Ф2.
+В отчёте (окно записи) эти команды копируются кнопками: «⧉ вручную» у файла, «⧉ авто»,
+«⧉ убрать», «⧉ сложить» (+) и «⧉ максимум» (=) у секции — для файлов с галочкой (в обеих
+секциях), без галочек — для всех файлов секции.
 Если записи нет в records.json (у неё нет ни одной ссылки), положите файл в
 external/results/manual/<id>/ и запустите sync_results.py --offline.
 
@@ -198,7 +212,7 @@ external/results/manual/<id>/ и запустите sync_results.py --offline.
 (o-site 2007–2008; в HTML, TXT и RTF), протоколы SportOrg, сохранённые из браузера
 в PDF (o-site 2024–2026; нужен pypdf 4 и новее — текст читается с расположением
 колонок, у снятых пустые ячейки КП остаются null), официальные протоколы результатов
-в PDF из Word и из Excel и протоколы результатов SFR, напечатанные в PDF (только для
+в PDF из Word и из Excel, официальные протоколы эстафет в PDF (o-site 2016) и протоколы результатов SFR, напечатанные в PDF (только для
 секции res, без сплитов; сканы без текста не разбираются), файлы
 .osv (формат импорта WinSplits) и распечатки сплитов по участникам (блоки
 «Старт … Финиш», любая программа). Остальные программы определяются (WinOrient, SportOrg, SI-Config,
@@ -297,10 +311,11 @@ PARSER_VERSIONS = OrderedDict([
     ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
     ('sfr-pdf', 1),         # протокол результатов SFR event centre, напечатанный в PDF
+    ('relay-pdf', 2),       # официальный протокол эстафеты в PDF (o-site 2016; 2 — o-site 2013 без года)
     ('reskeep', 2),         # база Reskeep (HTML от sync_results.rk_event); 2 — колонки-перегоны «С→31»
     ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
-STATUS_VERSION = 2      # вид convert-status.json
+STATUS_VERSION = 3      # вид convert-status.json (3 — у ручных стартов есть файл, rows)
 
 
 def up_to_date(st: dict) -> bool:
@@ -2073,6 +2088,8 @@ def pdf_text(data: bytes) -> str:
             if '/Contents' not in p:        # пустая страница (Excel): режим layout на ней падает (KeyError)
                 continue
             pages.append(p.extract_text(extraction_mode='layout') or '')
+        # шрифт без таблицы ToUnicode (Ghostscript 8, o-site 2013): pypdf отдаёт имена глифов «/uni041A»
+        pages = [re.sub(r'/uni([0-9A-Fa-f]{4})', lambda m: chr(int(m.group(1), 16)), x) for x in pages]
     except TypeError:
         raise Unsupported('PDF: нужен pypdf новее 4.0 (pip install -U pypdf)')
     except Exception as e:                  # битый файл
@@ -2287,7 +2304,8 @@ OFP_RESULT_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})(?:\s+(\d+|в/?к))?$', re.I)
 #   3.13.12.2 — нет отметки КП или нарушен порядок: результат аннулирован;
 #   5.4.7     — превышено контрольное время;
 #   7.2.6     — не стартовал.
-RULE_STATUS = {'3.13.12.2': 'MP', '5.4.7': 'OT', '7.2.6': 'DNS'}
+RULE_STATUS = {'3.13.12.2': 'MP', '5.4.7': 'OT', '7.2.6': 'DNS',
+               '2.6.10': 'MP'}         # прежние правила (протоколы 2016): снят — предположительно
 
 
 def rule_status(text: str) -> Optional[str]:
@@ -2669,6 +2687,119 @@ def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
 
 
 # --------------------------------------------------------------------------- #
+#  PDF: официальный протокол эстафеты (o-site 2016: *_rezCH.pdf, *_rezPERV.pdf) #
+# --------------------------------------------------------------------------- #
+# «Эстафета ‐ 3 чел.», группа строкой заглавными («ЖЕНЩИНЫ», «Ж 90»), заголовок «№ Фамилия, имя
+# Коллектив Квал ГР Время(на этапе) Время(команды) Место Вып», строка из одного числа — команда
+# по порядку, затем этапы: номер (команда + этап), имя, коллектив, квал., год, время этапа или
+# пункт правил, время команды, место команды.
+# o-site 2013 (130601_res.pdf): без колонки «ГР» (года нет), с «Прим»; номер «10.1» (команда.этап);
+# группа — строка «Мужчины, 2 х 15 КП, 7.600 м + …» / «Мдо19, 15 КП, 6.700 м»; «НЕ СТАРТ», «СНЯТ».
+
+RLP_HEAD_RE = re.compile(r'^\s*№\s+Фамилия,\s*имя\s+Коллектив\s+Квал\s+(ГР\s+)?Время\s+Время\s+(?:Прим\s+)?Место',
+                         re.I)
+RLP_QUAL = r'(?:МСМК|ЗМС|КМС|МС|III[юр]?|II[юр]?|I[юр]?|[123][юр]|б/р)'
+RLP_ROW_RE = re.compile(r'^\s*(\d{2,6})\s+(\S.*?)\s+(?:(' + RLP_QUAL + r')\s+)?(\d{4}|0)\s+(\S+)'
+                        r'(?:\s+(\d{1,2}:\d{2}:\d{2}))?(?:\s+(\d+|в/?к))?(?:\s+\S+)?\s*$')
+# без года (o-site 2013): номер «команда.этап»
+RLP_ROW2_RE = re.compile(r'^\s*(\d{1,4}\.\d)\s+(\S.*?)\s+(?:(' + RLP_QUAL + r')\s+)?()(НЕ\s+СТАРТ|\S+)'
+                         r'(?:\s+(\d{1,2}:\d{2}:\d{2}))?(?:\s+(\d+|в/?к))?(?:\s+\S+)?\s*$', re.I)
+RLP_GROUP2_RE = re.compile(r'^\s*([^,\s][^,]{0,30}),\s*(?:\d+\s*[хx]\s*)?\d+\s*КП\b')
+RLP_GROUP_RE = re.compile(r'^\s*([А-ЯЁA-Z][А-ЯЁA-Z]*(?:\s+(?:ДО\s+)?\d+(?:\s+ЛЕТ)?|\s+[А-ЯЁ]+)*)\s*$')
+
+
+def is_relay_pdf(text: str) -> bool:
+    return bool(re.search(r'Эстафет', text, re.I)) and any(RLP_HEAD_RE.match(x) for x in text.splitlines())
+
+
+def parse_relay_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Официальный протокол эстафеты в PDF: результат каждого этапа и команды; места команд —
+    из колонки «Место». Сплитов нет — только для секции res."""
+    lines = text.splitlines()
+    tparts = []
+    for ln in lines:
+        if RLP_HEAD_RE.match(ln) or re.match(r'\s*Эстафета', ln, re.I) or re.search(r'ПРОТОКОЛ', ln):
+            break
+        t = ' '.join(ln.split())
+        if t and not re.search(r'КОМИТЕТ|ГАУ|РФСОО|федерац|судья', t, re.I):
+            tparts.append(t)
+    # pypdf (layout) разносит буквы заголовка («П Е Р В Е Н СТ ВО», «СА Н К Т -ПЕТЕРБУГА») — склеить
+    title = re.sub(r'(?<![А-ЯЁ])((?:[А-ЯЁ]{1,2} ){2,}[А-ЯЁ]{1,2})(?![А-ЯЁ])', lambda mm: mm.group(1).replace(' ', ''),
+                   '. '.join(tparts))
+    title = re.sub(r'\b([А-ЯЁ]+) ([А-ЯЁ])\s?-', r'\1\2-', title).replace(' -', '-')
+    classes: List[dict] = []
+    cls, team, cand, row_re = None, None, '', RLP_ROW_RE
+    for ln in lines:
+        s = ln.strip()
+        if not s:
+            continue
+        hm = RLP_HEAD_RE.match(ln)
+        if hm:
+            row_re = RLP_ROW_RE if hm.group(1) else RLP_ROW2_RE
+            if cand:
+                name = ' '.join(cand.split())
+                cls = next((c for c in classes if c['name'] == name), None)
+                if cls is None:
+                    cls = OrderedDict([('name', name), ('controls', None), ('results', [])])
+                    classes.append(cls)
+            cand, team = '', None
+            continue
+        gm = RLP_GROUP2_RE.match(ln)
+        if gm:
+            cand = gm.group(1).strip()
+            continue
+        if RLP_GROUP_RE.match(ln) and not re.search(r'ЧЕМПИОНАТ|ПЕРВЕНСТВО|КУБОК|ВЕТЕРАН|КОМИТЕТ|ПРОТОКОЛ', s):
+            cand = s
+            continue
+        if cls is None:
+            continue
+        if re.fullmatch(r'\d{1,3}', s):
+            team = []                       # строка команды (номер по порядку)
+            continue
+        m = row_re.match(ln)
+        if not m:
+            continue
+        mid = m.group(2)
+        parts = re.split(r'\s{2,}', mid.strip(), maxsplit=1)
+        if len(parts) == 2 and 2 <= len(parts[0].split()) <= 3:
+            name, tm = parts
+        else:
+            w = mid.split()
+            name, tm = ' '.join(w[:2]), ' '.join(w[2:])
+        if team is None:
+            team = []
+        r = OrderedDict()
+        r['name'] = ' '.join(name.split())
+        if m.group(4) and m.group(4) != '0':    # «0» — год не указан
+            r['year'] = int(m.group(4))
+        if tm.strip():
+            r['team'] = ' '.join(tm.split())
+        r['bib'] = m.group(1)
+        if m.group(3):
+            r['rank'] = m.group(3)
+        leg_t = seconds(m.group(5))
+        w5 = ' '.join(m.group(5).split())
+        word = None if leg_t is not None else (rule_status(w5) or status_of(w5) or 'NR')
+        r['status'] = word or 'OK'
+        r['place'] = None
+        r['time'] = leg_t
+        r['leg'] = len(team) + 1
+        r['team_time'] = seconds(m.group(6) or '') if not any(x['status'] != 'OK' for x in team) and not word else None
+        place = m.group(7) or ''
+        r['team_place'] = int(place) if place.isdigit() else None
+        if status_of(place) == 'NC' and r['status'] == 'OK':
+            r['status'] = 'NC'
+        team.append(r)
+        cls['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('протокол эстафеты (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('протокол эстафеты (PDF): нет времён на КП')
+    return title, classes
+
+
+# --------------------------------------------------------------------------- #
 #  sportident.online (ol_new): таблицы групп подряд                             #
 # --------------------------------------------------------------------------- #
 
@@ -2982,6 +3113,9 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         if is_sportorg_pdf(text):
             title, classes = parse_sportorg_pdf(text)
             return 'sportorg-pdf', 'SportOrg', title, classes
+        if is_relay_pdf(text):
+            title, classes = parse_relay_pdf(text)
+            return 'relay-pdf', 'официальный протокол эстафеты', title, classes
         if is_sfr_pdf(text):
             title, classes = parse_sfr_pdf(text)
             return 'sfr-pdf', 'SFR', title, classes
@@ -2993,7 +3127,7 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
             title, classes = parse_official_pdf(plain)
             return 'official-pdf', 'официальный протокол (Word)', title, classes
         raise Unsupported('формат файла pdf: вид протокола не определён (разбираются SportOrg, SFR, '
-                          'официальный протокол из Word и протокол из Excel)')
+                          'официальные протоколы из Word (и эстафеты) и протокол из Excel)')
     if fmt != 'html':
         raise Unsupported(f'формат файла {fmt}')
     text = decode_text(data)
@@ -3590,7 +3724,10 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
     manual = [s for s in old if s.get('manual')]
     manual_dates0 = {s.get('date') for s in manual}
     autos = [s for s in old if not s.get('manual') and s.get('date') not in manual_dates0]
-    items: List[Item] = [Item('manual', start_label(s), st=s) for s in manual]
+    # у ручного старта — его файл: из отчёта можно скопировать команду (в т.ч. «⧉ сложить»)
+    items: List[Item] = [Item('manual', start_label(s), st=s,
+                              rows=[{'url': s.get('source'), 'local': s.get('local')}] if s.get('source') or s.get('local')
+                              else None) for s in manual]
     manual_dates = {s.get('date') for s in manual}
     rows = []
     for row in links(rec, f):
@@ -3907,12 +4044,24 @@ def pick_file(P: Paths, rec: Optional[dict], spec: str) -> Tuple[dict, str]:
 
 
 def split_spec(spec: str) -> Tuple[str, Optional[str], Optional[str]]:
-    """«ФАЙЛ@ГГГГ-ММ-ДД Название» -> (файл, дата, название старта); обе части после @ необязательны."""
+    """«ФАЙЛ@ГГГГ-ММ-ДД Название» -> (файл, дата, название старта); обе части после @ необязательны.
+    «+» или «=» в конце (пометка счёта участников) здесь отрезается — см. count_mark."""
     if '@' not in spec:
         return spec, None, None
     name, tail = spec.rsplit('@', 1)
-    m = re.match(r'\s*(\d{4}-\d{2}-\d{2})?\s*(.*?)\s*$', tail)
+    m = re.match(r'\s*(\d{4}-\d{2}-\d{2})?\s*(.*?)\s*[+=]?\s*$', tail)
     return name, m.group(1), m.group(2) or None
+
+
+COUNT_MARKS = {'+': 'sum', '=': 'max'}   # пометка в конце ручного старта -> поле старта
+
+
+def count_mark(spec: str) -> Optional[str]:
+    """Пометка счёта участников в конце «ФАЙЛ@ДАТА Название»: «+» — 'sum' (забеги складываются
+    с другими стартами даты с «+»), «=» — 'max' (протоколы одного старта: из стартов даты с «=»
+    берётся тот, где стартовало больше); иначе None."""
+    t = spec.rstrip()
+    return COUNT_MARKS.get(t[-1:]) if '@' in spec else None
 
 
 def manual(P: Paths, a, records: dict, cal) -> Optional[dict]:
@@ -3951,6 +4100,8 @@ def manual(P: Paths, a, records: dict, cal) -> Optional[dict]:
                 print('%s: дату старта для %s не узнать — укажите её: «%s@ГГГГ-ММ-ДД»' % (rid, name, name))
             try:
                 st, problems = make_start(fpath, row, f, True, date, race, keep=a.keep_invalid)
+                if count_mark(spec):
+                    st[count_mark(spec)] = True
             except (Unsupported, Invalid) as e:
                 raise SystemExit('%s: %s%s — не разобран: %s' % (
                     rid, row_key(row), ' (копия %s)' % row['local'] if row.get('local') and row.get('local') != row_key(row)
@@ -3960,8 +4111,8 @@ def manual(P: Paths, a, records: dict, cal) -> Optional[dict]:
             starts = [s for s in starts if start_id(s) != start_id(st)
                       and not (race is None and not s.get('race') and s.get('date') == date)
                       and not (not s.get('manual') and s.get('date') == date)] + [st]
-            print('%s: %s %s <- %s (%s, групп %d, участников %d%s)' % (
-                rid, f, start_label(st), row_key(row), st['software'], len(st['classes']), people(st),
+            print('%s: %s %s%s <- %s (%s, групп %d, участников %d%s)' % (
+                rid, f, start_label(st), ' (+ складывать)' if st.get('sum') else ' (= по максимуму)' if st.get('max') else '', row_key(row), st['software'], len(st['classes']), people(st),
                 ', замечаний %d' % len(problems) if problems else ''))
             for p in problems[:10]:
                 print('   не сходится:', p)
@@ -4210,7 +4361,18 @@ def count_key(st: dict) -> str:
     return ' '.join(x for x in (st.get('date') or '?', st.get('race') or '') if x)
 
 
-COUNTS_VERSION = 2      # правило starters/finishers (section_counts): при смене — пересчёт из готовых JSON
+COUNTS_VERSION = 3      # правило starters/finishers (section_counts): при смене — пересчёт из готовых JSON
+                        # (3 — забеги одной даты: «+» складываются, «=» по максимуму, без пометок — сумма при общих < 10%)
+
+
+SUM_OVERLAP = 0.1   # забеги одной даты складываются сами, если общих участников меньше (доля)
+
+
+def max_overlap(sts: List[dict]) -> float:
+    """Наибольшая по парам стартов доля общих участников (от меньшего из пары)."""
+    sets = [people_set(s) for s in sts]
+    return max((len(a & b) / min(len(a), len(b)) for i, a in enumerate(sets) for b in sets[i + 1:]
+                if a and b), default=0.0)
 
 
 def section_counts(doc: dict) -> Tuple[object, object]:
@@ -4220,19 +4382,59 @@ def section_counts(doc: dict) -> Tuple[object, object]:
     Один старт — число, несколько — объект {ключ старта: число} (видно, к какому дню относится число)."""
     by: Dict[str, Tuple[int, int]] = OrderedDict()
     order: Dict[str, dict] = {}
+    mark: Dict[str, set] = {}          # пометки старта ('sum', 'max') — из любой секции
     for f in ('split', 'res'):
         for st in doc.get(f) or []:
             sid, c = start_id(st), counts(st)
+            mark.setdefault(sid, set()).update(k for k in COUNT_MARKS.values() if st.get(k))
             if sid not in by or c[0] > by[sid][0]:
                 by[sid], order[sid] = c, st
     if not by:
         return None, None
     sids = sorted(by, key=lambda k: start_order(order[k]))
-    if len(sids) == 1:
-        return by[sids[0]]
+    # забеги одной даты — части одного старта (ЧиП: чемпионат, первенство, ветераны — разные
+    # протоколы), число дня — их сумма (решения Triton 21.12.2026). Вручную: старты с пометкой
+    # «+» ("sum": true) складываются между собой, остальные старты даты — отдельно.
+    # Старты с пометкой «=» ("max": true) — протоколы одного старта (разные файлы, версии):
+    # число дня — из того, где стартовало больше (как split/res одного старта).
+    # Автоматически (пометок в дате нет): если у каждой пары общих участников меньше
+    # SUM_OVERLAP (от меньшего); пролог и финал (люди те же) остаются отдельно
+    keys: Dict[str, str] = {sid: count_key(order[sid]) for sid in sids}
+    best: Dict[str, str] = {}          # ключ -> старт с наибольшим числом (для «=»)
+    by_date: Dict[object, List[str]] = OrderedDict()
+    for sid in sids:
+        by_date.setdefault(order[sid].get('date'), []).append(sid)
+    for d, group in by_date.items():
+        if not d or len(group) < 2:
+            continue
+        mx = [x for x in group if 'max' in mark[x] and 'sum' not in mark[x]]
+        if len(mx) > 1:
+            top = max(mx, key=lambda x: by[x][0])
+            for x in mx:
+                keys[x] = d + ' ='       # временный ключ: берётся одно число — top
+            best[d + ' ='] = top
+            group = [x for x in group if x not in mx]
+        marked = [x for x in group if 'sum' in mark[x]]
+        if marked:
+            group = marked
+        elif mx and len(mx) > 1:
+            continue
+        elif max_overlap([order[x] for x in group]) >= SUM_OVERLAP:
+            continue
+        for x in group:
+            keys[x] = d
     s, f = OrderedDict(), OrderedDict()
     for sid in sids:
-        s[count_key(order[sid])], f[count_key(order[sid])] = by[sid]
+        k = keys[sid]
+        if k in best:
+            if best[k] != sid:
+                continue
+            # число дня — дата; если дату заняли забеги с «+» — ключ лучшего старта
+            k = k[:-2] if k[:-2] not in keys.values() else count_key(order[sid])
+        s[k] = s.get(k, 0) + by[sid][0]
+        f[k] = f.get(k, 0) + by[sid][1]
+    if len(s) == 1:
+        return next(iter(s.values())), next(iter(f.values()))
     return s, f
 
 
@@ -4351,24 +4553,32 @@ def write_doc(path: str, doc: Optional[dict], dry: bool) -> str:
     return 'written'
 
 
-def load_status(P: Paths) -> dict:
-    """Состояние записей с прошлых запусков (для отчёта после запуска по одной записи)."""
+def load_status(P: Paths) -> Tuple[dict, set]:
+    """Состояние записей с прошлых запусков (для отчёта после запуска по одной записи) и
+    записи, чьё состояние устарело (сделано прежней STATUS_VERSION). Устаревшее тоже
+    отдаётся — отчёт после ручного запуска не теряет остальные записи; кэш его не берёт:
+    такая запись при следующем прогоне считается заново, после этого она свежая."""
     path = os.path.join(P.store, STATUS_FILE)
     if os.path.exists(path):
         try:
             with open(path, encoding='utf-8') as fh:
                 data = json.load(fh)
-            if data.get('converter') == STATUS_VERSION:
-                return data.get('records') or {}
+            recs = data.get('records') or {}
+            if data.get('converter') != STATUS_VERSION:
+                return recs, set(recs)
+            return recs, set(data.get('stale') or [])
         except (ValueError, OSError):
             pass
-    return {}
+    return {}, set()
 
 
-def save_status(P: Paths, status: dict) -> None:
+def save_status(P: Paths, status: dict, stale: set) -> None:
     path = os.path.join(P.store, STATUS_FILE)
+    data = {'converter': STATUS_VERSION, 'records': status}
+    if stale & set(status):
+        data['stale'] = sorted(stale & set(status))
     with io.open(path + '.part', 'w', encoding='utf-8', newline='\n') as fh:
-        json.dump({'converter': STATUS_VERSION, 'records': status}, fh, ensure_ascii=False, separators=(',', ':'))
+        json.dump(data, fh, ensure_ascii=False, separators=(',', ':'))
     os.replace(path + '.part', path)
 
 
@@ -4544,7 +4754,7 @@ def _main(argv=None) -> int:
     with open(rpath, encoding='utf-8') as fh:
         records = json.load(fh)
     par = Parents(os.path.join(P.root, 'js'))
-    status = load_status(P)
+    status, stale = load_status(P)
     status = {k: v for k, v in status.items() if k in records}
     docs: Dict[str, tuple] = {}                 # starters / finishers записей этого запуска — для календаря
 
@@ -4562,6 +4772,7 @@ def _main(argv=None) -> int:
             _, items = auto_section(P, rec, f, (doc or {}).get(f), False, kids, [])
             st[f] = [i.to_dict() for i in items]
         status[rid] = st
+        stale.discard(rid)
         if doc:
             docs[rid] = section_counts(doc)
         whole = False
@@ -4597,7 +4808,7 @@ def _main(argv=None) -> int:
         fps = {rid: record_fp(P, rid, rec, records, par) for rid, rec in recs}
         same = set()
         if use_cache:
-            same = {rid for rid, _ in recs if rid in status and (cached.get(rid) or {}).get('fp') == fps[rid]}
+            same = {rid for rid, _ in recs if rid in status and rid not in stale and (cached.get(rid) or {}).get('fp') == fps[rid]}
             for rid in same:
                 sf = cached[rid].get('counts')
                 if cached[rid].get('cv') != COUNTS_VERSION:     # правило счёта поменялось — по готовому JSON
@@ -4641,6 +4852,7 @@ def _main(argv=None) -> int:
                 st[f] = [it.to_dict() for it in items]
                 items_all[f] = items
             status[rid] = st
+            stale.discard(rid)
             res = write_doc(path, doc, a.dry_run)
             n_out[res] += 1
             sf = section_counts(doc) if res in ('written', 'same') else None
@@ -4684,7 +4896,7 @@ def _main(argv=None) -> int:
 
     changed = [] if a.no_calendar else write_counts(P, records, docs, a.dry_run)
     if not a.dry_run:
-        save_status(P, status)
+        save_status(P, status, stale)
     if not (a.split or a.res):
         mine = {rid: status[rid] for rid, _ in recs}
         summary = Counter((f, section_state(st[f])) for st in mine.values() for f in SECTIONS)
@@ -5036,6 +5248,23 @@ function copyText(t,btn){var was=btn.textContent;function ok(){btn.textContent='
  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,function(){old(t)});else old(t);
  function old(t){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();
   try{document.execCommand('copy');ok()}catch(e){prompt('Скопируйте команду:',t)}document.body.removeChild(a)}}
+// «⧉ сложить» / «⧉ максимум»: одна команда ручного режима для нескольких файлов с пометкой
+// «+» (забеги — участники складываются в число дня) или «=» (протоколы одного старта — число
+// из того, где стартовало больше). Берутся файлы, отмеченные галочкой в окне (обе секции,
+// каждый — со своим --split/--res); без отметок — все файлы секции кнопки
+function sumBox(it,r){return ' <input type="checkbox" class="sm" title="взять в команду «⧉ сложить» / «⧉ максимум»" data-k="'+e(r.l||r.k||'')+'" data-d="'+e(it.label||'')+'">'}
+function sumCmd(id,f,mk){var all=[].slice.call(document.querySelectorAll('#db .sm')),
+  bs=all.filter(function(b){return b.checked}),used={},seenK={},specs=[],lab={};
+ if(bs.length<2)bs=all.filter(function(b){return b.closest('.sx').dataset.f===f});
+ // один файл в двух стартах — берётся подпись с названием забега
+ bs.forEach(function(b){var k=b.closest('.sx').dataset.f+' '+b.dataset.k;
+  if(b.dataset.k&&(!lab[k]||/^\d{4}-\d\d-\d\d$/.test(lab[k])))lab[k]=b.dataset.d||''});
+ bs.forEach(function(b){var g=b.closest('.sx').dataset.f,k=b.dataset.k;if(!k||seenK[g+' '+k])return;seenK[g+' '+k]=1;
+  var m=/^(\d{4}-\d\d-\d\d)\s*(.*)$/.exec(lab[g+' '+k]),d=m?m[1]:'',nm=m&&m[2]?m[2]:'',u=g+' '+d+' ';
+  if(!nm||used[u+nm])nm=decodeURIComponent(k.split(/[?#]/)[0].split('/').pop()).replace(/\.[^.]*$/,'')||'забег';
+  var base=nm,i=2;while(used[u+nm])nm=base+' '+(i++);used[u+nm]=1;
+  specs.push(' --'+g+' "'+(k+'@'+(d?d+' ':'')+nm+mk).replace(/"/g,'\\"')+'"')});
+ return specs.length<2?'':'python tools/convert_results.py --id '+id+specs.join('')}
 function items(list,id,f){
  if(!list||!list.length||list.every(function(i){return i.state==='none'}))return '<span class="st none">'+e(ST.none)+'</span>';
  return list.map(function(it){
@@ -5048,11 +5277,11 @@ function items(list,id,f){
    var c=cmd(id,f,it,r);
    if(r.l&&/\.(zip|rar|7z)([?#]|$)/i.test(k))l+=' → '+e(r.l.split('/').pop());
    return '<li>'+(/^http/.test(k)?'<a href="'+e(k)+'" target="_blank">'+l+'</a>':l)+(r.kind?' <i>('+e(r.kind)+')</i>':'')
-    +' <button class="cp" title="Скопировать команду ручного режима:\n'+e(c)+'" data-c="'+e(c)+'">⧉ вручную</button></li>'}).join('')+'</ul>';
+    +' <button class="cp" title="Скопировать команду ручного режима:\n'+e(c)+'" data-c="'+e(c)+'">⧉ вручную</button>'+sumBox(it,r)+'</li>'}).join('')+'</ul>';
   if(it.alt&&it.alt.length)s+='<div class="sec">пропущены (можно взять вручную):</div><ul>'+it.alt.map(function(r){var k=r.k||'',l=e(k.length<90?k:'…'+k.slice(-87));
    var c=cmd(id,f,it,r);
    return '<li>'+(/^http/.test(k)?'<a href="'+e(k)+'" target="_blank">'+l+'</a>':l)+(r.kind?' <i>('+e(r.kind)+')</i>':'')
-    +' <button class="cp" title="Скопировать команду ручного режима:\n'+e(c)+'" data-c="'+e(c)+'">⧉ вручную</button></li>'}).join('')+'</ul>';
+    +' <button class="cp" title="Скопировать команду ручного режима:\n'+e(c)+'" data-c="'+e(c)+'">⧉ вручную</button>'+sumBox(it,r)+'</li>'}).join('')+'</ul>';
   return s+'</div>'}).join('')}
 function show(id){var r=byId[id];if(!r)return;dlgId=id;save();markSeen(id);
  var s='<h2>'+e(r[3]||r[0])+'</h2><div class="sec">'+e(r[0])+' · '+e(r[1])+(r[2]&&r[2]!==r[1]?' … '+e(r[2]):'')+'</div>'
@@ -5060,10 +5289,18 @@ function show(id){var r=byId[id];if(!r)return;dlgId=id;save();markSeen(id);
  if(!r[5])s+='<p class="sec">'+(r[4]==='none'?'В records.json у записи нет ссылок на протоколы.':'Запись ещё не обрабатывалась.')+'</p>';
  else Object.keys(SEC).forEach(function(f){var base='python tools/convert_results.py --id '+r[0]+' --'+f+' ';
   s+='<h3>'+e(SEC[f])+' <button class="cp" title="Скопировать команду: секцию — снова в автоматический режим (ручные старты секции убираются)\n'+e(base+'auto')+'" data-c="'+e(base+'auto')+'">⧉ авто</button>'
-   +' <button class="cp" title="Скопировать команду: убрать секцию из JSON\n'+e(base+'-')+'" data-c="'+e(base+'-')+'">⧉ убрать</button></h3>'+items(r[5][f],r[0],f)});
+   +' <button class="cp" title="Скопировать команду: убрать секцию из JSON\n'+e(base+'-')+'" data-c="'+e(base+'-')+'">⧉ убрать</button>'
+   +((r[5][f]||[]).reduce(function(n,it){return n+(it.rows||[]).length+(it.alt||[]).length},0)<2?'':' <button class="cp sum" data-f="'+f+'" title="Скопировать команду: разобрать файлы как отдельные забеги и сложить их участников (пометка «+»). '
+   +'Берутся файлы, отмеченные галочкой (в обеих секциях), без отметок — все файлы секции. Названия забегов — из подписи или имени файла, их можно поправить в команде">⧉ сложить</button>'
+   +' <button class="cp mx" data-f="'+f+'" title="Скопировать команду: разобрать все эти файлы, но считать их протоколами одного старта: '
+   +'число участников — из того, где стартовало больше (пометка «=»). Берутся файлы, отмеченные галочкой (в обеих секциях), без отметок — все файлы секции">⧉ максимум</button>')+'</h3>'
+   +'<div class="sx" data-f="'+f+'">'+items(r[5][f],r[0],f)+'</div>'});
  document.getElementById('db').innerHTML=s;var d=document.getElementById('dlg');
  if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','')}
-document.getElementById('db').addEventListener('click',function(ev){var b=ev.target.closest('.cp');if(b)copyText(b.dataset.c,b)});
+document.getElementById('db').addEventListener('click',function(ev){var b=ev.target.closest('.cp');if(!b)return;
+ if(b.classList.contains('sum')||b.classList.contains('mx')){var c=sumCmd(dlgId,b.dataset.f,b.classList.contains('sum')?'+':'=');
+  if(!c){var was=b.textContent;b.textContent='нужно ≥2 файлов';setTimeout(function(){b.textContent=was},1500);return}
+  copyText(c,b)}else copyText(b.dataset.c,b)});
 document.getElementById('dx').addEventListener('click',function(){document.getElementById('dlg').close()});
 document.getElementById('dlg').addEventListener('close',function(){dlgId='';save()});
 document.getElementById('dlg').addEventListener('click',function(ev){if(ev.target===this)this.close()});

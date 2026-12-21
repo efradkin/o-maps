@@ -650,8 +650,8 @@ let events2012 = [
         type: 'VELO',
         o_site: '120519_velo',
         split: ['https://o-site.spb.ru/_races/120519_velo/120519_res.htm', 'https://o-site.spb.ru/_races/120519_velo/120519_split.htm'],
-        starters: {'2012-05-19 120519_res': 19, '2012-05-19 120519_split': 18},
-        finishers: {'2012-05-19 120519_res': 19, '2012-05-19 120519_split': 18}
+        starters: 37,
+        finishers: 37
     },
     {
         id: 'SPB_20120519_4',
@@ -813,6 +813,8 @@ let events2012 = [
             'https://o-site.spb.ru/_races/120602/120602_summa.pdf'
         ],
         split: ['https://o-site.spb.ru/_races/120602/120602_split_1.htm', 'https://o-site.spb.ru/_races/120602/120602_split_2.htm'],
+        starters: 368,
+        finishers: 354,
         o_site: '120602',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#108',
         bulletin: 'https://o-site.spb.ru/_races/120602/120602_info3.htm',

@@ -13347,8 +13347,8 @@ let fsorEvents = [
             'https://o-site.spb.ru/_races/230213/230211_split_oblast.htm',
             'https://o-site.spb.ru/_races/230213/230212_split_combi.htm'
         ],
-        starters: {'2023-02-10': 430, '2023-02-11 230211_est_split': 428, '2023-02-11 230211_split_oblast': 101, '2023-02-12': 431},
-        finishers: {'2023-02-10': 426, '2023-02-11 230211_est_split': 411, '2023-02-11 230211_split_oblast': 98, '2023-02-12': 416},
+        starters: {'2023-02-10': 430, '2023-02-11': 529, '2023-02-12': 431},
+        finishers: {'2023-02-10': 426, '2023-02-11': 509, '2023-02-12': 416},
         photo: 'http://vk.com/album-30365190_291308622',
         video: 'https://www.youtube.com/watch?v=46IuiG56HUc',
         o_site: '230213',

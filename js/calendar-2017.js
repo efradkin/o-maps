@@ -1403,8 +1403,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17060911/170611_split_g.htm',
             'https://o-site.spb.ru/_races/17060911/170611_split_ut.htm'
         ],
-        starters: {'2017-06-09': 428, '2017-06-10 170610_split_': 385, '2017-06-10 170610_split_kids': 185, '2017-06-11 170611_split_g': 200, '2017-06-11 170611_split_ut': 358},
-        finishers: {'2017-06-09': 381, '2017-06-10 170610_split_': 331, '2017-06-10 170610_split_kids': 175, '2017-06-11 170611_split_g': 188, '2017-06-11 170611_split_ut': 300},
+        starters: {'2017-06-09': 428, '2017-06-10': 570, '2017-06-11': 558},
+        finishers: {'2017-06-09': 381, '2017-06-10': 506, '2017-06-11': 488},
         video: 'https://www.youtube.com/watch?v=J9Ubz-neCK8',
         start: 'NA',
         o_site: '17060911',
@@ -1474,8 +1474,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/17061218/170616_split.htm',
             'https://o-site.spb.ru/_races/17061218/170617_split.htm'
         ],
-        starters: {'2017-06-12 170612S_split': 112, '2017-06-12 170612V_split': 58, '2017-06-13': 416, '2017-06-14': 427, '2017-06-16': 322, '2017-06-17': 380},
-        finishers: {'2017-06-12 170612S_split': 111, '2017-06-12 170612V_split': 56, '2017-06-13': 385, '2017-06-14': 427, '2017-06-16': 299, '2017-06-17': 323},
+        starters: {'2017-06-12': 170, '2017-06-13': 416, '2017-06-14': 427, '2017-06-16': 322, '2017-06-17': 380},
+        finishers: {'2017-06-12': 167, '2017-06-13': 385, '2017-06-14': 427, '2017-06-16': 299, '2017-06-17': 323},
         start: 'YM',
         o_site: '17061218',
         bulletin: 'https://o-site.spb.ru/_races/17061218/17061218_info.pdf',
@@ -1792,8 +1792,8 @@ let events2017 = [
             'https://o-site.spb.ru/_races/170903/170903_res_10.htm'
         ],
         split: ['https://o-site.spb.ru/_races/170903/170903_split_V.htm', 'https://o-site.spb.ru/_races/170903/170903_split_10.htm'],
-        starters: {'2017-09-03 170903_split_10': 48, '2017-09-03 170903_split_V': 676},
-        finishers: {'2017-09-03 170903_split_10': 43, '2017-09-03 170903_split_V': 593},
+        starters: 724,
+        finishers: 636,
         o_site: '170903',
         o_gps: 2767,
         bulletin: 'https://o-site.spb.ru/_races/170903/170903_info3.htm'
