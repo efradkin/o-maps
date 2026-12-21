@@ -134,7 +134,9 @@ let events2010 = [
         type: 'SKI',
         o_site: '100207',
         bulletin: 'https://o-site.spb.ru/_races/100207/100207%20_info2.htm',
-        res: 'https://o-site.spb.ru/_races/100207/100207_res_it.pdf'
+        res: 'https://o-site.spb.ru/_races/100207/100207_res_it.pdf',
+        starters: 315,
+        finishers: 308
     },
     {
         id: 'SPB_20100209_1',

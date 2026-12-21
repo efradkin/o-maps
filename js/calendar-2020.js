@@ -11,8 +11,8 @@ let events2020 = [
             'https://o-site.spb.ru/_races/200107-08/200107-08_sum.htm',
             'https://o-site.spb.ru/_races/200107-08/200108_res.htm'
         ],
-        starters: 178,
-        finishers: 150,
+        starters: {'2020-01-07': 187, '2020-01-08': 178},
+        finishers: {'2020-01-07': 185, '2020-01-08': 150},
         owner: 'NW',
         type: 'SKI',
         o_site: '200107-08',
@@ -277,6 +277,8 @@ let events2020 = [
             'https://o-site.spb.ru/_races/20020809/200209_res.pdf',
             'https://o-site.spb.ru/_races/20020809/oficial_res_team.pdf'
         ],
+        starters: {'2020-02-08': 97, '2020-02-09': 90},
+        finishers: {'2020-02-08': 90, '2020-02-09': 84},
         o_site: '20020809',
         bulletin: 'https://o-site.spb.ru/_races/20020809/20020809_info_1_VUZ.pdf',
         map: 'orekhovo_nyrkovo_winter_2012'

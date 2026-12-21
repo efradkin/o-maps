@@ -151,6 +151,8 @@ let events2023 = [
             'https://o-site.spb.ru/_races/23012022/230122_res_Kinaf.pdf',
             'https://o-site.spb.ru/_races/23012022/230123_resof.zip'
         ],
+        starters: {'2023-01-20': 8, '2023-01-21': 127, '2023-01-22': 98},
+        finishers: {'2023-01-20': 0, '2023-01-21': 118, '2023-01-22': 88},
         o_site: '23012022',
         maps: [
             'https://o-site.spb.ru/_races/23012022/230120_map.pdf'
@@ -419,6 +421,8 @@ let events2023 = [
         o_site: '230226',
         bulletin: 'https://o-site.spb.ru/_races/230226/230226_vuz_info1_.pdf',
         res: ['https://o-site.spb.ru/_races/230226/230226_vuz_rez_komand.pdf', 'https://o-site.spb.ru/_races/230226/230226_vuz_rez_.pdf'],
+        starters: 270,
+        finishers: 247,
         map: 'lembolovo_winter_2019'
     },
     {

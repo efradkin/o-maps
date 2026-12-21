@@ -315,7 +315,8 @@ let events2019 = [
         type: 'SKI',
         o_reg: 993,
         o_site: '190309_os',
-        bulletin: 'https://o-site.spb.ru/_races/190309_os/190309_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/190309_os/190309_info.pdf',
+        cancelled: true
     },
     {
         id: 'SPB_20190310_1',
@@ -1081,6 +1082,8 @@ let events2019 = [
         o_reg: 1042,
         res: ['https://o-site.spb.ru/_races/190526_relay/190526_rezults.htm', 'https://o-site.spb.ru/_races/190526_relay/190526_REL2RES.pdf'], // !
         split: 'https://o-site.spb.ru/_races/190526_relay/190526_splits.htm', // !
+        starters: 147,
+        finishers: 142,
         o_site: '190526_relay',
         bulletin: 'https://o-site.spb.ru/_races/190526_relay/20190526_relay_info1.pdf',
         reskeep: 142,

@@ -1068,6 +1068,8 @@ let events2018 = [
         start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         res: ['https://o-site.spb.ru/_races/180602r/180602_relay.htm', 'https://o-site.spb.ru/_races/180602r/180602_res_rel.pdf'],
+        starters: 47,
+        finishers: 38,
         o_site: '180602r',
         reskeep: 21
     },
@@ -1599,6 +1601,8 @@ let events2018 = [
             'https://o-site.spb.ru/_races/180825/rez_prolog.htm',
             'https://o-site.spb.ru/_races/180825/rez_prolog_relay.htm'
         ],
+        starters: 86,
+        finishers: 78,
         o_site: '180825',
         type: ['ROGAINE','VELO'],
         o_gps: 4241

@@ -166,6 +166,8 @@ let events2004 = [
         start: ['SPB_CHAMP','SPB_CHAMP_MTBO'],
         type: 'VELO',
         res: 'https://o-site.spb.ru/_races/040710/ChempSPbMTBO.html',
+        starters: {'2004-07-10': 45, '2004-07-11': 42},
+        finishers: {'2004-07-10': 43, '2004-07-11': 40},
         info: 'Чемпионат Санкт-Петербурга по ориентированию на велосипедах (МТВ-О). Возрастные группы: МЖ14, МЭ, ЖЭ, МЖ40, МЖ-Новички',
         o_site: '040710',
         map: 'pukhtolova_gora_velo_2009'

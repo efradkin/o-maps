@@ -386,11 +386,15 @@ import fill_bulletins as FB     # noqa: E402  запись calendar-*.js, node -
 import sync_calendar as SC      # noqa: E402  разбор и правка записей календаря
 
 SFR_JS_CLF = 7                  # с этой версии читаются SFR event centre (таблица в JS) и сжатый SportOrg
-CLF_VERSION = 8                 # версия правил классификации: при смене файлы хранилища пересматриваются
-# Какие форматы (fmt в описи) затронула смена версии: остальные файлы при пересмотре не разбираются
-# заново, им только ставится новая версия (пересмотр всего хранилища — около часа). Версии, которой
-# здесь нет, касается всё хранилище.
-CLF_CHANGES = {8: {'sportorg-html'}}    # 8 — стартовый протокол SportOrg (результатов нет) — «не протокол»
+CLF_VERSION = 9                 # версия правил классификации: при смене файлы хранилища пересматриваются
+# Какие файлы затронула смена версии: множество форматов (fmt в описи) или условие на запись описи;
+# остальные файлы при пересмотре не разбираются заново, им только ставится новая версия (пересмотр
+# всего хранилища — около часа). Версии, которой здесь нет, касается всё хранилище.
+CLF_CHANGES = {
+    8: {'sportorg-html'},       # стартовый протокол SportOrg (результатов нет) — «не протокол»
+    # «Время Штраф Результат» (Сосновый Бор 2026): время + штраф = результат — не сплиты
+    9: lambda e: e.get('kind') == 'split' and 'складываются в результат' in str(e.get('why') or ''),
+}
 F_RES, F_SPLIT = 'res', 'split'
 MANUAL = 'manual'               # подкаталог хранилища для файлов, скачанных вручную
 SOURCES = ['res', 'osite', 'link', 'reskeep', 'orgeo']
@@ -762,7 +766,8 @@ def clf_affects(e):
     except (TypeError, ValueError):
         c = 0
     for v in range(c + 1, CLF_VERSION + 1):
-        if v not in CLF_CHANGES or e.get('fmt') in CLF_CHANGES[v]:
+        ch = CLF_CHANGES.get(v)
+        if ch is None or (ch(e) if callable(ch) else e.get('fmt') in ch):
             return True
     return c > CLF_VERSION              # файл от более новой версии скрипта — разобрать заново
 
@@ -1412,7 +1417,9 @@ def judge_rows(rows, heads, fmt):
     # многодневок и эстафет: там этапы тоже складываются в итог
     adds = sum(1 for r in rows if legs_add_up(r))
     multi = sum(1 for c in data if c >= 3)
-    if multi and adds >= max(3, 0.5 * multi) and not (W_SUM.search(top) or DAYS_HEAD.search(top)):
+    # и не для колонки «Штраф»: «Время Штраф Результат» — время + штраф = результат (Сосновый Бор 2026)
+    if multi and adds >= max(3, 0.5 * multi) and not (W_SUM.search(top) or DAYS_HEAD.search(top)
+                                                      or re.search(r'штраф', top, re.I)):
         kw['why'] = stat + '; в %d строках из %d времена по КП складываются в результат' % (adds, multi)
         return verdict('split', fmt, 'high', **kw)
     if hi >= 0.5 and med >= 5:
@@ -2019,7 +2026,7 @@ class Job:
             return self.a.retry_errors or days_since(e.get('checked')) >= ERROR_TTL
         if e.get('path') and not self.store.has(e['path']):
             return True                                  # файл из хранилища пропал
-        if (e.get('kind') == 'other' and not e.get('path') and e.get('clf') != CLF_VERSION
+        if (e.get('kind') == 'other' and not e.get('path') and (e.get('clf') or 0) < 8
                 and not str(e.get('fmt', '')).endswith('html')):
             return True                                  # прежние правила не сохраняли такие файлы
         if (e.get('kind') == 'other' and not e.get('path') and (e.get('clf') or 0) < SFR_JS_CLF
@@ -2154,7 +2161,7 @@ class Job:
         e = self.store.files.get(k)
         path = os.path.normpath(os.path.join(self.store.root, url))
         stamp = int(os.path.getmtime(path)) if os.path.isfile(path) else None
-        if e and e.get('clf') == CLF_VERSION and e.get('mtime') == stamp and not self.a.refresh:
+        if e and not clf_affects(e) and e.get('mtime') == stamp and not self.a.refresh:
             return e
         if not os.path.isfile(path):
             why = ('похоже, в адресе пропущено https://' if re.match(r'[\w.-]+\.[a-zа-я]{2,}/', url, re.I)
@@ -2746,7 +2753,7 @@ class Job:
             st = os.stat(full)
             stamp = [int(st.st_mtime), st.st_size]
             e = self.store.files.get(k)
-            if not (e and e.get('stamp') == stamp and e.get('clf') == CLF_VERSION
+            if not (e and e.get('stamp') == stamp and not clf_affects(e)
                     and not str(e.get('why', '')).startswith('нечем')):
                 with open(full, 'rb') as f:
                     data = f.read()

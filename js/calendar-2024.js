@@ -251,6 +251,8 @@ let events2024 = [
             'https://o-site.spb.ru/_races/240204/unit_points_1day.pdf',
             'https://o-site.spb.ru/_races/240204/2day.pdf'
         ],
+        starters: {'2024-02-03': 89, '2024-02-04': 80},
+        finishers: {'2024-02-03': 81, '2024-02-04': 75},
         o_site: '240204',
         bulletin: 'https://o-site.spb.ru/_races/240204/240204_vuzi_info2.pdf',
         map: 'toksovo_vifk_winter_2023'

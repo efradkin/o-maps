@@ -111,6 +111,8 @@ let events2022 = [
         type: 'SKI',
         coord: [60.416939, 30.327948],
         res: 'https://o-site.spb.ru/_races/220206/res1.htm',
+        starters: 211,
+        finishers: 210,
         video: 'https://www.youtube.com/watch?v=WK_TXhObUSw',
         o_site: '220206',
         orgeo: 20287,

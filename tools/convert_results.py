@@ -300,6 +300,7 @@ FORMAT, VERSION = 'o-maps-results', 3
 PARSER_VERSIONS = OrderedDict([
     ('sfr', 4),             # SFR (HTML-таблицы, event centre)
     ('sfr-text', 2),        # SFR текстом (<pre>, старые протоколы)
+    ('pre-results', 1),     # протокол результатов текстом в <pre> с заголовком колонок (o-site 2004; дни — <h1>)
     ('winorient', 2),       # WinOrient (HTML, <pre>)
     ('sportorg', 2),        # SportOrg
     ('printout', 2),        # распечатки сплитов по участникам
@@ -308,14 +309,14 @@ PARSER_VERSIONS = OrderedDict([
     ('stations-xlsx', 2),   # выгрузка станций (XLSX)
     ('orgeo', 3),           # JSON и CSV orgeo (3 — эстафеты)
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
-    ('official-pdf', 1),    # официальный протокол результатов из Word в PDF (o-site)
+    ('official-pdf', 2),    # официальный протокол результатов из Word в PDF (o-site; 2 — «Отставание», «Очки»)
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
-    ('sfr-pdf', 1),         # протокол результатов SFR event centre, напечатанный в PDF
+    ('sfr-pdf', 4),         # протокол результатов SFR event centre, напечатанный в PDF (2 — o-site 2010, «Штраф»; 3 — эстафета; 4 — «Очки»)
     ('relay-pdf', 2),       # официальный протокол эстафеты в PDF (o-site 2016; 2 — o-site 2013 без года)
     ('reskeep', 2),         # база Reskeep (HTML от sync_results.rk_event); 2 — колонки-перегоны «С→31»
     ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
-STATUS_VERSION = 3      # вид convert-status.json (3 — у ручных стартов есть файл, rows)
+STATUS_VERSION = 4      # вид convert-status.json (3 — у ручных стартов есть файл, rows; 4 — и прочие файлы даты, alt)
 
 
 def up_to_date(st: dict) -> bool:
@@ -469,6 +470,7 @@ def first_word(s: Optional[str]) -> str:
 
 def status_of(text: str) -> Optional[str]:
     t = re.sub(r'c(?=нят|ош|н/)', 'с', text or '')    # «cнят» с латинской c
+    t = re.sub(r'(?i)не\.\s*старт', 'не старт', t)     # «не.старт» (Универсиада 2024)
     for rx, st in STATUS_WORDS:
         if rx.search(t):
             return st
@@ -1582,6 +1584,81 @@ def parse_sfr_text(lines: List[str], title: str) -> Tuple[str, List[dict]]:
     return title, classes
 
 
+# --------------------------------------------------------------------------- #
+#  Протокол результатов текстом в <pre> с заголовком колонок (o-site 2004)      #
+# --------------------------------------------------------------------------- #
+# Группа — <h2>«МЭ, 13.2км 14кп»</h2>, под ней <pre> с заголовком «№п/п Номер Фамилия, имя Результат
+# Место» (ячейки через табуляцию) или «№п/п Фамилия, имя Номер ГР Результат Место Прим» (по
+# ширине). Несколько дней в одном файле — <h1> с датой («10 июля 2004г.»): у группы поле day,
+# день выбирает make_start по дате старта.
+
+PRE_HEAD_RE = re.compile(r'№\s*п/п.*Фамилия,\s*имя.*Результат\s+Место', re.I)
+PRE_MONTHS = {m: i + 1 for i, m in enumerate(('январ', 'феврал', 'март', 'апрел', 'ма', 'июн', 'июл', 'август',
+                                              'сентябр', 'октябр', 'ноябр', 'декабр'))}
+PRE_DATE_RE = re.compile(r'(\d{1,2})\s+(январ|феврал|март|апрел|ма|июн|июл|август|сентябр|октябр|ноябр|декабр)'
+                         r'[а-я]*\s+(\d{4})', re.I)
+PRE_ROW_RE = re.compile(r'^\s*(\d+)\s+(?:(\d+)\s+)?([^\W\d_][^\d]*?)\s+(?:(\d+)\s+)?(?:(\d{4})\s+)?'
+                        r'(\d{1,2}:\d{2}(?::\d{2})?|снят\S*|сош[её]л\S*|н/?с|не\s*старт\S*|дискв\S*|п\.\s*п\.\S*)'
+                        r'(?:\s+(\d+|в/?к))?(?:\s+(\S.*?))?\s*$', re.I)
+
+
+def is_pre_results(text: str) -> bool:
+    return bool(re.search(r'<pre', text, re.I)) and bool(PRE_HEAD_RE.search(cell_text(text)))
+
+
+def parse_pre_results(text: str) -> Tuple[str, List[dict]]:
+    """Протокол результатов текстом (без сплитов) — только для секции res."""
+    classes: List[dict] = []
+    title, day, cls = '', None, None
+    for m in re.finditer(r'<h1[^>]*>(.*?)</h1>|<h2[^>]*>(.*?)</h2>|<pre[^>]*>(.*?)</pre>', text, re.S | re.I):
+        if m.group(1) is not None:
+            h = ' '.join(cell_text(re.sub(r'<br\s*/?>', ' ', m.group(1), flags=re.I)).split())
+            dm = PRE_DATE_RE.search(h)
+            day = '%s-%02d-%02d' % (dm.group(3), PRE_MONTHS[dm.group(2).lower()], int(dm.group(1))) if dm else day
+            if not title:                   # заголовок — без даты (дней в файле может быть несколько)
+                title = ' '.join(PRE_DATE_RE.sub('', h).replace(' г. ', ' ').split()).replace(' г.', '')
+            continue
+        if m.group(2) is not None:
+            name = ' '.join(cell_text(m.group(2)).split())
+            name = re.split(r',', name)[0].strip() or name
+            cls = OrderedDict([('name', name), ('controls', None), ('results', [])])
+            if day:
+                cls['day'] = day
+            classes.append(cls)
+            continue
+        body = cell_text(re.sub(r'<b>.*?</b>', '', m.group(3), flags=re.S | re.I)) if cls is not None else ''
+        head = PRE_HEAD_RE.search(cell_text(m.group(3)))
+        if cls is None or not head:
+            continue
+        cols = cell_text(m.group(3))
+        bib_first = bool(re.search(r'№\s*п/п\s+Номер', cols, re.I))
+        for ln in body.splitlines():
+            rm = PRE_ROW_RE.match(ln.replace('\t', ' '))
+            if not rm:
+                continue
+            r = OrderedDict()
+            name = ' '.join(rm.group(3).split())
+            r['name'] = name
+            bib = rm.group(2) if bib_first else rm.group(4)
+            if bib:
+                r['bib'] = bib
+            if rm.group(5):
+                r['year'] = int(rm.group(5))
+            t = seconds(rm.group(6))
+            place = rm.group(7) or ''
+            r['status'] = ('NC' if status_of(place) == 'NC' else 'OK') if t is not None else \
+                (status_of(rm.group(6)) or 'NR')
+            r['place'] = int(place) if place.isdigit() and t is not None else None
+            r['time'] = t
+            cls['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('протокол текстом (<pre>): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('протокол текстом (<pre>): нет времён на КП')
+    return title, classes
+
+
 def parse_sfr_laps(lines: List[str]) -> List[dict]:
     classes = []
     cname, kp, results = '', None, []
@@ -2072,6 +2149,58 @@ SOP_COLS = {'№': 'no', 'фамилия, имя': 'name', 'коллектив':
             'ком. рез-т': 'team_time', 'ком.рез-т': 'team_time'}
 
 
+def fix_tounicode(page) -> None:
+    """Ghostscript 8 (PDFCreator, o-site 2010): у шрифта с /Differences из имён глифов (afii10017 …)
+    таблица /ToUnicode неверная — дефис читается как «Ш», тире как «Ф» («ALKOШSTOP», «51Фй»).
+    Если все имена в /Differences известны (и среди них кириллица afii), таблица /ToUnicode
+    убирается (только в памяти): pypdf берёт буквы по именам глифов, как pdftotext."""
+    try:
+        from pypdf._codecs.adobe_glyphs import adobe_glyphs
+        from pypdf.generic import NameObject
+        fonts = page['/Resources']['/Font'].get_object()
+    except Exception:
+        return
+    for f in fonts.values():
+        try:
+            f = f.get_object()
+            enc = f.get('/Encoding')
+            enc = enc.get_object() if enc is not None else None
+            diffs = [str(x) for x in (enc.get('/Differences') or []) if not isinstance(x, int)] \
+                if hasattr(enc, 'get') else []
+            if '/ToUnicode' in f and diffs and any(x.startswith('/afii100') for x in diffs) \
+                    and all(x in adobe_glyphs for x in diffs):
+                del f[NameObject('/ToUnicode')]
+        except Exception:
+            continue
+
+
+def pdf_forms_text(reader, page) -> str:
+    """Текст страницы, нарисованной формой (Form XObject: Word → PDF, Универсиада 2020): режим layout
+    pypdf в формы не заходит — форма читается как отдельная страница (свои ресурсы и рамка)."""
+    try:
+        import pypdf
+        from pypdf.generic import NameObject
+        xo = page['/Resources'].get('/XObject')
+        xo = xo.get_object() if xo is not None else {}
+    except Exception:
+        return ''
+    out = []
+    for k in list(xo.keys()):
+        try:
+            v = xo[k].get_object()
+            if v.get('/Subtype') != '/Form' or '/Resources' not in v:
+                continue
+            w = pypdf.PageObject(pdf=reader)
+            w[NameObject('/Type')] = NameObject('/Page')
+            w[NameObject('/Resources')] = v['/Resources']
+            w[NameObject('/MediaBox')] = v.get('/BBox') or page.mediabox
+            w[NameObject('/Contents')] = xo.raw_get(k)
+            out.append(w.extract_text(extraction_mode='layout') or '')
+        except Exception:
+            continue
+    return '\n'.join(out)
+
+
 def pdf_text(data: bytes) -> str:
     """Текст PDF с сохранением расположения (pypdf, extraction_mode='layout'): колонки таблицы
     стоят на тех же позициях строки, что и заголовки колонок."""
@@ -2087,7 +2216,11 @@ def pdf_text(data: bytes) -> str:
         for p in reader.pages:
             if '/Contents' not in p:        # пустая страница (Excel): режим layout на ней падает (KeyError)
                 continue
-            pages.append(p.extract_text(extraction_mode='layout') or '')
+            fix_tounicode(p)
+            t = p.extract_text(extraction_mode='layout') or ''
+            if len(t.split()) < 30:
+                t += pdf_forms_text(reader, p)
+            pages.append(t)
         # шрифт без таблицы ToUnicode (Ghostscript 8, o-site 2013): pypdf отдаёт имена глифов «/uni041A»
         pages = [re.sub(r'/uni([0-9A-Fa-f]{4})', lambda m: chr(int(m.group(1), 16)), x) for x in pages]
     except TypeError:
@@ -2295,11 +2428,13 @@ def parse_sportorg_pdf(text: str) -> Tuple[str, List[dict]]:
 #  PDF: официальный протокол из Word (o-site: *_ofrez.pdf, *_resof.pdf)        #
 # --------------------------------------------------------------------------- #
 
-OFP_HEAD_RE = re.compile(r'^\s*№\s*п/п\s+Фамилия,\s*имя\b.*Результат', re.I)
+OFP_HEAD_RE = re.compile(r'^\s*№\s*(?:п/\s*п?\s+)?Фамилия,\s*имя\b.*Результат', re.I)   # «№п/» + «п» строкой ниже
 OFP_GROUP_RE = re.compile(r'^\s*(\S.*?)\s*,\s*\d+\s*КП\b')
 OFP_QUAL = r'(?:МСМК|ЗМС|КМС|МС|IIIю|IIю|Iю|III|II|I|б/р|[123]ю)'
 OFP_ROW_RE = re.compile(r'^\s*(\d+)\s+(\S.*?)\s+(?:(' + OFP_QUAL + r')\s+)?(\d{1,5})\s+(\d{4})\s+(\S.*?)\s*$')
-OFP_RESULT_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})(?:\s+(\d+|в/?к))?$', re.I)
+# после результата бывают «Отставание» (+01:24) и «Очки» (100, «*») — Универсиада 2024
+OFP_RESULT_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})(?:\s*\+\d{1,2}:\d{2}(?::\d{2})?)?(?:\s+(\d+|в/?к))?(?:\s+(?:\d+|\*))?$',
+                           re.I)
 # Пункт правил вида спорта (приказ Минспорта № 403, 2017) вместо результата в протоколе:
 #   3.13.12.2 — нет отметки КП или нарушен порядок: результат аннулирован;
 #   5.4.7     — превышено контрольное время;
@@ -2330,14 +2465,15 @@ def pdf_plain(data: bytes) -> str:
 
 
 def is_official_pdf(text: str) -> bool:
-    return bool(re.search(r'ПРОТОКОЛ\s+РЕЗУЛЬТАТОВ', text)) and any(OFP_HEAD_RE.match(x) for x in text.splitlines())
+    return bool(re.search(r'ПРОТОКОЛ\s+(?:ПРЕДВАРИТЕЛЬНЫХ\s+)?РЕЗУЛЬТАТОВ', text)) \
+        and any(OFP_HEAD_RE.match(x) for x in text.splitlines())
 
 
 def ofp_title(lines: List[str]) -> str:
     """Заголовок протокола: строки над «ПРОТОКОЛ РЕЗУЛЬТАТОВ» (до строки с организатором) и строка под ним."""
     title_parts: List[str] = []
     for i, ln in enumerate(lines):
-        if re.search(r'ПРОТОКОЛ\s+РЕЗУЛЬТАТОВ', ln):
+        if re.search(r'ПРОТОКОЛ\s+(?:ПРЕДВАРИТЕЛЬНЫХ\s+)?РЕЗУЛЬТАТОВ', ln):
             j = i - 1
             while j >= 0 and lines[j].strip() and not re.search(r'Комитет|ГАУ|федерация', lines[j], re.I):
                 title_parts.insert(0, ' '.join(lines[j].split()))
@@ -2348,7 +2484,7 @@ def ofp_title(lines: List[str]) -> str:
                 title_parts.insert(0, ' '.join(lines[j].split()))
                 j -= 1
             nxt = next((' '.join(x.split()) for x in lines[i + 1:i + 4] if x.strip()), '')
-            if nxt:
+            if nxt and not re.search(r'судья|секретар', nxt, re.I):   # o-site 2010: под заголовком — судьи
                 title_parts.append(nxt)
             break
     return '. '.join(title_parts)
@@ -2506,14 +2642,91 @@ def parse_excel_pdf(text: str) -> Tuple[str, List[dict]]:
 # разделены широкими промежутками, но не всегда (длинное имя — один пробел до года).
 
 SFP_HEAD_RE = re.compile(r'^\s*№\s*п/п\s+Номер\s+Фамилия,\s*Имя.*Результат', re.I)
+SFP_PLAIN = False       # протокол без марки SFR (Сосновый Бор 2026): группа — строкой над заголовком
+# o-site 2010 (100207_res_it.pdf, лыжи, маркированная трасса): «Фамилия Имя Г.р. Разр. Команда Штраф
+# Результат Место Дельта», группа — отдельной строкой («М21») над заголовком, марки SFR нет
+SFP_HEAD2_RE = re.compile(r'^\s*№\s*п/п\s+Номер\s+Фамилия\s+Имя\s+Г\.\s*р\.\s+Разр\.\s+Команда\s+(Штраф\s+)?'
+                          r'(?:Результат|Рез-т)', re.I)     # «Рез-т … Место Отставание Очки» — Универсиада 2020
 SFP_GROUP_RE = re.compile(r'^\s*([^\d\s№].*?)\s+\d+\s*кп\b', re.I)
 SFP_ROW_RE = re.compile(r'^\s*(\d+)\s+(?:(\d+)\s+)?(\S.*?)\s+(\d{4})\s+(?:(' + XLP_QUAL + r')\s+)?(\S.*?)\s*$', re.I)
-SFP_TIME_RE = re.compile(r'^(.*?)\s+(\d{1,2}:\d{2}:\d{2})(?:\s+(\d+|в/?к))?(?:\s+\+[\d:]+)?$', re.I)
+SFP_TIME_RE = re.compile(r'^(.*?)\s+(\d{1,2}:\d{2}:\d{2})(?:\s+(\d+|в/?к))?(?:\s+\+[\d:]+)?(?:\s+(?:\d+|-|\*))?$', re.I)
+
+
+# эстафета SFR в PDF (o-site 2021, 210625_res.pdf): «№ п/п Номер Фамилия Имя Г.р. Разр. Команда Этап
+# Результат Место Отставание»; строка команды — №, номер, первый этап, результат команды, место;
+# ниже — остальные этапы (без № и номера): время этапа, «cнят» или «-» (не бежал)
+SFP_RELAY_HEAD_RE = re.compile(r'^\s*№\s*п/п\s+Номер\s+Фамилия\s+Имя\s+Г\.\s*р\.\s+Разр\.\s+Команда\s+Этап\s+Результат',
+                               re.I)
+SFP_LEG = r'(\d{1,2}:\d{2}:\d{2}|[cс]нят\S*|сош\S*|н/?с|-)'
+SFP_RELAY_ROW_RE = re.compile(r'^\s*(?:(\d+)\s+(\d+)\s+)?([^\W\d_][^\d]*?)\s+(\d{4})\s+(?:(' + XLP_QUAL + r')\s+)?'
+                              r'(\S.*?)\s{2,}' + SFP_LEG + r'(?:\s+' + SFP_LEG + r')?(?:\s+(\d+|в/?к))?'
+                              r'(?:\s+\+[\d:]+)?\s*$', re.I)
+
+
+def parse_sfr_relay_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Эстафета SFR в PDF: строка на этап, как у официального протокола эстафеты (leg, team_time —
+    время команды после этапа, team_place — место команды). Сплитов нет — только для секции res."""
+    lines = text.splitlines()
+    title = ofp_title(lines)
+    classes: List[dict] = []
+    cls, team = None, None
+    for ln in lines:
+        g = SFP_GROUP_RE.match(ln)
+        if g and not SFP_RELAY_ROW_RE.match(ln):
+            name = ' '.join(g.group(1).split())
+            cls = next((c for c in classes if c['name'] == name), None)
+            if cls is None:
+                cls = OrderedDict([('name', name), ('controls', None), ('results', [])])
+                classes.append(cls)
+            continue
+        if cls is None:
+            continue
+        m = SFP_RELAY_ROW_RE.match(ln)
+        if not m:
+            continue
+        if m.group(1):                          # строка команды — первый этап
+            team = {'bib': m.group(2), 'res': m.group(8) or '', 'place': m.group(9) or '', 'rows': [], 'acc': 0}
+        if team is None:
+            continue
+        r = OrderedDict()
+        r['name'] = ' '.join(m.group(3).split())
+        r['year'] = int(m.group(4))
+        r['team'] = ' '.join(m.group(6).split())
+        r['bib'] = team['bib']
+        if m.group(5):
+            q = re.sub(r'\s+', '', m.group(5)).lower()
+            r['rank'] = XLP_RANK.get(q, m.group(5).upper())
+        leg = m.group(7)
+        t = seconds(leg)
+        r['status'] = 'OK' if t is not None else ('DNS' if leg == '-' else status_of(leg) or 'NR')
+        r['place'] = None
+        r['time'] = t
+        r['leg'] = len(team['rows']) + 1
+        team['acc'] = team['acc'] + t if team['acc'] is not None and t is not None else None
+        r['team_time'] = team['acc']
+        team_ok = seconds(team['res']) is not None
+        r['team_place'] = int(team['place']) if team_ok and team['place'].isdigit() else None
+        if status_of(team['place']) == 'NC' and r['status'] == 'OK':
+            r['status'] = 'NC'
+        team['rows'].append(r)
+        cls['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('эстафета SFR (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('эстафета SFR (PDF): нет времён на КП')
+    return title, classes
 
 
 def is_sfr_pdf(text: str) -> bool:
-    return bool(re.search(r'SFR event centre|sportsystem\.ru', text, re.I)) and \
-        any(SFP_HEAD_RE.match(x) for x in text.splitlines())
+    global SFP_PLAIN
+    lines = text.splitlines()
+    marked = bool(re.search(r'SFR event centre|sportsystem\.ru', text, re.I))
+    # без марки SFR — тот же заголовок «№ п/п Номер Фамилия, Имя Г.р Команда … Результат Место»
+    # (Сосновый Бор, 2026, «Кубок снятия Блокады»): группа строкой над ним
+    SFP_PLAIN = not marked and any(SFP_HEAD_RE.match(x) and re.search(r'Г\.?\s*р', x) for x in lines)
+    return marked and any(SFP_HEAD_RE.match(x) for x in lines) or SFP_PLAIN \
+        or any(SFP_HEAD2_RE.match(x) for x in lines)
 
 
 def parse_sfr_pdf(text: str) -> Tuple[str, List[dict]]:
@@ -2524,11 +2737,21 @@ def parse_sfr_pdf(text: str) -> Tuple[str, List[dict]]:
     lines = text.splitlines()
     title = ofp_title(lines)
     classes: List[dict] = []
-    cls = None
+    cls, prev, fine = None, '', False
     for ln in lines:
-        if SFP_HEAD_RE.match(ln):
+        h1 = SFP_HEAD_RE.match(ln)
+        if h1 and not (SFP_PLAIN and re.match(r'^\s*(\S{1,20}(?:\s\S{1,20})?)\s*$', prev)):
             continue
+        h2 = SFP_HEAD2_RE.match(ln) or h1
         g = SFP_GROUP_RE.match(ln)
+        if h2:                          # группа — строка над заголовком
+            fine = bool(h2.group(1)) if not h1 else bool(re.search(r'Штраф', ln, re.I))
+            g = re.match(r'^\s*(\S{1,20}(?:\s\S{1,20})?)\s*$', prev)
+            prev = ''
+            if not g:
+                continue
+        elif ln.strip():
+            prev = ln
         if g:
             name = ' '.join(g.group(1).split())
             cls = next((c for c in classes if c['name'] == name), None)
@@ -2550,11 +2773,15 @@ def parse_sfr_pdf(text: str) -> Tuple[str, List[dict]]:
             team, res, place = tm.group(1), tm.group(2), tm.group(3) or ''
         else:
             parts = re.split(r'\s{2,}', rest.strip())
-            if len(parts) > 1 and status_of(parts[-1]):
-                team, res = ' '.join(parts[:-1]), parts[-1]
+            # первое слово статуса после команды («снят»; за ним бывает ещё «в/к»)
+            k = next((i for i in range(1, len(parts)) if status_of(parts[i])), None)
+            if k is not None:
+                team, res = ' '.join(parts[:k]), parts[k]
             else:
                 team, res = rest, ''
             place = ''
+        if fine:                        # колонка «Штраф» (минуты или «Время Штраф» перед результатом)
+            team = re.sub(r'(?:\s+\d{1,2}:\d{2}:\d{2}){1,2}\s*$|\s+\d{1,3}\s*$', '', team)
         if team.strip():
             r['team'] = ' '.join(team.split())
         if m.group(2):
@@ -3116,6 +3343,9 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         if is_relay_pdf(text):
             title, classes = parse_relay_pdf(text)
             return 'relay-pdf', 'официальный протокол эстафеты', title, classes
+        if any(SFP_RELAY_HEAD_RE.match(x) for x in text.splitlines()):
+            title, classes = parse_sfr_relay_pdf(text)
+            return 'sfr-pdf', 'SFR (эстафета)', title, classes
         if is_sfr_pdf(text):
             title, classes = parse_sfr_pdf(text)
             return 'sfr-pdf', 'SFR', title, classes
@@ -3125,6 +3355,9 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         plain = pdf_plain(data)
         if is_official_pdf(plain):
             title, classes = parse_official_pdf(plain)
+            return 'official-pdf', 'официальный протокол (Word)', title, classes
+        if is_official_pdf(text):           # «№п/» и «п» строкой ниже (Универсиада 2024): только с расположением
+            title, classes = parse_official_pdf(text)
             return 'official-pdf', 'официальный протокол (Word)', title, classes
         raise Unsupported('формат файла pdf: вид протокола не определён (разбираются SportOrg, SFR, '
                           'официальные протоколы из Word (и эстафеты) и протокол из Excel)')
@@ -3137,6 +3370,8 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         key, soft, parser = 'rogaine-table', 'программа результатов рогейна', parse_rogaine_table
     elif is_printout(text):
         key, soft, parser = 'printout', soft or 'распечатки', parse_printout
+    elif parser is None and is_pre_results(text):
+        key, soft, parser = 'pre-results', 'протокол текстом', parse_pre_results
     elif parser is None and is_sfr_text(text_lines(text)):
         m = re.search(r'<title>(.*?)</title>', text, re.S | re.I)
         page_title = ' '.join(cell_text(m.group(1)).split()) if m else ''
@@ -3519,6 +3754,13 @@ def make_start(path: str, row: dict, f: str, manual: bool, date: Optional[str], 
     if keep:
         st['keep_invalid'] = True
     st['sha256'] = sha
+    days = sorted({c['day'] for c in body.get('classes') or [] if c.get('day')})
+    if days:                                    # в файле несколько дней (<h1> с датой): берётся день старта
+        if len(days) > 1 and date not in days:
+            raise Unsupported('в файле дни %s — укажите дату старта: «ФАЙЛ@ДАТА»' % ', '.join(days))
+        body = OrderedDict(body)
+        body['classes'] = [OrderedDict((k, v) for k, v in c.items() if k != 'day') for c in body['classes']
+                           if c.get('day', date) == date or len(days) == 1]
     st.update(body)
     for k in [k for k, v in st.items() if k != 'classes' and (v is None or v == '' or v == [])]:
         del st[k]                               # пустые поля не пишутся (title без заголовка)
@@ -3760,8 +4002,13 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
     alts: Dict[Tuple[Optional[str], Optional[str]], List[dict]] = {}     # пропущенные файлы старта
     race_groups: List[Tuple[Optional[str], List[str], List[dict], str]] = []
     for (d, _), lst in groups.items():
-        if d in manual_dates:
-            continue                        # старты этой даты сделаны вручную
+        if d in manual_dates:               # старты этой даты сделаны вручную; остальные файлы даты —
+            used = {x for m in manual for x in (m.get('local'), m.get('source')) if x}   # в отчёт: их
+            mit = next((i for i in items if i.state == 'manual' and i.st.get('date') == d), None)  # можно взять
+            for x in lst:
+                if mit and not ({x[0].get('local'), row_key(x[0])} & used) and x[0] not in mit.alt:
+                    mit.alt.append(x[0])
+            continue
         skipped = []
         if f == 'split' and len(lst) > 1:   # сплиты: файлы форматов, которые не разбираются, не в счёт
             ok = [x for x in lst if readable(P, x[0])]
@@ -4132,7 +4379,8 @@ PARENT_RE = re.compile(r"""(?m)^[ \t]*parent\s*:\s*['"]([^'"]+)['"]""")
 META_RE = re.compile(r"""(?m)^[ \t]*(date|endDate|name|region)\s*:\s*(?:'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)")""")
 START_RE = re.compile(r"""(?m)^[ \t]*start\s*:\s*(\[[^\]\n]*\]|'[^'\n]*'|"[^"\n]*")""")
 QUOTED_RE = re.compile(r"""['"]([^'"]+)['"]""")
-FLAG_RE = re.compile(r"""(?m)^[ \t]*(major|russialoppet)\s*:\s*([^,\n/]+)""")
+TYPE_RE = re.compile(r"""(?m)^[ \t]*type\s*:\s*(\[[^\]]*\]|'[^'\n]*'|"[^"\n]*")""")
+FLAG_RE = re.compile(r"""(?m)^[ \t]*(major|russialoppet|cancelled)\s*:\s*([^,\n/]+)""")
 
 
 JS_TOKEN_RE = re.compile(r"""'(?:[^'\\\n]|\\.)*'|"(?:[^"\\\n]|\\.)*"|`(?:[^`\\]|\\.)*`|//[^\n]*|/\*.*?(?:\*/|$)""", re.S)
@@ -4148,7 +4396,7 @@ def no_comments(text: str) -> str:
 class Parents:
     """parent записей по тексту calendar-*.js (быстро, без разбора записей): поле относится
     к ближайшему id выше. -> .parent {id: parent}, .children {parent: [id]}; .meta {id: {date,
-    endDate, name, start, region, major, russialoppet, file}} — все записи календаря (для карты в отчёте)."""
+    endDate, name, start, type, region, major, russialoppet, cancelled, file}} — все записи календаря (для карты в отчёте)."""
     def __init__(self, js: str):
         self.parent: Dict[str, str] = {}
         self.children: Dict[str, List[str]] = {}
@@ -4163,6 +4411,7 @@ class Parents:
             marks = sorted([(m.start(), 'id', m.group(1)) for m in ID_RE.finditer(text)]
                            + [(m.start(), 'parent', m.group(1)) for m in PARENT_RE.finditer(text)]
                    + [(m.start(), 'start', QUOTED_RE.findall(m.group(1))) for m in START_RE.finditer(text)]
+                   + [(m.start(), 'type', QUOTED_RE.findall(m.group(1))) for m in TYPE_RE.finditer(text)]
                    + [(m.start(), m.group(1), m.group(2).strip() not in ('false', '0', "''", '""', 'null'))
                       for m in FLAG_RE.finditer(text)]
                            + [(m.start(), m.group(1), re.sub(r'\\(.)', r'\1', m.group(2) if m.group(2) is not None
@@ -4173,7 +4422,8 @@ class Parents:
                 if kind == 'id':
                     cur = val
                     self.meta.setdefault(cur, {'file': fn})
-                elif kind in ('date', 'endDate', 'name', 'start', 'region', 'major', 'russialoppet'):
+                elif kind in ('date', 'endDate', 'name', 'start', 'type', 'region', 'major', 'russialoppet',
+                              'cancelled'):
                     if cur and kind not in self.meta[cur]:
                         self.meta[cur][kind] = val
                 elif cur and cur not in self.parent:
@@ -5004,6 +5254,20 @@ def write_report(path: str, P: Paths, records: dict, status: Dict[str, Dict[str,
             if rec.get(k) and not m.get(k):
                 m[k] = rec[k]
     parents = parents or {}
+    # отменённые старты (cancelled: true у записи или её общей записи) в отчёт не попадают
+
+    def cancelled(rid: str) -> bool:
+        seen = set()
+        while rid and rid not in seen:
+            seen.add(rid)
+            if (allrec.get(rid) or {}).get('cancelled'):
+                return True
+            rid = parents.get(rid)
+        return False
+    gone = {rid for rid in allrec if cancelled(rid)}
+    allrec = {rid: m for rid, m in allrec.items() if rid not in gone}
+    mine = {rid: st for rid, st in mine.items() if rid not in gone}
+    status = {rid: st for rid, st in status.items() if rid not in gone}
     import types
     view = types.SimpleNamespace(meta=allrec, parent=parents)
     is_major, is_local = scope_filter(P.root, view, True, False), scope_filter(P.root, view, False, True)
@@ -5074,6 +5338,17 @@ def write_report(path: str, P: Paths, records: dict, status: Dict[str, Dict[str,
         if m.get('file') not in cal_files:
             return []
         return [c for c in m.get('start') or [] if c in codes]
+    def rec_sport(rid: str) -> str:
+        """Вид для фильтра «Виды» — как переключатель диаграммы посещаемости (js/attendance-chart.js):
+        SKI — лыжи, VELO — вело, MULTI — только во «все», остальное (и без type) — бег;
+        у записи без type — по общей записи (parent)."""
+        own, seen = rid, set()
+        types = (allrec.get(own) or {}).get('type') or []
+        while not types and own in parents and own not in seen:
+            seen.add(own)
+            own = parents[own]
+            types = (allrec.get(own) or {}).get('type') or []
+        return 'multi' if 'MULTI' in types else 'ski' if 'SKI' in types else 'velo' if 'VELO' in types else 'run'
     data = []
     used: Counter = Counter()
     for rid, m in sorted(allrec.items(), key=lambda kv: (str(kv[1].get('date') or ''), kv[0])):
@@ -5088,7 +5363,7 @@ def write_report(path: str, P: Paths, records: dict, status: Dict[str, Dict[str,
         used.update(sc)
         data.append([rid, d, m.get('endDate') or '', m.get('name') or '', record_cat(st),
                      {f: st[f] for f in SECTIONS} if st else 0, jp, sc,
-                     (1 if is_major(rid) else 0) + (2 if is_local(rid) else 0)])
+                     (1 if is_major(rid) else 0) + (2 if is_local(rid) else 0), rec_sport(rid)])
     note = '' if complete else ('<p class="why">На карте состояние %d записей из %d: остальные ещё ни разу не '
                                 'обрабатывались — запустите скрипт без --id и --year.</p>' % (len(status), len(records)))
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
@@ -5149,7 +5424,7 @@ dialog h2{margin:0 0 2px;font-size:18px}dialog h3{margin:12px 0 4px;font-size:15
 <div id="cal" class="tab on">
 <p class="sec">@@HEAD@@</p>
 @@NOTE@@
-<div id="ctl">Записи: <select id="pre"><option value="">все</option></select>
+<div id="ctl">Виды: <select id="sport"><option value="">все</option></select>
  Старты: <select id="sts"><option value="">все записи</option><option value="*">все старты (как на starts-stat.html)</option></select>
  Поиск: <input id="q" placeholder="название или id" size="24">
  <label title="как галочки календаря; запись дня — по общей записи"><input type="checkbox" id="onlyMaj"> важные</label>
@@ -5182,13 +5457,14 @@ function rflt(){var v=fl?fl.value:'';document.querySelectorAll('#rep tr[data-ml]
  tr.style.display=!v||tr.classList.contains('s-'+v)?'':'none'})}
 if(fl)fl.addEventListener('change',function(){rflt();save()});
 [maj,loc].forEach(function(x){x.addEventListener('change',draw)});
-var pre={};D.forEach(function(r){var p=r[0].split('_')[0];pre[p]=(pre[p]||0)+1});
-var ps=document.getElementById('pre');Object.keys(pre).sort(function(a,b){return pre[b]-pre[a]}).forEach(function(p){
- var o=document.createElement('option');o.value=p;o.textContent=p+' ('+pre[p]+')';ps.appendChild(o)});
+// виды — как на диаграмме посещаемости: несколько видов (MULTI) — только во «все»
+var SPORTS=[['run','бег'],['velo','вело'],['ski','лыжи']],spc={};D.forEach(function(r){spc[r[9]]=(spc[r[9]]||0)+1});
+var ps=document.getElementById('sport');ps.options[0].textContent='все ('+D.length+')';SPORTS.forEach(function(x){
+ var o=document.createElement('option');o.value=x[0];o.textContent=x[1]+' ('+(spc[x[0]]||0)+')';ps.appendChild(o)});
 var ss=document.getElementById('sts');
-// список стартов: по алфавиту; только старты, у которых есть записи при галочках «важные»/«местные»
+// список стартов: по алфавиту; только старты, у которых есть записи при галочках «важные»/«местные» и виде
 function fillStarts(){var v=ss.value,cnt={},all=0;
- D.forEach(function(r){if(!mlOk(r[8])||!r[7].length)return;all++;r[7].forEach(function(c){cnt[c]=(cnt[c]||0)+1})});
+ D.forEach(function(r){if(!mlOk(r[8])||!r[7].length||ps.value&&r[9]!==ps.value)return;all++;r[7].forEach(function(c){cnt[c]=(cnt[c]||0)+1})});
  while(ss.options.length>2)ss.remove(2);
  ss.options[1].textContent='все старты (как на starts-stat.html) ('+all+')';
  STARTS.filter(function(c){return cnt[c[0]]}).sort(function(a,b){return a[1].localeCompare(b[1],'ru')}).forEach(function(c){
@@ -5199,7 +5475,7 @@ function draw(){
  fillStarts();
  var p=ps.value,sv=ss.value,q=document.getElementById('q').value.trim().toLowerCase(),by={},cnt={},n=0;
  D.forEach(function(r){
-  if(p&&r[0].split('_')[0]!==p)return;
+  if(p&&r[9]!==p)return;
   if(!mlOk(r[8]))return;
   if(sv&&(sv==='*'?!r[7].length:r[7].indexOf(sv)<0))return;
   if(q&&(r[0]+' '+r[3]).toLowerCase().indexOf(q)<0)return;
@@ -5226,7 +5502,7 @@ function markSeen(id){if(seen[id])return;seen[id]=1;
  [].forEach.call(document.querySelectorAll('#map .c'),function(c){if(c.dataset.id===id)c.classList.add('seen')})}
 function save(){if(!ready)return;var s=new URLSearchParams(),t=document.querySelector('.tabs button.on');
  if(t&&t.dataset.t!=='cal')s.set('tab',t.dataset.t);
- if(ps.value)s.set('pre',ps.value);if(ss.value)s.set('start',ss.value);
+ if(ps.value)s.set('sport',ps.value);if(ss.value)s.set('start',ss.value);
  var q=document.getElementById('q').value.trim();if(q)s.set('q',q);
  s.set('maj',maj.checked?1:0);s.set('loc',loc.checked?1:0);
  var o=Object.keys(off).filter(function(k){return off[k]});if(o.length)s.set('off',o.join(','));
@@ -5236,7 +5512,7 @@ function save(){if(!ready)return;var s=new URLSearchParams(),t=document.querySel
 function setSel(el,v){if(v!=null&&[].some.call(el.options,function(o){return o.value===v}))el.value=v}
 function load(){var s=new URLSearchParams(location.hash.slice(1));if(!location.hash.slice(1))return;
  if(s.has('maj'))maj.checked=s.get('maj')==='1';if(s.has('loc'))loc.checked=s.get('loc')==='1';
- fillStarts();setSel(ps,s.get('pre'));setSel(ss,s.get('start'));document.getElementById('q').value=s.get('q')||'';
+ fillStarts();setSel(ps,s.get('sport'));setSel(ss,s.get('start'));document.getElementById('q').value=s.get('q')||'';
  off={};(s.get('off')||'').split(',').forEach(function(k){if(k)off[k]=true});
  if(fl){setSel(fl,s.get('flt'));rflt()}
  if(s.get('tab'))tab(s.get('tab'));
