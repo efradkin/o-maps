@@ -135,7 +135,14 @@ function participantsChartColors() {
 // «По дням»: между годами пустая категория-зазор, годы без чисел пропущены.
 // «По годам»: год без чисел - пустое место с подписью.
 // Подпись года - под первым стартом года.
-function renderStartParticipantsChart(points, canvasBox) {
+// Клик по столбцу: «по дням» - страница события, «по годам» / «в среднем» - календарь СПб
+// с этим стартом и годом (startYear; до 2004 года - «Ранние»). Всё - в новой вкладке.
+function startCalendarYearUrl(code, year) {
+    const y = year < 2004 ? 'EARLY' : String(year);
+    return 'calendar.html?startYear=' + y + '&start=' + encodeURIComponent(code);
+}
+
+function renderStartParticipantsChart(points, canvasBox, code) {
     const perYear = {};
     for (const p of points) (perYear[p.year] ??= []).push(p);
     const minYear = points[0].year, maxYear = points[points.length - 1].year;
@@ -220,11 +227,16 @@ function renderStartParticipantsChart(points, canvasBox) {
             },
             onClick: (event, elements) => {
                 const p = elements.length ? pointOf(elements[0].index) : null;
-                if (p && p.evt?.id) window.open(eventPageUrl(p.evt), '_blank', 'noopener'); // в новом окне
+                if (!p) return;
+                if (p.evt) {
+                    if (p.evt.id) window.open(eventPageUrl(p.evt), '_blank', 'noopener'); // в новом окне
+                } else if (code) {
+                    window.open(startCalendarYearUrl(code, p.year), '_blank', 'noopener');
+                }
             },
             onHover: (event, elements) => {
                 const p = elements.length ? pointOf(elements[0].index) : null;
-                event.native.target.style.cursor = p?.evt ? 'pointer' : 'default';
+                event.native.target.style.cursor = (p?.evt ? p.evt.id : p && code) ? 'pointer' : 'default';
             }
         }
     });
@@ -283,8 +295,8 @@ function initStartParticipants(code) {
     content.appendChild(pane);
 
     const HINTS = {
-        years: 'Столбец — год, сумма всех стартов года.',
-        avg: 'Столбец — год, средняя посещаемость одного старта (этапа) года.',
+        years: 'Столбец — год, сумма всех стартов года. Нажмите на столбец, чтобы открыть календарь этого года.',
+        avg: 'Столбец — год, средняя посещаемость одного старта (этапа) года. Нажмите на столбец, чтобы открыть календарь этого года.',
         days: 'Столбец — один старт (день); в году столбцы по порядку дат. Нажмите на столбец, чтобы открыть событие.'
     };
     let mode = 'years';
@@ -295,7 +307,7 @@ function initStartParticipants(code) {
         const data = mode === 'years' ? participantsByYear(points)
             : mode === 'avg' ? participantsAverageByYear(points) : points;
         chart = renderStartParticipantsChart(data,
-            pane.querySelector('.start-participants-chart'));
+            pane.querySelector('.start-participants-chart'), code);
     };
     const render = () => {
         if (chart || !pane.classList.contains('active')) return;

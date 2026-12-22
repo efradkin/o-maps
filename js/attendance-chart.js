@@ -61,6 +61,11 @@ const initAttendanceChart = (() => {
     let attRegion = 'SPB';
     let attLocalSources = ATT_LOCAL_SOURCES;
     let attOtherSources = ATT_OTHER_SOURCES;
+    // Календарь, который открывается щелчком по столбцу года (в новой вкладке; ?startYear=, до 2004 - «Ранние»;
+    // local=1 - только местные старты, как на диаграмме).
+    // null - щелчок ничего не делает (у календаря нет страниц по годам).
+    let attCalendarPage = 'calendar.html';
+    const ATT_EARLY_BEFORE = 2004;
 
     const nf = new Intl.NumberFormat('ru-RU');
     let attData = null;
@@ -472,6 +477,16 @@ const initAttendanceChart = (() => {
                 }))
             },
             options: {
+                onClick: (event, elements) => {
+                    if (!attCalendarPage || !elements.length) return;
+                    const year = d.years[elements[0].index]?.year;
+                    if (!year) return;
+                    const y = year < ATT_EARLY_BEFORE ? 'EARLY' : String(year);
+                    window.open(attCalendarPage + '?startYear=' + y + '&local=1', '_blank', 'noopener'); // только местные
+                },
+                onHover: (event, elements) => {
+                    event.native.target.style.cursor = attCalendarPage && elements.length ? 'pointer' : 'default';
+                },
                 aspectRatio: narrow ? 0.9 : 2.4,
                 interaction: {mode: 'index', intersect: false},
                 layout: {padding: {top: 16}},
@@ -517,11 +532,12 @@ const initAttendanceChart = (() => {
     }
 
     // opts (необязательно): {region: 'MSK', localSources: ['mskEvents2026', ...],
-    // otherSources: [...]} - по умолчанию СПб, как в calendar.html.
+    // otherSources: [...], calendarPage: null} - по умолчанию СПб, как в calendar.html.
     function initAttendanceChart(canvasId, summaryId, opts = {}) {
         attRegion = opts.region || attRegion;
         attLocalSources = opts.localSources || attLocalSources;
         attOtherSources = opts.otherSources || attOtherSources;
+        if (opts.calendarPage !== undefined) attCalendarPage = opts.calendarPage;
         const canvas = document.getElementById(canvasId);
         if (!canvas || typeof Chart === 'undefined') return;
         const points = collectPoints();
