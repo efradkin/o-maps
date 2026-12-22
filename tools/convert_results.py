@@ -8,7 +8,7 @@ convert_results.py — переводит протоколы сплитов и �
 --------------------
 Из локального хранилища tools/sync_results.py: external/results/records.json — по
 id записи её файлы в секциях split и res (ссылки из полей split и res, копия
-reskeep, дни трансляции orgeo, ручные файлы из external/results/manual).
+reskeep, таблицы O-Time, дни трансляции orgeo, ручные файлы из external/results/manual).
 Сеть не нужна. Сначала запускается sync_results.py, потом этот скрипт.
 
 Старты
@@ -33,7 +33,8 @@ reskeep, дни трансляции orgeo, ручные файлы из externa
   * дни orgeo — разные старты, даже в одну дату (race: «день N»);
   * несколько ссылок на старт, и ровно одна из них — файл, скачанный вручную
     (external/results/manual): берётся он, в обеих секциях (решение Triton 19.12.2026);
-  * страницы онлайн-сервисов (вид online: orgeo.ru/live, t.me …) не в счёт;
+  * страницы онлайн-сервисов (вид online: orgeo.ru/live, t.me …) не в счёт, а в res —
+    и страницы, где протокола нет (видео, фото), если рядом есть протокол;
   * сплиты, несколько ссылок на дату (решения Triton 18.12.2026):
     - файлы, формат которых не разбирается (XLS, DOC, ZIP…, PDF не из SportOrg), не в счёт;
     - с o-site.spb.ru ровно один файл (остальные — reskeep, orgeo…) — берётся он;
@@ -46,6 +47,8 @@ reskeep, дни трансляции orgeo, ручные файлы из externa
     логе. Пропущенные файлы записываются у старта в поле duplicates (local, sha256):
     пока оба файла не менялись, второй заново не разбирается. Касается обеих секций
     и файлов с разных сайтов; если протоколы различаются — как раньше (вручную);
+  * результаты: два файла с одного сайта, «16156.pdf» и «16156k.pdf» (взрослые и
+    дети, O-Time) — разные забеги, race — имя файла;
   * ссылок несколько, а у какой-то дату старта не узнать — вся секция вручную;
   * одна ссылка — это один файл: два адреса с одинаковой копией (o-site и
     reskeep) — одна ссылка; JSON и выгрузка одного дня orgeo — тоже одна
@@ -151,6 +154,7 @@ external/results/manual/<id>/ и запустите sync_results.py --offline.
                                           Имя для показа: name, а нет его — last + " " + first
               "year": 1990,               год рождения, если есть
               "team": "МВАА", "bib": "134", "rank": "КМС",   если есть
+              "group": "М45",             возрастная группа, если дистанция общая (O-Time)
               "members": ["Калинин Олег М-36", …],   рогейн: состав команды как в протоколе
               "info": "1998 3ю 17 СЕСТРОРЕЦК",   текст колонок без заголовка, как в протоколе
                                           (текстовый SFR: что из этого коллектив — не известно)
@@ -212,7 +216,9 @@ external/results/manual/<id>/ и запустите sync_results.py --offline.
 (o-site 2007–2008; в HTML, TXT и RTF), протоколы SportOrg, сохранённые из браузера
 в PDF (o-site 2024–2026; нужен pypdf 4 и новее — текст читается с расположением
 колонок, у снятых пустые ячейки КП остаются null), официальные протоколы результатов
-в PDF из Word и из Excel, официальные протоколы эстафет в PDF (o-site 2016) и протоколы результатов SFR, напечатанные в PDF (только для
+в PDF из Word и из Excel, официальные протоколы эстафет в PDF (o-site 2016), протоколы
+«Новогодней эстафеты» и O-Time в PDF (2016–2018, 2023), таблицы результатов страниц O-Time
+(reg.o-time.ru/race/N, складывает sync_results.py) и протоколы результатов SFR, напечатанные в PDF (только для
 секции res, без сплитов; сканы без текста не разбираются), файлы
 .osv (формат импорта WinSplits) и распечатки сплитов по участникам (блоки
 «Старт … Финиш», любая программа). Остальные программы определяются (WinOrient, SportOrg, SI-Config,
@@ -313,6 +319,10 @@ PARSER_VERSIONS = OrderedDict([
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
     ('sfr-pdf', 4),         # протокол результатов SFR event centre, напечатанный в PDF (2 — o-site 2010, «Штраф»; 3 — эстафета; 4 — «Очки»)
     ('relay-pdf', 2),       # официальный протокол эстафеты в PDF (o-site 2016; 2 — o-site 2013 без года)
+    ('stage-relay-pdf', 1), # эстафета в PDF из Excel: строка — этап («Новогодняя эстафета», O-Time 2016–2018)
+    ('excel-html', 1),      # протокол результатов WinOrient, сохранённый в HTML из Excel (O-Time 2019)
+    ('otime-pdf', 1),       # протокол результатов O-Time в PDF (лыжи марк. трасса 2023, «Времягонки Штраф»)
+    ('otime', 1),           # таблица результатов страницы O-Time (HTML от sync_results.ot_event)
     ('reskeep', 2),         # база Reskeep (HTML от sync_results.rk_event); 2 — колонки-перегоны «С→31»
     ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
 ])
@@ -485,6 +495,7 @@ SOFTWARE = [
     ('sportident.online', re.compile(r'<meta name="generator" content="sportident\.online">|'
                                      r'<title>\s*On-line результаты sportident\.online', re.I)),
     ('Reskeep', re.compile(r'<meta name="generator" content="reskeep\.ru">', re.I)),
+    ('O-Time', re.compile(r'<meta name="generator" content="reg\.o-time\.ru">', re.I)),
     ('SFR', re.compile(r'SFR event centre|sportsystem\.ru', re.I)),
     ('WinOrient', re.compile(r'WinOrient', re.I)),
     ('SportOrg', re.compile(r'sportorg', re.I)),
@@ -927,6 +938,21 @@ def wo_group_name(before: str) -> Tuple[str, Optional[int]]:
     return '', None
 
 
+def wo_codes_header(head: dict, rows: List[Tuple[str, str]]) -> dict:
+    """Заголовок «1 2 3 …» без кодов, а в ячейках перегонов код КП: «0:51( 50)» (O-Time 2019, «чистое время»).
+    Коды заголовка — самые частые числа в колонках; если числа в колонке у всех разные (это места) или
+    скобок нет — заголовок прежний."""
+    n = len(head['ctrls'])
+    full = [[c[3][0] for c in cells] for cells in (wo_cells(ln) for ln, _ in rows)
+            if len(cells) == n and all(c[3] and c[3][0] for c in cells)]
+    if len(full) < 3:
+        return head
+    top = [Counter(col).most_common(1)[0] for col in zip(*full)]
+    if sum(k > len(full) / 2 for _, k in top) < 0.8 * n:
+        return head
+    return dict(head, bare=False, ctrls=[(num, code, a, b) for (num, _, a, b), (code, _) in zip(head['ctrls'], top)])
+
+
 def parse_winorient(text: str) -> Tuple[str, List[dict]]:
     """Протокол WinOrient со сплитами: группа — строка «Ж10, 10 КП, 0.900 м» перед
     блоком <pre>; в блоке строка заголовка (колонки и КП «N( код)») и по строке
@@ -978,6 +1004,8 @@ def parse_winorient(text: str) -> Tuple[str, List[dict]]:
             nxt = lines[i + 1] if i + 1 < len(lines) else ''
             cum = nxt if not re.search(r'[^\W\d_]', nxt) and wo_cells(nxt) else ''
             seg[4].append((ln, cum))
+    segments = [(c, kp, wo_codes_header(h, rows) if md == 'ind' and h.get('bare') else h, md, rows)
+                for c, kp, h, md, rows in segments]
     # что в скобках — коды или места: решается по всему файлу
     ind = [s for s in segments if s[3] == 'ind' and not s[2].get('bare') and s[4]]
     total_rows = sum(len(s[4]) for s in ind)
@@ -2914,6 +2942,344 @@ def parse_reskeep(text: str) -> Tuple[str, List[dict]]:
 
 
 # --------------------------------------------------------------------------- #
+#  O-Time: таблица результатов страницы старта (HTML от sync_results.ot_event)  #
+# --------------------------------------------------------------------------- #
+
+OT_DIST_RE = re.compile(r'<div class="ot-dist" data-name="([^"]*)">\n(.*?)\n</div>(?=\n)', re.S)
+OT_CELL_RE = re.compile(r'<div class="(rank|rbib|rname|rteam|rres|rank_g|rank_a|rpace)">(.*?)</div>', re.S)
+OT_POINTS_RE = re.compile(r'(\d+)\s*-\s*(\d+)\s*=\s*(-?\d+)')
+OT_GENDER = {'М': 'Мужчины', 'Ж': 'Женщины', 'МЖ': 'Смешанные'}
+
+
+def ot_group(cell: str) -> Tuple[str, Optional[int]]:
+    """«М21 - 3» -> ('М21', 3): группа и место в ней."""
+    m = re.match(r'(.*?)\s*-\s*(\d+)$', cell)
+    return (m.group(1).strip(), int(m.group(2))) if m else (cell.strip(' -'), None)
+
+
+def ot_gender(*groups: str) -> str:
+    """Пол по названию группы («М21», «Мужчины», «Ж», «МЖ») -> М | Ж | МЖ | ''."""
+    for g in groups:
+        m = re.match(r'(МЖ|ЖМ|М|Ж)', g.upper())
+        if m:
+            return 'МЖ' if len(m.group(1)) == 2 else m.group(1)
+    return ''
+
+
+def ot_times(cell: str) -> Tuple[List[int], Optional['re.Match']]:
+    """Времена ячейки «Результаты» (от общего старта и чистое; «*18:57*» — введено вручную) и очки «90-0=90»."""
+    pts = OT_POINTS_RE.search(cell)
+    out = [seconds(x) for x in SI_TIME_RE.findall(OT_POINTS_RE.sub(' ', cell))]
+    return [t for t in out if t is not None], pts
+
+
+def parse_otime(text: str) -> Tuple[str, List[dict]]:
+    """Таблицы дистанций O-Time -> группы: дистанция, а в ней мужчины и женщины отдельно. Название — «Мужчины» /
+    «Женщины», как в протоколах сплитов тех же стартов; у дистанции с одной возрастной группой, если есть и
+    другие, — группа («М14»); если название у нескольких дистанций одинаковое — с дистанцией («Мужчины 2,7км
+    13КП»). Пол — по возрастной группе (колонка «М|Ж» бывает неверной: 2018 год). Возрастная группа участника («М45») — поле group. На странице только
+    финишировавшие, порядок строк — по месту. Место — со страницы, а если дистанция общая у мужчин и женщин —
+    считается по порядку (равный результат — равное место). Сайт изредка кого-то не показывает: место пропущено."""
+    tm = re.search(r'<title>(.*?)</title>', text, re.S)
+    title = html.unescape(tm.group(1)).strip() if tm else ''
+    found: List[Tuple[str, str, List[OrderedDict]]] = []        # (дистанция, пол, участники)
+    for dist, body in OT_DIST_RE.findall(text):
+        rows, nums = [], []
+        for row in re.findall(r'<div class="results">(.*?)</div>(?=\n|$)', body, re.S):
+            f = {k: v for k, v in OT_CELL_RE.findall(row)}
+            cells = {k: ' '.join(cell_text(re.sub(r'<br\s*/?>', ' ', v)).split()) for k, v in f.items()}
+            times, pts = ot_times(cells.get('rres', ''))
+            r = OrderedDict()
+            nm = re.match(r'(.*?)(?:\s*\((\d{4})\))?$', cells.get('rname', ''))
+            r['name'] = nm.group(1).strip()
+            if nm.group(2):
+                r['year'] = int(nm.group(2))
+            r['team'] = ', '.join(x for x in (' '.join(cell_text(v).split()) for v in
+                                              re.split(r'<br\s*/?>', f.get('rteam', ''))) if x)
+            if cells.get('rbib') not in (None, '', '0'):
+                r['bib'] = cells['rbib']
+            gender, _ = ot_group(cells.get('rank_g', ''))
+            group, aplace = ot_group(cells.get('rank_a', ''))
+            if group and group not in ('М', 'Ж', 'МЖ', *OT_GENDER.values()):
+                r['group'] = group
+            r['status'] = 'OK' if times or pts else 'NR'
+            rank = cells.get('rank', '')
+            r['place'] = int(rank) if rank.isdigit() and rank != '0' else None
+            r['time'] = times[-1] if times else None
+            if pts:
+                r['points'] = int(pts.group(3))
+                if int(pts.group(2)):
+                    r['penalty'] = int(pts.group(2))
+            rows.append((ot_gender(group, gender), times, r))
+            nums.append(aplace)
+        # до 2017 года в «Место» нули, а место на дистанции — в колонке группы («М45 - 17»): номера не повторяются
+        known = [x for x in nums if x is not None]
+        if not any(r['place'] for _, _, r in rows) and len(set(known)) == len(known):
+            for x, (_, _, r) in zip(nums, rows):
+                r['place'] = x if r['status'] == 'OK' else None
+        # «гонка с выбыванием форы»: времени два — от общего старта и чистое; берётся то, по которому места
+        if any(len(t) > 1 for _, t, _ in rows) and all('points' not in r for _, _, r in rows):
+            net = [r['time'] for _, _, r in rows if r['time'] is not None]
+            gun = [t[0] for _, t, _ in rows if t]
+            if net != sorted(net) and gun == sorted(gun):
+                for _, t, r in rows:
+                    r['time'] = t[0] if t else None
+        genders = [g for g in dict.fromkeys(g for g, _, _ in rows) if g]
+        for g in genders or ['']:
+            part = [r for x, _, r in rows if x == g or (not x and g == (genders or [''])[0])]
+            if len(genders) > 1 or not any(r['place'] for r in part):
+                if 'points' not in part[0]:
+                    part.sort(key=lambda r: r['time'] if r['time'] is not None else 10 ** 9)
+                key = lambda r: (r.get('points'), r['time'])
+                for i, r in enumerate(part):
+                    ok = r['status'] == 'OK'
+                    r['place'] = (part[i - 1]['place'] if i and key(part[i - 1]) == key(r) else i + 1) if ok else None
+            found.append((html.unescape(dist), g, part))
+    if not found:
+        raise Unsupported('O-Time: таблицы результатов нет')
+    if not RES_MODE:
+        raise Unsupported('O-Time: на странице нет времён на КП')
+    count = Counter(g for _, g, _ in found)
+    names = []
+    for dist, g, part in found:                 # короткие дистанции детей: на них только «М14» — это и название
+        ages = {r.get('group') for r in part}
+        age = next(iter(ages)) if len(ages) == 1 else None
+        names.append(age if count[g] > 1 and re.fullmatch(r'[МЖ]{1,2}\d+', age or '') else OT_GENDER.get(g, ''))
+    count = Counter(names)
+    classes = []
+    for name, (dist, g, part) in zip(names, found):
+        if count[name] > 1 or not name:
+            name = ' '.join(x for x in (name, dist) if x)
+        classes.append(OrderedDict([('name', name), ('controls', None), ('results', part)]))
+    return title, classes
+
+
+# PDF O-Time: «Место абс., Ст.№, Фамилия Имя, ГР, Регион, Команда, Время гонки, Штраф, Результат, место среди
+# мужчин / женщин, Группа, место в гр.»; перед таблицей — «Дистанция A (10 км)». На стыке страниц строка повторяется.
+OTP_HEAD_RE = re.compile(r'^абс\.\s+Ст\.№\s+Фамилия', re.M)
+OTP_DIST_RE = re.compile(r'(Дистанция\s+\S+)\s*\([^)]*\)\s*$')
+OTP_TIME = r'\d:\d{2}:\d{2}(?:,\d)?'
+OTP_ROW_RE = re.compile(r'^(?:(\d+)\s+)?(\d+)\s+([А-ЯЁA-Z][^\W\d_]*(?:[-.\s]+[^\W\d_]+)+)\s+(?:(\d{4})\s+)?(.*?)\s*(?:' + OTP_TIME + r'\s+)?'
+                        r'(' + OTP_TIME + r'|Дскв\S*|DNF|DNS|DSQ)\s+(?:(\d+)\s+)?(?:(' + OTP_TIME + r'|Дскв\S*)\s+)?'
+                        r'(?:(\d+)\s+)?([МЖ][A-ZА-Я\d]+)(?:\s+(\d+))?\s*$')
+
+
+def is_otime_pdf(text: str) -> bool:
+    return bool(OTP_HEAD_RE.search(text)) and 'Времягонки' in text.replace(' ', '')
+
+
+def parse_otime_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Группы — дистанция, мужчины и женщины отдельно (как у таблицы O-Time); место — среди мужчин / женщин."""
+    lines = [' '.join(x.split()) for x in text.splitlines()]
+    title = '. '.join(x for x in (next((x for x in lines if re.search(r'соревнован', x, re.I)), ''),
+                                  next((x for x in lines if re.match(r'\d{1,2} [а-яё]+ \d{4}', x)), '')) if x)
+    groups: Dict[Tuple[str, str], List[OrderedDict]] = OrderedDict()
+    dist, seen = '', set()
+    for ln in lines:
+        dm = OTP_DIST_RE.search(ln)
+        if dm:
+            dist = dm.group(1)
+            continue
+        m = OTP_ROW_RE.match(ln)
+        if not m or (dist, m.group(2)) in seen:
+            continue
+        seen.add((dist, m.group(2)))
+        res = m.group(8) or m.group(6)
+        t = seconds(res.split(',')[0]) if res[:1].isdigit() else None
+        group = m.group(10)
+        r = OrderedDict([('name', m.group(3))])
+        if m.group(4):
+            r['year'] = int(m.group(4))
+        r['team'] = m.group(5)
+        r['bib'] = m.group(2)
+        if re.fullmatch(r'[МЖ]\d+', group):
+            r['group'] = group
+        r['status'] = 'OK' if t is not None else (status_of(res) or 'DSQ')
+        r['place'] = int(m.group(9)) if m.group(9) and t is not None else None
+        r['time'] = t
+        groups.setdefault((dist, group[0]), []).append(r)
+    if not groups:
+        raise Unsupported('O-Time (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('O-Time (PDF): нет времён на КП')
+    return title, [OrderedDict([('name', ('%s %s' % (OT_GENDER[g], d.replace('Дистанция ', ''))).strip()),
+                                ('controls', None), ('results', rows)]) for (d, g), rows in groups.items()]
+
+
+# --------------------------------------------------------------------------- #
+#  WinOrient -> Excel -> HTML: таблица результатов                               #
+# --------------------------------------------------------------------------- #
+
+EXH_COLS = {'фамилия,имя': 'name', 'коллектив': 'team', 'квал': 'rank', 'номер': 'bib', 'гр': 'year',
+            'результат': 'result', 'место': 'place'}
+EXH_GROUP_RE = re.compile(r'^([^,\d][^,]{0,30}),\s*\d+\s*КП\b', re.I)
+
+
+def is_excel_html(text: str) -> bool:
+    return bool(re.search(r'Excel\.Sheet', text[:3000])) and \
+        bool(re.search(r'>\s*Фамилия,\s*имя\s*<', text)) and not re.search(r'>\s*#\s*1\b', text)
+
+
+def parse_excel_html(text: str) -> Tuple[str, List[dict]]:
+    """Одна таблица: «Мужчины, 16 КП, 2.400 м», строка заголовков, участники. Только результаты."""
+    classes: List[dict] = []
+    head: List[str] = []
+    lead: List[str] = []
+    for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', text, re.S | re.I):
+        cells = [' '.join(cell_text(c).split()) for c in re.findall(r'<td\b[^>]*>(.*?)</td>', tr, re.S | re.I)]
+        line = ' '.join(c for c in cells if c)
+        if not line:
+            continue
+        gm = EXH_GROUP_RE.match(line)
+        if gm:
+            classes.append(OrderedDict([('name', gm.group(1).strip()), ('controls', None), ('results', [])]))
+            head = []
+            continue
+        cols = [EXH_COLS.get(c.lower().replace(' ', ''), '') for c in cells]
+        if 'name' in cols and 'result' in cols:
+            head = cols
+            continue
+        if not classes:
+            lead.append(line)
+            continue
+        f = {k: v for k, v in zip(head, cells) if k}
+        if not f.get('name') and not f.get('result'):
+            continue
+        r = OrderedDict([('name', f.get('name', ''))])
+        if re.fullmatch(r'\d{4}', f.get('year', '')):
+            r['year'] = int(f['year'])
+        for k in ('team', 'bib', 'rank'):
+            r[k] = f.get(k) if f.get(k) not in ('.', '-') else None
+        t = seconds(f.get('result', ''))
+        r['status'] = 'OK' if t is not None else (status_of(f.get('result', '')) or 'NR')
+        r['place'] = int(f['place']) if f.get('place', '').isdigit() and t is not None else None
+        r['time'] = t
+        classes[-1]['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('протокол из Excel (HTML): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('протокол из Excel (HTML): нет времён на КП')
+    return ' '.join(lead), classes
+
+
+# --------------------------------------------------------------------------- #
+#  PDF из Excel: эстафета, строка — этап («Новогодняя эстафета» 2016–2018)       #
+# --------------------------------------------------------------------------- #
+# Группа строкой («Ж14», «Ж14 3,2 км 4 КП»), заголовок «Место Ком Этап Имя ГР [Квал.] Команда Время Штраф
+# [Место] [Результат]», строка — участник: «1 111 1 Вахитова Анна 2004 1р СДЮСШОР 0:21:58 7 0:48:09» (место,
+# номер, этап; результат команды в конце). В протоколах 2016 года место, номер и результат команды — в
+# объединённых ячейках: в тексте PDF это отдельные строки («2 49 О-СЕСТРОРЕЦК-4 0:35:52»), и к команде (подряд
+# идущие этапы 1, 2 …) они привязываются по времени.
+
+SRP_HEAD_RE = re.compile(r'^\s*Место\s+(?:Номер|Ком|№)\s+Этап\s+(?:Фамилия\s+)?Имя\s+ГР\s', re.I)
+SRP_GROUP_RE = re.compile(r'^([МЖ]{1,2}\s?\d{2,3})(?:\s+\d+[.,]\d+\s*км.*)?$')
+SRP_NAME = r'[А-ЯЁA-Z][^\W\d_]*(?:[-.\s][^\W\d_]+)*'
+SRP_ROW_RE = re.compile(r'^(?:-\s+)?((?:\d{1,3}\s+){0,2}[1-9])\s+(?:(' + SRP_NAME + r')\s+(\d{4})|(' + SRP_NAME.replace(')*', ')') + r'))\s+'
+                        r'(?:(МСМК|ЗМС|[кК][мМ][сС]|[мМ][сС]|б/р|[123][юр]?)\s+)?'
+                        r'(.*?)\s*(\d:\d{2}:\d{2}|\b(?:DNS|DNF|DSQ|MP)\b)((?:\s+\S+)*)$')
+SRP_TEAM_RE = re.compile(r'^(?:\d{1,2}\s+)?(\d{1,3})\s+(?:(\S.*?)\s*)?(\d:\d{2}:\d{2})$')
+
+
+def is_stage_relay_pdf(text: str) -> bool:
+    return any(SRP_HEAD_RE.match(x) for x in text.splitlines())
+
+
+def parse_stage_relay_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Эстафета, строка — этап. Время команды — из колонки «Результат», а если её при строке нет — сумма
+    этапов; в некоторых протоколах к ней прибавлена минута за каждый штраф (что из двух — видно по
+    результатам команд в тексте). Места — по времени команды; команда без одного из этапов — без места."""
+    lines = [' '.join(x.replace('\xa0', ' ').split()) for x in text.splitlines()]
+    title = '. '.join(x.strip(' "') for x in (
+        next((x for x in lines if re.search(r'эстафет', x, re.I)), ''),
+        next((x for x in lines if re.match(r'\d{1,2} [а-яё]+ \d{4}', x)), '')) if x)
+    classes: List[dict] = []
+    teams: List[dict] = []                  # {cls, legs, fines, total}
+    cls, cand, found, seen, dsq = None, '', {}, Counter(), 0
+    for ln in lines:
+        gm = SRP_GROUP_RE.match(ln)
+        if gm:
+            cand = gm.group(1).replace(' ', '')
+            continue
+        if SRP_HEAD_RE.match(ln):
+            if cand:
+                cls = next((c for c in classes if c['name'] == cand), None)
+                if cls is None:
+                    cls = OrderedDict([('name', cand), ('controls', None), ('results', [])])
+                    classes.append(cls)
+            cand = ''
+            continue
+        m = SRP_ROW_RE.match(ln)
+        if cls is None or not m:
+            tm = SRP_TEAM_RE.match(ln)
+            if tm:                              # строка команды: номер, название, результат
+                found[seconds(tm.group(3))] = (tm.group(1), ' '.join((tm.group(2) or '').split()))
+            seen.update(seconds(x) for x in re.findall(r'\d:\d{2}:\d{2}', ln))
+            dsq += bool(re.fullmatch(r'(?:-\s+)?\d{1,3}(?:\s+.*)?\s+DSQ', ln))
+            continue
+        nums, tail = m.group(1).split(), m.group(8).split()
+        t = seconds(m.group(7)) if ':' in m.group(7) else None
+        r = OrderedDict([('name', m.group(2) or m.group(4))])
+        if m.group(3):
+            r['year'] = int(m.group(3))
+        r['team'] = m.group(6)
+        r['bib'] = nums[-2] if len(nums) > 1 else None
+        r['rank'] = m.group(5)
+        r['status'] = 'OK' if t is not None else m.group(7)
+        r['place'] = None
+        r['time'] = t
+        r['leg'] = int(nums[-1])
+        cls['results'].append(r)
+        # этап продолжает последнюю команду группы без этого этапа (бывает 1, 1, 2, 2 — равный результат)
+        team = next((t for t in reversed(teams[-2:]) if t['cls'] is cls and t['legs'][-1]['leg'] == r['leg'] - 1), None)
+        if r['leg'] == 1 or team is None:
+            team = {'cls': cls, 'legs': [], 'fines': [], 'total': None}
+            teams.append(team)
+        team['legs'].append(r)
+        team['fines'].append(60 * int(tail[0]) if tail and tail[0].isdigit() else 0)
+        if tail and re.fullmatch(r'\d:\d{2}:\d{2}', tail[-1]):
+            team['total'] = seconds(tail[-1])
+        elif tail and tail[-1] in ('DSQ', 'DNF', 'MP') and t is not None:
+            r['status'] = tail[-1]              # снята команда
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('эстафета (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('эстафета (PDF): нет времён на КП')
+    size = {id(c): max(r['leg'] for r in c['results']) for c in classes}
+    full = [t for t in teams if [r['leg'] for r in t['legs']] == list(range(1, size[id(t['cls'])] + 1))
+            and all(r['status'] == 'OK' for r in t['legs'])]
+    clean = {id(t): sum(r['time'] for r in t['legs']) for t in full}
+    fined = sum(seen[clean[id(t)] + sum(t['fines'])] > 0 for t in full) > sum(seen[clean[id(t)]] > 0 for t in full)
+    # «55 DSQ» отдельной строкой: какая это команда, видно по тому, что её времени среди результатов нет
+    out = [t for t in full if t['total'] is None and not seen[clean[id(t)] + (sum(t['fines']) if fined else 0)]]
+    if out and len(out) <= dsq:
+        for t in out:
+            for r in t['legs']:
+                r['status'] = 'DSQ'
+        full = [t for t in full if t['legs'][0]['status'] == 'OK']
+        clean = {id(t): clean[id(t)] for t in full}
+    for t in teams:
+        acc = 0
+        for r, fine in zip(t['legs'], t['fines']):      # время команды после этапа
+            acc = acc + r['time'] + (fine if fined else 0) if acc is not None and r['status'] == 'OK' else None
+            r['team_time'] = acc
+        if id(t) not in clean:
+            continue
+        t['time'] = t['legs'][-1]['team_time'] = t['total'] or acc
+        bib, name = found.get(t['time'], ('', ''))
+        for r in t['legs'] if list(t2.get('time') for t2 in full).count(t['time']) == 1 else ():
+            r['bib'] = r['bib'] or bib
+            r['team'] = r['team'] or name
+    for c in classes:
+        done = sorted((t for t in full if t['cls'] is c), key=lambda t: t['time'])
+        for i, t in enumerate(done):
+            t['legs'][-1]['team_place'] = done[i - 1]['legs'][-1]['team_place'] \
+                if i and done[i - 1]['time'] == t['time'] else i + 1
+    return title, classes
+
+
+# --------------------------------------------------------------------------- #
 #  PDF: официальный протокол эстафеты (o-site 2016: *_rezCH.pdf, *_rezPERV.pdf) #
 # --------------------------------------------------------------------------- #
 # «Эстафета ‐ 3 чел.», группа строкой заглавными («ЖЕНЩИНЫ», «Ж 90»), заголовок «№ Фамилия, имя
@@ -3239,7 +3605,7 @@ def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
     return OrderedDict([('name', gname), ('controls', None), ('results', out)])
 
 
-PARSERS = {'Reskeep': ('reskeep', lambda t: parse_reskeep(t)), 'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
+PARSERS = {'Reskeep': ('reskeep', lambda t: parse_reskeep(t)), 'O-Time': ('otime', lambda t: parse_otime(t)), 'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
            'SportOrg': ('sportorg', parse_sportorg), 'sportident.online': ('sportident', parse_sportident)}
 
 
@@ -3353,6 +3719,12 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
             title, classes = parse_excel_pdf(text)
             return 'excel-pdf', 'протокол из Excel', title, classes
         plain = pdf_plain(data)
+        if is_otime_pdf(plain):
+            title, classes = parse_otime_pdf(plain)
+            return 'otime-pdf', 'O-Time', title, classes
+        if is_stage_relay_pdf(plain):
+            title, classes = parse_stage_relay_pdf(plain)
+            return 'stage-relay-pdf', 'протокол эстафеты (Excel)', title, classes
         if is_official_pdf(plain):
             title, classes = parse_official_pdf(plain)
             return 'official-pdf', 'официальный протокол (Word)', title, classes
@@ -3370,6 +3742,8 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         key, soft, parser = 'rogaine-table', 'программа результатов рогейна', parse_rogaine_table
     elif is_printout(text):
         key, soft, parser = 'printout', soft or 'распечатки', parse_printout
+    elif parser is None and is_excel_html(text):
+        key, soft, parser = 'excel-html', 'WinOrient (Excel)', parse_excel_html
     elif parser is None and is_pre_results(text):
         key, soft, parser = 'pre-results', 'протокол текстом', parse_pre_results
     elif parser is None and is_sfr_text(text_lines(text)):
@@ -3954,6 +4328,13 @@ def from_archive(st: dict) -> bool:
     return bool(ARCHIVE_RE.search(st.get('source') or '')) or '.unpacked/' in (st.get('local') or '')
 
 
+def kids_pair(rows: List[dict]) -> bool:
+    """Два протокола результатов с одного сайта, «16156.pdf» и «16156k.pdf»: взрослые и дети (O-Time, markir) —
+    разные забеги одного дня."""
+    stems = sorted((os.path.splitext(r.get('local') or '')[0] for r in rows), key=len)
+    return len(stems) == 2 and bool(stems[0]) and stems[1].lower() == stems[0].lower() + 'k'
+
+
 def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, child_files: Dict[str, str],
                  log: List[str], collect: Optional[list] = None, keep_invalid: bool = False) -> Tuple[list, List[Item]]:
     """Автоматический режим для секции f записи: (новый список стартов, строки отчёта).
@@ -3982,6 +4363,9 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
             # счёт, иначе из-за неё (без даты) вся секция уходила в ручной режим
             items.append(Item('online', '', 'не в счёт', rows=[row]))
             continue
+        if f == 'res' and row.get('kind') == 'other' and not row.get('local') and any(
+                x.get('local') for x in links(rec, f)):
+            continue                        # страница без протокола (фото, видео) рядом с протоколами — не в счёт
         rows.append(row)
     # старты-кандидаты: (дата, старт) -> строки
     groups: Dict[Tuple[Optional[str], Optional[str]], List[Tuple[dict, str]]] = OrderedDict()
@@ -4047,7 +4431,7 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
         elif len(og) == len(lst) and len({x[0].get('day') for x in og}) == len(og):
             for x in og:
                 plan[(d, 'день %s' % x[0]['day'])] = x
-        elif f == 'split' and not og and len(sites) == 1:
+        elif not og and len(sites) == 1 and (f == 'split' or kids_pair([x[0] for x in lst])):
             # несколько файлов сплитов с одного сайта в один день — разные забеги (дети,
             # лабиринт, ветераны…); название забега — имя файла. Если у файлов окажутся
             # одни и те же участники (два варианта одного протокола) — вручную (same_people)
@@ -4869,7 +5253,7 @@ def save_fails(P: Paths) -> None:
 CACHE_FILE = 'convert-cache.json'        # там же: отпечатки записей и sha256 файлов между запусками
 
 
-RULES_VERSION = 2       # правила автоматики (auto_section: выбор файлов, даты, дубли): при смене — все записи заново
+RULES_VERSION = 3       # правила автоматики (auto_section: выбор файлов, даты, дубли): при смене — все записи заново
 
 
 def code_key() -> str:

@@ -2714,6 +2714,8 @@ let events2022 = [
         fmt: '6, 4 вело, 3',
         o_time: 22477,
         res: 'https://reg.o-time.ru/result/22477.htm',
+        starters: 31,
+        finishers: 31,
         start: 'HARD'
     },
     {
@@ -2945,6 +2947,9 @@ let events2022 = [
         name: 'HARD-Rogaine | Night',
         o_time: 22478,
         res: 'https://reg.o-time.ru/result/22478.html',
+        split: 'https://reg.o-time.ru/result/22478.html?s_splits=1',
+        starters: 43,
+        finishers: 43,
         place: 'Лемболово',
         type: 'ROGAINE',
         link: 'https://vk.com/hardrogaine',

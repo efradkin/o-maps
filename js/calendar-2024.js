@@ -1509,6 +1509,8 @@ let events2024 = [
         fmt: '6, 5 вело, 3',
         o_time: 24343,
         res: 'https://vk.com/wall-163764238_11599',
+        starters: 122,
+        finishers: 122,
         start: 'HARD',
         o_site: '240601hr',
         o_gps: 19630,

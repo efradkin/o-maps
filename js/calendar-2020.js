@@ -1132,6 +1132,8 @@ let events2020 = [
         type: 'ROGAINE',
         o_time: 20122,
         split: 'https://reg.o-time.ru/result/20122.htm',
+        starters: 48,
+        finishers: 48,
         start: 'ROGAINE_110'
     },
     {
@@ -1200,6 +1202,8 @@ let events2020 = [
         type: 'ROGAINE',
         o_time: 20126,
         split: 'https://reg.o-time.ru/result/20126.htm',
+        starters: 85,
+        finishers: 85,
         start: 'ROGAINE_110'
     },
     {

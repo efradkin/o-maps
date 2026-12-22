@@ -1523,6 +1523,8 @@ let events2019 = [
         o_time: 19175,
         res: 'https://reg.o-time.ru/result/19175.htm',
         split: 'https://reg.o-time.ru/result/19175s.htm',
+        starters: 78,
+        finishers: 74,
         reskeep: 185,
         start: 'SPRINT_TOUR',
         map: 'vvedenskaya_2019'
@@ -1535,6 +1537,8 @@ let events2019 = [
         o_time: 19176,
         res: 'https://reg.o-time.ru/result/19176.htm',
         split: 'https://reg.o-time.ru/result/19176s.htm',
+        starters: 66,
+        finishers: 62,
         reskeep: 186,
         start: 'SPRINT_TOUR'
     },
@@ -1542,7 +1546,7 @@ let events2019 = [
         id: 'SPB_20190811_1',
         date: '2019-08-11',
         place: 'Петроградка',
-        starters: 66,
+        starters: 68,
         finishers: 61,
         name: 'Sprint Camp 2019. 2 день',
         o_time: 19177,

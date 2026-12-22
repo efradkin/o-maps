@@ -193,6 +193,8 @@ let events2023 = [
         type: 'SKI',
         o_time: 23170,
         res: 'https://o-site.spb.ru/_races/230128/230128_res.pdf',
+        starters: 172,
+        finishers: 171,
         strava: 8464270393,
         o_site: '230128',
         bulletin: 'http://markir.spb.ru/info2023.pdf',

@@ -415,6 +415,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 117,
+        finishers: 117,
         o_time: 15023,
         map: 'kronshtadt_sobor_2014',
         maps: './original_maps/starts/st/kronshtadt_2015_04_08_st_omaps.gif'
@@ -461,6 +463,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 160,
+        finishers: 160,
         o_time: 15024,
         map: 'vyborgskaya_2015'
     },
@@ -520,6 +524,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_time: 15025,
         split: 'https://reg.o-time.ru/result/15025s.htm',
+        starters: 145,
+        finishers: 135,
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf'
     },
@@ -674,6 +680,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_time: 15026,
         split: 'https://reg.o-time.ru/result/15026s.htm',
+        starters: 151,
+        finishers: 146,
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
         map: 'sosnovka_mototrek_2015'
@@ -750,6 +758,8 @@ let events2015 = [
         map: 'manezh_alekseeva_2015',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 171,
+        finishers: 171,
         o_time: 15027
     },
     {
@@ -891,7 +901,9 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_215741529',
         o_time: 15028,
         o_site: '150408',
-        bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 166,
+        finishers: 166
     },
     {
         id: 'SPB_20150521_2',
@@ -973,6 +985,8 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_216010954',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 125,
+        finishers: 125,
         o_time: 15029
     },
     {
@@ -1087,6 +1101,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 126,
+        finishers: 126,
         o_time: 15030,
         map: 'novoorlovsky_2015'
     },
@@ -1506,6 +1522,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 128,
+        finishers: 128,
         o_time: 15031,
         map: 'lomonosovskaya_2015'
     },
@@ -1588,6 +1606,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 141,
+        finishers: 141,
         o_time: 15032,
         map: 'udelnaya_2015'
     },
@@ -1651,6 +1671,8 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_220682762',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 145,
+        finishers: 145,
         o_time: 15033
     },
     {
@@ -1753,6 +1775,8 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_220935768',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 142,
+        finishers: 142,
         o_time: 15034,
         map: 'ozerki_2013',
         maps: './original_maps/starts/other/ozerki_st_2015_09_23_omaps.webp'
@@ -1975,6 +1999,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 59,
+        finishers: 59,
         o_time: 15035,
         map: 'pokrovsky_island_2014'
     },
@@ -2049,6 +2075,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 74,
+        finishers: 74,
         o_time: 15036
     },
     {
@@ -2274,6 +2302,8 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
+        starters: 79,
+        finishers: 79,
         o_time: 15037
     },
     {

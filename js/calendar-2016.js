@@ -211,6 +211,8 @@ let events2016 = [
         place: 'Гарболово',
         o_time: 16156,
         res: ['https://reg.o-time.ru/result/16156.pdf', 'https://reg.o-time.ru/result/16156k.pdf'],
+        starters: 259,
+        finishers: 253,
         type: 'SKI',
         o_site: '160223'
     },
@@ -450,6 +452,8 @@ let events2016 = [
         map: '5_uglov_2015',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 194,
+        finishers: 194,
         photo: 'https://vk.ru/album-92124592_230362297',
         o_time: 16067,
         maps: './original_maps/starts/other/rubinshteina_2016_04_09_omaps.webp'
@@ -483,6 +487,8 @@ let events2016 = [
         photo: 'https://vk.ru/album-92124592_230604141',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 211,
+        finishers: 211,
         o_time: 16068,
         map: 'kronshtadt_sobor_2014',
         maps: './original_maps/starts/st/kronshtadt_2016_04_13_st_omaps.webp'
@@ -585,6 +591,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 180,
+        finishers: 180,
         o_time: 16069
     },
     {
@@ -677,6 +685,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 146,
+        finishers: 146,
         o_time: 16070
     },
     {
@@ -891,6 +901,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 184,
+        finishers: 184,
         o_time: 16072
     },
     {
@@ -1007,6 +1019,8 @@ let events2016 = [
         date: '2016-05-25',
         name: 'Sprint Tour SPb 2016, 7 этап',
         place: 'Нарвская',
+        starters: 123,
+        finishers: 123,
         start: 'SPRINT_TOUR',
         map: 'narvskaya_2016',
         o_time: 16073
@@ -1119,6 +1133,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 136,
+        finishers: 136,
         o_time: 16074,
         map: 'piskarevsky_2012'
     },
@@ -1177,6 +1193,8 @@ let events2016 = [
         map: 'school_332_2013',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 106,
+        finishers: 106,
         o_time: 16075
     },
     {
@@ -1562,6 +1580,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 174,
+        finishers: 174,
         o_time: 16076,
         map: 'udelnaya_2015'
     },
@@ -1610,6 +1630,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 168,
+        finishers: 168,
         o_time: 16077
     },
     {
@@ -1648,6 +1670,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 147,
+        finishers: 147,
         o_time: 16078
     },
     {
@@ -1716,6 +1740,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 153,
+        finishers: 153,
         o_time: 16079,
         map: 'serebrjany_prud_2016'
     },
@@ -1798,6 +1824,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 81,
+        finishers: 81,
         o_time: 16080,
         map: 'petrogradskaya_2016'
     },
@@ -1848,6 +1876,8 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
+        starters: 97,
+        finishers: 97,
         o_time: 16071,
         map: 'ozerki_2013'
     },
@@ -2494,6 +2524,8 @@ let events2016 = [
         o_time: 16161,
         type: 'SKI',
         res: ['http://markir.spb.ru/results/2017.pdf', 'http://markir.spb.ru/results/2017k.pdf'],
+        starters: 236,
+        finishers: 236,
         o_site: '161225',
         bulletin: 'http://markir.spb.ru/Info2017_2.html',
         map: 'sertolovo_2016'

@@ -587,6 +587,8 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
+        starters: 204,
+        finishers: 204,
         o_time: 17081
     },
     {
@@ -658,7 +660,9 @@ let events2017 = [
         map: 'politekhnicheskaya_2015',
         start: 'SPRINT_TOUR',
         o_time: 17082,
-        split: 'https://reg.o-time.ru/result/17082s.htm'
+        split: 'https://reg.o-time.ru/result/17082s.htm',
+        starters: 166,
+        finishers: 157
     },
     {
         id: 'SPB_20170420_1',
@@ -722,7 +726,9 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         map: 'serebrjany_prud_2018',
         o_time: 17083,
-        split: 'https://reg.o-time.ru/result/17083s.htm'
+        split: 'https://reg.o-time.ru/result/17083s.htm',
+        starters: 235,
+        finishers: 222
     },
     {
         id: 'SPB_20170427_1',
@@ -969,6 +975,8 @@ let events2017 = [
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17084,
         split: 'https://reg.o-time.ru/result/17084s.htm',
+        starters: 109,
+        finishers: 103,
         map: 'vyborgsky_ddjut_2017'
     },
     {
@@ -1056,7 +1064,9 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         map: 'berezovy_sad_2016',
         o_time: 17085,
-        split: 'https://reg.o-time.ru/result/17085s.htm'
+        split: 'https://reg.o-time.ru/result/17085s.htm',
+        starters: 125,
+        finishers: 124
     },
     {
         id: 'SPB_20170518_1',
@@ -1186,6 +1196,8 @@ let events2017 = [
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17086,
         split: 'https://reg.o-time.ru/result/17086s.htm',
+        starters: 115,
+        finishers: 113,
         map: 'elagin_2017'
     },
     {
@@ -1332,7 +1344,9 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         map: 'bumazhnaya_2015',
         o_time: 17087,
-        split: 'https://reg.o-time.ru/result/17087s.htm'
+        split: 'https://reg.o-time.ru/result/17087s.htm',
+        starters: 87,
+        finishers: 83
     },
     {
         id: 'SPB_20170601_1',
@@ -1825,7 +1839,9 @@ let events2017 = [
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17088,
-        split: 'https://reg.o-time.ru/result/17088s.htm'
+        split: 'https://reg.o-time.ru/result/17088s.htm',
+        starters: 111,
+        finishers: 105
     },
     {
         id: 'SPB_20170907_1',
@@ -1908,6 +1924,8 @@ let events2017 = [
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17089,
         split: 'https://reg.o-time.ru/result/17089s.htm',
+        starters: 115,
+        finishers: 106,
         map: 'politekh_2022'
     },
     {
@@ -1982,7 +2000,9 @@ let events2017 = [
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17090,
-        split: 'https://reg.o-time.ru/result/17090s.htm'
+        split: 'https://reg.o-time.ru/result/17090s.htm',
+        starters: 116,
+        finishers: 107
     },
     {
         id: 'SPB_20170921_1',
@@ -2213,7 +2233,9 @@ let events2017 = [
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17091,
-        split: 'https://reg.o-time.ru/result/17091s.htm'
+        split: 'https://reg.o-time.ru/result/17091s.htm',
+        starters: 40,
+        finishers: 36
     },
     {
         id: 'SPB_20171001_1',
@@ -2401,7 +2423,9 @@ let events2017 = [
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
         o_time: 17092,
-        split: 'https://reg.o-time.ru/result/17092s.htm'
+        split: 'https://reg.o-time.ru/result/17092s.htm',
+        starters: 77,
+        finishers: 73
     },
     {
         id: 'SPB_20171015_1',
@@ -2804,6 +2828,8 @@ let events2017 = [
         type: 'SKI',
         o_reg: 825,
         res: ['http://reg.o-time.ru/result/17173.pdf', 'http://reg.o-time.ru/result/17173k.pdf'],
+        starters: 258,
+        finishers: 257,
         o_site: '171230',
         map: 'sertolovo_2016'
     },

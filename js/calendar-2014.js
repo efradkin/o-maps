@@ -820,6 +820,8 @@ let events2014 = [
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#190',
         o_time: 140528,
         split: 'https://reg.o-time.ru/result/140528s.htm',
+        starters: 72,
+        finishers: 61,
         map: 'esenina_2014'
     },
     {
@@ -872,6 +874,8 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 7 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
+        starters: 106,
+        finishers: 106,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#192',
         o_time: 140604
     },
@@ -1331,6 +1335,8 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 8 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
+        starters: 92,
+        finishers: 92,
         o_time: 140910
     },
     {
@@ -1384,6 +1390,8 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 9 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
+        starters: 115,
+        finishers: 115,
         o_time: 140917
     },
     {
@@ -1456,6 +1464,8 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 10 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
+        starters: 81,
+        finishers: 81,
         o_time: 140924
     },
     {
@@ -1594,6 +1604,8 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 11 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
+        starters: 82,
+        finishers: 82,
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#201',
         o_time: 140927,
         map: 'kolomensky_island_2023'
@@ -1685,6 +1697,8 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 12 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
+        starters: 64,
+        finishers: 64,
         o_time: 141011
     },
     {

@@ -15,6 +15,13 @@ sync_results.py — ссылки на результаты и сплиты в з
 2. Ищет новые ссылки на результаты и сплиты:
      osite    страница о-сайта race.php?id=<o_site>;
      link     страницы соревнований из поля link;
+     otime    страница старта reg.o-time.ru/race/<N> по полю o_time (только
+              ориентирование: calendar-ski.js и записи с type SK_RACE, RUN не
+              берутся). Протоколы с неё (/result/N.htm, Ns.htm, N.pdf …) пишутся в
+              res и split, если там ещё нет протокола с другого сайта. Нет у записи
+              протокола результатов — берётся таблица результатов со страницы: все
+              дистанции складываются в один файл (только локальная копия, в res
+              адрес не пишется: ссылка строится сайтом по полю o_time);
      reskeep  файл протокола reskeep.ru по номерам из поля reskeep (только
               локальная копия: в split адрес не пишется, ссылка на Reskeep и так
               строится сайтом по полю reskeep).
@@ -275,7 +282,7 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   --root DIR        корень сайта, от него пишутся локальные пути
                     (по умолчанию — каталог над --src)
   --store DIR       хранилище относительно --root (по умолчанию external/results)
-  --only LIST       только эти источники: res,osite,link,reskeep,orgeo
+  --only LIST       только эти источники: res,osite,link,otime,reskeep,orgeo
   --skip LIST       пропустить источники (res — существующие ссылки записи)
   -n, --dry-run     не менять calendar-*.js; файлы при этом скачиваются, индекс
                     обновляется (это кэш), так что следующий запуск будет быстрым
@@ -316,9 +323,10 @@ https://site/starts/x-2025/results.html), или год записи стоит 
 Этапы (номер и число загрузок печатаются: «Этап 2/3: страницы — загрузить 120»,
 внутри этапа — полоса с «прошло / осталось»):
   1. ссылки записей — файлы из res, split и reskeep;
-  2. страницы — о-сайт (o_site) и страницы из link;
+  2. страницы — о-сайт (o_site), страницы из link и O-Time (o_time);
   3. найденные файлы — ссылки, найденные на этих страницах;
-  4–5. с --hubs — страницы-списки из res и файлы с них.
+  4–5. с --hubs — страницы-списки из res и файлы с них;
+  потом orgeo и последним — таблицы O-Time (записям без протокола результатов).
 Общего прогноза нет: сколько файлов качать на этапе 3, становится известно
 только после этапа 2. Затем — отчёт: что изменится в записях и что проверить.
 
@@ -386,7 +394,7 @@ import fill_bulletins as FB     # noqa: E402  запись calendar-*.js, node -
 import sync_calendar as SC      # noqa: E402  разбор и правка записей календаря
 
 SFR_JS_CLF = 7                  # с этой версии читаются SFR event centre (таблица в JS) и сжатый SportOrg
-CLF_VERSION = 9                 # версия правил классификации: при смене файлы хранилища пересматриваются
+CLF_VERSION = 10                # версия правил классификации: при смене файлы хранилища пересматриваются
 # Какие файлы затронула смена версии: множество форматов (fmt в описи) или условие на запись описи;
 # остальные файлы при пересмотре не разбираются заново, им только ставится новая версия (пересмотр
 # всего хранилища — около часа). Версии, которой здесь нет, касается всё хранилище.
@@ -394,10 +402,12 @@ CLF_CHANGES = {
     8: {'sportorg-html'},       # стартовый протокол SportOrg (результатов нет) — «не протокол»
     # «Время Штраф Результат» (Сосновый Бор 2026): время + штраф = результат — не сплиты
     9: lambda e: e.get('kind') == 'split' and 'складываются в результат' in str(e.get('why') or ''),
+    # SportOrg: пустой "results" бывает и в скрипте страницы с результатами — это не стартовый протокол
+    10: lambda e: e.get('fmt') == 'sportorg-html' and e.get('kind') in ('other', 'online'),
 }
 F_RES, F_SPLIT = 'res', 'split'
 MANUAL = 'manual'               # подкаталог хранилища для файлов, скачанных вручную
-SOURCES = ['res', 'osite', 'link', 'reskeep', 'orgeo']
+SOURCES = ['res', 'osite', 'link', 'otime', 'reskeep', 'orgeo']
 FRESH_DEFAULT = 45
 SERIES_DAYS = SC.SERIES_DAYS    # серия длиннее — файл без указаний никому не пишется
 OSITE_RACE = 'https://o-site.spb.ru/race.php?id='
@@ -759,6 +769,98 @@ def rk_event(net, url):
     return Resp(url, status=200, data=out.encode('utf-8'), final=url, charset='utf-8')
 
 
+# reg.o-time.ru: страница старта /race/N (N — поле o_time). На ней бывают ссылки на протоколы
+# (/result/N….htm, .pdf — в списке «Официальные протоколы» и кнопками) и таблица результатов из базы
+# O-Time: одна дистанция на страницу, остальные — в списке «Дистанция» (race.php?…&dist=…). Файлы
+# пишутся в res/split записи, как файлы о-сайта. Таблица — запасные результаты, когда протокола
+# результатов у записи нет: все дистанции складываются в один HTML (meta generator reg.o-time.ru,
+# строки таблиц как есть, без кнопок); по нему — вид и разбор (convert_results.py, parse_otime).
+OT_RACE = 'https://reg.o-time.ru/race/%d'
+OT_RACE_RE = re.compile(r'^https?://(?:www\.)?reg\.o-time\.ru/race/(\d+)/?$', re.I)
+OT_FILE_RE = re.compile(r'^https?://(?:www\.)?reg\.o-time\.ru/result/', re.I)
+OT_VERSION = 1          # смена — таблицы O-Time скачиваются заново
+OT_EXT = {'htm', 'html', 'pdf', 'xls', 'xlsx', 'doc', 'docx', 'rtf', 'zip', 'rar'}
+OT_NOT_FOOT = ('SK_RACE', 'RUN')            # гонки, а не ориентирование: протоколы не собираются
+OT_ROW_RE = re.compile(r'<div class="results[12]"[^>]*>(.*?)<div class="mmm"', re.S)
+OT_TOTAL_RE = re.compile(r'Всего финишеров\s*<b>\s*(\d+)', re.I)
+
+
+def ot_files(text, base):
+    """Протоколы со страницы старта O-Time: [dict(url, label, hint)]. Имя файла начинается с номера
+    старта: N.htm — результаты, Ns.htm — сплиты, Nk.pdf — детские группы, Ni.htm — распечатки чипов
+    (не протокол, пропускаются), N.jpg — контрольная карта."""
+    m = OT_RACE_RE.match(base)
+    out, seen = [], set()
+    for tag, href, label in re.findall(
+            r"""<(a|option)\b[^>]*?\b(?:href|value)\s*=\s*["']([^"']*/result/[^"']+)["'][^>]*>(.*?)</\1>""", text, re.S | re.I):
+        url = urllib.parse.urljoin(base, html.unescape(href).strip()).split('#')[0]
+        name = posixpath.basename(urllib.parse.urlsplit(url).path)
+        stem, ext = posixpath.splitext(name)
+        if not OT_FILE_RE.match(url) or ext[1:].lower() not in OT_EXT or (m and not stem.startswith(m.group(1))):
+            continue
+        tail = re.sub(r'^\d+', '', stem).lower()
+        if tail == 'i' or ukey(url) in seen:
+            continue
+        label = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', label)).split())
+        seen.add(ukey(url))
+        out.append(dict(url=url.replace(' ', '%20'), label=label[:120] or name,
+                        hint='split' if tail == 's' or says_split(label, url) else 'res'))
+    return out
+
+
+def ot_event(net, url):
+    """Таблица результатов старта O-Time (все дистанции) одним HTML -> Resp. Таблицы нет — страница как
+    есть. Не скачалась хоть одна дистанция — ошибка (неполный протокол не сохраняется)."""
+    r = net.get(url)
+    if not r.ok:
+        return r
+    text = decode(r.data, r.charset)
+    if not OT_ROW_RE.search(text):
+        return r
+    m = re.search(r'<select[^>]*\bname="dist".*?</select>', text, re.S | re.I)
+    dists = [(html.unescape(v).split('#')[0], bool(sel), ' '.join(html.unescape(name).split()))
+             for v, sel, name in re.findall(r'<option value="([^"]*)"\s*(selected)?\s*>([^<]*)</option>',
+                                            m.group(0) if m else '', re.I)]
+    dists = [d for d in dists if d[2]]
+    if not any(sel for _, sel, _ in dists):
+        dists = [(u, i == 0, n) for i, (u, _, n) in enumerate(dists)] or [(url, True, '')]
+    parts, count = [], 0
+    for u, sel, name in dists:
+        page = text
+        if not sel:
+            q = net.get(urllib.parse.urljoin(url, u))
+            if not q.ok:
+                return Resp(url, status=q.status, error='O-Time, дистанция «%s»: %s' % (name, q.error or 'HTTP %s' % q.status))
+            page = decode(q.data, q.charset)
+        rows = OT_ROW_RE.findall(page)
+        count += len(rows)
+        parts.append('<div class="ot-dist" data-name="%s">\n%s\n</div>' % (
+            html.escape(name, quote=True), '\n'.join('<div class="results">%s</div>' % ' '.join(x.split()) for x in rows)))
+    tm = re.search(r'<div class="logonameback3mobile">(.*?)</div>', text, re.S)
+    title = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', tm.group(1) if tm else '')).split()) or 'O-Time'
+    dm = D_NUM.search(title)
+    total = OT_TOTAL_RE.search(text)
+    out = ('<!DOCTYPE html>\n<html><head><meta charset="utf-8">\n<meta name="generator" content="reg.o-time.ru">\n'
+           '<meta name="date" content="%s">\n<meta name="finishers" content="%s">\n<title>%s</title></head><body>\n'
+           '<!-- %s, дистанций %d, строк %d -->\n%s\n</body></html>\n') % (
+        '%s-%02d-%02d' % (dm.group(3), int(dm.group(2)), int(dm.group(1))) if dm else '',
+        total.group(1) if total else '', html.escape(title), url, len(dists), count, '\n'.join(parts))
+    return Resp(url, status=200, data=out.encode('utf-8'), final=url, charset='utf-8')
+
+
+def ot_verdict(text):
+    """Вид HTML, собранного ot_event: всегда результаты (отсечек в базе O-Time нет)."""
+    if not re.search(r'<meta name="generator" content="reg\.o-time\.ru">', text[:400]):
+        return None
+    n = text.count('<div class="results">')
+    m = re.search(r'<meta name="finishers" content="(\d+)">', text)
+    tm = re.search(r'<title>(.*?)</title>', text, re.S)
+    dm = re.search(r'<meta name="date" content="(\d{4}-\d{2}-\d{2})">', text)
+    return verdict('res', 'otime-html', 'high', 'O-Time (база): результатов %d%s' % (
+        n, ', а на странице «Всего финишеров %s»' % m.group(1) if m and int(m.group(1)) != n else ''), n=n,
+        title=html.unescape(tm.group(1)).strip()[:160] if tm else '', dates=[dm.group(1)] if dm else [])
+
+
 def clf_affects(e):
     """Затрагивают ли правила новее версии файла (e['clf']) его формат (CLF_CHANGES)."""
     try:
@@ -807,7 +909,9 @@ class Net:
     DOWN_AFTER = 2          # столько сбоев связи подряд — сайт до конца запуска считается лежащим
     # sportident.online часто рвёт соединение, но тут же отвечает снова: два сбоя подряд для него —
     # не повод пропускать сайт до конца запуска (20.12.2026 так пропущено 124 ссылки)
-    DOWN_AFTER_HOST = {'sportident.online': 8}
+    # (reg.o-time.ru рвёт частые запросы — ему ещё и пауза не меньше DELAY_HOST)
+    DOWN_AFTER_HOST = {'sportident.online': 8, 'reg.o-time.ru': 8}
+    DELAY_HOST = {'reg.o-time.ru': 1.2}
 
     def __init__(self, timeout=20, retries=2, delay=0.5, offline=False):
         self.timeout, self.retries, self.delay, self.offline = timeout, retries, delay, offline
@@ -832,7 +936,7 @@ class Net:
             pause = st['next'] - time.time()
             if pause > 0:
                 time.sleep(pause)
-            st['next'] = time.time() + self.delay
+            st['next'] = time.time() + max(self.delay, self.DELAY_HOST.get(host, 0))
 
     def _stat(self, host):
         return self.stats.setdefault(host, {'n': 0, 't': 0.0, 'fail': 0, 'skip': 0, 'row': 0})
@@ -1575,9 +1679,9 @@ def analyse(data, name='', charset='', depth=0):
                            dates=text_dates(' '.join(re.findall(r'<Date>([^<]+)</Date>', text)[:3])))
         return verdict('other', 'xml', 'medium', 'XML, но не список результатов IOF')
     if kind == 'html':
-        rk = rk_verdict(text)
-        if rk:
-            return rk
+        own = rk_verdict(text) or ot_verdict(text)
+        if own:
+            return own
         packed = sportorg_packed(text)
         if packed:
             return packed
@@ -1585,7 +1689,7 @@ def analyse(data, name='', charset='', depth=0):
             sp = len(re.findall(r'"splits"\s*:\s*\[\s*\{', text))
             n = len(re.findall(r'"bib"\s*:', text))
             tm = re.search(r'<title>(.*?)</title>', text, re.S | re.I)
-            if re.search(r'"results"\s*:\s*\[\s*\]', text):
+            if re.search(r'"results"\s*:\s*\[\s*\]', text) and not re.search(r'"results"\s*:\s*\[\s*\{', text):
                 # стартовый протокол (Start List, напр. reskeep id=892): участники есть, результатов нет
                 return verdict('other', 'sportorg-html', 'high', 'SportOrg: стартовый протокол, результатов нет',
                                n=n, title=' '.join(html.unescape(tm.group(1)).split())[:160] if tm else '')
@@ -1933,8 +2037,9 @@ class Job:
         self.labels = None       # ukey(адрес) -> подписи ссылки на прочитанных страницах
         self.reclassified = 0
         self.stage = 0
-        found = bool({'osite', 'link'} & set(sources))
-        self.stages = 1 + (2 if found else 0) + (2 if found and a.hubs else 0) + (2 if 'orgeo' in sources else 0)
+        found = bool({'osite', 'link', 'otime'} & set(sources))
+        self.stages = 1 + (2 if found else 0) + (2 if found and a.hubs else 0) + (2 if 'orgeo' in sources else 0) \
+            + (1 if 'otime' in sources else 0)
 
     def step(self, label, count, what='загрузить'):
         """Заголовок этапа в stderr: «Этап 2/3: страницы — загрузить 120»."""
@@ -2020,6 +2125,12 @@ class Job:
                 return True                              # раньше брался только загруженный файл (стартовый протокол)
             if days_since(e.get('checked')) >= RK_RECHECK_DAYS:
                 return True                              # результаты в базе Reskeep появляются после старта
+        if OT_RACE_RE.match(url) and e.get('kind') != 'dead' and not e.get('error'):
+            if e.get('ot') != OT_VERSION:
+                return True                              # раньше сохранялась одна страница (первая дистанция)
+            last = max(e.get('dates') or [''])
+            if e.get('path') and last and days_since(last) <= FRESH_EVENT_DAYS and days_since(e.get('checked')) >= 1:
+                return True                              # свежий старт: таблица ещё дополняется
         if e.get('kind') == 'dead' or e.get('error'):
             if e.get('error_status', e.get('status')) not in (400, 401, 403, 404, 410):
                 return True                              # сбой связи, а не «файла нет»
@@ -2029,6 +2140,9 @@ class Job:
         if (e.get('kind') == 'other' and not e.get('path') and (e.get('clf') or 0) < 8
                 and not str(e.get('fmt', '')).endswith('html')):
             return True                                  # прежние правила не сохраняли такие файлы
+        if e.get('kind') in ('other', 'online') and not e.get('path') and e.get('fmt') == 'sportorg-html' \
+                and (e.get('clf') or 0) < 10:
+            return True                                  # результаты SportOrg были приняты за стартовый протокол
         if (e.get('kind') == 'other' and not e.get('path') and (e.get('clf') or 0) < SFR_JS_CLF
                 and str(e.get('fmt', '')).endswith('html')):
             return True                                  # новый формат SFR (таблица в JS) раньше не читался
@@ -2047,7 +2161,7 @@ class Job:
 
         def one(u):
             r = (si_event(self.net, u) if SI_OL_RE.match(u) else rk_event(self.net, u) if RK_FILE_RE.match(u)
-                 else self.net.get(u))
+                 else ot_event(self.net, u) if OT_RACE_RE.match(u) else self.net.get(u))
             if not r.ok:
                 return u, r, None
             name = posixpath.basename(urllib.parse.urlsplit(r.final).path)
@@ -2073,6 +2187,8 @@ class Job:
             e['si'] = SI_VERSION
         if RK_FILE_RE.match(url):
             e['rk'] = RK_VERSION
+        if OT_RACE_RE.match(url):
+            e['ot'] = OT_VERSION
         if v is None:
             if old.get('path') and self.store.has(old['path']):
                 # сбой связи или файл с сайта убрали: локальная копия и её вид остаются
@@ -2266,7 +2382,8 @@ class Job:
             if sniff(r.data) != 'html':
                 return u, dict(url=u, checked=self.today.isoformat(), cands=[], note='не html')
             text = decode(r.data, r.charset or ('cp1251' if 'o-site' in u else ''))
-            return u, dict(url=u, checked=self.today.isoformat(), cands=page_candidates(text, r.final))
+            return u, dict(url=u, checked=self.today.isoformat(),
+                           cands=ot_files(text, u) if OT_RACE_RE.match(u) else page_candidates(text, r.final))
         with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
             for n, (u, p) in enumerate(pool.map(one, todo), 1):
                 old = self.store.pages.get(ukey(u), {})
@@ -2467,7 +2584,7 @@ class Job:
         return [], '', 'серия из %d записей, по ссылке не понять, чей файл' % len(dated)
 
     def discover(self):
-        """Кандидаты со страниц o_site и link."""
+        """Кандидаты со страниц o_site, link и O-Time (o_time)."""
         groups = {}                         # (источник, адрес страницы) -> записи (вся группа, не только область)
         if 'osite' in self.sources:
             for r in self.cal.recs:
@@ -2481,13 +2598,17 @@ class Job:
                             or any(x in u.lower() for x in NOT_EVENT_PAGES)):
                         continue
                     groups.setdefault(('link', u), []).append(r)
+        if 'otime' in self.sources:
+            for r in self.cal.recs:
+                for u in self.otime_urls(r):
+                    groups.setdefault(('otime', u), []).append(r)
         mine = set(map(id, self.recs))
         active = {}
         for (src, page), recs in groups.items():
             mineg = [r for r in recs if id(r) in mine]
             if not mineg:
                 continue
-            if src == 'link' and all(self.urls(r, F_RES) and self.urls(r, F_SPLIT) for r in mineg):
+            if src in ('link', 'otime') and all(self.urls(r, F_RES) and self.urls(r, F_SPLIT) for r in mineg):
                 continue                    # у записей уже есть и результаты, и сплиты
             active[(src, page)] = recs
         last = lambda recs: max((r.d1 for r in recs if r.d1), default=None)
@@ -2537,7 +2658,7 @@ class Job:
     def assign(self, src, page, recs, c, mine):
         kind, conf, e = self.kind(c['url'])
         tag = '%s [%s] «%s» %s' % ('о-сайт ' + urllib.parse.unquote(page.split('id=', 1)[-1]) if src == 'osite'
-                                   else 'страница ' + page, self.group_text(recs), c['label'], c['url'])
+                                   else 'O-Time ' + page if src == 'otime' else 'страница ' + page, self.group_text(recs), c['label'], c['url'])
         if kind is None:
             return
         by_label = bool(W_SPLIT.search(c['label']) or W_RES.search(c['label']))
@@ -2547,7 +2668,10 @@ class Job:
             Report.add(self.rep.dropped, '%s: %s (%s)' % (tag, KIND_RU[kind], (e or {}).get('why', '')))
             return
         strict = src == 'link'
-        got, how, note = self.attribute(c, recs, strict=strict)
+        if src == 'otime' and len(recs) == 1:   # файлы страницы O-Time — этого старта
+            got, how, note = recs, 'страница старта', ''
+        else:
+            got, how, note = self.attribute(c, recs, strict=strict)
         if not got and strict and note == 'нет даты':
             # без даты со страницы из link берём файл, только если у страницы одна запись и понятно, что
             # файл этого года: он лежит «внутри» страницы, или год записи стоит в адресе файла, или в адресе
@@ -2585,8 +2709,49 @@ class Job:
                 note = (note + '; ' if note else '') + 'по содержимому не распознан (%s), записан в %s по подписи ' \
                     '«%s»' % ((e or {}).get('why', ''), field, c['label'])
         for r in got:
+            if src == 'otime' and any(not OT_FILE_RE.match(u) and not host_in(u, SOCIAL) for u in self.urls(r, field)):
+                Report.add(self.rep.dropped, '%s: у %s в %s уже есть протокол с другого сайта' % (tag, r.id, field))
+                continue
             if id(r) in mine:
                 self.cands.setdefault(id(r), []).append((c, field, how + ', ' + tag, note))
+
+    # --- O-Time
+
+    def otime_urls(self, r):
+        """Страницы стартов O-Time записи (поле o_time) — только ориентирование: лыжные гонки и забеги
+        (calendar-ski.js, type SK_RACE или RUN) не берутся."""
+        if r.cf.name == 'calendar-ski.js' or set(SC.aslist(r.get('type'))) & set(OT_NOT_FOOT):
+            return []
+        return [OT_RACE % n for n in SC.otime_ids(r.get('o_time'))]
+
+    def otime_needed(self, rows):
+        """Нужна ли таблица O-Time: копии протокола результатов нет, и не потому, что он ещё не скачивался или
+        сайт сейчас не ответил (тогда протокол скачается в другой раз)."""
+        for x in rows:
+            if not x.get('kind') and not x.get('local'):
+                return False
+            e = self.entry(x['url']) if x.get('url') else None
+            if x.get('local') or (e and e.get('kind') == 'dead' and not is_local(x['url'])
+                                  and e.get('status') not in (200, 400, 401, 403, 404, 410)):
+                return False
+        return True
+
+    def otime_tables(self):
+        """Таблицы результатов O-Time — для записей, у которых своей копии протокола результатов нет."""
+        self.orgeo_by_id = self.orgeo_rows()
+        urls = []
+        for r in self.recs:
+            for u in self.otime_urls(r):
+                e = self.entry(u)
+                if e and not e.get('path') and e.get('kind') != 'dead' and not self.a.refresh and r.d1:
+                    # таблицы на странице не было: у недавнего старта проверять раз в сутки, у старого — нет
+                    if (self.today - r.d1).days <= FRESH_EVENT_DAYS and days_since(e.get('checked')) >= 1:
+                        del self.store.files[ukey(u)]
+                    else:
+                        continue
+                if self.otime_needed([x for x in self.record_files(r, self.a.dry_run)[F_RES] if x.get('source') != 'otime']):
+                    urls.append(u)
+        self.fetch_files(urls, 'таблицы O-Time')
 
     # --- reskeep
 
@@ -2878,6 +3043,12 @@ class Job:
             if m['kind'] != m['field']:
                 row['kind'] = m['kind']
             item[m['field']].append(row)
+        # таблица результатов из базы O-Time — запасная: когда копии протокола результатов нет
+        if self.otime_needed(item[F_RES]):
+            for u in self.otime_urls(r):
+                for path, fk, fmt in self.local_files(self.entry(u)):
+                    if fk == 'res':
+                        item[F_RES].append(dict(url=u, local=path, source='otime', format=fmt))
         for f in (F_RES, F_SPLIT):
             seen, rows = set(), []
             for row in item[f]:
@@ -3369,20 +3540,22 @@ class Job:
             for r in self.recs:
                 urls += self.reskeep_urls(r)
         self.fetch_files(urls, 'ссылки записей')
-        if {'osite', 'link'} & set(self.sources):
+        if {'osite', 'link', 'otime'} & set(self.sources):
             self.discover()
         if 'orgeo' in self.sources:
             self.orgeo()
             self.orgeo_live()
         for r in self.recs:
             self.apply(r)
+        if 'otime' in self.sources:
+            self.otime_tables()
         # опись: какие записи ссылаются на файл (по всему календарю, с учётом правок)
         refs = {}
         for r in self.cal.recs:
             for f in (F_RES, F_SPLIT):
                 for u in self.urls(r, f):
                     refs.setdefault(ukey(u), set()).add(r.id)
-            for u in self.reskeep_urls(r):
+            for u in self.reskeep_urls(r) + self.otime_urls(r):
                 refs.setdefault(ukey(u), set()).add(r.id)
         for k, e in self.store.files.items():
             if k.startswith('manual:'):
