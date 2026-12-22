@@ -268,9 +268,9 @@
 
     // ---------------------------------------------------------- вывод --
 
-    function eventIconsHtml(meta, date, endDate, flags, types) {
+    function eventIconsHtml(meta, id, date, endDate, flags, types) {
         if (!meta) return '';
-        const eventMeta = {...meta, date: date, endDate: endDate};
+        const eventMeta = {...meta, id: id, date: date, endDate: endDate};
         const icons = [];
         if (meta.o_site || meta.link) icons.push(buildEventSiteIcons(meta));
         if (getEventRegLinks(eventMeta).length) icons.push(buildEventReg(eventMeta));
@@ -294,7 +294,7 @@
         }
 
         if (meta.maps || meta.o_stuff) icons.push(buildEventExternalMaps(meta));
-        if (getEventResultLinks(eventMeta).length || meta.split || meta.reskeep || meta.orgeo_live) icons.push(buildEventResults(eventMeta));
+        if (getEventResultLinks(eventMeta).length || meta.split || meta.reskeep || meta.orgeo_live || meta.starters) icons.push(buildEventResults(eventMeta));
         if (meta.gps || meta.o_gps || meta.livelox || meta.rg || meta.photo || meta.video || (HAS_ME_PARAM && meta.strava)) {
             icons.push(buildEventReports(meta, true));
         }
@@ -313,7 +313,7 @@
         const t = typesHtml(types);
         if (t) extra.push(t);
         const meta = r[10] || {};
-        const icons = eventIconsHtml(meta, date, endDate, flags, String(types || '').split(','));
+        const icons = eventIconsHtml(meta, id, date, endDate, flags, String(types || '').split(','));
         const russialoppetLogo = meta.russialoppet
             ? '<img src="./logo/russialoppet.gif" alt="RussiaLoppet" title="RussiaLoppet" class="sheet-icon search-logo"> '
             : '';

@@ -3248,13 +3248,50 @@ function buildEventParticipantsDetails(evt) {
         `<li>${htmlEscape(participantsKeyLabel(r.key))} — ${describeParticipants(r)}</li>`).join('') + '</ul>';
 }
 
+// Адрес просмотра протоколов события на сайте (results.html) или null. Протокол
+// data/results/<год>/<id>.json есть у записей, которым tools/convert_results.py поставил
+// starters / finishers: файлы JSON календарь не проверяет. Исключения - записи, где число
+// участников есть, а JSON нет (вписано вручную или протокол не сконвертирован).
+const EVENTS_WITHOUT_PROTOCOL = [
+    'SPB_20190608_1', 'SPB_20210207_2', 'SPB_20210404_1', 'SPB_20220506_1',
+    'SPB_20230409_2', 'SPB_20240617_1', 'SPB_20240618_1', 'SPB_20251122_1'
+];
+
+function eventResultsPageUrl(evt) {
+    return evt?.id && hasEventParticipants(evt) && !EVENTS_WITHOUT_PROTOCOL.includes(evt.id) ? 'results.html?id=' + encodeURIComponent(evt.id) : null;
+}
+
+// Значок-ссылка (images/o-maps-r.gif) на просмотр протоколов (календарь, списки событий, страница старта).
+function buildResultsPageLink(evt) {
+    const url = eventResultsPageUrl(evt);
+    // target явно: на event.html и start-details.html нет <base target="_blank">
+    return url ? ` <a href="${url}" target="_blank" title="Сплиты и результаты на O-Maps"><img src="./images/o-maps-r.gif" alt="Сплиты и результаты на O-Maps" class="sheet-icon" /></a> ` : '';
+}
+
+// Внешняя ссылка на сам протокол: файл (страница .htm, PDF, таблица, архив) или страница
+// sportident.online, а не на страницу другого сервиса (Orgeo Live, O-Time, пост VK или Telegram).
+const RESULT_FILE_RE = /^https?:\/\/[^/?#]+\/[^?#]*\.(html?|pdf|zip|rar|7z|xlsx?|csv|docx?|rtf|txt|osv)$/i;
+const RESULT_PAGE_RE = /^https?:\/\/([^/?#]+\.)?sportident\.online(\/|$)/i;
+
+function isProtocolUrl(url) {
+    const address = String(url).split(/[?#]/)[0];
+    return RESULT_FILE_RE.test(address) || RESULT_PAGE_RE.test(address);
+}
+
+// Результаты в строке информации о старте (календарь, карты, списки событий, поиск).
+// Есть просмотр на O-Maps - внешние ссылки на протоколы (res, split; isProtocolUrl)
+// не показываются: они остаются на странице события. Прочие ссылки (Orgeo Live, Reskeep,
+// страницы сервисов) показываются всегда.
 function buildEventResults(evt) {
-    let res = '';
-    for (const r of getEventResultLinks(evt)) {
+    let res = buildResultsPageLink(evt);
+    const visible = url => !res || !isProtocolUrl(url);
+    const results = getEventResultLinks(evt).filter(visible);
+    // сплиты (поле split: ссылка или массив) - любые сервисы и файлы, не только O-Site
+    const splits = asList(evt.split).filter(visible);
+    for (const r of results) {
         res += buildOneEventResult(r);
     }
-    // сплиты (поле split: ссылка или массив) - любые сервисы и файлы, не только O-Site
-    for (const sp of [].concat(evt.split ?? [])) {
+    for (const sp of splits) {
         res += ' ' + buildOneEventResult(sp, 'Сплиты');
     }
     const live = getEventOrgeoLiveLinks(evt);

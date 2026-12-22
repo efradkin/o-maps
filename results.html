@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Сплиты и результаты — O-Maps</title>
+    <meta name="description" content="O-Maps. Сплиты и результаты соревнований: просмотр и скачивание протоколов.">
+    <!-- протоколы (фамилии участников) поисковикам не отдаём, как и папку data/ -->
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/png" href="favicon.png"/>
+    <link href='./css/google-fonts.css' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/main.css?v=38"/>
+    <link rel="stylesheet" href="css/theme.css?v=38"/>
+    <script src="js/theme-toggle.js?v=92"></script>
+
+    <meta property="og:title" content="Сплиты и результаты — O-Maps">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Спортивные карты O-Maps: ориентирование и рогейн">
+    <meta property="og:description" content="O-Maps. Сплиты и результаты соревнований: просмотр и скачивание протоколов.">
+    <meta property="og:image" content="https://o-maps.spb.ru/o-maps-preview-25.jpg">
+
+    <style>
+        /* Страница на всю высоту окна: шапка, панель и протокол во фрейме (js/results-page.js). */
+        body.results-body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            height: 100dvh;
+            margin: 0;
+            padding: 6px 8px;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .results-body header.page-header {
+            width: 100%;
+            margin: 0 0 6px;
+        }
+        .results-body header.page-header h1 {
+            flex: 1 1 auto;
+            min-width: 0;
+            font-size: clamp(15px, 2.2vw, 22px);
+            white-space: normal;
+            line-height: 1.25;
+            padding: 0;
+        }
+        #results_toolbar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px 10px;
+            margin-bottom: 6px;
+        }
+        #results_sections { display: flex; gap: 4px; }
+        #results_toolbar select { width: auto; max-width: 100%; }
+        #results_toolbar[hidden], #results_toolbar [hidden] { display: none; }
+        .results-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-left: auto; }
+        #results_frame {
+            flex: 1 1 0;
+            min-height: 0;
+            width: 100%;
+            border: 1px solid var(--o-border);
+            border-radius: var(--o-r-xs);
+            background: #fff; /* протокол светлый в любой теме сайта */
+        }
+        #results_frame[hidden] { display: none; }
+        @media screen and (max-width: 600px) {
+            body.results-body { padding: 4px; }
+            #results_toolbar { font-size: 13px; }
+            .results-actions { margin-left: 0; }
+        }
+    </style>
+</head>
+<body class="index-body stat-body results-body">
+    <script src="js/utils-common.js?v=92"></script>
+    <script src="js/broken_links.js?v=35"></script>
+    <script src="js/utils.js?v=109"></script>
+    <script>
+        const REGION_KEY = 'results'; // событие может быть из любого календаря
+    </script>
+
+    <header class="page-header">
+        <h1 id="results_title">Сплиты и результаты</h1>
+        <nav class="page-header-actions" aria-label="Навигация по странице">
+            <a href="index.html" target="_self" class="stat-map-link stat-map-link-right" title="Главная страница"><img src="images/home.png" alt="Главная страница" /></a>
+            <script src="js/global-menu.js?v=94"></script>
+            <script>
+                writeGlobalMenuHtml();
+            </script>
+        </nav>
+    </header>
+
+    <div id="results_toolbar" hidden>
+        <div id="results_sections" role="group" aria-label="Что показать"></div>
+        <select id="results_start" class="form-select form-select-sm" aria-label="День или забег" hidden></select>
+        <label>Формат:
+            <select id="results_format" class="form-select form-select-sm d-inline-block"></select>
+        </label>
+        <div class="results-actions">
+            <span id="results_source"></span>
+            <button type="button" class="btn btn-sm btn-outline-secondary" id="results_download" title="Скачать протокол в выбранном формате одним файлом HTML">Скачать HTML</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" id="results_print">Печать</button>
+        </div>
+    </div>
+    <p id="results_message">Загрузка…</p>
+    <iframe id="results_frame" title="Протокол" hidden></iframe>
+
+    <noscript>
+        <div id="noscript_content">
+            <p class="h1">O-Maps. Сплиты и результаты</p>
+            <p>
+                Для корректной работы сайта необходимо включить JavaScript в настройках браузера.
+            </p>
+        </div>
+    </noscript>
+
+    <script src="js/results-formats.js?v=1"></script>
+    <script src="js/results-page.js?v=1"></script>
+
+    <script src="js/ext/bootstrap.min.js"></script>
+    <script src="js/ext/bootstrap5-dropdown-ml-hack.js"></script>
+</body>
+</html>

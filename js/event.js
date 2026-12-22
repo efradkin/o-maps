@@ -461,14 +461,17 @@
         for (const st of stages) {
             for (const r of eventParticipantsRows(st)) {
                 const label = htmlEscape(participantsKeyLabel(r.key ?? r.date) || stripTags(st.name));
-                items.push(`<li><a href="${eventPageUrl(st)}" target="_self">${label}</a> — ${describeParticipants(r)}</li>`);
+                items.push(`<li><a href="${eventPageUrl(st)}" target="_self">${label}</a> — ${describeParticipants(r)}${buildResultsPageLink(st)}</li>`);
             }
         }
         return '<span class="text-muted">по записям дней</span><ul class="ev-participants-list">' + items.join('') + '</ul>';
     }
 
     function buildResultsSection(evt, ctx) {
-        let html = infoRow('Результаты', linkChipsHtml(getEventResultLinks(evt), 'res'));
+        const page = eventResultsPageUrl(evt);
+        let html = infoRow('Протоколы на O-Maps', page
+            ? linkChipHtml({ href: page, label: 'смотреть сплиты и результаты', img: 'images/o-maps-r.gif' }) : '');
+        html += infoRow('Результаты', linkChipsHtml(getEventResultLinks(evt), 'res'));
         html += infoRow('Сплиты', linkChipsHtml(evt.split, 'split'));
         html += infoRow('Участники', buildParticipantsHtml(evt, ctx));
         const live = getEventOrgeoLiveLinks(evt);
