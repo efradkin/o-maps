@@ -587,7 +587,7 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17081'
+        o_time: 17081
     },
     {
         id: 'SPB_20170413_1',
@@ -657,7 +657,8 @@ let events2017 = [
         name: 'Sprint Tour SPb 2017, 2 этап',
         map: 'politekhnicheskaya_2015',
         start: 'SPRINT_TOUR',
-        res: 'https://reg.o-time.ru/race/17082'
+        o_time: 17082,
+        split: 'https://reg.o-time.ru/result/17082s.htm'
     },
     {
         id: 'SPB_20170420_1',
@@ -720,7 +721,8 @@ let events2017 = [
         name: 'Sprint Tour SPb 2017, 3 этап',
         start: 'SPRINT_TOUR',
         map: 'serebrjany_prud_2018',
-        res: 'https://reg.o-time.ru/race/17083'
+        o_time: 17083,
+        split: 'https://reg.o-time.ru/result/17083s.htm'
     },
     {
         id: 'SPB_20170427_1',
@@ -965,7 +967,8 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17084',
+        o_time: 17084,
+        split: 'https://reg.o-time.ru/result/17084s.htm',
         map: 'vyborgsky_ddjut_2017'
     },
     {
@@ -1052,7 +1055,8 @@ let events2017 = [
         name: 'Sprint Tour SPb 2017, 5 этап',
         start: 'SPRINT_TOUR',
         map: 'berezovy_sad_2016',
-        res: 'https://reg.o-time.ru/race/17085'
+        o_time: 17085,
+        split: 'https://reg.o-time.ru/result/17085s.htm'
     },
     {
         id: 'SPB_20170518_1',
@@ -1180,7 +1184,8 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17086',
+        o_time: 17086,
+        split: 'https://reg.o-time.ru/result/17086s.htm',
         map: 'elagin_2017'
     },
     {
@@ -1326,7 +1331,8 @@ let events2017 = [
         name: 'Sprint Tour SPb 2017, 7 этап',
         start: 'SPRINT_TOUR',
         map: 'bumazhnaya_2015',
-        res: 'https://reg.o-time.ru/race/17087'
+        o_time: 17087,
+        split: 'https://reg.o-time.ru/result/17087s.htm'
     },
     {
         id: 'SPB_20170601_1',
@@ -1818,7 +1824,8 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17088'
+        o_time: 17088,
+        split: 'https://reg.o-time.ru/result/17088s.htm'
     },
     {
         id: 'SPB_20170907_1',
@@ -1899,7 +1906,8 @@ let events2017 = [
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17089',
+        o_time: 17089,
+        split: 'https://reg.o-time.ru/result/17089s.htm',
         map: 'politekh_2022'
     },
     {
@@ -1973,7 +1981,8 @@ let events2017 = [
         map: 'big_okhta_2017',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17090'
+        o_time: 17090,
+        split: 'https://reg.o-time.ru/result/17090s.htm'
     },
     {
         id: 'SPB_20170921_1',
@@ -2198,12 +2207,13 @@ let events2017 = [
     {
         id: 'SPB_20170923_3',
         date: '2017-09-30',
-        place: 'Приморская',
+        place: 'Центральный р-н',
         name: 'Sprint Tour SPb 2017, 11 этап',
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17091'
+        o_time: 17091,
+        split: 'https://reg.o-time.ru/result/17091s.htm'
     },
     {
         id: 'SPB_20171001_1',
@@ -2385,12 +2395,13 @@ let events2017 = [
     {
         id: 'SPB_20171007_6',
         date: '2017-10-14',
-        place: 'Советская ул',
+        place: 'Петроградский р-н',
         name: 'Sprint Tour SPb 2017, 12 этап',
         start: 'SPRINT_TOUR',
         o_site: '170412_ST',
         bulletin: 'https://o-site.spb.ru/_races/170412_ST/171014_info.pdf',
-        res: 'https://reg.o-time.ru/race/17092'
+        o_time: 17092,
+        split: 'https://reg.o-time.ru/result/17092s.htm'
     },
     {
         id: 'SPB_20171015_1',
@@ -2788,6 +2799,8 @@ let events2017 = [
         date: '2017-12-30',
         place: 'Сертолово',
         name: 'Новогодняя Эстафета',
+        o_time: 17173,
+        maps: ['https://reg.o-time.ru/result/17173.jpg'],
         type: 'SKI',
         o_reg: 825,
         res: ['http://reg.o-time.ru/result/17173.pdf', 'http://reg.o-time.ru/result/17173k.pdf'],

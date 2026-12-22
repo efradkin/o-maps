@@ -415,7 +415,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15023',
+        o_time: 15023,
         map: 'kronshtadt_sobor_2014',
         maps: './original_maps/starts/st/kronshtadt_2015_04_08_st_omaps.gif'
     },
@@ -461,7 +461,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15024',
+        o_time: 15024,
         map: 'vyborgskaya_2015'
     },
     {
@@ -518,7 +518,8 @@ let events2015 = [
         name: 'Sprint Tour SPb 2015, 3 этап',
         photo: 'https://vk.ru/album-92124592_214480868',
         start: 'SPRINT_TOUR',
-        res: 'https://reg.o-time.ru/race/15025',
+        o_time: 15025,
+        split: 'https://reg.o-time.ru/result/15025s.htm',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf'
     },
@@ -671,7 +672,8 @@ let events2015 = [
         name: 'Sprint Tour SPb 2015, 4 этап',
         photo: 'https://vk.ru/album-92124592_215056782',
         start: 'SPRINT_TOUR',
-        res: 'https://reg.o-time.ru/race/15026',
+        o_time: 15026,
+        split: 'https://reg.o-time.ru/result/15026s.htm',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
         map: 'sosnovka_mototrek_2015'
@@ -748,7 +750,7 @@ let events2015 = [
         map: 'manezh_alekseeva_2015',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15027'
+        o_time: 15027
     },
     {
         id: 'SPB_20150514_1',
@@ -887,7 +889,7 @@ let events2015 = [
         name: 'Sprint Tour SPb 2015, 6 этап',
         start: 'SPRINT_TOUR',
         photo: 'https://vk.ru/album-92124592_215741529',
-        res: 'https://reg.o-time.ru/race/15028',
+        o_time: 15028,
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf'
     },
@@ -971,7 +973,7 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_216010954',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15029'
+        o_time: 15029
     },
     {
         id: 'SPB_20150528_1',
@@ -1085,7 +1087,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15030',
+        o_time: 15030,
         map: 'novoorlovsky_2015'
     },
     {
@@ -1504,7 +1506,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15031',
+        o_time: 15031,
         map: 'lomonosovskaya_2015'
     },
     {
@@ -1586,7 +1588,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15032',
+        o_time: 15032,
         map: 'udelnaya_2015'
     },
     {
@@ -1649,7 +1651,7 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_220682762',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15033'
+        o_time: 15033
     },
     {
         id: 'SPB_20150917_1',
@@ -1751,7 +1753,7 @@ let events2015 = [
         photo: 'https://vk.ru/album-92124592_220935768',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15034',
+        o_time: 15034,
         map: 'ozerki_2013',
         maps: './original_maps/starts/other/ozerki_st_2015_09_23_omaps.webp'
     },
@@ -1973,7 +1975,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15035',
+        o_time: 15035,
         map: 'pokrovsky_island_2014'
     },
     {
@@ -2047,7 +2049,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15036'
+        o_time: 15036
     },
     {
         id: 'SPB_20151018_1',
@@ -2272,7 +2274,7 @@ let events2015 = [
         start: 'SPRINT_TOUR',
         o_site: '150408',
         bulletin: 'https://o-site.spb.ru/_races/150408/151118_info.pdf',
-        res: 'https://reg.o-time.ru/race/15037'
+        o_time: 15037
     },
     {
         id: 'SPB_20151121_1',

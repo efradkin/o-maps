@@ -208,6 +208,9 @@ let events2016 = [
         id: 'SPB_20160223_1',
         date: '2016-02-23',
         name: 'Новогодняя Эстафета',
+        place: 'Гарболово',
+        o_time: 16156,
+        res: ['https://reg.o-time.ru/result/16156.pdf', 'https://reg.o-time.ru/result/16156k.pdf'],
         type: 'SKI',
         o_site: '160223'
     },
@@ -448,7 +451,7 @@ let events2016 = [
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
         photo: 'https://vk.ru/album-92124592_230362297',
-        res: 'https://reg.o-time.ru/race/16067',
+        o_time: 16067,
         maps: './original_maps/starts/other/rubinshteina_2016_04_09_omaps.webp'
     },
     {
@@ -480,7 +483,7 @@ let events2016 = [
         photo: 'https://vk.ru/album-92124592_230604141',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16068',
+        o_time: 16068,
         map: 'kronshtadt_sobor_2014',
         maps: './original_maps/starts/st/kronshtadt_2016_04_13_st_omaps.webp'
     },
@@ -582,7 +585,7 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16069'
+        o_time: 16069
     },
     {
         id: 'SPB_20160421_1',
@@ -674,7 +677,7 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16070'
+        o_time: 16070
     },
     {
         id: 'SPB_20160429_1',
@@ -888,7 +891,7 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16072'
+        o_time: 16072
     },
     {
         id: 'SPB_20160519_1',
@@ -1006,7 +1009,7 @@ let events2016 = [
         place: 'Нарвская',
         start: 'SPRINT_TOUR',
         map: 'narvskaya_2016',
-        res: 'https://reg.o-time.ru/race/16073'
+        o_time: 16073
     },
     {
         id: 'SPB_20160526_1',
@@ -1116,7 +1119,7 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16074',
+        o_time: 16074,
         map: 'piskarevsky_2012'
     },
     {
@@ -1174,7 +1177,7 @@ let events2016 = [
         map: 'school_332_2013',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16075'
+        o_time: 16075
     },
     {
         id: 'SPB_20160609_1',
@@ -1554,13 +1557,13 @@ let events2016 = [
     {
         id: 'SPB_20160831_1',
         date: '2016-08-31',
-        place: 'Серебряный пруд',
+        place: 'Удельная',
         name: 'Sprint Tour SPb 2016, 10 этап',
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16076',
-        map: 'serebrjany_prud_2016'
+        o_time: 16076,
+        map: 'udelnaya_2015'
     },
     {
         id: 'SPB_20160901_1',
@@ -1602,13 +1605,12 @@ let events2016 = [
     {
         id: 'SPB_20160907_1',
         date: '2016-09-07',
-        place: 'Удельная',
+        place: 'ул Академика Байкова',
         name: 'Sprint Tour SPb 2016, 11 этап',
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16077',
-        map: 'udelnaya_2015'
+        o_time: 16077
     },
     {
         id: 'SPB_20160908_1',
@@ -1646,7 +1648,7 @@ let events2016 = [
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16078'
+        o_time: 16078
     },
     {
         id: 'SPB_20160915_1',
@@ -1709,13 +1711,13 @@ let events2016 = [
     {
         id: 'SPB_20160921_1',
         date: '2016-09-21',
-        place: 'Выборгский ДДЮТ',
+        place: 'Серебряный пруд',
         name: 'Sprint Tour SPb 2016, 13 этап',
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16079',
-        map: 'vyborgsky_ddjut_2017'
+        o_time: 16079,
+        map: 'serebrjany_prud_2016'
     },
     {
         id: 'SPB_20160922_1',
@@ -1791,13 +1793,13 @@ let events2016 = [
     {
         id: 'SPB_20160924_4',
         date: '2016-09-24',
-        place: 'Коломна',
+        place: 'Чкаловская',
         name: 'Sprint Tour SPb 2016, 14 этап',
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16080',
-        map: 'kolomensky_island_2023'
+        o_time: 16080,
+        map: 'petrogradskaya_2016'
     },
     {
         id: 'SPB_20160925_1',
@@ -1841,13 +1843,13 @@ let events2016 = [
     {
         id: 'SPB_20160511_2',
         date: '2016-09-28',
-        place: 'Нарвская',
+        place: 'Озерки',
         name: 'Sprint Tour SPb 2016, 5 этап',
         start: 'SPRINT_TOUR',
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        res: 'https://reg.o-time.ru/race/16071',
-        map: 'narvskaya_2025'
+        o_time: 16071,
+        map: 'ozerki_2013'
     },
     {
         id: 'SPB_20160929_1',
@@ -1965,16 +1967,16 @@ let events2016 = [
     {
         id: 'SPB_20161008_3',
         date: '2016-10-08',
-        place: 'Чкаловская',
+        place: 'Коломна',
         name: 'Sprint Tour SPb 2016, 15 этап',
         start: 'SPRINT_TOUR',
-        res: 'https://reg.o-time.ru/race/16081',
+        o_time: 16081,
         split: 'https://o-site.spb.ru/_races/160409/161008_res.htm',
         starters: 98,
         finishers: 98,
         o_site: '160409',
         bulletin: 'https://o-site.spb.ru/_races/160409/161008_info.pdf',
-        map: 'chkalovskaya_2021'
+        map: 'kolomensky_island_2016'
     },
     {
         id: 'SPB_20161009_1',
@@ -2188,7 +2190,7 @@ let events2016 = [
         fmt: '4',
         name: '6 этап Кубка Всеволожского района по рогейну',
         type: 'ROGAINE',
-        reg: 'http://reg.o-time.ru/start.php?event=16143',
+        o_time: 16143,
         res: 'https://o-site.spb.ru/_races/160910_rogain/161030_res.htm',
         split: 'https://o-site.spb.ru/_races/160910_rogain/161030_split.htm',
         starters: 53,
@@ -2364,7 +2366,6 @@ let events2016 = [
         date: '2016-12-01',
         name: 'Ночные старты',
         place: 'Шуваловский парк',
-        reg: 'http://reg.o-time.ru/list_future.php',
         o_site: '161110',
         bulletin: 'https://o-site.spb.ru/_races/161110/161201_info.pdf',
         split: 'https://o-site.spb.ru/_races/161110/161201_res.htm',
@@ -2490,6 +2491,7 @@ let events2016 = [
         date: '2016-12-25',
         place: 'Сертолово',
         name: 'Новогодняя Эстафета',
+        o_time: 16161,
         type: 'SKI',
         res: ['http://markir.spb.ru/results/2017.pdf', 'http://markir.spb.ru/results/2017k.pdf'],
         o_site: '161225',

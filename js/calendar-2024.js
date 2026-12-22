@@ -466,7 +466,7 @@ let events2024 = [
         name: 'Hard Adventure Winter Fest',
         type: 'ROGAINE',
         fmt: '4.0',
-        reg: 'https://reg.o-time.ru/start/24160',
+        o_time: 24160,
         res: 'https://hardrogaine.ru/Results_Hard_Rogaine_winter_2024.htm',
         starters: 49,
         finishers: 49,
@@ -1503,13 +1503,16 @@ let events2024 = [
     {
         id: 'SPB_20240601_1',
         date: '2024-06-01',
-        name: 'Рогейн Hard rogaine',
-        place: 'Моторное',
+        name: 'Hard Adventure Summer Fest',
+        place: 'Моторное, Воробьево оз',
         type: 'ROGAINE',
-        fmt: '6(5), 3',
+        fmt: '6, 5 вело, 3',
         o_time: 24343,
+        res: 'https://vk.com/wall-163764238_11599',
         start: 'HARD',
-        o_site: '240601hr'
+        o_site: '240601hr',
+        o_gps: 19630,
+        map: 'vorobjevo_bn_2013'
     },
     {
         id: 'SPB_20240601_2',
@@ -1576,18 +1579,6 @@ let events2024 = [
         bulletin: 'https://o-site.spb.ru/_races/240602_univer/240602_info_stud.pdf',
         map: 'lembolovo_2024',
         o_gps: 19640
-    },
-    {
-        id: 'SPB_20240601_5',
-        date: '2024-06-01',
-        place: 'Воробьево оз',
-        name: 'Hard Adventure Summer Fest',
-        type: 'ROGAINE',
-        fmt: '3 / 6',
-        o_time: 24343,
-        res: 'https://vk.com/wall-163764238_11599',
-        o_gps: 19630,
-        map: 'vorobjevo_bn_2013'
     },
     {
         id: 'SPB_20240601_6',
@@ -1860,7 +1851,8 @@ let events2024 = [
         name: 'Водный рогейн HARD ROGAINE | LADOGA',
         place: 'Кильпола',
         type: 'ROGAINE',
-        reg: 'http://reg.o-time.ru/start/24263',
+        o_time: 24263,
+        coord: [61.214897, 29.914200],
         fmt: '16, 10, 6, 4',
         video: 'https://www.youtube.com/watch?v=1PSYAyI9GIQ',
         start: 'HARD',

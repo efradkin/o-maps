@@ -420,7 +420,8 @@ let events2014 = [
         place: 'лицей №176',
         name: 'Sprint Tour SPb 2014, 2 этап',
         start: 'SPRINT_TOUR',
-        res: ['https://reg.o-time.ru/race/140416', 'http://o-site.spb.ru/_races/140409/160414_res.htm'],
+        o_time: 140416,
+        res: 'http://o-site.spb.ru/_races/140409/160414_res.htm',
         split: 'http://o-site.spb.ru/_races/140409/160414_split.htm',
         starters: 154,
         finishers: 151,
@@ -523,7 +524,8 @@ let events2014 = [
         place: 'Кронштадт',
         name: 'Sprint Tour SPb 2014, 3 этап',
         start: 'SPRINT_TOUR',
-        res: ['https://reg.o-time.ru/race/140507', 'http://o-site.spb.ru/_races/140409/140507_res.htm'],
+        o_time: 140507,
+        res: 'http://o-site.spb.ru/_races/140409/140507_res.htm',
         split: 'http://o-site.spb.ru/_races/140409/140507_split.htm',
         starters: 129,
         finishers: 125,
@@ -584,7 +586,8 @@ let events2014 = [
         date: '2014-05-14',
         place: 'Политехническая',
         name: 'Sprint Tour SPb 2014, 4 этап',
-        res: ['https://reg.o-time.ru/race/140514', 'http://o-site.spb.ru/_races/140409/140514_res.htm'],
+        o_time: 140514,
+        res: 'http://o-site.spb.ru/_races/140409/140514_res.htm',
         split: 'http://o-site.spb.ru/_races/140409/140514_split.htm',
         starters: 145,
         finishers: 143,
@@ -704,7 +707,8 @@ let events2014 = [
         date: '2014-05-21',
         place: 'шк №145',
         name: 'Sprint Tour SPb 2014, 5 этап',
-        res: ['https://reg.o-time.ru/race/140521', 'http://o-site.spb.ru/_races/140409/140521_res.htm'],
+        o_time: 140521,
+        res: 'http://o-site.spb.ru/_races/140409/140521_res.htm',
         split: 'http://o-site.spb.ru/_races/140409/140521_split.htm',
         starters: 189,
         finishers: 175,
@@ -814,7 +818,8 @@ let events2014 = [
         start: 'SPRINT_TOUR',
         o_site: '140409',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#190',
-        res: 'https://reg.o-time.ru/race/140528',
+        o_time: 140528,
+        split: 'https://reg.o-time.ru/result/140528s.htm',
         map: 'esenina_2014'
     },
     {
@@ -868,7 +873,7 @@ let events2014 = [
         start: 'SPRINT_TOUR',
         o_site: '140409',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#192',
-        res: 'https://reg.o-time.ru/race/140604'
+        o_time: 140604
     },
     {
         id: 'SPB_20140605_1',
@@ -1322,11 +1327,11 @@ let events2014 = [
     {
         id: 'SPB_20140910_1',
         date: '2014-09-10',
-        place: 'шк №2',
+        place: 'Невский р-н',
         name: 'Sprint Tour SPb 2014, 8 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
-        res: 'https://reg.o-time.ru/race/140910'
+        o_time: 140910
     },
     {
         id: 'SPB_20140911_1',
@@ -1375,12 +1380,11 @@ let events2014 = [
     {
         id: 'SPB_20140917_1',
         date: '2014-09-17',
-        place: 'Ломоносовская',
+        place: 'Светлановский пр',
         name: 'Sprint Tour SPb 2014, 9 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
-        res: 'https://reg.o-time.ru/race/140917',
-        map: 'lomonosovskaya_2015'
+        o_time: 140917
     },
     {
         id: 'SPB_20140918_1',
@@ -1452,7 +1456,7 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 10 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
-        res: 'https://reg.o-time.ru/race/140924'
+        o_time: 140924
     },
     {
         id: 'SPB_20140925_1',
@@ -1591,7 +1595,7 @@ let events2014 = [
         start: 'SPRINT_TOUR',
         o_site: '140409',
         rg: 'https://o-site.spb.ru/cgi-bin/rg2.php#201',
-        res: 'https://reg.o-time.ru/race/140927',
+        o_time: 140927,
         map: 'kolomensky_island_2023'
     },
     {
@@ -1681,7 +1685,7 @@ let events2014 = [
         name: 'Sprint Tour SPb 2014, 12 этап',
         start: 'SPRINT_TOUR',
         o_site: '140409',
-        res: 'https://reg.o-time.ru/race/141011'
+        o_time: 141011
     },
     {
         id: 'SPB_20141012_1',

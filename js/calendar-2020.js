@@ -1125,6 +1125,16 @@ let events2020 = [
         owner: 'WN'
     },
     {
+        id: 'SPB_20200726_2',
+        date: '2020-07-26',
+        place: 'Первомайское',
+        name: 'Тренировочный рогейн 110%',
+        type: 'ROGAINE',
+        o_time: 20122,
+        split: 'https://reg.o-time.ru/result/20122.htm',
+        start: 'ROGAINE_110'
+    },
+    {
         id: 'SPB_20200729_1',
         date: '2020-07-29',
         endDate: '2020-07-30',
@@ -1181,6 +1191,16 @@ let events2020 = [
         start: 'RFAR',
         map: 'lahdenpohja_rfar_2020',
         o_gps: 7968
+    },
+    {
+        id: 'SPB_20200809_1',
+        date: '2020-08-09',
+        place: 'Мичуринское',
+        name: 'Рогейн 110, 2 этап',
+        type: 'ROGAINE',
+        o_time: 20126,
+        split: 'https://reg.o-time.ru/result/20126.htm',
+        start: 'ROGAINE_110'
     },
     {
         id: 'SPB_20200812_1',
@@ -1493,7 +1513,7 @@ let events2020 = [
         name: 'Рогейн 110, 3 этап',
         place: 'Ильичёво, Болотная станция',
         type: 'ROGAINE',
-        reg: 'http://reg.o-time.ru/start.php?event=20142',
+        o_time: 20142,
         split: 'https://o-site.spb.ru/_races/200912_R/200912_Rres.htm',
         starters: 50,
         finishers: 50,
@@ -1592,7 +1612,7 @@ let events2020 = [
         name: 'Рогейн 110 – IV, этап 5 этап Кубка ЛО по рогейну',
         place: 'Токсово',
         type: 'ROGAINE',
-        reg: 'http://reg.o-time.ru/start.php?event=20146',
+        o_time: 20146,
         split: 'https://o-site.spb.ru/_races/200919_R/200919_res.htm',
         starters: 73,
         finishers: 73,

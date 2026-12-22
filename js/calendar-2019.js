@@ -449,6 +449,8 @@ let events2019 = [
         starters: 134,
         finishers: 129,
         name: 'Sprint Tour 2019, 1 этап',
+        o_time: 19103,
+        split: 'https://reg.o-time.ru/result/19103s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 110,
         map: 'big_okhta_2017',
@@ -503,6 +505,8 @@ let events2019 = [
         starters: 298,
         finishers: 270,
         name: 'Sprint Tour 2019, 2 этап',
+        o_time: 19104,
+        split: 'https://reg.o-time.ru/result/19104s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 112,
         photo: 'https://vk.ru/album-92124592_262317391'
@@ -884,14 +888,11 @@ let events2019 = [
         place: 'пр Науки',
         starters: 168,
         finishers: 158,
-        name: 'RunLab - Sprint',
-        reskeep: 133
-    },
-    {
-        id: 'SPB_20190515_3',
-        date: '2019-05-15',
-        name: 'Sprint Tour SPb',
+        name: 'Sprint Tour 2019, 3 этап. RunLab - Sprint',
+        o_time: 19105,
+        split: 'https://reg.o-time.ru/result/19105s.htm',
         start: 'SPRINT_TOUR',
+        reskeep: 133,
         photo: 'https://vk.ru/album-92124592_263053650'
     },
     {
@@ -1096,6 +1097,8 @@ let events2019 = [
         starters: 127,
         finishers: 118,
         name: 'Sprint Tour 2019, 4 этап',
+        o_time: 19106,
+        split: 'https://reg.o-time.ru/result/19106s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 143,
         photo: 'https://vk.ru/album-92124592_263417096'
@@ -1517,9 +1520,23 @@ let events2019 = [
         date: '2019-08-10',
         place: 'Петроградка',
         name: 'Sprint Camp 2019. 1 день. Утро',
-        reskeep: [185, 186],
+        o_time: 19175,
+        res: 'https://reg.o-time.ru/result/19175.htm',
+        split: 'https://reg.o-time.ru/result/19175s.htm',
+        reskeep: 185,
         start: 'SPRINT_TOUR',
         map: 'vvedenskaya_2019'
+    },
+    {
+        id: 'SPB_20190810_3',
+        date: '2019-08-10',
+        place: 'Приморская',
+        name: 'Sprint Camp 2019. 1 день. День',
+        o_time: 19176,
+        res: 'https://reg.o-time.ru/result/19176.htm',
+        split: 'https://reg.o-time.ru/result/19176s.htm',
+        reskeep: 186,
+        start: 'SPRINT_TOUR'
     },
     {
         id: 'SPB_20190811_1',
@@ -1528,6 +1545,9 @@ let events2019 = [
         starters: 66,
         finishers: 61,
         name: 'Sprint Camp 2019. 2 день',
+        o_time: 19177,
+        res: 'https://reg.o-time.ru/result/19177.htm',
+        split: 'https://reg.o-time.ru/result/19177s.htm',
         reskeep: 187,
         start: 'SPRINT_TOUR',
         map: 'petrogradskaya_2016'
@@ -2825,7 +2845,8 @@ let events2019 = [
         date: '2019-12-29',
         name: 'Новогодний ориентир',
         place: 'Сосново',
-        reg: 'http://reg.o-time.ru/start.php?event=19236',
+        o_time: 19236,
+        split: 'https://reg.o-time.ru/result/19236s.htm',
         res: 'http://reg.o-time.ru/result/19236.htm',
         starters: 183,
         finishers: 173,

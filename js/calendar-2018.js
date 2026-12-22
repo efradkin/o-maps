@@ -1061,6 +1061,15 @@ let events2018 = [
         start: 'GORNY_CROSS'
     },
     {
+        id: 'SPB_20180530_1',
+        date: '2018-05-30',
+        place: 'Озерки',
+        name: 'Sprint Tour SPb - весна 2018, 1 этап',
+        o_time: 18128,
+        split: 'https://reg.o-time.ru/result/18128s.htm',
+        start: 'SPRINT_TOUR'
+    },
+    {
         id: 'SPB_20180602_1',
         date: '2018-06-02',
         place: 'Красная Горка',
@@ -1665,6 +1674,8 @@ let events2018 = [
         starters: 128,
         finishers: 128,
         name: 'Sprint Tour SPb 2018, 1 этап',
+        o_time: 18169,
+        split: 'https://reg.o-time.ru/result/18169s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 24,
         map: 'big_okhta_2017',
@@ -1732,6 +1743,8 @@ let events2018 = [
         starters: 144,
         finishers: 143,
         name: 'Sprint Tour SPb 2018, 2 этап',
+        o_time: 18170,
+        split: 'https://reg.o-time.ru/result/18170s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 31,
         photo: 'https://vk.ru/album-92124592_256413075'
@@ -1801,6 +1814,8 @@ let events2018 = [
         starters: 160,
         finishers: 133,
         name: 'Sprint Tour SPb 2018, 3 этап',
+        o_time: 18171,
+        split: 'https://reg.o-time.ru/result/18171s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 40,
         map: 'serebrjany_prud_2018',
@@ -2118,6 +2133,8 @@ let events2018 = [
         starters: 114,
         finishers: 111,
         name: 'Sprint Tour SPb 2018, 4 этап',
+        o_time: 18172,
+        split: 'https://reg.o-time.ru/result/18172s.htm',
         start: 'SPRINT_TOUR',
         reskeep: 58,
         photo: 'https://vk.ru/album-92124592_256957030',
@@ -2821,6 +2838,8 @@ let events2018 = [
         id: 'SPB_20181230_1',
         date: '2018-12-30',
         name: 'Новогодняя Эстафета',
+        o_time: 18207,
+        maps: ['https://reg.o-time.ru/result/18207.jpg'],
         place: 'Лемболово',
         type: 'SKI',
         res: [

@@ -2706,6 +2706,17 @@ let events2022 = [
         bulletin: 'https://kandid.ru/oldrules/omb2022.pdf',
     },
     {
+        id: 'SPB_20221009_1',
+        date: '2022-10-09',
+        place: 'Семиозерье',
+        name: 'HARD-Rogaine | Sand',
+        type: 'ROGAINE',
+        fmt: '6, 4 вело, 3',
+        o_time: 22477,
+        res: 'https://reg.o-time.ru/result/22477.htm',
+        start: 'HARD'
+    },
+    {
         id: 'SPB_20221013_1',
         date: '2022-10-13',
         name: 'Кузьмоловские старты',
@@ -2932,6 +2943,8 @@ let events2022 = [
         id: 'SPB_20221029_2',
         date: '2022-10-29',
         name: 'HARD-Rogaine | Night',
+        o_time: 22478,
+        res: 'https://reg.o-time.ru/result/22478.html',
         place: 'Лемболово',
         type: 'ROGAINE',
         link: 'https://vk.com/hardrogaine',
