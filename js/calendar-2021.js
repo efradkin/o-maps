@@ -1994,6 +1994,8 @@ let events2021 = [
         place: 'Мичуринское, Журавлёвское оз',
         reg: 'http://sportident.online/entry/?id=4983',
         res: 'https://o-site.spb.ru/_races/280821_50Verst/50_Verst_2021_result.pdf',
+        starters: 97,
+        finishers: 94,
         info: '2ая ночная эстафета от клуба Nord West',
         video: 'https://www.youtube.com/watch?v=nOUZ0_ku74g',
         bulletin: 'https://o-site.spb.ru/_races/280821_50Verst/50_vyorst_2021_new.pdf',
