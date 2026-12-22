@@ -390,6 +390,8 @@ let events2012 = [
         name: 'Апрельское Ориентшоу',
         place: 'ГБОУ ДОД ДТДиМ Колпино',
         res: 'https://o-site.spb.ru/_races/120412/120412_res.pdf',
+        starters: 143,
+        finishers: 86,
         o_site: '120412',
         bulletin: 'https://o-site.spb.ru/_races/120412/120412_info.pdf'
     },

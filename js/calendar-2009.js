@@ -145,8 +145,8 @@ let events2009 = [
         type: 'SKI',
         res: ['https://o-site.spb.ru/_races/09021415/090214_res.htm', 'https://o-site.spb.ru/_races/09021415/090215_res.htm'],
         split: 'https://o-site.spb.ru/_races/09021415/090215_split.htm',
-        starters: 75,
-        finishers: 65,
+        starters: {'2009-02-14': 71, '2009-02-15': 75},
+        finishers: {'2009-02-14': 70, '2009-02-15': 65},
         o_site: '09021415',
         bulletin: 'https://o-site.spb.ru/_races/09021415/09021415_info.htm'
     },

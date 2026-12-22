@@ -73,7 +73,7 @@ let events2011 = [
         start: 'LO_CHAMP',
         res: ['https://o-site.spb.ru/_races/11012223/110122_res_CH.pdf', 'https://o-site.spb.ru/_races/11012223/110123_res_ch.pdf'],
         split: ['https://o-site.spb.ru/_races/11012223/110122_split.htm', 'https://o-site.spb.ru/_races/11012223/110123_split.htm'],
-        starters: {'2011-01-22': 222, '2011-01-23': 375},
+        starters: {'2011-01-22': 227, '2011-01-23': 375},
         finishers: {'2011-01-22': 188, '2011-01-23': 321},
         o_site: '11012223',
         bulletin: 'https://o-site.spb.ru/_races/11012223/11012223_info.htm',
@@ -678,6 +678,8 @@ let events2011 = [
         place: 'Кузьмолово',
         name: 'Весенний Кубок команды 110%, 6 этап',
         res: 'https://o-site.spb.ru/_races/110602/110526_res.pdf',
+        starters: 121,
+        finishers: 121,
         start: 'CUP_110',
         o_site: '110602',
         bulletin: 'https://o-site.spb.ru/_races/110602/110602_info.htm'
@@ -1661,8 +1663,8 @@ let events2011 = [
         start: 'VSEVOLOZHSK_WAY',
         res: 'https://o-site.spb.ru/_races/111218/111218_res2.PDF',
         split: 'https://o-site.spb.ru/_races/111218/111218_split.htm',
-        starters: 267,
-        finishers: 234,
+        starters: 273,
+        finishers: 240,
         video: 'https://www.youtube.com/watch?v=5--a9ZZH1Lw',
         o_site: '111218',
         map: 'bugry_2011'

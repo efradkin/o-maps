@@ -17788,8 +17788,8 @@ let mskEvents2025 = [
         orgeo_live: true,
         endReg: "2025-11-13 23:55",
         bulletin: "https://docs.google.com/document/d/1jfSGKDuDoIH3TVPq09jDhgQsbzRVxOBoPMJLX9TmevU/edit?usp=sharing",
-        starters: 115,
-        finishers: 99
+        starters: 387,
+        finishers: 340
     },
     {
         id: 'MSK_20251120_1',

@@ -4108,6 +4108,35 @@ def get_body(path: str, sha: str, f: str, keep: bool = False) -> Tuple[OrderedDi
     raise {'Unsupported': Unsupported, 'Invalid': Invalid}.get(res[1], RuntimeError)(res[2])
 
 
+LEAD_JUNK_RE = re.compile(r'^[\s._*?~\\/\-\ufffd\ue000-\uf8ff]+(?=[^\W_])')   # «_Резерв», «.Ж35», «**Казаков», значок orgeo
+TEAM_JUNK_RE = re.compile(r'^[\s._*~\\/\->,;=\ufffd\ue000-\uf8ff]+(?=[^\W_])')   # «.Азимут», «__ЛИЧНО», «>Сестрорецк»
+BROKEN_I = '\ufffd?'          # «И» (d0 98) испорчена в источнике: 0x98 нет в cp1251 → «?» (reskeep 817)
+
+
+def tidy_name(v):
+    """Имя участника или группы (у команды — TEAM_JUNK_RE в tidy_names): без мусора в начале (метки организаторов), с починенной «И».
+    Остаток должен начинаться с буквы или цифры; имя из одного мусора («.», «???») не трогается."""
+    if not isinstance(v, str) or not v:
+        return v
+    if BROKEN_I in v:
+        v = re.sub(r'\ufffd\?(?=[а-яё])', 'И', v)
+    return LEAD_JUNK_RE.sub('', v) or v
+
+
+def tidy_names(st: dict) -> None:
+    for c in st.get('classes') or []:
+        if c.get('name'):
+            c['name'] = tidy_name(c['name'])
+        for r in c.get('results') or []:
+            for k in ('name', 'last', 'first'):
+                if r.get(k):
+                    r[k] = tidy_name(r[k])
+            t = r.get('team')
+            if t and isinstance(t, str):
+                t = re.sub(r'\ufffd\?(?=[а-яё])', 'И', t) if BROKEN_I in t else t
+                r['team'] = TEAM_JUNK_RE.sub('', t) or t     # «#хэштег», «@ник», кавычки остаются
+
+
 def make_start(path: str, row: dict, f: str, manual: bool, date: Optional[str], race: Optional[str],
                how: str = '', keep: bool = False) -> Tuple[OrderedDict, List[str]]:
     sha = file_sha(path)
@@ -4136,6 +4165,7 @@ def make_start(path: str, row: dict, f: str, manual: bool, date: Optional[str], 
         body['classes'] = [OrderedDict((k, v) for k, v in c.items() if k != 'day') for c in body['classes']
                            if c.get('day', date) == date or len(days) == 1]
     st.update(body)
+    tidy_names(st)
     for k in [k for k, v in st.items() if k != 'classes' and (v is None or v == '' or v == [])]:
         del st[k]                               # пустые поля не пишутся (title без заголовка)
     return st, problems
@@ -5253,7 +5283,7 @@ def save_fails(P: Paths) -> None:
 CACHE_FILE = 'convert-cache.json'        # там же: отпечатки записей и sha256 файлов между запусками
 
 
-RULES_VERSION = 3       # правила автоматики (auto_section: выбор файлов, даты, дубли): при смене — все записи заново
+RULES_VERSION = 4       # правила автоматики (auto_section: выбор файлов, даты, дубли; tidy_names): при смене — все записи заново
 
 
 def code_key() -> str:

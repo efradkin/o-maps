@@ -339,6 +339,8 @@ let events2010 = [
         name: 'Кубок ОК Гольфстрим, 2-й лыжный этап — удлинённая дистанция',
         type: 'SKI',
         res: 'http://o-site.spb.ru/_races/100314/100314_res.pdf',
+        starters: 157,
+        finishers: 138,
         owner: 'GOLFSTREAM',
         o_site: '100314',
         bulletin: 'https://o-site.spb.ru/_races/100314/10101617_info.pdf'
@@ -1211,6 +1213,8 @@ let events2010 = [
         place: 'Яппиля',
         name: 'Кубок ОК Гольфстрим, 1-й беговой этап — марафон',
         res: 'http://o-site.spb.ru/_races/10092427/100926_res.pdf',
+        starters: 527,
+        finishers: 477,
         owner: 'GOLFSTREAM',
         o_site: '100314',
         bulletin: 'https://o-site.spb.ru/_races/100314/10101617_info.pdf'

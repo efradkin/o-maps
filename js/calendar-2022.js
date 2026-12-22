@@ -2842,8 +2842,8 @@ let events2022 = [
             'https://o-site.spb.ru/_races/221022_50Verst/split_50_Voyrst_2022.htm',
             'http://sportident.online/ol/?id=942'
         ],
-        starters: 2,
-        finishers: 0,
+        starters: 123,
+        finishers: 118,
         video: 'https://vkvideo.ru/video-93257360_456239204',
         info: 'III клубная ночная эстафета 50 ВЁРСТ',
         o_site: '221022_50Verst',
