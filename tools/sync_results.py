@@ -673,13 +673,19 @@ def _si_fetch(net, base, eid):
         return Resp(base, status=r0.status, error=r0.error)
     text = decode(r0.data, r0.charset)
     groups = list(dict.fromkeys(re.findall(r"""href=['"]\?id=%s&(?:amp;)?g=(\d+)['"]""" % eid, text)))
+    names = dict(re.findall(r"""href=['"]\?id=%s&(?:amp;)?g=(\d+)['"][^>]*>([^<]*)<""" % eid, text))
     with cf.ThreadPoolExecutor(SI_WORKERS) as pool:
         res = list(pool.map(lambda g: net.get('%s&g=%s' % (base, g)), groups))
     tables = []
     for g, r in zip(groups, res):
         if not r.ok:
             return Resp(base, status=r.status, error='группа g=%s: %s' % (g, r.error or 'HTTP %s' % r.status))
-        tables += SI_TABLE_RE.findall(decode(r.data, r.charset))
+        page_g = decode(r.data, r.charset)
+        shown = re.findall(r"""class=['"]name_grup['"][^>]*>(.*?)</td""", page_g, re.S | re.I)
+        shown = [re.sub(r'<[^>]+>', '', x).strip() for x in shown]
+        if names.get(g, '').strip() and shown and names[g].strip() not in shown:
+            continue                # пустая группа: сервер отдаёт вместо неё группу по умолчанию (942: «Фитнес 8»)
+        tables += [t for t in SI_TABLE_RE.findall(page_g) if t not in tables]
     if not groups:                          # страница без списка групп — какая есть
         tables = SI_TABLE_RE.findall(text)
     tm = re.search(r'<title>(.*?)</title>', text, re.S | re.I)

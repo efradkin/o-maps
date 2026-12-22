@@ -324,7 +324,7 @@ PARSER_VERSIONS = OrderedDict([
     ('otime-pdf', 1),       # протокол результатов O-Time в PDF (лыжи марк. трасса 2023, «Времягонки Штраф»)
     ('otime', 1),           # таблица результатов страницы O-Time (HTML от sync_results.ot_event)
     ('reskeep', 2),         # база Reskeep (HTML от sync_results.rk_event); 2 — колонки-перегоны «С→31»
-    ('sportident', 3),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП): все группы события (sync_results.py складывает в один HTML)
+    ('sportident', 4),      # sportident.online (2 — эстафеты с отметками, 3 — отметки без колонок КП, 4 — без повторов таблиц): все группы события (sync_results.py складывает в один HTML)
 ])
 STATUS_VERSION = 4      # вид convert-status.json (3 — у ручных стартов есть файл, rows; 4 — и прочие файлы даты, alt)
 
@@ -3437,8 +3437,11 @@ def parse_sportident(text: str) -> Tuple[str, List[dict]]:
     под ним накопленное (место) — берётся накопленное; последняя ячейка без заголовка — финиш. Эстафета (колонки «на этапе» / «команды»): строка с одним числом — команда,
     дальше строки этапов «номер.этап»; место команды считается по времени команды на последнем
     этапе среди команд, у которых все этапы в порядке."""
-    title, classes = '', []
+    title, classes, seen = '', [], set()
     for tb in SI_TABLE_RE.findall(text):
+        if tb in seen:      # пустая группа: сервер вместо неё отдаёт группу по умолчанию (942: «Фитнес 8» → «Женщины»)
+            continue
+        seen.add(tb)
         gname, head, ctrls, rows, relay = '', [], [], [], False
         for tr in SI_TR_RE.findall(tb):
             cells = SI_CELL_RE.findall(tr)
