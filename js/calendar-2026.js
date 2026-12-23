@@ -4273,6 +4273,8 @@ let events2026 = [
         map: 'yappilya_2024',
         owner: 'NW',
         o_gps: 26247,
+        me: 'М90',
+        strava: 20714980483,
         foto: 21
     },
     {
@@ -5079,10 +5081,14 @@ let events2026 = [
         bulletin: 'https://o-site.spb.ru/_races/261220/261220_info.pdf',
         res: 'https://o-site.spb.ru/_races/261220/261220_resof.pdf',
         split: 'https://o-site.spb.ru/_races/261220/split.html',
+        video: 'https://vk.com/video-196511971_456239078',
+        photo: 'https://vk.ru/album-196511971_312681034',
         starters: 591,
         finishers: 556,
         owner: 'WN',
         map: 'kavgolovo_2017',
+        me: 'М50',
+        strava: 21407600214,
         reskeep: 960,
         foto: 4,
         o_gps: 26436
@@ -5114,6 +5120,7 @@ let events2026 = [
         coord: [59.893131, 29.09503],
         orgeo: 57179,
         link: 'https://vk.ru/wall-201330282_2756',
+        bulletin: ['https://vk.ru/s/v1/doc/WZ6-7t6gNMo7cGavjhJWcMeroLOlfHtrcD58n0wdOeIo0IWP1kY','https://vk.ru/s/v1/doc/8KdjW_MY5WyUsxRX0FI-vguM9Pq-LNhuFGxtp5tFssCRmXteDTQ'],
         endReg: '2026-12-23 23:00',
         owner: 'YUVENTA'
     },

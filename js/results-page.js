@@ -83,14 +83,14 @@
         const d = el('results_frame').contentDocument;
         const button = d?.querySelector('nav button.active');
         if (button) return button.dataset.group;
-        const passed = [...(d?.querySelectorAll('h2[data-group]') ?? [])].filter(h => h.getBoundingClientRect().top < 80);
+        const passed = [...(d?.querySelectorAll('.section:not([hidden]) h2[data-group]') ?? [])].filter(h => h.getBoundingClientRect().top < 80);
         return passed.pop()?.dataset.group;
     }
 
     function openGroup(name) {
         const d = el('results_frame').contentDocument;
         const target = [...(d?.querySelectorAll('[data-group]') ?? [])].find(x => x.dataset.group === name);
-        if (!target) return;
+        if (!target || target.closest('[hidden]')) return; // группу скрыл фильтр
         if (target.tagName === 'BUTTON') {
             target.click();
             target.scrollIntoView({block: 'nearest', inline: 'nearest'});
@@ -113,12 +113,25 @@
         frameUrl = URL.createObjectURL(new Blob([html], {type: 'text/html;charset=utf-8'}));
         frame.src = frameUrl;
         frame.hidden = false;
-        frame.addEventListener('load', () => { if (group) openGroup(group); });
+        frame.addEventListener('load', () => {
+            if (el('results_filter').value.trim()) applyFilter();
+            if (group) openGroup(group);
+        });
         old.replaceWith(frame);
         el('results_message').hidden = true;
         renderToolbar();
         const query = new URLSearchParams({id: id, doc: doc.key, format: format});
         history.replaceState(null, '', '?' + query);
+    }
+
+    // Фильтр по имени и команде: остаётся при смене протокола и формата.
+    function applyFilter() {
+        const words = resultsFilterWords(el('results_filter').value);
+        const win = el('results_frame').contentWindow;
+        const found = RESULTS_FORMATS[format].filter(win, words);
+        win.scrollTo(0, 0);
+        el('results_found').textContent = !words.length ? '' : !found.rows ? 'не найдено'
+            : `${found.rows} ${pluralRu(found.rows, 'строка', 'строки', 'строк')}, ${found.groups} ${pluralRu(found.groups, 'группа', 'группы', 'групп')}`;
     }
 
     // --- панель -------------------------------------------------------------------
@@ -176,6 +189,11 @@
             format = select.value;
             try { localStorage.setItem(FORMAT_KEY, format); } catch (e) { /* приватный режим */ }
             render();
+        });
+        let timer = null;
+        el('results_filter').addEventListener('input', () => {
+            clearTimeout(timer);
+            timer = setTimeout(applyFilter, 100); // большой протокол не перерисовывать на каждую букву
         });
         el('results_download').addEventListener('click', download);
         el('results_print').addEventListener('click', () => el('results_frame').contentWindow.print());

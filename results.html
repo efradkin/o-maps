@@ -53,6 +53,7 @@
             margin-bottom: 6px;
         }
         #results_sections { display: flex; gap: 4px; }
+        #results_filter { width: 210px; }
         #results_toolbar select { width: auto; max-width: 100%; }
         #results_toolbar[hidden], #results_toolbar [hidden] { display: none; }
         .results-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-left: auto; }
@@ -97,6 +98,9 @@
         <label>Формат:
             <select id="results_format" class="form-select form-select-sm d-inline-block"></select>
         </label>
+        <input type="search" id="results_filter" class="form-control form-control-sm" placeholder="Фамилия, имя, команда"
+               aria-label="Фильтр: фамилия, имя, команда" autocomplete="off">
+        <span id="results_found" class="small text-muted" aria-live="polite"></span>
         <div class="results-actions">
             <span id="results_source"></span>
             <button type="button" class="btn btn-sm btn-outline-secondary" id="results_download" title="Скачать протокол в выбранном формате одним файлом HTML">Скачать HTML</button>

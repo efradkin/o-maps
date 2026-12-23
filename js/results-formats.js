@@ -9,13 +9,18 @@
  *   resultsTable(cls, isSplit)  - одна группа протокола: колонки, строки, отсечки
  *                                 с перегонами и местами (в JSON хранится только
  *                                 накопленное время);
- *   RESULTS_FORMATS             - форматы: {id: {label, build(doc)}}. Новый формат -
- *                                 ещё одна запись здесь, страница подхватит её сама.
+ *   RESULTS_FORMATS             - форматы: {id: {label, build(doc), filter(win, words)}}.
+ *                                 Новый формат - ещё одна запись здесь, страница
+ *                                 подхватит её сама.
  *
  * doc: {name, date ('20.12.2026'), race, isSplit, classes, source (подпись источника)}.
  * build(doc) возвращает текст HTML-документа. Группы в документе отмечены атрибутом
  * data-group (кнопка или заголовок группы): по нему страница сохраняет открытую группу
  * при смене протокола и формата.
+ * filter(win, words) оставляет в показанном документе (win - окно фрейма) строки, где в
+ * фамилии, имени, команде или сведениях есть все слова words (см. resultsFilterWords), и
+ * группы с такими строками; пустой список - показать всё. Возвращает {rows, groups} - сколько
+ * найдено. В скачанный файл фильтр не попадает: он строится заново из doc.
  *
  * Нужен js/utils-common.js (htmlEscape, pluralRu).
  */
@@ -25,6 +30,15 @@ const RESULTS_STATUS = {
     MP: 'снят', DSQ: 'дискв.', DNF: 'сошёл', DNS: 'не старт.', OT: 'прев. КВ', NR: 'нет рез.'
 };
 const RESULTS_NOTE = 'Данный протокол не является официальным документом';
+
+// Текст фильтра -> слова для поиска: регистр и «ё» не важны, порядок слов тоже.
+function resultsFilterWords(text) {
+    return resultsFilterText(text).split(/\s+/).filter(Boolean);
+}
+
+function resultsFilterText(text) {
+    return String(text ?? '').toLowerCase().replace(/ё/g, 'е');
+}
 
 function resultsPad(n) {
     return String(n).padStart(2, '0');
@@ -230,6 +244,7 @@ th.st { z-index: 30; }
 tbody tr { cursor: pointer; }
 tbody tr:nth-child(even) td { background: var(--row-even); }
 .al { text-align: left; } .ac { text-align: center; }
+.none { margin: 15px; color: #568; }
 .mb { color: #568; font-size: 12px; }
 .group h2 { font-size: 16px; margin: 0; }
 #modal { display: none; position: fixed; z-index: 100; inset: 0; background: rgba(0,0,0,0.5); align-items: center; justify-content: center; }
@@ -270,14 +285,45 @@ tbody tr:nth-child(even) td { background: var(--row-even); }
 //       r: [[ячейки]], x: {строка: отметки не по порядку}}], все строки - готовый HTML.
 function resultsSfr2Script(db) {
     const el = id => document.getElementById(id);
-    let current = 0;
+    let current = 0;        // показанная группа
+    let chosen = 0;         // группа, которую открыл посетитель: фильтр может временно показать другую
+    let words = [];         // фильтр: слова, которые должны быть в строке
     // на results.html кнопка печати есть в панели страницы, своя нужна только скачанному файлу
     if (window.top !== window) document.querySelector('.print-btn').hidden = true;
+
+    // Текст строки для фильтра - колонки с выравниванием влево (имя, команда, сведения).
+    function rowText(g, k) {
+        g.t = g.t ?? [];
+        if (g.t[k] === undefined) {
+            const cell = document.createElement('div');
+            cell.innerHTML = g.r[k].filter((c, i) => g.h[i][1] === 'al').join(' ').replace(/<br>/g, ' ');
+            g.t[k] = cell.textContent.toLowerCase().replace(/ё/g, 'е');
+        }
+        return g.t[k];
+    }
+    const matches = (g, k) => words.every(w => rowText(g, k).includes(w));
+    const found = g => words.length ? g.r.filter((r, k) => matches(g, k)).length : g.r.length;
+
+    // Фильтр ставит страница results.html (RESULTS_FORMATS.sfr2.filter).
+    window.resultsFilter = list => {
+        words = list;
+        const counts = db.map(found);
+        document.querySelectorAll('nav button').forEach((b, i) => { b.hidden = !counts[i] && words.length > 0; });
+        const idx = counts[chosen] ? chosen : counts.findIndex(n => n > 0);
+        if (idx >= 0 || !words.length) {
+            show(Math.max(idx, 0));
+        } else {
+            el('gt').textContent = '';
+            el('content').innerHTML = '<p class="none">Ничего не найдено</p>';
+        }
+        return {rows: counts.reduce((a, n) => a + n, 0), groups: counts.filter(Boolean).length};
+    };
 
     function table(g, isPrint) {
         const cls = i => (!isPrint && i < 2 ? 'st c' + (i + 1) + ' ' : '') + g.h[i][1];
         let html = '<table><thead><tr>' + g.h.map((h, i) => `<th class="${cls(i)}">${h[0]}</th>`).join('') + '</tr></thead><tbody>';
         g.r.forEach((r, k) => {
+            if (!matches(g, k)) return;
             html += `<tr data-row="${k}">` + r.map((c, i) => `<td class="${cls(i)}">${c}</td>`).join('') + '</tr>';
         });
         return html + '</tbody></table>';
@@ -287,7 +333,7 @@ function resultsSfr2Script(db) {
         current = idx;
         const g = db[idx];
         document.querySelectorAll('nav button').forEach((b, i) => { b.className = i === idx ? 'active' : ''; });
-        el('gt').innerHTML = g.n + `<span class="sub">${g.s}</span>`;
+        el('gt').innerHTML = g.n + `<span class="sub">${g.s}${words.length ? ', показано: ' + found(g) : ''}</span>`;
         el('content').innerHTML = table(g);
         el('content').scrollTop = 0;
         requestAnimationFrame(stick);
@@ -349,16 +395,16 @@ function resultsSfr2Script(db) {
     window.addEventListener('beforeprint', () => {
         hide();
         el('gt').innerHTML = document.querySelector('header h1').outerHTML;
-        el('content').innerHTML = db.map(g => `<div class="group"><h2>${g.n}</h2><span class="sub">${g.s}</span>${table(g, true)}</div>`).join('');
+        el('content').innerHTML = db.filter(found).map(g => `<div class="group"><h2>${g.n}</h2><span class="sub">${g.s}</span>${table(g, true)}</div>`).join('');
     });
-    window.addEventListener('afterprint', () => show(current));
+    window.addEventListener('afterprint', () => { if (found(db[current])) show(current); else window.resultsFilter(words); });
     document.querySelector('.print-btn').addEventListener('click', () => window.print());
 
     db.forEach((g, i) => {
         const b = document.createElement('button');
         b.innerHTML = g.n;
         b.dataset.group = b.textContent;
-        b.addEventListener('click', () => show(i));
+        b.addEventListener('click', () => { chosen = i; show(i); });
         document.querySelector('nav').appendChild(b);
     });
     if (db.length) show(0);
@@ -475,14 +521,14 @@ function buildResultsSfr1(doc) {
         const nameId = t.twoNames ? 'last' : 'name';
         const cell = (r, c) => htmlEscape(r.cells[c.id]) +
             (c.id === nameId && r.cells.members.length ? '<br>' + r.cells.members.map(htmlEscape).join('<br>') : '');
-        return `<div class="group" id="g${i + 1}">${anchors}</div>
+        return `<div class="section"><div class="group" id="g${i + 1}">${anchors}</div>
 <h2 data-group="${htmlEscape(t.name)}">${htmlEscape(t.name)}</h2>
 <table class="rezult">
 <tr>${cols.map(c => `<th>${titles[c.id] ?? c.title}</th>`).join('')}${t.legs.map(l => `<th>${resultsLegTitle(l)}</th>`).join('')}</tr>
 ` + t.rows.map((r, k) => `<tr${k % 2 ? ' class="yl"' : ''}>` +
             cols.map(c => `<td${left.includes(c.id) ? ' class="cr"' : ''}>${cell(r, c)}</td>`).join('') +
             t.legs.map((_, j) => `<td>${punch(r.punches[j], j === 0)}</td>`).join('') + '</tr>').join('\n') + `
-</table><br>`;
+</table><br></div>`;
     }).join('\n');
     const kind = doc.isSplit ? 'Протокол результатов (промежуточные времена).' : 'Протокол результатов.';
     const title = [doc.name, doc.race, doc.date].filter(Boolean).map(s => htmlEscape(s) + '.').join(' &nbsp; ');
@@ -503,7 +549,28 @@ ${body}
 `;
 }
 
+// Фильтр старого SFR: в документе нет скрипта, строки и группы прячет страница.
+function filterResultsSfr1(win, words) {
+    const d = win.document;
+    const total = {rows: 0, groups: 0};
+    const empty = new Set();
+    d.querySelectorAll('.section').forEach(section => {
+        let shown = 0;
+        section.querySelectorAll('table.rezult tr:not(:first-child)').forEach(row => {
+            const text = resultsFilterText([...row.querySelectorAll('td.cr')].map(c => c.innerHTML.includes('<br>') ? c.innerText : c.textContent).join(' '));
+            row.hidden = !words.every(w => text.includes(w));
+            if (!row.hidden) row.classList.toggle('yl', shown++ % 2 === 1); // полосы - по видимым строкам
+        });
+        section.hidden = words.length > 0 && !shown;
+        if (section.hidden) empty.add('#' + section.querySelector('.group').id);
+        total.rows += shown;
+        if (shown) total.groups++;
+    });
+    d.querySelectorAll('.group a').forEach(a => { a.hidden = empty.has(a.getAttribute('href')); });
+    return total;
+}
+
 const RESULTS_FORMATS = {
-    sfr2: {label: 'SFR-2', build: buildResultsSfr2},
-    sfr: {label: 'SFR (старый)', build: buildResultsSfr1}
+    sfr2: {label: 'SFR-2', build: buildResultsSfr2, filter: (win, words) => win.resultsFilter(words)},
+    sfr: {label: 'SFR (старый)', build: buildResultsSfr1, filter: filterResultsSfr1}
 };
