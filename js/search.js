@@ -294,7 +294,7 @@
         }
 
         if (meta.maps || meta.o_stuff) icons.push(buildEventExternalMaps(meta));
-        if (getEventResultLinks(eventMeta).length || meta.split || meta.reskeep || meta.orgeo_live || meta.starters) icons.push(buildEventResults(eventMeta));
+        if (getEventResultLinks(eventMeta).length || meta.split || meta.reskeep || meta.orgeo_live || eventResultsPageUrl(eventMeta)) icons.push(buildEventResults(eventMeta));
         if (meta.gps || meta.o_gps || meta.livelox || meta.rg || meta.photo || meta.video || (HAS_ME_PARAM && meta.strava)) {
             icons.push(buildEventReports(meta, true));
         }

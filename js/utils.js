@@ -541,6 +541,14 @@ if (HAS_PRTNR_PARAM) {
     localStorage.setItem('prtnr', new Date().getTime());
 }
 
+// Режим PRTNR: ключ prtnr в адресе или в localStorage не старше 30 дней (тот же срок,
+// что у окна приветствия, js/welcome.js).
+function isPrtnrMode() {
+    if (HAS_PRTNR_PARAM) return true;
+    const time = Number(localStorage.getItem('prtnr'));
+    return time > 0 && dateDiff(time, new Date().getTime()) <= 30;
+}
+
 const regex = /Mobi|Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
 // Сенсорный экран сам по себе не делает устройство мобильным: у ноутбуков и моноблоков
 // с тачем основной указатель - мышь или тачпад (pointer: fine), и раскладка у них десктопная.
@@ -3252,13 +3260,15 @@ function buildEventParticipantsDetails(evt) {
 // data/results/<год>/<id>.json есть у записей, которым tools/convert_results.py поставил
 // starters / finishers: файлы JSON календарь не проверяет. Исключения - записи, где число
 // участников есть, а JSON нет (вписано вручную или протокол не сконвертирован).
+// В протоколах персональные данные, поэтому просмотр есть только в режиме PRTNR;
+// остальным buildEventResults() показывает ссылки на внешние файлы.
 const EVENTS_WITHOUT_PROTOCOL = [
     'SPB_20190608_1', 'SPB_20210207_2', 'SPB_20210404_1', 'SPB_20220506_1',
     'SPB_20230409_2', 'SPB_20240617_1', 'SPB_20240618_1', 'SPB_20251122_1'
 ];
 
 function eventResultsPageUrl(evt) {
-    return evt?.id && hasEventParticipants(evt) && !EVENTS_WITHOUT_PROTOCOL.includes(evt.id) ? 'results.html?id=' + encodeURIComponent(evt.id) : null;
+    return isPrtnrMode() && evt?.id && hasEventParticipants(evt) && !EVENTS_WITHOUT_PROTOCOL.includes(evt.id) ? 'results.html?id=' + encodeURIComponent(evt.id) : null;
 }
 
 // Значок-ссылка (images/o-maps-r.gif) на просмотр протоколов (календарь, списки событий, страница старта).

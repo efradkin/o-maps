@@ -206,6 +206,11 @@
             return;
         }
         const eventLink = `<a href="${eventPageUrl(id)}">Страница события</a>`;
+        // в протоколах персональные данные: просмотр только в режиме PRTNR, как и ссылки на него
+        if (!isPrtnrMode()) {
+            message('Просмотр протоколов на O-Maps закрыт. Ссылки на результаты и сплиты есть на странице события. ' + eventLink);
+            return;
+        }
         try {
             // no-cache: браузер сверяет файл с сервером, исправленный протокол виден сразу
             const response = await fetch(`data/results/${year}/${id}.json`, {cache: 'no-cache'});
