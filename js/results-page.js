@@ -218,6 +218,11 @@
                 message('Для этого события протоколов на O-Maps пока нет. ' + eventLink);
                 return;
             }
+            // папка data/results закрыта паролем (data/results/.htaccess); 401 - пароль не введён
+            if (response.status === 401) {
+                message('Чтобы открыть протокол, нужны логин и пароль. Обновите страницу и введите их. ' + eventLink);
+                return;
+            }
             if (!response.ok) throw new Error('HTTP ' + response.status);
             data = await response.json();
         } catch (e) {

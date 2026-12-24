@@ -477,6 +477,7 @@ const onlyOneSport = (typeof oneSportOnly !== 'undefined') && oneSportOnly;
 const urlParams = new URLSearchParams(window.location.search);
 const SEARCH_PARAM = urlParams.get('q');
 const HAS_PRTNR_PARAM = urlParams.has('prtnr');
+const UNPRTNR_PARAM = urlParams.has('unprtnr');
 let BACKGROUND_PARAM = urlParams.get('background');
 let AUTHOR_PARAM = urlParams.get('author');
 const OWNER_PARAM = urlParams.get('owner');
@@ -539,6 +540,9 @@ if (ONLY_TRACK_NAME_PARAM) {
 
 if (HAS_PRTNR_PARAM) {
     localStorage.setItem('prtnr', new Date().getTime());
+}
+if (UNPRTNR_PARAM) {
+    localStorage.removeItem('prtnr');
 }
 
 // Режим PRTNR: ключ prtnr в адресе или в localStorage не старше 30 дней (тот же срок,
