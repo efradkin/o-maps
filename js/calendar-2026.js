@@ -5133,7 +5133,7 @@ let events2026 = [
         coord: [60.075413, 30.295387],
         orgeo: 57701,
         endReg: '2026-12-26 20:00',
-        bulletin: 'https://orgeo.ru',
+        bulletin: 'https://orgeo.ru/files/event/file/57701_063be965b0.pdf',
         owner: 'WN'
     }
 ];
