@@ -69,6 +69,7 @@ const initAttendanceChart = (() => {
 
     const nf = new Intl.NumberFormat('ru-RU');
     let attData = null;
+    let attPoints = null;       // collectPoints() - один раз на страницу
 
     /* Календари объявлены через let, поэтому в window их нет. */
     function globalValue(name) {
@@ -212,7 +213,7 @@ const initAttendanceChart = (() => {
                 if (covered && (!date || row.key === '?' || covered.has(date))) continue;
                 const n = row.starters ?? row.finishers;
                 if (!/^\d{4}-/.test(date) || !n) continue;
-                points.push({year: +date.substring(0, 4), n: n, sport: sport, owners: [...new Set(ownersOf(r))]});
+                points.push({year: +date.substring(0, 4), date: date, id: r.evt.id, name: r.evt.name, n: n, finishers: row.finishers, sport: sport, owners: [...new Set(ownersOf(r))]});
             }
         }
 
@@ -540,7 +541,7 @@ const initAttendanceChart = (() => {
         if (opts.calendarPage !== undefined) attCalendarPage = opts.calendarPage;
         const canvas = document.getElementById(canvasId);
         if (!canvas || typeof Chart === 'undefined') return;
-        const points = collectPoints();
+        const points = attPoints = collectPoints();
         if (!points.people.length) return;
         // годы - как у участников всех видов; старты - за те же годы
         const all = buildData(points.people);
@@ -599,6 +600,10 @@ const initAttendanceChart = (() => {
             chart.update();
         }).observe(document.documentElement, {attributes: true, attributeFilter: ['class']});
     }
+
+    // Те же данные для других блоков страницы (js/results-stat.js): {people: участники
+    // по стартовым дням, starts: стартовые дни календаря}; считаются один раз.
+    initAttendanceChart.points = () => attPoints || (attPoints = collectPoints());
 
     return initAttendanceChart;
 })();
