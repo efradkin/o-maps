@@ -12,6 +12,8 @@
     'use strict';
 
     const FORMAT_KEY = 'omapsResultsFormat';
+    const AUTH_KEY = 'omapsResultsAuth';    // вход в data/results: {value, time}
+    const AUTH_DAYS = 30;
     const SECTIONS = [['split', 'Сплиты'], ['res', 'Результаты']];
     const el = id => document.getElementById(id);
     const params = new URLSearchParams(location.search);
@@ -28,6 +30,65 @@
         el('results_message').innerHTML = text;
         el('results_message').hidden = false;
         el('results_frame').hidden = true;
+    }
+
+    /* Папка data/results закрыта паролем (Basic Auth, .htaccess на сервере). Логин и пароль
+       страница спрашивает сама и помнит в localStorage: окошко браузера их не сохраняет. */
+    function readAuth() {
+        try {
+            const auth = JSON.parse(localStorage.getItem(AUTH_KEY));
+            return auth && dateDiff(auth.time, Date.now()) <= AUTH_DAYS ? auth.value : null;
+        } catch (e) { return null; }
+    }
+
+    function saveAuth(value) {
+        try {
+            if (value) localStorage.setItem(AUTH_KEY, JSON.stringify({value: value, time: Date.now()}));
+            else localStorage.removeItem(AUTH_KEY);
+        } catch (e) { /* приватный режим */ }
+    }
+
+    // credentials: 'omit' - при ответе 401 браузер не показывает своё окошко входа. Только на
+    // сайте: локальному серверу (например, встроенному в IDE) для выдачи файлов может быть нужна cookie.
+    // no-cache: браузер сверяет файл с сервером, исправленный протокол виден сразу.
+    const fetchProtocol = (url, auth) => fetch(url, {
+        cache: 'no-cache', credentials: location.hostname === 'o-maps.spb.ru' ? 'omit' : 'same-origin',
+        headers: auth ? {Authorization: 'Basic ' + auth} : {}
+    });
+
+    // Форма входа вместо сообщения; возвращает ответ сервера, когда пароль подошёл (или ошибка не 401).
+    function askPassword(url, eventLink) {
+        message(`<form id="results_login" class="d-flex flex-wrap align-items-center gap-2">
+            <span class="w-100">Чтобы открыть протокол, нужны логин и пароль. ${eventLink}</span>
+            <input name="username" class="form-control form-control-sm w-auto" placeholder="Логин" aria-label="Логин" autocomplete="username" autocapitalize="none" required>
+            <input name="password" type="password" class="form-control form-control-sm w-auto" placeholder="Пароль" aria-label="Пароль" autocomplete="current-password" required>
+            <label><input name="remember" type="checkbox" checked> Запомнить на ${AUTH_DAYS} дней</label>
+            <button class="btn btn-sm btn-primary">Войти</button>
+            <span id="results_login_error" class="text-danger" role="alert"></span>
+        </form>`);
+        const form = el('results_login');
+        const button = form.querySelector('button');
+        const error = el('results_login_error');
+        form.elements.username.focus();
+        return new Promise((resolve, reject) => form.addEventListener('submit', async e => {
+            e.preventDefault();
+            button.disabled = true;
+            error.textContent = '';
+            const text = form.elements.username.value.trim() + ':' + form.elements.password.value;
+            const auth = btoa(String.fromCharCode(...new TextEncoder().encode(text)));
+            try {
+                const response = await fetchProtocol(url, auth);
+                if (response.status !== 401) {
+                    if (response.ok && form.elements.remember.checked) saveAuth(auth);
+                    resolve(response);
+                    return;
+                }
+                error.textContent = 'Логин или пароль не подходит.';
+            } catch (err) {
+                reject(err);
+            }
+            button.disabled = false;
+        }));
     }
 
     function readFormat() {
@@ -212,15 +273,16 @@
             return;
         }
         try {
-            // no-cache: браузер сверяет файл с сервером, исправленный протокол виден сразу
-            const response = await fetch(`data/results/${year}/${id}.json`, {cache: 'no-cache'});
+            const url = `data/results/${year}/${id}.json`;
+            const auth = readAuth();
+            let response = await fetchProtocol(url, auth);
+            if (response.status === 401) {
+                if (auth) saveAuth(null); // пароль на сервере сменили
+                response = await askPassword(url, eventLink);
+                message('Загрузка…');
+            }
             if (response.status === 404) {
                 message('Для этого события протоколов на O-Maps пока нет. ' + eventLink);
-                return;
-            }
-            // папка data/results закрыта паролем (data/results/.htaccess); 401 - пароль не введён
-            if (response.status === 401) {
-                message('Чтобы открыть протокол, нужны логин и пароль. Обновите страницу и введите их. ' + eventLink);
                 return;
             }
             if (!response.ok) throw new Error('HTTP ' + response.status);
