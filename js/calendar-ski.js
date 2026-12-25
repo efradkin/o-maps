@@ -10058,6 +10058,7 @@ let skiEvents = [
         fmt: '50, 25, 10 свободный',
         logo: 'toksovo_marafon.webp',
         link: 'https://russialoppet.ru/events/toksovo2027.html',
+        reg: 'https://russialoppet.ru/registration/toksovo2027/',
         russialoppet: true,
         price: 1
     },
@@ -10096,6 +10097,7 @@ let skiEvents = [
         date: '2027-02-22',
         name: 'Токсово Марафон Классика',
         link: 'https://russialoppet.ru/events/toksovocl2027.html',
+        reg: 'https://russialoppet.ru/registration/toksovocl2027/',
         place: 'Токсово, Охта Парк',
         coord: [60.127481, 30.463336],
         track: 'ohtapark_ski',

@@ -17629,7 +17629,9 @@ let fsorEvents = [
             '13': 25093,
             '14': 25097
         },
-        endReg: '2026-05-07 16:00'
+        endReg: '2026-05-07 16:00',
+        publish: 'https://t.me/thebestmapmaker/560',
+        map: 'irkutsk_akademicheskaya_2026_05_12'
     },
     {
         id: 'MAJOR_20260513_1',
@@ -17647,9 +17649,8 @@ let fsorEvents = [
         starters: 347,
         finishers: 325,
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/564', // Кросс-спринт 13.05.2026, М и Ж
-        ]
+        publish: 'https://t.me/thebestmapmaker/564',
+        map: 'ulan_batorskaya_2026_05_13'
     },
     {
         id: 'MAJOR_20260514_1',
@@ -17664,9 +17665,8 @@ let fsorEvents = [
         starters: 350,
         finishers: 298,
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/573', // Кросс-спринт-общий старт 14.05.2026, М и Ж
-        ]
+        map: 'irkutsk_zvezdochka_2026_05_14',
+        publish: 'https://t.me/thebestmapmaker/573'
     },
     {
         id: 'MAJOR_20260516_1',
@@ -17679,9 +17679,8 @@ let fsorEvents = [
         res: 'https://orgeo.ru/live/#/51213/12',
         video: 'https://t.me/lamporient/9745',
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/581', // Кросс-спринт-эстафета 2 чел. 16.05.2026
-        ]
+        publish: 'https://t.me/thebestmapmaker/581',
+        map: 'irkutsk_studgorodok_2026'
     },
     {
         id: 'MAJOR_20260517_1',
@@ -17694,9 +17693,8 @@ let fsorEvents = [
         photo: 'https://vk.com/album-9752432_310913212',
         video: 'https://t.me/lamporient/9785',
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/583', // Кросс-эстафета 4 чел. 17.05.2026
-        ]
+        publish: 'https://t.me/thebestmapmaker/583',
+        map: 'irkutsk_studgorodok_2026'
     },
     {
         id: 'MAJOR_20260514_2',
@@ -18250,12 +18248,13 @@ let fsorEvents = [
         orgeo: 'seminsky2026',
         endReg: '2026-12-07 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        publish: 'https://t.me/thebestmapmaker/730',
         orgeo_live: true,
         type: 'SKI',
         fmt: 'масстарт, многодневная, эстафета 2х, классика, лонг-масстарт',
         coord: [51.037628, 85.594643],
         start: 'SKI_RUS',
-        map: 'seminsky_2026_12_14',
+        map: ['seminsky_2026_12_14','seminsky_2026_12_19'],
         region: 'ALTAI'
     },
     {

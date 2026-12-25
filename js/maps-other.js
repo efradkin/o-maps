@@ -38,6 +38,17 @@ let otherMaps = [
         region: 'ALTAI'
     },
     {
+        name: 'Семинский перевал',
+        date: '2026-12-19',
+        url: './maps/other/seminsky_2026_12_19.webp',
+        link: './original_maps/other/seminsky_2026_12_19_winter_omaps.webp',
+        bounds: [[51.0566910, 85.5959415], [51.0541823, 85.6291151], [51.0407733, 85.5935812]],
+        type: ['WINTER'],
+        author: 'PSTVTV',
+        owner: 'SFSO_ALTAI',
+        region: 'ALTAI'
+    },
+    {
         name: 'Аскат',
         year: 2026,
         url: './maps/other/askat_2026.webp',
@@ -340,7 +351,8 @@ let otherMaps = [
         bounds: [[52.4615008, 103.7086201], [52.4689263, 103.7664700], [52.4099328, 103.7283182]],
         author: ['JASHPTRV','PZDV_S','PLKTV_V'],
         region: 'IRKUTSK',
-        type: ['ROGAINE']
+        type: ['ROGAINE'],
+        logo: 'irkutsk_rogaine.webp'
     },
     {
         name: 'Ершовский залив',
@@ -351,7 +363,52 @@ let otherMaps = [
         info: 'Бегущие от медведя.',
         bounds: [[52.216968, 104.2777205], [52.2324519, 104.3319654], [52.1450772, 104.33321]],
         region: 'IRKUTSK',
-        type: ['ROGAINE']
+        type: ['ROGAINE'],
+        logo: 'irkutsk_rogaine.webp'
+    },
+    {
+        name: 'Иркутск, Академическая',
+        date: '2026-05-12',
+        url: './maps/other/irkutsk_akademicheskaya_2026_05_12.webp',
+        link: './original_maps/other/irkutsk_akademicheskaya_2026_05_12_omaps.webp',
+        bounds: [[52.2577955, 104.2627859], [52.2582552, 104.2728710], [52.2496120, 104.2638588]],
+        info: 'Модельная тренировка.',
+        author: 'PSTVTV',
+        region: 'IRKUTSK',
+        owner: 'FSO_IRK'
+    },
+    {
+        name: 'Улан-Баторская ул',
+        date: '2026-05-13',
+        url: './maps/other/ulan_batorskaya_2026_05_13.webp',
+        link: './original_maps/other/ulan_batorskaya_2026_05_13_omaps.webp',
+        bounds: [[52.2559107, 104.2432487], [52.2564558, 104.2547929], [52.2506761, 104.2438495]],
+        info: 'Кросс-спринт.',
+        author: 'PSTVTV',
+        region: 'IRKUTSK',
+        owner: 'FSO_IRK'
+    },
+    {
+        name: 'Роща Звёздочка',
+        date: '2026-05-14',
+        url: './maps/other/irkutsk_zvezdochka_2026_05_14.webp',
+        link: './original_maps/other/irkutsk_zvezdochka_2026_05_14_omaps.webp',
+        bounds: [[52.2746963, 104.2562950], [52.2750836, 104.2640626], [52.2667786, 104.2573571]],
+        info: 'Кросс-спринт-общий старт.',
+        author: 'PSTVTV',
+        region: 'IRKUTSK',
+        owner: 'FSO_IRK'
+    },
+    {
+        name: 'Иркутск, студгородок',
+        year: 2026,
+        url: './maps/other/irkutsk_studgorodok_2026.webp',
+        link: ['./original_maps/other/irkutsk_studgorodok_2026_05_16_omaps.webp','./original_maps/other/irkutsk_studgorodok_2026_05_17_omaps.webp'],
+        bounds: [[52.2662467, 104.2583549], [52.2669755, 104.2702746], [52.2563573, 104.2596316]],
+        info: 'Кросс-эстафета.',
+        author: 'PSTVTV',
+        region: 'IRKUTSK',
+        owner: 'FSO_IRK'
     },
     // --- Калининградская обл ---
     {

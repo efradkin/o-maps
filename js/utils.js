@@ -116,8 +116,7 @@ const regions = {
         name: 'Забайкальский край'
     },
     IRKUTSK: {
-        name: 'Иркутская обл',
-        logo: 'irkutsk_rogaine.webp'
+        name: 'Иркутская обл'
     },
     KABARDA: {
         name: 'Кабардино-Балкария'

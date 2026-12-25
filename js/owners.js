@@ -666,6 +666,10 @@ let owners = {
         name: '<a href="https://fsono.ru/">ФСО Нижегородской области</a>',
         logo: 'nn_orient.gif'
     },
+    FSO_IRK: {
+        name: '<a href="https://vk.ru/fso_irk">ФСО Иркутской области</a>',
+        logo: 'fso_irk.webp'
+    },
     NN_RORAINE: {
         name: '<a href="https://nn-rogaine.ru/">Нижегородский рогейн</a>',
         logo: 'nn_rogaine.gif'
