@@ -15337,7 +15337,9 @@ let fsorEvents = [
         o_gps: {
             '12-Ж14': 20030,
             '12-М16': 20031
-        }
+        },
+        publish: 'https://t.me/thebestmapmaker/44',
+        map: 'tomsk_akademgorodok_2024_07_13'
     },
     {
         id: 'MAJOR_20240731_1',
@@ -15436,7 +15438,9 @@ let fsorEvents = [
         bulletin: 'https://orgeo.ru/files/event/file/36269_f6210a88d1.pdf',
         res: 'https://rufso.orgeo.ru/event/results/36269',
         starters: {'2024-08-23': 147, '2024-08-25': 163},
-        finishers: {'2024-08-23': 125, '2024-08-25': 152}
+        finishers: {'2024-08-23': 125, '2024-08-25': 152},
+        publish: ['https://t.me/thebestmapmaker/67','https://t.me/thebestmapmaker/69','https://t.me/thebestmapmaker/71'],
+        map: 'barnaul_gagarina_2024_08_24'
     },
     {
         id: 'MAJOR_20240829_1',
@@ -16140,7 +16144,9 @@ let fsorEvents = [
             '20-2': 21302,
             '21': 21303,
             '22': 21304
-        }
+        },
+        map: 'barnaul_gagarina_2024_12_20',
+        publish: 'https://t.me/thebestmapmaker/162'
     },
     {
         id: 'MAJOR_20250103_1',

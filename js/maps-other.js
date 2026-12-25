@@ -35,7 +35,42 @@ let otherMaps = [
         bounds: [[53.3026720, 83.7034607], [53.2997996, 83.7422562], [53.2863583, 83.6998343]],
         author: ['PSTVTV','ZKN_V'],
         type: 'WINTER',
-        region: 'ALTAYSKI_KRAI'
+        region: 'ALTAYSKI_KRAI',
+        owner: 'SFSO_ALTAI_KRAI'
+    },
+    {
+        name: 'Барнаул, ДОЛ Гагарина',
+        date: '2024-12-20',
+        url: './maps/other/barnaul_gagarina_2024_12_20.webp',
+        link: './original_maps/other/barnaul_gagarina_2024_12_20_omaps.webp',
+        bounds: [[53.2881798, 83.5973310], [53.2856143, 83.6302042], [53.2742728, 83.5940266]],
+        author: ['PSTVTV','ZKN_V','BNDRNKO_S'],
+        type: 'WINTER',
+        region: 'ALTAYSKI_KRAI',
+        owner: 'SFSO_ALTAI_KRAI'
+    },
+    {
+        name: 'Барнаул, ДОЛ Гагарина',
+        date: '2024-08-25',
+        url: './maps/other/barnaul_gagarina_2024_08_24.webp',
+        link: './original_maps/other/barnaul_gagarina_mtbo_2024_08_24_omaps.gif',
+        bounds: [[53.2920534, 83.6010003], [53.2887955, 83.6422634], [53.2739649, 83.5965586]],
+        author: ['PSTVTV','ZKN_V','BNDRNKO_S'],
+        type: 'VELO',
+        region: 'ALTAYSKI_KRAI',
+        owner: 'SFSO_ALTAI_KRAI'
+    },
+    {
+        name: 'Зудилово',
+        year: 2016,
+        date: '2024-10-05',
+        url: './maps/other/zudilovo_2024_10_05.webp',
+        link: './original_maps/other/zudilovo_2024_10_05_omaps.webp',
+        bounds: [[53.5089274, 83.9194107], [53.5068346, 83.9452887], [53.4968539, 83.9172220]],
+        author: 'PSTVTV',
+        region: 'ALTAYSKI_KRAI',
+        owner: 'SFSO_ALTAI_KRAI',
+        publish: 'https://t.me/thebestmapmaker/105'
     },
     {
         name: 'Семинский перевал',
@@ -55,7 +90,7 @@ let otherMaps = [
         link: './original_maps/other/seminsky_2026_12_19_winter_omaps.webp',
         bounds: [[51.0566910, 85.5959415], [51.0541823, 85.6291151], [51.0407733, 85.5935812]],
         type: ['WINTER'],
-        author: 'PSTVTV',
+        author: ['ZKN_V','IVNV_S'],
         owner: 'SFSO_ALTAI',
         region: 'ALTAI'
     },
@@ -68,6 +103,17 @@ let otherMaps = [
         author: ['PSTVTV','ZKN_V','PZDV_S'],
         owner: 'SFSO_ALTAI',
         region: 'ALTAI'
+    },
+    // --- Томск ---
+    {
+        name: 'Томск, Академгородок',
+        date: '2024-07-13',
+        url: './maps/other/tomsk_akademgorodok_2024_07_13.webp',
+        link: './original_maps/other/tomsk_akademgorodok_2024_07_13_omaps.gif',
+        author: 'SKRPKO_S',
+        bounds: [[56.4828993, 85.0247812], [56.4804347, 85.0548220], [56.4584121, 85.0183010]],
+        region: 'TOMSK',
+        owner: 'FSO_TOMSK'
     },
     // --- Архангельск ---
     {
@@ -417,6 +463,16 @@ let otherMaps = [
         link: ['./original_maps/other/irkutsk_studgorodok_2026_05_16_omaps.webp','./original_maps/other/irkutsk_studgorodok_2026_05_17_omaps.webp'],
         bounds: [[52.2662467, 104.2583549], [52.2669755, 104.2702746], [52.2563573, 104.2596316]],
         info: 'Кросс-эстафета.',
+        author: 'PSTVTV',
+        region: 'IRKUTSK',
+        owner: 'FSO_IRK'
+    },
+    {
+        name: 'о Ольхон, Улан-Хушин',
+        year: 2021,
+        url: './maps/other/olkhon_ulan_hushin_2021.webp',
+        link: ['./original_maps/other/olkhon_ulan_hushin_2021_omaps.webp','./original_maps/other/olkhon_ulan_hushin_2021_omaps.ocd'],
+        bounds: [[53.2724507, 107.5309610], [53.2720273, 107.5447583], [53.2642632, 107.5303388]],
         author: 'PSTVTV',
         region: 'IRKUTSK',
         owner: 'FSO_IRK'
@@ -1297,6 +1353,16 @@ let otherMaps = [
         owner: 'ZAMOTA',
         region: 'KRASNODAR',
         start: 'RUS'
+    },
+    {
+        name: 'Сириус, Музыкальный сад',
+        year: 2024,
+        url: './maps/south/music_garden_2024.webp',
+        link: './original_maps/south/music_garden_2024_omaps.webp',
+        bounds: [[43.4013683, 39.9564278], [43.4008538, 39.9623287], [43.3991389, 39.9561703]],
+        publish: 'https://t.me/thebestmapmaker/119',
+        author: 'PSTVTV',
+        region: 'KRASNODAR',
     },
     {
         name: 'бульвар Черняховского',

@@ -807,7 +807,7 @@ let authors = {
     SHKRN_D: { name: 'Шакарян Дмитрий' },
     VLKV_E: { name: 'Волков Егор' },
     ZHBNCHK: { name: 'Жбанчик Василий' },
-    ZKN_V: { name: 'Заикин Валерий' },
+    ZKN_V: { name: 'Заикин Валерий' }, // Валерьевич
     ZNVJV_A: {
         name: 'Зиновьев Артём',
         logo: 'samara.webp'
@@ -907,6 +907,7 @@ let authors = {
     BCHNV_A: { name: 'Бучнев А.' },
     BLSS: { name: 'Baleišis Edvardas' },
     BNDR_N: { name: 'Бондарь Николай' },
+    BNDRNKO_S: { name: 'Бондаренко Сергей' }, // Васильевич
     BRDNSV_A: { name: 'Бердоносов А.' },
     BRDV_M: { name: 'Бородаев М.' },
     BRV_D: { name: 'Бареев Денис' },
@@ -929,6 +930,7 @@ let authors = {
     GVLDS_J_G: { name: 'Gvildys Jonas Gediminas' },
     IDLBV: { name: 'Идельбаев Нурбулат' }, // Волгодонск
     IVNNKO_V: { name: 'Иваненко В.' },
+    IVNV_S: { name: 'Иванов Сергей' },
     IVSCHNKO_S: { name: 'Иващенко Сергей' }, // Олегович
     JVSA_A: { name: 'Jovaiša Andrius' },
     KHLDV_V: { name: 'Хлудов В.' }, // С.

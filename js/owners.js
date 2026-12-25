@@ -271,19 +271,6 @@ let owners = {
         name: '<a href="https://rufso.ru/">Федерация спортивного ориентирования России</a>',
         logo: 'fsor.webp'
     },
-    SFSO_STAVROPOL: {
-        name: '<a href="https://www.fso-sk.ru/">Федерация спортивного ориентирования Ставропольского края</a>',
-        logo: 'len_obl.gif'
-    },
-    SFSO_ALTAI: {
-        name: '<a href="https://vk.ru/orienteering04">Федерация спортивного ориентирования республики Алтай</a>',
-        logo: 'altai.webp'
-    },
-    STAVROPOL_IKAR: {
-        title: '<a href="https://o-ikar.com">Клуб активного отдыха, спорта и путешествий ИКАР</a>',
-        name: '<a href="https://o-ikar.com">Клуб активного отдыха, спорта и путешествий ИКАР</a> (СКНП ФСО СК), Дегтярев Дмитрий Михайлович (+7 915 260 36 52).',
-        logo: 'stavropol_ikar.gif',
-    },
     IOF: {
         name: '<a href="https://orienteering.sport/">International Orienteering Federation (IOF)</a>',
         logo: 'iof.gif'
@@ -669,6 +656,27 @@ let owners = {
     FSO_IRK: {
         name: '<a href="https://vk.ru/fso_irk">ФСО Иркутской области</a>',
         logo: 'fso_irk.webp'
+    },
+    SFSO_STAVROPOL: {
+        name: '<a href="https://www.fso-sk.ru/">Федерация спортивного ориентирования Ставропольского края</a>',
+        logo: 'len_obl.gif'
+    },
+    SFSO_ALTAI: {
+        name: '<a href="https://vk.ru/orienteering04">Федерация спортивного ориентирования республики Алтай</a>',
+        logo: 'altai.webp'
+    },
+    SFSO_ALTAI_KRAI: {
+        name: '<a href="http://altaicompass.com/">Федерация спортивного ориентирования Алтайского края</a>',
+        logo: 'altai_krai_fso.webp'
+    },
+    FSO_TOMSK: {
+        name: '<a href="http://orient.tomsk.ru/">Томская федерация спортивного ориентирования</a>',
+        logo: 'tomsk_fso.webp'
+    },
+    STAVROPOL_IKAR: {
+        title: '<a href="https://o-ikar.com">Клуб активного отдыха, спорта и путешествий ИКАР</a>',
+        name: '<a href="https://o-ikar.com">Клуб активного отдыха, спорта и путешествий ИКАР</a> (СКНП ФСО СК), Дегтярев Дмитрий Михайлович (+7 915 260 36 52).',
+        logo: 'stavropol_ikar.gif',
     },
     NN_RORAINE: {
         name: '<a href="https://nn-rogaine.ru/">Нижегородский рогейн</a>',
