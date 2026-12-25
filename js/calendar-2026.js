@@ -5119,6 +5119,7 @@ let events2026 = [
         place: 'Сосновый бор, МБОУ Лицей №8',
         coord: [59.893131, 29.09503],
         orgeo: 57179,
+        orgeo_live: true,
         link: 'https://vk.ru/wall-201330282_2756',
         bulletin: ['https://vk.ru/s/v1/doc/WZ6-7t6gNMo7cGavjhJWcMeroLOlfHtrcD58n0wdOeIo0IWP1kY','https://vk.ru/s/v1/doc/8KdjW_MY5WyUsxRX0FI-vguM9Pq-LNhuFGxtp5tFssCRmXteDTQ'],
         endReg: '2026-12-23 23:00',
@@ -5132,6 +5133,7 @@ let events2026 = [
         fmt: 'классика',
         coord: [60.075413, 30.295387],
         orgeo: 57701,
+        orgeo_live: true,
         endReg: '2026-12-26 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/57701_063be965b0.pdf',
         owner: 'WN'
