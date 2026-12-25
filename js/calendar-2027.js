@@ -15,7 +15,8 @@ let events2027 = [
         name: 'Открытие сезона',
         type: 'SKI',
         fmt: 'маркир',
-        owner: 'SFSO_SPB'
+        owner: 'SFSO_SPB',
+        o_site: '260109_markir'
     },
     {
         id: 'SPB_20270110_1',
@@ -76,7 +77,10 @@ let events2027 = [
         name: 'ЧиП СПб, ЧиП ЛО',
         start: ['SPB_CHAMP','SPB_CHAMP_SKI','LO_CHAMP'],
         type: 'SKI',
-        fmt: 'маркир'
+        fmt: 'маркир',
+        o_site: '260123_markir',
+        o_reg: 1769,
+        endReg: '2027-01-20'
     },
     {
         id: 'SPB_20270124_1',
@@ -85,7 +89,8 @@ let events2027 = [
         name: 'ЧиП СПб',
         start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
         type: 'SKI',
-        fmt: 'масстарт'
+        fmt: 'масстарт',
+        o_site: '260124_LG_OS'
     },
     {
         id: 'SPB_20270206_1',
@@ -165,6 +170,15 @@ let events2027 = [
         bulletin: 'https://orgeo.ru/files/event/file/56720_1bb0d824f1.pdf'
     },
     {
+        id: 'SPB_20270223_2',
+        date: '2027-02-23',
+        place: 'Зеркальный',
+        name: 'ЧиП СПб',
+        start: ['SPB_CHAMP','SPB_CHAMP_SKI'],
+        type: 'SKI',
+        fmt: 'классика'
+    },
+    {
         id: 'SPB_20270227_1',
         date: '2027-02-27',
         endDate: '2027-02-28',
@@ -175,8 +189,17 @@ let events2027 = [
         owner: 'SFSO_SPB'
     },
     {
+        id: 'SPB_20270307_1',
+        date: '2027-03-07',
+        place: 'Ленинградская область, Всеволожский район',
+        name: 'Чемпионат ВУЗов, открытый старт',
+        type: 'SKI',
+        fmt: 'классика',
+        owner: 'SFSO_SPB'
+    },
+    {
         id: 'SPB_20270314_1',
-        date: '2027-03-14',
+        date: '2027-03-08',
         place: 'Южно-Приморский парк',
         name: 'Снежная Тропа, 2-й этап',
         start: 'SNOW_WAY',
@@ -582,6 +605,7 @@ let events2027 = [
         date: '2027-10-24',
         place: 'Ленинградская область',
         name: 'Чемпионат ВУЗов',
+        fmt: 'классика',
         owner: 'SFSO_SPB'
     },
     {

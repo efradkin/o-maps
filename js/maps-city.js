@@ -859,6 +859,19 @@ let cityMaps = [
         owner: 'TMKN'
     },
     {
+        name: 'ул Пограничника Гарькавого, ДДТ Красносельского р-она',
+        year: 2026,
+        url: './maps/city/garkavogo_2026.webp',
+        link: './original_maps/city/garkavogo_2026_omaps.webp',
+        bounds: [[59.8456880, 30.1405621], [59.8446747, 30.1501966], [59.8357160, 30.1366353]],
+        order: {
+            info: 'Карта требует проверки и корректировки.'
+        },
+        type: ['CITY'],
+        author: 'TMKN',
+        owner: 'TMKN'
+    },
+    {
         name: 'Школа №354, сквер Грязнова',
         year: 2026,
         url: './maps/city/school_354_2026.webp',
