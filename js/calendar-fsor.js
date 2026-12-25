@@ -16930,7 +16930,8 @@ let fsorEvents = [
             '16-М': 23415,
             '16-Ж': 23416
         },
-        endReg: '2025-09-07 15:00'
+        endReg: '2025-09-07 15:00',
+        map: 'odinsk_2025'
     },
     {
         id: 'MAJOR_20250912_1',
@@ -16950,9 +16951,7 @@ let fsorEvents = [
             'https://t.me/lamporient/7823'
         ],
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/370', // Кросс-классика 12.09.2025, М и Ж (канал зам. по СТО/картографа)
-        ]
+        publish: 'https://t.me/thebestmapmaker/370'
     },
     {
         id: 'MAJOR_20250913_1',
@@ -16971,9 +16970,7 @@ let fsorEvents = [
             'https://t.me/lamporient/7836'
         ],
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/372', // Кросс-лонг 13.09.2025, М и Ж, две части карты
-        ]
+        publish: 'https://t.me/thebestmapmaker/372'
     },
     {
         id: 'MAJOR_20250915_1',
@@ -16990,9 +16987,7 @@ let fsorEvents = [
         o_stuff: 7565,
         video: 'https://t.me/lamporient/7853',
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/376', // Кросс-эстафета 3 чел. 15.09.2025
-        ]
+        publish: 'https://t.me/thebestmapmaker/376'
     },
     {
         id: 'MAJOR_20250916_1',
@@ -17010,9 +17005,7 @@ let fsorEvents = [
         photo: 'https://vk.com/album-9752432_308450718',
         video: 'https://t.me/lamporient/7860',
         start: 'RUS',
-        maps: [
-            // 'https://t.me/thebestmapmaker/378', // Кросс-многодневный 16.09.2025, М и Ж
-        ]
+        publish: 'https://t.me/thebestmapmaker/378'
     },
     {
         id: 'MAJOR_20250916_2',

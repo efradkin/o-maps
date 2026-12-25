@@ -16721,7 +16721,9 @@ let commonEvents = [
         bulletin: 'http://altaicompass.com/files/buleten_SFO_barnaul_2025_01.pdf',
         starters: {'2026-01-23': 254, '2026-01-24': 259},
         finishers: {'2026-01-23': 215, '2026-01-24': 241},
-        o_gps: 24157
+        o_gps: 24157,
+        publish: 'https://t.me/thebestmapmaker/482',
+        map: 'barnaul_lentochny_bor_2026_01_24'
     },
     {
         id: 'MAJOR_20260126_1',

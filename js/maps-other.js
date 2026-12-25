@@ -27,6 +27,17 @@ let otherMaps = [
         region: 'ALTAYSKI_KRAI'
     },
     {
+        name: 'Барнаул, Ленточный Бор',
+        date: '2026-01-24',
+        url: './maps/other/barnaul_lentochny_bor_2026_01_24.webp',
+        link: './original_maps/other/barnaul_lentochny_bor_2026_01_24_omaps.webp',
+        info: 'ЧиП СФО, Кубок Алтайского края.',
+        bounds: [[53.3026720, 83.7034607], [53.2997996, 83.7422562], [53.2863583, 83.6998343]],
+        author: ['PSTVTV','ZKN_V'],
+        type: 'WINTER',
+        region: 'ALTAYSKI_KRAI'
+    },
+    {
         name: 'Семинский перевал',
         date: '2026-12-14',
         url: './maps/other/seminsky_2026_12_14.webp',
@@ -407,6 +418,16 @@ let otherMaps = [
         bounds: [[52.2662467, 104.2583549], [52.2669755, 104.2702746], [52.2563573, 104.2596316]],
         info: 'Кросс-эстафета.',
         author: 'PSTVTV',
+        region: 'IRKUTSK',
+        owner: 'FSO_IRK'
+    },
+    {
+        name: 'Ангарск, Одинск',
+        year: 2025,
+        url: './maps/other/odinsk_2025.webp',
+        link: ['./original_maps/other/odinsk_2025_09_12_omaps.webp','./original_maps/other/odinsk_2025_09_13_1_omaps.webp','./original_maps/other/odinsk_2025_09_13_2_omaps.webp','./original_maps/other/odinsk_2025_09_16_omaps.webp'],
+        bounds: [[52.4513019, 103.7208509], [52.4537865, 103.7633801], [52.4118700, 103.7264729]],
+        author: ['PZDV_S','JASHPTRV'],
         region: 'IRKUTSK',
         owner: 'FSO_IRK'
     },
