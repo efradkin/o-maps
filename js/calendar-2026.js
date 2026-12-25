@@ -5113,6 +5113,15 @@ let events2026 = [
         endReg: '2026-12-22 16:00'
     },
     {
+        id: 'SPB_20261225_1',
+        date: '2026-12-25',
+        name: '«По следам Деда МОРОЗА»',
+        place: 'Сквер "500ка"',
+        fmt: 'спринт - общий старт',
+        coord: [59.716221, 30.418768],
+        orgeo: 57778
+    },
+    {
         id: 'SPB_20261226_1',
         date: '2026-12-26',
         name: 'Приз Деда Мороза', // !
@@ -5123,7 +5132,8 @@ let events2026 = [
         link: 'https://vk.ru/wall-201330282_2756',
         bulletin: ['https://vk.ru/s/v1/doc/WZ6-7t6gNMo7cGavjhJWcMeroLOlfHtrcD58n0wdOeIo0IWP1kY','https://vk.ru/s/v1/doc/8KdjW_MY5WyUsxRX0FI-vguM9Pq-LNhuFGxtp5tFssCRmXteDTQ'],
         endReg: '2026-12-23 23:00',
-        owner: 'YUVENTA'
+        owner: 'YUVENTA',
+        map: 'sosnovy_bor_2021_05_30'
     },
     {
         id: 'SPB_20261227_1',
