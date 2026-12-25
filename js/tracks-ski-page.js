@@ -30,9 +30,8 @@ function getSkiTrackStyle(track) {
 function initSkiPOI(map) {
     if (!map || typeof skiPoiLayer === 'undefined' || map._skiPoiInitialized) return;
 
-    // POI должны быть выключены при открытии страницы.
-    // Данные загружаются только после включения слоя галочкой.
-    if (map.hasLayer(skiPoiLayer)) map.removeLayer(skiPoiLayer);
+    // По умолчанию слой POI выключен. Данные загружаются только после включения слоя
+    // галочкой или сразу, если галочка сохранилась с прошлого раза (см. конец функции).
     map._skiPoiInitialized = true;
 
     const dataUrl = 'data/ski-poi.geojson';
@@ -228,4 +227,10 @@ function initSkiPOI(map) {
             if (manualLayer) map.removeLayer(manualLayer);
         }
     });
+
+    // слой уже включён сохранённой галочкой (restoreLayersState в main.js)
+    if (map.hasLayer(skiPoiLayer)) {
+        getManualLayer().addTo(map);
+        scheduleRefresh();
+    }
 }

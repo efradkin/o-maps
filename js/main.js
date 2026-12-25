@@ -815,6 +815,104 @@ function buildTrackPopup(t, gpxLayer) {
     return result;
 }
 
+// Галочки переключателя слоёв запоминаются в браузере, как место и масштаб карты:
+// localStorage REGION_KEY + '.layers' = {название слоя: true|false}. Пишутся только слои,
+// которые переключал пользователь, остальные открываются как задано на странице.
+// У tracks.html тот же REGION_KEY, что у spb.html, но слои другие - поэтому свой ключ.
+const LAYERS_KEY = (typeof REGION_KEY !== 'undefined' ? REGION_KEY : 'map') + (loadTracksRequired ? '.tracks' : '') + '.layers';
+
+// Если адрес сам задаёт, что показать (конкретная карта, старт, автор, слой и т.п.), страница
+// открывается со слоями по умолчанию, и галочки не запоминаются.
+const LAYERS_URL_PARAMS = ['map', 'onlymap', 'track', 'onlytrack', 'tracks', 'track-type', 'track-month',
+    'type', 'start', 'startYear', 'year', 'all-years', 'retro', 'author', 'owner', 'planner', 'region',
+    'wo-author', 'only-wo-author', 'only-wo-full', 'restricted', 'ocad', 'orders', 'me', 'only-me', 'major',
+    'calendar', 'event-type', 'poi', 'oopt', 'embedded'];
+
+function isLayersStateUsed() {
+    // у «Карты карт» (pageOverlayContents) своё запоминание - в map-of-maps.js
+    return typeof pageOverlayContents !== 'function' && !LAYERS_URL_PARAMS.some(p => urlParams.has(p));
+}
+
+function layerStateName(label) {
+    return label.replace(/<[^>]*>/g, '').trim();
+}
+
+function loadLayersState() {
+    try {
+        return JSON.parse(localStorage.getItem(LAYERS_KEY)) || {};
+    } catch (e) {
+        return {};
+    }
+}
+
+function saveLayerState(label, on) {
+    if (isLayersStateUsed()) {
+        const state = loadLayersState();
+        state[layerStateName(label)] = on;
+        localStorage.setItem(LAYERS_KEY, JSON.stringify(state));
+    }
+}
+
+// Включить/выключить слои по сохранённым галочкам. Вызывается до создания переключателя
+// (он сам берёт состояние галочек с карты) и после createPane() для слоёв со своими pane.
+function restoreLayersState(contents) {
+    if (!isLayersStateUsed()) {
+        return;
+    }
+    const state = loadLayersState();
+    for (const label in contents) {
+        const layer = contents[label];
+        const on = state[layerStateName(label)];
+        if (!layer || typeof on !== 'boolean') {
+            continue;
+        }
+        if (on) {
+            activateLayer(layer);
+            map.addLayer(layer);
+        } else {
+            removeFromArray(activeLayers, layer);
+            map.removeLayer(layer);
+        }
+    }
+}
+
+// Слайдер годов (starts.html) тоже запоминается: REGION_KEY + '.years' = 'начало,конец',
+// для одного года (без «Диапазона») - отдельно, '.years.single' = 'год'. Крайнее положение
+// хранится пустым: появится новый год - слайдер по-прежнему дойдёт до конца.
+function yearsKey() {
+    return (typeof REGION_KEY !== 'undefined' ? REGION_KEY : 'map') + (timeline ? '.years.single' : '.years');
+}
+
+// начальное положение слайдера: [год] или [начало, конец]; years - все годы по порядку
+function initialSliderYears(years) {
+    const first = years[0];
+    const last = years[years.length - 1];
+    const saved = isLayersStateUsed() ? (localStorage.getItem(yearsKey()) || '').split(',') : [];
+    const pick = (year, def) => years.includes(year) ? year : def;
+    if (timeline) {
+        return [YEAR_PARAM ?? pick(saved[0], last)];
+    }
+    const start = pick(saved[0], first);
+    const end = pick(saved[1], last);
+    return Number(start) <= Number(end) ? [start, end] : [first, last];
+}
+
+function saveSliderYears(years, vals) {
+    if (!isLayersStateUsed()) {
+        return;
+    }
+    const last = years[years.length - 1];
+    const [start, end] = vals.split(',');
+    const value = timeline
+        ? (start === last ? '' : start)
+        : (start === years[0] ? '' : start) + ',' + (end === last ? '' : end);
+    if (value === '' || value === ',') {
+        localStorage.removeItem(yearsKey());
+    } else {
+        localStorage.setItem(yearsKey(), value);
+    }
+}
+
 let searchBox;
 if (mapElement) {
 
@@ -965,6 +1063,7 @@ if (mapElement) {
     // чекбокс/пункт меню меняет activeLayers, а показ пересчитывает syncMaps()
     map.on('overlayadd', function (e) {
         activateLayer(overlayMapsContents[e.name]);
+        saveLayerState(e.name, true);
         syncMaps();
         if (loadTracksRequired && allOrientGroups.includes(e.layer)) {
             loadTracks();
@@ -973,6 +1072,7 @@ if (mapElement) {
 
     map.on('overlayremove', function (e) {
         removeFromArray(activeLayers, overlayMapsContents[e.name]);
+        saveLayerState(e.name, false);
         syncMaps();
     });
 
@@ -1034,6 +1134,7 @@ if (mapElement) {
         layerControlCollapsed = true;
     }
     overlayMapsContents = buildOverlayMapsContents();
+    restoreLayersState(overlayMapsContents);
 
     if (!HAS_EMBEDDED_PARAM) {
         layerControl = L.control.layers(
@@ -1590,7 +1691,7 @@ if (mapElement) {
 
         loadPOI();
 
-        // Подключаем обработчики слоя лыжных POI. Сам слой здесь не включаем.
+        // Подключаем обработчики слоя лыжных POI. Сам слой включается галочкой (или сохранённой галочкой).
         if (typeof SKI_TRACKS_PAGE !== 'undefined' && SKI_TRACKS_PAGE &&
             typeof initSkiPOI === 'function') {
             initSkiPOI(map);
@@ -1802,11 +1903,12 @@ function checkMapsLoad() {
                     target: '#year_slider',
                     values: years,
                     range: !timeline,
-                    set: timeline ? [YEAR_PARAM ?? years[years.length - 1]] : [years[0], years[years.length - 1]],
+                    set: initialSliderYears(years),
                     labels: wideScreen,
                     tooltip: !wideScreen,
                     onChange: function (vals) {
                         processYearSlider(years, vals);
+                        saveSliderYears(years, vals);
                     }
                 });
             }
