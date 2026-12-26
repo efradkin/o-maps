@@ -5145,7 +5145,7 @@ let events2026 = [
         orgeo: 57701,
         orgeo_live: true,
         endReg: '2026-12-26 20:00',
-        bulletin: 'https://orgeo.ru/files/event/file/57701_063be965b0.pdf',
+        bulletin: 'https://orgeo.ru/files/event/file/57701_4a9ff3b6f2.pdf',
         owner: 'WN'
     }
 ];

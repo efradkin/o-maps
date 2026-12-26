@@ -4619,6 +4619,7 @@ let mskEvents2026 = [
         fmt: "ЛГ-классика",
         coord: [55.569206, 37.559811],
         orgeo: 56839,
+        orgeo_live: true,
         endReg: "2026-12-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56839_1bb32e3826.pdf",
         owner: "FSO_MSK"
@@ -4632,6 +4633,7 @@ let mskEvents2026 = [
         fmt: "ЛГ-классика",
         coord: [55.569206, 37.559811],
         orgeo: 56839,
+        orgeo_live: true,
         endReg: "2026-12-20 23:55",
         bulletin: "https://orgeo.ru/files/event/file/56839_1bb32e3826.pdf",
         owner: "FSO_MSK"
