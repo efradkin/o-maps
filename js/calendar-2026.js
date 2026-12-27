@@ -5133,7 +5133,9 @@ let events2026 = [
         bulletin: ['https://vk.ru/s/v1/doc/WZ6-7t6gNMo7cGavjhJWcMeroLOlfHtrcD58n0wdOeIo0IWP1kY','https://vk.ru/s/v1/doc/8KdjW_MY5WyUsxRX0FI-vguM9Pq-LNhuFGxtp5tFssCRmXteDTQ'],
         endReg: '2026-12-23 23:00',
         owner: 'YUVENTA',
-        map: 'sosnovy_bor_2021_05_30'
+        map: 'sosnovy_bor_2021_05_30',
+        me: 'М50',
+        strava: 21470485197
     },
     {
         id: 'SPB_20261227_1',
@@ -5146,6 +5148,11 @@ let events2026 = [
         orgeo_live: true,
         endReg: '2026-12-26 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/57701_4a9ff3b6f2.pdf',
-        owner: 'WN'
+        split: 'https://o-site.spb.ru/_races/261129_bn/261227_res.html',
+        starters: 206,
+        finishers: 198,
+        owner: 'WN',
+        me: 'MA',
+        strava: 21482537245
     }
 ];
