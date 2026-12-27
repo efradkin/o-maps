@@ -324,7 +324,7 @@ let owners = {
         logo: 'sertolovo.webp'
     },
     TMKN: {
-        name: 'Темкин Вениамин Яковлевич, temkinv60@mail.ru.'
+        name: 'Темкин Вениамин Яковлевич, <a href="mailto:temkinv60@mail.ru">temkinv60@mail.ru</a>.'
     },
     TKMKVA_P: {
         name: 'Токмакова Полина'
@@ -336,7 +336,7 @@ let owners = {
         name: 'Трофимов Александр'
     },
     TZV_Y: {
-        name: 'Тизяев Ю.В. По вопросам использования карты обращайтесь к Даниилу Пьянкову (<a href="dan-p@yandex.ru">dan-p@yandex.ru</a>).'
+        name: 'Тизяев Ю.В. По вопросам использования карты обращайтесь к Даниилу Пьянкову (<a href="mailto:dan-p@yandex.ru">dan-p@yandex.ru</a>).'
     },
     VOLKOV_AM: {
         name: 'Волков А.М.',

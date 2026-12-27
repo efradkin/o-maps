@@ -501,6 +501,16 @@ let pskovMaps = [
         type: ['CITY','SPRINT']
     },
     {
+        name: 'сквер им 60-летия Великого Октября',
+        year: 2026,
+        url: './maps/pskov/october_square_2026.webp',
+        link: './original_maps/pskov/october_square_2026_omaps.webp',
+        bounds: [[57.8186866, 28.3163917], [57.8185438, 28.3236015], [57.8163609, 28.3162844]],
+        author: 'TMKN',
+        owner: 'TMKN',
+        type: ['PARK']
+    },
+    {
         name: 'сквер Искусств',
         year: 2021,
         url: './maps/pskov/arts_square_2021.webp',

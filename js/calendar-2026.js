@@ -5147,7 +5147,7 @@ let events2026 = [
         fmt: 'классика',
         coord: [60.075413, 30.295387],
         orgeo: 57701,
-        orgeo_live: true,
+        // ! orgeo_live: true,
         endReg: '2026-12-26 20:00',
         bulletin: 'https://orgeo.ru/files/event/file/57701_4a9ff3b6f2.pdf',
         split: 'https://o-site.spb.ru/_races/261129_bn/261227_res.html',
@@ -5156,6 +5156,7 @@ let events2026 = [
         owner: 'WN',
         me: 'MA',
         strava: 21482537245,
-        foto: 5
+        foto: 5,
+        map: 'shuvalovsky_wn_2017'
     }
 ];

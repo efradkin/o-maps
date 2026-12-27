@@ -401,6 +401,16 @@ let schoolMaps = [
         type: ['CITY']
     },
     {
+        name: 'Школа №466',
+        year: 2026,
+        url: './maps/schools/school_466_2026.webp',
+        link: './original_maps/schools/school_466_2026_omaps.webp',
+        bounds: [[60.1168714, 30.1702917], [60.1169409, 30.1733279], [60.1154281, 30.1703668]],
+        author: 'TMKN',
+        owner: 'TMKN',
+        type: ['CITY']
+    },
+    {
         name: 'Школа №437',
         year: 2013,
         url: './maps/city/school_437_2013.webp',
