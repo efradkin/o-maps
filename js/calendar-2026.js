@@ -4789,8 +4789,7 @@ let events2026 = [
         name: 'Снежная тропа',
         place: 'парк Сосновка',
         o_site: '261122_st',
-        orgeo: 38447,
-        orgeo_live: true,
+        // ! orgeo, orgeo_live
         o_reg: 1763,
         start: 'SNOW_WAY',
         fmt: 'спринт',
@@ -5075,6 +5074,8 @@ let events2026 = [
         name: 'Приз Деда Мороза',
         place: 'Кавголово',
         o_site: '261220',
+        orgeo: 38447,
+        orgeo_live: true,
         o_reg: 1766,
         coord: [60.173629, 30.524763],
         endReg: '2026-12-17',

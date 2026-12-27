@@ -292,7 +292,10 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   страница соревнования перечитывается при каждом запуске в день старта и ещё
   2 дня (HOT_EVENT_DAYS: протоколы и сплиты выкладывают в течение дня), потом
   раз в сутки до 30 дней после старта, потом — ещё одно, итоговое чтение, и
-  больше она не запрашивается. Это можно сдвинуть в обе стороны:
+  больше она не запрашивается. Протокол дня orgeo после первых 3 дней
+  сначала проверяется одной CSV-выгрузкой: она не изменилась — JSON не
+  перекачивается (итоговое чтение через 30 дней — всегда полное).
+  Это можно сдвинуть в обе стороны:
   --refresh         заново запросить всё: страницы и файлы области
   --no-refresh      ничего уже прочитанного не перечитывать, даже страницы
                     недавних стартов: запрашивается только то, чего ещё нет в
@@ -947,7 +950,8 @@ class Net:
     def _stat(self, host):
         return self.stats.setdefault(host, {'n': 0, 't': 0.0, 'fail': 0, 'skip': 0, 'row': 0})
 
-    def get(self, url):
+    def get(self, url, retry_5xx=True):
+        """retry_5xx=False — ответ 5xx вернуть сразу: сервер ответил, повтор даст то же (сбои связи повторяются)."""
         if self.offline:
             return Resp(url, error='нет сети (--offline)')
         host = host_of(url)
@@ -970,6 +974,8 @@ class Net:
                 if ex.code in (400, 401, 403, 404, 410):
                     return Resp(url, status=ex.code, error='HTTP %d' % ex.code)
                 last, code = 'HTTP %d' % ex.code, ex.code
+                if not retry_5xx:
+                    break
             except Exception as ex:                    # сеть, таймаут, сертификат
                 last = '%s: %s' % (type(ex).__name__, ex)
                 ok_conn = False
@@ -1778,6 +1784,7 @@ ORGEO_GROUP = 'https://orgeo.ru/online/finish/%d?s=%d&d=%s&dist_names=%%5B%%5D&a
 ORGEO_XLS_VERSION = 2           # выгрузки, отброшенные прежде как «не Excel» (CSV), перекачиваются один раз
 ORGEO_FULL_QUERY = 3000         # длина закодированного списка групп в одном запросе; больше — несколько запросов
 ORGEO_MAX_DAYS = 10             # без программы события — дни подряд до первого пустого, не больше
+ORGEO_REUSED_DAYS = 30          # то же для страницы, которую организатор использует повторно (orgeo_past)
 ORGEO_LEAD_EMPTY = 2            # сколько пустых дней в начале пробовать: без программы — дни 1 и 2; если все дни
                                 # программы пустые — ещё один сверх неё (у 33534 день 1 пустой, протокол — в дне 2,
                                 # хотя на странице события второго дня не видно)
@@ -1796,6 +1803,13 @@ def orgeo_program(text):
             if d:
                 out.append(dict(date=d.isoformat(), title=' '.join(m.group(4).split())[:120]))
     return out
+
+
+def orgeo_past(updated, day):
+    """День остался на странице от прежних стартов: организатор использует её повторно (38447: программа —
+    20.12.2026, а дни 1–5 — старты 2024 и 2025 годов, нужный — день 6). Признак — все результаты
+    обновлены раньше даты старта (больше чем за сутки). updated — даты из orgeo_parse, day — дата дня."""
+    return bool(updated and day) and max(updated) < (day - dt.timedelta(days=1)).isoformat()
 
 
 def orgeo_parse(data):
@@ -3196,21 +3210,37 @@ class Job:
             n, recs, prog_days = item
             out = []
             seen = False                            # уже был день с участниками
-            for s in range(1, ORGEO_MAX_DAYS + 1):
+            reused = False                          # на странице есть дни прежних стартов (orgeo_past)
+            for s in range(1, ORGEO_REUSED_DAYS + 1):
+                if s > ORGEO_MAX_DAYS and not reused:
+                    break
                 in_prog = s <= len(prog_days)
                 # по программе — все её дни; если все пустые, ещё ORGEO_LEAD_EMPTY - 1 день сверх программы
                 # (у 33534 в программе один день, а протокол — в дне 2)
-                if prog_days and not in_prog and (seen or s > len(prog_days) + ORGEO_LEAD_EMPTY - 1):
+                if prog_days and not in_prog and not reused and (seen or s > len(prog_days) + ORGEO_LEAD_EMPTY - 1):
                     break
                 day = dt.date.fromisoformat(prog_days[s - 1]['date']) if in_prog else last(recs)
                 jurl, xurl = ORGEO_ONLINE % (n, s), ORGEO_EXCEL % (n, s)
                 je = self.store.files.get(ukey(jurl))
+                start = dt.date.fromisoformat(prog_days[0]['date']) if prog_days else None
+                if je and je.get('path') and orgeo_past(je.get('updated'), start):
+                    reused = True                   # старый день: срок перечитывания — по его результатам
+                    day = dt.date.fromisoformat(max(je['updated']))
+                xls = None                          # CSV-выгрузка дня, если уже скачана
                 if self.orgeo_due(ukey(jurl), day):
-                    got = self.orgeo_get(n, s)
+                    if self.orgeo_quick(ukey(jurl), ukey(xurl), day):
+                        xls = self.net.get(xurl)
+                        if self.orgeo_same(ukey(xurl), xls):
+                            seen = True             # протокол не изменился — JSON не перекачивать
+                            out += [(n, s, None), (n, -s, xls)]
+                            continue
+                    got, xls = self.orgeo_get(n, s, xls)
                     out.append((n, s, got))
                     if got.ok:
                         info = orgeo_parse(got.data)
                         nonempty = bool(info and info['entries'])
+                        if nonempty and orgeo_past(info['updated'], start):
+                            reused = True
                     else:
                         nonempty = bool(je and je.get('path'))
                         if not nonempty and not in_prog:
@@ -3223,14 +3253,18 @@ class Job:
                     continue
                 seen = True
                 if self.orgeo_due(ukey(xurl), day):
-                    out.append((n, -s, self.net.get(xurl)))
+                    out.append((n, -s, xls or self.net.get(xurl)))
             return out
         if not self.net.offline:
             with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
-                for k, results in enumerate(pool.map(event, plan), 1):
-                    for n, s, r in results:
+                # по мере готовности, а не по порядку: одно долгое событие не держит полосу прогресса
+                for k, done in enumerate(cf.as_completed([pool.submit(event, x) for x in plan]), 1):
+                    for n, s, r in done.result():
                         if r is not None:
                             self.orgeo_keep(n, s, r)
+                        else:                       # не изменился (orgeo_same): только дата проверки
+                            self.store.files[ukey(ORGEO_ONLINE % (n, s))]['checked'] = self.today.isoformat()
+                            self.store.dirty += 1
                     prog.update(k, label)
                     if k % 20 == 0:
                         self.store.save()
@@ -3239,16 +3273,48 @@ class Job:
             self.orgeo_assign(n, recs, prog_days)
         self.store.save()
 
-    def orgeo_get(self, n, s):
+    def orgeo_quick(self, jk, xk, day):
+        """Можно ли сначала проверить день одной CSV-выгрузкой: после первых HOT_EVENT_DAYS дней, когда
+        полный JSON уже прочитан хотя бы раз после них. Итоговое чтение (через FRESH_EVENT_DAYS дней) —
+        всегда полное."""
+        j, x = self.store.files.get(jk), self.store.files.get(xk)
+        if self.a.refresh or day is None or not j or not x or not j.get('full') or j.get('error') or x.get('error'):
+            return False
+        if x.get('ext') != 'csv' or not all(e.get('path') and self.store.has(e['path']) for e in (j, x)):
+            return False
+        try:
+            read = dt.date.fromisoformat(j.get('checked'))
+        except (TypeError, ValueError):
+            return False
+        return read >= day + dt.timedelta(days=HOT_EVENT_DAYS) and \
+            self.today <= day + dt.timedelta(days=FRESH_EVENT_DAYS)
+
+    def orgeo_same(self, xk, r):
+        """CSV-выгрузка дня — та же, что в хранилище: в ней все участники, результаты и сплиты,
+        поэтому и JSON дня прежний."""
+        return r.ok and hashlib.sha256(r.data).hexdigest() == self.store.files[xk].get('sha256')
+
+    def orgeo_get(self, n, s, xls=None):
         """Полный протокол дня s события n: top_mans (список групп), затем все участники групп
         (orgeo_full_urls). Ответ — под адресом top_mans (ключ описи прежний). Несколько частей
         склеиваются в один JSON: шапка первой части, «finish» — все участники по порядку. Если полный
-        протокол не получен, ответ — ошибка (top_mans протоколом не сохраняется)."""
+        протокол не получен, ответ — ошибка (top_mans протоколом не сохраняется).
+        Возвращает (ответ, CSV-выгрузка дня или None): выгрузка нужна эстафетам, второй раз её не качать."""
         jurl = ORGEO_ONLINE % (n, s)
-        top = self.net.get(jurl)
+        top = self.net.get(jurl, retry_5xx=False)
+        if top.status >= 500:               # эстафета: повторять top_mans незачем, сразу по группам
+            if xls is None or not xls.ok:
+                xls = self.net.get(ORGEO_EXCEL % (n, s))
+            got = self.orgeo_by_groups(n, s, top, xls)
+            if got is not top:
+                return got, xls
+            top = self.net.get(jurl)        # групп в выгрузке нет: возможно, разовый сбой сервера
+        return self.orgeo_full(n, s, top), xls
+
+    def orgeo_full(self, n, s, top):
+        """Полный протокол дня по ответу top_mans (см. orgeo_get)."""
+        jurl = top.url
         if not top.ok:
-            if top.status and top.status >= 500:
-                return self.orgeo_by_groups(n, s, top)
             return top
         dists = orgeo_dists(top.data)
         if not dists:
@@ -3276,10 +3342,9 @@ class Job:
             return Resp(jurl, error='полный протокол: участников меньше, чем в top_mans')
         return Resp(jurl, status=200, data=data)
 
-    def orgeo_by_groups(self, n, s, top):
-        """top_mans отвечает ошибкой сервера (так у эстафет): список групп — из CSV-выгрузки дня,
+    def orgeo_by_groups(self, n, s, top, x):
+        """top_mans отвечает ошибкой сервера (так у эстафет): список групп — из CSV-выгрузки дня x,
         каждая группа — отдельным запросом (ORGEO_GROUP), «finish» склеиваются. Не вышло — ошибка top."""
-        x = self.net.get(ORGEO_EXCEL % (n, s))
         groups = orgeo_csv_groups(x.data) if x.ok and orgeo_csv(x.data) else []
         if not groups:
             return top
@@ -3367,13 +3432,18 @@ class Job:
     def orgeo_assign(self, n, recs, prog_days):
         """Дни события -> записи календаря; имена файлов <день>_<дата>.<расширение>."""
         dated = [r for r in recs if r.d0]
+        start = dt.date.fromisoformat(prog_days[0]['date']) if prog_days else None
         days = sorted({e['day'] for e in self.store.files.values()
                        if e.get('orgeo') == n and e.get('path') and e.get('fmt') == 'orgeo-json'})
+        past = {s for s in days if orgeo_past(self.store.files[ukey(ORGEO_ONLINE % (n, s))].get('updated'), start)}
         for s in days:
             jk = ukey(ORGEO_ONLINE % (n, s))
             j = self.store.files[jk]
             x = self.store.files.get(ukey(ORGEO_EXCEL % (n, s)))
             date = dt.date.fromisoformat(prog_days[s - 1]['date']) if s <= len(prog_days) else None
+            if past:                        # страница используется повторно: программа — не к дням по порядку,
+                upd = (j.get('updated') or [None])[0]       # а к дню с результатами на её дату
+                date = dt.date.fromisoformat(upd) if s not in past and upd in {p['date'] for p in prog_days} else None
             hits, how = [], ''
             if date:
                 hits, how = [r for r in dated if r.d0 <= date <= r.d1], 'дата дня в программе события'
@@ -3384,13 +3454,13 @@ class Job:
                     if hits:
                         how = 'дата обновления результатов'
                         break
-            if not hits and len(dated) == 1 and len(days) == 1:
+            if not hits and len(dated) == 1 and len(days) == 1 and not past:
                 hits, how = dated, 'единственная запись и единственный день'
             if hits:
                 span = min((r.d1 - r.d0).days for r in hits)
                 hits = [r for r in hits if (r.d1 - r.d0).days == span]
             ids = sorted({r.id for r in hits})
-            if not ids:
+            if not ids and s not in past:       # день прежнего старта без записи — не ошибка
                 Report.add(self.rep.manual, 'orgeo %d, день %d (%s): не понять, к какой записи (%s) — в '
                            'records.json не попал' % (n, s, date or 'даты в программе нет', self.group_text(recs)))
             elif len(hits) > 1:
