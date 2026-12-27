@@ -5135,7 +5135,8 @@ let events2026 = [
         owner: 'YUVENTA',
         map: 'sosnovy_bor_2021_05_30',
         me: 'М50',
-        strava: 21470485197
+        strava: 21470485197,
+        foto: 14
     },
     {
         id: 'SPB_20261227_1',
@@ -5153,6 +5154,7 @@ let events2026 = [
         finishers: 198,
         owner: 'WN',
         me: 'MA',
-        strava: 21482537245
+        strava: 21482537245,
+        foto: 5
     }
 ];
