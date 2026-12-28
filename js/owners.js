@@ -323,6 +323,10 @@ let owners = {
         name: 'Карта является собственностью КСО "Сертолово". По вопросам использования карты - 8 921 423 60 46 (Роман Сивачук).',
         logo: 'sertolovo.webp'
     },
+    SVTLNV: {
+        name: 'Светланов Константин (89217914463)',
+        logo: 'navigator.webp'
+    },
     TMKN: {
         name: 'Темкин Вениамин Яковлевич, <a href="mailto:temkinv60@mail.ru">temkinv60@mail.ru</a>.'
     },

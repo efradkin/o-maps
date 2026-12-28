@@ -872,6 +872,16 @@ let cityMaps = [
         owner: 'TMKN'
     },
     {
+        name: 'бул Новаторов, шк №277',
+        year: 2026,
+        url: './maps/city/novatorov_2026.webp',
+        link: './original_maps/city/novatorov_2026_omaps.webp',
+        bounds: [[59.8520900, 30.2498889], [59.8520361, 30.2761531], [59.8361042, 30.2499318]],
+        type: ['CITY'],
+        author: ['TMKN','SVTLNV'],
+        owner: ['TMKN','SVTLNV']
+    },
+    {
         name: 'Школа №354, сквер Грязнова',
         year: 2026,
         url: './maps/city/school_354_2026.webp',

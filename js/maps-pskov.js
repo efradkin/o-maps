@@ -505,6 +505,7 @@ let pskovMaps = [
         year: 2026,
         url: './maps/pskov/october_square_2026.webp',
         link: './original_maps/pskov/october_square_2026_omaps.webp',
+        info: 'Корректировка СШОР им. Коренькова, СПб',
         bounds: [[57.8186866, 28.3163917], [57.8185438, 28.3236015], [57.8163609, 28.3162844]],
         author: 'TMKN',
         owner: 'TMKN',

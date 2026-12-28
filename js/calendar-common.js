@@ -17827,7 +17827,8 @@ let commonEvents = [
             'https://www.youtube.com/watch?v=vqiQXmXmEwU',
             'https://www.youtube.com/watch?v=Doz392I9WOM',
             'https://vkvideo.ru/video-238805001_456239035',
-            'https://www.youtube.com/watch?v=EtkkgBEl-fM'
+            'https://www.youtube.com/watch?v=EtkkgBEl-fM',
+            'https://www.youtube.com/watch?v=W6F0HRPUl3E'
         ],
         fmt: 'спринт, лонг, классика',
         coord: [60.591782, 30.222816],

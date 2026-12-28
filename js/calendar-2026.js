@@ -5073,6 +5073,7 @@ let events2026 = [
         date: '2026-12-20',
         name: 'Приз Деда Мороза',
         place: 'Кавголово',
+        fmt: 'классика',
         o_site: '261220',
         orgeo: 38447,
         orgeo_live: true,
