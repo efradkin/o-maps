@@ -2038,6 +2038,17 @@ let cityMaps = [
         type: ['CITY']
     },
     {
+        name: 'Сосновый Бор, 4-й мкрр-он',
+        year: 2005, // ? точно неизвестно
+        correct: 2022,
+        url: './maps/city/sosnovy_bor_4_2005.webp',
+        link: './original_maps/city/sosnovy_bor_4_2005_omaps.webp',
+        bounds: [[59.9053761, 29.0675819], [59.9056774, 29.0821624], [59.9012173, 29.0679574]],
+        editor: 'YGNV',
+        owner: 'YUVENTA',
+        type: ['CITY']
+    },
+    {
         name: 'Сосновый Бор, Андерсенград',
         year: 2024,
         url: './maps/city/sosnovy_bor_andersengrad_2024.webp',
