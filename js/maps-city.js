@@ -879,6 +879,7 @@ let cityMaps = [
         bounds: [[59.8520900, 30.2498889], [59.8520361, 30.2761531], [59.8361042, 30.2499318]],
         type: ['CITY'],
         author: ['TMKN','SVTLNV'],
+        areas: [70,30],
         owner: ['TMKN','SVTLNV']
     },
     {
