@@ -5159,6 +5159,6 @@ let events2026 = [
         strava: 21482537245,
         foto: 5,
         map: 'shuvalovsky_wn_2017',
-        o_gps: 26443
+        o_gps: [26439,26443]
     }
 ];
