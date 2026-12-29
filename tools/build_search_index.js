@@ -5,13 +5,15 @@
  *
  *   --repo DIR      корень сайта (по умолчанию — каталог над tools/)
  *   --out FILE      куда писать индекс (по умолчанию js/search-index.json в корне сайта)
+ *                   рядом пишется js/search-text-index.json — слова со страниц журналов и газет
  *   -n, --dry-run   только собрать и показать статистику, файл не писать
  *   --report FILE   записать в файл отчёт о подозрительных данных (по умолчанию — в консоль)
  *   -h, --help      эта справка
  *
  * Читает все данные сайта: js/calendar-*.js (кроме calendar-mobile.js), js/maps-*.js,
  * starts.js, owners.js, authors.js, planners.js, poi.js, history-docs.js, rules.js,
- * books.js, tracks-run.js, tracks-ski.js и tracks.js. Логику берёт из самого сайта:
+ * books.js, tracks-run.js, tracks-ski.js и tracks.js, а также оглавления журнала «Азимут»
+ * и газеты «Ориентир» (azimut/azimut-index.json, orientir/orientir-index.json). Логику берёт из самого сайта:
  * utils-common.js и utils.js загружаются в Node с заглушками браузера, так что год карты
  * (year), логотип события (logoList), закрытые карты (mapImageUrl), имя карты для
  * map.html (getMapName), словари dic и regions — те же, что на страницах.
@@ -31,12 +33,20 @@
  *   i (POI)      [id, название, картинка, место, текст]
  *   d (документы и правила) [название, годы, дата, ссылки, описание, источник, текст]
  *   b (книги и статьи) [название, годы, дата, ссылки, описание, источник, текст]
+ *   n (номера журналов и газет) [ссылка на страницу номера, название, годы, период или год, названия статей]
  *   t (маршруты) [id для onlytrack, название, виды]
  * «Текст» — всё остальное, по чему ищем, уже нормализованное (строчные, ё = е, без тегов):
  * все строковые поля записи, кроме ссылок, путей, адресов почты и личных пометок
  * (me, strava), плюс названия связанных серий, клубов, авторов, начальников дистанций,
  * регионов, видов (по-русски, как в dic) и дата вида ДД.ММ.ГГГГ. Название, место, id события
  * и имя карты в «текст» не входят — страница добавляет их сама.
+ *
+ * Второй файл, search-text-index.json, — полный текст «Азимута» и «Ориентира» для поиска: какие
+ * слова есть на каких страницах (сам текст в 5 раз больше). Он собран из годовых файлов
+ * *-fulltext-*.json; search.js загружает его отдельно, когда основные результаты уже показаны.
+ *   n (номера)   [ссылка как в n основного индекса, адрес PDF, страницы: [страница PDF, номер страницы]]
+ *   w (слова)    'слово a b c' — страницы, где оно есть: сквозные номера страниц (с 0, по порядку n)
+ *                в 36-ричной записи, каждый — разность с предыдущим
  *
  * Файл пишется, только если его содержимое изменилось (повторный запуск ничего не меняет).
  * Данные не исправляются: дубли id, дубли имён карт, ссылки на несуществующие серии, клубы,
@@ -418,7 +428,7 @@ function resourceLinks(rec, fallback) {
 function recordYears(rec) {
     const y = Number(rec.year);
     if (Number.isInteger(y) && y >= 1800 && y <= 2100) return [y];
-    const m = /^(\\d{4})/.exec(String(rec.date ?? ''));
+    const m = /^(\d{4})/.exec(String(rec.date ?? ''));
     return m && +m[1] >= 1800 && +m[1] <= 2100 ? [+m[1]] : [];
 }
 
@@ -472,6 +482,66 @@ const B = books.map((rec, i) => {
 }).filter(r => r[3].length)
     .sort((a, b) => (b[1][0] ?? 0) - (a[1][0] ?? 0) || a[0].localeCompare(b[0], 'ru'));
 
+// Номера журнала «Азимут» и газеты «Ориентир» — из тех же оглавлений, что и их страницы.
+const PERIODICALS = [
+    {dir: 'azimut', page: 'azimut.html', name: 'Журнал «Азимут»'},
+    {dir: 'orientir', page: 'orientir.html', name: 'Газета «Ориентир»'}
+];
+
+// Как plausibleArticleTitle() в azimut.js: обрывки распознанного оглавления — не названия.
+function isArticleTitle(title) {
+    return Boolean(title) && title.length <= 110 && title.split(' ').length <= 16 &&
+        !/\.{4,}|\d{5,}/.test(title);
+}
+
+const N = [];
+const textIssues = [];            // номера с текстом: {link, url, year, order, pages}
+for (const {dir, page, name} of PERIODICALS) {
+    const readJson = file => JSON.parse(fs.readFileSync(path.join(REPO, dir, file), 'utf8'));
+    const {issues} = readJson(`${dir}-index.json`);
+    const pagesById = new Map();
+    for (const f of fs.readdirSync(path.join(REPO, dir)).filter(f => /-fulltext-\d{4}\.json$/.test(f)).sort()) {
+        for (const issue of readJson(f).issues) pagesById.set(issue.id, issue.pages || []);
+    }
+    const publicId = issue => `${issue.year}-${issue.number}`;
+    const list = issues.map(issue => {
+        // Адрес номера — год-номер, как в azimut.js; если он не единственный, то id номера.
+        const unique = issues.filter(x => publicId(x) === publicId(issue)).length === 1;
+        const titles = (issue.articles || []).map(a => plain(a.title)).filter(isArticleTitle);
+        const link = `${page}?issue=${encodeURIComponent(unique ? publicId(issue) : issue.id)}`;
+        const order = issue.order ?? (parseFloat(issue.number) || 0);
+        const pages = pagesById.get(issue.id);
+        if (pages) textIssues.push({link, url: issue.source_url, year: issue.year, order, pages});
+        else problem(`${dir}: у номера ${issue.id} нет полного текста`);
+        return {
+            order,
+            row: [link,
+                `${name}, № ${issue.number_label || issue.number}`, [issue.year],
+                issue.period || String(issue.year), [...new Set(titles)]]
+        };
+    });
+    list.sort((a, b) => b.row[2][0] - a.row[2][0] || b.order - a.order);
+    N.push(...list.map(x => x.row));
+}
+
+// Слова со страниц. Номера идут от старых к новым: новый номер добавляет страницы в конец.
+textIssues.sort((a, b) => a.year - b.year || a.link.split('?')[0].localeCompare(b.link.split('?')[0]) || a.order - b.order);
+const wordPages = new Map();
+let pageCount = 0;
+const textN = textIssues.map(({link, url, pages}) => [link, url, pages.map(p => {
+    const words = String(p.text || '').toLocaleLowerCase('ru').replaceAll('ё', 'е').match(/[\p{L}\p{N}]+/gu) || [];
+    for (const w of new Set(words)) {
+        // Короткие слова и числа не ищутся.
+        if (w.length < 3 || /^\d+$/.test(w)) continue;
+        if (!wordPages.has(w)) wordPages.set(w, []);
+        wordPages.get(w).push(pageCount);
+    }
+    pageCount++;
+    return [p.pdf_page, p.page || p.pdf_page];
+})]);
+const textW = [...wordPages.keys()].sort().map(w =>
+    w + ' ' + wordPages.get(w).map((n, i, all) => (i ? n - all[i - 1] : n).toString(36)).join(' '));
+
 // ID маршрута совпадает с параметром onlytrack: имя GPX-файла без расширения
 // и суффикса _omaps. Для маршрутов с несколькими GPX используется первый,
 // как и в getFirstTrack() на странице tracks.html.
@@ -501,26 +571,32 @@ T.sort((a, b) => a[1].localeCompare(b[1], 'ru'));
 
 // -------------------------------------------------------------- запись --
 
-const index = {e: E, m: M, s: S, a: A, p: P, i: I, d: D, b: B, t: T};
+const index = {e: E, m: M, s: S, a: A, p: P, i: I, d: D, b: B, n: N, t: T};
 // По записи на строку: diff в git остаётся читаемым, а размер почти тот же.
-const json = '{\n' + Object.entries(index).map(([k, rows]) =>
+const toJson = obj => '{\n' + Object.entries(obj).map(([k, rows]) =>
     `"${k}": [\n` + rows.map(r => JSON.stringify(r)).join(',\n') + '\n]').join(',\n') + '\n}\n';
+const json = toJson(index);
 
-const old = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : null;
-const changed = old !== json;
 const zlib = require('zlib');
 const kb = n => (n / 1024).toFixed(0) + ' КБ';
 console.log(`событий ${E.length}, карт ${M.length}, серий ${S.length}, ` +
     `картографов ${A.length}, начальников дистанций ${P.length}, мест ${I.length}, ` +
-    `документов и правил ${D.length}, книг и статей ${B.length}, маршрутов ${T.length}`);
-console.log(`размер ${kb(Buffer.byteLength(json))}, gzip ${kb(zlib.gzipSync(json).length)}, ` +
-    `brotli ${kb(zlib.brotliCompressSync(json).length)}`);
-if (!changed) console.log(`${path.relative(REPO, OUT)}: изменений нет`);
-else if (DRY) console.log(`${path.relative(REPO, OUT)}: будет записан (пробный запуск)`);
-else {
-    fs.writeFileSync(OUT, json, 'utf8');
-    console.log(`${path.relative(REPO, OUT)}: записан`);
+    `документов и правил ${D.length}, книг и статей ${B.length}, ` +
+    `номеров журналов и газет ${N.length}, маршрутов ${T.length}; ` +
+    `в тексте журналов и газет страниц ${pageCount}, слов ${textW.length}`);
+function writeIndex(file, json) {
+    const name = path.relative(REPO, file);
+    console.log(`${name}: размер ${kb(Buffer.byteLength(json))}, gzip ${kb(zlib.gzipSync(json).length)}`);
+    const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
+    if (old === json) console.log(`${name}: изменений нет`);
+    else if (DRY) console.log(`${name}: будет записан (пробный запуск)`);
+    else {
+        fs.writeFileSync(file, json, 'utf8');
+        console.log(`${name}: записан`);
+    }
 }
+writeIndex(OUT, json);
+writeIndex(path.join(path.dirname(OUT), 'search-text-index.json'), toJson({n: textN, w: textW}));
 
 const report = problems.length ? `подозрительные данные (${problems.length}):\n` + problems.map(p => '  ' + p).join('\n') + '\n' : '';
 if (REPORT) {

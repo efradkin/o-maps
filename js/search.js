@@ -2,14 +2,20 @@
  * search.js — страница search.html: поиск по каталогу O-Maps.
  *
  * Данные — js/search-index.json, его собирает tools/build_search_index.js из calendar-*.js,
- * maps-*.js, справочников и каталогов документов, книг и маршрутов (формат записей — в шапке
+ * maps-*.js, справочников, каталогов документов, книг и маршрутов, оглавлений «Азимута» и «Ориентира» (формат записей — в шапке
  * генератора). Индекс грузится один раз при открытии страницы; запрос с cache: 'no-cache' —
  * браузер каждый раз сверяется с сервером, и неизменившийся файл не перекачивается (ответ 304).
  *
  * Поиск — при вводе, когда в запросе есть слово от трёх букв или год: запрос делится на слова, каждое слово
  * должно найтись в записи (в названии, месте, описании или имени прикреплённого файла); регистр не важен, ё = е.
  * Слово-год (1972) или годы (1990-1999) не ищутся в тексте, а отбирают карты, события,
- * документы и книги этих лет; на серии, клубы, людей, маршруты и места год не действует.
+ * документы, книги и номера журналов этих лет; на серии, клубы, людей, маршруты и места год не действует.
+ *
+ * Номер журнала или газеты находится по названию, номеру и дате или по одной из его статей:
+ * слова запроса, которых нет в названии номера, должны быть вместе в названии одной статьи
+ * или на одной странице номера. Найденные статьи и страницы показываются под номером.
+ * Слова со страниц — в отдельном js/search-text-index.json: он большой и загружается при первом
+ * запросе, после показа остальных результатов.
  *
  * Сортировка переключается общей кнопкой: по релевантности (название, место, остальной текст)
  * или по дате (сначала новые). Режим сохраняется между вкладками и в адресе поискового запроса.
@@ -23,6 +29,7 @@
     'use strict';
 
     const INDEX_URL = 'js/search-index.json';
+    const TEXT_INDEX_URL = 'js/search-text-index.json';
     const MIN_CHARS = 3;
     const DEBOUNCE_MS = 150;
     const VIEW_KEY = 'om-search-view';
@@ -44,12 +51,18 @@
             forms: ['документ', 'документа', 'документов']},
         {key: 'b', tab: 'books', title: 'Книги и статьи', preview: 8, page: 60,
             forms: ['книга или статья', 'книги и статьи', 'книг и статей']},
+        {key: 'n', tab: 'periodicals', title: 'Журналы и газеты', preview: 8, page: 60,
+            forms: ['номер журнала или газеты', 'номера журналов и газет', 'номеров журналов и газет']},
         {key: 'm', tab: 'maps', title: 'Карты', preview: 12, page: 48, forms: ['карта', 'карты', 'карт']},
         {key: 'e', tab: 'events', title: 'События', preview: 20, page: 100, forms: ['событие', 'события', 'событий']},
     ];
     // На вкладках карты и события остаются первыми; короткие справочники и новые каталоги — далее.
-    const TAB_ORDER = ['m', 'e', 'd', 'b', 't', 's', 'a', 'p', 'i'];
-    const ALL_ORDER = ['s', 'a', 't', 'p', 'i', 'd', 'b', 'm', 'e'];
+    const TAB_ORDER = ['m', 'e', 'd', 'b', 'n', 't', 's', 'a', 'p', 'i'];
+    const ALL_ORDER = ['s', 'a', 't', 'p', 'i', 'd', 'b', 'n', 'm', 'e'];
+    // Виды, у записей которых есть год: на них действуют годы запроса и сортировка по дате.
+    const DATED = ['e', 'm', 'd', 'b', 'n'];
+    const MAX_ARTICLES = 3;      // сколько найденных статей и страниц показывать под номером журнала
+    const MAX_PAGES = 5;
 
     const input = document.getElementById('search_input');
     const form = document.getElementById('search_form');
@@ -60,6 +73,9 @@
 
     let records = null;          // {e: [...], m: [...], …} — подготовленные записи
     let loadError = null;
+    let textIndex = null;        // слова со страниц журналов: {issues: Map, words, codes}
+    let textState = '';          // '' | loading | ready | error
+    const wordCache = new Map(); // слово запроса -> Set страниц
     let found = null;            // результат последнего поиска
     let tab = urlParams.get('in') || 'all';
     let view = readView();
@@ -162,6 +178,14 @@
         out.i = index.i.map(r => make('i', r, r[1], r[3], r[0].toLowerCase() + ' ' + r[4]));
         out.d = index.d.map(r => make('d', r, r[0], '', r[6], r[1]));
         out.b = index.b.map(r => make('b', r, r[0], '', r[6], r[1]));
+        out.n = (index.n || []).map(r => {
+            const rec = make('n', r, r[1], r[3], '', r[2]);
+            rec.articles = r[4].map(title => {
+                const n = norm(title);
+                return {title, n, w: words(n)};
+            });
+            return rec;
+        });
         out.t = index.t.map(r => make('t', r, r[1], '', r[0].toLowerCase() + ' ' + (r[3] || ''), null));
         return out;
     }
@@ -211,18 +235,80 @@
         return total || 1;       // только годы: все записи этих лет равны
     }
 
+    // Номер журнала: слово есть в названии и дате номера, остальные слова — вместе в одной статье.
+    // Число («4», «№4») — только номер целиком, иначе «4» нашло бы и 14, и 24.
+    function inIssueName(rec, t) {
+        const number = /^№?(\d+)([aа]?)$/.exec(t);           // «39а» — с русской или латинской буквой
+        if (number) {
+            const full = number[1] + (number[2] ? 'a' : '');
+            return rec.nameW.replace(/(\d)а/g, '$1a').split(' ').includes(full);
+        }
+        return t === '№' || rec.nameN.includes(t) || rec.placeN.includes(t);
+    }
+
+    function restTexts(rec, texts) {
+        return texts.filter(t => !inIssueName(rec, t));
+    }
+
+    function foundArticles(rec, texts) {
+        const rest = restTexts(rec, texts);
+        return rest.length ? rec.articles.filter(a => rest.every(t => a.n.includes(t))) : [];
+    }
+
+    // Страницы всех журналов, где есть слово (или его часть); null — такое слово в индексе не ищется.
+    function pagesWithWord(t) {
+        if (wordCache.has(t)) return wordCache.get(t);
+        let pages = null;
+        // «о-вестник» -> «вестник»: в индексе слова без дефисов и не короче трёх букв
+        for (const part of (t.match(/[\p{L}\p{N}]+/gu) || []).filter(x => x.length >= MIN_CHARS && !/^\d+$/.test(x))) {
+            const set = new Set();
+            textIndex.words.forEach((w, i) => {
+                if (!w.includes(part)) return;
+                let n = 0;
+                for (const code of textIndex.codes[i].split(' ')) set.add(n += parseInt(code, 36));
+            });
+            pages = pages ? new Set([...pages].filter(n => set.has(n))) : set;
+        }
+        wordCache.set(t, pages);
+        return pages;
+    }
+
+    // Страницы номера, на которых есть все слова запроса, не найденные в его названии.
+    function foundPages(rec, texts) {
+        const issue = textIndex?.issues.get(rec.row[0]);
+        const rest = restTexts(rec, texts);
+        if (!issue || !rest.length) return [];
+        const sets = rest.map(pagesWithWord);
+        if (sets.includes(null)) return [];
+        return issue.pages.filter((p, i) => sets.every(set => set.has(issue.first + i)))
+            .map(([pdfPage, page]) => ({url: `${issue.url}#page=${pdfPage}`, page}));
+    }
+
+    function scoreIssue(rec, texts) {
+        const rest = restTexts(rec, texts);
+        if (!rest.length) return 4 * texts.length || 1;
+        const articles = foundArticles(rec, texts);
+        if (!articles.length) {
+            // только в тексте: ниже названий статей; чем больше страниц, тем выше
+            const pages = foundPages(rec, texts).length;
+            return pages && 4 * (texts.length - rest.length) + (0.5 + Math.min(pages, 99) / 1000) * rest.length;
+        }
+        const wordStart = articles.some(a => rest.every(t => a.w.includes(' ' + t)));
+        return 4 * (texts.length - rest.length) + (wordStart ? 2 : 1) * rest.length;
+    }
+
     // Новее — выше: событие по дате, карта по году; серии, клубы, люди — по алфавиту.
     function newer(a, b) {
         if (a.kind === 'e') return b.row[1].localeCompare(a.row[1]);
         if (a.kind === 'm') return (b.years[0] ?? 0) - (a.years[0] ?? 0);
-        if (['d', 'b'].includes(a.kind)) return (b.years?.[0] ?? 0) - (a.years?.[0] ?? 0);
+        if (['d', 'b', 'n'].includes(a.kind)) return (b.years?.[0] ?? 0) - (a.years?.[0] ?? 0);
         return a.name.localeCompare(b.name, 'ru');
     }
 
     function dateRank(rec) {
         if (rec.kind === 'e') return Number(String(rec.row[1] || '').replace(/-/g, '')) || 0;
         if (rec.kind === 'm') return Number(rec.years?.[rec.years.length - 1] || 0);
-        if (rec.kind === 'd' || rec.kind === 'b') return Number(rec.years?.[0] || 0);
+        if (['d', 'b', 'n'].includes(rec.kind)) return Number(rec.years?.[0] || 0);
         return 0;
     }
 
@@ -232,18 +318,18 @@
         if (!query.ready) return result;
         for (const kind of KINDS) {
             // Справочники и маршруты ищутся только по словам; у них нет годового фильтра.
-            if (!query.texts.length && !['e', 'm', 'd', 'b'].includes(kind.key)) {
+            if (!query.texts.length && !DATED.includes(kind.key)) {
                 result.lists[kind.key] = [];
                 continue;
             }
             const list = [];
             for (const rec of records[kind.key]) {
-                if (!yearsMatch(rec, ['e', 'm', 'd', 'b'].includes(kind.key) ? query.years : [])) continue;
-                const s = score(rec, query.texts);
+                if (!yearsMatch(rec, DATED.includes(kind.key) ? query.years : [])) continue;
+                const s = kind.key === 'n' ? scoreIssue(rec, query.texts) : score(rec, query.texts);
                 if (s) list.push({rec, s});
             }
             list.sort((a, b) => {
-                if (sortMode === 'date' && ['e', 'm', 'd', 'b'].includes(kind.key)) {
+                if (sortMode === 'date' && DATED.includes(kind.key)) {
                     const byDate = dateRank(b.rec) - dateRank(a.rec);
                     if (byDate) return byDate;
                 }
@@ -417,6 +503,24 @@
             '</li>';
     }
 
+    function issueItem(rec, hl) {
+        const [href, name, , date] = rec.row;
+        const articles = foundArticles(rec, found.query.texts);
+        const more = articles.length - MAX_ARTICLES;
+        const details = articles.slice(0, MAX_ARTICLES).map(a => hl(a.title));
+        if (more > 0) details.push(`ещё ${more}`);
+        const pages = foundPages(rec, found.query.texts);
+        if (pages.length) {
+            details.push('в тексте: стр. ' + pages.slice(0, MAX_PAGES).map(p =>
+                `<a href="${esc(p.url)}" target="_blank" rel="noopener" title="Открыть страницу в PDF">${esc(p.page)}</a>`).join(', ') +
+                (pages.length > MAX_PAGES ? ` и ещё ${pages.length - MAX_PAGES}` : ''));
+        }
+        return `<li class="search-resource"><span class="search-date">${hl(date.split(' · ')[0])}</span> ` +
+            `<a href="${esc(href)}">${hl(name)}</a>` +
+            (details.length ? ` <span class="search-meta">· ${details.join(' · ')}</span>` : '') +
+            '</li>';
+    }
+
     function renderList(kind, list, limit, hl) {
         const part = list.slice(0, limit);
         if (kind.key === 'm' && view === 'tiles') {
@@ -424,8 +528,9 @@
         }
         const item = kind.key === 'e' ? eventItem :
             kind.key === 'm' ? mapItem :
+            kind.key === 'n' ? issueItem :
             ['d', 'b'].includes(kind.key) ? resourceItem : entityItem;
-        const cls = ['e', 'm', 'd', 'b'].includes(kind.key) ? 'search-list' : 'search-list search-entities';
+        const cls = DATED.includes(kind.key) ? 'search-list' : 'search-list search-entities';
         return `<ul class="${cls}">${part.map(r => item(r, hl)).join('')}</ul>`;
     }
 
@@ -453,7 +558,7 @@
                 `data-view="${next}" title="${next === 'list' ? 'Показать карты списком' : 'Показать карты плашками с картинками'}">` +
                 `${next === 'list' ? '☰ Списком' : '▦ Плашками'}</a></li>`;
         }
-        if (['e', 'm', 'd', 'b'].some(key => lists[key].length)) {
+        if (DATED.some(key => lists[key].length)) {
             html += `<li class="nav-item search-sort-item"><div class="search-sort-control" role="group" aria-label="Сортировка результатов">` +
                 `<span class="search-sort-label">Сортировка</span>` +
                 `<button type="button" class="${sortMode === 'relevance' ? 'active' : ''}" data-sort="relevance" ` +
@@ -484,15 +589,20 @@
             resultsEl.innerHTML = '';
             return;
         }
+        if (!textState && found.query.texts.some(t => t.length >= MIN_CHARS)) loadTextIndex();
+        const textNote = {
+            loading: ' Ищу ещё в тексте журналов и газет…',
+            error: ' Текст журналов и газет загрузить не удалось.'
+        }[textState] || '';
         if (!found.total) {
-            status.textContent = 'Ничего не найдено.';
+            status.textContent = (textState === 'loading' ? '' : 'Ничего не найдено.') + textNote;
             tabsEl.hidden = true;
             resultsEl.innerHTML = '';
             return;
         }
         if (tab !== 'all' && !(kindByTab(tab) && found.lists[kindByTab(tab).key].length)) tab = 'all';
         status.textContent = 'Найдено: ' + TAB_ORDER.filter(k => found.lists[k].length)
-            .map(k => countText(kindOf(k), found.lists[k].length)).join(', ') + '.';
+            .map(k => countText(kindOf(k), found.lists[k].length)).join(', ') + '.' + textNote;
         renderTabs();
 
         const hl = highlighter(found.query.texts);
@@ -595,6 +705,37 @@
     });
 
     // ------------------------------------------------------- загрузка --
+
+    // Слова со страниц журналов и газет. Пока грузятся, остальные результаты уже на экране.
+    function loadTextIndex() {
+        textState = 'loading';
+        fetch(TEXT_INDEX_URL, {cache: 'no-cache'})
+            .then(r => {
+                if (!r.ok) throw new Error(r.status + ' ' + r.statusText);
+                return r.json();
+            })
+            .then(index => {
+                const issues = new Map();
+                let first = 0;
+                for (const [href, url, pages] of index.n) {
+                    issues.set(href, {url, pages, first});
+                    first += pages.length;
+                }
+                const words = [], codes = [];
+                for (const line of index.w) {
+                    const i = line.indexOf(' ');
+                    words.push(line.slice(0, i));
+                    codes.push(line.slice(i + 1));
+                }
+                textIndex = {issues, words, codes};
+                textState = 'ready';
+            })
+            .catch(err => {
+                textState = 'error';
+                console.error('search-text-index:', err);
+            })
+            .then(render);
+    }
 
     if (SEARCH_PARAM) input.value = SEARCH_PARAM;
     render();
