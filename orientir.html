@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Газета «Ориентир» — O-Maps</title>
+    <meta name="description" content="Архив газеты «Ориентир» за 1998–2019 годы: поиск по названиям статей и полнотекстовый поиск по выпускам.">
+    <link rel="icon" type="image/png" href="favicon.png"/>
+    <link href='./css/google-fonts.css' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/main.css?v=38"/>
+    <link rel="stylesheet" href="css/theme.css?v=38"/>
+    <script src="js/theme-toggle.js?v=94"></script>
+
+    <meta property="og:title" content="O-Maps. Газета «Ориентир»">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Спортивные карты O-Maps: ориентирование и рогейн">
+    <meta property="og:url" content="https://o-maps.spb.ru/orientir.html">
+    <meta property="og:description" content="Архив газеты «Ориентир» за 1998–2019 годы: поиск по названиям статей и полнотекстовый поиск по выпускам.">
+    <meta property="og:image" content="https://o-maps.spb.ru/o-maps-preview-25.jpg">
+
+    <base target="_blank">
+</head>
+<body class="help-body stat-body index-body">
+    <script src="js/utils-common.js?v=94"></script>
+    <script src="js/broken_links.js?v=37"></script>
+    <script src="js/utils.js?v=111"></script>
+
+    <header class="page-header">
+        <nav class="page-header-actions" aria-label="Навигация по странице">
+            <a href="index.html" target="_self" class="stat-map-link stat-map-link-right" title="Главная страница"><img src="images/home.png" alt="Главная страница" /></a>
+            <script src="js/global-menu.js?v=96"></script>
+            <script>writeGlobalMenuHtml();</script>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 id="azimutPageTitle" class="page-title mb-3">Газета «Ориентир»</h1>
+
+        <div id="azimutSearchControls" class="d-flex flex-wrap align-items-center gap-3 mb-2">
+            <div class="index-search flex-grow-1" style="max-width: 640px; margin: 6px 0 0;">
+                <div class="input-group">
+                    <input type="search" id="azimutSearchInput" class="form-control"
+                           placeholder="Название статьи, автор, слово или «фраза»…"
+                           autocomplete="off" spellcheck="false"
+                           aria-label="Поиск по газете «Ориентир»">
+                    <button type="button" id="azimutSearchBtn" class="cal-search__btn"
+                            title="Поиск" aria-label="Поиск">
+                        <img src="images/search_24.png" alt="Поиск">
+                    </button>
+                </div>
+            </div>
+            <label class="form-check d-flex align-items-center gap-2 mb-0" for="azimutFulltext">
+                <input type="checkbox" id="azimutFulltext" class="form-check-input mt-0">
+                <span>Полнотекстовый поиск</span>
+            </label>
+        </div>
+        <p id="azimutSearchHint" class="small text-muted mb-2">
+            Поиск работает по названиям статей.
+            Полнотекстовый индекс загружается только после включения соответствующего режима. Номера 1–10 (1998–2000) в нём ищутся только по названиям статей: их сканы не распознаются.
+        </p>
+
+        <div id="azimutSearchStatus" class="search-status" role="status" aria-live="polite">
+            Загружаю каталог выпусков…
+        </div>
+
+        <section id="azimutResults" aria-live="polite" hidden>
+            <div class="d-flex justify-content-between align-items-baseline gap-2 mb-3">
+                <h2 class="h5 mb-0">Результаты поиска</h2>
+                <span id="azimutResultsCount" class="small text-muted"></span>
+            </div>
+            <div id="azimutResultsList"></div>
+        </section>
+
+        <section id="azimutIssueDetail" class="position-relative" aria-labelledby="azimutIssueDetailTitle" hidden>
+            <a id="azimutIssueClose" class="slide-popup__close text-center" href="orientir.html"
+               target="_self" title="Назад к выпускам" aria-label="Назад к выпускам">×</a>
+            <a id="azimutIssueBack" href="orientir.html" target="_self">← Назад к выпускам</a>
+            <h2 id="azimutIssueDetailTitle" class="h4 my-2"></h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-3 text-center">
+                    <div id="azimutIssueCover" class="issue-cover"></div>
+                    <a id="azimutIssueOpenPdf" class="btn btn-outline-success w-100 mt-2" href="#"
+                       target="_blank" rel="noopener noreferrer">Открыть газету</a>
+                </div>
+                <div class="col-md-8 col-lg-9">
+                    <p id="azimutIssueSummary" class="search-meta mb-2"></p>
+                    <div id="azimutIssueArticles"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="azimutCatalogSection" aria-label="Выпуски газеты">
+            <div class="d-flex justify-content-between align-items-baseline gap-2 mb-3">
+                <h2 class="h5 mb-0">Выпуски газеты</h2>
+                <span id="azimutIssuesCount" class="small text-muted"></span>
+            </div>
+            <div id="azimutIssues" class="row g-4"></div>
+        </section>
+
+        <div id="azimutSource">
+            <section><div class="row g-4">
+                <div class="col-md-3">
+                    <img src="orientir/img/nikiforov.jpg" class="img-fluid rounded" alt="Дмитрий Никифоров" width="400" height="490" loading="lazy">
+                </div>
+                <div class="col-md-9">
+                    <h2 class="h5">О газете и её редакторе</h2>
+                    <p>«Ориентир» (Russian Orienteering Herald) — независимая газета, которую издавал в Москве Дмитрий Львович Никифоров с небольшой редакцией. Её предшественником был журнал «О-Вестник»: Никифоров и Андрей Лосев выпускали его с 1990 по 1996 год. «Ориентир» печатался с 1998 по 2000 год, с 2002 года выходил в интернете, с 2004 года снова на бумаге, а с 2005 года назывался «Ориентир/Юниор» и рассказывал о детском и юниорском ориентировании.</p>
+                    <p>Дмитрий Никифоров (1951–2019) — мастер спорта СССР, чемпион Москвы 1975 и 1978 годов по марафонскому ориентированию, тренер. С 1967 года он учил детей ориентированию, подготовил 15 мастеров спорта, среди них Ивана Кузьмина, первого чемпиона мира по ориентированию из России. Увлекался спелеологией и открыл на горе Фишт одну из крупнейших пещерных систем страны.</p>
+                    <p class="small text-muted">По материалам газеты: <a href="orientir/pdf/gazeta48.pdf#page=1">автобиография и воспоминания Ивана Кузьмина, № 36 (48), октябрь 2019</a>.</p>
+                </div>
+            </div></section>
+            <div class="row">
+                <div class="col-md-6 d-flex"><section class="w-100 mt-0">
+                    <img src="orientir/img/kuzmin.jpg" class="img-fluid rounded mb-3" alt="Иван Кузьмин" width="259" height="200" loading="lazy">
+                    <h2 class="h5">Иван Кузьмин</h2>
+                    <p>Первый чемпион мира по ориентированию из России, ученик Дмитрия Никифорова. Родился в 1962 году. В 1985 году стал чемпионом СССР в эстафете. На чемпионатах мира по лыжному ориентированию у него пять медалей: в 1992 году две личные бронзы и серебро в эстафете, в 1994 году золото на короткой дистанции и бронза в эстафете. Первый заслуженный мастер спорта России по ориентированию. Позже занимался мультиспортом.</p>
+                    <p class="small text-muted"><a href="orientir/pdf/gazeta29.pdf#page=4">Интервью в № 17 (29), апрель 2010</a>. <a href="https://o-site.spb.ru/_articles/interview_IK.htm">Интервью на o-site.spb.ru, 2004</a>.</p>
+                </section></div>
+                <div class="col-md-6 d-flex"><section class="w-100 mt-0">
+                    <img src="orientir/img/losev.jpg" class="img-fluid rounded mb-3" alt="Андрей Лосев, Юрий Семенчуков и Эдуард Хренников" width="249" height="200" loading="lazy">
+                    <h2 class="h5">Андрей Лосев</h2>
+                    <p>Издатель газеты и один из основателей журнала «О-Вестник», его главный редактор. Родился в 1954 году в Москве, окончил МИФИ. Мастер спорта с 1974 года, тренер, автор книги «Тренировка ориентировщика-разрядника» (1984). Возглавлял научно-методическую комиссию федерации ориентирования СССР, потом России. Создал полиграфическую компанию «Академпринт», где верстали «Ориентир».</p>
+                    <p class="small text-muted">Фото из <a href="orientir/pdf/orient25.pdf#page=4">№ 13 (25), июль 2008</a>. Сведения из биографии на сайте ФСО России.</p>
+                </section></div>
+            </div>
+        </div>
+    </main>
+
+    <noscript>
+        <div id="noscript_content">
+            <p class="h1">Газета «Ориентир»</p>
+            <p>Для работы каталога и поиска необходимо включить JavaScript.</p>
+        </div>
+    </noscript>
+
+    <script src="js/ext/bootstrap.min.js"></script>
+    <script src="js/ext/bootstrap5-dropdown-ml-hack.js"></script>
+
+    <script src="js/welcome.js?v=94"></script>
+    <script>writeWelcomeButton();</script>
+    <script src="js/azimut.js?v=44" data-data-dir="orientir/" data-index="orientir-index.json"
+            data-page="orientir.html" data-name="Газета «Ориентир»" data-name-gen="газеты «Ориентир»"></script>
+    <script src="js/seo-meta.js?v=73"></script>
+</body>
+</html>

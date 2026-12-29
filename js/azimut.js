@@ -1,9 +1,17 @@
-/* Каталог и поиск по журналу «Азимут». */
+/* Каталог и поиск по периодике: журнал «Азимут» (azimut.html) и газета «Ориентир» (orientir.html).
+ * Без настроек работает как страница «Азимута». Другое издание задаёт своё
+ * атрибутами тега <script>: data-data-dir, data-index, data-page,
+ * data-name (именительный падеж), data-name-gen (родительный падеж). */
 (() => {
     'use strict';
 
     const script = document.currentScript;
     const DATA_DIR = (script && script.dataset.dataDir) || 'azimut/';
+    const INDEX_FILE = (script && script.dataset.index) || 'azimut-index.json';
+    const PAGE = (script && script.dataset.page) || 'azimut.html';
+    const NAME = (script && script.dataset.name) || 'Журнал «Азимут»';
+    const NAME_GEN = (script && script.dataset.nameGen) || 'журнала «Азимут»';
+    const NAME_LOWER = NAME.charAt(0).toLocaleLowerCase('ru') + NAME.slice(1);
 
     const input = document.getElementById('azimutSearchInput');
     const searchButton = document.getElementById('azimutSearchBtn');
@@ -118,13 +126,14 @@
 
     function issueLabel(issue) {
         const number = issue.number !== undefined && issue.number !== null
-            ? `№ ${issue.number}` : '';
-        return `Журнал «Азимут» ${number}`.trim();
+            ? `№ ${issue.number_label || issue.number}` : '';
+        return `${NAME} ${number}`.trim();
     }
 
     function issueCardLabel(issue) {
         const year = issue.year || 'Год неизвестен';
-        let number = String(issue.number ?? '').trim();
+        // number_label — номер, как он напечатан: «1 (13)». Сортировка и адреса идут по number.
+        let number = String(issue.number_label || (issue.number ?? '')).trim();
         const title = String(issue.title || '');
         const special = /спец(?:иальн)?выпуск/i.test(title) || number.toLowerCase() === 'special';
         if (!number || number.toLowerCase() === 'unknown') number = 'номер не определён';
@@ -184,8 +193,9 @@
         return list.slice().sort((a, b) => {
             const yearDiff = Number(b.year || 0) - Number(a.year || 0);
             if (yearDiff) return yearDiff;
-            const an = Number(a.number);
-            const bn = Number(b.number);
+            // order — место выпуска с нечисловым номером («39a») среди остальных.
+            const an = Number(a.order ?? a.number);
+            const bn = Number(b.order ?? b.number);
             if (Number.isFinite(an) && Number.isFinite(bn)) return bn - an;
             return String(a.number || '').localeCompare(String(b.number || ''), 'ru');
         });
@@ -206,13 +216,13 @@
             'azimutResults', 'azimutCatalogSection', 'azimutSource'
         ].forEach(id => {
             const node = document.getElementById(id);
-            if (node) node.hidden = true;
+            // d-none, а не hidden: у строки поиска класс d-flex, он сильнее hidden.
+            if (node) node.classList.add('d-none');
         });
 
         detail.hidden = false;
-        document.body.classList.add('azimut-issue-page');
-        backLink.href = 'azimut.html';
-        closeLink.href = 'azimut.html';
+        backLink.href = PAGE;
+        closeLink.href = PAGE;
         backLink.target = '_self';
         closeLink.target = '_self';
 
@@ -225,7 +235,7 @@
                 && referrer.pathname === window.location.pathname
                 && !referrer.searchParams.has('issue');
         } catch (_) {
-            // При прямом открытии ссылки используем обычный переход на azimut.html.
+            // При прямом открытии ссылки используем обычный переход на страницу каталога.
         }
         if (canReturnToCatalog) {
             [backLink, closeLink].forEach(link => {
@@ -251,19 +261,19 @@
             openPdf.hidden = true;
             summary.textContent = 'Не удалось найти выпуск с указанным идентификатором.';
             articlesContainer.replaceChildren();
-            document.title = 'Выпуск не найден — журнал «Азимут» — O-Maps';
+            document.title = `Выпуск не найден — ${NAME_LOWER} — O-Maps`;
             return;
         }
 
         const label = issueDetailLabel(issue);
         title.textContent = label;
-        document.title = `${label} — журнал «Азимут» — O-Maps`;
+        document.title = `${label} — ${NAME_LOWER} — O-Maps`;
 
         cover.replaceChildren();
         if (issue.cover_image) {
             const image = el('img');
             image.src = dataUrl(issue.cover_image);
-            image.alt = `Обложка журнала «Азимут», ${label}`;
+            image.alt = `Обложка ${NAME_GEN}, ${label}`;
             image.loading = 'eager';
             image.onerror = () => {
                 const fallback = el('span', '', '📖');
@@ -295,19 +305,19 @@
             }) : [];
 
         const details = [];
-        if (issue.year) details.push(String(issue.year));
+        if (issue.period || issue.year) details.push(String(issue.period || issue.year));
         if (issue.page_count) details.push(`${issue.page_count} стр.`);
         if (articles.length) details.push(`${articles.length} стат.`);
         summary.textContent = details.join(' · ');
 
         articlesContainer.replaceChildren();
         if (!articles.length) {
-            articlesContainer.appendChild(el('p', 'azimut-issue-detail__empty',
+            articlesContainer.appendChild(el('p', 'search-meta',
                 'Содержание этого выпуска пока не распознано.'));
         } else {
-            const list = el('ol', 'azimut-issue-detail__articles');
+            const list = el('ol', 'search-list issue-articles');
             articles.forEach(({ article }) => {
-                const item = el('li');
+                const item = el('li', 'py-2');
                 const printedPage = article.page || article.pdf_page || '';
                 const pdfPage = article.pdf_page || article.page || '';
                 const articleTitle = String(article.title).replace(/\s+/g, ' ').trim();
@@ -318,7 +328,7 @@
                 }
                 item.appendChild(link);
                 if (printedPage !== '') {
-                    item.appendChild(el('span', 'azimut-issue-detail__page', printedPage));
+                    item.appendChild(el('span', 'search-meta ms-2', printedPage));
                 }
                 list.appendChild(item);
             });
@@ -339,7 +349,7 @@
             const column = el('div', 'col-6 col-sm-4 col-md-3 col-lg-2');
             const card = el('div', 'region-box p-2');
             const link = el('a');
-            link.href = `azimut.html?issue=${encodeURIComponent(publicIssueId(issue))}`;
+            link.href = `${PAGE}?issue=${encodeURIComponent(publicIssueId(issue))}`;
             link.target = '_self';
             link.title = `Открыть содержание выпуска ${issueCardLabel(issue)}`;
 
@@ -429,7 +439,7 @@
         results.slice(0, limit).forEach((result, index) => {
             const item = el('div', index < Math.min(results.length, limit) - 1
                 ? 'mb-3 pb-2 border-bottom' : 'mb-1');
-            const a = makeExternalLink(result.url || '#', result.title || 'Открыть страницу журнала');
+            const a = makeExternalLink(result.url || '#', result.title || 'Открыть страницу выпуска');
             if (!result.url) a.addEventListener('click', e => e.preventDefault());
             item.appendChild(a);
 
@@ -453,7 +463,7 @@
         issues.forEach(issue => {
             const key = issueKey(issue);
             const metadata = [
-                issue.title, issue.year, issue.number, 'азимут', 'журнал'
+                issue.title, issue.year, issue.number, NAME
             ].join(' ');
             const metadataMatch = matchesQuery(metadata, terms);
             const articles = Array.isArray(issue.articles) ? issue.articles : [];
@@ -621,7 +631,7 @@
 
     async function init() {
         try {
-            const response = await fetch(dataUrl('azimut-index.json'));
+            const response = await fetch(dataUrl(INDEX_FILE));
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             indexData = await response.json();
             issues = Array.isArray(indexData.issues) ? indexData.issues : [];
@@ -684,7 +694,7 @@
                 }
             });
         } catch (error) {
-            renderInitialError(`Не удалось загрузить краткий индекс журнала «Азимут»: ${error.message}. Проверьте расположение ${DATA_DIR}azimut-index.json.`);
+            renderInitialError(`Не удалось загрузить краткий индекс ${NAME_GEN}: ${error.message}. Проверьте расположение ${DATA_DIR}${INDEX_FILE}.`);
         }
     }
 

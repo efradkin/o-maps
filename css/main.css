@@ -983,6 +983,18 @@ body.integration-body {
     }
 }
 
+/* --- periodicals: azimut.html, orientir.html --- */
+.issue-cover img {
+    max-width: 100%;
+    max-height: 60vh;
+}
+ol.issue-articles {
+    max-height: 68vh;
+    overflow: auto;
+    list-style: decimal;
+    padding-left: 2rem;
+}
+
 /* --- calendar --- */
 .calendar-body {
     .o-main-table {

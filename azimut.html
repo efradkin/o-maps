@@ -11,7 +11,6 @@
     <link rel="stylesheet" href="css/font-awesome.min.css">
     <link rel="stylesheet" href="css/main.css?v=38"/>
     <link rel="stylesheet" href="css/theme.css?v=38"/>
-    <link rel="stylesheet" href="css/azimut.css?v=7"/>
     <script src="js/theme-toggle.js?v=94"></script>
 
     <meta property="og:title" content="O-Maps. Журнал «Азимут»">
@@ -23,7 +22,7 @@
 
     <base target="_blank">
 </head>
-<body class="help-body stat-body index-body azimut-body">
+<body class="help-body stat-body index-body">
     <script src="js/utils-common.js?v=94"></script>
     <script src="js/broken_links.js?v=37"></script>
     <script src="js/utils.js?v=111"></script>
@@ -36,7 +35,7 @@
         </nav>
     </header>
 
-    <main class="container azimut-content">
+    <main class="container">
         <h1 id="azimutPageTitle" class="page-title mb-3">Журнал «Азимут»</h1>
 
         <div id="azimutSearchControls" class="d-flex flex-wrap align-items-center gap-3 mb-2">
@@ -74,23 +73,21 @@
             <div id="azimutResultsList"></div>
         </section>
 
-        <section id="azimutIssueDetail" class="azimut-issue-detail" aria-labelledby="azimutIssueDetailTitle" hidden>
-            <a id="azimutIssueClose" class="azimut-issue-detail__close" href="azimut.html"
+        <section id="azimutIssueDetail" class="position-relative" aria-labelledby="azimutIssueDetailTitle" hidden>
+            <a id="azimutIssueClose" class="slide-popup__close text-center" href="azimut.html"
                target="_self" title="Назад к выпускам" aria-label="Назад к выпускам">×</a>
-            <div class="azimut-issue-detail__header">
-                <a id="azimutIssueBack" class="azimut-issue-detail__back" href="azimut.html" target="_self">← Назад к выпускам</a>
-                <h2 id="azimutIssueDetailTitle" class="azimut-issue-detail__title"></h2>
-            </div>
-            <div class="azimut-issue-detail__layout">
-                <div class="azimut-issue-detail__cover-column">
-                    <div id="azimutIssueCover" class="azimut-issue-detail__cover"></div>
-                    <a id="azimutIssueOpenPdf" class="azimut-issue-detail__open" href="#"
+            <a id="azimutIssueBack" href="azimut.html" target="_self">← Назад к выпускам</a>
+            <h2 id="azimutIssueDetailTitle" class="h4 my-2"></h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-3 text-center">
+                    <div id="azimutIssueCover" class="issue-cover"></div>
+                    <a id="azimutIssueOpenPdf" class="btn btn-outline-success w-100 mt-2" href="#"
                        target="_blank" rel="noopener noreferrer">Открыть журнал</a>
                 </div>
-                <section class="azimut-issue-detail__content" aria-label="Содержание выпуска">
-                    <p id="azimutIssueSummary" class="azimut-issue-detail__summary"></p>
+                <div class="col-md-8 col-lg-9">
+                    <p id="azimutIssueSummary" class="search-meta mb-2"></p>
                     <div id="azimutIssueArticles"></div>
-                </section>
+                </div>
             </div>
         </section>
 
@@ -102,7 +99,7 @@
             <div id="azimutIssues" class="row g-4"></div>
         </section>
 
-        <p id="azimutSource" class="azimut-source">
+        <p id="azimutSource">
             <a href="https://rufso.ru/журнал-азимут-по-номерам/" target="_blank" rel="noopener">
                 Страница журнала «Азимут» на сайте ФСОР
             </a>
