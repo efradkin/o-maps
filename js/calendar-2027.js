@@ -168,12 +168,13 @@ let events2027 = [
         name: 'Рогейн "Горный кросс-119"',
         start: 'GORNY_CROSS',
         place: 'Орехово, Трансмост б/о',
+        o_site: '270221R',
         type: 'ROGAINE',
         fmt: '5, 3',
         coord: [60.460461, 30.292744],
         orgeo: 56720,
         endReg: '2027-02-20 19:00',
-        bulletin: 'https://orgeo.ru/files/event/file/56720_1bb0d824f1.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/270221R/270221R_info.pdf'
     },
     {
         id: 'SPB_20270223_2',
