@@ -169,6 +169,7 @@ import json
 import os
 import re
 import shutil
+import ssl
 import subprocess
 import tempfile
 import sys
@@ -703,13 +704,70 @@ def ascii_url(url):
     ))
 
 
+# True после первой ошибки сертификата: дальше качаем через системный curl.
+_USE_CURL = False
+
+
+def is_certificate_error(error):
+    reason = getattr(error, 'reason', error)
+    return isinstance(reason, ssl.SSLCertVerificationError)
+
+
+def find_curl():
+    """curl, входящий в Windows, проверяет сертификаты средствами самой Windows."""
+    if os.name == 'nt':
+        path = os.path.join(os.environ.get('SystemRoot', r'C:\Windows'), 'System32', 'curl.exe')
+        if os.path.exists(path):
+            return path
+    return shutil.which('curl')
+
+
+def curl_to_file(url, path, timeout):
+    curl = find_curl()
+    if not curl:
+        raise RuntimeError('Python не доверяет сертификату сайта, а программа curl не найдена')
+    command = [curl, '--fail', '--location', '--silent', '--show-error',
+               '--proto', '=https,http', '--connect-timeout', str(timeout),
+               '--speed-limit', '1', '--speed-time', str(timeout),
+               '--user-agent', USER_AGENT, '--output', path]
+    if os.name == 'nt':
+        # Не считать ошибкой, если сервер отзыва сертификатов недоступен.
+        command.append('--ssl-revoke-best-effort')
+    done = subprocess.run(command + ['--url', url], stdin=subprocess.DEVNULL,
+                          stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    if done.returncode:
+        message = done.stderr.decode('utf-8', 'replace').strip()
+        raise RuntimeError(message or f'curl завершился с кодом {done.returncode}')
+
+
+def fetch_to_file(url, path, timeout=TIMEOUT):
+    """Скачивает адрес в файл. Проверка сертификата никогда не отключается."""
+    global _USE_CURL
+    url = ascii_url(url)
+    if not _USE_CURL:
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
+            with urllib.request.urlopen(req, timeout=timeout) as response, open(path, 'wb') as out:
+                shutil.copyfileobj(response, out, CHUNK_SIZE)
+            return
+        except Exception as e:
+            if not is_certificate_error(e):
+                raise
+            if not _USE_CURL:
+                _USE_CURL = True
+                print('  Python не доверяет сертификату сайта, скачиваю через curl.')
+    curl_to_file(url, path, timeout)
+
+
 def fetch_bytes(url, timeout=TIMEOUT):
     err = None
     for attempt in range(RETRIES):
         try:
-            req = urllib.request.Request(ascii_url(url), headers={'User-Agent': USER_AGENT})
-            with urllib.request.urlopen(req, timeout=timeout) as response:
-                return response.read()
+            with tempfile.TemporaryDirectory() as folder:
+                path = os.path.join(folder, 'page')
+                fetch_to_file(url, path, timeout)
+                with open(path, 'rb') as f:
+                    return f.read()
         except Exception as e:
             err = e
             if attempt + 1 < RETRIES:
@@ -883,16 +941,9 @@ def download_one(issue, folder, force=False):
     last_error = None
     for attempt in range(RETRIES):
         try:
-            req = urllib.request.Request(ascii_url(url), headers={'User-Agent': USER_AGENT})
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as response, open(tmp, 'wb') as out:
-                first = b''
-                while True:
-                    chunk = response.read(CHUNK_SIZE)
-                    if not chunk:
-                        break
-                    if not first:
-                        first = chunk[:1024]
-                    out.write(chunk)
+            fetch_to_file(url, tmp)
+            with open(tmp, 'rb') as f:
+                first = f.read(1024)
             if b'%PDF-' not in first:
                 raise RuntimeError('сервер вернул не PDF (возможно, страницу ошибки)')
             if os.path.getsize(tmp) < 1024:
