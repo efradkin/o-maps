@@ -279,7 +279,7 @@ function buildStartEventSection(evt, level, idx, children, idOf) {
         html += startDetailsLine('Вид', eventType);
     }
     html += startDetailsLine('Формат', evt.fmt);
-    html += startDetailsLine('', evt.info);
+    html += startDetailsLine('', getEventInfoText(evt));
     if (evt.price === -1) {
         html += startDetailsLine('', 'Закрытое мероприятие.');
     }

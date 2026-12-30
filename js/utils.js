@@ -3640,9 +3640,28 @@ function openEventFotos(link, start) {
     return false;
 }
 
+// Призёры события (поле prizers) одной строкой:
+// «Классика — М: Имя (регион) - 1, ...; Ж: ... .» Неизвестное место (null) и
+// место, которого нет ('-'), пропускаются. Функцию берёт и tools/extract_feed.js.
+function buildPrizersText(evt) {
+    return asList(evt.prizers).map(p => {
+        const groups = [['М', p.M], ['Ж', p.W], ['МЖ', p.MW]].map(([label, places]) => {
+            const known = asList(places).flatMap((place, i) =>
+                asList(place).filter(name => name !== '-').map(name => `${name} - ${i + 1}`));
+            return known.length ? `${label}: ${known.join(', ')}` : '';
+        }).filter(Boolean);
+        return groups.length ? (p.fmt ? capitalize(p.fmt) + ' — ' : '') + groups.join('; ') + '.' : '';
+    }).filter(Boolean).join(' ');
+}
+
+// Поле info события вместе с призёрами из поля prizers.
+function getEventInfoText(evt) {
+    return [evt.info, buildPrizersText(evt)].filter(Boolean).join(' ');
+}
+
 function buildEventInfo(evt) {
     const evtPlanners = buildPlanners(evt, null, true);
-    return (evt.info ?? '') + (evtPlanners ? ' Планирование дистанции: ' + evtPlanners : '') + buildPublish(evt);
+    return getEventInfoText(evt) + (evtPlanners ? ' Планирование дистанции: ' + evtPlanners : '') + buildPublish(evt);
 }
 
 // Адрес страницы одного события календаря (event.html). evt - событие или его id.

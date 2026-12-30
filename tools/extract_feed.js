@@ -122,12 +122,16 @@ const allYearsDecl = calendarHtml.includes('const allYearsEvents = [')
 let source = extractLiteral(read('utils.js'), 'const regions = {') + ';\n';
 source += extractLiteral(read('utils.js'), 'const SERVICES = [', '[', ']') + ';\n';
 source += extractLiteral(read('utils.js'), 'function assignPage(') + '\n';
+source += extractLiteral(read('utils-common.js'), 'function asList(') + '\n';
+source += extractLiteral(read('utils-common.js'), 'function capitalize(') + '\n';
+source += extractLiteral(read('utils.js'), 'function buildPrizersText(') + '\n';
+source += extractLiteral(read('utils.js'), 'function getEventInfoText(') + '\n';
 source += extractLiteral(read('global-menu.js'), 'const GLOBAL_MENU_ITEMS = [', '[', ']') + ';\n';
 for (const f of ['starts.js', 'owners.js', 'planners.js', ...MAP_FILES, ...CALENDAR_FILES]) {
     source += read(f) + '\n;\n';
 }
 source += allYearsDecl;
-source += `;({ regions, SERVICES, starts, owners, planners, menu: GLOBAL_MENU_ITEMS,
+source += `;({ getEventInfoText, regions, SERVICES, starts, owners, planners, menu: GLOBAL_MENU_ITEMS,
     oMaps: [${oMapsMatch[1]}],
     localEvents: ${localEventsMatch[1]},
     buckets: {${BUCKET_VARS.join(', ')}} });`;
@@ -826,7 +830,8 @@ for (const key of Object.keys(buckets)) {
         seen.add(id);
 
         const fmt = evt.fmt ? stripHtml(evt.fmt) : null;
-        const info = evt.info ? absolutizeHtml(evt.info) : null;
+        const infoText = loaded.getEventInfoText(evt);   // info и призёры (prizers)
+        const info = infoText ? absolutizeHtml(infoText) : null;
         const place = eventPlace(evt);
 
         events.push({

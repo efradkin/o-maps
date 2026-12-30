@@ -2700,9 +2700,7 @@ function buildEventPopup(evt, m) {
     if (evt.fmt) {
         info += (getEventType(evt).includes('ROGAINE') ? 'Рогейн ' : '') + capitalize(evt.fmt) + '. ';
     }
-    if (evt.info) {
-        info += evt.info;
-    }
+    info += getEventInfoText(evt);
     if (evt.couches) {
         info += '<br />Тренеры:' + buildCouches(evt);;
     }

@@ -246,7 +246,7 @@
         const start = parseDay(evt.date);
         const end = new Date(parseDay(evt.endDate ?? evt.date).getTime() + DAY_MS); // DTEND не включается
         const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
-        const description = [stripTags(evt.fmt ?? ''), stripTags(evt.info ?? ''), pageUrl].filter(Boolean).join('\n');
+        const description = [stripTags(evt.fmt ?? ''), stripTags(getEventInfoText(evt)), pageUrl].filter(Boolean).join('\n');
         const lines = [
             'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//O-Maps//event//RU', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
             'BEGIN:VEVENT',
@@ -531,6 +531,34 @@
         if (known.length === 0) return '';
         if (known.length === 1) return item(known[0]);
         return '<ol>' + known.map(code => `<li>${item(code)}</li>`).join('') + '</ol>';
+    }
+
+    // Призёры (поле prizers) таблицей и источники сведений о них (поле source).
+    // null - место неизвестно, '-' - места нет (например, после дележа),
+    // массив имён - место поделили.
+    function buildPrizersSection(evt) {
+        const list = asList(evt.prizers);
+        const several = list.length > 1;
+        const discipline = p => [p.fmt && capitalize(p.fmt), several && p.date && p.date.slice(5).split('-').reverse().join('.')].filter(Boolean).join(', ');
+        const place = x => x === '-' ? '—'
+            : x == null ? '<span class="text-muted">неизвестно</span>' : asList(x).map(htmlEscape).join('<br>');
+        const rows = list.flatMap(p => [['М', p.M], ['Ж', p.W], ['МЖ', p.MW]].filter(([, places]) => places)
+            .map(([label, places], i) => (i === 0 && discipline(p) ? `<tr><th colspan="4">${htmlEscape(discipline(p))}</th></tr>` : '')
+                + `<tr><td>${label}</td>${[0, 1, 2].map(n => `<td>${place(places[n])}</td>`).join('')}</tr>`)).join('');
+        let html = rows ? '<div class="table-responsive"><table class="table table-sm"><thead><tr><th></th><th>1-е место</th>'
+            + `<th>2-е место</th><th>3-е место</th></tr></thead><tbody>${rows}</tbody></table></div>` : '';
+        html += list.filter(p => p.note).map(p =>
+            `<p class="small">${htmlEscape((several && p.fmt ? capitalize(p.fmt) + ' — ' : '') + p.note)}</p>`).join('');
+        const sources = asList(evt.source).map(s => {
+            const src = typeof s === 'string' ? { url: s } : s;
+            const label = src.name ?? describeLinkItem(src.url).label;
+            // В поле for группа записана как в prizers: M, W, MW.
+            const part = asList(src.for).map(f => f.replace(/(^| )MW$/, '$1МЖ').replace(/(^| )M$/, '$1М').replace(/(^| )W$/, '$1Ж')).join('; ');
+            return '<li>' + (src.url ? linkChipHtml({ href: src.url, label: label }) : htmlEscape(label))
+                + (part ? ` (${htmlEscape(part)})` : '') + '</li>';
+        });
+        if (sources.length) html += infoRow('Источники', '<ul>' + sources.join('') + '</ul>');
+        return infoSection('ev_prizers', 'Призёры', html);
     }
 
     function buildDetailsSection(evt) {
@@ -865,7 +893,8 @@
         const type = buildEventType(evt, false);
         if (type) parts.push(type + (evt.fmt ? ' (' + stripTags(String(evt.fmt).split(/<br\s*\/?>/i)[0]) + ')' : ''));
         let fullDescription = name + '. ' + parts.join('. ') + '.';
-        if (evt.info) fullDescription += ' ' + stripTags(evt.info);
+        const infoText = getEventInfoText(evt);
+        if (infoText) fullDescription += ' ' + stripTags(infoText);
         let description = fullDescription;
         if (description.length > 160) description = description.substring(0, 157).replace(/\s+\S*$/, '') + '…';
         setMetaContent('meta[name="description"]', description);
@@ -1006,7 +1035,7 @@
         // Для прошедших событий важнее результаты, для будущих - подробности.
         const results = buildResultsSection(evt, ctx);
         const details = buildDetailsSection(evt);
-        const html = (ctx.status.past ? results + details : details + results) +
+        const html = buildPrizersSection(evt) + (ctx.status.past ? results + details : details + results) +
             buildProgramSection(evt, ctx) +
             buildMapsSection(evt, ctx) +
             buildPlaceSection(evt, ctx) +

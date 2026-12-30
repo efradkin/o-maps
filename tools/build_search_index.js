@@ -148,7 +148,7 @@ function norm(s) {
 // Имя файла из ссылки или относительного пути. Учитываем имя целиком и без расширения:
 // так можно искать как `map_1987`, так и `map_1987.pdf` или отдельные части имени.
 const FILE_EXT = /\.(?:pdf|jpe?g|png|gif|webp|bmp|tiff?|ocd|omap|gpx|zip|rar|7z|docx?|xlsx?|pptx?|txt|csv|kml|kmz|xml|htm|html|php|cgi|aspx?|mp3|mp4|mov|avi)(?:[?#].*)?$/i;
-const FILE_NAME_SKIP_KEYS = new Set(['logo', 'icon', 'shadowUrl', 'siteImg']);
+const FILE_NAME_SKIP_KEYS = new Set(['source', 'logo', 'icon', 'shadowUrl', 'siteImg']);
 
 function fileNameText(value) {
     if (typeof value !== 'string') return '';
@@ -176,7 +176,7 @@ function collectFileNames(value, out, key) {
 // ссылки, даты (год ищется отдельно, дата — в виде ДД.ММ.ГГГГ), id и коды папок o-site.
 const SKIP_KEYS = new Set(['name', 'place', 'me', 'strava', 'bounds', 'coord', 'url', 'link', 'local_link',
     'zindex', 'iconSize', 'image', 'logo', 'foto', 'about', 'id', 'date', 'endDate', 'endReg', 'parent',
-    'map', 'o_site', 'o_stuff', 'docs']);
+    'map', 'o_site', 'o_stuff', 'docs', 'source', 'prizers']);
 const isAddress = s => /^(https?:|\.{0,2}\/|mailto:|www\.)/i.test(s) || /^[\w.+-]+@[\w-]+\.[\w.]+$/.test(s);
 
 // Все строковые значения записи (вглубь массивов и объектов), кроме ссылок и служебных полей.
@@ -290,6 +290,8 @@ for (const [id, {e, file}] of eventsById) {
     const parts = [];
     collect(e, parts);
     collectFileNames(e, parts);
+    // Призёры — отдельно, чтобы в текст поиска не попали ключи M, W, fmt; источники (source) не ищем.
+    for (const p of asList(e.prizers)) collect([p.fmt, p.M, p.W, p.MW, p.note], parts);
     refText(parts, e.start, starts, 'старт', s => `${plain(s.name)} ${plain(s.short)}`, where);
     refText(parts, e.owner, owners, 'владелец', ownerName, where);
     refText(parts, e.planner, planners, 'начальник дистанции', personName, where);
