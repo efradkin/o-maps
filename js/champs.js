@@ -648,8 +648,7 @@
 
     function renderMissing() {
         const list = races.filter(r => inFilter(r) && r.status !== 'full');
-        const unknown = list.reduce((n, r) => n + r.unknown, 0);
-        $('champ_missing_title').textContent = `Помогите найти: ${unknown} ${pluralRu(unknown, 'место', 'места', 'мест')}`;
+        $('champ_missing_title').textContent = `Помогите найти: ${list.length} ${pluralRu(list.length, 'старт', 'старта', 'стартов')}`;
         $('champ_missing').hidden = !list.length;
         $('champ_missing_list').innerHTML = list.map(r => {
             const lacks = r.groups.map(({ g, places }) => {
