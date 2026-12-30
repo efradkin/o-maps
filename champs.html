@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Чемпионаты СССР и России — O-Maps</title>
+    <meta name="description" content="Чемпионаты СССР и России по спортивному ориентированию с 1981 года: все дисциплины по годам, призёры, рейтинг чемпионов бегом, на лыжах и на велосипеде.">
+    <link rel="icon" type="image/png" href="favicon.png"/>
+    <link href='./css/google-fonts.css' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/main.css?v=39"/>
+    <link rel="stylesheet" href="css/theme.css?v=39"/>
+    <script src="js/theme-toggle.js?v=95"></script>
+
+    <meta property="og:title" content="O-Maps. Чемпионаты СССР и России">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Спортивные карты O-Maps: ориентирование и рогейн">
+    <meta property="og:url" content="https://o-maps.spb.ru/champs.html">
+    <meta property="og:description" content="Чемпионаты СССР и России по спортивному ориентированию с 1981 года: все дисциплины по годам, призёры, рейтинг чемпионов бегом, на лыжах и на велосипеде.">
+    <meta property="og:image" content="https://o-maps.spb.ru/o-maps-preview-25.jpg">
+
+    <style>
+        /* Стили только этой страницы, цвета — из токенов theme.css. */
+        .champ-body main { text-align: left; width: 100%; }
+        .champ-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 10px 0; }
+        .champ-lane-box { overflow-x: auto; }
+        .champ-lane { border-collapse: separate; border-spacing: 0; font-size: 13px; }
+        .champ-lane thead th { font-size: 11px; font-weight: 500; text-align: center; color: var(--o-text-muted); font-variant-numeric: tabular-nums; }
+        .champ-lane td { min-width: 30px; height: 26px; padding: 2px 1px; border-top: 1px solid var(--o-border-soft); white-space: nowrap; font-size: 0; }
+        .champ-lane td > a:only-child { width: 26px; }
+        .champ-lane th:first-child {
+            position: sticky; left: 0; z-index: 2; background: var(--o-bg); text-align: left; font-weight: 400;
+            padding-right: 12px; white-space: nowrap; border-right: 1px solid var(--o-border);
+        }
+        .champ-lane tbody tr:not(.champ-lane-sport):hover > * { background: var(--o-accent-soft); }
+        .champ-lane .champ-lane-sport > * { height: 34px; vertical-align: bottom; border-top: 0; }
+        .champ-lane .champ-lane-sport th { font-weight: 600; font-size: 14px; }
+        .champ-part {
+            display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; vertical-align: top;
+            width: 13px; height: 20px; margin: 0 1px; border-radius: 4px; font-size: 12px; font-weight: 600; font-style: normal;
+            text-decoration: none !important;
+        }
+        a.champ-part:hover, a.champ-part:focus-visible { outline: 2px solid var(--o-text); outline-offset: 1px; }
+        .is-full { background: #4f9a63; }
+        .is-part { background: linear-gradient(135deg, #e2a72e 50%, #f6dfae 50%); }
+        .is-none { border: 2px solid #c8473f; }
+        .champ-part.is-medal-1, .champ-part.is-medal-2, .champ-part.is-medal-3 { color: #1e2620 !important; }
+        .is-medal-1 { background: #f0c020; }
+        .is-medal-2 { background: #bcc4cc; }
+        .is-medal-3 { background: #d98f56; }
+        .champ-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--o-text-muted); margin-bottom: 8px; }
+        .champ-legend[hidden] { display: none; }
+        .champ-legend .champ-part { width: 16px; height: 16px; font-size: 10px; margin-right: 5px; vertical-align: -3px; }
+        .champ-card {
+            position: fixed; z-index: 1200; width: max-content; max-width: min(360px, calc(100vw - 16px)); padding: 9px 12px;
+            background: var(--o-surface); color: var(--o-text); border: 1px solid var(--o-border); border-radius: var(--o-r-sm);
+            box-shadow: var(--o-sh-pop); font-size: 13px; line-height: 1.4; text-align: left; pointer-events: none;
+            max-height: calc(100vh - 16px); overflow-y: auto;
+        }
+        .champ-card.is-touch { pointer-events: auto; }
+        .champ-card ol, .champ-table ol { margin: 0; padding-left: 20px; }
+        .champ-card-group, .champ-fmt { font-weight: 600; margin-top: 5px; }
+        .champ-records { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; margin-bottom: 14px; }
+        .champ-record { background: var(--o-surface); border: 1px solid var(--o-border); border-radius: var(--o-r-sm); padding: 10px 14px; font-size: 14px; }
+        .champ-table { overflow-x: auto; }
+        .champ-table table { width: 100%; }
+        .champ-table td, .champ-table th { padding: 7px 10px; }
+        .champ-num { text-align: right; font-variant-numeric: tabular-nums; }
+        .champ-body details { margin-top: 12px; }
+        .champ-body summary { cursor: pointer; font-weight: 600; }
+        @media (max-width: 700px) {
+            .champ-body header h1 { font-size: 19px; }
+            .champ-lane th:first-child { max-width: 128px; white-space: normal; font-size: 11px; line-height: 1.15; padding-right: 6px; }
+            .champ-lane .champ-lane-sport th { white-space: nowrap; }
+            .champ-calendar thead { display: none; }
+            .champ-calendar table, .champ-calendar tbody { display: block; }
+            .champ-calendar tr { display: block; margin-bottom: 8px; border: 1px solid var(--o-border); border-radius: var(--o-r-sm); }
+            .champ-calendar tr:has(.month-row) { border: 0; }
+            .champ-calendar td { display: block; border: 0 !important; padding: 3px 12px !important; }
+            .champ-calendar td:empty { display: none; }
+            .champ-calendar td:nth-child(5):not(:empty)::before { content: "Мужчины"; font-weight: 600; }
+            .champ-calendar td:nth-child(6):not(:empty)::before { content: "Женщины"; font-weight: 600; }
+        }
+    </style>
+
+    <base target="_blank">
+</head>
+<body class="stat-body calendar-body champ-body">
+    <script src="js/utils-common.js?v=95"></script>
+    <script src="js/broken_links.js?v=38"></script>
+    <script src="js/utils.js?v=112"></script>
+    <header class="page-header">
+        <h1>Чемпионаты СССР и России</h1>
+
+        <nav class="page-header-actions" aria-label="Навигация по странице">
+            <a href="index.html" target="_self" class="stat-map-link stat-map-link-right" title="Главная страница"><img src="images/home.png" alt="Главная страница" /></a>
+
+            <script src="js/global-menu.js?v=97"></script>
+            <script>
+                writeGlobalMenuHtml();
+            </script>
+        </nav>
+    </header>
+
+    <main>
+        <div class="champ-controls">
+            <ul class="nav nav-tabs" id="champ_tabs" role="tablist">
+                <li class="nav-item" role="presentation"><button type="button" class="nav-link active" role="tab" data-tab="chrono">Хронология</button></li>
+                <li class="nav-item" role="presentation"><button type="button" class="nav-link" role="tab" data-tab="rating">Рейтинг</button></li>
+                <li class="nav-item" role="presentation"><button type="button" class="nav-link" role="tab" data-tab="calendar">Календарь</button></li>
+            </ul>
+            <select id="champ_country" class="header_selector" aria-label="Страна">
+                <option value="ALL">СССР + Россия</option>
+                <option value="USSR">СССР</option>
+                <option value="RUS">Россия</option>
+            </select>
+            <select id="champ_sport" class="header_selector" aria-label="Вид">
+                <option value="ALL">Бег, лыжи, вело</option>
+                <option value="F">Бегом</option>
+                <option value="S">На лыжах</option>
+                <option value="V">На велосипеде</option>
+            </select>
+            <script src="js/sheet-filter.js?v=95" data-items-root="#champ_search_root" data-placeholder="Спортсмен, место…" data-label="Поиск по чемпионатам"></script>
+            <span id="champ_search_root" hidden></span>
+        </div>
+        <p id="champ_status" class="text-muted" role="status" aria-live="polite"></p>
+
+        <section id="champ_tab_chrono" role="tabpanel" aria-label="Хронология">
+            <div class="champ-legend" id="champ_legend_data">
+                <span><i class="champ-part is-full"></i>все призёры известны</span>
+                <span><i class="champ-part is-part"></i>известны не все</span>
+                <span><i class="champ-part is-none"></i>призёры неизвестны</span>
+                <span>пусто: такой гонки не было или мы о ней не знаем</span>
+            </div>
+            <div class="champ-legend" id="champ_legend_medals" hidden>
+                <span><i class="champ-part is-medal-1">1</i>золото</span>
+                <span><i class="champ-part is-medal-2">2</i>серебро</span>
+                <span><i class="champ-part is-medal-3">3</i>бронза</span>
+            </div>
+            <div class="champ-lane-box" id="champ_chrono" tabindex="0" aria-label="Гонки по годам"></div>
+        </section>
+
+        <section id="champ_tab_rating" role="tabpanel" aria-label="Рейтинг" hidden>
+            <div class="champ-controls">
+                <select id="champ_kind" class="header_selector" aria-label="Личные гонки или эстафеты">
+                    <option value="ALL">Личные гонки и эстафеты</option>
+                    <option value="solo">Личные гонки</option>
+                    <option value="relay">Эстафеты</option>
+                </select>
+                <select id="champ_sex" class="header_selector" aria-label="Мужчины или женщины">
+                    <option value="ALL">Мужчины и женщины</option>
+                    <option value="M">Мужчины</option>
+                    <option value="W">Женщины</option>
+                </select>
+            </div>
+            <div class="champ-records" id="champ_records"></div>
+            <div class="champ-table">
+                <table class="o-main-table o-sheet" id="champ_rating">
+                    <thead><tr>
+                        <th>№</th>
+                        <th data-sort="name" class="sortable">Спортсмен</th>
+                        <th>Регион</th>
+                        <th>Вид</th>
+                        <th>Годы</th>
+                        <th data-sort="gold" class="sortable champ-num" title="Золото">🥇</th>
+                        <th data-sort="silver" class="sortable champ-num" title="Серебро">🥈</th>
+                        <th data-sort="bronze" class="sortable champ-num" title="Бронза">🥉</th>
+                        <th data-sort="total" class="sortable champ-num">Всего</th>
+                    </tr></thead>
+                    <tbody id="champ_rating_rows"></tbody>
+                </table>
+            </div>
+            <button type="button" id="champ_rating_more" class="btn btn-light mt-2" hidden></button>
+        </section>
+
+        <section id="champ_tab_calendar" role="tabpanel" aria-label="Календарь" hidden>
+            <div class="champ-table champ-calendar">
+                <table class="o-main-table o-sheet">
+                    <thead><tr>
+                        <th>&nbsp;</th><th>Дата</th><th>Старт, место</th><th>Формат</th><th>Мужчины</th><th>Женщины</th><th>Результаты, примечания</th>
+                    </tr></thead>
+                    <tbody id="champ_calendar_rows"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <p class="mt-4"><b>Знаете больше?</b> Если у вас есть протоколы, фотографии или другие сведения об этих чемпионатах, пожалуйста, <a href="help/contacts.html">напишите нам</a>.</p>
+
+        <details id="champ_missing">
+            <summary id="champ_missing_title">Помогите найти</summary>
+            <p>Призёров этих гонок мы пока не нашли. Поможет любой источник: протокол, газета, фотография с награждения.</p>
+            <ul id="champ_missing_list"></ul>
+        </details>
+
+        <details>
+            <summary>Как мы считали и что объединили</summary>
+            <ul>
+                <li>Названия дисциплин менялись, поэтому похожие стоят в одной строке: «удлинённая» и «длинная» — в «лонге»; «суперспринт» — в «сверхкороткой»; «сверхдлинная» — в «марафоне»; «one-man-relay» — в «индивидуальной эстафете»; «классика, общий старт» — в «общем старте» (у спринта и лонга с общим стартом свои строки). Название из календаря есть в карточке гонки.</li>
+                <li>На чемпионатах СССР классика называлась «заданным направлением», поэтому она стоит в строке «классика». Летом до 1991 года таких гонок почти всегда было две: сначала лично-командная (по сути пролог), потом личный чемпионат. Медали в рейтинге считаются только за личный чемпионат.</li>
+                <li>«Короткая» — отдельная дисциплина 1991–2003 годов. По длине она ближе к «средней», но в 2003 году на одном чемпионате были обе, поэтому мы их не объединяли.</li>
+                <li>Если дисциплина в источниках не названа, но известна длина, мы определили дисциплину по длине. В карточке такой гонки это написано.</li>
+                <li>Если в одном году было несколько таких гонок, клетка разделена на части: одна часть — одна гонка.</li>
+                <li>За эстафету медаль получает каждый участник команды, если состав известен.</li>
+                <li>Если спортсмен менял фамилию, медали под всеми фамилиями сложены. Иногда мы делали это по косвенным признакам, поэтому возможны ошибки.</li>
+                <li>Знак «(?)» значит, что имя или место — наш вывод, а не прямые слова источника.</li>
+            </ul>
+        </details>
+    </main>
+
+    <div class="champ-card" id="champ_card" hidden></div>
+
+    <script src="js/ext/bootstrap.min.js"></script>
+    <script src="js/ext/bootstrap5-dropdown-ml-hack.js"></script>
+
+    <script src="js/calendar-fsor.js?v=62"></script>
+    <script src="js/persons.js?v=1"></script>
+    <script>
+        const oEvents = fsorEvents;
+    </script>
+    <script src="js/champs.js?v=1"></script>
+
+    <script src="js/welcome.js?v=95"></script>
+    <script>writeWelcomeButton();</script>
+
+    <noscript>
+        <div id="noscript_content">
+            <p class="h1">O-Maps. Чемпионаты СССР и России</p>
+            <p>
+                Для корректной работы сайта необходимо включить JavaScript в настройках браузера.
+            </p>
+        </div>
+    </noscript>
+    <script src="js/seo-meta.js?v=74"></script>
+</body>
+</html>

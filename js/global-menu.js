@@ -107,6 +107,7 @@ const GLOBAL_MENU_ITEMS = [
             {
                 title: '🏆 Чемпионаты СССР и России',
                 menuItems: [
+                    { title: '🥇 Хронология и призёры', page: 'champs' },
                     { title: '🏃 СССР', page: 'calendar.html?startYear=ALL&start=USSR' },
                     { title: '⛷️ СССР на лыжах', page: 'calendar.html?startYear=ALL&start=SKI_USSR' },
                     { title: '🏃 России', page: 'calendar.html?startYear=ALL&start=RUS' },
@@ -196,6 +197,7 @@ const GLOBAL_MENU_ITEMS = [
                 title: '🏆 Чемпионаты СССР и России',
                 menuItems: [
                     { title: '📖 Оглавление', page: 'history/domestic' },
+                    { title: '🥇 Хронология и призёры', page: 'champs' },
                     { title: '🏃 Чемпионат СССР', page: 'history/ussr-foot' },
                     { title: '⛷️ Чемпионат СССР на лыжах', page: 'history/ussr-ski' },
                     { title: '🏃 Чемпионат России', page: 'history/russia-foot' },
