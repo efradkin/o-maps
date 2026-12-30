@@ -9463,21 +9463,6 @@ let skiEvents = [
         endReg: '2026-12-30 20:00'
     },
     {
-        id: 'SKI_20270105_1',
-        date: '2027-01-05',
-        name: 'Открытие зимнего сезона в Орехово',
-        place: 'Орехово',
-        type: 'SK_RACE',
-        fmt: '5, 10, 1.2',
-        coord: [60.462242, 30.294813],
-        track: 'orekhovo_12_ski_2026',
-        o_time: 27129,
-        link: ['https://www.multsport.ru/starts/orehovo-open26/rules.html', 'https://www.multsport.ru/starts/orehovo-open27/rules.html'],
-        owner: 'MULTSPORT',
-        price: 1,
-        endReg: '2027-01-04'
-    },
-    {
         id: 'SKI_20270107_1',
         date: '2027-01-07',
         name: 'Лыжный Ретро-забег',
@@ -9605,6 +9590,21 @@ let skiEvents = [
         track: 'sosnovy_bor_malakhit',
         o_time: 27128,
         price: 0
+    },
+    {
+        id: 'SKI_20270105_1',
+        date: '2027-01-17',
+        name: 'Открытие зимнего сезона в Орехово',
+        place: 'Орехово',
+        type: 'SK_RACE',
+        fmt: '5, 10, 1.2',
+        coord: [60.462242, 30.294813],
+        track: 'orekhovo_12_ski_2026',
+        o_time: 27129,
+        link: ['https://www.multsport.ru/starts/orehovo-open26/rules.html', 'https://www.multsport.ru/starts/orehovo-open27/rules.html'],
+        owner: 'MULTSPORT',
+        price: 1,
+        endReg: '2027-01-04'
     },
     {
         id: 'SKI_20270124_1',
