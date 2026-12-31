@@ -443,7 +443,7 @@ import fill_bulletins as FB     # noqa: E402  запись calendar-*.js, node -
 import sync_calendar as SC      # noqa: E402  разбор и правка записей календаря
 
 SFR_JS_CLF = 7                  # с этой версии читаются SFR event centre (таблица в JS) и сжатый SportOrg
-CLF_VERSION = 11                # версия правил классификации: при смене файлы хранилища пересматриваются
+CLF_VERSION = 12                # версия правил классификации: при смене файлы хранилища пересматриваются
 # Какие файлы затронула смена версии: множество форматов (fmt в описи) или условие на запись описи;
 # остальные файлы при пересмотре не разбираются заново, им только ставится новая версия (пересмотр
 # всего хранилища — около часа). Версии, которой здесь нет, касается всё хранилище.
@@ -455,6 +455,8 @@ CLF_CHANGES = {
     10: lambda e: e.get('fmt') == 'sportorg-html' and e.get('kind') in ('other', 'online'),
     # страница-новость со ссылками на протоколы, а «времена» в ней — «старт в 12:00» (kfso.ru)
     11: lambda e: e.get('fmt') == 'html' and e.get('kind') in ('res', 'split') and (e.get('rows') or 0) <= PAGE_TIMES_MAX,
+    # страница события orgeo — список стартов, а не протокол; день страницы result/view — по ссылке, а не по счёту
+    12: lambda e: bool(ORGEO_PAGE.match(e.get('url') or '') or RUFSO_VIEW.match(e.get('url') or '')),
 }
 PAGE_TIMES_MAX = 5              # столько строк с временами бывает на странице, где протоколы — по ссылкам
 F_RES, F_SPLIT = 'res', 'split'
@@ -775,17 +777,26 @@ def _si_fetch(net, base, eid):
 
 
 RUFSO_VIEW = re.compile(r'^https?://rufso\.orgeo\.ru/result/view/\d+/s/(\d+)', re.I)
+# страница события orgeo: старты с датами и временем («17.10.2025 (Пт) 10:00 - Кросс-выбор») и ссылки на протоколы
+ORGEO_PAGE = re.compile(r'^https?://(?:www\.|rufso\.)?orgeo\.ru/event/(?:results|info|index|participants)/[^/?#]+', re.I)
 
 
 def rufso_day(url, data, v):
     """rufso.orgeo.ru/result/view/<событие>/s/<день>: в шапке страницы даты всех стартов события
-    («Старты: 06.03.2024 (Ср) … 07.03.2024 (Чт) …»), а протокол — одного: остаётся дата дня <день>."""
+    («Старты: 06.03.2024 (Ср) … 07.03.2024 (Чт) …»), а протокол — одного: остаётся дата дня <день>. Номера дней бывают с пропусками (2, 3, 4, 6), поэтому дата —
+    из ссылки на этот день, а не по счёту. Страница события (event/results/N) — не протокол: 'online'."""
+    if ORGEO_PAGE.match(url or '') and v['kind'] in ('res', 'split', 'mixed', 'other', 'unknown') and v['fmt'].endswith('html'):
+        return verdict('online', v['fmt'], 'high', 'страница события orgeo: протоколы дней — по ссылкам', title=v['title'])
     m = RUFSO_VIEW.match(url or '')
     if m:
         head = next((x for x in html_rows(decode(data)).rows if 'Старты:' in x), '')
         days = [_date(y, mo, d) for d, mo, y in re.findall(r'(\d\d)\.(\d\d)\.(\d{4})\s*\([А-Я]', head)]
         s = int(m.group(1))
-        if 0 < s <= len(days) and days[s - 1]:
+        own = re.search(r'href="/result/view/\d+/s/%d">\s*(\d\d)\.(\d\d)\.(\d{4})' % s, decode(data))
+        own = own and _date(own.group(3), own.group(2), own.group(1))
+        if own:
+            v['dates'] = [own.isoformat()]
+        elif 0 < s <= len(days) and days[s - 1]:
             v['dates'] = [days[s - 1].isoformat()]
     return v
 

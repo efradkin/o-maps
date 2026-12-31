@@ -226,9 +226,9 @@ external/results/manual/<id>/ и запустите sync_results.py --offline.
 «Новогодней эстафеты» и O-Time в PDF (2016–2018, 2023), таблицы результатов страниц O-Time
 (reg.o-time.ru/race/N, складывает sync_results.py) и протоколы результатов SFR, напечатанные в PDF (только для
 секции res, без сплитов; так же — текст WinOrient, напечатанный в PDF: kfso.ru 2026; сканы без текста не разбираются), файлы
-.osv (формат импорта WinSplits) и распечатки сплитов по участникам (блоки
+.osv (формат импорта WinSplits), страницы ФСОР rufso.orgeo.ru/result/view/… и распечатки сплитов по участникам (блоки
 «Старт … Финиш», любая программа). Остальные программы определяются (WinOrient, SportOrg, SI-Config,
-OE2010, MeOS, Orgeo …) и попадают в отчёт как «не поддерживается» — со счётчиком
+OE2010, MeOS …) и попадают в отчёт как «не поддерживается» — со счётчиком
 причин, чтобы было видно, что добавлять следующим.
 
 Параметры
@@ -313,7 +313,8 @@ PARSER_VERSIONS = OrderedDict([
     ('sfr', 4),             # SFR (HTML-таблицы, event centre)
     ('sfr-text', 2),        # SFR текстом (<pre>, старые протоколы)
     ('pre-results', 1),     # протокол результатов текстом в <pre> с заголовком колонок (o-site 2004; дни — <h1>)
-    ('winorient', 2),       # WinOrient (HTML, <pre>)
+    ('orgeo-html', 1),      # страница ФСОР rufso.orgeo.ru/result/view/… (HTML)
+    ('winorient', 3),       # WinOrient (HTML, <pre>; 3 — эстафета: этапы без времени, «п.п. 7.2.6»)
     ('sportorg', 3),        # SportOrg (3 — эстафеты)
     ('printout', 2),        # распечатки сплитов по участникам
     ('rogaine-table', 2),   # программа результатов рогейна
@@ -321,7 +322,7 @@ PARSER_VERSIONS = OrderedDict([
     ('stations-xlsx', 2),   # выгрузка станций (XLSX)
     ('orgeo', 3),           # JSON и CSV orgeo (3 — эстафеты)
     ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
-    ('official-pdf', 3),    # официальный протокол результатов из Word в PDF (o-site; 2 — «Отставание», «Очки»; 3 — год бывает пуст)
+    ('official-pdf', 4),    # официальный протокол результатов из Word в PDF (o-site; 2 — «Отставание», «Очки»; 3 — год бывает пуст; 4 — сотые)
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
     ('sfr-pdf', 4),         # протокол результатов SFR event centre, напечатанный в PDF (2 — o-site 2010, «Штраф»; 3 — эстафета; 4 — «Очки»)
     ('relay-pdf', 3),       # официальный протокол эстафеты в PDF (o-site 2016; 2 — o-site 2013 без года; 3 — 2022: «109.1» с ГР, личные группы в том же файле)
@@ -1235,7 +1236,7 @@ def wo_relay_class(lines, head, cname: str) -> Optional[dict]:
         cols.append((times[1], times[1] + 5, 'team_time'))
     head = dict(head)
     head['cols'] = sorted(cols)
-    results = []
+    results, team = [], []
     team_place, leg = None, 0
     for ln, _ in lines:
         if not ln.strip() or re.search(r'на\s+этапе', ln):
@@ -1244,10 +1245,14 @@ def wo_relay_class(lines, head, cname: str) -> Optional[dict]:
         if tm:
             team_place, leg = int(tm.group(1)), 0
             continue
-        if not re.search(r'[^\W\d_]', ln) or not wo_cells(ln) and not WO_TIME_RE.search(ln):
+        if not re.search(r'[^\W\d_]', ln):
+            continue
+        f = wo_fields(ln, head)
+        # строка без времени — этап, только если вместо времени статус («п.п. 7.2.6», «снят»)
+        word = f.get('time', '')
+        if not wo_cells(ln) and not WO_TIME_RE.search(ln) and not rule_status(word) and not status_of(word):
             continue
         leg += 1
-        f = wo_fields(ln, head)
         f.pop('bib', None)
         # номер участника (1003, «109 1», «9.1») стоит до имени, колонка «№»
         bm = re.match(r'^\s*(\d+(?:[ .]\d+)?)\s', ln)
@@ -1255,7 +1260,7 @@ def wo_relay_class(lines, head, cname: str) -> Optional[dict]:
         if bm:
             r['bib'] = bm.group(1)
         t = seconds(first_word(f.get('time')))
-        r['status'] = 'OK' if t is not None else (status_of(f.get('time', '')) or 'NR')
+        r['status'] = 'OK' if t is not None else (rule_status(word) or status_of(word) or 'NR')
         if t is not None and status_of(f.get('note', '')) == 'NC':
             r['status'] = 'NC'
         r['place'] = None
@@ -1265,7 +1270,14 @@ def wo_relay_class(lines, head, cname: str) -> Optional[dict]:
         p = f.get('place', '')
         r['team_place'] = int(p) if p.isdigit() else team_place
         r['punches'] = [[nums[0] if nums else None, sec] for a, b, sec, nums in wo_cum(ln, '')]
+        if leg == 1:
+            team = []
+        team.append(r)
         results.append(r)
+        # команда не закончила эстафету: число над ней — порядковый номер в списке, а не место
+        if not p.isdigit() and any(x['status'] not in ('OK', 'NC') for x in team):
+            for x in team:
+                x['team_place'] = None
     if not results:
         return None
     return OrderedDict([('name', cname), ('controls', None), ('results', results)])
@@ -2244,6 +2256,97 @@ def parse_orgeo(text: str) -> Tuple[str, List[dict]]:
 
 
 # --------------------------------------------------------------------------- #
+#  Orgeo: страница ФСОР rufso.orgeo.ru/result/view/<событие>/s/<день> (HTML)     #
+# --------------------------------------------------------------------------- #
+# Одна таблица (class table_fin): «П/п, Фамилия имя, №, Год, Квал., Команда, Результат, Отставан, Место, Старт»,
+# дальше КП; группа — строка tr_group. Ячейка КП: перегон, отставание, (место) и «кп72», второй строкой —
+# накопленное время. Кода нет, если в этой колонке он у всей группы один. В протоколах 2015 года в ячейке
+# только перегон и код: «00:01:28 (32)», «(-83)» — КП по выбору. Сплитов может не быть — только результаты.
+
+OGH_TABLE_RE = re.compile(r'<table class="table table_fin.*?</table>', re.S)
+OGH_FIXED = 10          # колонок до КП
+OGH_OLD_RE = re.compile(r'([\d:]*)\s*\(-?(\d+)\)')
+
+
+def parse_orgeo_html(text: str) -> Tuple[str, List[dict]]:
+    m = OGH_TABLE_RE.search(text)
+    if not m:
+        raise Unsupported('программа Orgeo: на странице нет таблицы протокола')
+    head, _, body = m.group(0).partition('</thead>')
+    names = [' '.join(plain_text(x).split()) for x in re.findall(r'<th\b[^>]*>(.*?)</th>', head, re.S)[:OGH_FIXED]]
+    if names != ['П/п', 'Фамилия, имя', '№', 'Год', 'Квал.', 'Команда', 'Результат', 'Отставан', 'Место', 'Старт']:
+        raise Unsupported('программа Orgeo: незнакомые колонки таблицы')
+    hm = re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)
+    title = re.sub(r'^Результаты\s+', '', ' '.join(plain_text(hm.group(1)).split())) if hm else ''
+    classes: List[dict] = []
+    for tr in re.findall(r'<tr\b.*?</tr>', body, re.S):
+        gm = re.match(r"<tr\s+class='tr_group", tr)
+        if gm:
+            gname = ' '.join(plain_text(re.sub(r'<small>.*?</small>', '', tr, flags=re.S)).split())
+            classes.append(OrderedDict([('name', re.sub(r'^Группа\s+', '', gname)), ('controls', None), ('results', [])]))
+            continue
+        cells = re.findall(r'<td\b[^>]*>(.*?)</td>', tr, re.S)
+        if len(cells) < OGH_FIXED or not classes:
+            continue
+        v = [' '.join(plain_text(x.replace('<br>', ' ')).split()) for x in cells[:OGH_FIXED]]
+        o = OrderedDict([('name', v[1])])
+        if re.fullmatch(r'\d{4}', v[3]):
+            o['year'] = int(v[3])
+        for k, x in (('team', v[5]), ('bib', v[2]), ('rank', v[4])):
+            if x:
+                o[k] = x
+        t = seconds(re.sub(r'[,.]\d+$', '', v[6]))
+        o['status'] = 'OK' if t is not None else next((s for rx, s in OG_WORDS if rx.search(v[6])), None) \
+            or status_of(v[6]) or 'NR'
+        o['place'] = int(v[8]) if v[8].isdigit() and t is not None else None
+        o['time'] = t
+        punches: List[List[Optional[int]]] = []
+        acc: Optional[int] = 0
+        for c in cells[OGH_FIXED:]:
+            parts = [' '.join(plain_text(x).split()) for x in c.split('</div>')]
+            old = OGH_OLD_RE.fullmatch(parts[0])
+            if old:
+                leg = seconds(old.group(1))
+                acc = acc + leg if acc is not None and leg is not None else None
+                punches.append([int(old.group(2)), acc])
+            elif len(parts) > 1 and parts[1]:
+                cm = re.search(r'кп(\d+)', parts[0])
+                sec = seconds(parts[1].split()[0])      # бывает с лишними сутками: «24:15:15» вместо «15:15»
+                punches.append([int(cm.group(1)) if cm else None, sec % 86400 if sec is not None else None])
+        if t is not None and punches and punches[-1][1] is not None and punches[-1][1] <= t:
+            for x in punches[:-1]:      # больше результата, а дальше снова верно — сбились часы станции на этом КП
+                if x[1] is not None and x[1] > t:
+                    x[1] = None
+        o['_p'] = punches
+        classes[-1]['results'].append(o)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('программа Orgeo: в таблице нет участников')
+    if not RES_MODE and not any(o['_p'] for c in classes for o in c['results']):
+        raise Unsupported('программа Orgeo: на странице только результаты, времён на КП нет')
+    for c in classes:
+        ok = [o for o in c['results'] if o['status'] == 'OK']
+        if not any(o['place'] for o in ok):         # мест в протоколе нет — по времени, как в JSON orgeo
+            for i, o in enumerate(sorted(ok, key=lambda o: o['time'])):
+                o['place'] = i + 1 if not i or o['time'] != prev['time'] else prev['place']
+                prev = o
+        seqs = Counter(tuple(k for k, _ in o['_p']) for o in ok if o['_p'])
+        if seqs:                                    # дистанция — самая частая последовательность КП
+            seq, n = seqs.most_common(1)[0]
+            if n * 2 >= sum(seqs.values()):
+                c['controls'] = list(seq)
+        for o in c['results']:
+            p = o.pop('_p')
+            if c['controls'] is not None and [k for k, _ in p] == c['controls']:
+                o['splits'] = [x for _, x in p]
+            elif c['controls'] is not None and not p:
+                o['splits'] = [None] * len(c['controls'])
+            else:
+                o['punches'] = p
+    return title, classes
+
+
+# --------------------------------------------------------------------------- #
 #  PDF: протокол SportOrg, распечатанный из браузера                           #
 # --------------------------------------------------------------------------- #
 
@@ -2540,7 +2643,8 @@ OFP_GROUP_RE = re.compile(r'^\s*(\S.*?)\s*,\s*\d+\s*КП\b')
 OFP_QUAL = r'(?:МСМК|ЗМС|КМС|МС|IIIю|IIю|Iю|III|II|I|б/р|[123]ю)'
 OFP_ROW_RE = re.compile(r'^\s*(\d+)\s+(\S.*?)\s+(?:(' + OFP_QUAL + r')\s+)?(\d{1,5})\s+(?:(\d{4})\s+)?(\S.*?)\s*$')   # год бывает пуст
 # после результата бывают «Отставание» (+01:24) и «Очки» (100, «*») — Универсиада 2024
-OFP_RESULT_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})(?:\s*\+\d{1,2}:\d{2}(?::\d{2})?)?(?:\s+(\d+|в/?к))?(?:\s+(?:\d+|\*))?$',
+# в общем старте время бывает с сотыми («00:53:50,85», Ярославль 2025) — они отбрасываются
+OFP_RESULT_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2})(?:[,.]\d{1,3})?(?:\s*\+\d{1,2}:\d{2}(?::\d{2})?)?(?:\s+(\d+|в/?к))?(?:\s+(?:\d+|\*))?$',
                            re.I)
 # Пункт правил вида спорта (приказ Минспорта № 403, 2017) вместо результата в протоколе:
 #   3.13.12.2 — нет отметки КП или нарушен порядок: результат аннулирован;
@@ -3895,7 +3999,7 @@ def si_relay(gname: str, head: List[str], rows) -> Optional[dict]:
     return OrderedDict([('name', gname), ('controls', None), ('results', out)])
 
 
-PARSERS = {'Reskeep': ('reskeep', lambda t: parse_reskeep(t)), 'O-Time': ('otime', lambda t: parse_otime(t)), 'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
+PARSERS = {'Orgeo': ('orgeo-html', lambda t: parse_orgeo_html(t)), 'Reskeep': ('reskeep', lambda t: parse_reskeep(t)), 'O-Time': ('otime', lambda t: parse_otime(t)), 'SFR': ('sfr', parse_sfr), 'WinOrient': ('winorient', parse_winorient),
            'SportOrg': ('sportorg', parse_sportorg), 'sportident.online': ('sportident', parse_sportident)}
 
 
@@ -3962,6 +4066,21 @@ def check_invalid(problems: List[str], broken: int, total: int, keep: bool = Fal
         more = f' … и ещё {len(problems) - 5}' if len(problems) > 5 else ''
         raise Invalid(f'не разобрано у {broken} из {total}: ' + '; '.join(problems[:5]) + more
                       + ' (если так и должно быть — --keep-invalid)')
+
+
+def archive_why(data: bytes, fmt: str) -> str:
+    """Почему архив не разобран. Протоколы из архивов достаёт sync_results.py (строки records.json — уже файлы
+    из архива); сам архив доходит сюда, только если ни одного протокола в нём не узнано."""
+    members = SR.zip_members(data) if fmt == 'zip' else SR.rar_members(data, fmt)
+    if members is None:
+        return f'архив {fmt} не распакован' + ('' if fmt == 'zip' else ' (нужна программа unrar или 7z)')
+    members = [y for n, d in members for y in ((SR.zip_members(d) or []) if sniff(d) == 'zip' else [(n, d)])]
+    pdfs = [d for _, d in members if sniff(d) == 'pdf']
+    scans = sum(1 for d in pdfs if (lambda b: b[1] and b[0] * 2 > b[1])(pdf_blank_pages(d)))
+    if scans:
+        return 'архив %s: сканы без текста — %d из %d файлов, не разбираются' % (fmt, scans, len(members))
+    exts = sorted({os.path.splitext(n)[1].lower() or '?' for n, _ in members})
+    return 'архив %s: протоколов не узнано (файлов %d: %s)' % (fmt, len(members), ', '.join(exts))
 
 
 def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
@@ -4038,11 +4157,15 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
             raise Unsupported('PDF — скан: страниц без текста %d из %d, не разбирается' % (blank, total))
         raise Unsupported('формат файла pdf: вид протокола не определён (разбираются SportOrg, SFR, '
                           'официальные протоколы из Word (и эстафеты) и протокол из Excel)')
+    if fmt in ('zip', 'rar', '7z'):
+        raise Unsupported(archive_why(data, fmt))
     if fmt != 'html':
         raise Unsupported(f'формат файла {fmt}')
     text = decode_text(data)
     soft = software_of(text)
     key, parser = PARSERS.get(soft) or ('', None)
+    if soft == 'Orgeo' and not OGH_TABLE_RE.search(text):   # только ссылка на orgeo в чужом файле
+        key, parser = '', None
     if is_rogaine_table(text):
         key, soft, parser = 'rogaine-table', 'программа результатов рогейна', parse_rogaine_table
     elif is_printout(text):
@@ -4192,9 +4315,20 @@ def unique_rows(st: dict) -> List[dict]:
 
 
 def counts(st: dict) -> Tuple[int, int]:
-    """(стартовало, с зачётным результатом) в протоколе старта, без повторов (unique_rows)."""
-    rs = unique_rows(st)
-    return sum(1 for r in rs if started(r)), sum(1 for r in rs if finished(r))
+    """(стартовало, с зачётным результатом) в протоколе старта, без повторов (unique_rows). Считаются люди:
+    в эстафете, где один человек идёт несколько этапов (2 чел. × 4 этапа), он — один раз."""
+    group = {id(r): c.get('name') for c in st.get('classes') or [] for r in c['results']}
+    began, done, n, k = set(), set(), 0, 0
+    for r in unique_rows(st):
+        who = (r.get('name'), r.get('last'), r.get('first'))
+        key = (group[id(r)], who, r.get('year'), r.get('team')) if r.get('leg') and any(who) else None
+        if started(r) and (key is None or key not in began):
+            n += 1
+            began.add(key)
+        if finished(r) and (key is None or key not in done):
+            k += 1
+            done.add(key)
+    return n, k
 
 
 def finished(r: dict) -> bool:
@@ -4303,11 +4437,14 @@ class Paths:
                         self.head_dates[e['path']] = e['dates']
 
     def local(self, row: dict) -> Optional[str]:
-        """Файл строки records.json на диске или None. Путь «./docs/…» — от корня сайта."""
+        """Файл строки records.json на диске или None. Путь «./docs/…» — от корня сайта; sync_results.py
+        пишет такие файлы без «./» («docs/…», «./» — в url)."""
         loc = row.get('local')
         if not loc:
             return None
         path = os.path.join(self.root, loc[2:]) if loc.startswith('./') else os.path.join(self.store, loc)
+        if not os.path.isfile(path) and (row.get('url') or '').startswith('./'):
+            path = os.path.join(self.root, loc)
         return path if os.path.isfile(path) else None
 
     def json_path(self, rid: str, rec: dict) -> str:
@@ -4760,7 +4897,7 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
             continue                        # страница без протокола (новость, фото, видео) — не в счёт
         rows.append(row)
     # страница ФСОР rufso.orgeo.ru/result/view/<событие>/s/<день> — тот же протокол, что JSON orgeo этого
-    # дня, но сама не разбирается: есть JSON — берётся он, страница не в счёт
+    # дня: есть JSON в этой же секции — берётся он (в нём все группы и коды КП), страница не в счёт
     og_days = {(str(r.get('orgeo')), str(r.get('day'))) for r in rows if r.get('format') == 'orgeo-json'}
     if og_days:
         rows = [r for r in rows if not (RUFSO_VIEW.match(r.get('url') or '')
@@ -4792,8 +4929,10 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
                     mit.alt.append(x[0])
             continue
         skipped = []
-        scans = [x for x in lst if x[0].get('kind') == 'unknown' and x[0].get('format') == 'pdf']
-        if f == 'res' and scans and len(scans) < len(lst):     # скан (текста в PDF нет) рядом с протоколом — не в счёт
+        # скан (текста в PDF нет) или архив, где не узнано ни одного протокола (внутри одни сканы), рядом с протоколом — не в счёт
+        scans = [x for x in lst if x[0].get('kind') == 'unknown' and x[0].get('format') == 'pdf'
+                 or x[0].get('kind') in ('other', 'unknown') and x[0].get('format') in ('zip', 'rar', '7z')]
+        if f == 'res' and scans and len(scans) < len(lst):
             lst = [x for x in lst if x not in scans]
             skipped = [x[0] for x in scans]
         if f == 'split' and len(lst) > 1:   # сплиты: файлы форматов, которые не разбираются, не в счёт
@@ -5449,7 +5588,7 @@ def count_key(st: dict) -> str:
     return ' '.join(x for x in (st.get('date') or '?', st.get('race') or '') if x)
 
 
-COUNTS_VERSION = 4      # правило starters/finishers (section_counts): при смене — пересчёт из готовых JSON
+COUNTS_VERSION = 5      # правило starters/finishers (section_counts): при смене — пересчёт из готовых JSON
                         # (3 — забеги одной даты: «+» складываются, «=» по максимуму, без пометок — сумма при общих < 10%;
                         # 4 — забеги «Мужчины» и «Женщины» — один старт)
 
@@ -5727,7 +5866,7 @@ def save_fails(P: Paths) -> None:
 CACHE_FILE = 'convert-cache.json'        # там же: отпечатки записей и sha256 файлов между запусками
 
 
-RULES_VERSION = 9       # правила автоматики (auto_section: выбор файлов, даты, дубли; tidy_names — 5: и в готовых стартах): при смене — все записи заново
+RULES_VERSION = 11       # правила автоматики (auto_section: выбор файлов, даты, дубли; tidy_names — 5: и в готовых стартах): при смене — все записи заново
 
 
 def code_key() -> str:

@@ -23996,8 +23996,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-01-01 23:55',
         bulletin: 'https://o-bash.ru/wp-content/uploads/2024/10/Kubok-Rossii-VS-Informatsionnyj-byulleten-1.pdf',
-        starters: {'2025-01-04': 183, '2025-01-06': 186, '2025-01-09': 174, '2025-01-10': 163},
-        finishers: {'2025-01-04': 172, '2025-01-06': 172, '2025-01-09': 170, '2025-01-10': 151}
+        starters: {'2025-01-04': 183, '2025-01-05': 186, '2025-01-06': 186, '2025-01-08': 182, '2025-01-09': 174, '2025-01-10': 163},
+        finishers: {'2025-01-04': 172, '2025-01-05': 181, '2025-01-06': 172, '2025-01-08': 172, '2025-01-09': 170, '2025-01-10': 151}
     },
     {
         id: 'MAJOR_20250112_1',
@@ -24057,8 +24057,6 @@ let fsorEvents = [
             'https://vk.com/wall-38525488_4717',
             'https://rufso.orgeo.ru/event/results/39231'
         ],
-        starters: {'2025-02-19': 226, '2025-02-24': 216},
-        finishers: {'2025-02-19': 212, '2025-02-24': 202},
         coord: [54.18333, 45.18333],
         photo: [
             'https://vk.com/album-38525488_306370164',
@@ -24081,6 +24079,8 @@ let fsorEvents = [
         fmt: 'маркированная трасса',
         res: 'https://vk.com/wall-38525488_4717',
         split: 'https://rufso.orgeo.ru/result/view/39231/s/2',
+        starters: 226,
+        finishers: 212,
         video: 'https://t.me/lamporient/6076',
         start: 'SKI_RUS',
         maps: [
@@ -24108,6 +24108,8 @@ let fsorEvents = [
             'https://vk.com/wall-38525488_4717',
             'https://orgeo.ru/live/#/39231/3'
         ],
+        starters: 225,
+        finishers: 213,
         orgeo_live: 39231,
         video: 'https://t.me/lamporient/6083',
         start: 'SKI_RUS',
@@ -24164,6 +24166,8 @@ let fsorEvents = [
             'https://vk.com/wall-38525488_4717',
             'https://orgeo.ru/live/#/39231/7'
         ],
+        starters: 226,
+        finishers: 219,
         orgeo_live: 39231,
         video: 'https://t.me/lamporient/6102',
         start: 'SKI_RUS',
@@ -24194,6 +24198,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, общий старт',
         split: 'https://rufso.orgeo.ru/result/view/39231/s/8',
+        starters: 216,
+        finishers: 202,
         video: 'https://t.me/lamporient/6124',
         start: 'SKI_RUS',
         maps: [
@@ -24262,8 +24268,6 @@ let fsorEvents = [
             'https://orientdv.ru/wp-content/uploads/2025/04/Официальные-протоколы-Чемпионата-России-2025-Комсомольск-на-Амуре_.pdf',
             'https://rufso.orgeo.ru/event/results/39250'
         ],
-        starters: {'2025-03-09': 128, '2025-03-13': 81, '2025-03-14': 75},
-        finishers: {'2025-03-09': 127, '2025-03-13': 81, '2025-03-14': 73},
         coord: [50.55, 137],
         photo: 'https://disk.yandex.ru/d/OUbNZPm6I2ZZig',
         video: [
@@ -24272,18 +24276,6 @@ let fsorEvents = [
             'https://www.youtube.com/watch?v=D7eI0o3okEw'
         ],
         start: 'SKI_RUS',
-        o_gps: {
-            '09-М': 21759,
-            '09-Ж': 21760,
-            '10-М': 21778,
-            '10-Ж': 21777,
-            '11-М': 21792,
-            '11-Ж': 21791,
-            '13-М': 21811,
-            '13-Ж': 21810,
-            '14-М': 21816,
-            '14-Ж': 21817
-        },
         endReg: '2025-02-27 09:45'
     },
     {
@@ -24294,6 +24286,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг, общий старт',
         split: 'https://rufso.orgeo.ru/result/view/39250/s/2',
+        starters: 128,
+        finishers: 127,
         video: [
             'https://t.me/lamporient/6187',
             'https://t.me/lamporient/6190',
@@ -24312,7 +24306,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/39250/s/2',
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' }
-        ]
+        ],
+        o_gps: {
+            'М': 21759,
+            'Ж': 21760
+        }
     },
     {
         id: 'MAJOR_20250310_1',
@@ -24322,6 +24320,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         split: 'https://rufso.orgeo.ru/result/view/39250/s/4',
+        starters: 152,
+        finishers: 152,
         video: [
             'https://t.me/lamporient/6207',
             'https://vkvideo.ru/video-229568771_456239026'
@@ -24336,7 +24336,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/39250/s/4',
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' }
-        ]
+        ],
+        o_gps: {
+            'М': 21778,
+            'Ж': 21777
+        }
     },
     {
         id: 'MAJOR_20250311_1',
@@ -24349,6 +24353,9 @@ let fsorEvents = [
             'https://orientdv.ru/wp-content/uploads/2025/04/Официальные-протоколы-Чемпионата-России-2025-Комсомольск-на-Амуре_.pdf',
             'https://orgeo.ru/live/#/39250/5'
         ],
+        starters: 70,
+        finishers: 70,
+        orgeo_live: 39250,
         video: 'https://vkvideo.ru/video-229568771_456239027',
         start: 'SKI_RUS',
         maps: [
@@ -24371,7 +24378,11 @@ let fsorEvents = [
         source: [
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' },
             { url: 'https://rufso.orgeo.ru/result/view/39250/s/2', name: '09.03, rufso.orgeo.ru' }
-        ]
+        ],
+        o_gps: {
+            'М': 21792,
+            'Ж': 21791
+        }
     },
     {
         id: 'MAJOR_20250313_1',
@@ -24382,6 +24393,8 @@ let fsorEvents = [
         fmt: 'спринт',
         res: 'https://orientdv.ru/wp-content/uploads/2025/04/Официальные-протоколы-Чемпионата-России-2025-Комсомольск-на-Амуре_.pdf',
         split: 'https://rufso.orgeo.ru/result/view/39250/s/8',
+        starters: 81,
+        finishers: 81,
         start: 'SKI_RUS',
         maps: [
             // 'https://t.me/nemapredaje/966?single', // 13.03.2025 спринт, Мужчины
@@ -24395,7 +24408,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/39250/s/8',
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' }
-        ]
+        ],
+        o_gps: {
+            'М': 21811,
+            'Ж': 21810
+        }
     },
     {
         id: 'MAJOR_20250314_1',
@@ -24405,6 +24422,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         split: 'https://rufso.orgeo.ru/result/view/39250/s/9',
+        starters: 75,
+        finishers: 73,
         video: [
             'https://t.me/lamporient/6241',
             'https://vkvideo.ru/video-229568771_456239029'
@@ -24422,7 +24441,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/39250/s/9',
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' }
-        ]
+        ],
+        o_gps: {
+            'М': 21816,
+            'Ж': 21817
+        }
     },
     {
         id: 'MAJOR_20250403_1',
@@ -24438,8 +24461,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-04-02 23:55',
         res: 'https://rufso.orgeo.ru/event/results/40489',
-        starters: {'2025-04-03': 603, '2025-04-04': 620, '2025-04-05': 604},
-        finishers: {'2025-04-03': 553, '2025-04-04': 547, '2025-04-05': 570},
+        starters: {'2025-04-04': 603, '2025-04-05': 620, '2025-04-06': 604},
+        finishers: {'2025-04-04': 553, '2025-04-05': 547, '2025-04-06': 570},
         o_gps: 22073
     },
     {
@@ -24537,18 +24560,14 @@ let fsorEvents = [
         bulletin: 'https://yarfso.ru/wp-content/uploads/2025/06/Вело_Информационный_бюллетень_№3.pdf',
         res: [
             'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ЧР-26-30.06.2025.zip',
-            'https://yarfso.ru/wp-content/uploads/2025/06/20250627res.pdf',
             'https://yarfso.ru/wp-content/uploads/2025/06/20250628res.pdf',
             'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ВС-26-30.06.2025.zip'
         ],
-        starters: {'2025-06-27': 22, '2025-06-28': 114},
-        finishers: {'2025-06-27': 0, '2025-06-28': 104},
+        starters: 115,
+        finishers: 104,
         coord: [57.61667, 39.85],
         photo: 'https://vk.com/album-57555841_307817096',
         start: 'MTBO_RUS',
-        o_gps: {
-            '27': 22960
-        },
         endReg: '2025-06-24 23:55'
     },
     {
@@ -24558,7 +24577,9 @@ let fsorEvents = [
         name: 'Чемпионат России, общий старт',
         type: 'VELO',
         fmt: 'общий старт',
-        res: 'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ЧР-26-30.06.2025.zip',
+        res: ['https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ЧР-26-30.06.2025.zip', 'https://yarfso.ru/wp-content/uploads/2025/06/20250627res.pdf'],
+        starters: 22,
+        finishers: 0,
         start: 'MTBO_RUS',
         prizers: [
             {
@@ -24566,7 +24587,8 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Дарья Медведева (Москва)', 'Ольга Шипилова-Виноградова (Владимирская обл.)']
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=11', name: 'Отчёт ФСОР за 2025 год, стр. 11' },
+        o_gps: 22960
     },
     {
         id: 'MAJOR_20250629_1',
@@ -24576,6 +24598,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'эстафета 2х',
         res: 'https://yarfso.ru/wp-content/uploads/2025/07/Офф.-протоколы-вело-ЧР-26-30.06.2025.zip',
+        starters: 45,
+        finishers: 42,
         start: 'MTBO_RUS',
         prizers: [
             {
@@ -24641,8 +24665,6 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
-        starters: {'2025-08-09': 768, '2025-08-10': 736, '2025-08-12': 471},
-        finishers: {'2025-08-09': 698, '2025-08-10': 709, '2025-08-12': 432},
         coord: [55.79083, 49.11444],
         photo: 'https://vk.com/album-84294630_308140139',
         video: 'https://t.me/lamporient/7496',
@@ -24657,6 +24679,8 @@ let fsorEvents = [
         fmt: 'спринт',
         res: 'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
         split: 'https://rufso.orgeo.ru/result/view/43813/s/2',
+        starters: 768,
+        finishers: 698,
         o_stuff: [7466, 7467],
         photo: [
             'https://vk.com/album-84294630_308132317',
@@ -24688,6 +24712,8 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт, общий старт',
         fmt: 'спринт, общий старт',
         split: 'https://rufso.orgeo.ru/result/view/43813/s/3',
+        starters: 736,
+        finishers: 709,
         o_stuff: [7469, 7470, 7479, 7480],
         photo: 'https://vk.com/album-84294630_308139476',
         video: [
@@ -24718,6 +24744,8 @@ let fsorEvents = [
             'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
             'https://orgeo.ru/live/#/russia_orienteering_championship_2025_kazan/4'
         ],
+        starters: 923,
+        finishers: 875,
         o_stuff: [7471, 7481, 7482, 7483],
         photo: [
             'https://vk.com/album-84294630_308160780',
@@ -24757,6 +24785,8 @@ let fsorEvents = [
             'https://vk.ru/s/v1/doc/m2_Qpgw-6IWjeBNy3-j7TkIHFwp1WNNbl3rcuWXzwasbkq2Ta2s',
             'https://orgeo.ru/live/#/russia_orienteering_championship_2025_kazan/6'
         ],
+        starters: 597,
+        finishers: 562,
         o_stuff: [7473, 7484],
         photo: [
             'https://vk.com/album-84294630_308175178',
@@ -24797,27 +24827,7 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         bulletin: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Byulleten-3-CHR-Velo.pdf',
-        res: [
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?sportorg=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?sportorg=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?sportorg=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?sportorg=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html'
-        ],
-        split: [
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?sportorg=1&s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?sportorg=1&s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?sportorg=1&s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?sportorg=1&s_splits=1',
-            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?s_splits=1'
-        ],
+        res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
         coord: [58.01389, 56.24889],
         photo: 'https://vk.com/album-169497358_308344897',
         start: 'MTBO_RUS',
@@ -24830,7 +24840,14 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт',
         type: 'VELO',
         fmt: 'спринт',
-        res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html'
+        ],
+        split: ['https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?sportorg=1&s_splits=1', 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-1-den-Velokross-sprint-kopiya.html?s_splits=1'],
+        starters: 93,
+        finishers: 90,
         o_stuff: 7488,
         photo: 'https://vk.com/album-169497358_308340871',
         start: 'MTBO_RUS',
@@ -24855,7 +24872,14 @@ let fsorEvents = [
         name: 'Чемпионат России, классика',
         type: 'VELO',
         fmt: 'классика',
-        res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html'
+        ],
+        split: ['https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?sportorg=1&s_splits=1', 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-velokross-klassika-kopiya.html?s_splits=1'],
+        starters: 92,
+        finishers: 84,
         photo: 'https://vk.com/album-169497358_308379153',
         start: 'MTBO_RUS',
         prizers: [
@@ -24876,7 +24900,14 @@ let fsorEvents = [
         name: 'Чемпионат России, эстафета 3 чел.',
         type: 'VELO',
         fmt: 'эстафета 3х',
-        res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html'
+        ],
+        split: ['https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?sportorg=1&s_splits=1', 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-Estafeta-kopiya.html?s_splits=1'],
+        starters: 92,
+        finishers: 88,
         photo: 'https://vk.com/album-169497358_308371106',
         start: 'MTBO_RUS',
         prizers: [
@@ -24902,7 +24933,14 @@ let fsorEvents = [
         name: 'Чемпионат России, лонг',
         type: 'VELO',
         fmt: 'лонг',
-        res: 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+        res: [
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Ofitsialnye-protokoly-rezultatov-CHR-i-VS-Velo-Perm-2025.zip',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?sportorg=1',
+            'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html'
+        ],
+        split: ['https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?sportorg=1&s_splits=1', 'https://o-perm.ru/admin/wp-content/uploads/2025/08/Rezultaty-2-den-CHR-Velo-kopiya.html?s_splits=1'],
+        starters: 92,
+        finishers: 86,
         start: 'MTBO_RUS',
         prizers: [
             {
@@ -24964,8 +25002,8 @@ let fsorEvents = [
         fmt: 'классика, лонг, эстафета 3х, многодневный',
         bulletin: 'https://orgeo.ru/files/event/file/43632_4ff7fe32ae.pdf',
         res: 'https://rufso.orgeo.ru/event/results/43632',
-        starters: {'2025-09-12': 210, '2025-09-16': 64, '2025-09-17': 64},
-        finishers: {'2025-09-12': 196, '2025-09-16': 56, '2025-09-17': 62},
+        starters: 64,
+        finishers: 62,
         coord: [52.56667, 103.91667],
         photo: [
             'https://vk.com/album-9752432_308406898',
@@ -24977,16 +25015,6 @@ let fsorEvents = [
             'https://www.youtube.com/watch?v=B7YMRORYwHY'
         ],
         start: 'RUS',
-        o_gps: {
-            '12-М': 23408,
-            '12-Ж': 23409,
-            '13-М': 23412,
-            '13-Ж': 23413,
-            '15-М': 23411,
-            '15-Ж': 23410,
-            '16-М': 23415,
-            '16-Ж': 23416
-        },
         endReg: '2025-09-07 15:00',
         map: 'odinsk_2025'
     },
@@ -25000,6 +25028,8 @@ let fsorEvents = [
             'https://t.me/academiyaPRO/124'
         ],
         split: 'https://rufso.orgeo.ru/result/view/43632/s/4',
+        starters: 210,
+        finishers: 196,
         fmt: 'классика',
         o_stuff: 7562,
         video: [
@@ -25017,7 +25047,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/43632/s/4',
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=12', name: 'Отчёт ФСОР за 2025 год, стр. 12' }
-        ]
+        ],
+        o_gps: {
+            'М': 23408,
+            'Ж': 23409
+        }
     },
     {
         id: 'MAJOR_20250913_1',
@@ -25046,7 +25080,11 @@ let fsorEvents = [
             { url: 'https://rufso.orgeo.ru/result/view/43632/s/7', name: '16.09, rufso.orgeo.ru', for: 'M' },
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=12', name: 'Отчёт ФСОР за 2025 год, стр. 12' },
             { url: 'https://rufso.orgeo.ru/result/view/43632/s/4', name: '12.09, rufso.orgeo.ru', for: 'W' }
-        ]
+        ],
+        o_gps: {
+            'М': 23412,
+            'Ж': 23413
+        }
     },
     {
         id: 'MAJOR_20250915_1',
@@ -25057,8 +25095,8 @@ let fsorEvents = [
         orgeo_live: 43632,
         fmt: 'эстафета 3х',
         res: 'https://orgeo.ru/live/#/43632/6',
-        starters: 193,
-        finishers: 182,
+        starters: {'2025-09-15': 193, '2025-09-15 день 6': 200},
+        finishers: {'2025-09-15': 182, '2025-09-15 день 6': 195},
         o_stuff: 7565,
         video: 'https://t.me/lamporient/7853',
         start: 'RUS',
@@ -25080,7 +25118,11 @@ let fsorEvents = [
         source: [
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=13', name: 'Отчёт ФСОР за 2025 год, стр. 13' },
             { url: 'https://rufso.orgeo.ru/result/view/43632/s/4', name: '12.09, rufso.orgeo.ru' }
-        ]
+        ],
+        o_gps: {
+            'М': 23411,
+            'Ж': 23410
+        }
     },
     {
         id: 'MAJOR_20250916_1',
@@ -25092,6 +25134,8 @@ let fsorEvents = [
             'https://t.me/Yury_Masnyy/425'
         ],
         split: 'https://rufso.orgeo.ru/result/view/43632/s/7',
+        starters: 64,
+        finishers: 56,
         fmt: 'многодневный',
         o_stuff: 7566,
         photo: 'https://vk.com/album-9752432_308450718',
@@ -25107,7 +25151,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/43632/s/7',
             { url: 'https://rufso.ru/wp-content/uploads/2026/11/ОТЧЁТ-2025-в-печать.pdf#page=13', name: 'Отчёт ФСОР за 2025 год, стр. 13' }
-        ]
+        ],
+        o_gps: {
+            'М': 23415,
+            'Ж': 23416
+        }
     },
     {
         id: 'MAJOR_20250916_2',
@@ -25124,8 +25172,8 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2025-09-12 23:00',
         res: 'https://rufso.orgeo.ru/event/results/45091',
-        starters: {'2025-09-17': 72, '2025-09-18': 74, '2025-09-20': 78},
-        finishers: {'2025-09-17': 67, '2025-09-18': 56, '2025-09-20': 64},
+        starters: {'2025-09-17': 72, '2025-09-18': 74, '2025-09-20': 78, '2025-09-21': 75},
+        finishers: {'2025-09-17': 67, '2025-09-18': 56, '2025-09-20': 64, '2025-09-21': 66},
         o_gps: {
             '17-М': 23420,
             '17-Ж': 23421
@@ -25157,8 +25205,6 @@ let fsorEvents = [
         link: ['https://t.me/kuleshow1/310', 'https://t.me/o_lesenka_gladilkina/2886', 'https://t.me/netorienttg/1091'],
         fmt: 'выбор, классика, общий старт, лонг, общий старт, марафон',
         res: 'https://rufso.orgeo.ru/event/results/46123',
-        starters: {'2025-10-17 день 2': 317, '2025-10-17 день 3': 377, '2025-10-18': 353},
-        finishers: {'2025-10-17 день 2': 288, '2025-10-17 день 3': 353, '2025-10-18': 315},
         coord: [48.71167, 44.51389],
         photo: 'https://vk.com/album-212014066_310442306',
         video: 'https://t.me/lamporient/8249',
@@ -25172,6 +25218,8 @@ let fsorEvents = [
         name: 'Чемпионат России, выбор',
         fmt: 'выбор',
         split: 'https://rufso.orgeo.ru/result/view/46123/s/2',
+        starters: 317,
+        finishers: 288,
         photo: 'https://vk.com/album-212014066_310431730',
         video: [
             'https://t.me/lamporient/8176',
@@ -25196,6 +25244,8 @@ let fsorEvents = [
         name: 'Чемпионат России, классика, общий старт',
         link: 'https://t.me/KuzmolovoDragons/177',
         split: 'https://rufso.orgeo.ru/result/view/46123/s/3',
+        starters: 377,
+        finishers: 353,
         fmt: 'классика, общий старт',
         photo: [
             'https://vk.com/album-212014066_310449570',
@@ -25226,6 +25276,8 @@ let fsorEvents = [
         name: 'Чемпионат России, лонг, общий старт',
         fmt: 'лонг, общий старт',
         split: 'https://rufso.orgeo.ru/result/view/46123/s/4',
+        starters: 353,
+        finishers: 315,
         photo: 'https://vk.com/album-212014066_310442282',
         video: [
             'https://t.me/lamporient/8196',
@@ -25251,6 +25303,8 @@ let fsorEvents = [
         name: 'Чемпионат России, марафон',
         fmt: 'марафон',
         split: 'https://rufso.orgeo.ru/result/view/46123/s/6',
+        starters: 92,
+        finishers: 82,
         photo: 'https://vk.com/album-212014066_310468540',
         video: [
             'https://t.me/lamporient/8229',
@@ -25295,8 +25349,8 @@ let fsorEvents = [
         orgeo: 45896,
         orgeo_live: true,
         endReg: '2025-12-03 08:00',
-        starters: {'2025-12-05': 339, '2025-12-06': 346, '2025-12-07': 295},
-        finishers: {'2025-12-05': 318, '2025-12-06': 325, '2025-12-07': 285},
+        starters: {'2025-12-05': 339, '2025-12-06': 346, '2025-12-07': 335},
+        finishers: {'2025-12-05': 318, '2025-12-06': 325, '2025-12-07': 325},
         video: [
             'https://t.me/lamporient/8555',
             'https://vkvideo.ru/video-143199645_456239239'
@@ -25317,8 +25371,8 @@ let fsorEvents = [
         fmt: 'многодневная',
         coord: [61.25716, 73.160667],
         res: 'https://orgeo.ru/files/event/file/47194_f2fddb01eb.pdf',
-        starters: {'2025-12-16': 290, '2025-12-17': 89},
-        finishers: {'2025-12-16': 284, '2025-12-17': 82},
+        starters: 89,
+        finishers: 82,
         video: 'https://t.me/lamporient/8671',
         start: 'SKI_RUS',
         endReg: '2025-12-15 10:00'
@@ -25331,6 +25385,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'многодневная',
         res: 'https://orgeo.ru/files/event/file/47194_f2fddb01eb.pdf',
+        starters: 290,
+        finishers: 284,
         start: 'SKI_RUS',
         prizers: [
             {
