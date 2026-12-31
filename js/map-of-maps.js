@@ -767,7 +767,7 @@ let momTimelineSwitch;
             if (name && !mapByName.has(name)) mapByName.set(name, m);
         }
         const center = b => Array.isArray(b) && b.length >= 3 ? [(b[0][0] + b[2][0]) / 2, (b[0][1] + b[1][1]) / 2] : null;
-        const eventPoint = e => {
+        const eventPoint = (e, own) => {
             if (Array.isArray(e.coord) && e.coord.length >= 2 && (Number(e.coord[0]) || Number(e.coord[1]))) {
                 return [Number(e.coord[0]), Number(e.coord[1])];
             }
@@ -775,7 +775,9 @@ let momTimelineSwitch;
                 const p = center(mapByName.get(name)?.bounds);
                 if (p) return p;
             }
-            return null;
+            // запись дня без своих координат — место общей записи (parent)
+            const parent = !own && e.parent ? events.get(e.parent) : null;
+            return parent ? eventPoint(parent, true) : null;
         };
         const evtRog = e => mapIsRogaine(e) || ROGAINE_WORD_RE.test(stripTags(String(e.name ?? '')));
         const evtText = e => mapText(e, EVENT_SKIP_KEYS);

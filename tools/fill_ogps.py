@@ -50,10 +50,22 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
        других городах («Золотая осень», «Российский азимут» …);
      * в названии трансляции нет «тренировка» («трен», «тр»), «тест»,
        «копия», «онлайн», «модель»/«training»;
-     * запись — не беговой/лыжный забег (type RUN, SK_RACE) и не из
-       calendar-fsor.js, calendar-iof.js и calendar-irf.js: чемпионаты и кубки
-       России, IOF и IRF заполняются вручную (в calendar-fsor.js o_gps ставится на
-       запись-«зонтик», дочерние записи не рассматриваются вовсе).
+     * запись — не беговой/лыжный забег (type RUN, SK_RACE).
+   Файл может быть любой (решение Triton 31.12.2026; раньше calendar-fsor.js,
+   calendar-iof.js и calendar-irf.js заполнялись только вручную).
+   Для calendar-fsor.js есть ещё одно правило: в названии трансляции «Чемпионат /
+   Первенство / Кубок России» или «ЧиП России», того же вида запись (и вид спорта
+   не другой), дата внутри дат записи, место из названия — этой записи; если место
+   не названо — такая запись на эту дату одна, а других названий с заглавной буквы
+   нет. «ЧР», «ПР», «КР» — только вместе с местом. Рогейн, ветераны (и группы от 35
+   лет) — только в запись с таким же словом.
+   Трансляция вписывается в запись дня, если она есть, иначе в общую запись. Трансляции,
+   которые уже стоят в общей записи, при каждом запуске переносятся в записи
+   дней (во всех файлах календаря): день — по подписи («13-М»), в записи дня
+   подпись без числа («М»). В общей записи остаются только дни без своей записи. Дисциплина и дата в
+   названии трансляции не должны противоречить записи дня. Пока старт в этих трёх
+   файлах не закончился, o_gps ему не пишется: поле вписывается один раз, со всеми
+   группами.
    Остальные кандидаты — в разделе «Проверить вручную» и в файлы не пишутся.
    Правила консервативны, но это всё же сопоставление по словам: смотрите
    вывод с -n перед --apply. Проверка на прошлых ручных сопоставлениях:
@@ -101,7 +113,7 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
 
 Общие правила:
   * правка на месте в каталоге --src; записи, у которых o_gps уже есть, не
-    трогаются (повторный запуск ничего не меняет); файлы без изменений не
+    трогаются, кроме переноса из общей записи в записи дней (повторный запуск ничего не меняет); файлы без изменений не
     перезаписываются;
   * запись со строкой-комментарием «// ! o_gps» (или «// ! *») не получает
     o_gps ни в одном режиме — как в sync_calendar.py;
@@ -119,6 +131,12 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
                   умолчанию 7; дата трансляции не раньше сегодня минус N,
                   будущие тоже входят). Записи календаря — любых лет.
                   Вместе с --year — пересечение обоих условий.
+  --major         режим 2: просматриваются все трансляции, но в отчёт и в файлы
+                  попадают только важные старты (как галочка «важные» календаря:
+                  major или russialoppet у записи либо major: true у её старта в
+                  js/starts.js; запись дня — по общей). Остальные записи
+                  участвуют в сравнении: трансляция, похожая на обычный старт,
+                  не уйдёт в важный. Раздел о стартах СПб и ЛО не печатается.
   --save FILE     режим 2: записать уверенные соответствия в FILE в формате
                   карты (для правки и применения через --matches).
   --ogps FILE     режим 2: файл трансляций (по умолчанию js/map-of-maps-ogps.js
@@ -148,6 +166,7 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
   python tools/fill_ogps.py --save new_matches.json     # все годы, карта для правки
   python tools/fill_ogps.py --fresh                     # трансляции последней недели
   python tools/fill_ogps.py --fresh 3 --apply           # за 3 дня, вписать уверенные
+  python tools/fill_ogps.py --major --out               # важные старты за все годы
   python tools/fill_ogps.py --year 2026 --out           # отчёт и в консоль, и в fill_ogps_out.txt
 """
 import argparse, datetime as dt, json, math, os, re, shutil, sys, time, zipfile
@@ -222,7 +241,11 @@ class Tee:
 
 # ---------------------------------------------------------------- файлы календаря
 
+TEXT = {}               # путь -> (текст, кодировка) после переноса в записи дней (move_to_days)
+
 def read(path):
+    if path in TEXT:
+        return TEXT[path]
     raw = open(path, 'rb').read()
     for enc in ('utf-8', 'cp1251'):
         try:
@@ -403,16 +426,18 @@ def process(path, mapping, done, year=None):
         s = s[:pos] + t + s[pos:]
     return s, enc, added
 
-def apply_mapping(src, mapping, dry, zip_path, year=None):
-    done, changed = set(), []
+def apply_mapping(src, mapping, dry, zip_path, year=None, moved=()):
+    done, changed = set(), list(moved)      # moved — файлы, где трансляции перенесены в записи дней
     for path in calendar_files(src):
         r = process(path, mapping, done, year)
         if r:
             print(f'    ↑ {os.path.basename(path)}' if VERBOSE else
                   f'  {os.path.basename(path)}: o_gps вписан, записей: {r[2]}')
-            changed.append(path)
-            if not dry:
-                open(path, 'wb').write(r[0].encode(r[1]))
+            if path not in changed:
+                changed.append(path)
+            TEXT[path] = r[:2]
+    for path in changed if not dry else ():
+        open(path, 'wb').write(TEXT[path][0].encode(TEXT[path][1]))
     missing = sorted(set(mapping) - done)
     if missing and not year:
         print('Не найдены записи:', ', '.join(missing))
@@ -422,6 +447,127 @@ def apply_mapping(src, mapping, dry, zip_path, year=None):
             for p in changed:
                 z.write(p, os.path.join('js', os.path.basename(p)))
         print('Архив:', zip_path)
+
+# ---------------------------------------------------------------- перенос в записи дней
+
+ENTRY = re.compile(r"""\s*(?:'([^'\n]*)'|"([^"\n]*)"|([\w$]+))\s*:\s*['"]?(\d+)['"]?\s*(?:,|$)""")
+
+def ogps_field(s, code, a, b):
+    """(начало, конец значения, [(подпись, номер)]) поля o_gps записи s[a:b + 1]; None — поля нет или в нём не только
+    номера (комментарии, адреса, массив)."""
+    m = next((m for m in re.compile(r'\bo_gps\s*:\s*').finditer(s, a, b) if code[m.start()]), None)
+    if not m:
+        return None
+    p = m.end()
+    if s[p] != '{':
+        v = re.compile(r"""(['"]?)(\d+)\1(?=\s*(?:,|\}|//|/\*))""").match(s, p)
+        return (m.start(), v.end(), [('', int(v.group(2)))]) if v else None
+    q = s.find('}', p)
+    body, pos, out = s[p + 1:q], 0, []
+    while body[pos:].strip():
+        e = ENTRY.match(body, pos)
+        if not e:
+            return None
+        out.append((next(x for x in e.groups()[:3] if x is not None), int(e.group(4))))
+        pos = e.end()
+    return m.start(), q + 1, out
+
+def move_to_days(src, pool, year=None, only=None, since=None):
+    """Трансляции общих записей — в записи дней (parent), решение Triton 31.12.2026. День — по подписи («13-М»), без
+    неё — по дате трансляции. В записи дня подпись без числа («М»). Остаются в общей записи: дни, у которых
+    своей записи нет или их несколько и по дисциплине не различить; день, у которого o_gps уже есть. Записи с
+    «// ! o_gps» не трогаются. Тексты — в TEXT. -> ([(id общей, {id дня: значение}, осталось)], изменённые файлы)."""
+    files, recs, kids = {}, {}, defaultdict(list)
+    for path in calendar_files(src):
+        s, enc = read(path)
+        objs, code = scan(s)
+        files[path] = (s, enc, code)
+        for a, b in objs:
+            f = top_fields(s, code, a, b)
+            if 'id' in f and 'date' in f:
+                body = s[a:b + 1]
+                live = ''.join(ch for ch, k in zip(body, code[a:b + 1]) if k)
+                f.update(path=path, span=(a, b), locked=locked(body), has=bool(re.search(r'\bo_gps\s*:', live)))
+                recs.setdefault(f['id'], f)
+                if f.get('parent'):
+                    kids[f['parent']].append(f)
+    moves, mapping, edits = [], {}, defaultdict(list)
+    for rid, r in recs.items():
+        if not kids.get(rid) or not r['has'] or r['locked'] or year and r['date'][:4] != year \
+                or only is not None and rid not in only or since and (r.get('endDate') or r['date']) < since:
+            continue
+        s, _, code = files[r['path']]
+        field = ogps_field(s, code, *r['span'])
+        if not field:
+            print(f'  ! {rid}: o_gps не перенесён в записи дней — в поле не только номера')
+            continue
+        start, end, items = field
+        try:
+            days = {(D(r['date']) + dt.timedelta(days=i)).isoformat() for i in range(-1, (D(r.get('endDate') or r['date']) - D(r['date'])).days + 2)}
+        except ValueError:
+            continue
+        per, stay = defaultdict(list), []
+        for key, num in items:
+            m = re.match(r'(\d\d)(?:-|$)', key)
+            named = [x for x in days if m and x[8:] == m.group(1)]
+            bc = pool.get(num, {})
+            day = named[0] if len(named) == 1 else bc.get('date', '')
+            fit = [k for k in kids[rid] if k['date'] <= day <= (k.get('endDate') or k['date'])]
+            if len(fit) > 1:
+                fit = [k for k in fit if disciplines(bc.get('name', '')) & disciplines(k.get('name', ''))]
+            if len(fit) == 1 and not fit[0]['has'] and not fit[0]['locked']:
+                per[fit[0]['id']].append((key[len(m.group(0)):] if len(named) == 1 else key, num))
+            else:
+                stay.append((key, num))
+        if not per:
+            continue
+        done = {}
+        for kid, lst in per.items():
+            if len(lst) == 1 and not lst[0][0]:
+                done[kid] = lst[0][1]
+                continue
+            val = {}
+            for i, (key, num) in enumerate(lst, 1):
+                val[key if key and key not in val else f'{key}-{i}'.lstrip('-')] = num
+            done[kid] = val
+        mapping.update(done)
+        moves.append((rid, done, len(stay)))
+        nl = '\r\n' if '\r\n' in s else '\n'
+        if stay:
+            ind = re.match(r'[ \t]*', s[s.rfind('\n', 0, start) + 1:]).group(0)
+            edits[r['path']].append((start, end, 'o_gps: ' + fmt_value(dict(stay), ind, nl)))
+            continue
+        comma = re.compile(r'\s*,').match(s, end)      # поле убирается целиком, со своей строкой
+        p = s.rfind('\n', 0, start) + 1
+        p = p if not s[p:start].strip() else start
+        q = comma.end() if comma else end
+        eol = re.compile(r'[ \t]*\r?\n').match(s, q)
+        edits[r['path']].append((p, eol.end() if eol and p != start else q, ''))
+        if not comma:                               # было последним — запятая перед ним не нужна
+            c = start - 1
+            while c > r['span'][0] and (not code[c] or s[c].isspace()):
+                c -= 1
+            if s[c] == ',':
+                edits[r['path']].append((c, c + 1, ''))
+    changed = []
+    for path, lst in edits.items():
+        s, enc, _ = files[path]
+        for p, q, new in sorted(lst, reverse=True):
+            s = s[:p] + new + s[q:]
+        TEXT[path] = (s, enc)
+    ids = set()
+    for path in calendar_files(src):
+        quiet, out = VERBOSE, None
+        globals()['VERBOSE'] = False
+        try:
+            out = process(path, mapping, ids)
+        finally:
+            globals()['VERBOSE'] = quiet
+        if out:
+            TEXT[path] = out[:2]
+        if out or path in edits:
+            changed.append(path)
+    return moves, changed
 
 # ---------------------------------------------------------------- список трансляций
 
@@ -448,7 +594,26 @@ GENERIC = set('''чемпионат первенство кубок мемори
 GENERIC6 = {g[:6] for g in GENERIC}
 NOAUTO_NAME = re.compile(r'тренир|\bтрен\b|\bтр\b|тест|копия|онлайн|on-?line|модел|model|training', re.I)
 NOAUTO_TYPES = {'RUN', 'SK_RACE'}
-NOAUTO_FILES = {'calendar-fsor.js', 'calendar-iof.js', 'calendar-irf.js'}   # чемпионаты/кубки России, IOF и IRF заполняются вручную
+# чемпионаты/кубки России, IOF и IRF: для других скриптов (sync_calendar.py) эти файлы ведутся вручную,
+# а o_gps с 31.12.2026 сюда пишется сам, если есть уверенность (решение Triton)
+NOAUTO_FILES = {'calendar-fsor.js', 'calendar-iof.js', 'calendar-irf.js'}
+# вид всероссийского старта в названии: «Первенство России …», «Кубок и Первенство России», «ЧиП России»; сокращения
+# «ЧР», «ПР», «КР» — только заглавными («1 кр» — это круг) и только вместе с местом
+NATIONAL = [('чемпионат', re.compile(r'чемпионат\w*(?:\s+и\s+(?:первенств|куб)\w*)?\s+росси[ия]|\bчип\s+россии', re.I)),
+            ('первенство', re.compile(r'первенств\w*(?:\s+и\s+(?:чемпионат|куб)\w*)?\s+росси[ия]|\bчип\s+россии', re.I)),
+            ('кубок', re.compile(r'куб\w*(?:\s+и\s+(?:чемпионат|первенств)\w*)?\s+росси[ия]', re.I))]
+NATIONAL_ABBR = {'ЧР': 'чемпионат', 'ПР': 'первенство', 'КР': 'кубок'}
+# вид спорта в названии трансляции -> type записи (бег — без type)
+SPORT_WORDS = [('VELO', re.compile(r'вело|мтбо|мтв?о\b|mtbo', re.I)), ('SKI', re.compile(r'лыж|\bлг\b', re.I)), ('FOOT', re.compile(r'кросс|бегом', re.I))]
+# дисциплина: у трансляции и записи дня не должны быть разные
+DISCIPLINES = [('спринт', r'спринт|sprint'), ('классика', r'классик'), ('лонг', r'лонг|длинн|long'), ('эстафета', r'эстафет|relay'),
+               ('марафон', r'марафон'), ('комбинация', r'комбинац'), ('выбор', r'выбор'), ('маркированная', r'маркир'), ('многодневный', r'многодневн'),
+               ('общий старт', r'общ\w*[\s-]+старт|масс-?старт|\bос\b')]
+# виды, для которых у чемпионата свои записи: трансляция и запись должны называть их одинаково
+NATIONAL_SPECIAL = re.compile(r'рогейн|трейл|ветеран|студен|корпоратив', re.I)
+# слова с заглавной буквы в названиях трансляций всероссийских стартов, которые не место
+NATIONAL_WORDS = '''Кросс Лыжная Гонка Вело Велокросс Велосипед МТБО Маркированная Трасса Комбинация Общий Выбор Марафон
+ Многодневная Многодневный Long Sprint Middle Relay Юниоры Юниорки Юноши Девушки Мужчин Женщин Человека Полигон'''
 # город/регион, подразумеваемый файлом календаря (не считается «чужим» топонимом в названии трансляции)
 FILE_REGION = [(r'calendar-msk', 'Москва Московский Московская Москвы'), (r'calendar-samara', 'Самара Самарский Самарская Самары'),
                (r'calendar-(\d{4}|early|common)', 'Санкт-Петербург Петербург СПб Ленинградская')]
@@ -468,7 +633,7 @@ NOT_SPB = '''Коломна Ильинский Чудово
  Аврора Возрождение Пролетарский
  Алексеева Егоровой Сахарова Карпинского Жени'''.split()
 # не старты календаря: спортивная радиопеленгация («Охота на лис», частоты)
-NOT_CALENDAR = re.compile(r'охот\w* на лис|радиопеленг|\d\s*мгц', re.I)
+NOT_CALENDAR = re.compile(r'охот\w* на лис|радиопеленг|\bсрп\b|\d\s*мгц', re.I)
 # слово с заглавной буквы или составной топоним через дефис («Спас-Каменка», «Усть-Луга»)
 CAPTERM = re.compile(r'[A-ZА-ЯЁ][A-Za-zА-Яа-яЁё]*(?:-[A-Za-zА-Яа-яЁё]+)+|[A-ZА-ЯЁ][A-Za-zА-Яа-яЁё]{2,}')
 
@@ -501,6 +666,82 @@ def proper_words(name):
     """Значимые слова с заглавной буквы (обычно топонимы и названия) — в виде основ, как в toks()."""
     words = CAPWORD.findall(name)
     return {t for t in toks(' '.join(words)) if t not in GENERIC6}
+
+def running(r):
+    """Старт calendar-fsor/iof/irf.js (или его день), который ещё не закончился."""
+    end = r.get('endDate') or r['date']
+    return r['file'] in NOAUTO_FILES and end >= dt.date.today().isoformat()
+
+def national(name):
+    """Виды всероссийского старта в названии: {'чемпионат', 'первенство', 'кубок'} или пусто."""
+    return {k for k, rx in NATIONAL if rx.search(name)}
+
+def national_abbr(name):
+    """То же по сокращениям «ЧР», «ПР», «КР» (заглавными)."""
+    return {NATIONAL_ABBR[w] for w in re.findall(r'(?<![\w-])(ЧР|ПР|КР)(?![\w-])', name)}
+
+def special(name):
+    """Особые старты (рогейн, ветераны …): у трансляции и записи должны совпадать. Группа от 35 лет — ветераны."""
+    out = {x.lower() for x in NATIONAL_SPECIAL.findall(name)}
+    if re.search(r'(?<!\w)[МЖ]\s?-?\s?(?:3[5-9]|[4-9]\d)(?!\d)', name):
+        out.add('ветеран')
+    return out
+
+def sport_clash(name, types):
+    """Вид спорта в названии трансляции другой, чем у записи («велокросс» — это вело)."""
+    said = next((k for k, rx in SPORT_WORDS if rx.search(name)), None)
+    types = {'SKI' if 'SK' in x else 'VELO' if x in ('VELO', 'MTBO') else 'FOOT' for x in types} or {'FOOT'}
+    return bool(said) and said not in types
+
+def disciplines(name):
+    return {k for k, rx in DISCIPLINES if re.search(rx, name, re.I)}
+
+def best_rec(best):
+    return best[1] if best else None
+
+def day_record(r, e, kids):
+    """Куда вписывать трансляцию e старта calendar-fsor.js r: запись дня (решение Triton 31.12.2026), а если на
+    дату трансляции записи дня нет — сама общая запись. None — решать вручную: у общей записи o_gps уже есть,
+    на дату несколько записей дня и по дисциплине не различить, дисциплина или дата в названии другая."""
+    m = re.search(r'(?<!\d)(\d{1,2})\.(\d{1,2})(?:\.(?:20)?\d\d)?(?!\d)', e['name'])
+    if m and 1 <= int(m[2]) <= 12 and (int(m[1]), int(m[2])) != (int(e['date'][8:]), int(e['date'][5:7])):
+        return None
+    day = [k for k in kids.get(r['id'], ()) if k['date'] <= e['date'] <= (k.get('endDate') or k['date'])]
+    if not day:
+        return None if r['has_gps'] else r
+    said = disciplines(e['name'])
+    if len(day) > 1:
+        day = [k for k in day if said & disciplines(k.get('name', ''))]
+    if len(day) != 1:
+        return None
+    have = disciplines(day[0].get('name', ''))
+    return None if day[0]['has_gps'] or said and have and not said & have else day[0]
+
+def national_match(e, hits, cands):
+    """Запись calendar-fsor.js для трансляции «Чемпионат России …» и т. п. или None. Слова «чемпионат»,
+    «первенство», «кубок» в сравнении слов не участвуют (STOP), поэтому здесь отдельное правило: тот же вид
+    старта, дата внутри дат записи, и такая запись в эту дату одна. Место в названии трансляции — из этой
+    записи; места нет — единственная запись этого вида на дату. Чужое место — не уверенно."""
+    full, kinds = national(e['name']), national(e['name']) | national_abbr(e['name'])
+    if not kinds or NOAUTO_NAME.search(e['name']) or NOT_CALENDAR.search(e['name']):
+        return None
+    d = D(e['date'])
+    fit = [c for c in cands if c[0]['file'] == 'calendar-fsor.js' and c[1] <= d <= c[2]
+           and kinds & national(c[0].get('name', '')) and special(c[0].get('name', '')) == special(e['name'])
+           and not sport_clash(e['name'], c[4])]
+    et = toks(e['name'])
+    here = [c for c in fit if et & toks(c[0].get('place', ''))]
+    if len(here) != 1 and (here or not full or len(fit) != 1):
+        return None
+    c = (here or fit)[0]
+    foreign = proper_words(e['name']) - c[3] - toks(NATIONAL_WORDS)
+    if not here and foreign:
+        return None
+    # в тех же днях и месте — другой похожий старт (всероссийские соревнования и т. п. из других файлов),
+    # название которого подходит не хуже
+    if any(h[1]['file'] != 'calendar-fsor.js' and h[2] and kinds & national(h[1].get('name', '')) for h in hits):
+        return None
+    return c
 
 def D(s):
     return dt.date.fromisoformat(s)
@@ -547,10 +788,20 @@ def build_value(rec, evs):
         out[k] = e['id']
     return out
 
-def discover(recs, used, all_broadcasts, broadcasts, year=None):
+def major_ids(src):
+    """id важных стартов (правило --major — в sync_calendar.py)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import sync_calendar as SC
+    SC.MAJOR = SC.major_starts(os.path.join(src, 'starts.js'))
+    return {r.id for r in SC.Calendar(src).recs if r.id and not r.frozen}
+
+def discover(recs, used, all_broadcasts, broadcasts, year=None, only=None, since=None):
     """Кандидаты для трансляций broadcasts (all_broadcasts — весь скачанный список, для весов слов
     и проверки неоднозначности). Возвращает (sure, check, byid, nospb); nospb — трансляции,
-    для которых не нашлось ни одной записи календаря СПб (дата ±1 день, общие слова)."""
+    для которых не нашлось ни одной записи календаря СПб (дата ±1 день, общие слова).
+    since (--fresh) — раньше этой даты трансляции берутся только для записей NOAUTO_FILES: они
+    заполняются после конца старта, сразу со всеми днями.
+    only — id записей, которым можно ставить o_gps (--major); остальные только участвуют в сравнении."""
     byid = {r['id']: r for r in recs}
     df = Counter()
     for e in all_broadcasts.values():
@@ -562,11 +813,16 @@ def discover(recs, used, all_broadcasts, broadcasts, year=None):
         if r.get('parent') and r['file'] != 'calendar-fsor.js':
             kid_days[r['parent']].add(r['date'])
 
+    kids = defaultdict(list)                 # общая запись calendar-fsor.js -> записи её дней
+    for r in recs:
+        if r.get('parent') and r['file'] == 'calendar-fsor.js':
+            kids[r['parent']].append(r)
+
     cands = []
     for r in recs:
         par = byid.get(r.get('parent')) if r.get('parent') else None
         if par and r['file'] == 'calendar-fsor.js':
-            continue                         # в calendar-fsor.js o_gps — у записи-«зонтика»
+            continue                         # сравнивается общая запись, запись дня выбирает day_record()
         place = r.get('place', '') + ' ' + (par.get('place', '') if par else '')
         rt = toks(r.get('name', '') + ' ' + place)
         reg = toks(' '.join(w for f, w in FILE_REGION if re.match(f, r['file'])))
@@ -577,7 +833,8 @@ def discover(recs, used, all_broadcasts, broadcasts, year=None):
             continue
         types = r.get('type') or []
         types = set([types] if isinstance(types, str) else types)
-        target = not r['has_gps'] and not (year and r['date'][:4] != year)
+        free = not r['has_gps'] or r['file'] == 'calendar-fsor.js' and any(not k['has_gps'] for k in kids[r['id']])
+        target = free and not (year and r['date'][:4] != year) and (only is None or r['id'] in only)
         cands.append((r, d0, d1, rt, types, target, reg))
     bydate = defaultdict(list)
     for c in cands:
@@ -599,17 +856,21 @@ def discover(recs, used, all_broadcasts, broadcasts, year=None):
         hits = []
         for r, d0, d1, rt, types, target, reg in bydate.get(d, []):
             common = et & rt
+            if target and r['has_gps']:      # o_gps у общей записи есть, но у записи этого дня — нет
+                target = any(not k['has_gps'] and k['date'] <= e['date'] <= (k.get('endDate') or k['date']) for k in kids[r['id']])
             if common:
                 hits.append((sum(W(t) for t in common), r, d0 <= d <= d1, common, types, rt | reg, target))
         if not any(h[1]['spb'] for h in hits):
             nospb.append(e)
-        if not hits:
+        if not hits and not national(e['name']):
+            if since and e['date'] < since:
+                nospb = [x for x in nospb if x is not e]
             continue
         hits.sort(key=lambda h: -h[0])
         inside = [h for h in hits if h[2]]
         best = inside[0] if inside else None
         ok = False
-        if best and best[6] and best[0] >= hits[0][0] and best[1]['file'] not in NOAUTO_FILES:
+        if best and best[6] and best[0] >= hits[0][0]:
             score, r, _, common, types, known, _ = best
             strong = len(common) >= 2 or any(t in pw and W(t) >= 6 for t in common)
             ambiguous = False
@@ -622,8 +883,26 @@ def discover(recs, used, all_broadcasts, broadcasts, year=None):
                   and not (pw - known)
                   and not NOAUTO_NAME.search(e['name'])
                   and not (types & NOAUTO_TYPES))
+            if ok and r['file'] in NOAUTO_FILES:
+                kinds = national(e['name']) | national_abbr(e['name'])
+                if kinds and not kinds & national(r.get('name', '')) or sport_clash(e['name'], types):
+                    ok = False               # трансляция первенства, а запись — чемпионат; другой вид спорта
+        rec = best[1] if ok else None
+        nat = national_match(e, hits, bydate.get(d, [])) if not ok else None
+        if nat and nat[5]:
+            rec = nat[0]
+        if rec and rec['file'] == 'calendar-fsor.js':
+            top, rec = rec, day_record(rec, e, kids)
+            if not rec and not top['has_gps'] and top is not best_rec(best) and not (since and e['date'] < since):
+                check[top['id']].append((e, True, 0.0, ['старт найден, день или дисциплина не ясны']))
+                continue
+        ok = bool(rec) and not running(rec)  # старт ещё идёт: o_gps вписывается один раз, со всеми группами
+        if since and e['date'] < since and not (ok and rec['file'] in NOAUTO_FILES):
+            if nospb and nospb[-1] is e:
+                nospb.pop()
+            continue
         if ok:
-            sure[best[1]['id']].append(e)
+            sure[rec['id']].append(e)
             if nospb and nospb[-1] is e:
                 nospb.pop()                  # уверенно сопоставлена с записью другого региона
             continue
@@ -704,6 +983,12 @@ def report(sure, check, byid, brief=False):
         for e, ins, sc, common in sorted(check[rid], key=lambda x: x[0]['id']):
             print(f"    {e['id']:6} {e['date']}{'' if ins else ' [±1 день]'}  {e['name']}   ~{','.join(common)} ({sc:.1f})")
 
+def report_moves(moves, brief=False):
+    n = sum(len(v) if isinstance(v, dict) else 1 for _, done, _ in moves for v in done.values())
+    print(f'\n== Перенесено из общих записей в записи дней: записей {len(moves)}, трансляций {n} ==' + (' (список — с -v)' if brief else ''))
+    for rid, done, stay in moves if not brief else ():
+        print(f'{rid} -> ' + ', '.join(done) + (f'; осталось в общей: {stay} (нет записи дня или у неё o_gps уже есть)' if stay else ''))
+
 def report_spb(missing, on_day):
     print(f'\n== Возможно, старты СПб и ЛО, которых нет в календаре ({len(missing)} трансляций) ==')
     by_day = defaultdict(list)
@@ -728,6 +1013,7 @@ def main():
     ap.add_argument('--year', help='только записи этого года (YYYY)')
     ap.add_argument('--fresh', nargs='?', type=int, const=7, metavar='N',
                     help='режим поиска: только трансляции за последние N дней (по умолчанию 7)')
+    ap.add_argument('--major', action='store_true', help='режим поиска: только важные старты (как галочка «важные»)')
     ap.add_argument('--save', help='режим поиска: записать уверенные соответствия в JSON-карту')
     ap.add_argument('--ogps', default=OGPS_DATA, help='файл трансляций (js/map-of-maps-ogps.js, его собирает update_ogps.py)')
     ap.add_argument('--src', default='js', help='каталог с calendar-*.js (по умолчанию js)')
@@ -750,18 +1036,26 @@ def main():
         ap.error('--fresh: число дней не может быть отрицательным')
 
     if a.matches:
-        if a.apply or a.save or a.fresh is not None:
-            ap.error('--apply, --save и --fresh относятся к режиму поиска (без --matches)')
+        if a.apply or a.save or a.major or a.fresh is not None:
+            ap.error('--apply, --save, --major и --fresh относятся к режиму поиска (без --matches)')
         mapping = json.load(open(a.matches, encoding='utf-8'))
         apply_mapping(a.src, mapping, a.dry_run, a.zip, a.year)
         return
 
+    pool, full_at = load_broadcasts(a.ogps)
+    since = (dt.date.today() - dt.timedelta(days=a.fresh)).isoformat() if a.fresh is not None else None
+    only = None
+    if a.major:
+        try:
+            only = major_ids(a.src)
+        except OSError as ex:
+            ap.error(f'--major: нужен starts.js рядом с календарём ({ex})')
+        print('Только важные старты (--major)')
+    moves, moved = move_to_days(a.src, pool, a.year, only, since)
     recs, used = load_records(a.src)
     print(f'Записей: {len(recs)}, без o_gps: {sum(not r["has_gps"] for r in recs)}, '
           f'трансляций уже в o_gps: {len(used)}', file=sys.stderr)
-    since = (dt.date.today() - dt.timedelta(days=a.fresh)).isoformat() if a.fresh is not None else None
     lo = max(filter(None, [f'{a.year}-01-01' if a.year else None, since]), default=None)
-    pool, full_at = load_broadcasts(a.ogps)
     if not pool:
         raise SystemExit(f'нет трансляций в {os.path.relpath(a.ogps)}: сначала запустите python tools/update_ogps.py')
     updated = dt.datetime.fromtimestamp(os.path.getmtime(a.ogps))
@@ -779,16 +1073,23 @@ def main():
     if dt.datetime.now() - updated > dt.timedelta(days=1):
         print('  ! список трансляций старше суток: новых трансляций в нём нет. '
               'Обновите: python tools/update_ogps.py --fast', file=sys.stderr)
-    sure, check, byid, nospb = discover(recs, used, pool, broadcasts, a.year)
+    if since:                                # чемпионат мог начаться раньше этих N дней
+        early = (D(since) - dt.timedelta(days=14)).isoformat()
+        broadcasts.update((i, x) for i, x in pool.items()
+                          if early <= x['date'] < since and (not a.year or x['date'][:4] == a.year))
+    sure, check, byid, nospb = discover(recs, used, pool, broadcasts, a.year, only, since)
+    if moves:
+        report_moves(moves, brief=a.apply and not a.verbose)
     report(sure, check, byid, brief=a.apply and not a.verbose)
-    report_spb(*spb_missing(nospb, recs, pool))
+    if not a.major:
+        report_spb(*spb_missing(nospb, recs, pool))
     mapping = {rid: build_value(byid[rid], evs) for rid, evs in sure.items()}
     if a.save:
         json.dump(mapping, open(a.save, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(f'\nКарта уверенных соответствий: {a.save}')
-    if a.apply and mapping:
+    if a.apply and (mapping or moved):
         print()
-        apply_mapping(a.src, mapping, a.dry_run, a.zip)
+        apply_mapping(a.src, mapping, a.dry_run, a.zip, moved=moved)
 
 if __name__ == '__main__':
     main()

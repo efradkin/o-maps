@@ -22,6 +22,9 @@ sync_results.py — ссылки на результаты и сплиты в з
               протокола результатов — берётся таблица результатов со страницы: все
               дистанции складываются в один файл (только локальная копия, в res
               адрес не пишется: ссылка строится сайтом по полю o_time);
+     source   источники сведений о призёрах из поля source (чемпионаты в
+              calendar-fsor.js). Сам файл-протокол или страница со ссылками на
+              протоколы; подробно — в «Протоколы из source» ниже;
      reskeep  файл протокола reskeep.ru по номерам из поля reskeep (только
               локальная копия: в split адрес не пишется, ссылка на Reskeep и так
               строится сайтом по полю reskeep).
@@ -129,6 +132,13 @@ Google: в их адресах имени файла нет). Ссылку дл�
 файлы — в отчёте). Папка с id, которого нет в календаре, — в отчёте.
 Файлы из manual скрипт не переименовывает и не удаляет.
 
+Общая запись и записи дней (поле parent)
+----------------------------------------
+Протокол одного дня — в записи этого дня, а не в общей: и новые ссылки, и уже
+вписанные, и дни orgeo. День — по дате в имени файла или в шапке HTML-протокола.
+Остаются в общей записи: протоколы сразу за несколько дней, сумма дней (кроме
+комбинации), командный зачёт, архивы и дни, у которых записи нет или их две.
+
 Как отличаются сплиты от результатов
 ------------------------------------
 Файл превращается в строки (html-таблицы и <pre>, pdf, xls/xlsx, docx, csv/txt;
@@ -226,6 +236,37 @@ https://site/starts/x-2025/results.html), или год записи стоит 
 (https://hardadventure.ru/swamp2025), а в адресе файла другого года нет. Дата в
 имени не совпала — нужна подходящая дата в самом протоколе.
 
+Протоколы из source
+-------------------
+В source стоят источники сведений о призёрах: и протоколы, и новости, книги,
+биографии. Поэтому в res и split идёт не всё, а только то, что по СОДЕРЖИМОМУ
+распознано как результаты или сплиты; остальное остаётся лишь источником.
+  * Ссылка на сам протокол (файл или страница) берётся, если даты в нём не
+    спорят с датами записи; у страницы дата обязана быть — в адресе или в тексте
+    (без даты это обычно статья). Файл, который стоит в source у нескольких
+    записей (протокол всего чемпионата), берётся только по дате в имени, а страница —
+    и по дате в тексте; иначе — в «Проверить вручную». Туда же — файл, у
+    которого дата в имени чужая, а в тексте даты нет.
+  * Другая страница просматривается, как страница из link: с неё берутся
+    протоколы по тем же строгим правилам (дата обязана подойти). Файлы, чья
+    дата или год в адресе явно чужие, даже не скачиваются.
+  * Добавляется только недостающее: если протокол этого дня в записи уже есть
+    (и копия его читается), второй не пишется. Мужской и женский протоколы
+    («for: 'M'», «velo-m-…», «velo-zh-…») друг друга не заменяют; при выборе
+    общий протокол лучше отдельных.
+  * Копия в веб-архиве того же файла, что уже стоит в res или split, в запись не
+    пишется: если сама ссылка недоступна, в records.json у неё стоит local на эту
+    копию и "mirror" — адрес копии.
+  * События orgeo из source скачиваются, как из поля orgeo (только локальные
+    копии; orgeo_live по ним не ставится). Протокол ФСОР
+    rufso.orgeo.ru/result/view/<N>/s/<день> (в source, res или split) — это то же
+    событие orgeo <N>: его JSON достаётся записи этого дня.
+  * Не просматриваются: соцсети, картинки, ссылки на страницу книги
+    («….pdf#page=97»), рейтинг IOF, splits.o-stuff.net (там одна группа на
+    страницу).
+Само поле source скрипт никогда не меняет. Веб-архив не любит частых запросов:
+к нему — не чаще раза в 4 секунды.
+
 Что меняется в записях
 ----------------------
   * res, split: ссылки переносятся между полями и добавляются новые; сам скрипт
@@ -274,7 +315,11 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   --year Y       старты года Y (можно повторять и задавать диапазон 2010-2019);
   --all          вся история (первый запуск: долго, но можно прерывать —
                  скачанное остаётся в хранилище, индекс сохраняется по ходу);
-  --id ID        только эти записи (можно повторять) — для проверки.
+  --id ID        только эти записи (можно повторять) — для проверки;
+  --major        из них — только важные старты, как галочка «важные» календаря:
+                 major или russialoppet у записи либо major: true у её старта в
+                 js/starts.js; запись дня (parent) — по общей записи. Сочетается с
+                 любым из ключей выше (для всех лет: --all --major).
 
 Ключи
 -----
@@ -282,7 +327,7 @@ https://site/starts/x-2025/results.html), или год записи стоит 
   --root DIR        корень сайта, от него пишутся локальные пути
                     (по умолчанию — каталог над --src)
   --store DIR       хранилище относительно --root (по умолчанию external/results)
-  --only LIST       только эти источники: res,osite,link,otime,reskeep,orgeo
+  --only LIST       только эти источники: res,osite,link,source,otime,reskeep,orgeo
   --skip LIST       пропустить источники (res — существующие ссылки записи)
   -n, --dry-run     не менять calendar-*.js; файлы при этом скачиваются, индекс
                     обновляется (это кэш), так что следующий запуск будет быстрым
@@ -361,6 +406,7 @@ openpyxl — xlsx; rarfile или программы unrar / 7z — rar и 7z. �
   python tools/sync_results.py --all -n --out            # первый полный проход
   python tools/sync_results.py                           # регулярный запуск
   python tools/sync_results.py --id SPB_20250118_1 -n -v # одна запись
+  python tools/sync_results.py --all --major -n --out    # важные старты за все годы
   python tools/sync_results.py --all --offline           # пересчитать по хранилищу
   python tools/sync_results.py --year 2025 --no-refresh  # докачать то, что не удалось
 """
@@ -397,7 +443,7 @@ import fill_bulletins as FB     # noqa: E402  запись calendar-*.js, node -
 import sync_calendar as SC      # noqa: E402  разбор и правка записей календаря
 
 SFR_JS_CLF = 7                  # с этой версии читаются SFR event centre (таблица в JS) и сжатый SportOrg
-CLF_VERSION = 10                # версия правил классификации: при смене файлы хранилища пересматриваются
+CLF_VERSION = 11                # версия правил классификации: при смене файлы хранилища пересматриваются
 # Какие файлы затронула смена версии: множество форматов (fmt в описи) или условие на запись описи;
 # остальные файлы при пересмотре не разбираются заново, им только ставится новая версия (пересмотр
 # всего хранилища — около часа). Версии, которой здесь нет, касается всё хранилище.
@@ -407,10 +453,13 @@ CLF_CHANGES = {
     9: lambda e: e.get('kind') == 'split' and 'складываются в результат' in str(e.get('why') or ''),
     # SportOrg: пустой "results" бывает и в скрипте страницы с результатами — это не стартовый протокол
     10: lambda e: e.get('fmt') == 'sportorg-html' and e.get('kind') in ('other', 'online'),
+    # страница-новость со ссылками на протоколы, а «времена» в ней — «старт в 12:00» (kfso.ru)
+    11: lambda e: e.get('fmt') == 'html' and e.get('kind') in ('res', 'split') and (e.get('rows') or 0) <= PAGE_TIMES_MAX,
 }
+PAGE_TIMES_MAX = 5              # столько строк с временами бывает на странице, где протоколы — по ссылкам
 F_RES, F_SPLIT = 'res', 'split'
 MANUAL = 'manual'               # подкаталог хранилища для файлов, скачанных вручную
-SOURCES = ['res', 'osite', 'link', 'otime', 'reskeep', 'orgeo']
+SOURCES = ['res', 'osite', 'link', 'source', 'otime', 'reskeep', 'orgeo']
 FRESH_DEFAULT = 45
 SERIES_DAYS = SC.SERIES_DAYS    # серия длиннее — файл без указаний никому не пишется
 OSITE_RACE = 'https://o-site.spb.ru/race.php?id='
@@ -431,6 +480,11 @@ SOCIAL = ('vk.com', 'vk.ru', 'vkvideo.ru', 't.me', 'telegram.me', 'youtube.com',
           'strava.com')
 # у этих сайтов в link — справка, а не страница соревнований: протоколов там не ищем
 NOT_EVENT_PAGES = ('wikipedia.org', 'wikimedia.org', 'yandex.ru/maps', 'maps.google', 'google.com/maps')
+# source: здесь протокола файлом нет — рейтинг IOF (очки), o-stuff (одна группа на страницу)
+NOT_SOURCES = ('ranking.orienteering.org', 'splits.o-stuff.net', 'viewer.o-gps-center.ru', 'orgeo.ru',
+               'blogger.googleusercontent.com')
+IMAGE_EXT = re.compile(r'\.(?:jpe?g|png|gif|webp|bmp|tiff?)$', re.I)
+SOURCE_PAGE_MAX = 40            # со страницы из source больше стольких файлов без даты в имени не скачивать
 # онлайн-сервисы: страница без строк протокола — это приложение, а не «не протокол»
 ONLINE = ('orgeo.ru', 'sportident.online', 'o-time.ru', 'liveresultat.orientering.se',
           'eventor.orienteering.org', 'eventor.orienteering.sport', 'obasen.orientering.se')
@@ -528,7 +582,13 @@ def host_of(url):
         h = (urllib.parse.urlsplit(url).hostname or '').lower()
     except ValueError:
         return ''
-    return h[4:] if h.startswith('www.') else h
+    h = h[4:] if h.startswith('www.') else h
+    if 'xn--' in h:                         # «xn--80adci4aqcng4e.xn--p1ai» и «сшгорелова.рф» — один сайт
+        try:
+            h = h.encode('ascii').decode('idna')
+        except UnicodeError:
+            pass
+    return h
 
 
 def host_in(url, hosts):
@@ -583,9 +643,24 @@ def ukey(u):
     return host_of(u) + path + ('?' + p.query if p.query else '') + ('#' + frag if frag else '')
 
 
+ARCHIVE_URL = re.compile(r'^(https?://web\.archive\.org/web/\d+)([a-z]+_)?/(https?:/+.+)$', re.I)
+
+
+def archive_inner(u):
+    """Исходный адрес страницы, сохранённой в веб-архиве (без «:80»), иначе None."""
+    m = ARCHIVE_URL.match((u or '').strip())
+    return re.sub(r'^(https?:)/+([^/:]+)(?::80)?(?=/|$)', r'\1//\2', m.group(3), flags=re.I) if m else None
+
+
+def archive_raw(u):
+    """Адрес веб-архива, отдающий файл как он был (id_): без панели архива с датами сохранения."""
+    m = ARCHIVE_URL.match(u)
+    return '%sid_/%s' % (m.group(1), m.group(3)) if m and not m.group(2) else u
+
+
 def fetch_form(u):
     """Адрес для запроса: без фрагмента, кириллица в домене и пути закодирована."""
-    p = urllib.parse.urlsplit(u.strip())
+    p = urllib.parse.urlsplit(archive_raw(u.strip()))
     host = p.hostname or ''
     try:
         host = host.encode('idna').decode('ascii')
@@ -697,6 +772,22 @@ def _si_fetch(net, base, eid):
             '<!-- %s, групп %d -->\n%s\n</body></html>\n') % (
         tm.group(1).strip() if tm else 'sportident.online', base, len(groups), '\n'.join(tables))
     return Resp(base, status=200, data=page.encode('utf-8'), final=base, charset='utf-8')
+
+
+RUFSO_VIEW = re.compile(r'^https?://rufso\.orgeo\.ru/result/view/\d+/s/(\d+)', re.I)
+
+
+def rufso_day(url, data, v):
+    """rufso.orgeo.ru/result/view/<событие>/s/<день>: в шапке страницы даты всех стартов события
+    («Старты: 06.03.2024 (Ср) … 07.03.2024 (Чт) …»), а протокол — одного: остаётся дата дня <день>."""
+    m = RUFSO_VIEW.match(url or '')
+    if m:
+        head = next((x for x in html_rows(decode(data)).rows if 'Старты:' in x), '')
+        days = [_date(y, mo, d) for d, mo, y in re.findall(r'(\d\d)\.(\d\d)\.(\d{4})\s*\([А-Я]', head)]
+        s = int(m.group(1))
+        if 0 < s <= len(days) and days[s - 1]:
+            v['dates'] = [days[s - 1].isoformat()]
+    return v
 
 
 def si_kind(url, data, v):
@@ -919,8 +1010,10 @@ class Net:
     # sportident.online часто рвёт соединение, но тут же отвечает снова: два сбоя подряд для него —
     # не повод пропускать сайт до конца запуска (20.12.2026 так пропущено 124 ссылки)
     # (reg.o-time.ru рвёт частые запросы — ему ещё и пауза не меньше DELAY_HOST)
-    DOWN_AFTER_HOST = {'sportident.online': 8, 'reg.o-time.ru': 8}
-    DELAY_HOST = {'reg.o-time.ru': 1.2}
+    # (веб-архив отвечает медленно и рвёт соединение, если запросов много)
+    DOWN_AFTER_HOST = {'sportident.online': 8, 'reg.o-time.ru': 8, 'web.archive.org': 6}
+    DELAY_HOST = {'reg.o-time.ru': 1.2, 'web.archive.org': 4}
+    TIMEOUT_HOST = {'web.archive.org': 60}
 
     def __init__(self, timeout=20, retries=2, delay=0.5, offline=False):
         self.timeout, self.retries, self.delay, self.offline = timeout, retries, delay, offline
@@ -994,7 +1087,7 @@ class Net:
                         st['row'] += 1
             attempt += 1
             if attempt < tries:
-                time.sleep(1.5 * attempt)
+                time.sleep(20 * attempt if code == 429 else 1.5 * attempt)   # 429 — слишком часто
         return Resp(url, status=code, error=last or 'ошибка загрузки')   # status — код последней HTTP-ошибки (5xx)
 
     def slow_hosts(self, top=8):
@@ -1003,19 +1096,20 @@ class Net:
         return sorted(rows, key=lambda x: -x[2])[:top]
 
     def _open(self, req):
+        timeout = max(self.timeout, self.TIMEOUT_HOST.get(host_of(req.full_url), 0))
         try:
-            return urllib.request.urlopen(req, timeout=self.timeout)
+            return urllib.request.urlopen(req, timeout=timeout)
         except urllib.error.URLError as ex:
             if not isinstance(getattr(ex, 'reason', None), ssl.SSLError):
                 raise
             # неполная цепочка сертификатов: сначала с extra_ca.pem, потом без проверки
             if self.extra is not None:
                 try:
-                    return urllib.request.urlopen(req, timeout=self.timeout, context=self.extra)
+                    return urllib.request.urlopen(req, timeout=timeout, context=self.extra)
                 except urllib.error.URLError as ex2:
                     if not isinstance(getattr(ex2, 'reason', None), ssl.SSLError):
                         raise
-            return urllib.request.urlopen(req, timeout=self.timeout, context=self.insecure)
+            return urllib.request.urlopen(req, timeout=timeout, context=self.insecure)
 
     def _once(self, url, target):
         req = urllib.request.Request(target, headers={'User-Agent': USER_AGENT,
@@ -1720,7 +1814,13 @@ def analyse(data, name='', charset='', depth=0):
                'winorient-html' if re.search(r'WinOrient', text[:6000], re.I) else
                'excel-html' if re.search(r'Excel\.Sheet|schemas-microsoft-com:office:excel', text[:3000]) else
                'html')
-        return judge_rows(p.rows, p.heads, fmt)
+        v = judge_rows(p.rows, p.heads, fmt)
+        if fmt == 'html' and v['kind'] in ('res', 'split') and v['n'] <= PAGE_TIMES_MAX and len(
+                {h for h, _ in p.links if h and url_ext(h) in PROTO_EXT - {'htm', 'html'}}) >= 2 \
+                and not any(TIME.search(x) and PERSON_ROW.match(x) for x in p.rows):
+            return verdict('other', fmt, 'medium', 'страница со ссылками на файлы, протокола в ней нет',
+                           title=v['title'], dates=v['dates'], n=v['n'])
+        return v
     return judge_rows(text.splitlines(), [], ext if ext in ('csv', 'txt') else 'text')
 
 
@@ -1805,6 +1905,28 @@ def orgeo_program(text):
     return out
 
 
+NO_RACE = re.compile(r'приезд|заезд|отъезд|комисси|мандат|регистрац|тренировк', re.I)
+RACE_WORDS = re.compile(r'кросс|классик|спринт|лонг|эстафет|маркир|комбинац|многоднев|гонк|выбор|направлени|финал|пролог|'
+                        r'общий старт|марафон|рогейн', re.I)
+
+
+def orgeo_race_days(prog, updated, linked):
+    """Программа, по которой дни трансляции ложатся на даты: трансляция дня 1 — то первый день программы, даже
+    «День приезда» (48687), то первый день стартов (51805: день приезда не в счёт). Решают даты обновления
+    результатов updated {день: дата} и ссылки live/#/N/<день> однодневных записей linked {день: дата};
+    не решили — в «День приезда» результатов быть не может."""
+    race = [p for p in prog if not NO_RACE.search(p['title']) or RACE_WORDS.search(p['title'].split('Место проведения')[0])]
+    if not race or len(race) == len(prog) or not updated:
+        return prog
+    at = lambda days, s: days[s - 1]['date'] if 0 < s <= len(days) else None
+    score = lambda days: sum(at(days, s) == d for m in (updated, linked) for s, d in m.items())
+    a, b = score(prog), score(race)
+    if a != b:
+        return race if b > a else prog
+    empty = [s for s in updated if s <= len(prog) and prog[s - 1] not in race]
+    return race if empty and max(updated) <= len(race) else prog
+
+
 def orgeo_past(updated, day):
     """День остался на странице от прежних стартов: организатор использует её повторно (38447: программа —
     20.12.2026, а дни 1–5 — старты 2024 и 2025 годов, нужный — день 6). Признак — все результаты
@@ -1877,16 +1999,22 @@ def orgeo_csv(data):
     return len(rows) >= 2 and any(re.search(r'Групп', x) and re.search(r'Результат', x) for x in rows)
 
 
-def orgeo_csv_groups(data):
-    """Группы из CSV-выгрузки orgeo (колонка «Группа») по порядку."""
-    lines = decode(data).splitlines()
+def orgeo_groups_of(data):
+    """Группы из выгрузки дня orgeo — CSV или Excel (колонка «Группа») по порядку. EMPTY — чипы без
+    участника, это не группа."""
+    if sniff(data) == 'xlsx':
+        lines, sep = xlsx_rows(data) or [], '\t'
+    elif orgeo_csv(data):
+        lines, sep = decode(data).splitlines(), ';'
+    else:
+        return []
     out, col = [], None
     for ln in lines:
-        cells = [c.strip() for c in ln.split(';')]
+        cells = [c.strip() for c in ln.split(sep)]
         if col is None:
             col = next((i for i, c in enumerate(cells) if c.lower() == 'группа'), None)
             continue
-        if col < len(cells) and cells[col] and cells[col] not in out:
+        if col < len(cells) and cells[col] and cells[col] != 'EMPTY' and cells[col] not in out:
             out.append(cells[col])
     return out
 
@@ -1907,11 +2035,62 @@ def says_split(label, url):
     return bool(W_SPLIT.search(label) or H_SPLIT.search(stem) or re.search(r'сплит', stem, re.I))
 
 
+SOURCE_TOKEN = re.compile(r"""'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|(\w+)\s*:|([{}])""", re.S)
+
+
+def source_items(raw):
+    """Поле source записи (текст JS) -> [(адрес, for текстом)]: строка, объект {url, name, for} или массив."""
+    out, obj, key = [], None, None
+    for m in SOURCE_TOKEN.finditer(SC.strip_comments(raw or '')):
+        if m.group(4) == '{':
+            obj, key = {}, None
+        elif m.group(4) == '}':
+            if obj and obj.get('url'):
+                out.append((obj['url'][0], ', '.join(obj.get('for', []))))
+            obj = None
+        elif m.group(3):
+            key = m.group(3)
+        else:
+            s = re.sub(r'\\(.)', r'\1', m.group(1) if m.group(1) is not None else m.group(2))
+            if obj is None:
+                out.append((s, ''))
+            else:
+                obj.setdefault(key, []).append(s)
+    return out
+
+
+FILE_M = re.compile(r'(?:^|[-_ .])(?:m|men|muzh\w*|муж\w*|м)(?=$|[-_ .])', re.I)
+FILE_W = re.compile(r'(?:^|[-_ .])(?:w|women|zh|zhen\w*|жен\w*|ж)(?=$|[-_ .])', re.I)
+
+
+def sexes_of(url, for_=''):
+    """Чей протокол: {'M'}, {'W'} или оба — по имени файла («velo-zh-sprint.pdf»), иначе по for."""
+    stem = posixpath.splitext(posixpath.basename(urllib.parse.unquote(urllib.parse.urlsplit(url).path)))[0]
+    m, w = bool(FILE_M.search(stem)), bool(FILE_W.search(stem))
+    if m == w:                              # имя не говорит (или «mzh») — по for, если там один пол
+        m, w = (bool(re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % x, for_)) for x in 'MW')
+        if re.search(r'(?:^|, )[^,]*[^,\sMW][^,]*(?=,|$)', re.sub(r'[^,]*\b[MW]\b[^,]*', '', for_)):
+            m = w = True                    # есть и дисциплина целиком («спринт, классика M»)
+    return {'M', 'W'} if m == w else {'M'} if m else {'W'}
+
+
+SEVERAL_DAYS = re.compile(r'(?<!\d)\d{6,8}\s*[-–_]\s*(?:0[1-9]|[12]\d|3[01])(?!\d)|(?:com|kom|команд\w*)(?![a-zа-яё])', re.I)
+SUM_NAME = re.compile(r'summ?a?(?![a-z])|сумм|itog|итог', re.I)
+BASE_TAG = re.compile(r'''<base\b[^>]*?\bhref\s*=\s*["']?([^"'\s>]+)''', re.I)
+
+
 def page_candidates(text, base):
     """Ссылки на результаты и сплиты со страницы: [dict(url, label, hint)] без повторов.
     hint — что это по подписи/имени: split | res."""
     p = html_rows(text)
     out, seen = [], set()
+    arc = ARCHIVE_URL.match(base or '')     # страница из веб-архива: и ссылки с неё — из веб-архива
+    if arc:
+        base = archive_inner(base)
+    bm = BASE_TAG.search(text)              # <base href="…">: ссылки страницы — от этого адреса (kfso.ru)
+    if bm:
+        b = urllib.parse.urljoin(base or '', html.unescape(bm.group(1)).strip())
+        base = archive_inner(b) if ARCHIVE_URL.match(b) else b
     for href, label in p.links:
         href = html.unescape(href or '').strip()
         if not href or href.startswith(('#', 'javascript:', 'mailto:', 'tel:')):
@@ -1923,6 +2102,8 @@ def page_candidates(text, base):
             url = m.group(1)
         if not re.match(r'https?://', url):
             continue
+        if arc and host_of(url) != 'web.archive.org':
+            url = arc.group(1) + '/' + url
         name = posixpath.basename(urllib.parse.unquote(urllib.parse.urlsplit(url).path)).lower()
         stem = posixpath.splitext(name)[0]
         by_label = bool(W_SPLIT.search(label) or W_RES.search(label))
@@ -2040,13 +2221,28 @@ class Job:
         self.rep = Report()
         self.today = dt.date.today()
         ids = set(a.id or [])
+        self.sources_of = {}     # id(запись) -> [(адрес, for)] из поля source
+        self.mirrors = {}        # ukey(ссылка res/split) -> адрес её копии в веб-архиве (из source)
+        # всегда, а не только с источником source: records.json собирается заново при каждом запуске
+        for r in cal.recs:
+            f = r.by.get('source')
+            if not f:
+                continue
+            items = source_items(r.cf.text[f['vstart']:f['vend']])
+            self.sources_of[id(r)] = items
+            have = {ukey(u) for k in (F_RES, F_SPLIT) for u in self.urls(r, k)}
+            for u, _ in items:
+                inner = archive_inner(u)
+                if inner and ukey(inner) in have:
+                    self.mirrors.setdefault(ukey(inner), u)
         self.recs = [r for r in cal.recs if self.in_scope(r, ids)]
         # будущие старты области: для них только проверяется, появилась ли на странице события
         # orgeo вкладка Live (поле orgeo_live), результаты не ищутся
         self.upcoming = [r for r in cal.recs if r.d0 and self.today < r.d0
-                         and r.get('cancelled') is not True
+                         and r.get('cancelled') is not True and not r.frozen
                          and (r.id in ids if ids else self.scope.hits(r.d0, r.d1))]
         self.cands = {}          # id(запись) -> [(кандидат, поле, откуда, пометка)]
+        self.leave, self.arrive = {}, {}     # протоколы дней: из общей записи — в записи дней (to_days)
         self.fetched = set()
         self.moved = self.added = 0
         self.live_set = 0        # записей, где поставлен orgeo_live
@@ -2058,8 +2254,9 @@ class Job:
         self.reclassified = 0
         self.stage = 0
         found = bool({'osite', 'link', 'otime'} & set(sources))
+        self.pages_stage = found
         self.stages = 1 + (2 if found else 0) + (2 if found and a.hubs else 0) + (2 if 'orgeo' in sources else 0) \
-            + (1 if 'otime' in sources else 0)
+            + (1 if 'otime' in sources else 0) + (3 if 'source' in sources else 0)
 
     def step(self, label, count, what='загрузить'):
         """Заголовок этапа в stderr: «Этап 2/3: страницы — загрузить 120»."""
@@ -2070,6 +2267,8 @@ class Job:
         return 'этап %d/%d, %s' % (self.stage, self.stages, label)
 
     def in_scope(self, r, ids):
+        if r.frozen:                        # --major: не важный старт
+            return False
         if ids:
             return r.id in ids
         if r.get('cancelled') is True:
@@ -2186,7 +2385,7 @@ class Job:
                 return u, r, None
             name = posixpath.basename(urllib.parse.urlsplit(r.final).path)
             try:
-                return u, r, si_kind(u, r.data, analyse(r.data, name, r.charset))
+                return u, r, rufso_day(u, r.data, si_kind(u, r.data, analyse(r.data, name, r.charset)))
             except Exception as ex:                      # сбой разбора не должен ронять прогон
                 return u, r, verdict('unknown', '', 'low', 'сбой разбора: %s: %s' % (type(ex).__name__, ex))
         with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
@@ -2276,7 +2475,7 @@ class Job:
                 self.store.save()
             before = (e.get('kind'), e.get('why'))
             data = self.store.read(e['path'])
-            v = si_kind(e.get('url'), data, analyse(data, posixpath.basename(e['path'])))
+            v = rufso_day(e.get('url'), data, si_kind(e.get('url'), data, analyse(data, posixpath.basename(e['path']))))
             e.update(kind=v['kind'], fmt=v['fmt'], conf=v['conf'], why=v['why'], title=v['title'],
                      dates=v['dates'], rows=v['n'], clf=CLF_VERSION)
             if v['members']:
@@ -2352,6 +2551,9 @@ class Job:
             if p.get('status') not in (400, 401, 403, 404, 410):
                 return True
             return self.a.retry_errors or age >= ERROR_TTL
+        if p.get('cands') and not p.get('bv') and all(
+                self.store.files.get(ukey(c['url']), {}).get('kind') == 'dead' for c in p['cands']):
+            return True                     # прочитана без учёта <base href>, все её ссылки мертвы — ещё раз
         if self.a.no_refresh or last_day is None:
             return False
         if self.today < last_day + dt.timedelta(days=HOT_EVENT_DAYS):
@@ -2403,7 +2605,7 @@ class Job:
                 return u, dict(url=u, checked=self.today.isoformat(), cands=[], note='не html')
             text = decode(r.data, r.charset or ('cp1251' if 'o-site' in u else ''))
             return u, dict(url=u, checked=self.today.isoformat(),
-                           cands=ot_files(text, u) if OT_RACE_RE.match(u) else page_candidates(text, r.final))
+                           cands=ot_files(text, u) if OT_RACE_RE.match(u) else page_candidates(text, r.final), bv=1)
         with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
             for n, (u, p) in enumerate(pool.map(one, todo), 1):
                 old = self.store.pages.get(ukey(u), {})
@@ -2645,6 +2847,134 @@ class Job:
         for src, page, recs, c in plan:
             self.assign(src, page, recs, c, mine)
 
+    # --- протоколы из поля source
+
+    def source_urls(self, r):
+        """[(адрес, for)] источников записи, где может быть протокол или страница со ссылками на него."""
+        out = []
+        for u, f in self.sources_of.get(id(r), []):
+            p = urllib.parse.urlsplit(u)
+            if (p.fragment.startswith('page=') or IMAGE_EXT.search(p.path) or host_in(u, SOCIAL)
+                    or host_in(u, NOT_SOURCES) and not re.search(r'orgeo\.ru/result/', u)):
+                continue
+            out.append((u, f))
+        return out
+
+    def usable(self, url):
+        """Протокол по ссылке записи читается: есть копия (или файл сайта), в т. ч. копия в веб-архиве."""
+        for u in (url, self.mirrors.get(ukey(url))):
+            if u:
+                kind, _, e = self.kind(u)
+                if kind in ('res', 'split', 'mixed', 'unknown') and (is_local(u) or self.local_files(e)):
+                    return True
+        return False
+
+    def days_of(self, r, url):
+        """Дни записи, за которые протокол: по имени файла, иначе по датам в нём; None — не узнать."""
+        if r.d0 == r.d1:
+            return {r.d0}
+        _, _, e = self.kind(self.mirrors.get(ukey(url), url))
+        for days in (self.name_dates(url), [dt.date.fromisoformat(d) for d in (e or {}).get('dates', [])]):
+            days = {d for d in days if r.d0 <= d <= r.d1}
+            if days:
+                return days
+        return None
+
+    def discover_sources(self):
+        """Протоколы из source: сами ссылки и файлы со страниц, на которые они ведут."""
+        mine = set(map(id, self.recs))
+        groups, whose = {}, {}              # адрес -> записи (весь календарь); (запись, ключ адреса) -> for
+        for r in self.cal.recs:
+            for u, f in self.source_urls(r):
+                g = groups.setdefault(ukey(u), (u, []))[1]
+                if r not in g:
+                    g.append(r)
+                whose[(id(r), ukey(u))] = f
+        groups = [(u, recs) for u, recs in groups.values() if any(id(r) in mine for r in recs)]
+        self.fetch_files([u for u, _ in groups if not is_local(u)], 'источники (source)')
+        kept, self.cands = self.cands, {}   # найденное здесь отбирается отдельно (source_pick)
+        pages = {}
+        for u, recs in groups:
+            kind, conf, e = self.kind(u)
+            if kind in ('res', 'split', 'mixed') and conf != 'low':
+                self.assign('source', u, recs, dict(url=u, label='', hint=''), mine)
+            elif kind == 'other' and str((e or {}).get('fmt', '')).endswith('html') and not is_local(u):
+                if any(id(r) in mine and not (self.has_usable(r, F_RES, kept) and self.has_usable(r, F_SPLIT, kept))
+                       for r in recs):
+                    pages[u] = recs
+            elif kind == 'unknown' or kind in ('res', 'split', 'mixed'):
+                Report.add(self.rep.manual, 'источник %s [%s]: протокол ли это, не разобрать (%s) — не записан' % (
+                    u, self.group_text(recs), (e or {}).get('why', '')))
+            elif kind == 'dead':
+                Report.add(self.rep.dead, 'источник %s [%s] — %s' % (u, self.group_text(recs), (e or {}).get('why', '')))
+        self.fetch_pages({u: max((r.d1 for r in rs if r.d1), default=None) for u, rs in pages.items()},
+                         'страницы из source')
+        plan = []
+        for u, recs in pages.items():
+            fit = [c for c in self.page_cands(u) or []
+                   if (host_of(c['url']) == host_of(u) or url_ext(c['url'])) and self.may_fit(c, recs)]
+            dated = [c for c in fit if self.name_dates(c['url'])]
+            plan += [(u, recs, c) for c in (fit if len(fit) - len(dated) <= SOURCE_PAGE_MAX else dated)]
+        self.fetch_files([c['url'] for _, _, c in plan], 'файлы со страниц source')
+        for u, recs, c in plan:
+            self.assign('link', u, recs, c, mine)
+        found, self.cands = self.cands, kept
+        for r in self.recs:
+            if found.get(id(r)):
+                self.source_pick(r, found[id(r)], lambda u, r=r: whose.get((id(r), ukey(u)), ''))
+
+    def may_fit(self, c, recs):
+        """Стоит ли скачивать файл со страницы: дата и год в его адресе и подписи не чужие."""
+        dated = [r for r in recs if r.d0]
+        days = self.name_dates(c['url'])
+        if days:
+            return any(r.d0 <= d <= r.d1 for r in dated for d in days)
+        own = {y for r in dated for y in range(r.d0.year, r.d1.year + 2)}      # выложить могли и через год
+        years = url_years(archive_inner(c['url']) or c['url'])
+        said = {int(y) for y in re.findall(r'(?<!\d)((?:19|20)\d\d)(?!\d)', c['label'] or '')}
+        return all(not y or y & own for y in (years, said))
+
+    def has_usable(self, r, field, cands):
+        return any(self.usable(u) for u in self.urls(r, field)) or any(
+            f in (field, 'mixed') for _, f, *_ in cands.get(id(r), []))
+
+    def source_pick(self, r, found, for_of):
+        """Из найденного в source — только то, чего в записи нет: по полю, дню и полу."""
+        have = {F_RES: [], F_SPLIT: []}     # что уже есть: [(дни | None, пол)]
+        for f in have:
+            for u in self.urls(r, f):
+                if self.usable(u):
+                    have[f].append((self.days_of(r, u), sexes_of(u), ''))
+        for c, f, *_ in self.cands.get(id(r), []):
+            for x in (have if f == 'mixed' else [f]):
+                have[x].append((self.days_of(r, c['url']), sexes_of(c['url']), ''))
+        known = {ukey(u) for f in have for u in self.urls(r, f)}
+
+        def covered(f, days, sex, note):
+            left = {(d, s) for d in (days or {None}) for s in sex}
+            for d2, s2, n2 in have[f]:
+                if days is None and note and n2 and note != n2:
+                    continue                # разные дисциплины («спринт» и «классика») без дат
+                left -= {(d, s) for d, s in left if s in s2 and (d2 is None or d is None or d in d2)}
+            return not left
+        items = []
+        for c, f, how, note in found:
+            what = for_of(c['url'])
+            items.append((c, f, how, note, self.days_of(r, c['url']), sexes_of(c['url'], what), what))
+        # общий протокол — раньше мужского и женского
+        for c, f, how, note, days, sex, what in sorted(items, key=lambda x: len(x[5]) < 2):
+            inner = archive_inner(c['url'])
+            if ukey(c['url']) in known or inner and ukey(inner) in known:
+                continue
+            need = [x for x in ((F_RES, F_SPLIT) if f == 'mixed' else (f,)) if not covered(x, days, sex, what)]
+            if not need:
+                Report.add(self.rep.dropped, '%s: источник %s — протокол этого дня в записи уже есть' % (
+                    r.head(), c['url']))
+                continue
+            for x in need:
+                have[x].append((days, sex, what))
+            self.cands.setdefault(id(r), []).append((c, 'mixed' if len(need) == 2 else need[0], how, note))
+
     def hubs(self):
         """Ссылка из res ведёт на страницу со списком протоколов — взять протоколы с неё."""
         pages = {}
@@ -2678,7 +3008,8 @@ class Job:
     def assign(self, src, page, recs, c, mine):
         kind, conf, e = self.kind(c['url'])
         tag = '%s [%s] «%s» %s' % ('о-сайт ' + urllib.parse.unquote(page.split('id=', 1)[-1]) if src == 'osite'
-                                   else 'O-Time ' + page if src == 'otime' else 'страница ' + page, self.group_text(recs), c['label'], c['url'])
+                                   else 'O-Time ' + page if src == 'otime' else 'источник' if src == 'source'
+                                   else 'страница ' + page, self.group_text(recs), c['label'], c['url'])
         if kind is None:
             return
         by_label = bool(W_SPLIT.search(c['label']) or W_RES.search(c['label']))
@@ -2687,7 +3018,8 @@ class Job:
         if kind == 'dead' or (kind == 'other' and not trust):
             Report.add(self.rep.dropped, '%s: %s (%s)' % (tag, KIND_RU[kind], (e or {}).get('why', '')))
             return
-        strict = src == 'link'
+        # страница из source без даты — скорее статья или биография, чем протокол: как страница из link
+        strict = src == 'link' or src == 'source' and str((e or {}).get('fmt', '')).endswith('html')
         if src == 'otime' and len(recs) == 1:   # файлы страницы O-Time — этого старта
             got, how, note = recs, 'страница старта', ''
         else:
@@ -2704,14 +3036,21 @@ class Job:
                 child = base.count('/') >= 1 and urllib.parse.urlsplit(c['url']).path.startswith(base + '/') \
                     and host_of(c['url']) == host_of(page)
                 fy, py = url_years(c['url']), url_years(page)
-                if child and not fy - own:
+                if child and src != 'source' and not fy - own:
                     got, how, note = one, 'файл страницы единственной записи', ''
                 elif fy and fy <= own:
                     got, how, note = one, 'год %s в адресе файла' % ', '.join(map(str, sorted(fy))), ''
                 elif not fy and py and py <= own:
                     got, how, note = one, 'страница этого года (%s)' % ', '.join(map(str, sorted(py))), ''
+        if src == 'source' and got and how != 'дата в имени файла':
+            if len(recs) > 1 and not (len(got) == 1 and strict):
+                got, note = [], 'один файл — источник %d записей, какой день чей, решите сами' % len(recs)
+            elif note.startswith('дата в имени файла'):
+                got = []                    # похоже, протокол другого дня
+        elif src == 'source' and len({r.d0 for r in got}) > 1:   # «19062830_ofres.zip» — протоколы всех дней
+            got, note = [], 'один файл на несколько дней (записей: %d), решите сами' % len(got)
         if not got:
-            if note.startswith('серия'):
+            if note.startswith('серия') or src == 'source':
                 Report.add(self.rep.manual, '%s: %s — не записано' % (tag, note))
             else:
                 Report.add(self.rep.dropped, '%s: %s' % (tag, note))
@@ -2781,9 +3120,79 @@ class Job:
 
     # --- итог по записи
 
+    def one_day(self, r, url):
+        """День записи r, за который файл: одна дата в имени файла, а нет её — одна дата в шапке HTML-протокола
+        (PDF бывает сразу за все дни, а прочитаны только первые страницы); None — не узнать или дней несколько."""
+        kind, conf, e = self.kind(self.mirrors.get(ukey(url), url))
+        if kind in ('other', 'online', None) or (e or {}).get('members'):
+            return None
+        stem = posixpath.splitext(posixpath.basename(urllib.parse.unquote(urllib.parse.urlsplit(url).path)))[0]
+        if SEVERAL_DAYS.search(stem):       # за несколько дней: «20121005-06.xls», командный зачёт, сумма
+            return None
+        fit = lambda days: {d for d in days if r.d0 <= d <= r.d1}
+        name, body = fit(self.name_dates(url)), fit(dt.date.fromisoformat(d) for d in (e or {}).get('dates', []))
+        if len(name) == 1 and len(body) < 2 and not body - name:
+            return name.pop()
+        if not name and len(body) == 1 and conf != 'low' and kind in ('res', 'split', 'mixed') \
+                and str((e or {}).get('fmt', '')).endswith('html'):
+            return body.pop()
+        return None
+
+    def to_days(self):
+        """Общая запись (на неё ссылается parent записей дней): протокол одного дня — и найденный, и уже
+        вписанный — идёт в запись этого дня (решение Triton 31.12.2026: данные дней — в записях дней)."""
+        kids = {}
+        for r in self.cal.recs:
+            if r.get('parent'):
+                kids.setdefault(r.get('parent'), []).append(r)
+        mine = set(map(id, self.recs))
+        odd = lambda r, f: isinstance(r.get(f), SC.Raw) or any(not isinstance(x, str) for x in SC.aslist(r.get(f)))
+        for r in self.recs:
+            if r.id not in kids or not r.d0:
+                continue
+            theirs = {lkey(u) for k in kids[r.id] for f in (F_RES, F_SPLIT) for u in self.urls(k, f)}
+            theirs |= {lkey(c['url']) for k in kids[r.id] for c, *_ in self.cands.get(id(k), [])}
+
+            def day_of(u):
+                day = self.one_day(r, u)
+                k = self.day_record([r], day) if day else None
+                # сумма дней — итог многодневной; но у комбинации это и есть результат её дня
+                if k is not None and SUM_NAME.search(posixpath.basename(u)) and 'комбинац' not in '%s %s' % (
+                        k.get('fmt') or '', k.get('name') or ''):
+                    k = None
+                return k if k is not None and id(k) in mine else None
+            left = []
+            for x in self.cands.get(id(r), []):
+                if lkey(x[0]['url']) in theirs:
+                    continue                # уже у записи дня
+                k = day_of(x[0]['url'])
+                if k is None:
+                    left.append(x)
+                else:
+                    self.cands.setdefault(id(k), []).append(x)
+            if id(r) in self.cands:
+                self.cands[id(r)] = left
+            if r.frozen:
+                continue
+            for f in (F_RES, F_SPLIT):
+                if r.locked(f) or odd(r, f):
+                    continue
+                notes = {lkey(e[1]): e[2] for e in self.entries(r, f) if e[0] == 'item' and e[2]}
+                if self.trailing(r, f):
+                    notes.setdefault(lkey(r.v[f]), self.trailing(r, f))
+                for u in self.urls(r, f):
+                    k = day_of(u)
+                    if k is None or k.frozen or k.locked(f) or any(odd(k, x) for x in (F_RES, F_SPLIT)) \
+                            or ukey(u) in self.rejected(k):
+                        continue
+                    self.leave.setdefault(id(r), {}).setdefault(f, {})[lkey(u)] = k.id
+                    self.arrive.setdefault(id(k), []).append((f, u, notes.get(lkey(u), ''), r.id))
+
     def apply(self, r):
+        gone, came = self.leave.get(id(r), {}), self.arrive.get(id(r), [])
+        here = lambda f: [u for u in self.urls(r, f) if lkey(u) not in gone.get(f, {})]    # без ушедших в записи дней
         res, split = self.urls(r, F_RES), self.urls(r, F_SPLIT)
-        if not (res or split or self.cands.get(id(r))):
+        if not (res or split or self.cands.get(id(r)) or came):
             return
         new = {F_RES: [], F_SPLIT: []}
         why = []
@@ -2798,7 +3207,7 @@ class Job:
             if self.trailing(r, F_RES):
                 notes_here.setdefault(ukey(r.v[F_RES]), self.trailing(r, F_RES))
             for field, other in ((F_RES, F_SPLIT), (F_SPLIT, F_RES)):
-                for u in self.urls(r, field):
+                for u in here(field):
                     kind, conf, e = self.kind(u)
                     info = (e or {}).get('why', '')
                     target = [field]
@@ -2841,7 +3250,13 @@ class Job:
                 if len(new[f]) < len({lkey(u) for u in stay[f]}) or len(stay[f]) > len({lkey(u) for u in stay[f]}):
                     why.append('убран повтор ссылки в %s' % f)
         else:
-            new = {F_RES: list(res), F_SPLIT: list(split)}
+            new = {f: here(f) for f in (F_RES, F_SPLIT)}
+        why += ['%s: %s -> запись дня %s' % (u, f, gone[f][lkey(u)]) for f in (F_RES, F_SPLIT) for u in self.urls(r, f)
+                if lkey(u) in gone.get(f, {})]
+        for f, u, _, rid in came:
+            if lkey(u) not in {lkey(x) for x in new[f]}:
+                put(f, u)
+                why.append('+ %s: %s — из общей записи %s' % (f, u, rid))
         rejected = self.rejected(r)
         have = {lkey(u) for f in new for u in new[f]}
         def order(item):                    # по дате в имени файла (если она в датах записи), иначе — как на странице
@@ -2870,6 +3285,7 @@ class Job:
             return
         had = {f: self.entries(r, f) for f in (F_RES, F_SPLIT)}
         notes = {ukey(e[1]): e[2] for f in had for e in had[f] if e[0] == 'item' and e[2]}
+        notes.update({ukey(u): t for _, u, t, _ in came if t})
         for f in (F_RES, F_SPLIT):          # «res: '…', // пояснение» — пояснение уходит вместе со ссылкой
             if self.trailing(r, f):
                 notes.setdefault(ukey(r.v[f]), self.trailing(r, f))
@@ -3032,6 +3448,10 @@ class Job:
                 cov = self.covered.get(ukey(u))
                 if cov and cov[1]:          # подпапка res/ или split/ задаёт вид явно
                     files = [(p, cov[1], fmt) for p, _, fmt in files]
+            mirror = self.mirrors.get(ukey(u)) if not files and src in (F_RES, F_SPLIT) else None
+            if mirror:                          # сама ссылка недоступна — копия из веб-архива (source)
+                files = self.local_files(self.entry(mirror))
+                mirror = mirror if files else None
             if not files:
                 if src == 'reskeep':
                     continue                    # ссылка на Reskeep и так строится по номеру
@@ -3047,10 +3467,10 @@ class Job:
                 # сплиты: результаты из сплитов не делаются (решение Triton 19.12.2026, по содержимому)
                 if fk == 'mixed':
                     item[F_SPLIT].append(dict(url=self.variant(u, F_SPLIT) if fmt == 'sportorg-html' else u,
-                                              local=path, source=src, format=fmt))
+                                              local=path, source=src, format=fmt, mirror=mirror))
                     continue
                 field = fk if fk in (F_RES, F_SPLIT) else (src if src in (F_RES, F_SPLIT) else F_RES)
-                row = dict(url=u, local=path, source=src, format=fmt)
+                row = dict(url=u, local=path, source=src, format=fmt, mirror=mirror)
                 if ukey(u) in self.covered:
                     row['manual'] = True
                 if fk != field:
@@ -3082,8 +3502,9 @@ class Job:
 
     # --- orgeo: онлайн-результаты (только локальные копии, в календарь не пишутся)
 
-    def orgeo_groups(self):
-        """{номер события orgeo: [записи]} по полю orgeo и ссылкам reg, link, res, split всего календаря."""
+    def orgeo_groups(self, sources=False):
+        """{номер события orgeo: [записи]} по полю orgeo и ссылкам reg, link, res, split всего календаря
+        (sources=True — и по source: для скачивания, но не для orgeo_live)."""
         groups = {}
         for r in self.cal.recs:
             ids = {str(x) for x in SC.orgeo_refs_value(r.get('orgeo'))}
@@ -3091,6 +3512,9 @@ class Job:
                 for u in SC.aslist(r.get(f)):
                     if isinstance(u, str):
                         ids.update(orgeo_refs(u))
+            if sources:                     # и протоколы ФСОР rufso.orgeo.ru/result/view/<событие>/s/<день>
+                for u in self.urls(r, F_RES) + self.urls(r, F_SPLIT) + [u for u, _ in self.sources_of.get(id(r), [])]:
+                    ids.update(orgeo_refs(u) + re.findall(r'rufso\.orgeo\.ru/result/view/(\d+)', u))
             for n in ids:
                 groups.setdefault(n, []).append(r)
         return groups
@@ -3132,7 +3556,7 @@ class Job:
     def orgeo(self):
         """Онлайн-результаты orgeo.ru для записей со ссылкой на событие orgeo: JSON трансляции
         (результаты и сплиты) и Excel-выгрузка каждого дня -> external/results/orgeo.ru/<N>/."""
-        groups = self.orgeo_groups()
+        groups = self.orgeo_groups(sources=True)
         mine = set(map(id, self.recs))
         soon = set(map(id, self.upcoming))
         refs = {n: recs for n, recs in groups.items() if any(id(r) in mine for r in recs)}
@@ -3343,9 +3767,9 @@ class Job:
         return Resp(jurl, status=200, data=data)
 
     def orgeo_by_groups(self, n, s, top, x):
-        """top_mans отвечает ошибкой сервера (так у эстафет): список групп — из CSV-выгрузки дня x,
+        """top_mans отвечает ошибкой сервера (так у эстафет): список групп — из выгрузки дня x (CSV или Excel),
         каждая группа — отдельным запросом (ORGEO_GROUP), «finish» склеиваются. Не вышло — ошибка top."""
-        groups = orgeo_csv_groups(x.data) if x.ok and orgeo_csv(x.data) else []
+        groups = orgeo_groups_of(x.data) if x.ok else []
         if not groups:
             return top
         q = urllib.parse.quote
@@ -3429,12 +3853,28 @@ class Job:
         self.store.files[k] = e
         self.store.dirty += 1
 
+    def day_record(self, hits, day):
+        """Запись дня day (parent — одна из записей hits), если она одна; иначе None."""
+        ids = {r.id for r in hits if r.id}
+        kids = [r for r in self.cal.recs if r.id and r.get('parent') in ids and r.d0 and r.d0 <= day <= r.d1
+                and not r.get('cancelled')]
+        return kids[0] if len(kids) == 1 else None
+
     def orgeo_assign(self, n, recs, prog_days):
         """Дни события -> записи календаря; имена файлов <день>_<дата>.<расширение>."""
         dated = [r for r in recs if r.d0]
         start = dt.date.fromisoformat(prog_days[0]['date']) if prog_days else None
         days = sorted({e['day'] for e in self.store.files.values()
                        if e.get('orgeo') == n and e.get('path') and e.get('fmt') == 'orgeo-json'})
+        linked = {}
+        for r in dated:
+            if r.d0 == r.d1:
+                for u in self.urls(r, F_RES) + self.urls(r, F_SPLIT):
+                    m = re.search(r'orgeo\.ru/live/?#/%s/(\d+)' % n, u)
+                    if m:
+                        linked[int(m.group(1))] = r.d0.isoformat()
+        prog_days = orgeo_race_days(prog_days, {s: (self.store.files[ukey(ORGEO_ONLINE % (n, s))].get('updated') or [None])[0]
+                                                for s in days}, linked)
         past = {s for s in days if orgeo_past(self.store.files[ukey(ORGEO_ONLINE % (n, s))].get('updated'), start)}
         for s in days:
             jk = ukey(ORGEO_ONLINE % (n, s))
@@ -3459,6 +3899,9 @@ class Job:
             if hits:
                 span = min((r.d1 - r.d0).days for r in hits)
                 hits = [r for r in hits if (r.d1 - r.d0).days == span]
+                own = self.day_record(hits, date or d)
+                if own is not None:         # у общей записи есть запись этого дня — файл её (решение Triton 31.12.2026)
+                    hits, how = [own], how + ', запись дня'
             ids = sorted({r.id for r in hits})
             if not ids and s not in past:       # день прежнего старта без записи — не ошибка
                 Report.add(self.rep.manual, 'orgeo %d, день %d (%s): не понять, к какой записи (%s) — в '
@@ -3521,9 +3964,13 @@ class Job:
         for r in recs:
             if r.id:
                 by_id.setdefault(r.id, []).append(r)
+        parent_of = {r.id: r.get('parent') for r in self.cal.recs if r.id and r.get('parent')}
         for e in self.store.files.values():
             if e.get('fmt') == 'orgeo-json' and e.get('path') and e.get('rows'):
-                for rid in e.get('assigned') or []:
+                rids = list(e.get('assigned') or [])
+                # файл дня — у записи дня, а событие orgeo — у общей записи: Live есть у неё
+                rids += [parent_of[x] for x in rids if x in parent_of]
+                for rid in rids:
                     for r in by_id.get(rid, []):
                         ref = refs_of.get(id(r), {}).get(str(e['orgeo']))
                         if ref:                 # только события, на которые запись ссылается сейчас
@@ -3605,6 +4052,18 @@ class Job:
 
     # --- весь прогон
 
+    def fetch_mirrors(self):
+        """Копии из веб-архива — только для ссылок записей, которые сами не скачались."""
+        todo = []
+        for r in self.recs:
+            for u in (u for f in (F_RES, F_SPLIT) for u in self.urls(r, f)):
+                m = self.mirrors.get(ukey(u))
+                if m and not self.local_files(self.entry(u)):
+                    todo.append(m)
+        self.stages += bool(todo)
+        if todo:
+            self.fetch_files(todo, 'копии ссылок в веб-архиве')
+
     def run(self):
         self.reclassify()
         self.scan_manual()
@@ -3616,11 +4075,16 @@ class Job:
             for r in self.recs:
                 urls += self.reskeep_urls(r)
         self.fetch_files(urls, 'ссылки записей')
-        if {'osite', 'link', 'otime'} & set(self.sources):
+        if 'source' in self.sources:        # копии недоступных ссылок записей
+            self.fetch_mirrors()
+        if self.pages_stage:
             self.discover()
+        if 'source' in self.sources:
+            self.discover_sources()
         if 'orgeo' in self.sources:
             self.orgeo()
             self.orgeo_live()
+        self.to_days()
         for r in self.recs:
             self.apply(r)
         if 'otime' in self.sources:
@@ -3631,7 +4095,7 @@ class Job:
             for f in (F_RES, F_SPLIT):
                 for u in self.urls(r, f):
                     refs.setdefault(ukey(u), set()).add(r.id)
-            for u in self.reskeep_urls(r) + self.otime_urls(r):
+            for u in self.reskeep_urls(r) + self.otime_urls(r) + [u for u, _ in self.sources_of.get(id(r), [])]:
                 refs.setdefault(ukey(u), set()).add(r.id)
         for k, e in self.store.files.items():
             if k.startswith('manual:'):
@@ -3770,6 +4234,7 @@ def main(argv=None):
     ap.add_argument('--year', action='append', default=[], metavar='Y', help='старты года Y (YYYY или YYYY-YYYY)')
     ap.add_argument('--all', action='store_true', help='вся история')
     ap.add_argument('--id', action='append', metavar='ID', help='только эти записи')
+    ap.add_argument('--major', action='store_true', help='из них — только важные старты (как галочка «важные»)')
     ap.add_argument('--only', help='только эти источники: ' + ','.join(SOURCES))
     ap.add_argument('--skip', help='пропустить источники')
     ap.add_argument('-n', '--dry-run', action='store_true', help='не менять calendar-*.js')
@@ -3827,6 +4292,13 @@ def main(argv=None):
         'прошедшие старты с %s' % scope.since if scope.kind == 'fresh' else scope, ', '.join(sources),
         ' (dry-run)' if a.dry_run else '', ' (offline)' if a.offline else ''))
 
+    if a.major:
+        # sync_calendar.py кладёт starts.js рядом с копией календаря
+        try:
+            SC.MAJOR = SC.major_starts(os.path.join(src, 'starts.js'))
+        except OSError as ex:
+            ap.error('--major: нужен starts.js рядом с календарём (%s)' % ex)
+        print('Только важные старты (--major)')
     cal = SC.Calendar(src)
     for cfile in cal.files.values():
         if cfile.error:

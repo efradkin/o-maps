@@ -77,6 +77,7 @@ sync_results.py -n), а указатель records.json с -n не пересо�
     запускается без --year — полный проход по списку трансляций, и уверенные
     соответствия впишутся в записи любых лет); при --all — без ключей;
     с -v ему передаётся -v (без него — без построчного списка вписанных o_gps);
+  * с --major msk, malakhit и tracks не запускаются (см. --major);
   * fill_ski_tracks.py — --fresh N, --year или --all (без ключей у него —
     вся история, поэтому область передаётся всегда); с -v ему передаётся -v;
   * sync_results.py — --fresh N, --year или --all. Без ключей области
@@ -347,6 +348,13 @@ place: начальные п., д., ст., гор. удаляются во вс�
   --fresh [N]      старты за последние N дней (по умолчанию 14) и будущие.
   --year Y         старты года Y (YYYY или YYYY-YYYY; можно повторять).
   --all            вся история.
+  --major          только важные старты — как галочка «важные» календаря: major
+                   или russialoppet у записи либо major: true у её старта в
+                   js/starts.js; запись дня (parent) — по общей записи. Сочетается
+                   с --fresh, --year и --all. Только обновляются существующие
+                   записи: новые не создаются, остальные не меняются. Шаги msk,
+                   malakhit и tracks пропускаются (они не умеют отбирать
+                   записи). Ключ передаётся sync_results.py и fill_ogps.py.
   --only STEPS     выполнить только эти шаги (через запятую:
                    msk,malakhit,osite,orgeo,otime,reskeep,sportident,
                    endreg,names,results,ogps,tracks).
@@ -370,6 +378,7 @@ place: начальные п., д., ст., гор. удаляются во вс�
   python tools/sync_calendar.py --skip results     # без результатов и сплитов (быстрее)
   python tools/sync_calendar.py --year 2026 -n -v --out
   python tools/sync_calendar.py --year 2010-2019 --only osite -n
+  python tools/sync_calendar.py --all --major -n   # важные старты за все годы
   python tools/sync_calendar.py --all -n --out
 """
 import argparse
@@ -781,13 +790,43 @@ def short(v, n=90):
 
 # ------------------------------------------------------------------- область
 
+# --major: коды важных стартов из js/starts.js (None — ключа нет, обрабатываются все записи). Если задано,
+# Calendar помечает остальные записи frozen: Rec.set их не меняет, а новые записи не создаются.
+MAJOR = None
+MAJOR_SKIP_STEPS = ('msk', 'malakhit', 'tracks')     # внешние скрипты без отбора по записям
+
+
+def major_starts(path):
+    """Коды стартов с major: true из js/starts.js."""
+    with open(path, encoding='utf-8') as fh:
+        s = fh.read()
+    keys = list(re.finditer(r"""^    ['"]?(\w+)['"]?\s*:\s*\{""", s, re.M))
+    ends = [m.start() for m in keys[1:]] + [len(s)]
+    return {m.group(1) for m, e in zip(keys, ends) if re.search(r'^\s*major\s*:\s*true', s[m.end():e], re.M)}
+
+
+def is_major(rec, byid, majors):
+    """Важный старт — как галочка «важные» календаря (isMajor в js/utils.js); запись дня — и по общей."""
+    seen = set()
+    while rec is not None and id(rec) not in seen:
+        seen.add(id(rec))
+        if rec.get('major') is True or rec.get('russialoppet') or any(
+                isinstance(x, str) and x in majors for x in aslist(rec.get('start'))):
+            return True
+        rec = byid.get(rec.get('parent')) if rec.get('parent') else None
+    return False
+
+
 class Scope:
-    """Какие старты обрабатываются: kind = fresh | years | all."""
+    """Какие старты обрабатываются: kind = fresh | years | all; spans — даты важных стартов (--major)."""
+    spans = None
 
     def __init__(self, kind, since=None, years=None):
         self.kind, self.since, self.years = kind, since, sorted(years or [])
 
     def hits(self, d0, d1):
+        if self.spans is not None and not any(a <= d1 and d0 <= b for a, b in self.spans):
+            return False
         if self.kind == 'all':
             return True
         if self.kind == 'fresh':
@@ -813,6 +852,9 @@ class Scope:
         return []
 
     def __str__(self):
+        return self._name() + ('; только важные старты' if MAJOR is not None else '')
+
+    def _name(self):
         if self.kind == 'fresh':
             return 'старты с %s и будущие' % self.since
         if self.kind == 'years':
@@ -1095,6 +1137,8 @@ class CalFile:
 
 
 class Rec:
+    frozen = False               # запись вне --major: не меняется
+
     def __init__(self, cfile, span=None, flds=None):
         self.cf, self.span, self.flds = cfile, span, flds or []
         self.by, self.v = {}, {}
@@ -1136,6 +1180,8 @@ class Rec:
 
     def set(self, k, val, why):
         """Записать новое значение поля; -> True, если оно изменилось."""
+        if self.frozen:
+            return False
         val = normalize_place(val) if k == 'place' else val
         val = fix_links(val)
         old = self.get(k)
@@ -1360,7 +1406,7 @@ def https_orgeo(cal, scope, rep):
     """В уже записанных ссылках http://orgeo.ru -> https://orgeo.ru (записи в обрабатываемых
     датах; поля с «// !» и закомментированные строки не трогаются)."""
     for r in cal.recs:
-        if r.new or not r.d0 or not scope.hits(r.d0, r.d1) or r.locked('*'):
+        if r.new or r.frozen or not r.d0 or not scope.hits(r.d0, r.d1) or r.locked('*'):
             continue
         t = r.cf.text
         for f in r.flds:
@@ -1610,6 +1656,9 @@ class Calendar:
             self.ignored.add_text(f.text)
         self.ids = {r.id for r in self.recs if r.id} | self.ignored.ids   # id удалённых записей не занимаются
         byid = {r.id: r for r in self.recs if r.id}
+        if MAJOR is not None:
+            for r in self.recs:
+                r.frozen = not is_major(r, byid, MAJOR)
         for r in self.recs:            # запись календаря СПб — как в fill_ogps.load_records
             par = byid.get(r.get('parent')) if r.get('parent') else None
             reg = r.get('region') or (par.get('region') if par else None)
@@ -1641,6 +1690,9 @@ class Calendar:
         r.refresh_dates()
         r.spb, r.msk, r.smr = prefix == 'SPB', prefix == 'MSK', prefix == 'SMR'
         r.src.append(src)
+        if MAJOR is not None:       # --major: новые записи не создаются (важный ли старт, ещё не известно)
+            r.frozen = True
+            return r
         r.seq = len(cfile.new)
         cfile.new.append(r)
         self.recs.append(r)
@@ -3880,7 +3932,7 @@ def end_reg(cal, scope, fetcher, orgeo_by_ref, workers, rep):
     """endReg по страницам регистрации и сопоставленным событиям Orgeo."""
     tasks = []
     for r in cal.recs:
-        if not r.d0 or not scope.hits(r.d0, r.d1):
+        if not r.d0 or r.frozen or not scope.hits(r.d0, r.d1):
             continue
         links = []
         for u in aslist(r.get('reg')):
@@ -5374,7 +5426,7 @@ def step_sites(work, scope, steps, workers, verbose, starts_js):
         if f.error:
             rep.error('%s: файл не разобран: %s' % (f.name, f.error))
     print('\n== o-site / orgeo / reskeep / sportident / endReg (%s) ==' % scope)
-    in_scope = [r for r in cal.recs if r.d0 and scope.hits(r.d0, r.d1)]
+    in_scope = [r for r in cal.recs if r.d0 and not r.frozen and scope.hits(r.d0, r.d1)]
     print('Записей календаря: %d, в области: %d' % (len(cal.recs), len(in_scope)), file=sys.stderr)
 
     osite_events, orgeo_events, alias = {}, {}, {}
@@ -5618,6 +5670,8 @@ def main():
     ap.add_argument('--year', action='append', default=[], metavar='Y',
                     help='старты года Y (YYYY или YYYY-YYYY; можно несколько раз)')
     ap.add_argument('--all', action='store_true', help='вся история')
+    ap.add_argument('--major', action='store_true',
+                    help='только важные старты (как галочка «важные»): обновить записи, новых не создавать')
     ap.add_argument('--only', help='только эти шаги: ' + ','.join(STEPS))
     ap.add_argument('--skip', help='пропустить эти шаги')
     ap.add_argument('-n', '--dry-run', action='store_true', help='ничего не записывать в --src')
@@ -5656,8 +5710,21 @@ def main():
     if bad:
         ap.error('неизвестные шаги: %s (есть: %s)' % (', '.join(bad), ','.join(STEPS)))
     src = FB.resolve_src(a.src)
+    if a.major:
+        global MAJOR
+        try:
+            MAJOR = major_starts(os.path.join(src, 'starts.js'))
+        except OSError as ex:
+            ap.error('--major: нужен starts.js рядом с календарём (%s)' % ex)
+        off = [s for s in steps if s in MAJOR_SKIP_STEPS]
+        steps = [s for s in steps if s not in MAJOR_SKIP_STEPS]
+        if not steps:
+            ap.error('--major: шаги %s не умеют отбирать важные старты' % ', '.join(off))
+        scope.spans = sorted({(r.d0, r.d1) for r in Calendar(src).recs if r.d0 and not r.frozen})
     t0 = time.time()
     print('Область: %s; шаги: %s%s' % (scope, ', '.join(steps), ' (dry-run)' if a.dry_run else ''))
+    if a.major and off:
+        print('--major: пропущены шаги %s (не умеют отбирать важные старты)' % ', '.join(off))
 
     work = tempfile.mkdtemp(prefix='sync_calendar_')
     try:
@@ -5692,6 +5759,8 @@ def main():
             elif scope.kind == 'years' or a.fresh is not None:
                 cmd += scope.args()
             # без ключей области — его окно по умолчанию (45 дней), см. шапку
+            if a.major:
+                cmd += ['--major']
             if a.verbose:
                 cmd += ['-v']
             if a.dry_run:
@@ -5705,6 +5774,8 @@ def main():
                 cmd += ['--fresh', str((dt.date.today() - scope.since).days)]
             elif scope.kind == 'years' and len(scope.years) == 1:
                 cmd += ['--year', str(scope.years[0])]
+            if a.major:
+                cmd += ['--major']
             if a.verbose:
                 cmd += ['-v']                   # без -v — без списка вписанных записей
             run_external(cmd, 'GPS-трансляции (fill_ogps.py)')

@@ -179,23 +179,7 @@ def people(r, group_sex):
     return [(person(name, '', group_sex), name)]
 
 
-GROUP_WORDS = [(re.compile(r'\b(муж|юнош|мальч|юниоры|men\b|boys)', re.I), 'm'),
-               (re.compile(r'\b(жен|девуш|девоч|юниорк|women\b|girls)', re.I), 'f')]
-GROUP_CODE = re.compile(r'(?<![^\W_])Н?([МMЖWДHD])(?=$|[\s_\-,.(]|\d|[А-ЯA-Z](?![^\W_]))')
-
-
-def group_sex(name):
-    """Пол по названию группы: 'm', 'f' или '' (общая, не ясно)."""
-    found = {sex for rx, sex in GROUP_WORDS if rx.search(name)}
-    if re.search(r'(?<![^\W_])(МЖ|ЖМ|MW|WM|MX)', name):
-        return ''
-    if not found:
-        for m in GROUP_CODE.finditer(name):
-            c = m.group(1)
-            if c in 'HDД' and not re.match(r'\s?\d\d', name[m.end():]):     # H21, D21; а «D» — дистанция
-                continue
-            found.add('m' if c in 'МMH' else 'f')
-    return found.pop() if len(found) == 1 else ''
+group_sex = CR.group_sex         # пол по названию группы: 'm', 'f' или ''
 
 
 def group_age(name, relay):
@@ -234,7 +218,15 @@ def chosen_starts(doc):
     for (day, _), (n, _st, mx) in by.items():
         if mx:
             top[day] = max(top.get(day, 0), n)
-    for (day, _), (n, st, mx) in by.items():
+    # забеги «Мужчины» и «Женщины» и общий протокол той же даты (сплиты и результаты) — один старт
+    skip = set()
+    for day in {d for d, race in by if race is None}:
+        pair = [(day, race) for race in CR.SEX_RACE.values()]
+        if all(k in by for k in pair):
+            skip.update([(day, None)] if sum(by[k][0] for k in pair) > by[(day, None)][0] else pair)
+    for (day, race), (n, st, mx) in by.items():
+        if (day, race) in skip:
+            continue
         if mx:
             if n != top.get(day):
                 continue

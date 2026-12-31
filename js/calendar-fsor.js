@@ -25383,8 +25383,8 @@ let fsorEvents = [
             'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya.html?sportorg=1&s_splits=1',
             'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-Klassika-obshhij-start-10-yanvarya-kopiya.html?sportorg=1&s_splits=1'
         ],
-        starters: {'2026-01-05': 59, '2026-01-08': 76},
-        finishers: {'2026-01-05': 58, '2026-01-08': 70},
+        starters: {'2026-01-04 Rezultaty-04-yanvarya-Markirovannaya-trassa-kopiya_sportorg-1': 268, '2026-01-05': 260, '2026-01-06 Rezultaty-LG-kombinatsii-06-yanvarya-kopiya': 264, '2026-01-08': 282, '2026-01-09 Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya': 286},
+        finishers: {'2026-01-04 Rezultaty-04-yanvarya-Markirovannaya-trassa-kopiya_sportorg-1': 259, '2026-01-05': 255, '2026-01-06 Rezultaty-LG-kombinatsii-06-yanvarya-kopiya': 253, '2026-01-08': 268, '2026-01-09 Rezultaty-LG-long-obshhij-start-09-yanvarya-kopiya': 261},
         link: [
             'http://vs.o-perm.tilda.ws/',
             'https://t.me/KuzmolovoDragons/235'
@@ -25449,6 +25449,8 @@ let fsorEvents = [
             'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-19-yanvarya-LG-marafon-long-kopiya.html?s_splits=1',
             'https://o-perm.ru/admin/wp-content/uploads/2026/01/Rezultaty-19-yanvarya-LG-marafon-long-kopiya.html?sportorg=1&s_splits=1'
         ],
+        starters: {'2026-01-16 Rezultaty-16-yanvarya-LG-Sprint-kopiya': 422, '2026-01-17 rezultaty-17-yanvarya-kopiya': 470, '2026-01-19 Rezultaty-19-yanvarya-LG-marafon-long-kopiya': 408},
+        finishers: {'2026-01-16 Rezultaty-16-yanvarya-LG-Sprint-kopiya': 406, '2026-01-17 rezultaty-17-yanvarya-kopiya': 447, '2026-01-19 Rezultaty-19-yanvarya-LG-marafon-long-kopiya': 384},
         type: 'SKI',
         fmt: 'спринт, многодневная, лонг',
         coord: [58.071526, 56.375397],
@@ -25520,19 +25522,7 @@ let fsorEvents = [
         fmt: 'маркир, эстафета 3х, комбинация, лонг',
         coord: [56.11948, 93.444092],
         res: 'https://kfso.ru/novosti/25-god/chempionat-rossii-19-24.02.2026-(p.podgornyij,-krasnoyarskij-kraj)',
-        starters: {'2026-02-20': 60, '2026-02-22 день 4': 51, '2026-02-22 день 5': 53, '2026-02-23': 46},
-        finishers: {'2026-02-20': 58, '2026-02-22 день 4': 47, '2026-02-22 день 5': 46, '2026-02-23': 41},
         start: 'SKI_RUS',
-        o_gps: {
-            '20-М': 24262,
-            '20-Ж': 24270,
-            '21-М': 24263,
-            '21-Ж': 24271,
-            '22-М': 24264,
-            '22-Ж': 24272,
-            '23-М': 24265,
-            '23-Ж': 24273
-        },
         endReg: '2026-02-18 20:00'
     },
     {
@@ -25542,7 +25532,9 @@ let fsorEvents = [
         name: 'Чемпионат России, маркированная трасса',
         type: 'SKI',
         fmt: 'маркированная трасса',
-        res: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf',
+        res: ['https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/20260220-res.pdf'],
+        starters: 60,
+        finishers: 58,
         photo: 'https://alexey-cos.ru/disk/orient-h3bd31',
         video: [
             'https://t.me/lamporient/9112',
@@ -25555,7 +25547,11 @@ let fsorEvents = [
                 W: ['Алина Жилина (Хабаровский край)', 'Алена Трапезникова (Хабаровский край)', 'Мария Кечкина (Пермский край)']
             }
         ],
-        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' }
+        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' },
+        o_gps: {
+            'М': 24262,
+            'Ж': 24270
+        }
     },
     {
         id: 'MAJOR_20260221_1',
@@ -25565,7 +25561,9 @@ let fsorEvents = [
         link: 'https://t.me/ksyushaorient/4876',
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел.',
-        res: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf',
+        res: ['https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/20260221-res.pdf'],
+        starters: 49,
+        finishers: 49,
         photo: 'https://alexey-cos.ru/disk/orient-2-kkz9ss',
         video: [
             'https://t.me/lamporient/9117',
@@ -25587,7 +25585,11 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' }
+        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' },
+        o_gps: {
+            'М': 24263,
+            'Ж': 24271
+        }
     },
     {
         id: 'MAJOR_20260222_1',
@@ -25596,7 +25598,9 @@ let fsorEvents = [
         name: 'Чемпионат России, комбинация',
         type: 'SKI',
         fmt: 'комбинация',
-        res: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf',
+        res: ['https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/20260222-res-summa.pdf'],
+        starters: {'2026-02-22 день 4': 51, '2026-02-22 день 5': 53},
+        finishers: {'2026-02-22 день 4': 47, '2026-02-22 день 5': 46},
         video: [
             'https://t.me/lamporient/9133',
             'https://vkvideo.ru/video-229568771_456239040'
@@ -25608,7 +25612,11 @@ let fsorEvents = [
                 W: ['Алена Трапезникова (Хабаровский край)', 'Алина Жилина (Хабаровский край)', 'Мария Кечкина (Пермский край)']
             }
         ],
-        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' }
+        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' },
+        o_gps: {
+            'М': 24264,
+            'Ж': 24272
+        }
     },
     {
         id: 'MAJOR_20260223_1',
@@ -25618,6 +25626,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг',
         res: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf',
+        starters: 46,
+        finishers: 41,
         photo: 'https://alexey-cos.ru/disk/orient-4-5x3qnj',
         video: 'https://t.me/lamporient/9136',
         start: 'SKI_RUS',
@@ -25627,7 +25637,11 @@ let fsorEvents = [
                 W: ['Алена Трапезникова (Хабаровский край)', 'Мария Воробьева (Хабаровский край)', 'Мария Кечкина (Пермский край)']
             }
         ],
-        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' }
+        source: { url: 'https://kfso.ru/docs/25/CR%202026%20Podgornyi/oficzialnyie-protokolyi-rezultatov-(2).pdf', name: 'kfso.ru, протокол' },
+        o_gps: {
+            'М': 24265,
+            'Ж': 24273
+        }
     },
     {
         id: 'MAJOR_20260302_1',
@@ -25663,23 +25677,11 @@ let fsorEvents = [
         coord: [61.656281, 50.782066],
         link: ['https://progoroduhta.ru/novosti-regiona/88367'],
         res: 'https://orgeo.ru/live/#/chr2026sykt',
-        starters: {'2026-03-16': 70, '2026-03-18': 67, '2026-03-20': 61},
-        finishers: {'2026-03-16': 66, '2026-03-18': 66, '2026-03-20': 58},
         photo: [
             'https://vk.com/album-50849337_309262967',
             'https://vk.com/album-58194307_309258716'
         ],
         start: 'SKI_RUS',
-        o_gps: {
-            '16-М': 24406,
-            '16-Ж': 24407,
-            '17-М': 24422,
-            '17-Ж': 24423,
-            '18-М': 24431,
-            '18-Ж': 24432,
-            '20-М': 24442,
-            '20-Ж': 24443
-        },
         endReg: '2026-03-13 23:55'
     },
     {
@@ -25690,6 +25692,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         res: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        starters: 70,
+        finishers: 66,
         photo: 'https://vk.com/album-235308334_308891278',
         start: 'SKI_RUS',
         prizers: [
@@ -25698,7 +25702,11 @@ let fsorEvents = [
                 W: ['Мария Кечкина (Пермский край)', 'Алина Жилина (Хабаровский край)', 'Екатерина Степанова (Нижегородская обл.)']
             }
         ],
-        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf'
+        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        o_gps: {
+            'М': 24406,
+            'Ж': 24407
+        }
     },
     {
         id: 'MAJOR_20260317_1',
@@ -25708,6 +25716,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        starters: 61,
+        finishers: 60,
         start: 'SKI_RUS',
         prizers: [
             {
@@ -25723,7 +25733,11 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf'
+        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        o_gps: {
+            'М': 24422,
+            'Ж': 24423
+        }
     },
     {
         id: 'MAJOR_20260318_1',
@@ -25733,6 +25747,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'спринт',
         res: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        starters: 67,
+        finishers: 66,
         start: 'SKI_RUS',
         prizers: [
             {
@@ -25740,7 +25756,11 @@ let fsorEvents = [
                 W: ['Мария Кечкина (Пермский край)', 'Алена Трапезникова (Хабаровский край)', 'Лариса Купрацевич (Хабаровский край)']
             }
         ],
-        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf'
+        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        o_gps: {
+            'М': 24431,
+            'Ж': 24432
+        }
     },
     {
         id: 'MAJOR_20260320_1',
@@ -25750,6 +25770,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'марафон',
         res: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        starters: 61,
+        finishers: 58,
         video: 'https://t.me/lamporient/9320',
         start: 'SKI_RUS',
         prizers: [
@@ -25758,7 +25780,11 @@ let fsorEvents = [
                 W: ['Мария Кечкина (Пермский край)', 'Татьяна Оборина (Пермский край)', 'Алина Жилина (Хабаровский край)']
             }
         ],
-        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf'
+        source: 'https://orgeo.ru/files/event/file/49143_5cd830b65b.pdf',
+        o_gps: {
+            'М': 24442,
+            'Ж': 24443
+        }
     },
     {
         id: 'MAJOR_20260423_1',
@@ -25778,8 +25804,8 @@ let fsorEvents = [
         ],
         start: 'RUS_CUP',
         endReg: '2026-04-20 20:00',
-        starters: {'2026-04-23': 80, '2026-04-24': 80},
-        finishers: {'2026-04-23': 74, '2026-04-24': 78}
+        starters: {'2026-04-24': 80, '2026-04-25': 80, '2026-04-26': 137},
+        finishers: {'2026-04-24': 74, '2026-04-25': 78, '2026-04-26': 133}
     },
     {
         id: 'MAJOR_20260430_1',
@@ -25830,10 +25856,6 @@ let fsorEvents = [
             'https://rutube.ru/video/fb83151c4d7fcbbc9da888bf7e48e564/'
         ],
         start: 'RUS',
-        o_gps: {
-            '13': 25093,
-            '14': 25097
-        },
         endReg: '2026-05-07 16:00',
         publish: 'https://t.me/thebestmapmaker/560',
         map: 'irkutsk_akademicheskaya_2026_05_12'
@@ -25861,7 +25883,8 @@ let fsorEvents = [
                 W: ['Вероника Калинина (Владимирская обл.)', 'Анастасия Григорьева (Владимирская обл.)', 'Елизавета Макаренко (Смоленская обл.)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/51213/4'
+        source: 'https://orgeo.ru/live/#/51213/4',
+        o_gps: 25093
     },
     {
         id: 'MAJOR_20260514_1',
@@ -25883,7 +25906,8 @@ let fsorEvents = [
                 W: ['Елизавета Макаренко (Смоленская обл.)', 'Вероника Калинина (Владимирская обл.)', 'Анастасия Григорьева (Владимирская обл.)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/51213/6'
+        source: 'https://orgeo.ru/live/#/51213/6',
+        o_gps: 25097
     },
     {
         id: 'MAJOR_20260516_1',
@@ -25962,10 +25986,13 @@ let fsorEvents = [
         endDate: '2026-05-31',
         place: 'Челябинск',
         orgeo: 51003,
+        orgeo_live: true,
         name: 'Кубок России, лично-командные',
         fmt: 'эстафета 2х, эстафета 3х, эстафета 4х',
         coord: [55.160381, 61.361809],
         res: 'https://orgeo.ru/live/#/51003',
+        starters: {'2026-05-29': 53, '2026-05-30': 50},
+        finishers: {'2026-05-29': 51, '2026-05-30': 50},
         photo: [
             'https://vk.com/album-213844385_311187203',
             'https://vk.com/album-213844385_311195465'
@@ -26006,18 +26033,14 @@ let fsorEvents = [
         coord: [56.329918, 44.009193],
         link: ['https://progorod33.ru/news/131062', 'https://radio1.ru/news/podmoskove/podmoskovnii-sportsmen-vzyal-medali-chempionata-rossii-po-sportivnomu-orientirovaniyu/', 'https://t.me/pahat_nelzya_otdyhat/417'],
         res: 'https://fsono.ru/sorevnovaniya/result-main-module/rezultaty-2026/ChR_N_Novgorod_25-29_06_2026_velo.rar',
-        starters: {'2026-06-25': 184, '2026-06-26': 192},
-        finishers: {'2026-06-25': 168, '2026-06-26': 176},
+        starters: 184,
+        finishers: 168,
         photo: [
             'https://vk.com/album-365697_310219746',
             'https://vk.com/album-169497358_311411043'
         ],
         video: 'https://rutube.ru/video/a3111f6f27d7fa51aea728b78228cadd/',
         start: 'MTBO_RUS',
-        o_gps: {
-            '27-М': 25488,
-            '27-Ж': 25489
-        },
         endReg: '2026-06-22 23:55'
     },
     {
@@ -26031,6 +26054,8 @@ let fsorEvents = [
             'https://fsono.ru/sorevnovaniya/result-main-module/rezultaty-2026/ChR_N_Novgorod_25-29_06_2026_velo.rar',
             'https://orgeo.ru/live/#/51805/2'
         ],
+        starters: 192,
+        finishers: 176,
         orgeo_live: 51805,
         photo: [
             'https://vk.com/album-365697_310269384',
@@ -26043,7 +26068,11 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Алёна Аксёнова (Санкт-Петербург)', 'Анна Сазонова (Санкт-Петербург)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/51805/2'
+        source: 'https://orgeo.ru/live/#/51805/2',
+        o_gps: {
+            'М': 25488,
+            'Ж': 25489
+        }
     },
     {
         id: 'MAJOR_20260628_1',
@@ -26056,6 +26085,9 @@ let fsorEvents = [
             'https://fsono.ru/sorevnovaniya/result-main-module/rezultaty-2026/ChR_N_Novgorod_25-29_06_2026_velo.rar',
             'https://orgeo.ru/live/#/51805/3'
         ],
+        starters: 228,
+        finishers: 204,
+        orgeo_live: 51805,
         photo: [
             'https://vk.com/album-365697_310269418',
             'https://vk.com/album-169497358_311422138'
@@ -26148,6 +26180,7 @@ let fsorEvents = [
         endDate: '2026-09-07',
         place: 'Московская обл, Химки',
         orgeo: 53679,
+        orgeo_live: true,
         region: 'MSK',
         name: 'Чемпионат России, лично-командные',
         type: 'VELO',
@@ -26157,9 +26190,6 @@ let fsorEvents = [
         bulletin: 'https://сшгорелова.рф/wp-content/uploads/2026/09/Чемпионат-России-Вело-2026-Химки-33.pdf',
         res: [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/Отчет-ЧР-вело-Химки-публикация.pdf',
-            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/20260903_long_res.pdf',
-            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/20260904_os_res.pdf',
-            'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/Отчет-ЧР-вело-Химки-публикация.pdf',
             'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/Отчет-ВСС-вело-Химки-публикация.pdf',
             'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/Протокол-результатов-ВК-эстафета-3-человека.pdf',
             'https://xn--80adci4aqcng4e.xn--p1ai/wp-content/uploads/2026/09/202609_sprint_res.pdf',
@@ -26168,18 +26198,6 @@ let fsorEvents = [
         ],
         photo: 'https://photo.o-stuff.net/gallery/oja4teoPnsLvapqyDAzz8lla',
         start: 'MTBO_RUS',
-        o_gps: {
-            '03-М': 25866,
-            '03-Ж': 25867,
-            '04-М': 25868,
-            '04-Ж': 25869,
-            '05-М-1,3': 25870,
-            '05-Ж-1,3': 25871,
-            '05-М-2': 25885,
-            '05-Ж-2': 25886,
-            '06-М': 25872,
-            '06-Ж': 25874
-        },
         endReg: '2026-08-31 23:55'
     },
     {
@@ -26189,12 +26207,9 @@ let fsorEvents = [
         name: 'Чемпионат России, лонг',
         type: 'VELO',
         fmt: 'лонг',
-        res: [
-            'https://сшгорелова.рф/wp-content/uploads/2026/09/20260903_long_res.pdf',
-            'https://orgeo.ru/live/#/53679/2'
-        ],
-        starters: 158,
-        finishers: 142,
+        res: ['https://сшгорелова.рф/wp-content/uploads/2026/09/20260903_long_res.pdf', 'https://orgeo.ru/live/#/53679/2'],
+        starters: 164,
+        finishers: 148,
         orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/hWY2UxL1Cu6XRn4PM_v3jugZ',
         video: [
@@ -26208,7 +26223,11 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Варвара Хмелевская (Москва)', 'Алёна Аксёнова (Санкт-Петербург)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/53679/2'
+        source: 'https://orgeo.ru/live/#/53679/2',
+        o_gps: {
+            'М': 25866,
+            'Ж': 25867
+        }
     },
     {
         id: 'MAJOR_20260904_1',
@@ -26217,12 +26236,9 @@ let fsorEvents = [
         name: 'Чемпионат России, общий старт',
         type: 'VELO',
         fmt: 'общий старт',
-        res: [
-            'https://сшгорелова.рф/wp-content/uploads/2026/09/20260904_os_res.pdf',
-            'https://orgeo.ru/live/#/53679/3'
-        ],
-        starters: 167,
-        finishers: 155,
+        res: ['https://сшгорелова.рф/wp-content/uploads/2026/09/20260904_os_res.pdf', 'https://orgeo.ru/live/#/53679/3'],
+        starters: 171,
+        finishers: 161,
         orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/bivZAvgLIeVe-8GuM67lJB0c',
         video: [
@@ -26237,7 +26253,11 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Татьяна Губернаторова (Владимирская обл.)', 'Дарья Медведева (Москва)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/53679/3'
+        source: 'https://orgeo.ru/live/#/53679/3',
+        o_gps: {
+            'М': 25868,
+            'Ж': 25869
+        }
     },
     {
         id: 'MAJOR_20260905_1',
@@ -26250,6 +26270,9 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/Протокол-результатов-ВК-эстафета-3-человека.pdf',
             'https://orgeo.ru/live/#/53679/4'
         ],
+        starters: 168,
+        finishers: 159,
+        orgeo_live: 53679,
         video: [
             'https://vkvideo.ru/video-167450949_456239111',
             'https://vkvideo.ru/video-167450949_456239115'
@@ -26269,7 +26292,13 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: 'https://orgeo.ru/live/#/53679/4'
+        source: 'https://orgeo.ru/live/#/53679/4',
+        o_gps: {
+            'М-1,3': 25870,
+            'Ж-1,3': 25871,
+            'М-2': 25885,
+            'Ж-2': 25886
+        }
     },
     {
         id: 'MAJOR_20260906_1',
@@ -26282,8 +26311,8 @@ let fsorEvents = [
             'https://сшгорелова.рф/wp-content/uploads/2026/09/202609_sprint_res.pdf',
             'https://orgeo.ru/live/#/53679/5'
         ],
-        starters: 174,
-        finishers: 167,
+        starters: 181,
+        finishers: 174,
         orgeo_live: 53679,
         photo: 'https://photo.o-stuff.net/gallery/OZaUWHNMkMACC0kDPX2m4rdL',
         video: [
@@ -26297,7 +26326,11 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Дарья Медведева (Москва)', 'Анастасия Большова (Московская обл.)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/53679/5'
+        source: 'https://orgeo.ru/live/#/53679/5',
+        o_gps: {
+            'М': 25872,
+            'Ж': 25874
+        }
     },
     {
         id: 'MAJOR_20260903_2',
@@ -26352,8 +26385,8 @@ let fsorEvents = [
         start: 'RUS_CUP',
         endReg: '2026-09-14 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/54315_86453e5dd3.pdf',
-        starters: {'2026-09-18': 92, '2026-09-19': 90, '2026-09-20': 102},
-        finishers: {'2026-09-18': 86, '2026-09-19': 81, '2026-09-20': 88}
+        starters: {'2026-09-16': 85, '2026-09-18': 92, '2026-09-19': 90, '2026-09-20': 102},
+        finishers: {'2026-09-16': 77, '2026-09-18': 86, '2026-09-19': 81, '2026-09-20': 88}
     },
     {
         id: 'MAJOR_20260922_1',
@@ -26361,6 +26394,7 @@ let fsorEvents = [
         endDate: '2026-09-28',
         place: 'Якшур-Бодья, Удмуртия',
         orgeo: 51024,
+        orgeo_live: true,
         name: 'Чемпионат России, лично-командные',
         fmt: 'классика, лонг, многодневный, эстафета 3х',
         link: ['https://informpskov.ru/news/519173.html', 'https://ms.r52.ru/2026/09/30/чемпионат-россии-по-спортивному-орие-18/', 'https://t.me/kuleshow1/368', 'https://t.me/kustolaz/286', 'https://t.me/kustolaz/289'],
@@ -26371,16 +26405,6 @@ let fsorEvents = [
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
         coord: [57.18611, 53.16111],
-        o_gps: {
-            '23-М': 26027,
-            '23-Ж': 26028,
-            '24-М': 26024,
-            '24-Ж': 26025,
-            '26-М': 26032,
-            '26-Ж': 26033,
-            '27-М': 26035,
-            '27-Ж': 26036
-        },
         start: 'RUS',
         endReg: '2026-09-18 20:00'
     },
@@ -26397,6 +26421,8 @@ let fsorEvents = [
             'https://orgeo.ru/live/#/51024/2'
         ],
         split: 'https://udmfso.ru/files/2026/ChRus/20260923_протокол_результатов.html?s_splits=1',
+        starters: 108,
+        finishers: 106,
         video: 'https://t.me/lamporient/10711',
         start: 'RUS',
         prizers: [
@@ -26405,7 +26431,11 @@ let fsorEvents = [
                 W: ['Вероника Калинина (Владимирская обл.)', 'Юлия Новикова (Новгородская обл.)', 'Татьяна Рябкина (Новгородская обл.)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/51024/2'
+        source: 'https://orgeo.ru/live/#/51024/2',
+        o_gps: {
+            'М': 26027,
+            'Ж': 26028
+        }
     },
     {
         id: 'MAJOR_20260924_2',
@@ -26420,6 +26450,8 @@ let fsorEvents = [
             'https://orgeo.ru/live/#/51024/3'
         ],
         split: 'https://udmfso.ru/files/2026/ChRus/20260924_протокол_результатов.html?s_splits=1',
+        starters: 107,
+        finishers: 86,
         video: 'https://t.me/lamporient/10728',
         start: 'RUS',
         maps: [
@@ -26435,7 +26467,11 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: 'https://orgeo.ru/live/#/51024/3'
+        source: 'https://orgeo.ru/live/#/51024/3',
+        o_gps: {
+            'М': 26024,
+            'Ж': 26025
+        }
     },
     {
         id: 'MAJOR_20260926_1',
@@ -26450,6 +26486,8 @@ let fsorEvents = [
             'https://orgeo.ru/live/#/51024/4'
         ],
         split: 'https://udmfso.ru/files/2026/ChRus/20260926_протокол_результатов.html?s_splits=1',
+        starters: 110,
+        finishers: 103,
         video: [
             'https://t.me/lamporient/10744',
             'https://www.youtube.com/watch?v=E-e7hmibMxk',
@@ -26462,7 +26500,11 @@ let fsorEvents = [
                 W: ['Вероника Калинина (Владимирская обл.)', 'Ксения Бесхмельнова (Нижегородская обл.)', 'Юлия Новикова (Новгородская обл.)']
             }
         ],
-        source: 'https://orgeo.ru/live/#/51024/4'
+        source: 'https://orgeo.ru/live/#/51024/4',
+        o_gps: {
+            'М': 26032,
+            'Ж': 26033
+        }
     },
     {
         id: 'MAJOR_20260927_1',
@@ -26473,12 +26515,15 @@ let fsorEvents = [
             'https://t.me/we_love_orienteering/1457',
             'https://t.me/nemapredaje/2134'
         ],
+        orgeo_live: 51024,
         fmt: 'эстафета 3х',
         res: [
             'https://udmfso.ru/files/2026/ChRus/20260927_протокол_результатов.html',
             'https://orgeo.ru/live/#/51024/5'
         ],
         split: 'https://udmfso.ru/files/2026/ChRus/20260927_протокол_результатов.html?s_splits=1',
+        starters: 94,
+        finishers: 91,
         video: [
             'https://t.me/lamporient/10758',
             'https://t.me/lamporient/10785'
@@ -26498,7 +26543,11 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: 'https://orgeo.ru/live/#/51024/5'
+        source: 'https://orgeo.ru/live/#/51024/5',
+        o_gps: {
+            'М': 26035,
+            'Ж': 26036
+        }
     },
     {
         id: 'MAJOR_20261001_1',
@@ -26545,8 +26594,8 @@ let fsorEvents = [
         start: ['RUS_2026','RUS'],
         endReg: '2026-10-26 20:00',
         bulletin: 'https://www.fso-sk.ru/content/files/01_07112026_Info_Stav_26.pdf',
-        starters: {'2026-11-01 день 2': 561, '2026-11-01 день 3': 550, '2026-11-02': 533, '2026-11-03': 435},
-        finishers: {'2026-11-01 день 2': 530, '2026-11-01 день 3': 493, '2026-11-02': 506, '2026-11-03': 359},
+        starters: {'2026-11-02': 561, '2026-11-03': 550, '2026-11-04': 533, '2026-11-06': 435},
+        finishers: {'2026-11-02': 530, '2026-11-03': 493, '2026-11-04': 506, '2026-11-06': 359},
         prizers: [
             {
                 date: '2026-11-02',
@@ -26590,8 +26639,8 @@ let fsorEvents = [
         orgeo: 'seminsky2026',
         endReg: '2026-12-07 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
-        starters: {'2026-12-11': 91, '2026-12-12': 91},
-        finishers: {'2026-12-11': 83, '2026-12-12': 85},
+        starters: {'2026-12-10 день 1': 158, '2026-12-11': 110, '2026-12-12': 112, '2026-12-14': 91},
+        finishers: {'2026-12-10 день 1': 147, '2026-12-11': 99, '2026-12-12': 87, '2026-12-14': 83},
         orgeo_live: true,
         type: 'SKI',
         fmt: 'эстафета 2х, классика, марафон',
@@ -26609,6 +26658,8 @@ let fsorEvents = [
         orgeo: 'seminsky2026',
         endReg: '2026-12-07 23:55',
         bulletin: 'https://orgeo.ru/files/event/file/56379_8c20dcc008.pdf',
+        starters: {'2026-12-17 день 5': 88, '2026-12-18': 243, '2026-12-19': 92},
+        finishers: {'2026-12-17 день 5': 82, '2026-12-18': 234, '2026-12-19': 85},
         publish: 'https://t.me/thebestmapmaker/730',
         orgeo_live: true,
         type: 'SKI',
