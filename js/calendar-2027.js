@@ -8,7 +8,8 @@ let events2027 = [
         coord: [59.966652, 30.635902],
         o_site: '270103_bn',
         orgeo: 'koltushi_classic_2027',
-        endReg: '2027-01-02 20:00'
+        endReg: '2027-01-02 20:00',
+        bulletin: 'https://o-site.spb.ru/_races/270103_bn/270103_info.pdf'
     },
     {
         id: 'SPB_20270105_1',

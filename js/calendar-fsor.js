@@ -19197,7 +19197,7 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
     },
     {
         id: 'MAJOR_20220327_1',
@@ -19216,7 +19216,7 @@ let fsorEvents = [
                 W: ['Татьяна Оборина (Пермский край)', 'Марина Вяткина (Красноярский край)', 'Мария Кечкина (Пермский край)']
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
     },
     {
         id: 'MAJOR_20220407_1',
@@ -19320,7 +19320,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.ru/wp-content/uploads/2022/05/ЧР-кросс-спринт.pdf',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
         ]
     },
     {
@@ -19469,7 +19469,7 @@ let fsorEvents = [
             }
         ],
         source: [
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' },
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' },
             { url: 'https://rufso.ru/wp-content/uploads/2022/06/ЧР-Велокросс-эстафета-2-чел.pdf', for: 'M' },
             { url: 'https://rufso.ru/wp-content/uploads/2022/06/ЧР-велокросс-лонг.pdf', name: '04.06, rufso.ru', for: 'W' }
         ]
@@ -19497,7 +19497,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.ru/wp-content/uploads/2022/06/ЧР-велокросс-лонг.pdf',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
         ]
     },
     {
@@ -19522,7 +19522,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.ru/wp-content/uploads/2022/06/ЧР-Велокросс-спринт.pdf',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
         ]
     },
     {
@@ -19763,7 +19763,7 @@ let fsorEvents = [
         ],
         source: [
             'https://o-site.spb.ru/_races/220912/split1.htm',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
         ]
     },
     {
@@ -19783,7 +19783,7 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Ольга Шипилова-Виноградова (Владимирская обл.)', 'Дарья Севбо (Москва)']
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
     },
     {
         id: 'SPB_20220910_2',
@@ -19803,7 +19803,7 @@ let fsorEvents = [
         ],
         source: [
             { url: 'https://o-site.spb.ru/_races/220912/split2.htm', for: 'M' },
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' },
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' },
             { url: 'https://o-site.spb.ru/_races/220912/split1.htm', for: 'W' }
         ]
     },
@@ -19832,7 +19832,7 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
     },
     {
         id: 'SPB_20220911_3',
@@ -19857,7 +19857,7 @@ let fsorEvents = [
             }
         ],
         source: [
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' },
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' },
             'https://o-site.spb.ru/_races/220912/res3.htm'
         ]
     },
@@ -19878,7 +19878,7 @@ let fsorEvents = [
                 W: ['Светлана Фолифорова (Владимирская обл.)', 'Татьяна Губернаторова (Московская обл.)', 'Дарья Севбо (Москва)']
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
     },
     {
         id: 'MAJOR_20220922_1',
@@ -19980,7 +19980,7 @@ let fsorEvents = [
                 W: ['Наталья Ефимова (Московская обл.)', 'Анна Державина (Воронежская обл.)', 'Татьяна Рябкина (Новгородская обл.)']
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=15', name: 'Отчёт ФСОР за 2022 год, стр. 15' }
     },
     {
         id: 'MAJOR_20220924_1',
@@ -19998,7 +19998,7 @@ let fsorEvents = [
                 W: ['Галина Виноградова (Алтайский край)', 'Светлана Миронова (Нижегородская обл.)', 'Татьяна Рябкина (Новгородская обл.)']
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=15', name: 'Отчёт ФСОР за 2022 год, стр. 15' }
     },
     {
         id: 'MAJOR_20220925_1',
@@ -20019,7 +20019,7 @@ let fsorEvents = [
                 ]
             }
         ],
-        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14' }
+        source: { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=15', name: 'Отчёт ФСОР за 2022 год, стр. 15' }
     },
     {
         id: 'MAJOR_20220929_1',
@@ -20117,8 +20117,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.ru/wp-content/uploads/2022/11/ЧР-Кросс-классика.pdf',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14', for: 'M' },
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13', for: 'W' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=15', name: 'Отчёт ФСОР за 2022 год, стр. 15' }
         ]
     },
     {
@@ -20138,8 +20137,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.ru/wp-content/uploads/2022/11/ЧР-Кросс-лонг-общий-старт.pdf',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14', for: 'M' },
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13', for: 'W' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=15', name: 'Отчёт ФСОР за 2022 год, стр. 15' }
         ]
     },
     {
@@ -20187,8 +20185,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.ru/wp-content/uploads/2022/11/ЧР-Кросс-марафон.pdf',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=14', name: 'Отчёт ФСОР за 2022 год, стр. 14', for: 'M' },
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=13', name: 'Отчёт ФСОР за 2022 год, стр. 13', for: 'W' }
+            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=16', name: 'Отчёт ФСОР за 2022 год, стр. 16' }
         ]
     },
     {
@@ -20265,30 +20262,17 @@ let fsorEvents = [
         endDate: '2022-12-20',
         place: 'Югорск, ХМАО',
         name: 'Чемпионат России',
-        info: 'Личные соревнования. Группы: МЖ-Элита. Сводного протокола многодневной гонки и результатов эстафеты 19.12 на orgeo нет. Многодневная, первый день (17.12) — М: Сергей Горланов (Хабаровский край) - 1, Александр Павленко (Пермский край) - 2, Николай Таран (Хабаровский край) - 3; Ж: Александра Русакова (Респ. Карелия) - 1, Татьяна Оборина (Пермский край) - 2, Алена Трапезникова (Хабаровский край) - 3. Многодневная, второй день (18.12) — М: Степан Малиновский (Вологодская обл.) - 1, Эдуард Хренников (Пермский край) - 2, Артем Дорма (Челябинская обл.) - 3; Ж: Мария Кечкина (Пермский край) - 1, Александра Русакова (Респ. Карелия) - 2, Татьяна Оборина (Пермский край) - 3.',
+        info: 'Личные соревнования. Группы: МЖ-Элита.',
         type: 'SKI',
-        fmt: 'лонг, общий старт, классика, многодневная, эстафета 2х',
+        fmt: 'лонг, общий старт, классика, многодневная, лонг, эстафета 2х',
         coord: [61.319016, 63.275417],
-        res: 'https://rufso.orgeo.ru/event/results/24366',
+        res: ['https://rufso.orgeo.ru/event/results/24366', 'https://ugramegasport.ru/wp-content/uploads/2022/11/Otchet-CHR-1.pdf'],
         starters: 292,
         finishers: 265,
         start: 'SKI_RUS',
         orgeo: 24366,
         orgeo_live: true,
-        endReg: '2022-12-07 00:00',
-        prizers: [
-            {
-                date: '2022-12-18',
-                fmt: 'многодневная',
-                M: ['Степан Малиновский (Вологодская обл.)', 'Эдуард Хренников (Пермский край)', 'Николай Таран (Хабаровский край)'],
-                W: ['Мария Кечкина (Пермский край)', 'Александра Русакова (Респ. Карелия)', 'Татьяна Оборина (Пермский край)'],
-                note: 'Места посчитаны по сумме времени двух дней, сводного протокола нет.'
-            }
-        ],
-        source: [
-            { url: 'https://orgeo.ru/result/view/24366/s/3', name: 'orgeo, протокол 17 декабря' },
-            { url: 'https://orgeo.ru/result/view/24366/s/5', name: 'orgeo, протокол 18 декабря' }
-        ]
+        endReg: '2022-12-07 00:00'
     },
     {
         id: 'MAJOR_20221214_1',
@@ -20307,7 +20291,7 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.orgeo.ru/result/view/24366/s/1',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+            { url: 'https://ugramegasport.ru/wp-content/uploads/2022/11/Otchet-CHR-1.pdf#page=3', name: 'Отчёт организаторов, стр. 3–4' }
         ]
     },
     {
@@ -20327,7 +20311,77 @@ let fsorEvents = [
         ],
         source: [
             'https://rufso.orgeo.ru/result/view/24366/s/2',
-            { url: 'https://rufso.ru/wp-content/uploads/2023/11/1-146_ОТЧЁТ-2022_all.pdf#page=12', name: 'Отчёт ФСОР за 2022 год, стр. 12' }
+            { url: 'https://ugramegasport.ru/wp-content/uploads/2022/11/Otchet-CHR-1.pdf#page=5', name: 'Отчёт организаторов, стр. 5–6' }
+        ]
+    },
+    {
+        id: 'MAJOR_20221217_1',
+        parent: 'MAJOR_20221213_1',
+        date: '2022-12-17',
+        name: 'Чемпионат России, многодневная',
+        type: 'SKI',
+        fmt: 'многодневная',
+        split: 'https://rufso.orgeo.ru/result/view/24366/s/3',
+        start: 'SKI_RUS',
+        prizers: [
+            {
+                M: ['Сергей Горланов (Хабаровский край)', 'Александр Павленко (Пермский край)', 'Степан Малиновский (Вологодская обл.)'],
+                W: ['Александра Русакова (Респ. Карелия)', 'Алена Трапезникова (Хабаровский край)', 'Татьяна Оборина (Пермский край)'],
+                note: 'Места по сумме классики 15 декабря и финала 17 декабря. В сводке отчёта (стр. 42) указаны места только за финал.'
+            }
+        ],
+        source: [
+            { url: 'https://ugramegasport.ru/wp-content/uploads/2022/11/Otchet-CHR-1.pdf#page=7', name: 'Отчёт организаторов, стр. 7–8' },
+            { url: 'https://t.me/lamporient/1156', name: '«Ламповое ориентирование», мужчины' },
+            { url: 'https://t.me/lamporient/1155', name: '«Ламповое ориентирование», женщины' }
+        ]
+    },
+    {
+        id: 'MAJOR_20221218_1',
+        parent: 'MAJOR_20221213_1',
+        date: '2022-12-18',
+        name: 'Чемпионат России, лонг',
+        type: 'SKI',
+        fmt: 'лонг',
+        split: 'https://rufso.orgeo.ru/result/view/24366/s/5',
+        start: 'SKI_RUS',
+        prizers: [
+            {
+                M: ['Степан Малиновский (Вологодская обл.)', 'Эдуард Хренников (Пермский край)', 'Артемий Дорма (Челябинская обл.)'],
+                W: ['Мария Кечкина (Пермский край)', 'Александра Русакова (Респ. Карелия)', 'Татьяна Оборина (Пермский край)']
+            }
+        ],
+        source: [
+            'https://rufso.orgeo.ru/result/view/24366/s/5',
+            { url: 'https://ugramegasport.ru/wp-content/uploads/2022/11/Otchet-CHR-1.pdf#page=9', name: 'Отчёт организаторов, стр. 9–10' }
+        ]
+    },
+    {
+        id: 'MAJOR_20221219_1',
+        parent: 'MAJOR_20221213_1',
+        date: '2022-12-19',
+        name: 'Чемпионат России, эстафета 2 чел.',
+        type: 'SKI',
+        fmt: 'эстафета 2х',
+        start: 'SKI_RUS',
+        prizers: [
+            {
+                M: [
+                    'Челябинская обл. (Егор Зорин, Артемий Дорма)',
+                    'Хабаровский край (Максим Жилин, Николай Таран)',
+                    'Красноярский край (Александр Злобин, Игорь Линкевич)'
+                ],
+                W: [
+                    'Пермский край (Татьяна Оборина, Мария Кечкина)',
+                    'Хабаровский край (Софья Кузнецова, Алена Трапезникова)',
+                    'Красноярский край (Дарья Оленникова, Марина Вяткина)'
+                ]
+            }
+        ],
+        source: [
+            { url: 'https://ugramegasport.ru/wp-content/uploads/2022/11/Otchet-CHR-1.pdf#page=11', name: 'Отчёт организаторов, стр. 11–15' },
+            { url: 'https://t.me/lamporient/1186', name: '«Ламповое ориентирование», мужчины' },
+            { url: 'https://t.me/lamporient/1187', name: '«Ламповое ориентирование», женщины' }
         ]
     },
     {
