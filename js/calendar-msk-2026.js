@@ -4674,6 +4674,29 @@ let mskEvents2026 = [
         owner: "CLEVER_MSK"
     },
     {
+        id: 'MSK_20270109_1',
+        date: "2027-01-09",
+        name: "Открытая тренировка",
+        place: "маркировка",
+        type: "ORIENT",
+        fmt: "маркированная трасса",
+        coord: [55.871793, 37.096653],
+        bulletin: "https://docs.google.com/document/d/1DsMAE3gRCmq4k5PQYAx5xoe2E-6Rh9K4_39SrvDo_Hs/edit?usp=sharing",
+        reg: "https://buyrun.ru/event/213",
+        res: "https://malahit-sprint.ru/live/start-2027-01-09-miitovskaya-markirovka",
+        owner: "MLKHT"
+    },
+    {
+        id: 'MSK_20270109_2',
+        date: "2027-01-09",
+        name: "Открытая тренировка СК Малахит",
+        start: "MSK_MALAKHIT",
+        place: "Миитовская, пикниковая зона у пруда",
+        type: "ORIENT",
+        coord: [55.87175, 37.096813],
+        orgeo: 57879
+    },
+    {
         id: 'MSK_20270110_1',
         date: "2027-01-10",
         name: "Салтыковский Наноподкуст 2027",

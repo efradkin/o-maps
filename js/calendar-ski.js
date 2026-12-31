@@ -9550,7 +9550,8 @@ let skiEvents = [
         coord: [60.177384, 30.536378],
         track: 'utc_ski',
         o_time: 27066,
-        price: 0
+        price: 0,
+        endReg: '2027-01-23'
     },
     {
         id: 'SKI_20270116_1',
@@ -9630,7 +9631,8 @@ let skiEvents = [
         coord: [60.177384, 30.536378],
         track: 'utc_ski',
         o_time: 27067,
-        price: 0
+        price: 0,
+        endReg: '2027-02-06'
     },
     {
         id: 'SKI_20270126_1',
