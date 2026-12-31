@@ -5952,24 +5952,8 @@ let fsorEvents = [
             'https://web.archive.org/web/20090309044559/http://orient.tomsk.ru/data/protocols/exit/2009_01_29-02_03/2009_01_30.htm',
             'https://web.archive.org/web/20090309044603/http://orient.tomsk.ru/data/protocols/exit/2009_01_29-02_03/2009_01_31.htm',
             'https://web.archive.org/web/20090309073817/http://orient.tomsk.ru/data/protocols/exit/2009_01_29-02_03/2009_02_02.htm',
-            'https://web.archive.org/web/20090207105940/http://orient.tomsk.ru/data/protocols/exit/2009_01_29-02_03/2009_02_03.htm',
-            'https://moscompass.ru/news/2009/20090128ski.xls',
-            'https://moscompass.ru/news/2009/20090201mo_rez.htm',
-            'https://moscompass.ru/news/2009/20090201salt.htm',
-            'https://moscompass.ru/news/2009/20090201_ski.xls',
-            'https://moscompass.ru/news/2009/RezKirishi.ZIP',
-            'https://moscompass.ru/news/2009/PervSZFO.ZIP',
-            'https://moscompass.ru/news/2009/ChampSZFO.ZIP',
-            'https://moscompass.ru/news/2009/cfo-ski-3.xls'
+            'https://web.archive.org/web/20090207105940/http://orient.tomsk.ru/data/protocols/exit/2009_01_29-02_03/2009_02_03.htm'
         ],
-        split: [
-            'https://moscompass.ru/news/2009/20090129ski.htm',
-            'https://moscompass.ru/news/2009/20090201mo_spl.htm',
-            'https://moscompass.ru/news/2009/20090201salt-spl.htm',
-            'https://moscompass.ru/news/2009/RezKirishi.ZIP'
-        ],
-        starters: {'2009-01-29': 173, '2009-01-30': 180, '2009-01-31': 131, '2009-02-01': 813},
-        finishers: {'2009-01-29': 161, '2009-01-30': 173, '2009-01-31': 116, '2009-02-01': 725},
         type: 'SKI',
         fmt: 'спринт, классика, общий старт, эстафета 3х, эстафета, маркированная трасса 3 чел.',
         coord: [53.34861, 83.77639],
@@ -6426,6 +6410,51 @@ let fsorEvents = [
             }
         ],
         source: 'https://moscompass.ru/news/2010/20100418.htm'
+    },
+    {
+        id: 'MAJOR_20100518_1',
+        date: '2010-05-18',
+        endDate: '2010-05-22',
+        place: 'Новоабзаково, Башкортостан',
+        name: 'Чемпионат и Первенство России',
+        type: 'VELO',
+        fmt: 'спринт, классика, лонг, эстафета 3х',
+        res: 'https://web.archive.org/web/20100617071046/http://files.dushor-7.ru:80/2010/05_abzakovo/22_results_ch.htm',
+        coord: [53.809174, 58.635624],
+        start: 'MTBO_RUS',
+        prizers: [
+            {
+                date: '2010-05-18',
+                fmt: 'спринт',
+                M: ['Антон Фолифоров (Воронежская обл.)', null, null],
+                W: [null, null, null]
+            },
+            {
+                date: '2010-05-19',
+                fmt: 'классика',
+                M: [null, 'Антон Фолифоров (Воронежская обл.)', null],
+                W: [null, null, null]
+            },
+            {
+                date: '2010-05-21',
+                fmt: 'лонг',
+                M: ['Антон Фолифоров (Воронежская обл.)', null, null],
+                W: [null, null, null]
+            },
+            {
+                date: '2010-05-22',
+                fmt: 'эстафета 3х',
+                MW: [
+                    'Москва (Надия Микрюкова, Руслан Грицан, Валерий Глухов)',
+                    'Москва (Ксения Черных, Павел Благих, Виктор Корчагин)',
+                    'Москва (Наталья Щербакова, Дмитрий Кузьмин, Максим Журкин)'
+                ]
+            }
+        ],
+        source: [
+            { url: 'https://web.archive.org/web/20100617071046/http://files.dushor-7.ru:80/2010/05_abzakovo/22_results_ch.htm', name: 'Протокол эстафеты (копия в веб-архиве)', for: 'эстафета 3х' },
+            { url: 'https://moe-online.ru/news/sport/219303', name: 'moe-online.ru, новость 25.05.2010', for: ['спринт', 'классика', 'лонг'] }
+        ]
     },
     {
         id: 'SPB_20100703_1',
@@ -7012,14 +7041,8 @@ let fsorEvents = [
         fmt: 'спринт, спринт, общий старт',
         res: [
             'https://web.archive.org/web/20130910000052/http://o-sport.ru/temp/2011/20110613_110612final.pdf',
-            'https://web.archive.org/web/20130910023450/http://o-sport.ru/temp/2011/20110613_110613final.pdf',
-            'https://moscompass.ru/news/2011/20110612gl.htm',
-            'https://moscompass.ru/news/2011/20110613gl.htm',
-            'https://moscompass.ru/news/2011/MSI-2011_komandnie.xls'
+            'https://web.archive.org/web/20130910023450/http://o-sport.ru/temp/2011/20110613_110613final.pdf'
         ],
-        split: ['https://moscompass.ru/news/2011/20110612gl-spl.htm', 'https://moscompass.ru/news/2011/20110613gl-spl.htm'],
-        starters: {'2011-06-12': 63, '2011-06-13': 66},
-        finishers: {'2011-06-12': 54, '2011-06-13': 59},
         coord: [60.7105, 28.74978],
         start: 'RUS',
         region: 'SPB',
@@ -7077,13 +7100,8 @@ let fsorEvents = [
         fmt: 'общий старт, выбор, эстафета 4х (2М+2Ж), эстафета 3х',
         res: [
             'https://o-ural.ru/anews/2011/110902.htm',
-            'https://o-ural.ru/anews/2011/110903.htm',
-            'http://o-mephi.net/cup/prot/20110902.htm',
-            'http://o-mephi.net/cup/prot/20110903.htm'
+            'https://o-ural.ru/anews/2011/110903.htm'
         ],
-        split: ['http://o-mephi.net/cup/prot/20110902spl.htm', 'http://o-mephi.net/cup/prot/20110903spl.htm'],
-        starters: {'2011-09-02': 23, '2011-09-03': 49},
-        finishers: {'2011-09-02': 23, '2011-09-03': 46},
         start: 'RUS'
     },
     {
@@ -8485,15 +8503,52 @@ let fsorEvents = [
         place: 'Анапа, Краснодарский край',
         name: 'Чемпионат и Первенство России',
         info: 'Лично-командные соревнования. Группы: МЖ-Элита, МЖ-14, 16, 18, 20.',
-        fmt: 'классика, общий старт, выбор, эстафета 4х, эстафета 2х',
+        fmt: 'лонг, общий старт, выбор, эстафета 4х (2М+2Ж), эстафета 2х',
         start: 'RUS',
         prizers: [
             {
-                fmt: 'смешанная эстафета',
-                MW: ['Новгородская обл.', 'Санкт-Петербург', 'Краснодарский край']
+                date: '2013-11-05',
+                fmt: 'лонг, общий старт',
+                M: ['Леонид Новиков (Белгородская обл.)', 'Алексей Бортник (Москва)', 'Валентин Новиков (Новгородская обл.)'],
+                W: ['Светлана Миронова (Нижегородская обл.)', 'Наталья Ефимова (Московская обл.)', 'Юлия Новикова (Новгородская обл.)']
+            },
+            {
+                date: '2013-11-06',
+                fmt: 'выбор',
+                M: ['Андрей Храмов (Новгородская обл.)', 'Сергей Боровков (Краснодарский край)', 'Леонид Новиков (Белгородская обл.)'],
+                W: ['Инна Сомова (Краснодарский край)', 'Татьяна Розова (Московская обл.)', 'Елена Филатова (Белгородская обл.)']
+            },
+            {
+                date: '2013-11-08',
+                fmt: 'эстафета 4х (2М+2Ж)',
+                MW: [
+                    'Новгородская обл. (Андрей Храмов, Анастасия Тихонова, Валентин Новиков, Юлия Новикова)',
+                    'Санкт-Петербург (Артём Попов, Екатерина Кононова, Дмитрий Цветков, Екатерина Савкина)',
+                    'Краснодарский край (Сергей Боровков, Анастасия Поникаренко, Владимир Трегубов, Инна Сомова)'
+                ]
+            },
+            {
+                date: '2013-11-09',
+                fmt: 'эстафета 2х',
+                M: [
+                    'Белгородская обл. (Михаил Перелыгин, Леонид Новиков)',
+                    'Новгородская обл. (Андрей Храмов, Валентин Новиков)',
+                    'Воронежская обл. (Александр Харченко, Александр Щербаков)'
+                ],
+                W: [
+                    'Новгородская обл. (Анастасия Тихонова, Юлия Новикова)',
+                    'Сборная команда: Дарья Масленникова (Пензенская обл.), Светлана Миронова (Нижегородская обл.)',
+                    'Краснодарский край (Анастасия Поникаренко, Инна Сомова)'
+                ]
             }
         ],
-        source: { url: 'https://o-site.spb.ru/_articles/leto2013_itogi_p2.pdf', name: 'o-site, итоги лета 2013' }
+        source: [
+            { url: 'https://vatutinkiorient.ucoz.ru/DOCUMENTS/131105res.doc', name: 'Протокол 5 ноября', for: 'лонг, общий старт' },
+            { url: 'https://vatutinkiorient.ucoz.ru/DOCUMENTS/rezultaty_06.11.docx', name: 'Протокол 6 ноября', for: 'выбор' },
+            { url: 'https://vatutinkiorient.ucoz.ru/DOCUMENTS/131108res.docx', name: 'Протокол 8 ноября', for: 'эстафета 4х (2М+2Ж)' },
+            { url: 'https://vatutinkiorient.ucoz.ru/DOCUMENTS/131109_res.docx', name: 'Протокол 9 ноября', for: 'эстафета 2х' },
+            { url: 'https://o-site.spb.ru/_articles/leto2013_itogi_p2.pdf', name: 'o-site, итоги лета 2013', for: 'эстафета 4х (2М+2Ж)' }
+        ]
     },
     {
         id: 'MAJOR_20131120_1',
@@ -8521,30 +8576,18 @@ let fsorEvents = [
         start: 'SKI_RUS',
         prizers: [
             {
-                date: '2013-12-11',
-                fmt: 'удлинённая дистанция',
-                M: ['Владимир Барчуков (Красноярский край)', 'Эдуард Хренников (Хабаровский край)', 'Андрей Ламов (Вологодская обл.)'],
-                W: ['Мария Кечкина (Пермский край)', 'Наталья Галеева (Красноярский край)', 'Татьяна Рвачёва (Московская обл.)'],
-                note: 'Название дисциплины в протоколе не указано, длина 14,4 км (М) и 9,3 км (Ж).'
-            },
-            {
-                date: '2013-12-12',
-                fmt: 'спринт',
-                M: ['Андрей Ламов (Вологодская обл.)', 'Эдуард Хренников (Хабаровский край)', 'Владимир Игнатов (Пермский край)'],
-                W: ['Мария Кечкина (Пермский край)', 'Татьяна Мендель (Московская обл.)', 'Анастасия Свирь (Московская обл.)']
-            },
-            {
                 date: '2013-12-13',
-                fmt: 'классика',
+                fmt: 'многодневная',
                 M: ['Андрей Григорьев (Красноярский край)', 'Владимир Игнатов (Пермский край)', 'Вадим Толстопятов (Тамбовская обл.)'],
                 W: ['Юлия Тарасенко (Красноярский край)', 'Татьяна Рвачёва (Московская обл.)', 'Мария Кечкина (Пермский край)'],
-                note: 'Название дисциплины в протоколе не указано, длина 9,4 км (М) и 6,5 км (Ж).'
+                note: '11 и 12 декабря были прологи, места определил финал.'
             }
         ],
         source: [
-            { url: 'https://o-ural.ru/anews/2013/131211.htm', name: 'o-ural.ru, протокол', for: 'удлинённая дистанция' },
-            { url: 'https://o-ural.ru/anews/2013/131212.htm', name: 'o-ural.ru, протокол', for: 'спринт' },
-            { url: 'https://o-ural.ru/anews/2013/131213.htm', name: 'o-ural.ru, протокол', for: 'классика' }
+            { url: 'https://o-ural.ru/anews/2013/131213.htm', name: 'o-ural.ru, протокол финала' },
+            { url: 'https://o-ural.ru/anews/2013/131211.htm', name: 'o-ural.ru, пролог 11 декабря' },
+            { url: 'https://o-ural.ru/anews/2013/131212.htm', name: 'o-ural.ru, пролог 12 декабря' },
+            { url: 'http://azvs-krsk.ru/sports/sportivnoe-orientirovanie/novosti/andrey-grigorev-i-yuliya-tarasenko-zavoevali-zolotye-medali-chempionata-rossii-po-sportivnomu-orientirovaniyu_', name: 'Академия зимних видов спорта, новость' }
         ]
     },
     {
@@ -9976,14 +10019,15 @@ let fsorEvents = [
         start: 'MTBO_RUS',
         prizers: [
             {
-                M: ['Москва', 'Москва', 'Москва'],
+                M: ['Москва (Руслан Грицан, Валерий Глухов, Дмитрий Кузьмин; порядок этапов неизвестен)', 'Москва', 'Москва'],
                 W: ['Москва', null, null],
-                note: 'Места взяты из рассказа участника, составы команд неизвестны.'
+                note: 'Места и состав победителей взяты из рассказов участников, остальные составы неизвестны.'
             }
         ],
         source: [
             { url: 'https://splits.o-stuff.net/ru/show.php?comp=621', name: 'splits.o-stuff.net, эстафета 10.07.2015' },
-            { url: 'https://leaorient.livejournal.com/1642.html', name: 'leaorient.livejournal.com, рассказ участника' }
+            { url: 'https://leaorient.livejournal.com/1642.html', name: 'leaorient.livejournal.com, рассказ участника' },
+            { url: 'https://twentysix.ru/blog/121521.html', name: 'twentysix.ru, рассказ Руслана Грицана', for: 'M' }
         ]
     },
     {
@@ -15389,15 +15433,16 @@ let fsorEvents = [
         map: 'onega_2006',
         prizers: [
             {
-                M: ['Константин Серебряницкий (Ленинградская обл.)', 'Михаил Кулешов (Белгородская обл.)', 'Юрий Тамбасов (Воронежская обл.)'],
-                W: ['Юлия Новикова (Новгородская обл.)', 'Ирина Лазарева (Воронежская обл.)', 'Анна Дворянская (Самарская обл.)']
+                M: ['-', '-', '-'],
+                W: ['Юлия Новикова (Новгородская обл.)', 'Ирина Лазарева (Воронежская обл.)', 'Анна Дворянская (Самарская обл.)'],
+                note: 'Результаты мужчин аннулированы из-за ошибки планировки. В отчёте ФСОР призёры мужчин указаны.'
             }
         ],
         source: [
-            { url: 'https://rufso.ru/wp-content/uploads/2022/04/Отчет-ФСОР-2019_1.pdf#page=22', name: 'Отчёт ФСОР за 2019 год, стр. 22', for: 'M' },
-            'https://o-site.spb.ru/_races/190905arkh/res1.htm',
+            { url: 'https://o-site.spb.ru/_races/190905arkh/res4.htm', name: 'o-site, протокол 8 сентября' },
+            { url: 'https://o-site.spb.ru/o-phorum/read.php?9,34158', name: 'Форум o-site, об отмене результатов мужчин' },
             { url: 'https://web.archive.org/web/20231112015645id_/https://rufso.ru/wp-content/uploads/2019/09/ЧР-Кросс-марафон.pdf', name: 'ЧР-Кросс-марафон.pdf, копия от 12.11.2023' },
-            { url: 'https://rufso.ru/wp-content/uploads/2022/04/Отчет-ФСОР-2019_1.pdf#page=23', name: 'Отчёт ФСОР за 2019 год, стр. 23', for: 'W' }
+            { url: 'https://rufso.ru/wp-content/uploads/2022/04/Отчет-ФСОР-2019_1.pdf#page=23', name: 'Отчёт ФСОР за 2019 год, стр. 23' }
         ]
     },
     {
@@ -16317,7 +16362,7 @@ let fsorEvents = [
     {
         id: 'MAJOR_20200920_1',
         parent: 'MAJOR_20200918_1',
-        date: '2020-09-18',
+        date: '2020-09-20',
         place: 'Томилинский лесопарк, Московская обл',
         region: 'MSK',
         name: 'Чемпионат России, классика',
@@ -16384,7 +16429,7 @@ let fsorEvents = [
     {
         id: 'MAJOR_20200918_2',
         parent: 'MAJOR_20200918_1',
-        date: '2020-09-20',
+        date: '2020-09-18',
         place: 'Томилинский лесопарк, Московская обл',
         region: 'MSK',
         name: 'Чемпионат России, общий старт',
@@ -19769,7 +19814,7 @@ let fsorEvents = [
     {
         id: 'MAJOR_20220909_2',
         parent: 'MAJOR_20220909_1',
-        date: '2022-09-09',
+        date: '2022-09-11',
         place: 'Нижний Новгород',
         name: 'Чемпионат России, общий старт',
         type: 'VELO',
@@ -19864,7 +19909,7 @@ let fsorEvents = [
     {
         id: 'MAJOR_20220911_1',
         parent: 'MAJOR_20220909_1',
-        date: '2022-09-11',
+        date: '2022-09-09',
         place: 'Нижний Новгород',
         name: 'Чемпионат России, классика',
         type: 'VELO',
@@ -24806,7 +24851,7 @@ let fsorEvents = [
     {
         id: 'MAJOR_20250824_1',
         parent: 'MAJOR_20250819_1',
-        date: '2025-08-21',
+        date: '2025-08-24',
         name: 'Чемпионат России, классика',
         type: 'VELO',
         fmt: 'классика',
@@ -24853,7 +24898,7 @@ let fsorEvents = [
     {
         id: 'MAJOR_20250821_1',
         parent: 'MAJOR_20250819_1',
-        date: '2025-08-24',
+        date: '2025-08-21',
         name: 'Чемпионат России, лонг',
         type: 'VELO',
         fmt: 'лонг',
