@@ -314,20 +314,21 @@ PARSER_VERSIONS = OrderedDict([
     ('sfr-text', 2),        # SFR текстом (<pre>, старые протоколы)
     ('pre-results', 1),     # протокол результатов текстом в <pre> с заголовком колонок (o-site 2004; дни — <h1>)
     ('orgeo-html', 1),      # страница ФСОР rufso.orgeo.ru/result/view/… (HTML)
-    ('winorient', 3),       # WinOrient (HTML, <pre>; 3 — эстафета: этапы без времени, «п.п. 7.2.6»)
+    ('winorient', 4),       # WinOrient (HTML, <pre>; 4 — эстафета: неполная команда без места; 3 — эстафета: этапы без времени, «п.п. 7.2.6»)
     ('sportorg', 3),        # SportOrg (3 — эстафеты)
     ('printout', 2),        # распечатки сплитов по участникам
     ('rogaine-table', 2),   # программа результатов рогейна
     ('osv', 2),             # OSV (WinSplits)
     ('stations-xlsx', 2),   # выгрузка станций (XLSX)
     ('orgeo', 3),           # JSON и CSV orgeo (3 — эстафеты)
-    ('sportorg-pdf', 1),    # SportOrg, сохранённый из браузера в PDF (o-site)
+    ('sportorg-pdf', 2),    # SportOrg, сохранённый из браузера в PDF (o-site; 2 — «Субъект РФ», «Контрольное время», комбинация)
     ('official-pdf', 4),    # официальный протокол результатов из Word в PDF (o-site; 2 — «Отставание», «Очки»; 3 — год бывает пуст; 4 — сотые)
     ('excel-pdf', 1),       # протокол результатов из Excel в PDF (o-site, студенческие игры)
     ('sfr-pdf', 4),         # протокол результатов SFR event centre, напечатанный в PDF (2 — o-site 2010, «Штраф»; 3 — эстафета; 4 — «Очки»)
     ('relay-pdf', 3),       # официальный протокол эстафеты в PDF (o-site 2016; 2 — o-site 2013 без года; 3 — 2022: «109.1» с ГР, личные группы в том же файле)
     ('winorient-pdf', 1),   # текст WinOrient, напечатанный из браузера в PDF (kfso.ru 2026; личный и эстафета)
     ('sportorg-relay-pdf', 1),  # эстафета SportOrg из шаблона Word в PDF (Химки 2026)
+    ('marked-relay-pdf', 1),    # эстафета, маркированная трасса, из Word в PDF (Кыштым 2024)
     ('stage-relay-pdf', 1), # эстафета в PDF из Excel: строка — этап («Новогодняя эстафета», O-Time 2016–2018)
     ('excel-html', 1),      # протокол результатов WinOrient, сохранённый в HTML из Excel (O-Time 2019)
     ('otime-pdf', 1),       # протокол результатов O-Time в PDF (лыжи марк. трасса 2023, «Времягонки Штраф»)
@@ -1236,7 +1237,7 @@ def wo_relay_class(lines, head, cname: str) -> Optional[dict]:
         cols.append((times[1], times[1] + 5, 'team_time'))
     head = dict(head)
     head['cols'] = sorted(cols)
-    results, team = [], []
+    results, team, shown = [], [], set()    # shown — этапы, у которых место стоит в колонке «Место»
     team_place, leg = None, 0
     for ln, _ in lines:
         if not ln.strip() or re.search(r'на\s+этапе', ln):
@@ -1274,12 +1275,26 @@ def wo_relay_class(lines, head, cname: str) -> Optional[dict]:
             team = []
         team.append(r)
         results.append(r)
+        if p.isdigit():
+            shown.add(id(r))
         # команда не закончила эстафету: число над ней — порядковый номер в списке, а не место
         if not p.isdigit() and any(x['status'] not in ('OK', 'NC') for x in team):
             for x in team:
                 x['team_place'] = None
     if not results:
         return None
+    # колонка «Место» заполнена не у всех команд: где она пуста, а этапов меньше, чем в группе, число над
+    # командой — порядковый номер, а не место
+    if shown:
+        size, team = max(r['leg'] for r in results), []
+        for r in results + [None]:
+            if r is None or r['leg'] == 1:
+                if team and len(team) < size and not any(id(x) in shown for x in team):
+                    for x in team:
+                        x['team_place'] = None
+                team = []
+            if r is not None:
+                team.append(r)
     return OrderedDict([('name', cname), ('controls', None), ('results', results)])
 
 
@@ -2351,10 +2366,12 @@ def parse_orgeo_html(text: str) -> Tuple[str, List[dict]]:
 # --------------------------------------------------------------------------- #
 
 SOP_HEAD_RE = re.compile(r'^\s*№\s{2,}Фамилия,\s*имя\b')
-SOP_GROUP_RE = re.compile(r'^\s*([^\s,][^,]{0,40}?)\s*,\s*(?:\d+\s*КП\b|\d+(?:[.,]\d+)?\s*км\b)')
+SOP_GROUP_RE = re.compile(r'^\s*([^\s,][^,]{0,40}?)(?:\s+Контрольное\s+время\s+\d+\s*мин\w*\.?)?\s*,\s*(?:\d+\s*КП\b|\d+(?:[.,]\d+)?\s*км\b)')
+# тот же протокол SportOrg, сохранённый через Word, без подписи программы (kfso.ru 2024: 240315sv-res.pdf)
+SOP_WORD_RE = re.compile(r'^\s*№\s{2,}Фамилия,\s*имя\s{2,}Коллектив\s+ГР\s+Разряд\s+Номер\s+Результат\s+Отставание\s+Место\s*$')
 SOP_TIME_RE = re.compile(r'^(\d{1,2}:\d{2}:\d{2}|\d{1,4}:\d{2})(?:\s*\(\s*\d+\s*\))?$')
 SOP_CELL_RE = re.compile(r'\S+(?: \S+)*')           # ячейка — текст без двух пробелов подряд
-SOP_COLS = {'№': 'no', 'фамилия, имя': 'name', 'коллектив': 'team', 'гр': 'year', 'разряд': 'rank',
+SOP_COLS = {'№': 'no', 'фамилия, имя': 'name', 'коллектив': 'team', 'субъект рф': 'team', 'гр': 'year', 'разряд': 'rank',
             'номер': 'bib', 'результат': 'result', 'отставание': 'gap', 'место': 'place',
             'ком. рез-т': 'team_time', 'ком.рез-т': 'team_time'}
 
@@ -2461,6 +2478,8 @@ def sop_header(line: str) -> List[Tuple[int, str]]:
             cols.append((pos, 'F'))
         else:                               # неизвестная колонка — своё имя, чтобы не сдвигать соседей
             cols.append((pos, '?' + k))
+    if any(k == '?пролог' for _, k in cols):    # комбинация: результат — сумма пролога и финала
+        cols = [(p, 'result' if k == '?сумма' else k) for p, k in cols]
     return cols
 
 
@@ -2493,7 +2512,7 @@ def parse_sportorg_pdf(text: str) -> Tuple[str, List[dict]]:
     title = ''
     classes: List[dict] = []
     cls, cols, row, row_times = None, None, None, None
-    leg = 0
+    leg, above = 0, ''
 
     def close_row():
         nonlocal row, row_times
@@ -2521,6 +2540,18 @@ def parse_sportorg_pdf(text: str) -> Tuple[str, List[dict]]:
 
     for line in lines:
         if not line.strip():
+            continue
+        prev, above = above, line.strip()
+        if re.match(r'\s*\d+\s+лист,\s*всего\s+листов', line):
+            # «ЖЕНЩИНЫ», а строкой ниже — «1 лист, всего листов 2  Контрольное время 180 мин, 15 КП, 9,0 км»
+            if re.search(r'\d\s*КП\b', line) and RLP_GROUP_RE.match(prev):
+                close_row()
+                cls = OrderedDict([('name', prev), ('controls', None), ('results', [])])
+                classes.append(cls)
+                cols = None
+            continue
+        if re.search(r'ПО\s+SportOrg\s+v|Квалификационный\s+уровень', line):     # под таблицей
+            close_row()
             continue
         if SOP_HEAD_RE.match(line):         # заголовок таблицы (и его повтор на новой странице)
             cols = sop_header(line)
@@ -2585,6 +2616,9 @@ def parse_sportorg_pdf(text: str) -> Tuple[str, List[dict]]:
                     f[k] = (f[k] + ' ' + t) if k in f else t
             r = OrderedDict()
             r['name'] = ' '.join(f.get('name', '').split())
+            ym = re.match(r'(.*\D)((?:19|20)\d\d)$', f.get('team', ''))
+            if ym and not f.get('year'):        # длинный коллектив вплотную к году: «Респ. Башкортостан2006»
+                f['team'], f['year'] = ym.group(1).strip(), ym.group(2)
             if re.fullmatch(r'\d{4}', f.get('year', '')):
                 r['year'] = int(f['year'])
             if f.get('team'):
@@ -2594,10 +2628,14 @@ def parse_sportorg_pdf(text: str) -> Tuple[str, List[dict]]:
             if f.get('rank'):
                 r['rank'] = f['rank']
             res, place = f.get('result', ''), f.get('place', '')
-            t = seconds(res)
+            t = seconds(re.sub(r'\s*\(\d+\)$', '', res))       # «01:21:35 (2)» — сумма двух гонок
             st = status_of(place) or ('OK' if t is not None else rule_status(res) or status_of(res) or 'NR')
             if st == 'OK' and t is None:
                 st = 'NR'
+            if f.get('result') and any(k == '?пролог' for _, k in cols):
+                # комбинация: «00:39:32 (1)  00:39:32  п.п.3.13.12.2» — одна гонка из двух не зачтена
+                bad = next((x for x in (rule_status(v) for k, v in cells if k in ('?пролог', '?финал')) if x), None)
+                st = bad or ('NR' if st == 'OK' and not place.isdigit() else st)
             r['status'] = st
             r['place'] = int(place) if place.isdigit() and st == 'OK' else None
             r['time'] = t if st in ('OK', 'NC') else None
@@ -3365,6 +3403,88 @@ SRP_ROW_RE = re.compile(r'^(?:-\s+)?((?:\d{1,3}\s+){0,2}[1-9])\s+(?:(' + SRP_NAM
 SRP_TEAM_RE = re.compile(r'^(?:\d{1,2}\s+)?(\d{1,3})\s+(?:(\S.*?)\s*)?(\d:\d{2}:\d{2})$')
 
 
+# Эстафета на маркированной трассе (Word → PDF, Кыштым 2024): группа строкой «ЖЕНЩИНЫ», заголовок «№ Фамилия, имя
+# Субъект РФ ГР Разряд Номер Время штраф Результат Ком. рез-т Место», строка — этап, номер = этап×1000 + команда,
+# место команды — в каждой строке. Имя, время команды и место бывают перенесены на соседние строки.
+
+MRR_HEAD_RE = re.compile(r'^\s*№\s+Фамилия,\s*имя\s+Субъект\s+РФ\s+ГР\s+Разряд\s+Номер\s+Время\s+штраф\s+Результат\s+Ком\.',
+                         re.I)
+MRR_TIME = r'\d{1,2}:\d{2}:\d{2}|п\.\s*п\.\s*[\d.]+'
+MRR_ROW_RE = re.compile(r'^(.*?)\s*\b(\d{4})\s+(?:(' + OFP_QUAL + r')\s+)?(\d{4,6})\s+(' + MRR_TIME + r')\s+(\d+)\s+('
+                        + MRR_TIME + r')(?:\s+(\d{1,2}:\d{2}:\d{2}))?(?:\s+(\d{1,3}))?$')
+
+
+def is_marked_relay_pdf(text: str) -> bool:
+    return any(MRR_HEAD_RE.match(x) for x in text.splitlines())
+
+
+def parse_marked_relay_pdf(text: str) -> Tuple[str, List[dict]]:
+    """Эстафета, маркированная трасса: результат этапа — со штрафом, время команды — нарастающим итогом.
+    Место — только у команд, прошедших все этапы. Сплитов нет — только для секции res."""
+    lines = [' '.join(re.sub(r'Лист \d+ из \d+', ' ', x).split()) for x in text.splitlines()]
+    lines = [x for x in lines if x]
+    end = next((i for i, x in enumerate(lines) if re.search(r'ПРОТОКОЛ', x)), 0)
+    title = '. '.join(x for x in lines[:end] if not re.search(r'министерств|федерац|администрац|организац|комитет', x, re.I))
+    classes: List[dict] = []
+    teams: List[Tuple[dict, List[dict]]] = []
+    cls, cand, r = None, '', None
+    for i, s in enumerate(lines):
+        if MRR_HEAD_RE.match(s):
+            cls = next((c for c in classes if c['name'] == cand), None)
+            if cls is None:
+                cls = OrderedDict([('name', cand or 'Без группы'), ('controls', None), ('results', [])])
+                classes.append(cls)
+            r = None
+            continue
+        if RLP_GROUP_RE.match(s) and not re.search(r'ЧЕМПИОНАТ|ПЕРВЕНСТВО|КУБОК|ПРОТОКОЛ', s):
+            cand, r = s, None
+            continue
+        if cls is None:
+            continue
+        m = MRR_ROW_RE.match(s)
+        if not m:
+            # конец строки этапа, перенесённый ниже: время команды и место
+            tm = re.fullmatch(r'(\d{1,2}:\d{2}:\d{2})(?: (\d{1,3}))?', s)
+            if r is not None and tm and r['status'] == 'OK' and r['team_time'] is None:
+                r['team_time'] = seconds(tm.group(1))
+                r['team_place'] = int(tm.group(2)) if tm.group(2) else None
+            r = None
+            continue
+        who = m.group(1).split()
+        if i and re.fullmatch(r'[А-ЯЁ][а-яё]+(?:-[А-ЯЁ][а-яё]+)?', lines[i - 1]):
+            who.insert(0, lines[i - 1])         # фамилия строкой выше: «Барышникова» / «Светлана Челябинская обл. …»
+        r = OrderedDict([('name', ' '.join(who[:2])), ('year', int(m.group(2))), ('team', ' '.join(who[2:])),
+                         ('bib', m.group(4))])
+        if m.group(3):
+            r['rank'] = m.group(3)
+        t = seconds(m.group(7))
+        r['status'] = 'OK' if t is not None else rule_status(m.group(7)) or 'DSQ'     # пункт правил вместо результата
+        r['place'] = None
+        r['time'] = t
+        num = int(m.group(4)) % 1000
+        if not teams or teams[-1][0] is not cls or int(teams[-1][1][-1]['bib']) % 1000 != num:
+            teams.append((cls, []))
+        team = teams[-1][1]
+        r['leg'] = len(team) + 1
+        r['team_time'] = seconds(m.group(8) or '') if t is not None and all(x['status'] == 'OK' for x in team) else None
+        r['team_place'] = int(m.group(9)) if m.group(9) else None
+        team.append(r)
+        cls['results'].append(r)
+    classes = [c for c in classes if c['results']]
+    if not classes:
+        raise Unsupported('эстафета, маркированная трасса (PDF): участники не найдены')
+    if not RES_MODE:
+        raise Unsupported('эстафета, маркированная трасса (PDF): нет времён на КП')
+    for c in classes:
+        size = max(r['leg'] for r in c['results'])
+        for team in (t for k, t in teams if k is c):
+            full = len(team) == size and all(x['status'] == 'OK' for x in team)
+            place = next((x['team_place'] for x in reversed(team) if x['team_place']), None) if full else None
+            for x in team:
+                x['team_place'] = place
+    return title, classes
+
+
 def is_stage_relay_pdf(text: str) -> bool:
     return any(SRP_HEAD_RE.match(x) for x in text.splitlines())
 
@@ -4112,7 +4232,7 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         text = pdf_text(data)
         if not text.strip():
             raise Unsupported('PDF без текста (скан): не разбирается')
-        if is_sportorg_pdf(text):
+        if is_sportorg_pdf(text) or any(SOP_WORD_RE.match(x) for x in text.splitlines()):
             title, classes = parse_sportorg_pdf(text)
             return 'sportorg-pdf', 'SportOrg', title, classes
         if is_relay_pdf(text):
@@ -4140,6 +4260,9 @@ def parse(data: bytes) -> Tuple[str, str, str, List[dict]]:
         if is_sportorg_relay_pdf(plain):
             title, classes = parse_sportorg_relay_pdf(plain)
             return 'sportorg-relay-pdf', 'SportOrg (эстафета, Word)', title, classes
+        if is_marked_relay_pdf(plain):
+            title, classes = parse_marked_relay_pdf(plain)
+            return 'marked-relay-pdf', 'официальный протокол эстафеты (Word)', title, classes
         if is_stage_relay_pdf(plain):
             title, classes = parse_stage_relay_pdf(plain)
             return 'stage-relay-pdf', 'протокол эстафеты (Excel)', title, classes
@@ -4806,6 +4929,20 @@ def from_archive(st: dict) -> bool:
     return bool(ARCHIVE_RE.search(st.get('source') or '')) or '.unpacked/' in (st.get('local') or '')
 
 
+def file_day(row: dict, near: Optional[str]) -> Optional[str]:
+    """День протокола, распакованного из архива: дата в имени файла, не дальше
+    15 дней от near. В архиве протоколы всех дней, а ссылка на него стоит в записи каждого дня."""
+    import datetime
+    if not near or not row.get('local') or not from_archive({'source': row.get('url'), 'local': row.get('local')}):
+        return None
+    try:
+        d = datetime.date.fromisoformat(near)
+    except ValueError:
+        return None
+    a, b = ((d + datetime.timedelta(days=k)).isoformat() for k in (-15, 15))
+    return name_date(row['local'], a, b)
+
+
 def kids_pair(rows: List[dict]) -> bool:
     """Два протокола результатов с одного сайта, «16156.pdf» и «16156k.pdf»: взрослые и дети (O-Time, markir) —
     разные забеги одного дня."""
@@ -4902,6 +5039,14 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
     if og_days:
         rows = [r for r in rows if not (RUFSO_VIEW.match(r.get('url') or '')
                                         and RUFSO_VIEW.match(r['url']).groups() in og_days)]
+    # запись одного дня, а архив — на все дни: файлы других дней (дата в имени файла) не в счёт
+    d0, d1 = rec_days(rec)
+    strangers: List[dict] = []
+    if d0 and d0 == d1 and len(rows) > 1:
+        far = [r for r in rows if file_day(r, d0) not in (None, d0)]
+        if len(far) < len(rows):
+            strangers = far
+            rows = [r for r in rows if r not in far]
     # старты-кандидаты: (дата, старт) -> строки
     groups: Dict[Tuple[Optional[str], Optional[str]], List[Tuple[dict, str]]] = OrderedDict()
     undated = []
@@ -4930,6 +5075,8 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
             continue
         skipped = []
         # скан (текста в PDF нет) или архив, где не узнано ни одного протокола (внутри одни сканы), рядом с протоколом — не в счёт
+        strange = 'пропущены файлы других дней: %s' % ', '.join(
+            posixpath.basename(r['local']) for r in strangers) if strangers else ''
         scans = [x for x in lst if x[0].get('kind') == 'unknown' and x[0].get('format') == 'pdf'
                  or x[0].get('kind') in ('other', 'unknown') and x[0].get('format') in ('zip', 'rar', '7z')]
         if f == 'res' and scans and len(scans) < len(lst):
@@ -4942,6 +5089,8 @@ def auto_section(P: Paths, rec: dict, f: str, old: Optional[list], prune: bool, 
                 lst = ok
         skip_note = ('пропущены (формат не разбирается): %s' % ', '.join(
             posixpath.basename(r.get('local') or row_key(r)) for r in skipped)) if skipped else ''
+        skip_note = '; '.join(x for x in (strange, skip_note) if x)
+        skipped += strangers
         # сплиты из базы Reskeep (sync_results собирает их, когда в файле организаторов результатов
         # нет) — запасной источник: есть на старт другой файл сплитов — берётся он
         rk = [x for x in lst if x[0].get('format') == 'reskeep-html'] if f == 'split' else []
@@ -5577,6 +5726,10 @@ def child_files_of(rid: str, records: dict, par: Optional[Parents]) -> Dict[str,
         for f in SECTIONS:
             for row in (records.get(cid) or {}).get(f) or []:
                 out.setdefault(file_key(row), cid)
+                day = file_day(row, (records.get(cid) or {}).get('date'))
+                if day:                     # архив на все дни стоит у нескольких дней: файл — у своего
+                    out[file_key(row)] = next((c for c in par.children.get(rid, [])
+                                               if rec_days(records.get(c) or {}) == (day, day)), out[file_key(row)])
                 if row.get('source') == 'orgeo' and row.get('local'):
                     out.setdefault(row['local'], cid)   # по имени файла — прежние старты общей записи
     return out
@@ -5866,7 +6019,7 @@ def save_fails(P: Paths) -> None:
 CACHE_FILE = 'convert-cache.json'        # там же: отпечатки записей и sha256 файлов между запусками
 
 
-RULES_VERSION = 11       # правила автоматики (auto_section: выбор файлов, даты, дубли; tidy_names — 5: и в готовых стартах): при смене — все записи заново
+RULES_VERSION = 12       # правила автоматики (auto_section: выбор файлов, даты, дубли; tidy_names — 5: и в готовых стартах): при смене — все записи заново
 
 
 def code_key() -> str:

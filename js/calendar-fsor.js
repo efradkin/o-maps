@@ -22091,9 +22091,9 @@ let fsorEvents = [
             'https://orgeo.ru/files/event/file/29458_20c6519978.zip',
             'https://orgeo.ru/files/event/file/29458_2f06d8904f.zip'
         ],
-        starters: {'2024-01-04': 156, '2024-01-06': 157, '2024-01-08': 215},
-        finishers: {'2024-01-04': 133, '2024-01-06': 153, '2024-01-08': 199}
-    },
+        starters: {'2024-01-08': 215, '2024-01-09': 247},
+        finishers: {'2024-01-08': 199, '2024-01-09': 229},
+   },
     {
         id: 'MAJOR_20240104_1',
         parent: 'MAJOR_20240103_1',
@@ -22102,6 +22102,8 @@ let fsorEvents = [
         info: 'М: Артемий Дорма (Челябинская обл.) - 1, Александр Злобин (Красноярский край) - 2, Герман Сазыкин (Красноярский край) - 3; Ж: Полина Фролова (Красноярский край) - 1, Ольга Лебедева (Пермский край) - 2, Анна Лиштаева (Красноярский край) - 3.',
         type: 'SKI',
         fmt: 'маркированная трасса',
+        starters: 156,
+        finishers: 133,
         start: 'RUS_CUP'
     },
     {
@@ -22112,6 +22114,8 @@ let fsorEvents = [
         info: 'МЖ: Красноярский край (Александр Злобин, Юлия Минихаирова, Герман Сазыкин) - 1, Красноярский край (Владислав Тимофеенко, Полина Фролова, Алексей Власов) - 2, Пермский край (Дмитрий Шалахин, Ольга Лебедева, Илья Лебедев) - 3.',
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел.',
+        starters: 157,
+        finishers: 149,
         start: 'RUS_CUP'
     },
     {
@@ -22122,6 +22126,8 @@ let fsorEvents = [
         info: 'М: Герман Сазыкин (Красноярский край) - 1, Артемий Дорма (Челябинская обл.) - 2, Тимофей Белов (Тверская обл.) - 3; Ж: Полина Фролова (Красноярский край) - 1, Ольга Лебедева (Пермский край) - 2, Анна Лиштаева (Красноярский край) - 3.',
         type: 'SKI',
         fmt: 'комбинация',
+        starters: 157,
+        finishers: 153,
         start: 'RUS_CUP'
     },
     {
@@ -22132,6 +22138,8 @@ let fsorEvents = [
         info: 'МЖ: Красноярский край (Герман Сазыкин, Юлия Минихаирова, Александр Акинин) - 1, Красноярский край (Владислав Шепелев, Полина Фролова, Алексей Власов) - 2, Челябинская обл. (Максим Михалёв, Ольга Евтюхова, Артемий Дорма) - 3.',
         type: 'SKI',
         fmt: 'эстафета 3х',
+        starters: 228,
+        finishers: 210,
         start: 'RUS_CUP'
     },
     {
@@ -22142,6 +22150,8 @@ let fsorEvents = [
         info: 'МЖ: Красноярский край (Владислав Шепелев, Полина Фролова) - 1, Красноярский край (Герман Сазыкин, Елизавета Дудина) - 2, Красноярский край (Алексей Власов, Анна Лиштаева) - 3.',
         type: 'SKI',
         fmt: 'эстафета 2х',
+        starters: {'2024-01-08 день 5': 215, '2024-01-08 день 6': 247},
+        finishers: {'2024-01-08 день 5': 199, '2024-01-08 день 6': 229},
         start: 'RUS_CUP'
     },
     {
@@ -22173,12 +22183,8 @@ let fsorEvents = [
             'https://rufso.orgeo.ru/event/results/30437',
             'https://orgeo.ru/files/event/file/30437_f0a271c0a1.zip'
         ],
-        starters: {'2024-01-12': 49, '2024-01-13': 51, '2024-01-15': 48},
-        finishers: {'2024-01-12': 46, '2024-01-13': 51, '2024-01-15': 38},
-        o_gps: {
-            '13-1': 18154,
-            '13-2': 18156
-        }
+        starters: {'2024-01-12': 49, '2024-01-13': 51, '2024-01-14': 48},
+        finishers: {'2024-01-12': 46, '2024-01-13': 51, '2024-01-14': 38}
     },
     {
         id: 'MAJOR_20240112_1',
@@ -22188,6 +22194,8 @@ let fsorEvents = [
         info: 'М: Артемий Дорма (Челябинская обл.) - 1, Эдуард Хренников (Пермский край) - 2, Сергей Горланов (Хабаровский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Анастасия Кравченко (Хабаровский край) - 2, Алена Трапезникова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'классика',
+        starters: 49,
+        finishers: 46,
         start: 'RUS_CUP'
     },
     {
@@ -22198,7 +22206,13 @@ let fsorEvents = [
         info: 'М: Сергей Горланов (Хабаровский край) - 1, Владислав Киселев (Пермский край) - 2, Артемий Дорма (Челябинская обл.) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алена Трапезникова (Хабаровский край) - 2, Татьяна Оборина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'спринт',
-        start: 'RUS_CUP'
+        starters: 51,
+        finishers: 51,
+        start: 'RUS_CUP',
+        o_gps: {
+            '1': 18154,
+            '2': 18156
+        }
     },
     {
         id: 'MAJOR_20240115_2',
@@ -22208,7 +22222,10 @@ let fsorEvents = [
         info: 'М: Эдуард Хренников (Пермский край) - 1, Сергей Горланов (Хабаровский край) - 2, Максим Жилин (Хабаровский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Анастасия Кравченко (Хабаровский край) - 2, Алена Трапезникова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'марафон',
-        start: 'RUS_CUP'
+        starters: 48,
+        finishers: 38,
+        start: 'RUS_CUP',
+        o_gps: 18176
     },
     {
         id: 'MAJOR_20240115_1',
@@ -22236,6 +22253,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'маркированная трасса',
         split: 'https://rufso.orgeo.ru/result/view/30683/s/8',
+        starters: 76,
+        finishers: 76,
         start: 'SKI_RUS',
         maps: [
             // 'https://t.me/evseniaa/2640?single', // 16.01.2024 маркированная трасса, Ж (фото карты)
@@ -22260,6 +22279,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета, маркированная трасса 3 чел.',
         res: 'https://rufso.orgeo.ru/files/event/file/30683_6fbb9d50cc.zip',
+        starters: 77,
+        finishers: 76,
         video: 'https://t.me/lamporient/3286',
         start: 'SKI_RUS',
         maps: [
@@ -22292,6 +22313,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'комбинация',
         res: 'https://rufso.orgeo.ru/files/event/file/30683_6fbb9d50cc.zip',
+        starters: 75,
+        finishers: 72,
         start: 'SKI_RUS',
         maps: [
             // 'https://t.me/evseniaa/2644?single', // 18.01.2024 комбинация (классика), ЖЭ, с треком
@@ -22385,22 +22408,10 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика, лонг, эстафета 2х, эстафета 3х',
         res: 'https://orientdv.ru/wp-content/uploads/2024/03/ОФИЦИАЛЬНЫЕ-ПРОТОКОЛЫ.zip',
-        starters: 271,
-        finishers: 247,
         coord: [52.28333, 104.3],
         photo: 'https://vk.com/album-9752432_301877719',
         video: 'https://www.youtube.com/watch?v=0nQ_qCOzhLA',
         start: 'SKI_RUS',
-        o_gps: {
-            '06-М': 18529,
-            '06-Ж': 18530,
-            '07-М': 18531,
-            '07-Ж': 18532,
-            '09-М': 18537,
-            '09-Ж': 18538,
-            '10-М': 18552,
-            '10-Ж': 18550
-        },
         endReg: '2024-03-04 08:00'
     },
     {
@@ -22411,6 +22422,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'классика',
         split: 'https://rufso.orgeo.ru/result/view/31850/s/1',
+        starters: 271,
+        finishers: 247,
         video: 'https://vkvideo.ru/video-9752432_456239160',
         start: 'SKI_RUS',
         prizers: [
@@ -22422,7 +22435,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/31850/s/1',
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 18529,
+            'Ж': 18530
+        }
     },
     {
         id: 'MAJOR_20240307_1',
@@ -22432,6 +22449,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'лонг',
         split: 'https://rufso.orgeo.ru/result/view/31850/s/2',
+        starters: 284,
+        finishers: 277,
         video: 'https://vkvideo.ru/video-9752432_456239161',
         start: 'SKI_RUS',
         prizers: [
@@ -22443,7 +22462,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/31850/s/2',
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 18531,
+            'Ж': 18532
+        }
     },
     {
         id: 'MAJOR_20240309_1',
@@ -22453,6 +22476,9 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 2х',
         res: 'https://orgeo.ru/live/#/31850/3',
+        starters: 64,
+        finishers: 64,
+        orgeo_live: 31850,
         video: 'https://vkvideo.ru/video-9752432_456239164',
         start: 'SKI_RUS',
         prizers: [
@@ -22472,7 +22498,11 @@ let fsorEvents = [
         source: [
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' },
             { url: 'https://rufso.orgeo.ru/result/view/31850/s/1', name: '06.03, rufso.orgeo.ru' }
-        ]
+        ],
+        o_gps: {
+            'М': 18537,
+            'Ж': 18538
+        }
     },
     {
         id: 'MAJOR_20240310_1',
@@ -22482,6 +22512,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'эстафета 3х',
         res: 'https://orientdv.ru/wp-content/uploads/2024/03/ОФИЦИАЛЬНЫЕ-ПРОТОКОЛЫ.zip',
+        starters: 63,
+        finishers: 60,
         video: 'https://vkvideo.ru/video-9752432_456239165',
         start: 'SKI_RUS',
         prizers: [
@@ -22501,7 +22533,11 @@ let fsorEvents = [
         source: [
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' },
             { url: 'https://rufso.orgeo.ru/result/view/31850/s/1', name: '06.03, rufso.orgeo.ru' }
-        ]
+        ],
+        o_gps: {
+            'М': 18552,
+            'Ж': 18550
+        }
     },
     {
         id: 'MAJOR_20240311_1',
@@ -22539,32 +22575,13 @@ let fsorEvents = [
         bulletin: 'https://disk.yandex.ru/i/zdcpsaIR4Rp_7Q',
         res: [
             'https://disk.yandex.ru/i/iPs8yXzjxQrIsg',
-            'http://altaicompass.com/files/rez/20240315_results.html',
-            'https://kfso.ru/docs/24/VS%20Vmeste/240315sv-res.pdf',
-            'http://altaicompass.com/files/rez/20240316_results.html',
-            'http://altaicompass.com/files/rez/20240317_results.html',
-            'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-results-kubok_v2.pdf',
-            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-21.02-PR.pdf',
-            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-22.02-PR.pdf',
-            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-24.02-PR.pdf',
-            'https://o-bash.ru/wp-content/uploads/2024/02/Rezultaty-25.02-PR.pdf',
-            'https://kfso.ru/docs/24/VS%20Vmeste/2024.02.14-vs-sprint.pdf',
-            'https://kfso.ru/docs/24/VS%20Vmeste/2024.02.17-rezultat-vs-ray2.pdf',
-            'https://kfso.ru/docs/24/Spartakiada%202024/2024.02.15-rezultat-su-sprint.pdf'
+            'http://altaicompass.com/files/rez/20240316_results.html'
         ],
-        split: [
-            'http://altaicompass.com/files/rez/20240315_results.html?s_splits=1',
-            'http://altaicompass.com/files/rez/20240316_results.html?s_splits=1',
-            'http://altaicompass.com/files/rez/20240317_results.html?s_splits=1'
-        ],
-        starters: 88,
-        finishers: 76,
+        split: 'http://altaicompass.com/files/rez/20240316_results.html?s_splits=1',
+        starters: 69,
+        finishers: 69,
         coord: [51.0453, 85.6042],
         start: 'SKI_RUS',
-        o_gps: {
-            '15': 18686,
-            '17': 18685
-        },
         endReg: '2024-03-12 18:00'
     },
     {
@@ -22574,7 +22591,10 @@ let fsorEvents = [
         name: 'Чемпионат России, классика, общий старт',
         type: 'SKI',
         fmt: 'классика, общий старт',
-        split: 'https://rufso.orgeo.ru/result/view/33606/s/2',
+        res: 'http://altaicompass.com/files/rez/20240315_results.html',
+        split: ['https://rufso.orgeo.ru/result/view/33606/s/2', 'http://altaicompass.com/files/rez/20240315_results.html?s_splits=1'],
+        starters: 88,
+        finishers: 76,
         start: 'SKI_RUS',
         prizers: [
             {
@@ -22585,7 +22605,8 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/33606/s/2',
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: 18686
     },
     {
         id: 'MAJOR_20240317_1',
@@ -22594,7 +22615,10 @@ let fsorEvents = [
         name: 'Чемпионат России, марафон',
         type: 'SKI',
         fmt: 'марафон',
-        split: 'https://rufso.orgeo.ru/result/view/33606/s/6',
+        res: 'http://altaicompass.com/files/rez/20240317_results.html',
+        split: ['https://rufso.orgeo.ru/result/view/33606/s/6', 'http://altaicompass.com/files/rez/20240317_results.html?s_splits=1'],
+        starters: 88,
+        finishers: 78,
         start: 'SKI_RUS',
         prizers: [
             {
@@ -22605,7 +22629,8 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/33606/s/6',
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: 18685
     },
     {
         id: 'MAJOR_20240401_1',
@@ -22622,8 +22647,8 @@ let fsorEvents = [
         endReg: '2024-03-29 17:00',
         bulletin: 'https://www.fso-sk.ru/content/files/Кубок%20России_Чемп.%20и%20перв._РСО%20Алания_ИБ%202_24-1.pdf',
         res: 'https://rufso.orgeo.ru/event/results/rsoalania24',
-        starters: {'2024-04-02': 259, '2024-04-03': 256, '2024-04-04': 243},
-        finishers: {'2024-04-02': 246, '2024-04-03': 247, '2024-04-04': 223},
+        starters: 256,
+        finishers: 247,
         video: 'https://t.me/lamporient/3788'
     },
     {
@@ -22633,6 +22658,8 @@ let fsorEvents = [
         name: 'Кубок России, многодневный',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Леонид Новиков (Новгородская обл.) - 2, Алексей Асмолов (Респ. Крым) - 3; Ж: Ольга Шмайлова (Санкт-Петербург) - 1, Наталья Ефимова (Московская обл.) - 2, Ирина Лазарева (Воронежская обл.) - 3.',
         fmt: 'многодневный',
+        starters: 259,
+        finishers: 246,
         start: 'RUS_CUP'
     },
     {
@@ -22642,6 +22669,8 @@ let fsorEvents = [
         name: 'Кубок России, лонг, общий старт',
         info: 'М: Кирилл Понамарев (Воронежская обл.) - 1, Леонид Новиков (Новгородская обл.) - 2, Сергей Рыжиков (Севастополь) - 3; Ж: Юлия Новикова (Новгородская обл.) - 1, Ирина Лазарева (Воронежская обл.) - 2, Анна Дворянская (Самарская обл.) - 3.',
         fmt: 'лонг, общий старт',
+        starters: 243,
+        finishers: 223,
         start: 'RUS_CUP'
     },
     {
@@ -22696,8 +22725,8 @@ let fsorEvents = [
         endReg: '2024-05-01',
         bulletin: 'https://orgeo.ru/files/event/file/34244_a700665469.pdf',
         starters: {'2024-05-11': 96, '2024-05-12': 96, '2024-05-13': 99},
-        finishers: {'2024-05-11': 94, '2024-05-12': 80, '2024-05-13': 82}
-    },
+        finishers: {'2024-05-11': 94, '2024-05-12': 80, '2024-05-13': 82},
+   },
     {
         id: 'MAJOR_20240511_1',
         parent: 'MAJOR_20240510_1',
@@ -22705,6 +22734,8 @@ let fsorEvents = [
         name: 'Кубок России, эстафета 2 чел.',
         info: 'М: Воронежская обл. (Илья Малыгин, Михаил Кулешов) - 1, Санкт-Петербург (Николай Кудрявцев, Владислав Логинов) - 2, Санкт-Петербург-2 (Богдан Родионов, Вячеслав Мартыновский) - 3; Ж: Воронежская обл. (Ирина Лазарева, Александра Войтова) - 1, Санкт-Петербург (Полина Морозова, Юлия Усова) - 2, Белгородская обл. (Юлия Будникова, Дарья Борисова) - 3.',
         fmt: 'эстафета 2х',
+        starters: 164,
+        finishers: 161,
         start: 'RUS_CUP'
     },
     {
@@ -22714,6 +22745,8 @@ let fsorEvents = [
         name: 'Кубок России, эстафета 3 чел.',
         info: 'М: Санкт-Петербург (Богдан Родионов, Владислав Логинов, Николай Кудрявцев) - 1, Белгородская обл. (Данил Ткачев, Дмитрий Масловский, Леонид Новиков) - 2, Московская обл. (Сергей Пешиков, Кирилл Комаров, Владислав Малышев) - 3; Ж: Санкт-Петербург (Юлия Усова, Злата Малышева, Ольга Годлевская) - 1, Воронежская обл. (Анна Державина, Александра Войтова, Мария Кустова) - 2, Воронежская обл.-2 (Лилия Калинина, Татьяна Скачкова, Ирина Лазарева) - 3.',
         fmt: 'эстафета 3х',
+        starters: 167,
+        finishers: 151,
         start: 'RUS_CUP'
     },
     {
@@ -22723,6 +22756,8 @@ let fsorEvents = [
         name: 'Кубок России, эстафета 4 чел. (2М+2Ж)',
         info: 'МЖ: Санкт-Петербург (Евгений Годлевский, Дмитрий Поляков, Юлия Усова, Ольга Годлевская) - 1, Воронежская обл. (Александр Малыгин, Илья Малыгин, Ирина Лазарева, Александра Войтова) - 2, Воронежская обл.-2 (Константин Кралинов, Михаил Кулешов, Анна Державина, Мария Кустова) - 3.',
         fmt: 'эстафета 4х (2М+2Ж)',
+        starters: 162,
+        finishers: 143,
         start: 'RUS_CUP'
     },
     {
@@ -22743,13 +22778,10 @@ let fsorEvents = [
         orgeo_live: true,
         endReg: '2024-05-12 23:55',
         res: [
-            'https://o-site.spb.ru/_races/240519_russia/240518_results_.pdf',
             'https://o-site.spb.ru/_races/240519_russia/Official_results_Russia_SPb.zip',
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
-        starters: {'2024-05-17': 157, '2024-05-18': 140, '2024-05-19': 148},
-        finishers: {'2024-05-17': 153, '2024-05-18': 136, '2024-05-19': 139},
         photo: 'http://disk.yandex.ru/d/gauoPfUSaHxVlQ',
         info: '16-20 мая 2024 года в Санкт-Петербурге пройдёт Чемпионат России по спортивному ориентированию (спринтерские дисциплины). Проводящая организация: Федерация спортивного ориентирования Санкт-Петербурга. Программа: 16.05 (четверг) — день приезда. Работа комиссии по допуску участников с 13:00 до 17:00. Совещание представителей команд в 18:00. («Галерея 2/17» , 2-я линия Васильевского острова, д.17). 17.05 (пятница) — кросс-эстафета-4 человека (0830081811Я) 18.05 (суббота) — кросс-спринт (0830011811Я) 19.05 (воскресенье) — кросс-спринт-общий старт (0830091811Я) 20.05 (понедельник) — день отъезда',
         video: [
@@ -22767,11 +22799,6 @@ let fsorEvents = [
             'https://t.me/lamporient/4253',
             'https://www.youtube.com/watch?v=YcmiQ1uL6J4'
         ],
-        o_gps: {
-            '17': 19452,
-            '19-М': 19474,
-            '19-Ж': 19473
-        },
         owner: 'SFSO_SPB',
         o_site: '240519_russia',
         bulletin: 'https://o-site.spb.ru/_races/240519_russia/Infbul3_final_.pdf',
@@ -22793,6 +22820,8 @@ let fsorEvents = [
         ],
         fmt: 'эстафета 4х (2М+2Ж)',
         res: 'https://o-site.spb.ru/_races/240519_russia/Official_results_Russia_SPb.zip',
+        starters: 143,
+        finishers: 133,
         photo: 'https://vk.com/album-154221178_302861876',
         start: ['RUS','RUS_2024'],
         prizers: [
@@ -22807,7 +22836,8 @@ let fsorEvents = [
         source: [
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' },
             'https://o-site.spb.ru/_races/240519_russia/240518_results_.pdf'
-        ]
+        ],
+        o_gps: 19452
     },
     {
         id: 'SPB_20240518_3',
@@ -22818,7 +22848,10 @@ let fsorEvents = [
             'https://t.me/zamposto/246',
             'https://t.me/maxmishany/214'
         ],
+        res: 'https://o-site.spb.ru/_races/240519_russia/240518_results_.pdf',
         split: 'https://rufso.orgeo.ru/result/view/33466/s/2',
+        starters: 157,
+        finishers: 153,
         fmt: 'спринт',
         photo: 'https://vk.com/album-154221178_302861880',
         start: ['RUS','RUS_2024'],
@@ -22840,6 +22873,8 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт, общий старт',
         fmt: 'спринт, общий старт',
         split: 'https://rufso.orgeo.ru/result/view/33466/s/4',
+        starters: 148,
+        finishers: 139,
         photo: 'https://vk.com/album-154221178_302861896',
         video: [
             'https://t.me/lamporient/4206',
@@ -22857,7 +22892,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/33466/s/4',
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 19474,
+            'Ж': 19473
+        }
     },
     {
         id: 'MAJOR_20240523_2',
@@ -22872,7 +22911,11 @@ let fsorEvents = [
         coord: [55.605457, 37.899368],
         start: 'RUS_CUP',
         orgeo: 35988,
-        res: 'https://rufso.orgeo.ru/event/results/35988'
+        res: 'https://rufso.orgeo.ru/event/results/35988',
+        o_gps: {
+            '26-М': 19540,
+            '26-Ж': 19541
+        }
     },
     {
         id: 'MAJOR_20240524_1',
@@ -22883,7 +22926,11 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'общий старт',
         start: 'RUS_CUP',
-        o_stuff: [6586, 6591, 6592]
+        o_stuff: [6586, 6591, 6592],
+        o_gps: {
+            'М': 19536,
+            'Ж': 19537
+        }
     },
     {
         id: 'MAJOR_20240525_1',
@@ -22894,7 +22941,11 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'классика',
         start: 'RUS_CUP',
-        o_stuff: 6593
+        o_stuff: 6593,
+        o_gps: {
+            'М': 19538,
+            'Ж': 19539
+        }
     },
     {
         id: 'MAJOR_20240627_1',
@@ -22911,11 +22962,7 @@ let fsorEvents = [
         bulletin: 'https://mosorient.ru/wp-content/uploads/2024/06/mtbo_msk2024_bul3.pdf',
         res: 'https://rufso.orgeo.ru/event/results/36580',
         coord: [55.75056, 37.6175],
-        start: 'MTBO_RUS',
-        o_gps: {
-            '30-М': 19936,
-            '30-Ж': 19941
-        }
+        start: 'MTBO_RUS'
     },
     {
         id: 'MAJOR_20240628_1',
@@ -22926,6 +22973,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'эстафета 2х',
         res: 'https://web.archive.org/web/20240807182157/https://skiorient.ru/doc/2024/chemp_velo/ЧР_велокросс_27-30.06.pdf',
+        starters: 223,
+        finishers: 204,
         photo: 'https://vk.com/album-169497358_303326101',
         video: [
             'https://t.me/lamporient/4602',
@@ -22959,6 +23008,8 @@ let fsorEvents = [
         name: 'Чемпионат России, общий старт',
         link: 'https://t.me/pahat_nelzya_otdyhat/90',
         split: 'https://rufso.orgeo.ru/result/view/36580/s/3',
+        starters: 278,
+        finishers: 253,
         type: 'VELO',
         fmt: 'общий старт',
         o_stuff: 6767,
@@ -22977,7 +23028,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/36580/s/3',
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 19936,
+            'Ж': 19941
+        }
     },
     {
         id: 'MAJOR_20240710_2',
@@ -23053,9 +23108,7 @@ let fsorEvents = [
         endReg: '2024-08-15 23:00',
         bulletin: 'https://smolfso.ru/wp-content/uploads/2024/07/bjulleten-2.-smolensk-kr-vs-19-26.08.2024.pdf',
         res: 'https://rufso.orgeo.ru/event/results/34240',
-        starters: {'2024-08-23': 639, '2024-08-24': 668, '2024-08-25': 638},
-        finishers: {'2024-08-23': 608, '2024-08-24': 635, '2024-08-25': 580}
-    },
+   },
     {
         id: 'MAJOR_20240823_1',
         parent: 'MAJOR_20240822_1',
@@ -23063,6 +23116,8 @@ let fsorEvents = [
         name: 'Кубок России, классика',
         info: 'М: Михаил Кулешов (Воронежская обл.) - 1, Марк Тутынин (Владимирская обл.) - 2, Дмитрий Наконечный (Калининградская обл.) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Ольга Шмайлова (Санкт-Петербург) - 2, Татьяна Рябкина (Новгородская обл.) - 3.',
         fmt: 'классика',
+        starters: 639,
+        finishers: 608,
         start: 'RUS_CUP'
     },
     {
@@ -23072,6 +23127,8 @@ let fsorEvents = [
         name: 'Кубок России, лонг',
         info: 'М: Марк Тутынин (Владимирская обл.) - 1, Дмитрий Наконечный (Калининградская обл.) - 2, Николай Кудрявцев (Санкт-Петербург) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Ольга Шмайлова (Санкт-Петербург) - 2, Ирина Лазарева (Воронежская обл.) - 3.',
         fmt: 'лонг',
+        starters: 668,
+        finishers: 635,
         start: 'RUS_CUP'
     },
     {
@@ -23081,6 +23138,8 @@ let fsorEvents = [
         name: 'Кубок России, классика, общий старт',
         info: 'М: Михаил Кулешов (Воронежская обл.) - 1, Илья Малыгин (Воронежская обл.) - 2, Марк Тутынин (Владимирская обл.) - 3; Ж: Ольга Шмайлова (Санкт-Петербург) - 1, Юлия Новикова (Новгородская обл.) - 2, Екатерина Никитина (Новгородская обл.) - 3.',
         fmt: 'классика, общий старт',
+        starters: 638,
+        finishers: 580,
         start: 'RUS_CUP'
     },
     {
@@ -23120,12 +23179,6 @@ let fsorEvents = [
         endReg: '2024-08-26',
         bulletin: 'https://orgeo.ru/files/event/file/36992_a66db3d97a.pdf',
         res: 'https://rufso.orgeo.ru/event/results/kubok2024',
-        o_gps: {
-            '31-М': 20326,
-            '31-Ж': 20327,
-            '01-М': 20333,
-            '01-Ж': 20334
-        },
         video: 'https://t.me/lamporient/5116',
         map: ['khimki_2024', 'khimki_tolstogo_2024']
     },
@@ -23145,7 +23198,11 @@ let fsorEvents = [
         name: 'Кубок России, спринт',
         info: 'М: Даниил Кашин (Саратовская обл.) - 1, Алексей Асмолов (Респ. Крым) - 2, Илья Малыгин (Воронежская обл.) - 3; Ж: Екатерина Савкина (Ленинградская обл.) - 1, Анастасия Рудная (Владимирская обл.) - 2, Анна Дворянская (Самарская обл.) - 3.',
         fmt: 'спринт',
-        start: 'RUS_CUP'
+        start: 'RUS_CUP',
+        o_gps: {
+            'М': 20326,
+            'Ж': 20327
+        }
     },
     {
         id: 'MAJOR_20240901_1',
@@ -23154,7 +23211,11 @@ let fsorEvents = [
         name: 'Кубок России, спринт, общий старт',
         info: 'М: Даниил Фомин (Саратовская обл.) - 1, Павел Егоров (Нижегородская обл.) - 2, Даниил Кашин (Саратовская обл.) - 3; Ж: Анастасия Рудная (Владимирская обл.) - 1, Анна Дворянская (Самарская обл.) - 2, Александра Войтова (Воронежская обл.) - 3.',
         fmt: 'спринт, общий старт',
-        start: 'RUS_CUP'
+        start: 'RUS_CUP',
+        o_gps: {
+            'М': 20333,
+            'Ж': 20334
+        }
     },
     {
         id: 'MAJOR_20240903_1',
@@ -23168,21 +23229,9 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт, классика, эстафета 3х, лонг',
         res: 'https://rufso.orgeo.ru/event/results/36999',
-        starters: {'2024-09-04': 140, '2024-09-05': 142, '2024-09-08': 167},
-        finishers: {'2024-09-04': 133, '2024-09-05': 140, '2024-09-08': 151},
         coord: [56.32694, 44.0075],
         photo: 'https://vk.com/album-365697_302976534',
         start: 'MTBO_RUS',
-        o_gps: {
-            '04-М': 20363,
-            '04-Ж': 20364,
-            '05-М': 20366,
-            '05-Ж': 20367,
-            '07-М': 20379,
-            '07-Ж': 20380,
-            '08-М': 20450,
-            '08-Ж': 20451
-        },
         endReg: '2024-09-01 23:55'
     },
     {
@@ -23193,6 +23242,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'спринт',
         split: 'https://rufso.orgeo.ru/result/view/36999/s/2',
+        starters: 140,
+        finishers: 133,
         o_stuff: 6931,
         photo: [
             'https://vk.com/album-365697_302929617',
@@ -23212,7 +23263,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/36999/s/2',
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 20363,
+            'Ж': 20364
+        }
     },
     {
         id: 'MAJOR_20240905_1',
@@ -23222,6 +23277,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'классика',
         split: 'https://rufso.orgeo.ru/result/view/36999/s/3',
+        starters: 142,
+        finishers: 140,
         o_stuff: 6933,
         photo: [
             'https://vk.com/album-365697_303025070',
@@ -23242,7 +23299,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/36999/s/3',
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 20366,
+            'Ж': 20367
+        }
     },
     {
         id: 'MAJOR_20240907_1',
@@ -23252,6 +23313,9 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'эстафета 3х',
         res: 'https://orgeo.ru/live/#/36999/4',
+        starters: 169,
+        finishers: 160,
+        orgeo_live: 36999,
         o_stuff: 6942,
         photo: [
             'https://vk.com/album-365697_303047987',
@@ -23277,7 +23341,11 @@ let fsorEvents = [
         source: [
             { name: 'Результаты ФСОР 2024, стр. 3 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' },
             { url: 'https://rufso.orgeo.ru/result/view/36999/s/2', name: '04.09, rufso.orgeo.ru' }
-        ]
+        ],
+        o_gps: {
+            'М': 20379,
+            'Ж': 20380
+        }
     },
     {
         id: 'MAJOR_20240908_1',
@@ -23287,6 +23355,8 @@ let fsorEvents = [
         type: 'VELO',
         fmt: 'лонг',
         split: 'https://rufso.orgeo.ru/result/view/36999/s/5',
+        starters: 167,
+        finishers: 151,
         photo: [
             'https://vk.com/album-365697_303034264',
             'https://vk.com/album-365697_302994336'
@@ -23301,7 +23371,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/36999/s/5',
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 20450,
+            'Ж': 20451
+        }
     },
     {
         id: 'MAJOR_20240905_2',
@@ -23354,38 +23428,21 @@ let fsorEvents = [
         bulletin: 'https://orgeo.ru/files/event/file/36257_241fe148c4.pdf',
         res: [
             'https://disk.yandex.ru/d/bwxW9ZlrdYWVzw',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130318.html',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html',
             'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html',
             'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130331.pdf',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?sportorg=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?sportorg=1',
             'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?sportorg=1',
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
-        split: [
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130318.html?s_splits=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?s_splits=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?s_splits=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?s_splits=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?sportorg=1&s_splits=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?sportorg=1&s_splits=1',
-            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?sportorg=1&s_splits=1'
-        ],
+        split: ['https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?s_splits=1', 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130328.html?sportorg=1&s_splits=1'],
+        starters: 102,
+        finishers: 0,
         coord: [55.66864, 60.36021],
         maps: [
             // 'https://disk.yandex.ru/i/fFYLF5QiivV6GA'
         ],
         photo: 'https://vk.com/album-188335534_302658414',
         start: 'RUS',
-        o_gps: {
-            '18-М': 20529,
-            '18-Ж': 20531,
-            '19-М': 20530,
-            '19-Ж': 20543
-        },
         endReg: '2024-09-16 15:00'
     },
     {
@@ -23397,7 +23454,10 @@ let fsorEvents = [
             'https://t.me/kuleshow1/179',
             'https://t.me/Yury_Masnyy/124'
         ],
-        split: 'https://rufso.orgeo.ru/result/view/36257/s/2',
+        res: 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130318.html',
+        split: ['https://rufso.orgeo.ru/result/view/36257/s/2', 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130318.html?s_splits=1'],
+        starters: 120,
+        finishers: 114,
         fmt: 'классика',
         o_stuff: [6973, 7009],
         start: 'RUS',
@@ -23413,7 +23473,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/36257/s/2',
             { name: 'Результаты ФСОР 2024, стр. 3 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 20529,
+            'Ж': 20531
+        }
     },
     {
         id: 'MAJOR_20240919_1',
@@ -23424,7 +23488,14 @@ let fsorEvents = [
             'https://t.me/kuleshow1/180',
             'https://t.me/Yury_Masnyy/126'
         ],
-        split: 'https://rufso.orgeo.ru/result/view/36257/s/3',
+        res: ['https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html', 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?sportorg=1'],
+        split: [
+            'https://rufso.orgeo.ru/result/view/36257/s/3',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?s_splits=1',
+            'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130321.html?sportorg=1&s_splits=1'
+        ],
+        starters: 105,
+        finishers: 84,
         fmt: 'лонг',
         o_stuff: [6974, 7010],
         start: 'RUS',
@@ -23441,7 +23512,11 @@ let fsorEvents = [
             'https://rufso.orgeo.ru/result/view/36257/s/3',
             { name: 'Результаты ФСОР 2024, стр. 3 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)', for: 'M' },
             { name: 'Результаты ФСОР 2024, стр. 2 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)', for: 'W' }
-        ]
+        ],
+        o_gps: {
+            'М': 20530,
+            'Ж': 20543
+        }
     },
     {
         id: 'MAJOR_20240921_1',
@@ -23449,8 +23524,10 @@ let fsorEvents = [
         date: '2024-09-21',
         name: 'Чемпионат России, эстафета 2 чел.',
         fmt: 'эстафета 2х',
-        res: 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html',
-        split: 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?s_splits=1',
+        res: ['https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html', 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?sportorg=1'],
+        split: ['https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?s_splits=1', 'https://o-chel.ru/upload/information_system_16/2/2/5/item_2253/information_items_property_130323.html?sportorg=1&s_splits=1'],
+        starters: 110,
+        finishers: 0,
         o_stuff: 6975,
         start: 'RUS',
         prizers: [
@@ -23479,6 +23556,9 @@ let fsorEvents = [
         name: 'Чемпионат России, эстафета 3 чел.',
         fmt: 'эстафета 3х',
         res: 'https://orgeo.ru/live/#/36257/6',
+        starters: 102,
+        finishers: 96,
+        orgeo_live: 36257,
         o_stuff: [6985, 7011],
         photo: 'https://vk.com/album-365697_303161191',
         start: 'RUS',
@@ -23517,9 +23597,7 @@ let fsorEvents = [
         endReg: '2024-09-13 23:55',
         bulletin: 'https://orient.nsk.ru/images/clubs/fso-nso/2024/09/2024-sibirskie-prostory-bulletin-no2.pdf',
         res: 'https://rufso.orgeo.ru/event/results/prostory2024',
-        starters: {'2024-09-21': 169, '2024-09-22': 163},
-        finishers: {'2024-09-21': 160, '2024-09-22': 152}
-    },
+   },
     {
         id: 'MAJOR_20240919_2',
         parent: 'MAJOR_20240918_2',
@@ -23528,6 +23606,8 @@ let fsorEvents = [
         info: 'МЖ: Владимирская обл.-1 (Антон Фолифоров, Светлана Фолифорова) - 1, Владимирская обл.-2 (Александр Трунин, Татьяна Губернаторова) - 2, Санкт-Петербург (Евгений Логвинчук, Алена Аксенова) - 3.',
         type: 'VELO',
         fmt: 'эстафета 2х (1М+1Ж)',
+        starters: 270,
+        finishers: 256,
         start: 'RUS_CUP'
     },
     {
@@ -23538,6 +23618,8 @@ let fsorEvents = [
         info: 'МЖ: Московская обл. (Данил Бузовкин, Александра Гулевских, Валерий Глухов) - 1, Владимирская обл. (Александр Трунин, Светлана Фолифорова, Антон Фолифоров) - 2, Москва (Павел Радкевич, Анна Митерёва, Григорий Медведев) - 3.',
         type: 'VELO',
         fmt: 'эстафета 3х (2М+1Ж)',
+        starters: 122,
+        finishers: 121,
         start: 'RUS_CUP'
     },
     {
@@ -23548,6 +23630,8 @@ let fsorEvents = [
         info: 'М: Антон Фолифоров (Владимирская обл.) - 1, Григорий Медведев (Москва) - 2, Валерий Глухов (Московская обл.) - 3; Ж: Светлана Фолифорова (Владимирская обл.) - 1, Александра Димова (Новосибирская обл.) - 2, Татьяна Губернаторова (Владимирская обл.) - 3.',
         type: 'VELO',
         fmt: 'спринт',
+        starters: 169,
+        finishers: 160,
         start: 'RUS_CUP'
     },
     {
@@ -23558,6 +23642,8 @@ let fsorEvents = [
         info: 'М: Антон Фолифоров (Владимирская обл.) - 1, Григорий Медведев (Москва) - 2, Даниил Бузовкин (Московская обл.) - 3; Ж: Светлана Фолифорова (Владимирская обл.) - 1, Татьяна Губернаторова (Владимирская обл.) - 2, Алёна Аксёнова (Санкт-Петербург) - 3.',
         type: 'VELO',
         fmt: 'лонг',
+        starters: 163,
+        finishers: 152,
         start: 'RUS_CUP'
     },
     {
@@ -23648,6 +23734,8 @@ let fsorEvents = [
         name: 'Чемпионат России, выбор',
         link: 'https://t.me/zamposto/726',
         split: 'https://rufso.orgeo.ru/result/view/37240/s/2',
+        starters: 81,
+        finishers: 79,
         fmt: 'выбор',
         o_stuff: 7053,
         start: 'RUS',
@@ -23673,6 +23761,8 @@ let fsorEvents = [
         name: 'Чемпионат России, марафон',
         link: 'https://t.me/zamposto/727',
         split: 'https://rufso.orgeo.ru/result/view/37240/s/4',
+        starters: 80,
+        finishers: 72,
         fmt: 'марафон',
         o_stuff: [7054, 7055],
         start: 'RUS',
@@ -23710,8 +23800,8 @@ let fsorEvents = [
             'https://ms.r52.ru/%d1%81%d0%bf%d0%be%d1%80%d1%82%d0%b8%d0%b2%d0%bd%d0%b0%d1%8f-%d1%88%d0%ba%d0%be%d0%bb%d0%b0-2/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d0%b8%d0%b2%d0%bd%d0%be%d1%81%d1%82%d1%8c/',
             'https://ms.r52.ru/category/%d1%80%d0%b5%d0%b7%d1%83%d0%bb%d1%8c%d1%82%d0%b0%d1%82%d1%8b-%d1%81%d0%be%d1%80%d0%b5%d0%b2%d0%bd%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d0%b9/'
         ],
-        starters: {'2024-11-02': 593, '2024-11-03': 0, '2024-11-04': 562},
-        finishers: {'2024-11-02': 560, '2024-11-03': 0, '2024-11-04': 474},
+        starters: 538,
+        finishers: 487,
         coord: [44.611, 40.111],
         photo: 'https://disk.yandex.ru/d/UuL3B-SQLiG6jA',
         start: 'RUS',
@@ -23724,6 +23814,8 @@ let fsorEvents = [
         name: 'Чемпионат России, классика, общий старт',
         fmt: 'классика, общий старт',
         res: 'https://rufso.orgeo.ru/result/view/37314/s/2',
+        starters: 593,
+        finishers: 560,
         start: 'RUS',
         prizers: [
             {
@@ -23743,6 +23835,8 @@ let fsorEvents = [
         name: 'Чемпионат России, лонг, общий старт',
         fmt: 'лонг, общий старт',
         res: 'https://rufso.orgeo.ru/result/view/37314/s/5',
+        starters: 562,
+        finishers: 474,
         video: [
             'https://t.me/lamporient/5519',
             'https://t.me/lamporient/5522'
@@ -23801,8 +23895,6 @@ let fsorEvents = [
         orgeo: 37081,
         orgeo_live: true,
         endReg: '2024-12-04 08:00',
-        starters: {'2024-12-06': 400, '2024-12-07': 5, '2024-12-08': 402},
-        finishers: {'2024-12-06': 370, '2024-12-07': 5, '2024-12-08': 337},
         video: 'https://t.me/lamporient/5671',
         map: 'gornozavodsk_ski_2016_01_23'
     },
@@ -23814,6 +23906,8 @@ let fsorEvents = [
         info: 'М: Владислав Киселев (Пермский край) - 1, Александр Павленко (Пермский край) - 2, Матвей Калинин (Москва) - 3; Ж: Мария Кечкина (Пермский край) - 1, Татьяна Оборина (Пермский край) - 2, Алина Игнатова (Хабаровский край) - 3.',
         type: 'SKI',
         fmt: 'классика, общий старт',
+        starters: 400,
+        finishers: 370,
         start: 'RUS_CUP'
     },
     {
@@ -23824,6 +23918,8 @@ let fsorEvents = [
         info: 'М: Владислав Киселев (Пермский край) - 1, Егор Сопов (Пермский край) - 2, Александр Павленко (Пермский край) - 3; Ж: Мария Кечкина (Пермский край) - 1, Алина Игнатова (Хабаровский край) - 2, Татьяна Оборина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'многодневная',
+        starters: 5,
+        finishers: 5,
         start: 'RUS_CUP'
     },
     {
@@ -23834,6 +23930,8 @@ let fsorEvents = [
         info: 'М: Артемий Дорма (Челябинская обл.) - 1, Егор Сопов (Пермский край) - 2, Матвей Калинин (Москва) - 3; Ж: Ксения Евсикова (Москва) - 1, Татьяна Оборина (Пермский край) - 2, Мария Кечкина (Пермский край) - 3.',
         type: 'SKI',
         fmt: 'лонг, общий старт',
+        starters: 402,
+        finishers: 337,
         start: 'RUS_CUP'
     },
     {
@@ -23854,26 +23952,17 @@ let fsorEvents = [
         bulletin: 'https://orgeo.ru/files/event/file/38693_65172fbb3c.pdf',
         res: [
             'http://orient.tomsk.ru/data/2024chr_official.zip',
-            'http://orient.tomsk.ru/data/20241213_res.html',
-            'http://orient.tomsk.ru/data/20241214_res.pdf',
-            'http://orient.tomsk.ru/data/20241215_res.pdf',
             'http://orient.tomsk.ru//data/Сибирский_Меридиан_13.12.25.pdf',
-            'http://orient.tomsk.ru//data/Сибирский_Меридиан_14.12.25.pdf'
+            'http://orient.tomsk.ru//data/Сибирский_Меридиан_14.12.25.pdf',
+            'http://orient.tomsk.ru//data/rez23.02.2024.pdf',
+            'http://orient.tomsk.ru//data/Rezultaty_25_02_2024.pdf'
         ],
-        split: 'http://orient.tomsk.ru/data/20241213_res.html?s_splits=1',
-        starters: {'2024-12-14': 253, '2024-12-15': 247},
-        finishers: {'2024-12-14': 231, '2024-12-15': 220},
+        split: 'http://orient.tomsk.ru//data/Splity_25_02_2024.pdf',
+        starters: {'? Сибирский_Меридиан_13.12.25': 70, '? Сибирский_Меридиан_14.12.25': 74},
+        finishers: {'? Сибирский_Меридиан_13.12.25': 60, '? Сибирский_Меридиан_14.12.25': 68},
         coord: [56.48861, 84.95222],
         photo: 'https://vk.com/album-131607891_305532291',
         start: 'SKI_RUS',
-        o_gps: {
-            '13-М': 21257,
-            '13-Ж': 21258,
-            '14-М': 21269,
-            '14-Ж': 21268,
-            '15-М': 21270,
-            '15-Ж': 21271
-        },
         endReg: '2024-12-10 17:00'
     },
     {
@@ -23883,7 +23972,10 @@ let fsorEvents = [
         name: 'Чемпионат России, спринт',
         type: 'SKI',
         fmt: 'спринт',
-        split: 'https://rufso.orgeo.ru/result/view/38693/s/2',
+        res: 'http://orient.tomsk.ru/data/20241213_res.html',
+        split: ['https://rufso.orgeo.ru/result/view/38693/s/2', 'http://orient.tomsk.ru/data/20241213_res.html?s_splits=1'],
+        starters: 254,
+        finishers: 238,
         maps: [
             // 'https://cloud.mail.ru/public/YaxX/8QFBehYJP'
             // 'https://t.me/evseniaa/2944?single', // 13.12.2024 спринт, ЖЭ (фото в Telegram)
@@ -23899,7 +23991,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/38693/s/2',
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 21257,
+            'Ж': 21258
+        }
     },
     {
         id: 'MAJOR_20241214_1',
@@ -23909,6 +24005,8 @@ let fsorEvents = [
         type: 'SKI',
         fmt: 'многодневная',
         res: 'http://orient.tomsk.ru/data/20241214_res.pdf',
+        starters: 253,
+        finishers: 231,
         maps: [
             // 'https://cloud.mail.ru/public/wTk6/F5UAn5AZW'
         ],
@@ -23924,7 +24022,11 @@ let fsorEvents = [
         source: [
             { url: 'https://rufso.orgeo.ru/result/view/38693/s/2', name: '13.12, rufso.orgeo.ru' },
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 21269,
+            'Ж': 21268
+        }
     },
     {
         id: 'MAJOR_20241215_1',
@@ -23933,7 +24035,10 @@ let fsorEvents = [
         name: 'Чемпионат России, лонг, общий старт',
         type: 'SKI',
         fmt: 'лонг, общий старт',
-        split: 'https://rufso.orgeo.ru/result/view/38693/s/4',
+        res: ['http://orient.tomsk.ru/data/20241215_res.pdf', 'https://www.orienteer.ru/wp-content/uploads/2024/12/20241215_protokol_rezultatov.html?sportorg=1'],
+        split: ['https://rufso.orgeo.ru/result/view/38693/s/4', 'https://www.orienteer.ru/wp-content/uploads/2024/12/20241215_protokol_rezultatov.html?sportorg=1&s_splits=1'],
+        starters: 246,
+        finishers: 219,
         maps: [
             // 'https://cloud.mail.ru/public/AApp/rLXP5cyCu'
         ],
@@ -23949,7 +24054,11 @@ let fsorEvents = [
         source: [
             'https://rufso.orgeo.ru/result/view/38693/s/4',
             { name: 'Результаты ФСОР 2024, стр. 1 (файл 2024_rezultaty_iz_otcheta.pdf из архива Triton)' }
-        ]
+        ],
+        o_gps: {
+            'М': 21270,
+            'Ж': 21271
+        }
     },
     {
         id: 'MAJOR_20241219_1',

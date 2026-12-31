@@ -1916,6 +1916,29 @@ def orgeo_program(text):
     return out
 
 
+ORGEO_LIVE_DAY = re.compile(r'<a\b[^>]*href="[^"]*/live/#/[\w-]+/(\d+)"[^>]*>', re.I)
+
+
+def orgeo_live_days(text):
+    """Номера дней трансляции со страницы события: {'8': ['2024-01-16', 'ЛГ - маркированная трасса']}. Кнопка «Live» стоит
+    в программе под своим стартом, а номера идут с пропусками (31850: 1, 2, 10, 3, 9; 30683: 8, 9, 10) — по порядку
+    строк программы их не узнать."""
+    plain = ORGEO_LIVE_DAY.sub(lambda m: '\n@@%s@@\n' % m.group(1), text)
+    plain = html.unescape(re.sub(r'<(?:br|/?(?:p|div|li|tr|td|h\d))\b[^>]*>', '\n', plain, flags=re.I))
+    plain = re.sub(r'<[^>]*>', ' ', plain)
+    out, cur = {}, None
+    for x in plain.splitlines():
+        m = ORGEO_DAY.search(x)
+        if m:
+            d = _date(m.group(3), m.group(2), m.group(1))
+            cur = [d.isoformat(), ' '.join(m.group(4).split())[:120]] if d else None
+            continue
+        m = re.fullmatch(r'\s*@@(\d+)@@\s*', x)
+        if m and cur:
+            out.setdefault(m.group(1), cur)
+    return out
+
+
 NO_RACE = re.compile(r'приезд|заезд|отъезд|комисси|мандат|регистрац|тренировк', re.I)
 RACE_WORDS = re.compile(r'кросс|классик|спринт|лонг|эстафет|маркир|комбинац|многоднев|гонк|выбор|направлени|финал|пролог|'
                         r'общий старт|марафон|рогейн', re.I)
@@ -3143,6 +3166,9 @@ class Job:
         fit = lambda days: {d for d in days if r.d0 <= d <= r.d1}
         name, body = fit(self.name_dates(url)), fit(dt.date.fromisoformat(d) for d in (e or {}).get('dates', []))
         if len(name) == 1 and len(body) < 2 and not body - name:
+            head = [dt.date.fromisoformat(d) for d in (e or {}).get('dates', [])]
+            if head and all(abs((d - min(name)).days) > 10 for d in head):
+                return None                 # в шапке совсем другая дата: протокол, видимо, чужой («240315sv-res.pdf» от 15.02)
             return name.pop()
         if not name and len(body) == 1 and conf != 'low' and kind in ('res', 'split', 'mixed') \
                 and str((e or {}).get('fmt', '')).endswith('html'):
@@ -3583,7 +3609,10 @@ class Job:
             p = self.store.pages.get(ukey(u))
             return (not self.net.offline and p is not None and not p.get('error')
                     and p.get('idv') != ORGEO_ID_VERSION and not u.rstrip('/').rsplit('/', 1)[-1].isdigit())
-        todo = [u for u, d in pages.items() if self.need_page(u, d) or stale_id(u)] + \
+        def no_days(u):                 # есть вкладка Live, а номера дней со страницы ещё не читались — один раз
+            p = self.store.pages.get(ukey(u))
+            return not self.net.offline and p is not None and not p.get('error') and p.get('live') and 'lives' not in p
+        todo = [u for u, d in pages.items() if self.need_page(u, d) or stale_id(u) or no_days(u)] + \
             [u for u, d in ahead.items() if self.need_live_page(u, d) or stale_id(u)]
         label = self.step('orgeo: страницы событий', len(todo))
         if todo:
@@ -3600,7 +3629,7 @@ class Job:
                 num = (next(g for g in own.groups() if g) if own else
                        max(set(found), key=found.count) if found else None)
                 return u, dict(url=u, checked=self.today.isoformat(), program=orgeo_program(text), event=num,
-                               idv=ORGEO_ID_VERSION, live=bool(ORGEO_LIVE_LINK.search(text)))
+                               lives=orgeo_live_days(text), idv=ORGEO_ID_VERSION, live=bool(ORGEO_LIVE_LINK.search(text)))
             with cf.ThreadPoolExecutor(max(1, self.a.workers)) as pool:
                 for k, (u, p) in enumerate(pool.map(page, todo), 1):
                     old = self.store.pages.get(ukey(u), {})
@@ -3608,8 +3637,9 @@ class Job:
                         p['program'] = old['program']
                     if p.get('error') and old.get('event'):
                         p['event'] = old['event']
-                    if p.get('error') and old.get('live'):
-                        p['live'] = old['live']
+                    for f in ('live', 'lives'):
+                        if p.get('error') and old.get(f):
+                            p[f] = old[f]
                     if (p.get('event') and old.get('event') and str(p['event']) != str(old['event'])
                             and not str(u).rstrip('/').rsplit('/', 1)[-1].isdigit()):
                         # псевдоним: номер был узнан неверно — дни чужого события больше не относятся к записям
@@ -3632,29 +3662,37 @@ class Job:
                 Report.add(self.rep.manual, 'orgeo: у события «%s» (%s) не удалось узнать номер' % (
                     ref, self.group_text(recs)))
                 continue
-            ev = events.setdefault(int(num), [[], []])
+            ev = events.setdefault(int(num), [[], [], {}])
             ev[0] += [r for r in recs if r not in ev[0]]
             if page.get('program') and not ev[1]:
                 ev[1] = page['program']
+            if page.get('lives') and not ev[2]:
+                ev[2] = {int(s): v for s, v in page['lives'].items()}
         # дни: по программе события, без программы — подряд до первого пустого (пустой день 1 — пробуется и день 2; все дни программы пустые — ещё один день)
-        plan = [(n, recs, prog_days) for n, (recs, prog_days) in sorted(events.items())]
+        # и все дни, на которые страница события ссылается кнопками «Live» (номера бывают с пропусками)
+        plan = [(n, recs, prog_days, lives) for n, (recs, prog_days, lives) in sorted(events.items())]
         label = self.step('orgeo: дни событий', len(plan) if not self.net.offline else 0, 'проверить событий')
         prog = OG.Progress(max(1, len(plan)))
 
         def event(item):
-            n, recs, prog_days = item
+            n, recs, prog_days, lives = item
             out = []
             seen = False                            # уже был день с участниками
             reused = False                          # на странице есть дни прежних стартов (orgeo_past)
-            for s in range(1, ORGEO_REUSED_DAYS + 1):
-                if s > ORGEO_MAX_DAYS and not reused:
-                    break
-                in_prog = s <= len(prog_days)
+            done = False                            # дни подряд кончились — дальше только дни из lives
+            for s in list(range(1, ORGEO_REUSED_DAYS + 1)) + sorted(x for x in lives if x > ORGEO_REUSED_DAYS):
+                if done and s not in lives:
+                    continue
+                if s > ORGEO_MAX_DAYS and not reused and s not in lives:
+                    done = True
+                    continue
+                in_prog = s <= len(prog_days) or s in lives
                 # по программе — все её дни; если все пустые, ещё ORGEO_LEAD_EMPTY - 1 день сверх программы
                 # (у 33534 в программе один день, а протокол — в дне 2)
                 if prog_days and not in_prog and not reused and (seen or s > len(prog_days) + ORGEO_LEAD_EMPTY - 1):
-                    break
-                day = dt.date.fromisoformat(prog_days[s - 1]['date']) if in_prog else last(recs)
+                    done = True
+                    continue
+                day = dt.date.fromisoformat(lives[s][0] if s in lives else prog_days[s - 1]['date']) if in_prog else last(recs)
                 jurl, xurl = ORGEO_ONLINE % (n, s), ORGEO_EXCEL % (n, s)
                 je = self.store.files.get(ukey(jurl))
                 start = dt.date.fromisoformat(prog_days[0]['date']) if prog_days else None
@@ -3679,12 +3717,13 @@ class Job:
                     else:
                         nonempty = bool(je and je.get('path'))
                         if not nonempty and not in_prog:
-                            break                   # сбой — остальные дни в следующий раз
+                            done = True
+                            continue                # сбой — остальные дни в следующий раз
                 else:
                     nonempty = bool(je and je.get('path'))
                 if not nonempty:
                     if not in_prog and (seen or s >= len(prog_days) + ORGEO_LEAD_EMPTY):
-                        break                       # дней больше нет
+                        done = True                 # дней больше нет
                     continue
                 seen = True
                 if self.orgeo_due(ukey(xurl), day):
@@ -3704,8 +3743,8 @@ class Job:
                     if k % 20 == 0:
                         self.store.save()
         # привязка дней к записям и имена файлов (с датой из программы)
-        for n, recs, prog_days in plan:
-            self.orgeo_assign(n, recs, prog_days)
+        for n, recs, prog_days, lives in plan:
+            self.orgeo_assign(n, recs, prog_days, lives)
         self.store.save()
 
     def orgeo_quick(self, jk, xk, day):
@@ -3871,8 +3910,10 @@ class Job:
                 and not r.get('cancelled')]
         return kids[0] if len(kids) == 1 else None
 
-    def orgeo_assign(self, n, recs, prog_days):
-        """Дни события -> записи календаря; имена файлов <день>_<дата>.<расширение>."""
+    def orgeo_assign(self, n, recs, prog_days, lives=None):
+        """Дни события -> записи календаря; имена файлов <день>_<дата>.<расширение>. lives — {день: [дата, название]}
+        по кнопкам «Live» страницы события (orgeo_live_days): точнее, чем порядок строк программы."""
+        lives = lives or {}
         dated = [r for r in recs if r.d0]
         start = dt.date.fromisoformat(prog_days[0]['date']) if prog_days else None
         days = sorted({e['day'] for e in self.store.files.values()
@@ -3885,14 +3926,18 @@ class Job:
                     if m:
                         linked[int(m.group(1))] = r.d0.isoformat()
         prog_days = orgeo_race_days(prog_days, {s: (self.store.files[ukey(ORGEO_ONLINE % (n, s))].get('updated') or [None])[0]
-                                                for s in days}, linked)
+                                                for s in days}, {**linked, **{s: v[0] for s, v in lives.items()}})
+        # кнопки «Live» не ложатся на программу по порядку — и у дней без кнопки дату по порядку не взять
+        by_order = all(s <= len(prog_days) and prog_days[s - 1]['date'] == v[0] for s, v in lives.items())
         past = {s for s in days if orgeo_past(self.store.files[ukey(ORGEO_ONLINE % (n, s))].get('updated'), start)}
         for s in days:
             jk = ukey(ORGEO_ONLINE % (n, s))
             j = self.store.files[jk]
             x = self.store.files.get(ukey(ORGEO_EXCEL % (n, s)))
-            date = dt.date.fromisoformat(prog_days[s - 1]['date']) if s <= len(prog_days) else None
-            if past:                        # страница используется повторно: программа — не к дням по порядку,
+            date = dt.date.fromisoformat(prog_days[s - 1]['date']) if s <= len(prog_days) and by_order else None
+            if s in lives and s not in past:
+                date = dt.date.fromisoformat(lives[s][0])
+            elif past:                        # страница используется повторно: программа — не к дням по порядку,
                 upd = (j.get('updated') or [None])[0]       # а к дню с результатами на её дату
                 date = dt.date.fromisoformat(upd) if s not in past and upd in {p['date'] for p in prog_days} else None
             hits, how = [], ''
@@ -3907,11 +3952,16 @@ class Job:
                         break
             if not hits and len(dated) == 1 and len(days) == 1 and not past:
                 hits, how = dated, 'единственная запись и единственный день'
+            relay = bool(re.search(r'эстафет', lives[s][1], re.I)) if s in lives else None
+            other = lambda r: relay is not None and r.d0 == r.d1 and relay != bool(     # noqa: E731
+                re.search(r'эстафет', '%s %s' % (r.get('name') or '', r.get('fmt') or ''), re.I))
+            if any(not other(r) for r in hits):     # личный старт в день эстафеты (ВС рядом с ЧР) — не её протокол
+                hits = [r for r in hits if not other(r)]
             if hits:
                 span = min((r.d1 - r.d0).days for r in hits)
                 hits = [r for r in hits if (r.d1 - r.d0).days == span]
                 own = self.day_record(hits, date or d)
-                if own is not None:         # у общей записи есть запись этого дня — файл её (решение Triton 31.12.2026)
+                if own is not None and not other(own):  # у общей записи есть запись этого дня — файл её (решение Triton 31.12.2026)
                     hits, how = [own], how + ', запись дня'
             ids = sorted({r.id for r in hits})
             if not ids and s not in past:       # день прежнего старта без записи — не ошибка
@@ -4023,6 +4073,9 @@ class Job:
             if not e.get('orgeo') or not e.get('path') or not e.get('assigned') or not self.store.has(e['path']):
                 continue
             jk = ukey(ORGEO_ONLINE % (e['orgeo'], e['day']))
+            j = self.store.files.get(jk, {})
+            if j.get('path') and j.get('rows') == 0:    # одни заявленные, ни одного финиша — не протокол (30683, день 8)
+                continue
             splits = self.store.files.get(jk, {}).get('kind') == 'mixed'
             row = dict(local=e['path'], source='orgeo', format=e.get('fmt') or e.get('ext', ''),
                        orgeo=e['orgeo'], day=e['day'])

@@ -13862,7 +13862,9 @@ let commonEvents = [
             // 'https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-splity-2.htm' // недоступна
             'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-splity-2.htm',
             'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/8-chasov-splity-1.htm',
-            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/4-chasa-splity-2.htm'
+            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/4-chasa-splity-2.htm',
+            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/24-chasa-protokol-rezultatov-1.pdf',
+            'https://web.archive.org/web/20240917073446/https://rogaincup.ru/wp-content/uploads/2024/08/4-chasa-protokol-rezultatov-8.pdf'
         ],
         bulletin: 'https://web.archive.org/web/20240324193259id_/https://rogaincup.ru/wp-content/uploads/2024/01/info-1-rog-2024.pdf',
         maps: [
