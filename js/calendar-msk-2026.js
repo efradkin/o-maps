@@ -4669,7 +4669,7 @@ let mskEvents2026 = [
         fmt: "кросс-классика",
         coord: [55.769496, 37.935015],
         orgeo: 57258,
-        endReg: "2026-12-31 21:00",
+        endReg: "2026-12-31 23:00",
         bulletin: "https://docs.google.com/spreadsheets/d/1HzArMRm3uCq4l2fWWhfXLFMvBVqR_e1O_Gy2VXDuMls/edit?gid=1992625078#gid=1992625078",
         owner: "CLEVER_MSK"
     },

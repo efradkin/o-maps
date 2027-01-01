@@ -18730,7 +18730,7 @@ let commonEvents = [
         fmt: 'спринт, классика, лонг',
         coord: [56.329918, 44.009193],
         owner: 'FSOR',
-        endReg: '2026-12-31 12:00',
+        endReg: '2026-12-31 16:00',
         bulletin: 'https://orgeo.ru/files/event/file/56827_991ba975c6.pdf'
     },
     {
