@@ -10,7 +10,8 @@ let events2027 = [
         orgeo: 'koltushi_classic_2027',
         orgeo_live: true,
         endReg: '2027-01-02 20:00',
-        bulletin: 'https://o-site.spb.ru/_races/270103_bn/270103_info.pdf'
+        bulletin: 'https://o-site.spb.ru/_races/270103_bn/270103_info.pdf',
+        owner: 'WN'
     },
     {
         id: 'SPB_20270103_2',
@@ -77,7 +78,8 @@ let events2027 = [
         id: 'SPB_20270117_2',
         date: '2027-01-17',
         name: 'Отборочный старт на смену «Академии Талантов»',
-        o_site: '270117_AT'
+        o_site: '270117_AT',
+        owner: 'SFSO_SPB'
     },
     {
         id: 'SPB_20270123_1',
