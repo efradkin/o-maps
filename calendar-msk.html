@@ -113,7 +113,6 @@
 
     <script src="js/calendar-msk-old.js?v=97"></script>
     <script src="js/calendar-msk-new.js?v=97"></script>
-    <script src="js/calendar-msk-other.js?v=97"></script>
     <script src="js/calendar-common.js?v=98"></script>
     <script src="js/calendar-iof.js?v=69"></script>
     <script src="js/calendar-fsor.js?v=64"></script>
@@ -137,12 +136,11 @@
 
         // местные события (галочка «местные», js/calendar.js): файлы календаря Москвы
         // calendar-msk-*.js; кроме них — записи с region: 'MSK'.
-        const LOCAL_EVENTS = new Set([...mskEventsOld, ...mskEventsNew, ...mskEventsOther]);
+        const LOCAL_EVENTS = new Set([...mskEventsOld, ...mskEventsNew]);
 
         let oEvents = [
             ...mskEventsOld,
             ...mskEventsNew,
-            ...mskEventsOther,
             ...commonEvents,
             ...iofEvents,
             ...fsorEvents,

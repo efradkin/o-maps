@@ -3741,7 +3741,7 @@ const SITE_CALENDARS = [
     },
     {
         title: 'Календарь Москвы', page: 'calendar-msk.html', mapPage: 'moscow.html',
-        sources: ['mskEventsNew', 'mskEventsOld', 'mskEventsOther', 'commonEvents']
+        sources: ['mskEventsNew', 'mskEventsOld', 'commonEvents']
     },
     {
         title: 'Календарь Самары', page: 'calendar-samara.html', mapPage: 'samara.html',

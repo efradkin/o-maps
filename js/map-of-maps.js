@@ -785,7 +785,7 @@ let momTimelineSwitch;
         // старты календаря с трансляциями; заодно — какой старт у карты O-Stuff (поле o_stuff)
         const events = new Map();
         // oEvents (loadAllCalendars) + календари, которых в нём нет (общий, «другие»)
-        const extra = ['commonEvents', 'otherEvents', 'mskEventsOther'].flatMap(name => {
+        const extra = ['commonEvents', 'otherEvents'].flatMap(name => {
             const v = new Function(`return typeof ${name} !== 'undefined' ? ${name} : null`)();
             return Array.isArray(v) ? v : [];
         });
