@@ -126,12 +126,20 @@ source += extractLiteral(read('utils-common.js'), 'function asList(') + '\n';
 source += extractLiteral(read('utils-common.js'), 'function capitalize(') + '\n';
 source += extractLiteral(read('utils.js'), 'function buildPrizersText(') + '\n';
 source += extractLiteral(read('utils.js'), 'function getEventInfoText(') + '\n';
+// Число участников (поля starters / finishers) — подписи и суммы как на сайте.
+source += extractLiteral(read('utils-common.js'), 'function isObject(') + '\n';
+source += extractLiteral(read('utils.js'), 'const PARTICIPANTS_MONTHS = [', '[', ']') + ';\n';
+for (const name of ['participantsKeyLabel', 'hasEventParticipants', 'eventParticipantsRows',
+    'sumParticipants', 'describeParticipants']) {
+    source += extractLiteral(read('utils.js'), `function ${name}(`) + '\n';
+}
 source += extractLiteral(read('global-menu.js'), 'const GLOBAL_MENU_ITEMS = [', '[', ']') + ';\n';
 for (const f of ['starts.js', 'owners.js', 'planners.js', ...MAP_FILES, ...CALENDAR_FILES]) {
     source += read(f) + '\n;\n';
 }
 source += allYearsDecl;
-source += `;({ getEventInfoText, regions, SERVICES, starts, owners, planners, menu: GLOBAL_MENU_ITEMS,
+source += `;({ getEventInfoText, participantsKeyLabel, eventParticipantsRows, sumParticipants,
+    describeParticipants, regions, SERVICES, starts, owners, planners, menu: GLOBAL_MENU_ITEMS,
     oMaps: [${oMapsMatch[1]}],
     localEvents: ${localEventsMatch[1]},
     buckets: {${BUCKET_VARS.join(', ')}} });`;
@@ -746,8 +754,8 @@ function buildLinks(evt) {
     // страницу события, которая с #foto сразу открывает слайдшоу (js/event.js).
     if (evt.id && Number.isInteger(evt.foto) && evt.foto > 0) {
         add({
-            kind: 'photo', label: 'Фото O-Maps (' + evt.foto + ')',
-            url: nameUrl(evt) + '#foto', glyph: '🖼️',
+            kind: 'photo', label: 'Фото O-Maps',
+            url: nameUrl(evt) + '#foto', icon: 'foto.png',
         });
     }
     for (const ph of asArray(evt.photo)) {
@@ -810,6 +818,25 @@ function stripHtml(html) {
         .trim();
 }
 
+/**
+ * Число участников (поля starters / finishers) — повторяет buildEventParticipants()
+ * и buildEventParticipantsDetails(): starters и finishers — суммы по стартам записи,
+ * lines — строки по стартам многодневки: «2 июля, Пролог — стартовало 120, с результатом 60»
+ * (у записи с одним стартом их нет).
+ */
+function participants(evt) {
+    const rows = loaded.eventParticipantsRows(evt);
+    if (!rows.length) return null;
+    const total = loaded.sumParticipants(rows);
+    const single = rows.length === 1 && rows[0].key === null;
+    return {
+        starters: total.starters,
+        finishers: total.finishers,
+        lines: single ? [] : rows.map(r =>
+            `${loaded.participantsKeyLabel(r.key)} — ${loaded.describeParticipants(r)}`),
+    };
+}
+
 const seen = new Set();
 const events = [];
 
@@ -830,7 +857,9 @@ for (const key of Object.keys(buckets)) {
         seen.add(id);
 
         const fmt = evt.fmt ? stripHtml(evt.fmt) : null;
-        const infoText = loaded.getEventInfoText(evt);   // info и призёры (prizers)
+        // info и призёры (prizers): дисциплина и каждая группа с новой строки (<br>),
+        // как в таблице календаря.
+        const infoText = loaded.getEventInfoText(evt, true);
         const info = infoText ? absolutizeHtml(infoText) : null;
         const place = eventPlace(evt);
 
@@ -857,6 +886,7 @@ for (const key of Object.keys(buckets)) {
             owner: ownerText(evt),
             planner: plannersText(evt),
             infoHtml: info,
+            participants: participants(evt),
             nameUrl: nameUrl(evt),
             // Окончание приёма заявок кладётся сырой строкой: подпись вроде
             // «осталось 5 ч» устаревает ежеминутно, её считает приложение

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2027-01-02T10:52:53+00:00",
+  "generated": "2027-01-02T18:23:38+00:00",
   "events": 7205,
-  "size": 12219317,
-  "sha256": "1f0f96a1403353faa2185d70c9fad56fa2ec5a79bb24f19f82847744fcd6bab6",
+  "size": 12539252,
+  "sha256": "325dae0f33dbef8dc6c56f8926a14689899d7f904c89fa6490d119380259a21c",
   "url": "spb.json",
   "datasets": [
     {
@@ -11,14 +11,14 @@
       "title": "Санкт-Петербург",
       "url": "spb.json",
       "events": 7205,
-      "size": 12219317,
-      "sha256": "1f0f96a1403353faa2185d70c9fad56fa2ec5a79bb24f19f82847744fcd6bab6"
+      "size": 12539252,
+      "sha256": "325dae0f33dbef8dc6c56f8926a14689899d7f904c89fa6490d119380259a21c"
     }
   ],
   "app": {
-    "versionCode": 9,
-    "versionName": "0.9",
-    "url": "https://o-maps.spb.ru/app/calendar/o-maps-calendar-0.9.apk",
-    "notes": "Ссылки на O-Time и Orgeo Live"
+    "versionCode": 10,
+    "versionName": "0.9.1",
+    "url": "https://o-maps.spb.ru/app/calendar/o-maps-calendar-0.9.1.apk",
+    "notes": "Число участников, призёры, фото стартов"
   }
 }
