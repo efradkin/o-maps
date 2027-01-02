@@ -4674,6 +4674,20 @@ let mskEvents2026 = [
         owner: "CLEVER_MSK"
     },
     {
+        id: 'MSK_20270108_1',
+        date: "2027-01-08",
+        name: "Открытая тренировка",
+        place: "Октябрьское РадиоПоле",
+        orgeo: 57911,
+        type: "ORIENT",
+        fmt: "спринт",
+        coord: [55.779394, 37.50028],
+        bulletin: "https://docs.google.com/document/d/1mXYu8kBEZWCSVFhWcY75uwLoe9u2MO5ei2ogc3kK8ls/edit?usp=sharing",
+        reg: "https://buyrun.ru/event/214",
+        res: "https://malahit-sprint.ru/live/start-2027-01-08-oktyabrskoe-radiopole",
+        owner: "MLKHT"
+    },
+    {
         id: 'MSK_20270109_1',
         date: "2027-01-09",
         name: "Открытая тренировка",

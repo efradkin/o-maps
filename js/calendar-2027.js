@@ -13,12 +13,23 @@ let events2027 = [
         bulletin: 'https://o-site.spb.ru/_races/270103_bn/270103_info.pdf'
     },
     {
+        id: 'SPB_20270103_2',
+        date: '2027-01-03',
+        name: 'Новогоднее ориентирование',
+        link: 'https://t.me/alpgornyak/296',
+        place: 'Токсово, СКА',
+        fmt: '15км, 20КП, 3ч КВ',
+        coord: [60.15319, 30.56469],
+        reg: 'https://docs.google.com/spreadsheets/d/1MnxibYBZ2ehQR4xHf1xZ908y3MMV4DiNjhAH6RymVZk/edit?usp=drivesdk'
+    },
+    {
         id: 'SPB_20270105_1',
         date: '2027-01-05',
         name: 'Рождественский выбор',
         place: 'Полюстровский парк, у квадратного пруда',
         coord: [59.960938, 30.429583],
         orgeo: 57674,
+        owner: 'FENIX',
         endReg: '2026-12-30 23:55'
     },
     {
@@ -42,17 +53,7 @@ let events2027 = [
         type: 'SKI',
         fmt: 'спринт',
         coord: [59.899872, 31.009554],
-        owner: 'SFSO_SPB',
         endReg: '2027-01-07 23:55'
-    },
-    {
-        id: 'SPB_20270116_1',
-        date: '2027-01-16',
-        place: 'Стеклянный',
-        name: 'Открытие сезона',
-        type: 'SKI',
-        fmt: 'спринт',
-        owner: 'SFSO_SPB'
     },
     {
         id: 'SPB_20270116_2',
@@ -70,8 +71,7 @@ let events2027 = [
         name: 'Открытие сезона, ЧиП ЛО, Чемпионат ВУЗов',
         start: 'LO_CHAMP',
         type: 'SKI',
-        fmt: 'классика',
-        owner: 'SFSO_SPB'
+        fmt: 'классика'
     },
     {
         id: 'SPB_20270117_2',
