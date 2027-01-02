@@ -1978,6 +1978,10 @@ function gotoMap(page, requiredParam) {
     if (requiredParam && !searchParams.has(requiredParam)) {
         searchParams.append(requiredParam,'');
     }
+    // календарь: галочка «важные» может быть взята из браузера, а не из адреса (js/calendar.js)
+    if (typeof majorMode !== 'undefined' && majorMode && !searchParams.has('major')) {
+        searchParams.set('major', '1');
+    }
     location.href = page + '?' + searchParams.toString();
     return false;
 }

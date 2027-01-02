@@ -1,43 +1,56 @@
 const EVENT_MONTH_PARAM = urlParams.get('event-month');
 
-// Галочки «важные» и «местные» отражают параметры адреса major и local (в браузере не хранятся):
-// параметр без значения, =1 или =true — только такие события, =0 или =false — все, кроме них, нет параметра — все.
+// Галочки «важные», «местные» и «мои»: параметры адреса major, local и my, а если параметра нет —
+// настройка, сохранённая в браузере (localStorage, общая для всех календарей).
+// Параметр без значения, =1 или =true — только такие события, =0 или =false — все, кроме них.
+// Сам по себе параметр адреса в браузере не сохраняется, сохраняет только щелчок по галочке.
+const EVENTS_PARAM_KEYS = {major: 'onlyMajor', local: 'onlyLocal', my: 'onlyMy'};
+
+// Ссылка на конкретное соревнование или организатора (start, owner) открывает свою выборку целиком:
+// сохранённые галочки к ней не применяются (иначе, например, чемпионаты мира с галочкой «местные» дали бы
+// пустую таблицу), а щелчок по галочке здесь меняет только адрес.
+const EVENTS_BY_LINK = !!(START_NAME_PARAM || OWNER_PARAM);
+
+// null — все события, true — только такие, false — все, кроме них
 function eventsParamMode(name) {
-    return urlParams.has(name) ? !['0', 'false'].includes(urlParams.get(name)) : null;
+    if (urlParams.has(name)) {
+        return !['0', 'false'].includes(urlParams.get(name));
+    }
+    return !EVENTS_BY_LINK && localStorage.getItem(EVENTS_PARAM_KEYS[name]) === 'true' ? true : null;
 }
 
-// Щелчок по галочке ставит параметр (=1, как mobile=1) или убирает его из адреса.
+// Щелчок по галочке сохраняет её и убирает параметр из адреса, чтобы он не перекрывал сохранённое.
 function switchEventsParam(name, checked) {
     const url = new URL(window.location.href);
-    if (checked) {
+    if (EVENTS_BY_LINK && checked) {
         url.searchParams.set(name, '1');
     } else {
         url.searchParams.delete(name);
     }
-    window.location.href = url.toString();
+    if (!EVENTS_BY_LINK) {
+        localStorage.setItem(EVENTS_PARAM_KEYS[name], String(checked));
+    }
+    if (url.toString() === window.location.href) {
+        window.location.reload();
+    } else {
+        window.location.href = url.toString();
+    }
 }
 
-const majorMode = eventsParamMode('major');   // null — все, true — только важные, false — все, кроме важных
-if (majorMode) {
-    const checkbox = document.getElementById('only-major');   // в лыжном календаре галочки нет
-    if (checkbox) checkbox.checked = true;
+function switchMy(checked) {
+    switchEventsParam('my', checked);
 }
-let onlyMy = false;
-let my = localStorage.getItem('onlyMy');
-if (my != null) {
-    onlyMy = (my === 'true');
-}
-if (onlyMy) {
-    document.getElementById('only-my').checked = 'checked';
-}
+
+const majorMode = eventsParamMode('major');
+document.getElementById('only-major').checked = majorMode === true;
+const myMode = eventsParamMode('my');
+const onlyMy = myMode === true;
+document.getElementById('only-my').checked = onlyMy;
 // «местные» — события региона календаря: поле region записи совпадает с REGION_KEY страницы
 // или запись взята из файлов регионального календаря (страница перечисляет их в наборе LOCAL_EVENTS);
-// дочерняя запись (parent) локальна, если локален её родитель. Без LOCAL_EVENTS (лыжный календарь)
-// фильтра нет.
-const localMode = (typeof LOCAL_EVENTS !== 'undefined') ? eventsParamMode('local') : null;
-if (localMode) {
-    document.getElementById('only-local').checked = true;
-}
+// дочерняя запись (parent) локальна, если локален её родитель.
+const localMode = eventsParamMode('local');
+document.getElementById('only-local').checked = localMode === true;
 // Свои старты отмечаются звездой ☆/★ в первой колонке строки, одним щелчком,
 // как в Android-приложении. Прежний режим правки (✏️ + чекбоксы) больше не нужен:
 // кнопки ✏️/✔️ в HTML остаются скрытыми (style="display: none").
@@ -49,9 +62,8 @@ if (me) {
     ];
 }
 
-function switchMy(checked) {
-    localStorage.setItem('onlyMy', !onlyMy);
-    location.reload();
+function isMyEvent(evt) {
+    return !!(evt.strava || evt.my || (evt.id && myEvents.includes(evt.id)));
 }
 
 // Щелчок по звезде: добавить старт в «мои» или убрать его. Страница не перезагружается.
@@ -213,7 +225,7 @@ function renderMapsTable() {
     korients = krogaines = kothers = 0;
 
     const visibleEvents = oEvents.filter(evt =>
-        !(onlyMy && !evt.strava && !evt.my && (!evt.id || !myEvents.includes(evt.id))) && validateEvent(evt));
+        (myMode === null || isMyEvent(evt) === myMode) && validateEvent(evt));
     const grouping = chooseGrouping(visibleEvents);
 
     let idx = 0;
