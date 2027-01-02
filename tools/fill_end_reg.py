@@ -82,7 +82,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fill_bulletins import OREG_DAY_URL, orgeo_field_urls      # noqa: E402  поля orgeo, o_reg -> страницы
 
 USER_AGENT = 'Mozilla/5.0 (o-maps.spb.ru fill_end_reg)'
-FILE_RE = re.compile(r'^calendar-(?:early|fsor|common|(?:[a-z]+-)?\d{4})\.js$')
+FILE_RE = re.compile(r'^calendar-(?:early|fsor|common|other|msk-new|msk-old|(?:[a-z]+-)?\d{4})\.js$')
 FIELD = 'endReg'
 
 

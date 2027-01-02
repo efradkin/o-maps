@@ -94,7 +94,7 @@ https://o-gps-center.ru/viewer/) в записях calendar-*.js.
        как и слова из списка исключений NOT_SPB в начале скрипта (Коломна,
        Чудово, Мир, Мечта …) — его пополняют по ложным срабатываниям.
    Записи календаря СПб: calendar-YYYY.js, calendar-early.js,
-   calendar-other-YYYY.js, calendar-ski-YYYY.js без поля region и записи
+   calendar-other.js, calendar-ski-YYYY.js без поля region и записи
    любых файлов с region: 'SPB' (у дочерней записи — region родителя).
    Тренировки, тесты и копии (см. ниже) и спортивная радиопеленгация
    («Охота на лис», частоты в МГц) в раздел не попадают. По каждому
@@ -618,7 +618,7 @@ NATIONAL_WORDS = '''Кросс Лыжная Гонка Вело Велокрос
 FILE_REGION = [(r'calendar-msk', 'Москва Московский Московская Москвы'), (r'calendar-samara', 'Самара Самарский Самарская Самары'),
                (r'calendar-(\d{4}|early|common)', 'Санкт-Петербург Петербург СПб Ленинградская')]
 # файлы календаря СПб: их записи без поля region — петербургские
-SPB_FILES = re.compile(r'calendar-(\d{4}|early|other-\d{4}|ski-\d{4})\.js')
+SPB_FILES = re.compile(r'calendar-(\d{4}|early|other|ski-\d{4})\.js')
 # указание на Петербург или область в названии трансляции
 SPB_MARK = re.compile(r'(?<!\w)(?:СПб|СПБ|Спб|спб|С-Пб|ЛО|ЛенОбл)(?!\w)|[Пп]етербург|[Лл]енинград|[Лл]енобл')
 CAPWORD = re.compile(r'[A-ZА-ЯЁ][A-Za-zА-Яа-яЁё]{2,}')

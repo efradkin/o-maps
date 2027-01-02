@@ -7,9 +7,9 @@ sync_calendar.py — получение и обновление записей �
 
 Шаги (по порядку; любой можно отключить ключом --skip или выбрать --only):
   msk       import_calendar_msk.py — сводный календарь Москвы (Google Sheets)
-            -> calendar-msk-YYYY.js; внешний скрипт;
+            -> calendar-msk-new.js; внешний скрипт;
   malakhit  import_calendar_malakhit.py — календарь клуба «Малахит»
-            (Google Doc) -> calendar-msk-YYYY.js; внешний скрипт;
+            (Google Doc) -> calendar-msk-new.js; внешний скрипт;
   osite     o-site.spb.ru: списки стартов archive.php?year=YYYY и страницы
             race.php?id=…;
   orgeo     orgeo.ru, разделы «Ориентирование» и «Рогейн», подразделы СПб, ЛО,
@@ -522,11 +522,11 @@ def type_by_words(text, weak=True):
 SPB_REGIONS = {'Санкт-Петербург', 'Ленинградская обл.'}
 MSK_REGIONS = {'Москва', 'Московская обл.'}
 SMR_REGIONS = {'Самара', 'Самарская обл.'}
-# Москва: новые старты orgeo — в calendar-msk-<год таблицы>.js (этот год и позже) или в
-# calendar-msk-<год таблицы - 1>.js (раньше); год таблицы — SHEET_YEAR в import_calendar_msk.py.
+# Москва: новые старты orgeo — в calendar-msk-new.js (с года MSK_NEW_YEAR) или в
+# calendar-msk-old.js (раньше).
 # Шаги msk и malakhit идут раньше orgeo, и событие orgeo сначала ищется среди их записей (ссылка, слова,
 # ±1 день — near), а импортёры потом находят созданную из orgeo запись (same_event) — без дублей.
-MSK_SHEET_YEAR = 2026
+MSK_NEW_YEAR = 2026
 DATA_FILE = re.compile(r'calendar-(?!mobile\.js$)[\w-]+\.js$')
 SPB_YEAR_FILE = re.compile(r'calendar-(\d{4})\.js$')
 MSK_FILE = re.compile(r'calendar-msk-[\w-]+\.js$')
@@ -2925,7 +2925,7 @@ def link_orgeo(cal, events, rep, scope):
                                     'calendar-fsor.js/calendar-common.js')
             continue
         if area == 'MSK':
-            fn = 'calendar-msk-%d.js' % (MSK_SHEET_YEAR - 1 if ev.d0.year < MSK_SHEET_YEAR else MSK_SHEET_YEAR)
+            fn = 'calendar-msk-old.js' if ev.d0.year < MSK_NEW_YEAR else 'calendar-msk-new.js'
         elif area == 'SAMARA':          # все записи Самары — в calendar-samara.js
             smr = sorted(f for f in cal.files if SMR_FILE.fullmatch(f))
             fn = 'calendar-samara.js' if 'calendar-samara.js' in smr else (smr[-1] if smr else 'calendar-samara.js')

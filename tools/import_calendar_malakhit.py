@@ -13,8 +13,8 @@ import_calendar_malakhit.py — импорт календаря клуба «М�
     python tools/import_calendar_malakhit.py --fresh 14   # только старты с сегодня-14 дней
 
 Ключи:
-    --src DIR        каталог с calendar-msk-YYYY.js или корень сайта (по умолч. js);
-                     документ — календарь DOC_YEAR года, файл calendar-msk-DOC_YEAR.js
+    --src DIR        каталог с calendar-msk-new.js или корень сайта (по умолч. js);
+                     записи документа пишутся в calendar-msk-new.js (MSK_JS)
     --year Y         только строки документа со стартами года Y (YYYY или
                      YYYY-YYYY, можно повторять)
     --fresh [N]      только строки со стартами не раньше сегодня минус N дней
@@ -87,7 +87,7 @@ from sync_calendar import (Ignored, commented_fields, fix_links, locked_fields, 
 
 DOC_ID = "1uZyPOj4ksADFaDgNujK6B1QxRRYWYNwrl9r7SY9hJ7k"
 DOC_EXPORT = "https://docs.google.com/document/d/{id}/export?format={fmt}"
-DOC_YEAR = 2026         # документ — календарь этого года
+MSK_JS = "calendar-msk-new.js"      # сюда пишутся записи документа (2026 год и позже)
 
 OWNER = "MLKHT"
 DEFAULT_NAME = "Открытая тренировка"
@@ -605,8 +605,7 @@ def parse_years(values):
     return out
 
 
-def resolve_js(src, year):
-    name = f"calendar-msk-{year}.js"
+def resolve_js(src, name=MSK_JS):
     for d in (src, os.path.join(src, "js")):
         if os.path.isfile(os.path.join(d, name)):
             return os.path.join(d, name)
@@ -629,9 +628,9 @@ class Tee:
 
 
 def main():
-    ap = argparse.ArgumentParser(description=f"Импорт календаря «Малахит» в calendar-msk-{DOC_YEAR}.js "
+    ap = argparse.ArgumentParser(description=f"Импорт календаря «Малахит» в {MSK_JS} "
                                              "(ключи — в шапке файла)")
-    ap.add_argument("--src", default="js", help="каталог с calendar-msk-YYYY.js или корень сайта (по умолч. js)")
+    ap.add_argument("--src", default="js", help="каталог с calendar-msk-new.js или корень сайта (по умолч. js)")
     ap.add_argument("--year", action="append", default=[], metavar="Y",
                     help="только старты года Y (YYYY или YYYY-YYYY; можно несколько раз)")
     ap.add_argument("--fresh", nargs="?", type=int, const=7, metavar="N",
@@ -654,7 +653,7 @@ def main():
     if args.fresh is not None and args.fresh < 0:
         ap.error("--fresh: число дней не может быть отрицательным")
     since = (datetime.date.today() - datetime.timedelta(days=args.fresh)).isoformat() if args.fresh is not None else None
-    js_path = resolve_js(args.src, DOC_YEAR)
+    js_path = resolve_js(args.src)
 
     # --- документ ---
     if args.html:

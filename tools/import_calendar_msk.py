@@ -15,8 +15,8 @@ import_calendar_msk.py — импорт «Неофициального свод�
     python tools/import_calendar_msk.py --year 2026 --out
 
 Ключи:
-    --src DIR      каталог с calendar-msk-YYYY.js или корень сайта (по умолч. js);
-                   таблица — календарь SHEET_YEAR года, файл calendar-msk-SHEET_YEAR.js
+    --src DIR      каталог с calendar-msk-new.js или корень сайта (по умолч. js);
+                   записи таблицы пишутся в calendar-msk-new.js (MSK_JS)
     --year Y       только строки таблицы со стартами года Y (YYYY или YYYY-YYYY,
                    можно повторять)
     --fresh [N]    только строки со стартами не раньше сегодня минус N дней
@@ -99,7 +99,7 @@ from sync_calendar import (Ignored, commented_fields, fix_links, locked_fields, 
 SHEET_URL = ("https://docs.google.com/spreadsheets/d/"
              "1D0_ybH3A0TBZaC4sjPHkkthQrTiwUdudkz1VES1Ai7Y/edit?gid=257262853")
 XLSX_EXPORT = "https://docs.google.com/spreadsheets/d/{id}/export?format=xlsx&gid={gid}"
-SHEET_YEAR = 2026       # таблица — календарь этого года
+MSK_JS = "calendar-msk-new.js"      # сюда пишутся записи таблицы (2026 год и позже)
 HEADER_ROWS = 2
 SKIP_OWNERS = {"MLKHT"}          # записи из других импортов не трогаем
 
@@ -642,8 +642,7 @@ def parse_years(values):
     return out
 
 
-def resolve_js(src, year):
-    name = f"calendar-msk-{year}.js"
+def resolve_js(src, name=MSK_JS):
     for d in (src, os.path.join(src, "js")):
         if os.path.isfile(os.path.join(d, name)):
             return os.path.join(d, name)
@@ -681,9 +680,9 @@ def find_match(ev, records, taken):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=f"Импорт сводного календаря Москвы в calendar-msk-{SHEET_YEAR}.js "
+    ap = argparse.ArgumentParser(description=f"Импорт сводного календаря Москвы в {MSK_JS} "
                                              "(ключи — в шапке файла)")
-    ap.add_argument("--src", default="js", help="каталог с calendar-msk-YYYY.js или корень сайта (по умолч. js)")
+    ap.add_argument("--src", default="js", help="каталог с calendar-msk-new.js или корень сайта (по умолч. js)")
     ap.add_argument("--year", action="append", default=[], metavar="Y",
                     help="только старты года Y (YYYY или YYYY-YYYY; можно несколько раз)")
     ap.add_argument("--fresh", nargs="?", type=int, const=7, metavar="N",
@@ -704,7 +703,7 @@ def main():
     if args.fresh is not None and args.fresh < 0:
         ap.error("--fresh: число дней не может быть отрицательным")
     since = (date.today() - timedelta(days=args.fresh)).isoformat() if args.fresh is not None else None
-    js_path = resolve_js(args.src, SHEET_YEAR)
+    js_path = resolve_js(args.src)
 
     xlsx = open(args.xlsx, "rb").read() if args.xlsx else download_xlsx(args.sheet)
     sheet = parse_sheet(xlsx)
