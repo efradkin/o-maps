@@ -1,4 +1,4 @@
-let otherEvents2026 = [
+let otherEvents = [
 /* --- БЕГ --- */
 {
     id: 'OTHER_20260125_1',

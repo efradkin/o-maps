@@ -184,7 +184,7 @@
     <script src="js/calendar-iof.js?v=69"></script>
     <script src="js/calendar-fsor.js?v=64"></script>
     <script src="js/calendar-irf.js?v=57"></script>
-    <script src="js/calendar-other-2026.js?v=97"></script>
+    <script src="js/calendar-other.js?v=97"></script>
 
     <script src="js/maps-starts-schools.js?v=97"></script>
     <script src="js/maps-city.js?v=97"></script>
@@ -270,7 +270,7 @@
         ];
 
         let oEvents = [];
-        const y = START_YEAR_PARAM ?? '2026';
+        const y = START_YEAR_PARAM ?? '2027';
         const allYearsEvents = [
             ...events2027,
             ...events2026,
@@ -299,10 +299,10 @@
             ...eventsEarly
         ];
         // Локальные события (галочка «местные», js/calendar.js): файлы календаря СПб —
-        // calendar-YYYY.js, calendar-early.js, calendar-other-2026.js; кроме них — записи с region: 'SPB'.
-        const LOCAL_EVENTS = new Set([...allYearsEvents, ...otherEvents2026]);
+        // calendar-YYYY.js, calendar-early.js, calendar-other.js; кроме них — записи с region: 'SPB'.
+        const LOCAL_EVENTS = new Set([...allYearsEvents, ...otherEvents]);
         switch (y) {
-            case 'ALL': oEvents.push(...allYearsEvents); oEvents.push(...otherEvents2026); break;
+            case 'ALL': oEvents.push(...allYearsEvents); oEvents.push(...otherEvents); break;
             case 'EARLY': oEvents.push(...eventsEarly); break;
             case '2004': oEvents.push(...events2004); break;
             case '2005': oEvents.push(...events2005); break;
@@ -328,7 +328,7 @@
             case '2025': oEvents.push(...events2025); break;
             case '2027': oEvents.push(...events2027); break;
             case '2026':
-            default: oEvents.push(...events2026); oEvents.push(...otherEvents2026); break;
+            default: oEvents.push(...events2026); oEvents.push(...otherEvents); break;
         }
         // Общие старты (js/calendar-common.js), чемпионаты IOF (js/calendar-iof.js), старты ФСОР (js/calendar-fsor.js)
         // и чемпионаты IRF (js/calendar-irf.js) — по году даты начала; до 2004 года — в «Ранних».

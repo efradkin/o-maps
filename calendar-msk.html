@@ -111,8 +111,8 @@
     <script src="js/ext/bootstrap5-dropdown-ml-hack.js"></script>
     <script src="js/ext/jquery.slim.min.js"></script>
 
-    <script src="js/calendar-msk-2025.js?v=97"></script>
-    <script src="js/calendar-msk-2026.js?v=97"></script>
+    <script src="js/calendar-msk-old.js?v=97"></script>
+    <script src="js/calendar-msk-new.js?v=97"></script>
     <script src="js/calendar-msk-other.js?v=97"></script>
     <script src="js/calendar-common.js?v=98"></script>
     <script src="js/calendar-iof.js?v=69"></script>
@@ -137,11 +137,11 @@
 
         // местные события (галочка «местные», js/calendar.js): файлы календаря Москвы
         // calendar-msk-*.js; кроме них — записи с region: 'MSK'.
-        const LOCAL_EVENTS = new Set([...mskEvents2025, ...mskEvents2026, ...mskEventsOther]);
+        const LOCAL_EVENTS = new Set([...mskEventsOld, ...mskEventsNew, ...mskEventsOther]);
 
         let oEvents = [
-            ...mskEvents2025,
-            ...mskEvents2026,
+            ...mskEventsOld,
+            ...mskEventsNew,
             ...mskEventsOther,
             ...commonEvents,
             ...iofEvents,

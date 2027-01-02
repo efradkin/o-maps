@@ -11,7 +11,7 @@
      - авторы — поле author тех же карт (соавторство засчитывается каждому, без excluded);
        код DBRTSV_V («Добрецов Виктор») в данных общий для московских карт и карт
        петербургского картографа — здесь посчитаны только карты maps-moscow.js;
-     - события (§ 12 правил) — все записи calendar-msk-2025.js, calendar-msk-2026.js и
+     - события (§ 12 правил) — все записи calendar-msk-old.js, calendar-msk-new.js и
        calendar-msk-other.js (1 346 записей за 2013–2027 годы) и записи общих календарей с
        region: 'MSK' (97: calendar-common.js — 49, calendar-fsor.js — 42,
        calendar-early.js — 5, calendar-iof.js — 1), без cancelled: true (таких нет).

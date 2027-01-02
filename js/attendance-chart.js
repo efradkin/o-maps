@@ -11,7 +11,7 @@
    записи дня); если организаторов несколько, участники делятся поровну.
 
    Местные записи — как галочка «местные» calendar.html: записи файлов
-   calendar-YYYY.js, calendar-early.js, calendar-other-2026.js, записи
+   calendar-YYYY.js, calendar-early.js, calendar-other.js, записи
    с region: 'SPB' из остальных календарей и записи дней (parent) таких
    записей. Записи с одинаковым id считаются один раз. Рогейны не учтены.
 
@@ -54,7 +54,7 @@ const initAttendanceChart = (() => {
         'events2009', 'events2010', 'events2011', 'events2012', 'events2013', 'events2014',
         'events2015', 'events2016', 'events2017', 'events2018', 'events2019', 'events2020',
         'events2021', 'events2022', 'events2023', 'events2024', 'events2025', 'events2026',
-        'events2027', 'otherEvents2026',
+        'events2027', 'otherEvents',
     ];
     const ATT_OTHER_SOURCES = ['commonEvents', 'iofEvents', 'fsorEvents', 'irfEvents'];
     // Регион и его календари; другая страница статистики может передать свои (opts в initAttendanceChart).
@@ -532,7 +532,7 @@ const initAttendanceChart = (() => {
         };
     }
 
-    // opts (необязательно): {region: 'MSK', localSources: ['mskEvents2026', ...],
+    // opts (необязательно): {region: 'MSK', localSources: ['mskEventsNew', ...],
     // otherSources: [...], calendarPage: null} - по умолчанию СПб, как в calendar.html.
     function initAttendanceChart(canvasId, summaryId, opts = {}) {
         attRegion = opts.region || attRegion;

@@ -320,7 +320,7 @@ import_calendar_msk.py, import_calendar_malakhit.py и fill_ogps.py) не мен
     endDate, name, place, type, fmt, coord, o_site, reg, endReg, bulletin —
     запись встаёт по дате; старт orgeo в Самарской области — в последний
     calendar-samara.js (все годы в одном файле), id SMR_YYYYMMDD_N; старт orgeo
-    Москвы/МО — в calendar-msk-2026.js (2026 год и позже) или calendar-msk-2025.js
+    Москвы/МО — в calendar-msk-new.js (2026 год и позже) или calendar-msk-old.js
     (раньше), id MSK_YYYYMMDD_N; старты из сводной таблицы и «Малахита»
     создают их импортёры (шаги msk, malakhit идут раньше), а событие orgeo
     сначала ищется среди их записей; импортёры, в свою очередь, находят

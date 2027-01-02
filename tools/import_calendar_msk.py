@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 import_calendar_msk.py — импорт «Неофициального сводного календаря» Москвы
-(Google Sheets) в js/calendar-msk-2026.js. Python-аналог MskCalendar.java
+(Google Sheets) в js/calendar-msk-new.js. Python-аналог MskCalendar.java
 (источник UNOFFICIAL_2026), но файл не перегенерируется целиком:
 новые записи добавляются, существующие обновляются, остальное не трогается.
 Вызывается и из tools/sync_calendar.py (шаг msk) с теми же ключами.

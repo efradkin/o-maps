@@ -109,7 +109,7 @@ if (!oMapsMatch) throw new Error('в calendar.html не найден списо�
 // «местные» старты (галочка «местные» в calendar.js): region записи совпадает
 // с REGION_KEY страницы или запись взята из файлов регионального календаря —
 // набор LOCAL_EVENTS, который страница собирает из своих массивов (для СПб —
-// allYearsEvents и otherEvents2026). Оба выражения берутся из calendar.html как есть.
+// allYearsEvents и otherEvents). Оба выражения берутся из calendar.html как есть.
 const regionKeyMatch = /const REGION_KEY = '([^']+)'/.exec(calendarHtml);
 const localEventsMatch = /const LOCAL_EVENTS = (new Set\([\s\S]*?\));/.exec(calendarHtml);
 if (!regionKeyMatch || !localEventsMatch) {

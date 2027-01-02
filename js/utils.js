@@ -569,8 +569,8 @@ function loadAllCalendars() {
         // общий календарь (js/calendar-common.js): всероссийские и прочие старты с картами
         ...(typeof commonEvents !== 'undefined' && Array.isArray(commonEvents) ? commonEvents : []),
         ...(typeof samaraEvents2026 !== 'undefined' && Array.isArray(samaraEvents2026) ? samaraEvents2026 : []),
-        ...(typeof mskEvents2026 !== 'undefined' && Array.isArray(mskEvents2026) ? mskEvents2026 : []),
-        ...(typeof mskEvents2025 !== 'undefined' && Array.isArray(mskEvents2025) ? mskEvents2025 : []),
+        ...(typeof mskEventsNew !== 'undefined' && Array.isArray(mskEventsNew) ? mskEventsNew : []),
+        ...(typeof mskEventsOld !== 'undefined' && Array.isArray(mskEventsOld) ? mskEventsOld : []),
         ...iofEvents,
         ...fsorEvents,
         ...irfEvents,
@@ -3512,8 +3512,8 @@ function buildEventPlaceOMaps(event, suffix) {
         const isMoscowEvent =
             (typeof event.id === 'string' && event.id.startsWith('MSK_')) ||
             hasMskRegion ||
-            (typeof mskEvents2025 !== 'undefined' && mskEvents2025.includes(event)) ||
-            (typeof mskEvents2026 !== 'undefined' && mskEvents2026.includes(event));
+            (typeof mskEventsOld !== 'undefined' && mskEventsOld.includes(event)) ||
+            (typeof mskEventsNew !== 'undefined' && mskEventsNew.includes(event));
         mapPage = isMoscowEvent ? 'moscow.html' : 'all.html';
     } else if (REGION_KEY === 'MSK') {
         mapPage = 'moscow.html';
@@ -3737,11 +3737,11 @@ const SITE_CALENDARS = [
             'events2020', 'events2019', 'events2018', 'events2017', 'events2016', 'events2015',
             'events2014', 'events2013', 'events2012', 'events2011', 'events2010', 'events2009',
             'events2008', 'events2007', 'events2006', 'events2005', 'events2004', 'eventsEarly',
-            'otherEvents2026', 'commonEvents', 'iofEvents', 'fsorEvents', 'irfEvents']
+            'otherEvents', 'commonEvents', 'iofEvents', 'fsorEvents', 'irfEvents']
     },
     {
         title: 'Календарь Москвы', page: 'calendar-msk.html', mapPage: 'moscow.html',
-        sources: ['mskEvents2026', 'mskEvents2025', 'mskEventsOther', 'commonEvents']
+        sources: ['mskEventsNew', 'mskEventsOld', 'mskEventsOther', 'commonEvents']
     },
     {
         title: 'Календарь Самары', page: 'calendar-samara.html', mapPage: 'samara.html',

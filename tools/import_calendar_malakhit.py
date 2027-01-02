@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 import_calendar_malakhit.py — импорт календаря клуба «Малахит» (Google Doc)
-в js/calendar-msk-2026.js.
+в js/calendar-msk-new.js.
 
 Вызывается и из tools/sync_calendar.py (шаг malakhit) с теми же ключами.
 
